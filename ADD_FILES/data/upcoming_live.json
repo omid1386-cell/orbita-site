@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "source": "Launch Library 2 (The Space Devs), v2.3.0",
+  "scope": "near_term_launch_updates",
+  "coverage_status": "awaiting_first_successful_sync",
+  "updated_utc": null,
+  "window_start_utc": null,
+  "window_end_utc_exclusive": null,
+  "horizon_hours": 72,
+  "count": 0,
+  "launches": []
+}

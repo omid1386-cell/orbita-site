@@ -1,0 +1,74 @@
+[
+  {
+    "id": "cnsa",
+    "en": "China National Space Administration (CNSA)",
+    "path": "assets/img/logos/cnsa.png",
+    "dimensions": "288x330",
+    "size": 61713,
+    "sha256": "79640b1aee15cd7bb337642e4e8264587bf70de22563c5deea276440b42f5a69"
+  },
+  {
+    "id": "suparco",
+    "en": "Pakistan Space & Upper Atmosphere Research Commission (SUPARCO)",
+    "path": "assets/img/logos/suparco.png",
+    "dimensions": "330x69",
+    "size": 31570,
+    "sha256": "4485e679b61a036e6604844c1396498693adbce06f540de33a80fbe9ac6631b5"
+  },
+  {
+    "id": "tua",
+    "en": "Turkish Space Agency (TUA)",
+    "path": "assets/img/logos/tua.png",
+    "dimensions": "330x73",
+    "size": 11887,
+    "sha256": "85d11e94e1037515c2d1f5183dbf7aae7a452bf16210da70c28af626a8b605d1"
+  },
+  {
+    "id": "isa-israel",
+    "en": "Israel Space Agency (ISA)",
+    "path": "assets/img/logos/isa-israel.png",
+    "dimensions": "330x234",
+    "size": 69380,
+    "sha256": "5007a8d49fddd9eacfcdf3192683f6ce19e4aa236b61c5b3bc8c02edc8150cde"
+  },
+  {
+    "id": "asa-australia",
+    "en": "Australian Space Agency (ASA)",
+    "path": "assets/img/logos/asa-australia.png",
+    "dimensions": "330x146",
+    "size": 30351,
+    "sha256": "893154ef3eee8bcd26bf520597615e147a1c5f204cd9ec947a1f76fafdd505ba"
+  },
+  {
+    "id": "nata-nk",
+    "en": "National Aerospace Technology Administration (NATA)",
+    "path": "assets/img/logos/nata-nk.png",
+    "dimensions": "330x233",
+    "size": 77061,
+    "sha256": "e90a06d067dc244805205eb4856a40b346be7e89c906bf5643fd5c4181e1dc6b"
+  },
+  {
+    "id": "aee-spain",
+    "en": "Spanish Space Agency (AEE)",
+    "path": "assets/img/logos/aee-spain.png",
+    "dimensions": "330x182",
+    "size": 15282,
+    "sha256": "a1e0abfffdcb9a7aa2aa5e231be122d4af081c3f47310a0f736b421b37d5830d"
+  },
+  {
+    "id": "ssa-saudi",
+    "en": "Saudi Space Agency (SSA)",
+    "path": "assets/img/logos/ssa-saudi.png",
+    "dimensions": "330x160",
+    "size": 41908,
+    "sha256": "83392ad5398f727edf2c41edaa9b5010bf5d651eaf966079e6c37d3b233babe4"
+  },
+  {
+    "id": "conae",
+    "en": "National Space Activities Commission of Argentina (CONAE)",
+    "path": "assets/img/logos/conae.png",
+    "dimensions": "330x225",
+    "size": 30334,
+    "sha256": "758320e6de90cef45a49ffdedf2945582ba9b01280b03796db6625b3cfa27779"
+  }
+]

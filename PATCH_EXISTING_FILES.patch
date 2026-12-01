@@ -1,0 +1,505 @@
+--- a/.github/workflows/refresh-data.yml
++++ b/.github/workflows/refresh-data.yml
+@@ -70,6 +70,18 @@
+             git push origin "HEAD:${GITHUB_REF_NAME}"
+           fi
+ 
++      - name: Publish validated JSON to external host if configured
++        env:
++          RASPEHR_SYNC_URL: ${{ secrets.RASPEHR_SYNC_URL }}
++          RASPEHR_SYNC_USER: ${{ secrets.RASPEHR_SYNC_USER }}
++          RASPEHR_SYNC_PASSWORD: ${{ secrets.RASPEHR_SYNC_PASSWORD }}
++          RASPEHR_SFTP_KNOWN_HOSTS: ${{ secrets.RASPEHR_SFTP_KNOWN_HOSTS }}
++          RASPEHR_REQUIRE_SYNC: ${{ vars.RASPEHR_REQUIRE_SYNC }}
++        run: |
++          if [[ "${RASPEHR_SYNC_URL:-}" == sftp://* ]]; then
++            python -m pip install --quiet 'paramiko>=3.4,<5'
++          fi
++          bash tools/publish_launch_json.sh data/upcoming.json data/upcoming_landings.json data/sites.json data/site_history_state.json
+       - name: Record successful execution
+         if: success()
+         run: |
+--- a/.github/workflows/refresh-global-landings.yml
++++ b/.github/workflows/refresh-global-landings.yml
+@@ -48,6 +48,18 @@
+             git commit -m "Auto-refresh 120-day landing index $(date -u +%Y-%m-%dT%H:%M)Z"
+             git push origin "HEAD:${GITHUB_REF_NAME}"
+           fi
++      - name: Publish validated JSON to external host if configured
++        env:
++          RASPEHR_SYNC_URL: ${{ secrets.RASPEHR_SYNC_URL }}
++          RASPEHR_SYNC_USER: ${{ secrets.RASPEHR_SYNC_USER }}
++          RASPEHR_SYNC_PASSWORD: ${{ secrets.RASPEHR_SYNC_PASSWORD }}
++          RASPEHR_SFTP_KNOWN_HOSTS: ${{ secrets.RASPEHR_SFTP_KNOWN_HOSTS }}
++          RASPEHR_REQUIRE_SYNC: ${{ vars.RASPEHR_REQUIRE_SYNC }}
++        run: |
++          if [[ "${RASPEHR_SYNC_URL:-}" == sftp://* ]]; then
++            python -m pip install --quiet 'paramiko>=3.4,<5'
++          fi
++          bash tools/publish_launch_json.sh data/upcoming_global_landings.json
+       - name: Explain coverage limitations
+         if: always()
+         run: |
+--- a/.github/workflows/refresh-global-launches.yml
++++ b/.github/workflows/refresh-global-launches.yml
+@@ -48,6 +48,18 @@
+             git commit -m "Auto-refresh worldwide 120-day launches $(date -u +%Y-%m-%dT%H:%M)Z"
+             git push origin "HEAD:${GITHUB_REF_NAME}"
+           fi
++      - name: Publish validated JSON to external host if configured
++        env:
++          RASPEHR_SYNC_URL: ${{ secrets.RASPEHR_SYNC_URL }}
++          RASPEHR_SYNC_USER: ${{ secrets.RASPEHR_SYNC_USER }}
++          RASPEHR_SYNC_PASSWORD: ${{ secrets.RASPEHR_SYNC_PASSWORD }}
++          RASPEHR_SFTP_KNOWN_HOSTS: ${{ secrets.RASPEHR_SFTP_KNOWN_HOSTS }}
++          RASPEHR_REQUIRE_SYNC: ${{ vars.RASPEHR_REQUIRE_SYNC }}
++        run: |
++          if [[ "${RASPEHR_SYNC_URL:-}" == sftp://* ]]; then
++            python -m pip install --quiet 'paramiko>=3.4,<5'
++          fi
++          bash tools/publish_launch_json.sh data/upcoming_global.json
+       - name: Report outcome
+         if: always()
+         run: |
+--- a/assets/js/app.js
++++ b/assets/js/app.js
+@@ -135,7 +135,7 @@
+       report_source_hint: "برای بررسی پیشنهاد علمی یا داده‌ای، منبع مستقیم و معتبر لازم است.",
+       report_notes: "توضیحات تکمیلی (اختیاری)", report_notes_ph: "زمینه یا نکتهٔ دیگری که به بررسی کمک می‌کند",
+       report_contact: "ایمیل تماس (اختیاری)", report_contact_ph: "name@example.com",
+-      report_privacy: "با ارسال فرم، متن گزارش، مسیر صفحه و زبان رابط از راه Resend به صندوق مدیر سایت می‌رود. ایمیل تماس اختیاری است؛ موقعیت جغرافیایی و تصویر صفحه خودکار فرستاده نمی‌شوند. رمز عبور یا اطلاعات محرمانه ننویسید؛ گزارش‌ها هیچ داده‌ای را خودکار تغییر نمی‌دهند.",
++      report_privacy: "با ارسال فرم، متن گزارش، مسیر صفحه و زبان رابط از طریق سرویس ایمیل وب‌سایت اسپاش به صندوق مدیر سایت ارسال می‌شود. ایمیل تماس اختیاری است؛ موقعیت جغرافیایی و تصویر صفحه خودکار فرستاده نمی‌شوند. رمز عبور یا اطلاعات محرمانه ننویسید؛ گزارش‌ها هیچ داده‌ای را خودکار تغییر نمی‌دهند.",
+       report_send: "ارسال گزارش", report_cancel: "انصراف", report_sending: "در حال ارسال…",
+       report_success: "گزارش برای بررسی انسانی فرستاده شد. شناسهٔ پیگیری: {id}",
+       report_unconfigured: "ارسال گزارش هنوز پیکربندی نشده است؛ چیزی ارسال نشد.",
+@@ -268,7 +268,7 @@
+       report_source_hint: "A direct, credible source is required to review a scientific or data correction.",
+       report_notes: "Additional notes (optional)", report_notes_ph: "Any context that may help the review",
+       report_contact: "Contact email (optional)", report_contact_ph: "name@example.com",
+-      report_privacy: "When you submit, the report text, page path, and interface language are sent through Resend to the site maintainer’s inbox. Contact email is optional; location and screenshots are not collected automatically. Do not include passwords or confidential information. Reports never change site data on their own.",
++      report_privacy: "When you submit, the report text, page path, and interface language are sent through the Espash website’s email service to the site maintainer’s inbox. Contact email is optional; location and screenshots are not collected automatically. Do not include passwords or confidential information. Reports never change site data on their own.",
+       report_send: "Send report", report_cancel: "Cancel", report_sending: "Sending…",
+       report_success: "Your report was sent for human review. Reference: {id}",
+       report_unconfigured: "Report delivery is not configured yet; nothing was sent.",
+@@ -403,7 +403,7 @@
+       report_source_hint: "يلزم مصدر مباشر وموثوق لمراجعة التصحيح العلمي أو تصحيح البيانات.",
+       report_notes: "ملاحظات إضافية (اختياري)", report_notes_ph: "أي سياق قد يساعد في المراجعة",
+       report_contact: "بريد للتواصل (اختياري)", report_contact_ph: "name@example.com",
+-      report_privacy: "عند الإرسال، يُرسل نص البلاغ ومسار الصفحة ولغة الواجهة عبر Resend إلى صندوق مدير الموقع. بريد التواصل اختياري؛ ولا تُجمع بيانات الموقع الجغرافي أو لقطات الشاشة تلقائياً. لا تكتب كلمات المرور أو المعلومات السرية؛ ولا تغيّر البلاغات بيانات الموقع تلقائياً.",
++      report_privacy: "عند الإرسال، يُرسل نص البلاغ ومسار الصفحة ولغة الواجهة عبر خدمة البريد الخاصة بموقع إسباش إلى صندوق مدير الموقع. بريد التواصل اختياري؛ ولا تُجمع بيانات الموقع الجغرافي أو لقطات الشاشة تلقائياً. لا تكتب كلمات المرور أو المعلومات السرية؛ ولا تغيّر البلاغات بيانات الموقع تلقائياً.",
+       report_send: "إرسال البلاغ", report_cancel: "إلغاء", report_sending: "جارٍ الإرسال…",
+       report_success: "أُرسل البلاغ للمراجعة البشرية. رقم المتابعة: {id}",
+       report_unconfigured: "لم يُجهّز إرسال البلاغات بعد؛ لم يُرسل شيء.",
+@@ -1568,6 +1568,27 @@
+       tolerance: 1.5,
+       maxzoom: 20
+     };
++    // Sunny must NEVER be blank when Jawg tiles, glyphs or its API are blocked.
++    // A local, zero-external-request land layer is placed UNDER Jawg's layers:
++    // the full detailed basemap still wins when reachable, but country outlines
++    // remain visible even if the remote vector source silently returns no data.
++    if (MAP_STYLE === "sunny") {
++      prepared.layers = prepared.layers || [];
++      prepared.layers.forEach(function (layer) {
++        if (layer.type === "background") {
++          layer.paint = layer.paint || {};
++          layer.paint["background-color"] = "#dbe7f3";
++        }
++      });
++      var insertAt = 0;
++      while (insertAt < prepared.layers.length && prepared.layers[insertAt].type === "background") insertAt++;
++      prepared.layers.splice(insertAt, 0,
++        { id: "orbita-sunny-local-land", type: "fill", source: COUNTRY_OVERLAY_SOURCE,
++          paint: { "fill-color": "#f7fafc", "fill-opacity": 1 } },
++        { id: "orbita-sunny-local-borders", type: "line", source: COUNTRY_OVERLAY_SOURCE,
++          paint: { "line-color": "#b9c9dc", "line-width": 0.45, "line-opacity": 0.7 } }
++      );
++    }
+     return prepared;
+   }
+ 
+@@ -2454,7 +2475,10 @@
+           /fetch|network|timeout|http|tile|403|404|429|503/i.test(message)) {
+         tileErrorBurst = (now - tileErrorLastAt > 12000) ? 1 : tileErrorBurst + 1;
+         tileErrorLastAt = now;
+-        if (tileErrorBurst >= 10) {
++        // The sunny map can receive a successful style.load while all Jawg
++        // vector tiles fail. Recover on the second error instead of waiting for
++        // ten failures (often more than an entire viewport requests).
++        if (tileErrorBurst >= ((typeof MAP_STYLE !== "undefined" && MAP_STYLE === "sunny") ? 2 : 10)) {
+           tileErrorBurst = 0;
+           console.warn("map tiles repeatedly unavailable; using local map fallback");
+           useOfflineStyleFallback();
+@@ -4198,28 +4222,21 @@
+       .catch(function (e) { console.warn("upcoming landings:", e.message); hideLandingBar(); });
+   }
+ 
++  // All launch screens use the same server-refreshed snapshot. No per-visitor
++  // LL2 calls, and no obsolete /2.2.0/ requests from the browser.
+   function syncUpcomingLive() {
+-    try {
+-      var c = localStorage.getItem("upcSyncV1");
+-      if (c) {
+-        var o = JSON.parse(c);
+-        if (o && o.ts && (Date.now() - o.ts) < 6 * 3600 * 1000 && o.map) {
+-          UPC.live = o.map; UPC.liveOk = true; return;
+-        }
+-      }
+-    } catch (e) {}
+-    var wend = (UPC.data && UPC.data.window_end) ? UPC.data.window_end : "2027-01-06";
+-    var base = "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&mode=list&net__lte=" + wend + "T00%3A00%3A00Z";
+-    var map = {};
+-    function absorb(j) {
+-      (j.results || []).forEach(function (x) {
+-        map[x.id] = { net: x.net, status: x.status ? x.status.abbrev : "", prec: x.net_precision ? x.net_precision.abbrev : "" };
++    var feed = window.RASPEHRLaunchFeed;
++    if (!feed) { UPC.liveOk = false; return; }
++    feed.load(false).then(function (doc) {
++      if (!doc || !Array.isArray(doc.launches)) { UPC.liveOk = false; return; }
++      var updates = {};
++      doc.launches.forEach(function (item) {
++        var p = String(item.net_precision || '').toLowerCase();
++        var prec = p.indexOf('second') >= 0 ? 'SEC' : p.indexOf('minute') >= 0 ? 'MIN' :
++                   p.indexOf('hour') >= 0 ? 'HR' : p.indexOf('day') >= 0 ? 'DAY' : '';
++        updates[item.ll2_id] = { net: item.net, status: item.status, prec: prec };
+       });
+-      return j.next ? fetch(j.next).then(function (r) { return r.json(); }).then(absorb) : null;
+-    }
+-    fetch(base).then(function (r) { return r.json(); }).then(absorb).then(function () {
+-      UPC.live = map; UPC.liveOk = true;
+-      try { localStorage.setItem("upcSyncV1", JSON.stringify({ ts: Date.now(), map: map })); } catch (e) {}
++      UPC.live = updates; UPC.liveOk = true;
+     }).catch(function () { UPC.liveOk = false; });
+   }
+ 
+@@ -11379,15 +11396,30 @@
+   function paintLnch() {
+     if (!LNCH) return;
+     var bar = $("#lnchBar"); if (!bar) return;
+-    var left = LNCH.net - Date.now();
+     var el = $("#lnchCd"); if (!el) return;
+-    if (left <= 0) {
+-      el.textContent = LANG === "fa" ? "در حال پرتاب" : "lifting off";
++    if (!Number.isFinite(LNCH.net)) {
++      el.textContent = LANG === "fa" ? "در انتظار داده معتبر" : LANG === "ar" ? "بانتظار البيانات" : "Awaiting verified schedule";
+       el.classList.add("approx");
+       return;
+     }
+-    el.textContent = cdText(left, LNCH.exact);
+-    el.classList.toggle("approx", !LNCH.exact);
++    if (LNCH.todayOnly) {
++      el.textContent = LANG === "fa" ? "امروز؛ ساعت نامشخص" : LANG === "ar" ? "اليوم؛ الساعة غير محددة" : "Today; time unconfirmed";
++      el.classList.add("approx");
++      return;
++    }
++    var left = LNCH.net - Date.now();
++    if (left <= 0) {
++      el.textContent = LANG === "fa" ? "زمان اعلام‌شده فرارسید" : LANG === "ar" ? "حل الموعد المعلن" : "Scheduled time reached";
++      el.classList.add("approx");
++      // Never freeze the same completed launch as the next one indefinitely.
++      if (!LNCH.expiredCheckAt || Date.now() - LNCH.expiredCheckAt > 60000) {
++        LNCH.expiredCheckAt = Date.now();
++        loadNextLaunch(false);
++      }
++      return;
++    }
++    el.textContent = cdText(left, LNCH.exact) + (LNCH.stale ? " ⚠" : "");
++    el.classList.toggle("approx", !LNCH.exact || !!LNCH.stale);
+     var pv = $("#lnchProv"); if (pv) pv.textContent = provLabel(LNCH.prov);
+   }
+ 
+@@ -11397,13 +11429,16 @@
+     $("#lnchName").textContent = l.name;
+     $("#lnchProv").textContent = provLabel(l.prov);
+     var live = $("#lnchLive");
+-    if (l.video) { live.href = l.video; live.hidden = false; } else { live.hidden = true; }
++    if (l.video && /^https:\/\//i.test(l.video)) { live.href = l.video; live.hidden = false; }
++    else { live.removeAttribute("href"); live.hidden = true; }
+     var nm = $("#lnchName");
+     if (nm) {
+       nm.classList.toggle("clickable", !!l.pad);
+       nm.title = l.pad ? (LANG === "fa" ? "نمایش پایگاه پرتاب روی نقشه" : "Show launch pad on the map") : "";
+       nm.onclick = l.pad ? function () { goToPad(l.pad); } : null;
+     }
++    bar.title = l.sourceText || "";
++    var cdStatus = $("#lnchCd"); if (cdStatus) cdStatus.title = l.sourceText || "";
+     bar.hidden = false;
+     document.body.classList.add("has-lnch");
+     paintLnch();
+@@ -11413,43 +11448,48 @@
+     window.dispatchEvent(new Event("resize"));
+   }
+ 
+-  function loadNextLaunch() {
+-    if (localStorage.getItem("orbita_lnch_off") === "1") return;
+-    fetch("https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=6&mode=detailed")
+-      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+-      .then(function (d) {
+-        var now = Date.now();
+-        var res = (d.results || []).filter(function (l) {
+-          return l.net && new Date(l.net).getTime() > now - 3600000;
+-        });
+-        if (!res.length) return;
+-        var l = res[0];
+-        var vids = l.vidURLs || [];
+-        var vid = null;
+-        for (var i = 0; i < vids.length; i++) {
+-          if (vids[i] && vids[i].url) { vid = vids[i].url; break; }
+-        }
+-        var pad = l.pad || {}, ploc = pad.location || {};
+-        showLnch({
+-          name: l.name || "",
+-          prov: (l.launch_service_provider && l.launch_service_provider.name) || "",
+-          net: new Date(l.net).getTime(),
+-          exact: precRank(l.net_precision) >= 3,          // minute-or-better only
+-          video: vid,
+-          pad: (pad.latitude != null && pad.longitude != null) ? {
+-            name: pad.name || "", loc: ploc.name || "",
+-            lat: +pad.latitude, lon: +pad.longitude
+-          } : null
+-        });
+-      })
+-      .catch(function () { /* offline: ticker simply stays hidden */ });
++  function loadNextLaunch(force) {
++    var feed = window.RASPEHRLaunchFeed;
++    if (!feed) return; // index.html must load launch-feed.js first.
++    feed.load(!!force).then(function (data) {
++      var row = feed.next(data, Date.now());
++      var key = row && row.ll2_id || "none";
++      try { if (sessionStorage.getItem("raspehr_lnch_dismissed") === key) return; }
++      catch (e) {}
++      var sourceTs = data && (data.near_updated_utc || data.updated_utc);
++      var age = sourceTs && (Date.now() - Date.parse(sourceTs));
++      var stale = !Number.isFinite(age) || age > 3 * 3600 * 1000;
++      var meta = data && data.partial ? (LANG === "fa" ? "پوشش موقت ۷۲ساعته" : "72-hour partial feed") :
++                 stale ? (LANG === "fa" ? "آخرین اطلاعات ذخیره‌شده؛ زمان‌بندی نیازمند به‌روزرسانی است" : "Cached schedule; update overdue") :
++                 (LANG === "fa" ? "اطلاعات به‌روز شده از Launch Library 2" : "Updated from Launch Library 2");
++      if (!row) {
++        showLnch({ name: LANG === "fa" ? "برنامه پرتاب بعدی هنوز در دسترس نیست" : LANG === "ar" ? "لم يعلن الإطلاق القادم بعد" : "Next launch not yet available",
++          prov: LANG === "fa" ? "در انتظار همگام‌سازی" : "Awaiting sync", net: NaN, exact: false, video: null, pad: null, sourceText: meta });
++        return;
++      }
++      var precision = precRank({ name: row.net_precision });
++      var time = Date.parse(row.net);
++      var todayOnly = precision === 1 && time <= Date.now() && time + 86400000 > Date.now();
++      var pad = Number.isFinite(row.pad_latitude) && Number.isFinite(row.pad_longitude) ? {
++        lat: row.pad_latitude, lon: row.pad_longitude,
++        name: row.pad_name || "", loc: row.location_name || ""
++      } : null;
++      showLnch({ name: row.launch_name || row.mission_name || row.rocket_name || (LANG === "fa" ? "پرتاب برنامه‌ریزی‌شده" : "Scheduled launch"),
++        prov: row.operator_name || "", net: time, exact: precision >= 3, todayOnly: todayOnly,
++        stale: stale, video: row.video_url || null, pad: pad, sourceText: meta });
++    }).catch(function (e) { console.warn("RASPEHR ticker:", e && e.message); });
+   }
+ 
+   on("#lnchClose", "click", function () {
+     clearInterval(lnchTmr);
+     $("#lnchBar").hidden = true;
+     document.body.classList.remove("has-lnch");
+-    localStorage.setItem("orbita_lnch_off", "1");
++    try {
++      var current = window.RASPEHRLaunchFeed && window.RASPEHRLaunchFeed.current();
++      var next = window.RASPEHRLaunchFeed && window.RASPEHRLaunchFeed.next(current, Date.now());
++      sessionStorage.setItem("raspehr_lnch_dismissed", next && next.ll2_id || "none");
++      localStorage.removeItem("orbita_lnch_off");
++    } catch (e) {}
+     if (map) setTimeout(function () { map.resize(); }, 60);
+     window.dispatchEvent(new Event("resize"));
+   });
+@@ -11912,7 +11952,16 @@
+     });
+     Promise.all(initialMapLoads).then(function () {
+       var idle = window.requestIdleCallback || function (fn) { return setTimeout(fn, 900); };
+-      idle(function () { loadNextLaunch(); loadSiteUpcomingData(); }, { timeout: 2500 });
++      idle(function () {
++        loadNextLaunch(); loadSiteUpcomingData();
++        // Refresh the on-screen ticker while the app remains open. One shared
++        // browser fetch per 5 minutes; the upstream is contacted by CI hourly.
++        setInterval(function () {
++          if (document.visibilityState === "hidden") return;
++          loadNextLaunch(true);
++          if (UPC.data) syncUpcomingLive();
++        }, 5 * 60 * 1000);
++      }, { timeout: 2500 });
+     });
+   } else {
+     // The dossier iframe renders the *same* original profiles and media, but
+--- a/assets/js/upcoming-launch-browser.js
++++ b/assets/js/upcoming-launch-browser.js
+@@ -169,7 +169,7 @@
+     return key === "confirmed" ? "is-confirmed" : key === "tentative" ? "is-tentative" : key === "hold" ? "is-hold" : key === "cancelled" ? "is-cancelled" : "is-unknown";
+   }
+   function activeData() {
+-    return state.data && state.data.coverage_status === "complete_from_source_at_fetch_time" && Array.isArray(state.data.launches);
++    return state.data && ["complete_from_source_at_fetch_time", "partial_recent_only"].indexOf(state.data.coverage_status) >= 0 && Array.isArray(state.data.launches);
+   }
+ 
+   function loadCountries() {
+@@ -198,37 +198,31 @@
+   function loadLaunchData(force) {
+     if (state.data && !force) return Promise.resolve(state.data);
+     if (state.dataPromise) return state.dataPromise;
+-    state.loading = true;
++    state.loading = !state.data;
+     state.error = "";
+-    renderResults();
+-    var version = window.ORBITA_UPCOMING_GLOBAL_V || window.ORBITA_V || "1";
+-    state.dataPromise = fetch("data/upcoming_global.json?v=" + encodeURIComponent(version), { cache: "no-store" })
+-      .then(function (response) { if (!response.ok) throw new Error("HTTP " + response.status); return response.json(); })
+-      .then(function (doc) {
+-        if (!doc || doc.schema_version !== 1 || !Array.isArray(doc.launches) || doc.count !== doc.launches.length) {
+-          throw new Error("Invalid global launch snapshot");
+-        }
+-        state.data = doc;
+-        state.loading = false;
+-        state.error = "";
+-        state.refreshError = "";
+-        state.dataPromise = null;
+-        renderResults();
+-        return doc;
+-      })
+-      .catch(function (error) {
+-        state.loading = false;
+-        var message = error && error.message ? error.message : "load failed";
+-        if (activeData()) {
+-          state.refreshError = message;
+-          state.error = "";
+-        } else {
+-          state.error = message;
+-        }
+-        state.dataPromise = null;
+-        renderResults();
+-        return null;
+-      });
++    if (!state.data) renderResults();
++    var feed = window.RASPEHRLaunchFeed;
++    var request = feed ? feed.load(!!force) : Promise.reject(new Error("Shared launch feed not loaded"));
++    state.dataPromise = request.then(function (doc) {
++      if (!doc || !Array.isArray(doc.launches)) {
++        throw new Error("No valid launch snapshot available");
++      }
++      state.data = doc;
++      state.loading = false;
++      state.error = "";
++      state.refreshError = doc.fallback ? "snapshot update failed" : "";
++      state.dataPromise = null;
++      renderResults();
++      return doc;
++    }).catch(function (error) {
++      state.loading = false;
++      var message = error && error.message ? error.message : "load failed";
++      if (activeData()) { state.refreshError = message; state.error = ""; }
++      else state.error = message;
++      state.dataPromise = null;
++      renderResults();
++      return null;
++    });
+     return state.dataPromise;
+   }
+ 
+@@ -364,7 +358,8 @@
+     var clock = $("#globalLaunchClockNote");
+     var stamp = state.data && state.data.updated_utc;
+     var condition = Display.freshness(stamp, Date.now());
+-    if (updated) updated.textContent = tr("updated") + ": " + formatUpdated(stamp);
++    if (updated) updated.textContent = tr("updated") + ": " + formatUpdated(stamp) + (state.data && state.data.near_updated_utc ?
++      " · " + (lang() === "fa" ? "آخرین همگام‌سازی نزدیک‌مدت: " : lang() === "ar" ? "آخر تحديث قريب المدى: " : "Near-term sync: ") + formatUpdated(state.data.near_updated_utc) : "");
+     if (freshness) {
+       freshness.className = "event-display-freshness is-" + condition;
+       freshness.textContent = tr(condition === "fresh" ? "fresh" : condition === "stale" ? "staleLabel" : condition === "invalid" ? "syncInvalid" : "syncPending");
+@@ -400,7 +395,7 @@
+       results.innerHTML = renderEmpty(tr("error"), "error");
+       return;
+     }
+-    if (!state.data || state.data.coverage_status !== "complete_from_source_at_fetch_time") {
++    if (!activeData()) {
+       countEl.textContent = "—";
+       stateEl.className = "global-launch-feed-state is-pending";
+       stateEl.textContent = tr("waiting");
+@@ -420,7 +415,9 @@
+     var feedHealth = Display.freshness(state.data.updated_utc, Date.now());
+     var feedHealthText = tr(feedHealth === "fresh" ? "fresh" : feedHealth === "stale" ? "stale" : feedHealth === "invalid" ? "syncInvalid" : "syncPending");
+     stateEl.className = "global-launch-feed-state is-ready" + (feedHealth === "fresh" && !state.refreshError ? "" : " is-stale");
+-    stateEl.textContent = (state.refreshError ? tr("refreshFailed") + " · " : "") + feedHealthText;
++    stateEl.textContent = (state.data.partial ?
++      (lang() === "fa" ? "پوشش موقت فقط تا ۷۲ ساعت · " : lang() === "ar" ? "تغطية مؤقتة ٧٢ ساعة · " : "Limited 72-hour coverage · ") : "") +
++      (state.refreshError ? tr("refreshFailed") + " · " : "") + feedHealthText;
+     if (!rows.length) {
+       results.innerHTML = renderEmpty(tr("noResults"), "empty", true);
+       return;
+@@ -567,4 +564,9 @@
+   var langButton = $("#langBtn");
+   if (langButton) langButton.addEventListener("click", function () { setTimeout(renderChrome, 0); });
+   renderChrome();
++  // Revalidate the global list while an already-open dialog remains visible.
++  // No upstream per-user requests: just same-origin cached JSON snapshots.
++  setInterval(function () {
++    if (dialog.open && document.visibilityState !== "hidden") loadLaunchData(true);
++  }, 5 * 60 * 1000);
+ })();
+--- a/index.html
++++ b/index.html
+@@ -54,14 +54,15 @@
+ <script defer src="assets/js/raspehr-splash.js?v=20261113-speed-v1"></script>
+ <script defer src="assets/vendor/maplibre-gl.js?v=3"></script>
+ <script defer src="assets/js/raspehr-stage5-state.js?v=20261123-stage5"></script>
+-<script defer src="assets/js/app.js?_t=20261128-stage1-graph-v1"></script>
++<script defer src="assets/js/launch-feed.js?v=20261201-live-v1"></script>
++<script defer src="assets/js/app.js?_t=20261201-espash-host-v1"></script>
+ <script defer src="assets/js/raspehr-stage5-switch.js?v=20261127-ux-v22"></script>
+ <script defer src="assets/js/media-bank.js?v=20261121-stage2-v1"></script>
+ <script defer src="assets/js/media-gallery.js?v=20261121-stage3-v1"></script>
+ <script defer src="assets/js/raspehr-profile-bridge.js?v=20261123-stage4"></script>
+ <script defer src="assets/js/upcoming-launch-filters.js?v=20261121-step3-4"></script>
+ <script defer src="assets/js/upcoming-event-display.js?v=20261121-step7"></script>
+-<script defer src="assets/js/upcoming-launch-browser.js?v=20261127-ux-v21"></script>
++<script defer src="assets/js/upcoming-launch-browser.js?v=20261201-live-v1"></script>
+ <script defer src="assets/js/upcoming-landing-browser.js?v=20261128-landing-display-v25"></script>
+ <script>
+   // Only the dedicated 3D dossier iframe enters profile-only mode.
+@@ -76,8 +77,10 @@
+   window.ORBITA_UPCOMING_LANDINGS_V = "20261128-landing-display-v25";
+ 
+ 
+-  // Public API URL only; never place the Resend key or another secret here.
+-  window.ORBITA_REPORT_API_URL = "https://orbita-report-api.onrender.com/api/report";
++  // Public WordPress REST URL only; never place SMTP credentials or secrets here.
++  // The feedback API is hosted by WordPress on the SAME domain as the app.
++  // Use a relative-to-origin endpoint, so domain changes require no source edits.
++  window.ORBITA_REPORT_API_URL = window.location.origin + "/wp-json/raspehr/v1/report";
+ 
+ </script>
+ </head>
+--- a/tools/refresh_global_landings.py
++++ b/tools/refresh_global_landings.py
+@@ -38,7 +38,7 @@
+ MAX_PAGES = 8
+ MAX_UPCOMING_PAGES = 4
+ DAYS = 120
+-UA = 'ORBITA/1.0 (https://orbita-site.onrender.com)'
++UA = 'ORBITA/1.0 (https://www.espash.ir)'
+ 
+ # Fixed, unambiguous operator affiliations; not derived from vessel registration.
+ CURATED_OPERATOR_COUNTRY = {
+--- a/tools/refresh_global_launches.py
++++ b/tools/refresh_global_launches.py
+@@ -29,7 +29,7 @@
+ BASE = Path(__file__).resolve().parents[1]
+ DATA = BASE / 'data' / 'upcoming_global.json'
+ API = API_ROOT + 'upcoming/'
+-UA = 'ORBITA/1.0 (https://orbita-site.onrender.com)'
++UA = 'ORBITA/1.0 (https://www.espash.ir)'
+ PAGE_SIZE = 100
+ MAX_PAGES = 12
+ HORIZON_DAYS = 120
+--- a/tests/reporting.test.cjs
++++ b/tests/reporting.test.cjs
+@@ -25,7 +25,7 @@
+ });
+ 
+ test('report transmission is submission-only and does not expose email secrets in browser files', () => {
+-  assert.match(html, /window\.ORBITA_REPORT_API_URL = "https:\/\/orbita-report-api\.onrender\.com\/api\/report";/);
++  assert.match(html, /window\.ORBITA_REPORT_API_URL = window\.location\.origin \+ "\/wp-json\/raspehr\/v1\/report";/);
+   assert.match(app, /credentials: "omit"/);
+   assert.match(app, /cache: "no-store"/);
+   assert.doesNotMatch(html + app + css, /RESEND_API_KEY|[A-Z0-9._%+-]+@gmail\.com/i);
