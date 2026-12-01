@@ -1,0 +1,21 @@
+{
+  "package": "RASPEHR_STAGE1_REMAINING_FIXES_UPDATE",
+  "base_version": "RASPEHR_V25",
+  "created_on": "2026-11-28",
+  "status": "working_data_patch_not_final_release",
+  "baseline_profiles": 55,
+  "new_profiles_added": 43,
+  "current_in_scope_profiles": 98,
+  "translated_persian_items": 80,
+  "remaining_translation_items_en_ar": 180,
+  "active_ground_station_profiles": 39,
+  "active_ground_service_profiles": 12,
+  "active_mission_control_profiles": 15,
+  "resolved_pending_centres": 4,
+  "remaining_pending_coordinate_profiles": 3,
+  "graph_nodes": 103,
+  "graph_edges": 67,
+  "active_profile_logos": 66,
+  "real_facility_photography_complete": false,
+  "production_deploy": false
+}

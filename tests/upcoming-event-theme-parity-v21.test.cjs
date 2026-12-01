@@ -38,9 +38,11 @@ test('landing-only visual labels are localized, no change to event time semantic
   assert.match(read('assets/js/upcoming-launch-browser.js'),/Filters\.filterLaunches\(/);
 });
 test('fresh version tokens are used and data workflows retain original versions',()=>{
-  for(const file of ['raspehr-event-parity-v21.css','upcoming-launch-browser.js','upcoming-landing-browser.js','app.js']){
+  for(const file of ['raspehr-event-parity-v21.css','upcoming-launch-browser.js','app.js']){
     assert.match(html,new RegExp('(?:href|src)="assets/(?:css|js)/'+file.replaceAll('.','\\.')+'.*20261127-ux-v21'));
   }
+  assert.match(html,/href="assets\/css\/raspehr-landing-display-v25\.css\?v=20261128-landing-display-v25"/);
+  assert.match(html,/src="assets\/js\/upcoming-landing-browser\.js\?v=20261128-landing-display-v25"/);
   assert.match(html,/ORBITA_UPCOMING_GLOBAL_V = "20261121-step3-4"/);
-  assert.match(html,/ORBITA_UPCOMING_LANDINGS_V = "20261121-step5-6"/);
+  assert.match(html,/ORBITA_UPCOMING_LANDINGS_V = "20261128-landing-display-v25"/);
 });

@@ -11,15 +11,16 @@
  const dossier=$('dossierOverlay'),dossierBar=$('mobileDossierBar');
  const media=global.matchMedia('(max-width: 700px)');
  const states=['collapsed','half','full'];
- const tabNames={filters:'کاوش مکان‌ها',layers:'لایه‌های نقشه',place:'مکان انتخاب‌شده',controls:'تنظیمات نمایش'};
- const sectionNames={filters:'explore',layers:'layers',controls:'settings'};
+ const tabNames={filters:'کاوش مکان‌ها',search:'جستجوی مکان‌ها',layers:'لایه‌های نقشه',place:'مکان انتخاب‌شده',controls:'تنظیمات نمایش'};
+ const sectionNames={filters:'explore',search:'search',layers:'layers',controls:'settings'};
  const state={enabled:false,snap:'collapsed',tab:'filters',section:'explore',dossierSnap:'full',dragging:false,desktopCollapsed:false};
  const cardParent=card.parentNode,cardNext=card.nextSibling;
  let selectionWasOpen=!card.hidden,clusterWasOpen=!$('clusterCard').hidden;
  const dragThreshold=50;
  // A single scroll container serves multiple panels; remember independent positions.
  const scrollMemory={explore:0,layers:0,settings:0,place:0};
- const viewKey=()=>state.enabled?({filters:'explore',layers:'layers',place:'place',controls:'settings'}[state.tab]||'explore'):state.section;
+ scrollMemory.search=0; // V24: independently preserve Search scrolling
+ const viewKey=()=>state.enabled?({filters:'explore',search:'search',layers:'layers',place:'place',controls:'settings'}[state.tab]||'explore'):state.section;
  const remember=()=>{scrollMemory[viewKey()]=body.scrollTop;};
  const restore=key=>global.requestAnimationFrame(()=>{if(viewKey()===key)body.scrollTop=scrollMemory[key]||0;});
  function validSnap(v){return states.includes(v)?v:'half';}
@@ -31,7 +32,7 @@
    }
  }
  function setSection(name){
-   const section=['explore','layers','settings'].includes(name)?name:'explore';
+   const section=['explore','search','layers','settings'].includes(name)?name:'explore';
    const changed=state.section!==section;
    if(changed&&!state.enabled)remember();
    state.section=section;panel.dataset.atlasSection=section;
@@ -56,7 +57,7 @@
    if(sectionNames[next])setSection(sectionNames[next]);
    if(opts&&opts.snap)setSnap(opts.snap);
    if(changed)restore(viewKey());
-   if(opts&&opts.focusSearch&&next==='filters')$('entitySearch').focus({preventScroll:true});
+   if(opts&&opts.focusSearch&&next==='search')$('entitySearch').focus({preventScroll:true});
    return next;
  }
  function setDossierSnap(value){
@@ -97,7 +98,14 @@
  }
  function syncCluster(){
    const active=!$('clusterCard').hidden;
-   if(state.enabled&&active&&!clusterWasOpen)setTab('filters',{snap:state.snap==='collapsed'?'half':state.snap});
+   if(active&&!clusterWasOpen){
+     scrollMemory.explore=0;
+     if(state.enabled){setTab('filters',{snap:state.snap==='collapsed'?'half':state.snap});body.scrollTop=0;}
+     else{setSection('explore');body.scrollTop=0;}
+   }
+   const intro=$('atlasDiscoverIntro'),visible=$('atlasDiscoverVisible');
+   if(intro)intro.hidden=active;
+   if(visible)visible.hidden=active;
    clusterWasOpen=active;
  }
  function activate(enabled){
@@ -159,7 +167,7 @@
    b.addEventListener('click',()=>setTab(b.dataset.mobileTab,{snap:state.snap==='collapsed'?'half':state.snap}));
  }
  for(const b of document.querySelectorAll('[data-mobile-quick]')){
-   b.addEventListener('click',()=>setTab(b.dataset.mobileQuick,{snap:'half',focusSearch:false}));
+   b.addEventListener('click',()=>setTab(b.dataset.mobileQuick,{snap:'half',focusSearch:b.dataset.mobileQuick==='search'}));
  }
  for(const b of document.querySelectorAll('button[data-atlas-tab]')){
    b.addEventListener('click',()=>setSection(b.dataset.atlasTab));

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "raspehr-mc-eumetsat-mission-control-centre",
+    "name": "EUMETSAT Mission Control Centre",
+    "resolution": "merged_into_parent_agency_record",
+    "parent_id": "eumetsat",
+    "map_marker": "reuse_parent_headquarters_marker",
+    "source_url": "https://www.eumetsat.int/ground-segment"
+  },
+  {
+    "id": "raspehr-mc-canadian-space-agency-john-h-chapman-space-operations-complex",
+    "name": "Canadian Space Agency John H. Chapman Space Operations Complex",
+    "resolution": "merged_into_parent_agency_record",
+    "parent_id": "csa-canada",
+    "map_marker": "reuse_parent_headquarters_marker",
+    "source_url": "https://www.asc-csa.gc.ca/eng/transparency/briefing-materials/2020-book-3-programs-and-activities.asp"
+  },
+  {
+    "id": "pending-dongfeng-flight-control-center",
+    "name": "Dongfeng Flight Control Center",
+    "resolution": "attached_as_subfacility_of_jiuquan_launch_site",
+    "parent_site_id": "jiuquan",
+    "map_marker": "no_separate_marker",
+    "source_url": "https://www.cmse.gov.cn/kpjy/htzs/bktl/200809/t20080917_37373.html"
+  },
+  {
+    "id": "pending-isro-master-control-facility-bhopal",
+    "name": "ISRO Master Control Facility — Bhopal",
+    "resolution": "promoted_to_active_mission_control_record",
+    "map_marker": "approximate_place_reference",
+    "source_url": "https://www.isro.gov.in/MCF.html"
+  }
+]

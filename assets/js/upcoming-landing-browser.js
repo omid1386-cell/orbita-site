@@ -42,7 +42,7 @@
       country: "فیلتر کشورها", all: "همه کشورها", selected: "کشور انتخاب‌شده", selectedPlural: "کشور انتخاب‌شده",
       countrySearch: "جستجوی کشور…", basis: "مبنای انتساب کشور", operator: "کشور اپراتور فرود", site: "کشور جغرافیایی محل بازیابی",
       basisNote: "کشور اپراتور با کشور محل فرود یکسان نیست. برای شناورهای اقیانوسی و محل‌های فاقد داده معتبر، کشور نامشخص باقی می‌ماند.",
-      results: "نتیجه", landings: "فرود", landingsPlural: "فرود", loading: "در حال دریافت اطلاعات فرودها…",
+      results: "نتیجه", landings: "فرود", landingsPlural: "فرود", loading: "در حال دریافت اطلاعات فرودها…", details: "مشاهده جزئیات فرود", description: "شرح فرود و مأموریت", recordSource: "منبع ثبت اطلاعات", datePrecision: "دقت تاریخ",
       waiting: "بانک جهانی فرودها هنوز نخستین همگام‌سازی موفق را دریافت نکرده است.",
       error: "دریافت اطلاعات فرودها انجام نشد.", noResults: "در این بازه و کشورها فرودی در داده‌های موجود ثبت نشده است.",
       noCountries: "کشوری پیدا نشد.", retry: "تلاش دوباره", updated: "آخرین به‌روزرسانی", stale: "بانک فرودها بیش از ۲۴ ساعت به‌روزرسانی نشده است.",
@@ -62,7 +62,7 @@
       country: "Country filters", all: "All countries", selected: "country selected", selectedPlural: "countries selected",
       countrySearch: "Search countries…", basis: "Country attribution", operator: "Landing operator country", site: "Recovery location country",
       basisNote: "Operator and recovery country can differ. Offshore vessels and locations without verified attribution remain unknown.",
-      results: "Results", landings: "landing", landingsPlural: "landings", loading: "Loading landing data…",
+      results: "Results", landings: "landing", landingsPlural: "landings", loading: "Loading landing data…", details: "View landing details", description: "Landing and mission description", recordSource: "Record source", datePrecision: "Date precision",
       waiting: "The worldwide landing index is awaiting its first successful sync.",
       error: "Unable to load landing data.", noResults: "No recorded landing matches the selected filters.",
       noCountries: "No matching country.", retry: "Retry", updated: "Data last updated", stale: "Landing data is more than 24 hours old.",
@@ -82,7 +82,7 @@
       country: "تصفية الدول", all: "جميع الدول", selected: "دولة محددة", selectedPlural: "دول محددة",
       countrySearch: "بحث عن دولة…", basis: "أساس الدولة", operator: "دولة المشغّل", site: "دولة موقع الاستعادة",
       basisNote: "قد تختلف دولة المشغل عن دولة الهبوط. لا نُسند جنسية للسفن البحرية أو للمواقع غير المحددة.",
-      results: "النتائج", landings: "هبوط", landingsPlural: "هبوطات", loading: "جارٍ تحميل بيانات الهبوط…",
+      results: "النتائج", landings: "هبوط", landingsPlural: "هبوطات", loading: "جارٍ تحميل بيانات الهبوط…", details: "عرض تفاصيل الهبوط", description: "وصف الهبوط والمهمة", recordSource: "مصدر السجل", datePrecision: "دقة التاريخ",
       waiting: "بانتظار أول مزامنة ناجحة لبيانات الهبوط.", error: "تعذر تحميل عمليات الهبوط.",
       noResults: "لا توجد عمليات هبوط مسجلة تطابق التصفية.", noCountries: "لم يتم العثور على دولة.", retry: "إعادة المحاولة",
       updated: "آخر تحديث", stale: "بيانات الهبوط أقدم من 24 ساعة.",
@@ -380,7 +380,14 @@
     var fields = [];
     if (event.vehicle_name) fields.push('<span><small>' + esc(tr("vehicle")) + '</small><bdi>' + esc(event.vehicle_name) + '</bdi></span>');
     if (event.landing_type) fields.push('<span><small>' + esc(tr("landingType")) + '</small><bdi>' + esc(event.landing_type) + '</bdi></span>');
-    return '<article class="global-launch-card">' +
+    var detailParts = [];
+    if (event.description) detailParts.push('<div class="global-landing-detail-item"><small>' + esc(tr("description")) + '</small><p>' + esc(event.description) + '</p></div>');
+    if (event.net_precision) detailParts.push('<div class="global-landing-detail-item"><small>' + esc(tr("datePrecision")) + '</small><bdi>' + esc(event.net_precision) + '</bdi></div>');
+    if (event.source) detailParts.push('<div class="global-landing-detail-item"><small>' + esc(tr("recordSource")) + '</small><bdi>' + esc(event.source) + '</bdi></div>');
+    var details = detailParts.length
+      ? '<details class="global-landing-card-details"><summary><span>' + esc(tr("details")) + '</span><span class="global-landing-details-chevron" aria-hidden="true">⌄</span></summary><div class="global-landing-card-details-body">' + detailParts.join('') + '</div></details>'
+      : '';
+    return '<article class="global-launch-card global-landing-card">' +
       '<div class="global-launch-card-top"><div class="global-launch-card-title"><span class="global-launch-status ' + statusClass(key) + '">' + esc(tr(key)) +
       '</span><strong><bdi>' + esc(title) + '</bdi></strong></div>' +
       '<div class="global-launch-card-date event-display-date"><span class="event-display-date-caption">' + esc(tr("dateBasisLabel")) + '</span><bdi>' + esc(formatNet(event)) + '</bdi><small class="event-display-date-basis">' + esc(tr(basis)) + '</small></div></div>' +
@@ -388,7 +395,7 @@
       '<div class="global-launch-card-meta"><span><small>' + esc(tr("operatorName")) + '</small><bdi>' + esc(event.operator_name || '—') + '</bdi></span>' +
       '<span><small>' + esc(tr("landingSite")) + '</small><bdi>' + esc(event.recovery_location_name || '—') + '</bdi></span></div>' +
       '<div class="global-launch-card-countries"><span>' + esc(tr("operatorCountry")) + ': <bdi>' + esc(countryName(event.operator_country_code)) + '</bdi></span>' +
-      '<span>' + esc(tr("siteCountry")) + ': <bdi>' + esc(countryName(event.recovery_country_code)) + '</bdi></span></div></article>';
+      '<span>' + esc(tr("siteCountry")) + ': <bdi>' + esc(countryName(event.recovery_country_code)) + '</bdi></span></div>' + details + '</article>';
   }
 
   function openDialog() {

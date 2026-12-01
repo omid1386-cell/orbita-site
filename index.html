@@ -46,6 +46,7 @@
 <link rel="stylesheet" href="assets/css/launch-mission-ui.css?v=20261127-ux-v23-launch-card-fix" />
 <link rel="stylesheet" href="assets/css/upcoming-event-display.css?v=20261121-step7" />
 <link rel="stylesheet" href="assets/css/raspehr-event-parity-v21.css?v=20261127-ux-v21" />
+<link rel="stylesheet" href="assets/css/raspehr-landing-display-v25.css?v=20261128-landing-display-v25" />
 <link rel="stylesheet" href="assets/css/media-gallery.css?v=20261121-stage3-v1" />
 <link rel="stylesheet" href="assets/css/raspehr-profile-host.css?v=20261123-stage4" />
 <link rel="stylesheet" href="assets/css/raspehr-stage5-switch.css?v=20261127-ux-v21">
@@ -53,7 +54,7 @@
 <script defer src="assets/js/raspehr-splash.js?v=20261113-speed-v1"></script>
 <script defer src="assets/vendor/maplibre-gl.js?v=3"></script>
 <script defer src="assets/js/raspehr-stage5-state.js?v=20261123-stage5"></script>
-<script defer src="assets/js/app.js?_t=20261127-ux-v21"></script>
+<script defer src="assets/js/app.js?_t=20261128-stage1-graph-v1"></script>
 <script defer src="assets/js/raspehr-stage5-switch.js?v=20261127-ux-v22"></script>
 <script defer src="assets/js/media-bank.js?v=20261121-stage2-v1"></script>
 <script defer src="assets/js/media-gallery.js?v=20261121-stage3-v1"></script>
@@ -61,18 +62,18 @@
 <script defer src="assets/js/upcoming-launch-filters.js?v=20261121-step3-4"></script>
 <script defer src="assets/js/upcoming-event-display.js?v=20261121-step7"></script>
 <script defer src="assets/js/upcoming-launch-browser.js?v=20261127-ux-v21"></script>
-<script defer src="assets/js/upcoming-landing-browser.js?v=20261127-ux-v21"></script>
+<script defer src="assets/js/upcoming-landing-browser.js?v=20261128-landing-display-v25"></script>
 <script>
   // Only the dedicated 3D dossier iframe enters profile-only mode.
   // Normal 2D users keep the exact same application and map boot behavior.
   window.RASPEHR_PROFILE_EMBEDDED = new URLSearchParams(location.search).get('raspehr_profile_embedded') === '1' && window.parent !== window;
   if (window.RASPEHR_PROFILE_EMBEDDED) document.documentElement.classList.add('raspehr-profile-host');
-  window.ORBITA_V = "20261114-step4-manufacturer-logos-v1";
-  window.ORBITA_APP_V = "20261114-map-zoom-performance-step3-v1";
+  window.ORBITA_V = "20261128-stage1-data-v1";
+  window.ORBITA_APP_V = "20261128-stage1-relations-v1";
   window.ORBITA_CSS_V = "20261114-country-profile-light-contrast-v2-final";
-  window.ORBITA_COMPANIES_V = "20261114-step4-manufacturer-logos-v1";
+  window.ORBITA_COMPANIES_V = "20261128-stage1-companies-v1";
   window.ORBITA_UPCOMING_GLOBAL_V = "20261121-step3-4";
-  window.ORBITA_UPCOMING_LANDINGS_V = "20261121-step5-6";
+  window.ORBITA_UPCOMING_LANDINGS_V = "20261128-landing-display-v25";
 
 
   // Public API URL only; never place the Resend key or another secret here.

@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="assets/css/external-map-links-v1.css?v=20261126-v16-final-release">
   <link rel="stylesheet" href="assets/css/atlas-ux-step4-v20.css?v=20261127-v20">
   <link rel="stylesheet" href="assets/css/atlas-viewport-v22.css?v=20261127-v22">
+  <link rel="stylesheet" href="assets/css/atlas-discovery-v24.css?v=20261127-v24">
 </head>
 <body>
   <main class="app-shell">
@@ -27,7 +28,8 @@
         <button id="atlasPanelCollapse" class="atlas-icon-btn" type="button" aria-label="جمع کردن پنل و گسترش نقشه" aria-controls="mobileMainSheet" title="گسترش نقشه">‹</button>
       </header>
       <nav class="atlas-desktop-nav" aria-label="بخش‌های پنل سه‌بعدی">
-        <button type="button" data-atlas-tab="explore" class="is-active" aria-pressed="true"><span aria-hidden="true">⌕</span> کاوش</button>
+        <button type="button" data-atlas-tab="explore" class="is-active" aria-pressed="true"><span aria-hidden="true">✧</span> کاوش</button>
+        <button type="button" data-atlas-tab="search" aria-pressed="false"><span aria-hidden="true">⌕</span> جستجو</button>
         <button type="button" data-atlas-tab="layers" aria-pressed="false"><span aria-hidden="true">▧</span> لایه‌ها</button>
         <button type="button" data-atlas-tab="settings" aria-pressed="false"><span aria-hidden="true">⚙</span> نمایش</button>
         <button type="button" id="atlasDesktopPlaceTab" aria-pressed="false" aria-controls="mobileSelectedSlot" disabled hidden><span aria-hidden="true">◎</span> مکان</button>
@@ -49,6 +51,7 @@
         </div>
         <nav class="mobile-sheet-tabs" aria-label="بخش‌های پنل موبایل">
           <button type="button" data-mobile-tab="filters" aria-controls="atlasExplore" aria-pressed="true">کاوش</button>
+          <button type="button" data-mobile-tab="search" aria-controls="atlasSearch" aria-pressed="false">جستجو</button>
           <button type="button" data-mobile-tab="layers" aria-controls="atlasLayers" aria-pressed="false">لایه‌ها</button>
           <button type="button" data-mobile-tab="place" id="mobileLocationTab" aria-controls="mobileSelectedSlot" disabled>مکان</button>
           <button type="button" data-mobile-tab="controls" aria-controls="atlasSettings" aria-pressed="false">تنظیمات</button>
@@ -57,16 +60,28 @@
       <div class="mobile-sheet-body" id="mobileSheetBody">
         <div id="mobileSelectedSlot" class="mobile-selected-slot" aria-label="مکان انتخاب‌شده"></div>
 
-        <section class="atlas-section" id="atlasExplore" data-atlas-view="explore" aria-label="جست‌وجو و کاوش">
-          <!-- Compact discovery: retain all preset controls without the redundant welcome panel. -->
-          <div class="atlas-start-card atlas-explore-shortcuts" aria-label="فیلترهای سریع کاوش">
-            <div class="atlas-quick-categories" role="group" aria-label="انتخاب سریع نوع مکان">
-              <button type="button" data-category-preset="site"><span aria-hidden="true">◉</span><strong>پایگاه‌ها</strong></button>
-              <button type="button" data-category-preset="agency"><span aria-hidden="true">✧</span><strong>سازمان‌ها</strong></button>
-              <button type="button" data-category-preset="starter" class="is-active" aria-pressed="true"><span aria-hidden="true">◎</span><strong>پیشنهادی</strong></button>
-              <button type="button" data-category-preset="all" class="atlas-show-all"><span aria-hidden="true">▦</span><strong>همه دسته‌ها</strong></button>
-            </div>
+        <section class="atlas-section" id="atlasExplore" data-atlas-view="explore" aria-label="کاوش سریع مکان‌ها">
+          <div class="atlas-discover-intro" id="atlasDiscoverIntro">
+            <small>کاوش روی کره</small>
+            <h2>مکان‌ها را کشف کنید</h2>
+            <p>زمین را بچرخانید و روی نشانگرها بزنید. اگر چند مکان در یک نقطه یا محدوده باشند، فهرستشان بلافاصله نمایش داده می‌شود.</p>
           </div>
+            <article id="clusterCard" class="entity-card" hidden>
+              <strong id="clusterSummary"></strong>
+              <p class="entity-note">نشانگرهای نزدیک در نمای فعلی به یک خوشه تبدیل شده‌اند.</p>
+              <button id="clusterFocusBtn" type="button">بزرگ‌نمایی روی این خوشه</button>
+              <div id="clusterMembers" class="entity-results cluster-members"></div>
+              <p id="clusterMore" class="entity-note"></p>
+            </article>
+          <div class="atlas-discover-visible" id="atlasDiscoverVisible">
+            <div class="atlas-discover-heading"><strong>در نمای فعلی کره</strong><small id="atlasDiscoverCount" role="status" aria-live="polite">در حال یافتن مکان‌ها…</small></div>
+            <div class="atlas-discover-list" id="atlasDiscoverList" aria-label="مکان‌های در سمت قابل مشاهده نقشه"></div>
+            <p class="atlas-discover-footnote">این فهرست با حرکت نقشه به‌روز می‌شود؛ سایر مکان‌ها را در «جستجو» پیدا کنید.</p>
+          </div>
+        </section>
+
+        <section class="atlas-section" id="atlasSearch" data-atlas-view="search" aria-label="جستجوی مکان‌ها و کشورها">
+          <div class="atlas-section-title"><div><small>پیدا کردن مکان</small><h2>جستجو در اطلس رسپهر</h2></div><span class="atlas-section-glyph" aria-hidden="true">⌕</span></div>
           <div class="entity-panel atlas-explore-panel">
             <div class="stage3-search">
               <label for="entitySearch">نام مکان، سازمان یا پایگاه را جست‌وجو کنید</label>
@@ -74,7 +89,7 @@
               <label for="entityCountry">کشور یا قلمرو</label>
               <select id="entityCountry"><option value="">همه کشورها و قلمروها</option></select>
               <div class="atlas-search-actions">
-                <button id="entityClear" type="button">پاک‌کردن فیلترها</button>
+                <button id="entityClear" type="button">پاک‌کردن جستجو</button>
                 <button id="countryProfileBtn" type="button" disabled>شناسنامه کشور</button>
               </div>
             </div>
@@ -85,13 +100,6 @@
               <p>برای بازگشت به مکان‌هایی که همین حالا دیده‌اید.</p>
               <div id="atlasRecentList" class="atlas-recent-list"></div>
             </section>
-            <article id="clusterCard" class="entity-card" hidden>
-              <strong id="clusterSummary"></strong>
-              <p class="entity-note">نشانگرهای نزدیک در نمای فعلی به یک خوشه تبدیل شده‌اند.</p>
-              <button id="clusterFocusBtn" type="button">بزرگ‌نمایی روی این خوشه</button>
-              <div id="clusterMembers" class="entity-results cluster-members"></div>
-              <p id="clusterMore" class="entity-note"></p>
-            </article>
           </div>
           <details class="atlas-disclosure atlas-regions">
             <summary><span>پرش سریع به مناطق جهان</span><small>۸ نمای آماده</small></summary>
@@ -201,7 +209,7 @@
         <button id="stage5BackToMap" class="atlas-globe-tool atlas-map-return" type="button" hidden>بازگشت به نقشه دوبعدی</button>
       </nav>
       <nav class="mobile-map-shortcuts" id="mobileMapShortcuts" aria-label="دسترسی سریع روی نقشه" hidden>
-        <button type="button" data-mobile-quick="filters" aria-controls="mobileMainSheet">⌕ جست‌وجو</button>
+        <button type="button" data-mobile-quick="search" aria-controls="mobileMainSheet">⌕ جست‌وجو</button>
         <button type="button" data-mobile-quick="place" id="mobileMapPlace" aria-controls="mobileMainSheet" disabled>◎ مکان</button>
         <button type="button" data-mobile-quick="controls" aria-controls="mobileMainSheet">⚙ کنترل</button>
       </nav>
@@ -217,6 +225,11 @@
           </div>
           <button id="selectedLocationClose" type="button" aria-label="بستن اطلاعات مکان">×</button>
         </header>
+        <section id="atlasNearbyLocations" class="atlas-nearby" hidden aria-label="مکان‌های هم‌موقعیت و نزدیک">
+          <div class="atlas-nearby-heading"><strong id="atlasNearbyHeading">مکان‌های نزدیک</strong><small id="atlasNearbyCount"></small></div>
+          <p id="atlasNearbyHint" class="atlas-nearby-hint"></p>
+          <div id="atlasNearbyList" class="atlas-nearby-list"></div>
+        </section>
         <div class="atlas-place-essentials">
           <p id="selectedLocationCategory" class="selected-location-category"></p>
           <p id="selectedLocationPlace" class="selected-location-place"></p>
@@ -338,16 +351,16 @@
   <script src="assets/js/entity-data.js?v=20261125-p6"></script>
   <script src="assets/js/entity-markers.js?v=20261125-atlas-v6"></script>
   <script src="assets/js/entity-explore.js?v=20261125-p6"></script>
-  <script src="assets/js/entity-stage3-ui.js?v=20261125-atlas-v6"></script>
+  <script src="assets/js/entity-stage3-ui.js?v=20261127-v24"></script>
   <script src="assets/js/entity-stage4-dossier.js?v=20261125-p6"></script>
   <script src="assets/js/local-facility-view.js?v=20261125-imagery-fix1"></script>
   <script src="../assets/js/raspehr-stage5-state.js?v=20261125-p6"></script>
   <script src="assets/js/stage5-integration.js?v=20261125-atlas-v7"></script>
   <script src="assets/js/site-views.js?v=20261125-atlas-panel-v3"></script>
-  <script src="assets/js/place-journey-v4.js?v=20261125-place-v4"></script>
+  <script src="assets/js/place-journey-v4.js?v=20261127-v24"></script>
   <script src="assets/js/external-map-links-v1.js?v=20261126-v16-final-release"></script>
   <script src="assets/js/prototype.js?v=20261125-imagery-fix1"></script>
-  <script src="assets/js/mobile-bottom-sheet.js?v=20261125-atlas-panel-v3"></script>
+  <script src="assets/js/mobile-bottom-sheet.js?v=20261127-v24"></script>
   <script src="assets/js/atlas-ux-step4-v20.js?v=20261127-v20"></script>
 </body>
 </html>

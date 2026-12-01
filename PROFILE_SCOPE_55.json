@@ -1,0 +1,424 @@
+{
+  "schema_version": 1,
+  "source_version": "RASPEHR V25",
+  "generated_on": "2026-11-28",
+  "scope_definition": {
+    "excluded_categories": [
+      "recovery",
+      "launch",
+      "propulsion",
+      "agency",
+      "satmaker"
+    ],
+    "included_categories": [
+      "ground_station",
+      "ground_services",
+      "mission_control",
+      "university_space",
+      "inspace_services",
+      "test_facility",
+      "payloads",
+      "components"
+    ],
+    "note_fa": "محل‌های فرود و بازیابی خارج از این دامنه‌اند. پنج گروه پایگاه‌های پرتاب، شرکت‌های پرتاب، شرکت‌های پیشران، سازمان‌های فضایی و سازندگان ماهواره خارج از دامنه‌اند. قطعات و زیرسامانه‌ها در دامنه قرار دارند."
+  },
+  "existing_records_total": 55,
+  "category_counts": {
+    "ground_station": 16,
+    "ground_services": 3,
+    "mission_control": 4,
+    "university_space": 5,
+    "inspace_services": 4,
+    "test_facility": 4,
+    "payloads": 2,
+    "components": 17
+  },
+  "entities": [
+    {
+      "id": "esa-cebreros-dsa2",
+      "category": "ground_station",
+      "name_en": "ESA Cebreros Deep Space Antenna (DSA 2)",
+      "country": "Spain",
+      "existing": true
+    },
+    {
+      "id": "orbita-ksat-svalbard",
+      "category": "ground_station",
+      "name_en": "KSAT Svalbard",
+      "country": "Norway",
+      "existing": true
+    },
+    {
+      "id": "orbita-ksat-trollsat",
+      "category": "ground_station",
+      "name_en": "KSAT TrollSat",
+      "country": "Antarctica",
+      "existing": true
+    },
+    {
+      "id": "orbita-ssc-kiruna",
+      "category": "ground_station",
+      "name_en": "SSC Kiruna",
+      "country": "Sweden",
+      "existing": true
+    },
+    {
+      "id": "orbita-ssc-santiago",
+      "category": "ground_station",
+      "name_en": "SSC Santiago",
+      "country": "Chile",
+      "existing": true
+    },
+    {
+      "id": "orbita-ssc-dongara",
+      "category": "ground_station",
+      "name_en": "SSC Dongara",
+      "country": "Australia",
+      "existing": true
+    },
+    {
+      "id": "orbita-ssc-south-point",
+      "category": "ground_station",
+      "name_en": "SSC South Point (Hawaii)",
+      "country": "United States",
+      "existing": true
+    },
+    {
+      "id": "orbita-nasa-wallops-ground",
+      "category": "ground_station",
+      "name_en": "NASA Wallops Ground Station",
+      "country": "United States",
+      "existing": true
+    },
+    {
+      "id": "orbita-esa-new-norcia",
+      "category": "ground_station",
+      "name_en": "ESA New Norcia Deep Space Station",
+      "country": "Australia",
+      "existing": true
+    },
+    {
+      "id": "orbita-esa-malargue",
+      "category": "ground_station",
+      "name_en": "ESA Malargüe Deep Space Station",
+      "country": "Argentina",
+      "existing": true
+    },
+    {
+      "id": "orbita-esa-kiruna",
+      "category": "ground_station",
+      "name_en": "ESA Kiruna Ground Station",
+      "country": "Sweden",
+      "existing": true
+    },
+    {
+      "id": "orbita-esa-santa-maria",
+      "category": "ground_station",
+      "name_en": "ESA Santa Maria Ground Station",
+      "country": "Portugal",
+      "existing": true
+    },
+    {
+      "id": "orbita-nasa-goldstone",
+      "category": "ground_station",
+      "name_en": "NASA Goldstone Deep Space Communications Complex",
+      "country": "United States",
+      "existing": true
+    },
+    {
+      "id": "orbita-nasa-madrid",
+      "category": "ground_station",
+      "name_en": "NASA Madrid Deep Space Communications Complex",
+      "country": "Spain",
+      "existing": true
+    },
+    {
+      "id": "orbita-nasa-canberra",
+      "category": "ground_station",
+      "name_en": "NASA Canberra Deep Space Communication Complex",
+      "country": "Australia",
+      "existing": true
+    },
+    {
+      "id": "raspehr-0131-noaa-fairbanks-command-and-data-acq",
+      "category": "ground_station",
+      "name_en": "NOAA Fairbanks Command and Data Acquisition Station",
+      "country": "United States",
+      "existing": true
+    },
+    {
+      "id": "ksat-ground-services",
+      "category": "ground_services",
+      "name_en": "Kongsberg Satellite Services (KSAT)",
+      "country": "Norway",
+      "existing": true
+    },
+    {
+      "id": "raspehr-0057-leaf-space",
+      "category": "ground_services",
+      "name_en": "Leaf Space",
+      "country": "Italy",
+      "existing": true
+    },
+    {
+      "id": "raspehr-0062-infostellar",
+      "category": "ground_services",
+      "name_en": "Infostellar",
+      "country": "Japan",
+      "existing": true
+    },
+    {
+      "id": "esa-esoc",
+      "category": "mission_control",
+      "name_en": "ESA European Space Operations Centre (ESOC)",
+      "country": "Germany",
+      "existing": true
+    },
+    {
+      "id": "orbita-dlr-gsoc",
+      "category": "mission_control",
+      "name_en": "DLR German Space Operations Center (GSOC)",
+      "country": "Germany",
+      "existing": true
+    },
+    {
+      "id": "orbita-dlr-columbus-control",
+      "category": "mission_control",
+      "name_en": "DLR Columbus Control Center (Col-CC)",
+      "country": "Germany",
+      "existing": true
+    },
+    {
+      "id": "raspehr-0157-isro-istrac-mission-operations",
+      "category": "mission_control",
+      "name_en": "ISRO ISTRAC Mission Operations",
+      "country": "India",
+      "existing": true
+    },
+    {
+      "id": "surrey-space-centre",
+      "category": "university_space",
+      "name_en": "Surrey Space Centre",
+      "country": "United Kingdom",
+      "existing": true
+    },
+    {
+      "id": "stanford-space-rendezvous-lab",
+      "category": "university_space",
+      "name_en": "Stanford Space Rendezvous Laboratory (SLAB)",
+      "country": "United States",
+      "existing": true
+    },
+    {
+      "id": "orbita-ntu-satellite-research",
+      "category": "university_space",
+      "name_en": "Satellite Research Centre — Nanyang Technological University",
+      "country": "Singapore",
+      "existing": true
+    },
+    {
+      "id": "orbita-delfi-space-lab",
+      "category": "university_space",
+      "name_en": "Delfi Space Laboratory — TU Delft",
+      "country": "Netherlands",
+      "existing": true
+    },
+    {
+      "id": "raspehr-0179-space-technology-research-laborator",
+      "category": "university_space",
+      "name_en": "Space Technology Research Laboratory (SpaceLab) — UFSC",
+      "country": "Brazil",
+      "existing": true
+    },
+    {
+      "id": "d-orbit",
+      "category": "inspace_services",
+      "name_en": "D-Orbit",
+      "country": "Italy",
+      "existing": true
+    },
+    {
+      "id": "orbita-intuitive-machines",
+      "category": "inspace_services",
+      "name_en": "Intuitive Machines",
+      "country": "United States",
+      "existing": true
+    },
+    {
+      "id": "orbita-astroscale",
+      "category": "inspace_services",
+      "name_en": "Astroscale",
+      "country": "Japan",
+      "existing": true
+    },
+    {
+      "id": "raspehr-0091-momentus",
+      "category": "inspace_services",
+      "name_en": "Momentus",
+      "country": "United States",
+      "existing": true
+    },
+    {
+      "id": "esa-estec-test-centre",
+      "category": "test_facility",
+      "name_en": "ESA ESTEC Test Centre",
+      "country": "Netherlands",
+      "existing": true
+    },
+    {
+      "id": "orbita-inpe-lit",
+      "category": "test_facility",
+      "name_en": "INPE Laboratório de Integração e Testes (LIT)",
+      "country": "Brazil",
+      "existing": true
+    },
+    {
+      "id": "raspehr-0106-isro-isite-satellite-integration-an",
+      "category": "test_facility",
+      "name_en": "ISRO ISITE Satellite Integration and Test Establishment",
+      "country": "India",
+      "existing": true
+    },
+    {
+      "id": "raspehr-0113-nasa-in-space-propulsion-facility",
+      "category": "test_facility",
+      "name_en": "NASA In-Space Propulsion Facility",
+      "country": "United States",
+      "existing": true
+    },
+    {
+      "id": "raspehr-0043-satlantis",
+      "category": "payloads",
+      "name_en": "SATLANTIS",
+      "country": "Spain",
+      "existing": true
+    },
+    {
+      "id": "raspehr-0046-scanway",
+      "category": "payloads",
+      "name_en": "Scanway",
+      "country": "Poland",
+      "existing": true
+    },
+    {
+      "id": "dhv-technology",
+      "category": "components",
+      "name_en": "DHV Technology",
+      "country": "Spain",
+      "existing": true
+    },
+    {
+      "id": "orbita-addnics",
+      "category": "components",
+      "name_en": "ADDNICS Corp.",
+      "country": "Japan",
+      "existing": true
+    },
+    {
+      "id": "orbita-alouette",
+      "category": "components",
+      "name_en": "Alouette Technology",
+      "country": "Japan",
+      "existing": true
+    },
+    {
+      "id": "orbita-arkedge-space",
+      "category": "components",
+      "name_en": "ArkEdge Space Inc.",
+      "country": "Japan",
+      "existing": true
+    },
+    {
+      "id": "orbita-arumotech",
+      "category": "components",
+      "name_en": "ArumoTech Corp.",
+      "country": "Japan",
+      "existing": true
+    },
+    {
+      "id": "orbita-astrex",
+      "category": "components",
+      "name_en": "Astrex",
+      "country": "Japan",
+      "existing": true
+    },
+    {
+      "id": "orbita-composite-tailors",
+      "category": "components",
+      "name_en": "Composite Tailors Co., Ltd.",
+      "country": "Japan",
+      "existing": true
+    },
+    {
+      "id": "orbita-cosmobloom",
+      "category": "components",
+      "name_en": "cosmobloom Inc.",
+      "country": "Japan",
+      "existing": true
+    },
+    {
+      "id": "orbita-eagle-industry",
+      "category": "components",
+      "name_en": "EAGLE INDUSTRY CO., LTD.",
+      "country": "Japan",
+      "existing": true
+    },
+    {
+      "id": "orbita-genesia",
+      "category": "components",
+      "name_en": "GENESIA.",
+      "country": "Japan",
+      "existing": true
+    },
+    {
+      "id": "orbita-nanobridge-semiconductor",
+      "category": "components",
+      "name_en": "NanoBridge Semiconductor, Inc.",
+      "country": "Japan",
+      "existing": true
+    },
+    {
+      "id": "orbita-nec-space-technologies",
+      "category": "components",
+      "name_en": "NEC Space Technologies, Ltd.",
+      "country": "Japan",
+      "existing": true
+    },
+    {
+      "id": "orbita-arcsec",
+      "category": "components",
+      "name_en": "Arcsec",
+      "country": "Belgium",
+      "existing": true
+    },
+    {
+      "id": "raspehr-0012-idemitsu-kosan-co-ltd",
+      "category": "components",
+      "name_en": "Idemitsu Kosan Co., Ltd.",
+      "country": "Japan",
+      "existing": true
+    },
+    {
+      "id": "raspehr-0019-meisei-electric-co-ltd",
+      "category": "components",
+      "name_en": "MEISEI ELECTRIC CO., LTD.",
+      "country": "Japan",
+      "existing": true
+    },
+    {
+      "id": "raspehr-0023-mitsubishi-electric-corporation",
+      "category": "components",
+      "name_en": "Mitsubishi Electric Corporation",
+      "country": "Japan",
+      "existing": true
+    },
+    {
+      "id": "raspehr-0041-3d-plus",
+      "category": "components",
+      "name_en": "3D PLUS",
+      "country": "France",
+      "existing": true
+    }
+  ],
+  "note_en": "This is the corrected baseline scope. Recovery locations and the five completed categories are excluded; components and subsystems are included."
+}

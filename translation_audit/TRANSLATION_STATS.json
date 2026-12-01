@@ -1,0 +1,20 @@
+{
+  "target_rows": 180,
+  "unique_source_texts": 160,
+  "translated_language_cells": 360,
+  "target_rows_still_missing": 0,
+  "full_profile_missing_any_language": 80,
+  "number_comparison_mismatches": 0,
+  "affected_records": 16,
+  "affected_categories": {
+    "ground_station": 156,
+    "mission_control": 24
+  },
+  "changed_source_data_files": [
+    "data/companies_ground_station.json",
+    "data/companies_mission_control.json",
+    "data/companies.json"
+  ],
+  "cumulative_stage1_package": true,
+  "original_file_preservation": true
+}

@@ -26,6 +26,54 @@
    const digits=approximate(row)?2:6;
    return row.lat.toFixed(digits)+', '+row.lon.toFixed(digits);
  }
+ // Distances represent coordinate proximity only; they never assert the
+ // same building or an exact facility for approximate/reference coordinates.
+ function distanceKm(a,b){
+   if(!a||!b||![a.lat,a.lon,b.lat,b.lon].every(Number.isFinite))return Infinity;
+   const toRad=Math.PI/180,dLat=(b.lat-a.lat)*toRad,dLon=(b.lon-a.lon)*toRad;
+   const h=Math.sin(dLat/2)**2+Math.cos(a.lat*toRad)*Math.cos(b.lat*toRad)*Math.sin(dLon/2)**2;
+   return 12742*Math.asin(Math.min(1,Math.sqrt(h)));
+ }
+ function nearbyRecords(row,records){
+   if(!row||!Array.isArray(records))return [];
+   return records.filter(other=>other&&other.key!==row.key).map(other=>({row:other,distance:distanceKm(row,other)}))
+     .filter(item=>item.distance<=25).sort((a,b)=>a.distance-b.distance||a.row.fa.localeCompare(b.row.fa,'fa'));
+ }
+ function renderNearby(){
+   const section=$('atlasNearbyLocations'),list=$('atlasNearbyList');
+   if(!section||!list)return;
+   list.replaceChildren();section.hidden=true;
+   if(!current||!catalog||!catalog.markers)return;
+   const nearby=nearbyRecords(current,catalog.markers);
+   if(!nearby.length)return;
+   const colocated=nearby.filter(item=>item.distance<=.5);
+   const shown=nearby.slice(0,5);
+   const heading=$('atlasNearbyHeading'),count=$('atlasNearbyCount'),hint=$('atlasNearbyHint');
+   if(heading)heading.textContent=colocated.length
+     ?'مکان‌های هم‌موقعیت و نزدیک':'مکان‌های نزدیک این موقعیت';
+   if(count)count.textContent=(nearby.length+1).toLocaleString('fa-IR')+' مکان شامل مکان انتخاب‌شده';
+   if(hint)hint.textContent=approximate(current)||shown.some(item=>approximate(item.row))
+     ?'نزدیکی بر اساس نقاط مرجع جغرافیایی است، نه لزوما مجاورت ساختمان‌ها.'
+     :'نزدیکی بر اساس مختصات ثبت‌شده محاسبه شده است.';
+   for(const item of shown){
+     const button=root.document.createElement('button');button.type='button';button.className='atlas-nearby-item';
+     const title=root.document.createElement('strong');title.textContent=item.row.fa;
+     const sub=root.document.createElement('small');
+     const position=item.distance<=.5?'مختصات بسیار نزدیک':item.distance<1?'کمتر از یک کیلومتر':item.distance.toLocaleString('fa-IR',{maximumFractionDigits:1})+' کیلومتر فاصله مختصاتی';
+     sub.textContent=position;
+     const arrow=root.document.createElement('span');arrow.textContent='‹';arrow.setAttribute('aria-hidden','true');
+     button.append(title,sub,arrow);
+     button.setAttribute('aria-label','مشاهده مکان '+item.row.fa);
+     button.addEventListener('click',()=>{if(goTo)goTo(item.row);});
+     list.appendChild(button);
+   }
+   if(nearby.length>shown.length){
+     const note=root.document.createElement('small');note.className='atlas-nearby-more';
+     note.textContent='۵ مکان نزدیک‌تر از '+(nearby.length).toLocaleString('fa-IR')+' مکان مرتبط نمایش داده شده است.';
+     list.appendChild(note);
+   }
+   section.hidden=false;
+ }
  function renderHistory(){
    const section=$('atlasRecentLocations'),list=$('atlasRecentList');
    if(!section||!list)return;
@@ -57,6 +105,7 @@
    }else{
      if(position)position.textContent='';if(note)note.textContent='';
    }
+   renderNearby();
    const feedback=$('atlasPlaceActionStatus');if(feedback)feedback.textContent='';
    if(current && root && typeof root.dispatchEvent==='function' && typeof root.CustomEvent==='function'){
      root.dispatchEvent(new root.CustomEvent('raspehr:place-selected',{detail:{key:current.key}}));
@@ -92,7 +141,7 @@
    if(current&&current.key&&catalog&&catalog.markers.some(row=>row.key===current.key)){
      history.unshift(current.key);
    }
-   renderHistory();
+   renderHistory();renderNearby();
  }
  function clearRecent(){history.splice(0);renderHistory();}
  const doc=root&&root.document;
@@ -102,5 +151,5 @@
    if(back)back.addEventListener('click',backToExplore);
    if(clear)clear.addEventListener('click',clearRecent);
  }
- return {select,connect,positionStatus,formatCoords,copyCoords,backToExplore,clearRecent,getRecentKeys:()=>history.slice()};
+ return {select,connect,positionStatus,formatCoords,distanceKm,nearbyRecords,copyCoords,backToExplore,clearRecent,getRecentKeys:()=>history.slice()};
 });

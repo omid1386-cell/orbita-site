@@ -17,14 +17,14 @@
     "fa_d": "شرکت نروژی ارائه‌دهنده خدمات شبکه ایستگاه زمینی، ارتباط با ماهواره‌ها و تحویل داده؛ این رکورد شرکت است، نه یک ایستگاه مشخص.",
     "en_d": "Norwegian provider of ground-station network, satellite communications and data services; this record is the operator, not one station.",
     "ar_d": "شركة نرويجية تقدّم خدمات شبكات المحطات الأرضية واتصالات الأقمار والبيانات؛ يمثّل هذا السجل المشغّل لا محطة بعينها.",
-    "logo": "assets/logos/orbita/ksat-ground-services.svg",
+    "logo": "assets/img/orbita-logo/ksat-ground-services.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "KS",
     "coordinate_precision": "city_center_approximation",
     "orbita_verified_profile": {
       "schema_version": 3,
       "profile_type": "ground_services",
-      "verified_on": "2026-11-13",
+      "verified_on": "2026-11-28",
       "review_scope": {
         "fa": "ارزیابی گزاره‌های منتخب بر اساس منابع رسمی موجود تا ۱۳ نوامبر ۲۰۲۶؛ نه ممیزی کامل همه مدل‌ها، ظرفیت‌های لحظه‌ای یا مشتریان. مشخصات مدل‌ها با شرایط مرجع منبع گزارش شده و نباید به سایر محصولات تعمیم یابد.",
         "en": "Selected claims reviewed against available official sources as of 13 November 2026; this is not an audit of every product model, real-time capacity or customer. Model specifications retain their source reference conditions.",
@@ -65,6 +65,12 @@
           "title": "NASA — Near Space Network ground-station partners",
           "url": "https://www.nasa.gov/technology/space-comms/near-space-network-complexes/",
           "checked_on": "2026-11-13"
+        },
+        {
+          "id": "ksat_troll_network_2026",
+          "title": "KSAT — Global Ground Station Network and polar network update, November 2026",
+          "url": "https://www.ksat.no/news/news-archive/2026/new-era-of-satellite-connectivity-on-troll/",
+          "checked_on": "2026-11-28"
         }
       ],
       "sections": [
@@ -217,7 +223,7 @@
           ]
         }
       ],
-      "data_status": "verified_pilot",
+      "data_status": "verified_partial",
       "key_facts": [
         {
           "label": {
@@ -258,6 +264,46 @@
           "source_ids": [
             "ks_nasa"
           ]
+        },
+        {
+          "label": {
+            "fa": "پوشش شبکه قطبی ترکیبی",
+            "en": "Combined polar network coverage",
+            "ar": "تغطية الشبكة القطبية المجمعة"
+          },
+          "value": {
+            "fa": "۲۶ از ۲۸ گذر روزانه",
+            "en": "26 of 28 daily passes",
+            "ar": "26 من أصل 28 مروراً يومياً"
+          },
+          "note": {
+            "fa": "رقم شبکه‌ای اعلام‌شده برای ترکیب Svalbard وTrollSat؛ نه یک سایت منفرد.",
+            "en": "Network figure for the Svalbard–TrollSat combination, not a single site.",
+            "ar": "رقم للشبكة المجمعة بين سفالبارد وTrollSat، وليس لموقع منفرد."
+          },
+          "source_ids": [
+            "ksat_troll_network_2026"
+          ]
+        },
+        {
+          "label": {
+            "fa": "گذرهای روزانه TrollSat",
+            "en": "Daily TrollSat passes",
+            "ar": "مرورات TrollSat اليومية"
+          },
+          "value": {
+            "fa": "۱۲ گذر از ماهواره نمونه مدار خورشیدآهنگ",
+            "en": "12 passes of a typical sun-synchronous satellite",
+            "ar": "12 مروراً لقمر نموذجي في مدار متزامن مع الشمس"
+          },
+          "note": {
+            "fa": "ظرفیت سایت ترول؛ با رقم ۲۶ از ۲۸ گذر شبکه قطبی ترکیبی اشتباه نشود.",
+            "en": "Troll site capacity; do not confuse with the combined network figure of 26 of 28.",
+            "ar": "سعة موقع ترول؛ لا ينبغي الخلط بينها وبين رقم الشبكة القطبية المجمعة 26 من 28."
+          },
+          "source_ids": [
+            "ksat_troll_network_2026"
+          ]
         }
       ]
     }
@@ -288,8 +334,8 @@
     "org_type_en": "Ground segment services",
     "org_type_ar": "خدمات القطاع الأرضي",
     "parent_institution": "",
-    "logo": "",
-    "logo_kind": "no_verified_official_logo",
+    "logo": "assets/img/orbita-logo/raspehr-0057-leaf-space-mark.svg",
+    "logo_kind": "orbita_editorial_nonofficial",
     "brand_text_identifier": "LEAF",
     "orbita_verified_profile": {
       "schema_version": 3,
@@ -497,13 +543,55 @@
           ]
         }
       ],
-      "key_facts": [],
-      "verified_on": "2026-11-13",
+      "key_facts": [
+        {
+          "label": {
+            "fa": "خدمات شبکه",
+            "en": "Network service",
+            "ar": "خدمة الشبكة"
+          },
+          "value": {
+            "fa": "Leaf Line",
+            "en": "Leaf Line",
+            "ar": "Leaf Line"
+          },
+          "note": {
+            "fa": "خدمت ارتباط شبکه‌ای برای اتصال ماهواره به ایستگاه‌های زمینی.",
+            "en": "Managed network connectivity between spacecraft and ground stations.",
+            "ar": "خدمة اتصال شبكي بين المركبات الفضائية والمحطات الأرضية."
+          },
+          "source_ids": [
+            "NEW24-ed8755907a86"
+          ]
+        },
+        {
+          "label": {
+            "fa": "میزبانی تجهیزات",
+            "en": "Equipment hosting",
+            "ar": "استضافة المعدات"
+          },
+          "value": {
+            "fa": "Leaf Hosting",
+            "en": "Leaf Hosting",
+            "ar": "Leaf Hosting"
+          },
+          "note": {
+            "fa": "خدمت میزبانی تجهیزات اختصاصی مشتری در ایستگاه زمینی.",
+            "en": "Hosting of customer-dedicated equipment at ground stations.",
+            "ar": "استضافة معدات مخصصة للعميل في المحطات الأرضية."
+          },
+          "source_ids": [
+            "SRC-0e0e8955ea79"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
       "hide_evidence_scope_in_ui": true,
       "release_status": "EDITORIAL_RESEARCH_PREVIEW_NEEDS_FINAL_EXPERT_SIGNOFF",
       "inventory_id": "DISC-0057",
       "geo_source_url": "https://business.esa.int/business-network/leaf-space-srl",
-      "geo_precision": "approximate_city_official_address"
+      "geo_precision": "approximate_city_official_address",
+      "data_status": "verified_partial"
     },
     "orbita_release_note": {
       "release_date": "2026-11-13",
@@ -535,23 +623,23 @@
     "address": "Tokyo, Japan — exact current office pending confirmation",
     "address_evidence_url": "https://www.infostellar.net/",
     "site": "https://www.infostellar.net/",
-    "fa_d": "Infostellar شرکت ژاپنی ارائه‌دهنده دسترسی ابری به ایستگاه‌های زمینی با سامانه StellarStation است. از اول ژوئیه ۲۰۲۶ این شرکت زیرمجموعه صددرصدی Mitsubishi Electric محسوب می‌شود.",
-    "en_d": "Infostellar is a Japanese provider of cloud-based ground-station access through its StellarStation platform. It became a wholly owned subsidiary of Mitsubishi Electric on 1 July 2026.",
-    "ar_d": "Infostellar شركة يابانية تتيح الوصول السحابي إلى المحطات الأرضية عبر منصة StellarStation. وأصبحت شركة تابعة مملوكة بالكامل لـMitsubishi Electric في 1 يوليو 2026.",
+    "fa_d": "اینفواستلار ارائه‌دهنده خدمات Ground Segment as a Service و توسعه‌دهنده بستر ابری StellarStation است. میتسوبیشی الکتریک در اول ژوئیه ۲۰۲۶ تمام سهام شرکت را خرید و اینفواستلار به زیرمجموعه کاملاً متعلق به آن تبدیل شد.",
+    "en_d": "Infostellar provides Ground Segment as a Service and develops the cloud platform StellarStation. Mitsubishi Electric acquired all shares on 1 July 2026, making Infostellar a wholly owned subsidiary.",
+    "ar_d": "تقدم Infostellar خدمات Ground Segment as a Service وتطور منصة StellarStation السحابية. واستحوذت Mitsubishi Electric على جميع الأسهم في 1 يوليو 2026، لتصبح Infostellar شركة تابعة مملوكة بالكامل لها.",
     "org_type_fa": "خدمات و تجهیزات زمینی ماهواره",
     "org_type_en": "Ground segment services",
     "org_type_ar": "خدمات القطاع الأرضي",
     "parent_institution": "Mitsubishi Electric Corporation (since July 2026)",
-    "logo": "",
-    "logo_kind": "no_verified_official_logo",
+    "logo": "assets/img/orbita-logo/raspehr-0062-infostellar-mark.svg",
+    "logo_kind": "orbita_editorial_nonofficial",
     "brand_text_identifier": "INF",
     "orbita_verified_profile": {
       "schema_version": 3,
       "profile_type": "ground_services",
       "summary": {
-        "fa": "Infostellar شرکت ژاپنی ارائه‌دهنده دسترسی ابری به ایستگاه‌های زمینی با سامانه StellarStation است. از اول ژوئیه ۲۰۲۶ این شرکت زیرمجموعه صددرصدی Mitsubishi Electric محسوب می‌شود.",
-        "en": "Infostellar is a Japanese provider of cloud-based ground-station access through its StellarStation platform. It became a wholly owned subsidiary of Mitsubishi Electric on 1 July 2026.",
-        "ar": "Infostellar شركة يابانية تتيح الوصول السحابي إلى المحطات الأرضية عبر منصة StellarStation. وأصبحت شركة تابعة مملوكة بالكامل لـMitsubishi Electric في 1 يوليو 2026."
+        "fa": "اینفواستلار ارائه‌دهنده خدمات Ground Segment as a Service و توسعه‌دهنده بستر ابری StellarStation است. میتسوبیشی الکتریک در اول ژوئیه ۲۰۲۶ تمام سهام شرکت را خرید و اینفواستلار به زیرمجموعه کاملاً متعلق به آن تبدیل شد.",
+        "en": "Infostellar provides Ground Segment as a Service and develops the cloud platform StellarStation. Mitsubishi Electric acquired all shares on 1 July 2026, making Infostellar a wholly owned subsidiary.",
+        "ar": "تقدم Infostellar خدمات Ground Segment as a Service وتطور منصة StellarStation السحابية. واستحوذت Mitsubishi Electric على جميع الأسهم في 1 يوليو 2026، لتصبح Infostellar شركة تابعة مملوكة بالكامل لها."
       },
       "sources": [
         {
@@ -617,6 +705,12 @@
           "provenance_types": [
             "STEP2_24_INDEPENDENT_OFFICIAL_WEB_VERIFICATION_2026_11_13"
           ]
+        },
+        {
+          "id": "infostellar_melco_2026",
+          "title": "Infostellar — Mitsubishi Electric acquisition announcement, 2 July 2026",
+          "url": "https://www.infostellar.net/news/melco-acquires-infostellar",
+          "checked_on": "2026-11-28"
         }
       ],
       "sections": [
@@ -716,13 +810,35 @@
           ]
         }
       ],
-      "key_facts": [],
-      "verified_on": "2026-11-13",
+      "key_facts": [
+        {
+          "label": {
+            "fa": "مالکیت از ژوئیه ۲۰۲۶",
+            "en": "Ownership since July 2026",
+            "ar": "الملكية منذ يوليو 2026"
+          },
+          "value": {
+            "fa": "زیرمجموعه کاملاً متعلق به میتسوبیشی الکتریک",
+            "en": "Wholly owned subsidiary of Mitsubishi Electric",
+            "ar": "شركة تابعة مملوكة بالكامل لـMitsubishi Electric"
+          },
+          "note": {
+            "fa": "تغییر مالکیت باید از تاریخچه برند و محصول StellarStation تفکیک شود.",
+            "en": "Ownership change should be distinguished from the StellarStation product history.",
+            "ar": "ينبغي التمييز بين تغيير الملكية وتاريخ منتج StellarStation."
+          },
+          "source_ids": [
+            "infostellar_melco_2026"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
       "hide_evidence_scope_in_ui": true,
       "release_status": "EDITORIAL_RESEARCH_PREVIEW_NEEDS_FINAL_EXPERT_SIGNOFF",
       "inventory_id": "DISC-0062",
       "geo_source_url": "https://www.infostellar.net/",
-      "geo_precision": "approximate_city_only_current_office_unconfirmed"
+      "geo_precision": "approximate_city_only_current_office_unconfirmed",
+      "data_status": "verified_partial"
     },
     "orbita_release_note": {
       "release_date": "2026-11-13",
@@ -734,5 +850,2397 @@
       "geo_precision": "approximate_city_only_current_office_unconfirmed",
       "logo_status": "typographic_name_only"
     }
+  },
+  {
+    "id": "raspehr-gs-atlas-space-operations",
+    "en": "ATLAS Space Operations",
+    "fa": "اطلس اسپیس آپریشنز",
+    "ar": "أطلس لعمليات الفضاء",
+    "country": "United States",
+    "country_fa": "ایالات متحده آمریکا",
+    "country_ar": "الولايات المتحدة",
+    "city": "Traverse City, Michigan",
+    "city_fa": "تراورس‌سیتی، میشیگان",
+    "city_ar": "ترافيرس سيتي، ميشيغان",
+    "lat": 44.7631,
+    "lon": -85.6206,
+    "site": "https://atlasspace.com/company/",
+    "parent": "Independent US ground-software and managed-network provider",
+    "map": {
+      "fa": "نشانگر، مرجع تقریبی دفتر مرکزی یا محل معرفی‌شده ارائه‌دهنده است و مختصات آنتن‌های شبکه را نشان نمی‌دهد. سایت‌های فیزیکی باید به‌صورت رکوردهای مستقل ثبت شوند.",
+      "en": "The marker is an approximate corporate-headquarters or stated-provider-site reference, not the coordinates of the provider’s network antennas. Physical stations should be recorded separately.",
+      "ar": "تمثل العلامة موقعاً تقريبياً للمقر أو للموقع الذي يعلنه المزود، ولا تمثل إحداثيات هوائيات الشبكة. وينبغي تسجيل المحطات المادية بصورة مستقلة."
+    },
+    "cat": "ground_services",
+    "coordinate_precision": "corporate_hq_city_approximation",
+    "coordinates_are_exact_site_gps": false,
+    "org_type_fa": "ارائه‌دهنده خدمات بخش زمینی",
+    "org_type_en": "Ground-segment service provider",
+    "org_type_ar": "مزود خدمات القطاع الأرضي",
+    "brand_text_identifier": "ATL",
+    "map_action": "نشانگر شرکت در مرکز تقریبی تراورس‌سیتی؛ این نقطه محل آنتن شبکه نیست. سایت‌های فیزیکی باید جداگانه و بر اساس مالک/اپراتور ثبت شوند.",
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "ground_services",
+      "summary": {
+        "fa": "اطلس اسپیس آپریشنز ارائه‌دهنده آمریکایی نرم‌افزار مدیریت شبکه زمینی و خدمات ارتباطی ماهواره است. پلتفرم Freedom امکان دسترسی یکپارچه به شبکه‌ای فدره‌شده از آنتن‌های متعلق به ATLAS و شرکای ثالث را فراهم می‌کند. این شرکت را باید به‌عنوان ارائه‌دهنده خدمات و نرم‌افزار ثبت کرد، نه مالک تمام ایستگاه‌هایی که از طریق شبکه آن قابل دسترسی‌اند.",
+        "en": "ATLAS Space Operations is a US provider of ground-network software and managed satellite communications. Its Freedom platform gives customers unified access to a federated network of ATLAS-operated and third-party antennas. The provider record must not imply ownership of every station reachable through the network.",
+        "ar": "تُعد ATLAS Space Operations مزوداً أمريكياً لبرمجيات إدارة الشبكات الأرضية وخدمات اتصالات الأقمار. وتتيح منصة Freedom وصولاً موحداً إلى شبكة اتحادية تضم هوائيات تشغلها الشركة وشركاء من أطراف ثالثة. ولا ينبغي أن يوحي سجل المزود بملكية جميع المحطات المتاحة عبر الشبكة."
+      },
+      "sources": [
+        {
+          "id": "atlas_cap",
+          "title": "ATLAS Capability Statement, May 2026",
+          "url": "https://atlasspace.com/wp-content/uploads/2026/06/05182026-ATLAS-Capability-Statement-FINAL.pdf",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "atlas_com",
+          "title": "ATLAS Commercial Space managed network",
+          "url": "https://atlasspace.com/commercial-space/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "atlas_contact",
+          "title": "ATLAS headquarters and contact",
+          "url": "https://atlasspace.com/contact/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "atlas_fed",
+          "title": "ATLAS Federated Network",
+          "url": "https://atlasspace.com/federated-network-spacenews-lp/",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "شناسنامه و مدل کسب‌وکار",
+          "en": "Identity & business model",
+          "ar": "التعريف ونموذج الأعمال",
+          "items": [
+            {
+              "fa": "دفتر مرکزی شرکت در تراورس‌سیتی ایالت میشیگان ثبت شده است. مختصات پیشنهادی برای نشانگر شرکت، مرکز تقریبی شهر است و نباید به‌عنوان مختصات ایستگاه زمینی تلقی شود.",
+              "en": "The company lists its headquarters in Traverse City, Michigan. Any map point at this stage is a city-level corporate reference, not a ground-station coordinate.",
+              "ar": "تُدرج الشركة مقرها الرئيسي في ترافيرس سيتي بولاية ميشيغان. وأي نقطة على الخريطة في هذه المرحلة تمثل مرجعاً تقريبياً للمدينة، لا إحداثيات محطة أرضية.",
+              "kind": "technical",
+              "source_ids": [
+                "atlas_contact"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "مدل کسب‌وکار ATLAS بر ترکیب نرم‌افزار مدیریت عملیات، دسترسی شبکه‌ای به آنتن‌ها و خدمات یکپارچه‌سازی مأموریت استوار است. شبکه آن فدره‌شده است؛ بنابراین دارایی‌های متعلق به شرکا باید از دارایی‌های مستقیم شرکت جدا بمانند.",
+              "en": "ATLAS combines mission-operations software, network access to antennas and mission-integration services. Its network is federated, so partner-owned infrastructure must remain distinct from company-owned assets.",
+              "ar": "يجمع نموذج ATLAS بين برمجيات تشغيل المهمات والوصول الشبكي إلى الهوائيات وخدمات تكامل المهمات. وشبكتها اتحادية، لذلك يجب فصل البنية التحتية المملوكة للشركاء عن أصول الشركة نفسها.",
+              "kind": "technical",
+              "source_ids": [
+                "atlas_cap",
+                "atlas_fed"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "services",
+          "fa": "محصولات و خدمات",
+          "en": "Products & services",
+          "ar": "المنتجات والخدمات",
+          "items": [
+            {
+              "fa": "Freedom یک بستر Ground Software as a Service برای زمان‌بندی تماس، مشاهده ظرفیت آزاد آنتن‌ها، مدیریت دسترسی شبکه و یکپارچه‌سازی فرمان و تله‌متری است. ابزارهای FreeTime API و Visibilities API برای بررسی زمان‌های آزاد و پنجره‌های دید معرفی شده‌اند.",
+              "en": "Freedom is a Ground Software as a Service platform for contact scheduling, antenna-capacity visibility, network access management and command/telemetry integration. The company identifies FreeTime API and Visibilities API for checking availability and visibility windows.",
+              "ar": "منصة Freedom هي خدمة برمجية للقطاع الأرضي تتيح جدولة الاتصالات ورؤية سعة الهوائيات وإدارة الوصول الشبكي وتكامل القيادة والقياس عن بعد. وتعرض الشركة واجهتي FreeTime API وVisibilities API لفحص التوفر ونوافذ الرؤية.",
+              "kind": "technical",
+              "source_ids": [
+                "atlas_com"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "خدمات شرکت علاوه بر شبکه تجاری، پشتیبانی مأموریت‌های دولتی، یکپارچه‌سازی شبکه، دریافت داده محموله و خدمات Space Domain Awareness را نیز دربر می‌گیرد. دامنه دقیق هر قرارداد باید جداگانه بررسی شود.",
+              "en": "Beyond commercial networking, ATLAS describes government-mission support, network integration, payload-data delivery and Space Domain Awareness services. The exact scope of any individual contract requires separate verification.",
+              "ar": "إلى جانب الشبكات التجارية، تصف ATLAS دعم المهمات الحكومية وتكامل الشبكات وتسليم بيانات الحمولات وخدمات الوعي بالمجال الفضائي. ويجب التحقق بصورة مستقلة من نطاق كل عقد.",
+              "kind": "technical",
+              "source_ids": [
+                "atlas_cap",
+                "atlas_fed"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و پوشش",
+          "en": "Network & footprint",
+          "ar": "الشبكة والتغطية",
+          "items": [
+            {
+              "fa": "سند قابلیت شرکت در مه ۲۰۲۶ از دسترسی به بیش از ۵۰ آنتن فعال در بیش از ۳۴ محل جهانی خبر می‌دهد. این آمار، دسترسی شبکه‌ای را توصیف می‌کند و لزوماً به معنی مالکیت مستقیم همه سایت‌ها نیست.",
+              "en": "The May 2026 capability statement reports access to 50+ active antennas across 34+ global ground-site locations. This describes network access and does not mean ATLAS directly owns every site.",
+              "ar": "يذكر بيان القدرات الصادر في مايو 2026 إمكانية الوصول إلى أكثر من 50 هوائياً نشطاً في أكثر من 34 موقعاً عالمياً. ويصف ذلك نطاق الوصول الشبكي، لا الملكية المباشرة لكل موقع.",
+              "kind": "technical",
+              "source_ids": [
+                "atlas_cap",
+                "atlas_com"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "شبکه فدره‌شده ATLAS دسترسی به ظرفیت ATLAS، AWS Ground Station، Viasat Real-Time Earth و سایت‌های ثالث دیگر را در یک ورودی نرم‌افزاری واحد ادغام می‌کند. برای رسپهر، هر سایت باید با مالک و اپراتور واقعی خودش ثبت شود.",
+              "en": "The federated ATLAS network integrates ATLAS capacity, AWS Ground Station, Viasat Real-Time Earth and other third-party sites through a unified software entry point. In RASPEHR, each physical site must retain its actual owner and operator.",
+              "ar": "تدمج شبكة ATLAS الاتحادية سعة الشركة مع AWS Ground Station وViasat Real-Time Earth ومواقع أخرى لأطراف ثالثة عبر واجهة برمجية موحدة. وفي RASPEHR يجب تسجيل كل موقع فعلي بمالكه ومشغله الحقيقيين.",
+              "kind": "technical",
+              "source_ids": [
+                "atlas_fed",
+                "atlas_cap"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "capacity",
+          "fa": "عملکرد و ظرفیت",
+          "en": "Capability & capacity",
+          "ar": "القدرات والسعة",
+          "items": [
+            {
+              "fa": "در سند مه ۲۰۲۶، شرکت از پشتیبانی بیش از ۲۰۰ فضاپیما و همکاری با بیش از ۵۰ شریک مأموریتی خبر داده است. این ارقام ادعای شرکتی و وابسته به تاریخ سند هستند، نه ظرفیت تضمین‌شده دائمی.",
+              "en": "The May 2026 statement reports 200+ spacecraft supported and 50+ mission partners. These are company-reported, date-specific figures rather than permanent guaranteed capacity.",
+              "ar": "يذكر بيان مايو 2026 دعم أكثر من 200 مركبة فضائية والتعاون مع أكثر من 50 شريكاً للمهمات. وهذه أرقام صادرة عن الشركة ومرتبطة بتاريخ البيان وليست سعة مضمونة دائمة.",
+              "kind": "technical",
+              "source_ids": [
+                "atlas_cap"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "باندهای معرفی‌شده شامل S، X، Ka و UHF هستند. پشتیبانی واقعی هر مأموریت به آنتن مشخص، زنجیره RF، مجوز فرکانس و قرارداد دسترسی وابسته است.",
+              "en": "Advertised bands include S, X, Ka and UHF. Actual mission support depends on the selected antenna, RF chain, spectrum authorization and access contract.",
+              "ar": "تشمل النطاقات المعلنة S وX وKa وUHF. ويعتمد دعم كل مهمة فعلياً على الهوائي المحدد وسلسلة الترددات اللاسلكية وتصاريح الطيف وعقد الوصول.",
+              "kind": "technical",
+              "source_ids": [
+                "atlas_cap"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "clients",
+          "fa": "مشتریان و ارتباطات عملیاتی",
+          "en": "Customers & operational links",
+          "ar": "العملاء والروابط التشغيلية",
+          "items": [
+            {
+              "fa": "وب‌سایت شرکت نمونه‌هایی از همکاری و بازخورد مشتریان در مأموریت‌های فضایی را منتشر کرده است؛ این موارد باید به‌عنوان معرفی شرکتی ثبت شوند و جایگزین تأیید مستقل مشتری یا مأموریت نشوند.",
+              "en": "The company publishes customer testimonials and examples of mission support. These should be attributed as company-published references and not treated as independent customer or mission verification.",
+              "ar": "تنشر الشركة شهادات عملاء وأمثلة على دعم المهمات. وينبغي نسبتها إلى الشركة وعدم اعتبارها تحققاً مستقلاً من العميل أو المهمة.",
+              "kind": "technical",
+              "source_ids": [
+                "atlas_contact",
+                "atlas_fed"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "دسترسی آنتنی",
+            "en": "Antenna access",
+            "ar": "الوصول إلى الهوائيات"
+          },
+          "value": {
+            "fa": "۵۰+",
+            "en": "50+",
+            "ar": "أكثر من 50"
+          },
+          "note": {
+            "fa": "آمار سند قابلیت مه ۲۰۲۶؛ شبکه فدره‌شده.",
+            "en": "May 2026 capability statement; federated network.",
+            "ar": "بيان قدرات مايو 2026؛ شبكة اتحادية."
+          },
+          "source_ids": [
+            "atlas_cap"
+          ]
+        },
+        {
+          "label": {
+            "fa": "مکان‌های شبکه",
+            "en": "Network locations",
+            "ar": "مواقع الشبكة"
+          },
+          "value": {
+            "fa": "۳۴+",
+            "en": "34+",
+            "ar": "أكثر من 34"
+          },
+          "note": {
+            "fa": "محل‌های شبکه جهانی، نه تعداد دارایی‌های ملکی.",
+            "en": "Global network locations, not owned assets.",
+            "ar": "مواقع الشبكة العالمية وليست أصولاً مملوكة بالضرورة."
+          },
+          "source_ids": [
+            "atlas_cap"
+          ]
+        },
+        {
+          "label": {
+            "fa": "فضاپیماهای پشتیبانی‌شده",
+            "en": "Spacecraft supported",
+            "ar": "المركبات المدعومة"
+          },
+          "value": {
+            "fa": "۲۰۰+",
+            "en": "200+",
+            "ar": "أكثر من 200"
+          },
+          "note": {
+            "fa": "رقم اعلام‌شده توسط شرکت در مه ۲۰۲۶.",
+            "en": "Company-reported figure in May 2026.",
+            "ar": "رقم معلن من الشركة في مايو 2026."
+          },
+          "source_ids": [
+            "atlas_cap"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": true,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "شناسنامه سه‌زبانه بر پایه منابع رسمی پیوندشده تهیه شده است. این رکورد نماینده ارائه‌دهنده خدمات است، نه مالکیت همه ایستگاه‌های شبکه؛ مختصات شرکت نیز در سطح دفتر مرکزی/محل معرفی‌شده و تقریبی است.",
+        "en": "Trilingual dossier based on linked official sources. This record represents the service provider, not ownership of every network station; the company coordinate is an approximate headquarters/provider-site reference.",
+        "ar": "ملف ثلاثي اللغة يستند إلى المصادر الرسمية المرتبطة. يمثل هذا السجل مزود الخدمة، لا ملكية جميع محطات الشبكة؛ وإحداثيات الشركة تقريبية على مستوى المقر أو الموقع المعلن."
+      }
+    },
+    "fa_d": "اطلس اسپیس آپریشنز ارائه‌دهنده آمریکایی نرم‌افزار مدیریت شبکه زمینی و خدمات ارتباطی ماهواره است. پلتفرم Freedom امکان دسترسی یکپارچه به شبکه‌ای فدره‌شده از آنتن‌های متعلق به ATLAS و شرکای ثالث را فراهم می‌کند. این شرکت را باید به‌عنوان ارائه‌دهنده خدمات و نرم‌افزار ثبت کرد، نه مالک تمام ایستگاه‌هایی که از طریق شبکه آن قابل دسترسی‌اند.",
+    "en_d": "ATLAS Space Operations is a US provider of ground-network software and managed satellite communications. Its Freedom platform gives customers unified access to a federated network of ATLAS-operated and third-party antennas. The provider record must not imply ownership of every station reachable through the network.",
+    "ar_d": "تُعد ATLAS Space Operations مزوداً أمريكياً لبرمجيات إدارة الشبكات الأرضية وخدمات اتصالات الأقمار. وتتيح منصة Freedom وصولاً موحداً إلى شبكة اتحادية تضم هوائيات تشغلها الشركة وشركاء من أطراف ثالثة. ولا ينبغي أن يوحي سجل المزود بملكية جميع المحطات المتاحة عبر الشبكة.",
+    "logo": "assets/img/orbita-logo/raspehr-gs-atlas-space-operations-mark.svg",
+    "logo_kind": "orbita_editorial_nonofficial"
+  },
+  {
+    "id": "raspehr-gs-rbc-signals",
+    "en": "RBC Signals",
+    "fa": "آر‌بی‌سی سیگنالز",
+    "ar": "آر بي سي سيغنلز",
+    "country": "United States",
+    "country_fa": "ایالات متحده آمریکا",
+    "country_ar": "الولايات المتحدة",
+    "city": "Redmond, Washington",
+    "city_fa": "ردموند، واشینگتن",
+    "city_ar": "ريدموند، واشنطن",
+    "lat": 47.674,
+    "lon": -122.1215,
+    "site": "https://rbcsignals.com/",
+    "parent": "Independent US ground-segment service provider",
+    "map": {
+      "fa": "نشانگر، مرجع تقریبی دفتر مرکزی یا محل معرفی‌شده ارائه‌دهنده است و مختصات آنتن‌های شبکه را نشان نمی‌دهد. سایت‌های فیزیکی باید به‌صورت رکوردهای مستقل ثبت شوند.",
+      "en": "The marker is an approximate corporate-headquarters or stated-provider-site reference, not the coordinates of the provider’s network antennas. Physical stations should be recorded separately.",
+      "ar": "تمثل العلامة موقعاً تقريبياً للمقر أو للموقع الذي يعلنه المزود، ولا تمثل إحداثيات هوائيات الشبكة. وينبغي تسجيل المحطات المادية بصورة مستقلة."
+    },
+    "cat": "ground_services",
+    "coordinate_precision": "corporate_hq_city_approximation",
+    "coordinates_are_exact_site_gps": false,
+    "org_type_fa": "ارائه‌دهنده خدمات بخش زمینی",
+    "org_type_en": "Ground-segment service provider",
+    "org_type_ar": "مزود خدمات القطاع الأرضي",
+    "brand_text_identifier": "RBC",
+    "map_action": "نشانگر دفتر مرکزی در ردموند؛ فهرست شبکه شامل سایت‌های متعلق به شرکا نیز هست.",
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "ground_services",
+      "summary": {
+        "fa": "آر‌بی‌سی سیگنالز ارائه‌دهنده خدمات ایستگاه زمینی به‌صورت خدمت و تجمیع‌کننده ظرفیت شبکه‌های زمینی در سطح جهان است. این شرکت با ترکیب ایستگاه‌های متعلق به خود و اپراتورهای شریک، امکان زمان‌بندی گذر، تله‌متری و فرمان و دریافت داده محموله را عرضه می‌کند. فهرست مکان‌های شبکه نباید به‌عنوان فهرست دارایی‌های ملکی شرکت تفسیر شود.",
+        "en": "RBC Signals provides Ground Station as a Service and aggregates ground-network capacity worldwide. It combines company-owned stations with partner-operator infrastructure to provide pass scheduling, TT&C and payload downlink. Its network-location list must not be interpreted as a list of wholly owned assets.",
+        "ar": "تقدم RBC Signals خدمة المحطات الأرضية كخدمة وتجمع سعة الشبكات الأرضية عالمياً. وتمزج بين محطاتها والبنية التحتية لمشغلين شركاء لتوفير جدولة المرور والقياس والتحكم وتنزيل بيانات الحمولات. ولا ينبغي تفسير قائمة مواقع الشبكة على أنها قائمة أصول مملوكة بالكامل."
+      },
+      "sources": [
+        {
+          "id": "rbc_gsaas",
+          "title": "RBC Signals — Ground Station as a Service",
+          "url": "https://rbcsignals.com/ground-station-as-a-service/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "rbc_network",
+          "title": "RBC Signals — Global Ground Station Network",
+          "url": "https://rbcsignals.com/partners/global-ground-station-network/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "rbc_contact",
+          "title": "RBC Signals — Headquarters",
+          "url": "https://rbcsignals.com/about/contact/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "rbc_nasa",
+          "title": "NASA SmallSat Institute — Ground Data Systems and Mission Operations 2026",
+          "url": "https://www.nasa.gov/smallsat-institute/sst-soa/ground-data-systems-and-mission-operations/",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "شناسنامه و مدل کسب‌وکار",
+          "en": "Identity & business model",
+          "ar": "التعريف ونموذج الأعمال",
+          "items": [
+            {
+              "fa": "دفتر مرکزی RBC Signals در ردموند ایالت واشینگتن ثبت شده است. نقطه نقشه شرکت باید از سایت‌های آنتنی شبکه جدا باشد.",
+              "en": "RBC Signals lists its headquarters in Redmond, Washington. The corporate map point must be distinguished from the antenna sites in its network.",
+              "ar": "تدرج RBC Signals مقرها الرئيسي في ريدموند بولاية واشنطن. ويجب فصل نقطة الشركة على الخريطة عن مواقع الهوائيات التابعة لشبكتها.",
+              "kind": "technical",
+              "source_ids": [
+                "rbc_contact"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "مدل شرکت بر تجمیع ظرفیت بلااستفاده یا مازاد ایستگاه‌های موجود و عرضه آن به اپراتورهای ماهواره استوار است. بخشی از ظرفیت از طریق شرکای محلی فراهم می‌شود.",
+              "en": "The company aggregates spare or underutilized capacity at existing stations and makes it available to satellite operators. Part of the capacity is supplied through local partners.",
+              "ar": "يعتمد نموذج الشركة على تجميع السعة الفائضة أو غير المستغلة في المحطات القائمة وإتاحتها لمشغلي الأقمار. ويأتي جزء من السعة عبر شركاء محليين.",
+              "kind": "technical",
+              "source_ids": [
+                "rbc_network"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "services",
+          "fa": "محصولات و خدمات",
+          "en": "Products & services",
+          "ar": "المنتجات والخدمات",
+          "items": [
+            {
+              "fa": "خدمت GSaaS امکان رزرو تماس‌های ماهواره‌ای، برنامه‌ریزی گذر، دریافت تله‌متری و فرمان و تحویل داده از طریق اینترنت به سامانه مشتری را فراهم می‌کند.",
+              "en": "GSaaS enables satellite-contact reservations, pass scheduling, TT&C and delivery of received data to customer systems over the internet.",
+              "ar": "تتيح خدمة GSaaS حجز الاتصالات وجدولة المرور والقياس والتحكم وتسليم البيانات المستقبلة إلى أنظمة العميل عبر الإنترنت.",
+              "kind": "technical",
+              "source_ids": [
+                "rbc_gsaas"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "RBC دو سطح اصلی خدمات Core و Network را معرفی می‌کند. Core برای ظرفیت تضمین‌شده و تجهیزات اختصاصی قابل ارائه است؛ Network دسترسی اولویت‌دار و انعطاف‌پذیر به ظرفیت شبکه را فراهم می‌کند.",
+              "en": "RBC describes Core and Network service levels. Core is intended for guaranteed capacity and can include dedicated equipment; Network provides flexible priority access to shared capacity.",
+              "ar": "تعرض RBC مستويي خدمة أساسيين هما Core وNetwork. صُمم Core للسعة المضمونة ويمكن أن يشمل معدات مخصصة، بينما يوفر Network وصولاً مرناً ذا أولوية إلى السعة المشتركة.",
+              "kind": "technical",
+              "source_ids": [
+                "rbc_gsaas"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و پوشش",
+          "en": "Network & footprint",
+          "ar": "الشبكة والتغطية",
+          "items": [
+            {
+              "fa": "صفحه شبکه جهانی RBC مکان‌های متعددی در آمریکای شمالی، اروپا، آسیا، آفریقا و اقیانوسیه فهرست می‌کند. شرکت صریحاً اعلام می‌کند که علاوه بر ایستگاه‌های خود، با اپراتورهای موجود شریک می‌شود.",
+              "en": "RBC’s global network page lists locations across North America, Europe, Asia, Africa and Oceania. The company explicitly states that it uses both its own stations and partner-operated facilities.",
+              "ar": "تدرج صفحة شبكة RBC العالمية مواقع في أمريكا الشمالية وأوروبا وآسيا وأفريقيا وأوقيانوسيا. وتوضح الشركة صراحة أنها تستخدم محطاتها ومحطات يشغلها شركاء.",
+              "kind": "technical",
+              "source_ids": [
+                "rbc_network"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "گزارش وضعیت فناوری ماهواره‌های کوچک ناسا در ۲۰۲۶، بر اساس تصویر شبکه سال ۲۰۲۵، از بیش از ۹۰ آنتن در نزدیک به ۶۰ محل خبر می‌دهد و می‌گوید حدود ۳۰ درصد ایستگاه‌ها متعلق به RBC بوده‌اند. این آمار باید به‌عنوان تصویر زمانی ۲۰۲۵ ثبت شود، نه عدد قطعی جاری.",
+              "en": "NASA’s 2026 SmallSat state-of-the-art report, using a 2025 network snapshot, describes 90+ antennas at nearly 60 locations and says about 30% of stations were owned by RBC. This must be labelled a 2025 snapshot, not a current fixed total.",
+              "ar": "يذكر تقرير ناسا لعام 2026، استناداً إلى صورة للشبكة في 2025، أكثر من 90 هوائياً في نحو 60 موقعاً، ويشير إلى أن نحو 30% من المحطات كانت مملوكة لـRBC. ويجب وسم ذلك كلقطة لعام 2025 لا كإجمالي حالي ثابت.",
+              "kind": "technical",
+              "source_ids": [
+                "rbc_nasa",
+                "rbc_network"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "capacity",
+          "fa": "عملکرد و ظرفیت",
+          "en": "Capability & capacity",
+          "ar": "القدرات والسعة",
+          "items": [
+            {
+              "fa": "ظرفیت واقعی هر مأموریت به محل آنتن، باند فرکانسی، اندازه آنتن، پنجره دید و سطح خدمت رزروشده وابسته است. تعداد آنتن‌های شبکه به‌تنهایی تضمین‌کننده پوشش پیوسته برای هر مدار نیست.",
+              "en": "Actual mission capacity depends on antenna location, frequency band, antenna size, visibility windows and reserved service level. The total antenna count alone does not guarantee continuous coverage for every orbit.",
+              "ar": "تعتمد السعة الفعلية لكل مهمة على موقع الهوائي والنطاق الترددي وحجم الهوائي ونوافذ الرؤية ومستوى الخدمة المحجوز. ولا يضمن عدد الهوائيات وحده تغطية مستمرة لكل مدار.",
+              "kind": "technical",
+              "source_ids": [
+                "rbc_gsaas",
+                "rbc_network"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "clients",
+          "fa": "مشتریان و ارتباطات عملیاتی",
+          "en": "Customers & operational links",
+          "ar": "العملاء والروابط التشغيلية",
+          "items": [
+            {
+              "fa": "RBC خدمات خود را برای اپراتورهای ماهواره و منظومه‌ها به‌عنوان راهکار اصلی یا پشتیبان ارتباط زمینی عرضه می‌کند. سایت‌های شریک باید در رسپهر به اپراتور فیزیکی واقعی متصل شوند، نه به‌عنوان مالکیت RBC ثبت شوند.",
+              "en": "RBC markets its services to satellite and constellation operators as a primary or supplemental ground-communications solution. Partner sites in RASPEHR should be linked to their actual physical operators, not recorded as RBC-owned.",
+              "ar": "تقدم RBC خدماتها لمشغلي الأقمار والكوكبات كحل اتصالات أرضية أساسي أو تكميلي. وينبغي ربط مواقع الشركاء في RASPEHR بمشغليها الفعليين لا تسجيلها كملكية لـRBC.",
+              "kind": "technical",
+              "source_ids": [
+                "rbc_gsaas",
+                "rbc_network"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "دفتر مرکزی",
+            "en": "Headquarters",
+            "ar": "المقر الرئيسي"
+          },
+          "value": {
+            "fa": "ردموند، واشینگتن",
+            "en": "Redmond, Washington",
+            "ar": "ريدموند، واشنطن"
+          },
+          "note": {
+            "fa": "نشانی رسمی شرکت؛ مختصات نقشه تقریبی شهر است.",
+            "en": "Official company address; map coordinate is city-level approximation.",
+            "ar": "العنوان الرسمي؛ إحداثيات الخريطة تقريبية للمدينة."
+          },
+          "source_ids": [
+            "rbc_contact"
+          ]
+        },
+        {
+          "label": {
+            "fa": "مدل خدمات",
+            "en": "Service model",
+            "ar": "نموذج الخدمة"
+          },
+          "value": {
+            "fa": "GSaaS",
+            "en": "Ground Station as a Service",
+            "ar": "المحطات الأرضية كخدمة"
+          },
+          "note": {
+            "fa": "خدمات Core وNetwork.",
+            "en": "Core and Network service levels.",
+            "ar": "مستويَا Core وNetwork."
+          },
+          "source_ids": [
+            "rbc_gsaas"
+          ]
+        },
+        {
+          "label": {
+            "fa": "تصویر شبکه ۲۰۲۵",
+            "en": "2025 network snapshot",
+            "ar": "لقطة شبكة 2025"
+          },
+          "value": {
+            "fa": "۹۰+ آنتن / نزدیک ۶۰ محل",
+            "en": "90+ antennas / nearly 60 locations",
+            "ar": "أكثر من 90 هوائياً / نحو 60 موقعاً"
+          },
+          "note": {
+            "fa": "گزارش ناسا در ۲۰۲۶؛ حدود ۳۰٪ مالکیت RBC در آن تصویر.",
+            "en": "NASA 2026 report; about 30% RBC-owned in that snapshot.",
+            "ar": "تقرير ناسا 2026؛ نحو 30% مملوكة لـRBC في تلك اللقطة."
+          },
+          "source_ids": [
+            "rbc_nasa"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": true,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "شناسنامه سه‌زبانه بر پایه منابع رسمی پیوندشده تهیه شده است. این رکورد نماینده ارائه‌دهنده خدمات است، نه مالکیت همه ایستگاه‌های شبکه؛ مختصات شرکت نیز در سطح دفتر مرکزی/محل معرفی‌شده و تقریبی است.",
+        "en": "Trilingual dossier based on linked official sources. This record represents the service provider, not ownership of every network station; the company coordinate is an approximate headquarters/provider-site reference.",
+        "ar": "ملف ثلاثي اللغة يستند إلى المصادر الرسمية المرتبطة. يمثل هذا السجل مزود الخدمة، لا ملكية جميع محطات الشبكة؛ وإحداثيات الشركة تقريبية على مستوى المقر أو الموقع المعلن."
+      }
+    },
+    "fa_d": "آر‌بی‌سی سیگنالز ارائه‌دهنده خدمات ایستگاه زمینی به‌صورت خدمت و تجمیع‌کننده ظرفیت شبکه‌های زمینی در سطح جهان است. این شرکت با ترکیب ایستگاه‌های متعلق به خود و اپراتورهای شریک، امکان زمان‌بندی گذر، تله‌متری و فرمان و دریافت داده محموله را عرضه می‌کند. فهرست مکان‌های شبکه نباید به‌عنوان فهرست دارایی‌های ملکی شرکت تفسیر شود.",
+    "en_d": "RBC Signals provides Ground Station as a Service and aggregates ground-network capacity worldwide. It combines company-owned stations with partner-operator infrastructure to provide pass scheduling, TT&C and payload downlink. Its network-location list must not be interpreted as a list of wholly owned assets.",
+    "ar_d": "تقدم RBC Signals خدمة المحطات الأرضية كخدمة وتجمع سعة الشبكات الأرضية عالمياً. وتمزج بين محطاتها والبنية التحتية لمشغلين شركاء لتوفير جدولة المرور والقياس والتحكم وتنزيل بيانات الحمولات. ولا ينبغي تفسير قائمة مواقع الشبكة على أنها قائمة أصول مملوكة بالكامل.",
+    "logo": "assets/img/orbita-logo/raspehr-gs-rbc-signals-mark.svg",
+    "logo_kind": "orbita_editorial_nonofficial"
+  },
+  {
+    "id": "raspehr-gs-aws-ground-station",
+    "en": "Amazon Web Services Ground Station",
+    "fa": "خدمات ایستگاه زمینی آمازون وب سرویسز",
+    "ar": "خدمة المحطات الأرضية من أمازون ويب سيرفيسز",
+    "country": "United States",
+    "country_fa": "ایالات متحده آمریکا",
+    "country_ar": "الولايات المتحدة",
+    "city": "Seattle, Washington",
+    "city_fa": "سیاتل، واشینگتن",
+    "city_ar": "سياتل، واشنطن",
+    "lat": 47.6062,
+    "lon": -122.3321,
+    "site": "https://aws.amazon.com/ground-station/",
+    "parent": "Amazon Web Services (AWS), a service of Amazon.com, Inc.",
+    "map": {
+      "fa": "نشانگر، مرجع تقریبی دفتر مرکزی یا محل معرفی‌شده ارائه‌دهنده است و مختصات آنتن‌های شبکه را نشان نمی‌دهد. سایت‌های فیزیکی باید به‌صورت رکوردهای مستقل ثبت شوند.",
+      "en": "The marker is an approximate corporate-headquarters or stated-provider-site reference, not the coordinates of the provider’s network antennas. Physical stations should be recorded separately.",
+      "ar": "تمثل العلامة موقعاً تقريبياً للمقر أو للموقع الذي يعلنه المزود، ولا تمثل إحداثيات هوائيات الشبكة. وينبغي تسجيل المحطات المادية بصورة مستقلة."
+    },
+    "cat": "ground_services",
+    "coordinate_precision": "corporate_hq_city_approximation",
+    "coordinates_are_exact_site_gps": false,
+    "org_type_fa": "ارائه‌دهنده خدمات بخش زمینی",
+    "org_type_en": "Ground-segment service provider",
+    "org_type_ar": "مزود خدمات القطاع الأرضي",
+    "brand_text_identifier": "AMA",
+    "map_action": "این رکورد یک خدمت ابری است، نه یک ایستگاه فیزیکی. مختصات دفتر/مرکز شرکتی نباید به‌عنوان آنتن AWS نمایش داده شود؛ پیشنهاد: پروفایل خدمات بدون نشانگر ایستگاه.",
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "ground_services",
+      "summary": {
+        "fa": "AWS Ground Station خدمت مدیریت‌شده آمازون برای دریافت و ارسال داده میان ماهواره و زیرساخت ابری AWS است. کاربر می‌تواند زمان آنتن را رزرو کند، فرمان ارسال کند و داده تله‌متری یا محموله را به خدمات پردازشی و ذخیره‌سازی ابری منتقل کند. مکان‌های عمومی AWS نام منطقه‌ای دارند و نباید بدون مختصات آنتن به نشانگر دقیق تبدیل شوند.",
+        "en": "AWS Ground Station is Amazon’s managed service for communicating with satellites and moving data into AWS cloud infrastructure. Customers can reserve antenna time, send commands and route telemetry or payload data to cloud processing and storage. Public AWS location labels are regional and must not be plotted as exact antenna coordinates.",
+        "ar": "AWS Ground Station خدمة مُدارة من أمازون للاتصال بالأقمار ونقل البيانات إلى البنية السحابية لـAWS. ويمكن للعملاء حجز وقت الهوائي وإرسال الأوامر ونقل القياس عن بعد أو بيانات الحمولة إلى المعالجة والتخزين السحابي. وتسميات المواقع العامة إقليمية ولا ينبغي تحويلها إلى إحداثيات دقيقة للهوائيات."
+      },
+      "sources": [
+        {
+          "id": "aws_locations",
+          "title": "AWS Ground Station antenna locations",
+          "url": "https://docs.aws.amazon.com/ground-station/latest/ug/aws-ground-station-antenna-locations.html",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "aws_overview",
+          "title": "AWS Ground Station overview",
+          "url": "https://aws.amazon.com/ground-station/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "aws_api",
+          "title": "AWS Ground Station API ListGroundStation",
+          "url": "https://docs.aws.amazon.com/ground-station/latest/APIReference/API_ListGroundStations.html",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "شناسنامه و ماهیت خدمت",
+          "en": "Identity & service nature",
+          "ar": "التعريف وطبيعة الخدمة",
+          "items": [
+            {
+              "fa": "AWS Ground Station محصولی از Amazon Web Services است و نباید به‌عنوان یک شرکت مستقل یا مالک همه ایستگاه‌های زمینی شبکه معرفی شود.",
+              "en": "AWS Ground Station is an Amazon Web Services product and should not be presented as a separate company or as the owner of every ground station in its network.",
+              "ar": "AWS Ground Station منتج من Amazon Web Services، ولا ينبغي تقديمه كشركة مستقلة أو كمالك لجميع المحطات الأرضية في الشبكة.",
+              "kind": "technical",
+              "source_ids": [
+                "aws_overview"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "مدل خدمت مدیریت‌شده به اپراتور ماهواره اجازه می‌دهد بدون ساخت شبکه زمینی اختصاصی، از ظرفیت آنتن‌های AWS استفاده کند و داده را به محیط ابری خود منتقل کند.",
+              "en": "The managed-service model lets satellite operators use AWS antenna capacity without building a dedicated ground network, then move the received data into their cloud environment.",
+              "ar": "يتيح نموذج الخدمة المُدارة لمشغلي الأقمار استخدام سعة هوائيات AWS دون إنشاء شبكة أرضية خاصة، ثم نقل البيانات المستقبلة إلى بيئتهم السحابية.",
+              "kind": "technical",
+              "source_ids": [
+                "aws_overview"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "services",
+          "fa": "خدمات و گردش داده",
+          "en": "Services & data workflow",
+          "ar": "الخدمات وتدفق البيانات",
+          "items": [
+            {
+              "fa": "خدمت برای رزرو منابع آنتن، دریافت داده ماهواره، ارسال فرمان و انتقال داده به خدمات پردازش و ذخیره‌سازی AWS طراحی شده است.",
+              "en": "The service supports antenna-resource reservations, satellite-data reception, command uplink and delivery into AWS processing and storage services.",
+              "ar": "تدعم الخدمة حجز موارد الهوائيات واستقبال بيانات الأقمار وإرسال الأوامر ونقل البيانات إلى خدمات المعالجة والتخزين في AWS.",
+              "kind": "technical",
+              "source_ids": [
+                "aws_overview",
+                "aws_api"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "فهرست آنتن‌های قابل مشاهده برای هر محل از طریق API مربوط به ListGroundStation و ListAntennas قابل دریافت است؛ این فهرست دسترسی فنی کاربر را نشان می‌دهد، نه لزوماً مختصات عمومی سایت.",
+              "en": "The ListGroundStation and ListAntennas APIs expose the ground-station and antenna resources available to a customer; this access inventory is not necessarily a public coordinate catalogue.",
+              "ar": "تتيح واجهتا ListGroundStation وListAntennas عرض موارد المحطات والهوائيات المتاحة للعميل؛ لكن قائمة الوصول هذه ليست بالضرورة دليلاً عاماً للإحداثيات.",
+              "kind": "technical",
+              "source_ids": [
+                "aws_api",
+                "aws_locations"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و پوشش",
+          "en": "Network & footprint",
+          "ar": "الشبكة والتغطية",
+          "items": [
+            {
+              "fa": "مستند رسمی AWS در ۱۶ يونيو ۲۰۲۶ یازده محل عمومی را فهرست می‌کند: آلاسکا، بحرین، کیپ‌تاون، دوبو، هاوایی، ایرلند، اوهایو، اورگن، پونتا آرناس، سنگاپور و استکهلم.",
+              "en": "AWS documentation dated 16 June 2026 lists eleven public locations: Alaska, Bahrain, Cape Town, Dubbo, Hawaii, Ireland, Ohio, Oregon, Punta Arenas, Singapore and Stockholm.",
+              "ar": "تسرد وثائق AWS بتاريخ 16 يونيو 2026 أحد عشر موقعاً عاماً: ألاسكا والبحرين وكيب تاون ودوبو وهاواي وأيرلندا وأوهايو وأوريغون وبونتا أريناس وسنغافورة وستوكهولم.",
+              "kind": "technical",
+              "source_ids": [
+                "aws_locations"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "AWS تصریح می‌کند بعضی سایت‌ها از منطقه ابری که به آن متصل‌اند در مکان فیزیکی دیگری قرار دارند. همچنین مکان و قابلیت آنتن‌های اختصاصی منتشر نمی‌شود. پشتیبانی منابع آنتن در سئول از ۱۶ ژوئن ۲۰۲۶ متوقف شده است.",
+              "en": "AWS notes that some ground stations are physically outside the AWS Region to which they are connected. Dedicated-antenna locations and capabilities are not publicly disclosed. Seoul antenna resources are no longer supported as of 16 June 2026.",
+              "ar": "توضح AWS أن بعض المحطات تقع فعلياً خارج منطقة AWS المرتبطة بها. كما لا تُنشر مواقع وقدرات الهوائيات المخصصة. وتوقفت موارد الهوائيات في سيول اعتباراً من 16 يونيو 2026.",
+              "kind": "technical",
+              "source_ids": [
+                "aws_locations"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "capacity",
+          "fa": "محدودیت داده و ظرفیت",
+          "en": "Data & capacity limits",
+          "ar": "حدود البيانات والسعة",
+          "items": [
+            {
+              "fa": "ظرفیت قابل رزرو به محل، آنتن و برنامه زمانی مشتری وابسته است. برای رسپهر نباید از برچسب منطقه‌ای مانند «Alaska» مختصات شهر یا مرکز ایالت ساخت؛ مختصات دقیق آنتن باید از منبع مستقل و مجاز تأیید شود.",
+              "en": "Reservable capacity depends on the location, antenna and customer schedule. RASPEHR must not infer a city or state-centre coordinate from a regional label such as “Alaska”; exact antenna coordinates require an independent authorized source.",
+              "ar": "تعتمد السعة القابلة للحجز على الموقع والهوائي وجدول العميل. ولا ينبغي لـRASPEHR استنتاج إحداثيات مدينة أو مركز ولاية من تسمية إقليمية مثل «ألاسكا»؛ بل يلزم مصدر مستقل ومصرح به لإحداثيات الهوائي.",
+              "kind": "technical",
+              "source_ids": [
+                "aws_locations",
+                "aws_api"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "clients",
+          "fa": "ارتباطات عملیاتی",
+          "en": "Operational relationships",
+          "ar": "الروابط التشغيلية",
+          "items": [
+            {
+              "fa": "AWS Ground Station را می‌توان به‌عنوان ارائه‌دهنده خدمات ابری در شناسنامه ماهواره‌ها و اپراتورهای استفاده‌کننده از شبکه ثبت کرد. رابطه آن با ایستگاه‌های شریک باید از رابطه مالکیت تفکیک شود.",
+              "en": "AWS Ground Station can be linked as a cloud ground-service provider in satellite and operator profiles. Its relationships with partner sites must be distinguished from ownership.",
+              "ar": "يمكن ربط AWS Ground Station كمزود خدمة أرضية سحابية في ملفات الأقمار والمشغلين. ويجب تمييز علاقاتها بمحطات الشركاء عن الملكية.",
+              "kind": "technical",
+              "source_ids": [
+                "aws_overview",
+                "aws_locations"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "مکان‌های عمومی",
+            "en": "Public locations",
+            "ar": "المواقع العامة"
+          },
+          "value": {
+            "fa": "۱۱ محل",
+            "en": "11 locations",
+            "ar": "11 موقعاً"
+          },
+          "note": {
+            "fa": "طبق مستند رسمی ۱۶ ژوئن ۲۰۲۶.",
+            "en": "According to official documentation dated 16 June 2026.",
+            "ar": "وفق الوثائق الرسمية بتاريخ 16 يونيو 2026."
+          },
+          "source_ids": [
+            "aws_locations"
+          ]
+        },
+        {
+          "label": {
+            "fa": "سئول",
+            "en": "Seoul",
+            "ar": "سيول"
+          },
+          "value": {
+            "fa": "پشتیبانی متوقف",
+            "en": "No longer supported",
+            "ar": "توقف الدعم"
+          },
+          "note": {
+            "fa": "منابع آنتن سئول از ۱۶ ژوئن ۲۰۲۶ پشتیبانی نمی‌شوند.",
+            "en": "Seoul antenna resources are unsupported since 16 June 2026.",
+            "ar": "لم تعد موارد هوائيات سيول مدعومة منذ 16 يونيو 2026."
+          },
+          "source_ids": [
+            "aws_locations"
+          ]
+        },
+        {
+          "label": {
+            "fa": "آنتن اختصاصی",
+            "en": "Dedicated antennas",
+            "ar": "الهوائيات المخصصة"
+          },
+          "value": {
+            "fa": "مکان منتشرنشده",
+            "en": "Locations undisclosed",
+            "ar": "المواقع غير معلنة"
+          },
+          "note": {
+            "fa": "AWS مکان و قابلیت آنتن‌های اختصاصی را عمومی نمی‌کند.",
+            "en": "AWS does not publicly disclose dedicated-antenna locations and capabilities.",
+            "ar": "لا تنشر AWS مواقع وقدرات الهوائيات المخصصة."
+          },
+          "source_ids": [
+            "aws_locations"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": true,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "شناسنامه سه‌زبانه بر پایه منابع رسمی پیوندشده تهیه شده است. این رکورد نماینده ارائه‌دهنده خدمات است، نه مالکیت همه ایستگاه‌های شبکه؛ مختصات شرکت نیز در سطح دفتر مرکزی/محل معرفی‌شده و تقریبی است.",
+        "en": "Trilingual dossier based on linked official sources. This record represents the service provider, not ownership of every network station; the company coordinate is an approximate headquarters/provider-site reference.",
+        "ar": "ملف ثلاثي اللغة يستند إلى المصادر الرسمية المرتبطة. يمثل هذا السجل مزود الخدمة، لا ملكية جميع محطات الشبكة؛ وإحداثيات الشركة تقريبية على مستوى المقر أو الموقع المعلن."
+      }
+    },
+    "fa_d": "AWS Ground Station خدمت مدیریت‌شده آمازون برای دریافت و ارسال داده میان ماهواره و زیرساخت ابری AWS است. کاربر می‌تواند زمان آنتن را رزرو کند، فرمان ارسال کند و داده تله‌متری یا محموله را به خدمات پردازشی و ذخیره‌سازی ابری منتقل کند. مکان‌های عمومی AWS نام منطقه‌ای دارند و نباید بدون مختصات آنتن به نشانگر دقیق تبدیل شوند.",
+    "en_d": "AWS Ground Station is Amazon’s managed service for communicating with satellites and moving data into AWS cloud infrastructure. Customers can reserve antenna time, send commands and route telemetry or payload data to cloud processing and storage. Public AWS location labels are regional and must not be plotted as exact antenna coordinates.",
+    "ar_d": "AWS Ground Station خدمة مُدارة من أمازون للاتصال بالأقمار ونقل البيانات إلى البنية السحابية لـAWS. ويمكن للعملاء حجز وقت الهوائي وإرسال الأوامر ونقل القياس عن بعد أو بيانات الحمولة إلى المعالجة والتخزين السحابي. وتسميات المواقع العامة إقليمية ولا ينبغي تحويلها إلى إحداثيات دقيقة للهوائيات.",
+    "logo": "assets/img/orbita-logo/raspehr-gs-aws-ground-station-mark.svg",
+    "logo_kind": "orbita_editorial_nonofficial"
+  },
+  {
+    "id": "raspehr-gs-viasat-real-time-earth",
+    "en": "Viasat Real-Time Earth",
+    "fa": "ویاسات ریل‌تایم ارث",
+    "ar": "فيا سات ريل تايم إيرث",
+    "country": "United States",
+    "country_fa": "ایالات متحده آمریکا",
+    "country_ar": "الولايات المتحدة",
+    "city": "Carlsbad, California",
+    "city_fa": "کارلزبد، کالیفرنیا",
+    "city_ar": "كارلسباد، كاليفورنيا",
+    "lat": 33.1581,
+    "lon": -117.3506,
+    "site": "https://www.viasat.com/government/space/real-time-earth/",
+    "parent": "Viasat, Inc. — Real-Time Earth service line",
+    "map": {
+      "fa": "نشانگر، مرجع تقریبی دفتر مرکزی یا محل معرفی‌شده ارائه‌دهنده است و مختصات آنتن‌های شبکه را نشان نمی‌دهد. سایت‌های فیزیکی باید به‌صورت رکوردهای مستقل ثبت شوند.",
+      "en": "The marker is an approximate corporate-headquarters or stated-provider-site reference, not the coordinates of the provider’s network antennas. Physical stations should be recorded separately.",
+      "ar": "تمثل العلامة موقعاً تقريبياً للمقر أو للموقع الذي يعلنه المزود، ولا تمثل إحداثيات هوائيات الشبكة. وينبغي تسجيل المحطات المادية بصورة مستقلة."
+    },
+    "cat": "ground_services",
+    "coordinate_precision": "corporate_hq_city_approximation",
+    "coordinates_are_exact_site_gps": false,
+    "org_type_fa": "ارائه‌دهنده خدمات بخش زمینی",
+    "org_type_en": "Ground-segment service provider",
+    "org_type_ar": "مزود خدمات القطاع الأرضي",
+    "brand_text_identifier": "VIA",
+    "map_action": "پروفایل خدمت Viasat در دفتر مرکزی Carlsbad؛ آنتن‌های ده‌گانه شبکه باید جداگانه با مالک/میزبان واقعی ثبت شوند.",
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "ground_services",
+      "summary": {
+        "fa": "Viasat Real-Time Earth خدمت شبکه زمینی مدیریت‌شده ویاسات برای ارتباط با ماهواره‌های مدار پایین، میانی و زمین‌آهنگ است. صفحه رسمی ده موقعیت آنتنی را با اندازه آنتن، مختصات و باندهای فرکانسی معرفی می‌کند. انتشار یک موقعیت توسط ویاسات به‌تنهایی مالکیت اختصاصی آن سایت را ثابت نمی‌کند و چند محل نیازمند تطبیق با اپراتور میزبان هستند.",
+        "en": "Viasat Real-Time Earth is Viasat’s managed ground-network service for LEO, MEO and GEO satellite communications. Its official page lists ten antenna locations with sizes, coordinates and frequency bands. A site being listed by Viasat does not by itself prove exclusive ownership; several locations require host-operator reconciliation.",
+        "ar": "Viasat Real-Time Earth خدمة الشبكة الأرضية المُدارة من Viasat للاتصال بأقمار LEO وMEO وGEO. وتعرض الصفحة الرسمية عشرة مواقع للهوائيات مع أحجامها وإحداثياتها ونطاقاتها الترددية. ولا يثبت إدراج موقع بواسطة Viasat ملكيته الحصرية؛ إذ تتطلب عدة مواقع مطابقة مع المشغل المضيف."
+      },
+      "sources": [
+        {
+          "id": "viasat_rte",
+          "title": "Viasat Real-Time Earth — network sites and antenna specifications",
+          "url": "https://www.viasat.com/government/space/real-time-earth/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "viasat_contact",
+          "title": "Viasat headquarters and contact",
+          "url": "https://www.viasat.com/contact/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "viasat_10k",
+          "title": "Viasat FY2026 Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312526248290/vsat-20260331.htm",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "شناسنامه و ماهیت خدمت",
+          "en": "Identity & service nature",
+          "ar": "التعريف وطبيعة الخدمة",
+          "items": [
+            {
+              "fa": "Viasat Real-Time Earth خط خدماتی در مجموعه Viasat است، نه یک شرکت حقوقی مستقل. دفتر مرکزی شرکت مادر در Carlsbad کالیفرنیا قرار دارد؛ نقطه دفتر مرکزی نباید با آنتن‌های شبکه اشتباه گرفته شود.",
+              "en": "Viasat Real-Time Earth is a service line within Viasat, not a separate legal company. The parent company’s headquarters is in Carlsbad, California; this corporate point must not be confused with network antennas.",
+              "ar": "Viasat Real-Time Earth خط خدمات ضمن مجموعة Viasat وليست شركة قانونية مستقلة. يقع المقر الرئيسي للشركة الأم في كارلسباد بكاليفورنيا؛ ويجب عدم الخلط بين نقطة المقر وهوائيات الشبكة.",
+              "kind": "technical",
+              "source_ids": [
+                "viasat_contact",
+                "viasat_10k"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "خدمت بر اتصال کم‌تأخیر و دسترسی جهانی برای مأموریت‌های مدار پایین، میانی و زمین‌آهنگ تمرکز دارد.",
+              "en": "The service focuses on low-latency connectivity and global access for LEO, MEO and GEO missions.",
+              "ar": "تركز الخدمة على الاتصال منخفض التأخير والوصول العالمي لمهمات المدارات المنخفضة والمتوسطة والمتزامنة مع الأرض.",
+              "kind": "technical",
+              "source_ids": [
+                "viasat_rte"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "services",
+          "fa": "خدمات و تجهیزات",
+          "en": "Services & equipment",
+          "ar": "الخدمات والمعدات",
+          "items": [
+            {
+              "fa": "شبکه Real-Time Earth برای تله‌متری و فرمان، دریافت داده محموله و انتقال داده با تأخیر کم طراحی شده است. اندازه آنتن‌ها و باندهای اعلام‌شده در هر سایت متفاوت است.",
+              "en": "The Real-Time Earth network supports TT&C, payload-data downlink and low-latency data delivery. Antenna sizes and advertised bands vary by site.",
+              "ar": "تدعم شبكة Real-Time Earth القياس والتحكم وتنزيل بيانات الحمولات وتسليم البيانات بزمن تأخير منخفض. وتختلف أحجام الهوائيات والنطاقات المعلنة بين المواقع.",
+              "kind": "technical",
+              "source_ids": [
+                "viasat_rte"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "در صفحه رسمی، باندهای L، S، X و Ka و در برخی سایت‌ها ترکیب‌های چندبانده معرفی شده‌اند. این مشخصات باید به همان آنتن مشخص نسبت داده شوند و به کل شبکه تعمیم داده نشوند.",
+              "en": "The official page lists L, S, X and Ka bands, including multiband combinations at selected sites. These specifications must remain attached to the specific antenna and not be generalized to the entire network.",
+              "ar": "تسرد الصفحة الرسمية نطاقات L وS وX وKa، بما في ذلك تركيبات متعددة النطاقات في مواقع مختارة. ويجب ربط المواصفات بالهوائي المحدد وعدم تعميمها على الشبكة كلها.",
+              "kind": "technical",
+              "source_ids": [
+                "viasat_rte"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و پوشش",
+          "en": "Network & footprint",
+          "ar": "الشبكة والتغطية",
+          "items": [
+            {
+              "fa": "ده موقع منتشرشده عبارت‌اند از Accra، Alice Springs، Córdoba، Fairbanks، Guildford، Hokkaido، Pretoria، Pendergrass، Piteå وUshuaia. صفحه رسمی برای هرکدام مختصات و مشخصات آنتن ارائه می‌کند.",
+              "en": "The ten published locations are Accra, Alice Springs, Córdoba, Fairbanks, Guildford, Hokkaido, Pretoria, Pendergrass, Piteå and Ushuaia. The official page provides coordinates and antenna specifications for each.",
+              "ar": "المواقع العشرة المنشورة هي أكرا وأليس سبرينغز وقرطبة وفيربانكس وغيلدفورد وهوكايدو وبندرغراس وبيتيو وأوشوايا وبريتوريا. وتوفر الصفحة الرسمية إحداثيات ومواصفات الهوائيات لكل موقع.",
+              "kind": "technical",
+              "source_ids": [
+                "viasat_rte"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "برخی سایت‌ها در زیرساخت شریک یا میزبان قرار دارند. Córdoba صراحتاً با CONAE/VENG معرفی شده و مختصات Pretoria با Hartebeesthoek/SANSA بسیار نزدیک است؛ این دو مورد پیش از ایجاد نشانگر باید با اپراتور سایت تطبیق داده شوند.",
+              "en": "Some sites operate on partner or host infrastructure. Córdoba is explicitly identified with CONAE/VENG, and the published Pretoria coordinates are very close to SANSA Hartebeesthoek; both require host-operator reconciliation before creating markers.",
+              "ar": "تعمل بعض المواقع على بنية شركاء أو مضيفين. ويُذكر موقع قرطبة صراحةً مع CONAE/VENG، كما أن إحداثيات بريتوريا المنشورة قريبة جداً من Hartebeesthoek التابعة لـSANSA؛ لذا يلزم التحقق من المشغل المضيف قبل إنشاء العلامات.",
+              "kind": "technical",
+              "source_ids": [
+                "viasat_rte"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "capacity",
+          "fa": "عملکرد و ظرفیت",
+          "en": "Capability & capacity",
+          "ar": "القدرات والسعة",
+          "items": [
+            {
+              "fa": "نمونه‌های منتشرشده شامل آنتن‌های ۵٫۴ و۷٫۳ متری هستند؛ برخی سایت‌ها دو آنتن دارند. قابلیت عملیاتی به باند، توان فرستنده، حساسیت گیرنده و پیکربندی همان سایت وابسته است.",
+              "en": "Published examples include 5.4 m and 7.3 m antennas; some sites list two antennas. Operational capability depends on band, transmitter power, receiver sensitivity and the configuration of each site.",
+              "ar": "تشمل الأمثلة المنشورة هوائيات بقطري 5.4 و7.3 أمتار، وتضم بعض المواقع هوائيين. وتعتمد القدرة التشغيلية على النطاق وقدرة الإرسال وحساسية الاستقبال وتكوين كل موقع.",
+              "kind": "technical",
+              "source_ids": [
+                "viasat_rte"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "clients",
+          "fa": "ارتباطات عملیاتی",
+          "en": "Operational relationships",
+          "ar": "الروابط التشغيلية",
+          "items": [
+            {
+              "fa": "شبکه می‌تواند به‌عنوان زیرساخت زمینی برای مأموریت‌های دولتی و تجاری استفاده شود؛ اما برای هر سایت باید رابطه میان مالک، میزبان، اپراتور آنتن و ارائه‌دهنده خدمت جداگانه ثبت شود.",
+              "en": "The network can support government and commercial missions, but each site record should distinguish the asset owner, host, antenna operator and service provider.",
+              "ar": "يمكن للشبكة دعم المهمات الحكومية والتجارية، لكن يجب أن يميز سجل كل موقع بين مالك الأصل والمضيف ومشغل الهوائي ومزود الخدمة.",
+              "kind": "technical",
+              "source_ids": [
+                "viasat_rte"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "سایت‌های منتشرشده",
+            "en": "Published sites",
+            "ar": "المواقع المنشورة"
+          },
+          "value": {
+            "fa": "۱۰",
+            "en": "10",
+            "ar": "10"
+          },
+          "note": {
+            "fa": "فهرست رسمی Real-Time Earth.",
+            "en": "Official Real-Time Earth list.",
+            "ar": "قائمة Real-Time Earth الرسمية."
+          },
+          "source_ids": [
+            "viasat_rte"
+          ]
+        },
+        {
+          "label": {
+            "fa": "اندازه‌های نمونه آنتن",
+            "en": "Example antenna sizes",
+            "ar": "أحجام الهوائيات النموذجية"
+          },
+          "value": {
+            "fa": "۵٫۴ و۷٫۳ متر",
+            "en": "5.4 m and 7.3 m",
+            "ar": "5.4 و7.3 متر"
+          },
+          "note": {
+            "fa": "مشخصات وابسته به سایت.",
+            "en": "Site-specific specifications.",
+            "ar": "مواصفات خاصة بكل موقع."
+          },
+          "source_ids": [
+            "viasat_rte"
+          ]
+        },
+        {
+          "label": {
+            "fa": "دفتر مرکزی",
+            "en": "Headquarters",
+            "ar": "المقر الرئيسي"
+          },
+          "value": {
+            "fa": "Carlsbad، کالیفرنیا",
+            "en": "Carlsbad, California",
+            "ar": "كارلسباد، كاليفورنيا"
+          },
+          "note": {
+            "fa": "نشانی رسمی Viasat, Inc.",
+            "en": "Official Viasat, Inc. address.",
+            "ar": "العنوان الرسمي لشركة Viasat, Inc."
+          },
+          "source_ids": [
+            "viasat_contact"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": true,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "شناسنامه سه‌زبانه بر پایه منابع رسمی پیوندشده تهیه شده است. این رکورد نماینده ارائه‌دهنده خدمات است، نه مالکیت همه ایستگاه‌های شبکه؛ مختصات شرکت نیز در سطح دفتر مرکزی/محل معرفی‌شده و تقریبی است.",
+        "en": "Trilingual dossier based on linked official sources. This record represents the service provider, not ownership of every network station; the company coordinate is an approximate headquarters/provider-site reference.",
+        "ar": "ملف ثلاثي اللغة يستند إلى المصادر الرسمية المرتبطة. يمثل هذا السجل مزود الخدمة، لا ملكية جميع محطات الشبكة؛ وإحداثيات الشركة تقريبية على مستوى المقر أو الموقع المعلن."
+      }
+    },
+    "fa_d": "Viasat Real-Time Earth خدمت شبکه زمینی مدیریت‌شده ویاسات برای ارتباط با ماهواره‌های مدار پایین، میانی و زمین‌آهنگ است. صفحه رسمی ده موقعیت آنتنی را با اندازه آنتن، مختصات و باندهای فرکانسی معرفی می‌کند. انتشار یک موقعیت توسط ویاسات به‌تنهایی مالکیت اختصاصی آن سایت را ثابت نمی‌کند و چند محل نیازمند تطبیق با اپراتور میزبان هستند.",
+    "en_d": "Viasat Real-Time Earth is Viasat’s managed ground-network service for LEO, MEO and GEO satellite communications. Its official page lists ten antenna locations with sizes, coordinates and frequency bands. A site being listed by Viasat does not by itself prove exclusive ownership; several locations require host-operator reconciliation.",
+    "ar_d": "Viasat Real-Time Earth خدمة الشبكة الأرضية المُدارة من Viasat للاتصال بأقمار LEO وMEO وGEO. وتعرض الصفحة الرسمية عشرة مواقع للهوائيات مع أحجامها وإحداثياتها ونطاقاتها الترددية. ولا يثبت إدراج موقع بواسطة Viasat ملكيته الحصرية؛ إذ تتطلب عدة مواقع مطابقة مع المشغل المضيف.",
+    "logo": "assets/img/orbita-logo/raspehr-gs-viasat-real-time-earth-mark.svg",
+    "logo_kind": "orbita_editorial_nonofficial"
+  },
+  {
+    "id": "raspehr-gs-ssc-space",
+    "en": "SSC Space AB",
+    "fa": "شرکت فضایی اس‌اس‌سی",
+    "ar": "شركة SSC Space",
+    "country": "Sweden",
+    "country_fa": "سوئد",
+    "country_ar": "السويد",
+    "city": "Solna, Stockholm County",
+    "city_fa": "سولنا، استان استکهلم",
+    "city_ar": "سولنا، مقاطعة ستوكهولم",
+    "lat": 59.36,
+    "lon": 18.0,
+    "site": "https://sscspace.com/",
+    "parent": "Swedish Space Corporation (SSC)",
+    "map": {
+      "fa": "نشانگر، مرجع تقریبی دفتر مرکزی یا محل معرفی‌شده ارائه‌دهنده است و مختصات آنتن‌های شبکه را نشان نمی‌دهد. سایت‌های فیزیکی باید به‌صورت رکوردهای مستقل ثبت شوند.",
+      "en": "The marker is an approximate corporate-headquarters or stated-provider-site reference, not the coordinates of the provider’s network antennas. Physical stations should be recorded separately.",
+      "ar": "تمثل العلامة موقعاً تقريبياً للمقر أو للموقع الذي يعلنه المزود، ولا تمثل إحداثيات هوائيات الشبكة. وينبغي تسجيل المحطات المادية بصورة مستقلة."
+    },
+    "cat": "ground_services",
+    "coordinate_precision": "corporate_hq_city_approximation",
+    "coordinates_are_exact_site_gps": false,
+    "org_type_fa": "ارائه‌دهنده خدمات بخش زمینی",
+    "org_type_en": "Ground-segment service provider",
+    "org_type_ar": "مزود خدمات القطاع الأرضي",
+    "brand_text_identifier": "SSC",
+    "map_action": "نشانگر دفتر مرکزی Solna؛ سایت‌های فیزیکی شبکه SSC باید جداگانه ثبت و به اپراتور/مالک واقعی متصل شوند.",
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "ground_services",
+      "summary": {
+        "fa": "SSC Space بازوی خدمات زمینی و عملیات فضایی شرکت دولتی سوئدی SSC است. این مجموعه خدمات چرخه عمر مأموریت از مرحله پرتاب و ورود به مدار تا عملیات مداری، ارتباطات قمری، پیوندهای اپتیکی، میزبانی آنتن و خدمات تلپورت را عرضه می‌کند. شبکه آن از ایستگاه‌های عرض بالا و پایین و ظرفیت شرکای شبکه‌ای تشکیل شده است.",
+        "en": "SSC Space is the ground-services and space-operations business of Sweden’s Swedish Space Corporation. It offers mission-lifecycle services from launch and early orbit through on-orbit operations, lunar communications, optical links, antenna hosting and teleport services. Its footprint combines high- and low-latitude stations with partner-network capacity.",
+        "ar": "تُعد SSC Space ذراع الخدمات الأرضية والعمليات الفضائية لشركة SSC السويدية. وتقدم خدمات دورة حياة المهمة من الإطلاق والمرحلة المدارية المبكرة إلى العمليات المدارية والاتصالات القمرية والروابط البصرية واستضافة الهوائيات وخدمات الاتصالات الأرضية. وتجمع شبكتها بين محطات خطوط العرض العالية والمنخفضة وسعة الشركاء."
+      },
+      "sources": [
+        {
+          "id": "ssc_services",
+          "title": "SSC Space — Ground Station Services",
+          "url": "https://sscspace.com/services/satellite-ground-stations/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "ssc_contact",
+          "title": "SSC Space — Contact and head office",
+          "url": "https://sscspace.com/contact/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "ssc_company",
+          "title": "SSC Space — Company overview",
+          "url": "https://sscspace.com/about/the-company/ssc-space-at-a-glance/",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "شناسنامه و مدل کسب‌وکار",
+          "en": "Identity & business model",
+          "ar": "التعريف ونموذج الأعمال",
+          "items": [
+            {
+              "fa": "دفتر مرکزی SSC Space AB در سولنا سوئد قرار دارد. SSC یک مجموعه خدماتی جهانی است و دفتر مرکزی آن نباید به‌عنوان مختصات یک ایستگاه زمینی نمایش داده شود.",
+              "en": "SSC Space AB lists its head office in Solna, Sweden. SSC is a global service provider, and its headquarters must not be shown as the coordinate of a ground station.",
+              "ar": "تدرج SSC Space AB مقرها الرئيسي في سولنا بالسويد. وSSC مزود خدمات عالمي، لذلك لا ينبغي عرض مقرها بوصفه إحداثيات محطة أرضية.",
+              "kind": "technical",
+              "source_ids": [
+                "ssc_contact"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "این شرکت از طریق زیرساخت خود و همکاری با شرکای محلی، دسترسی زمینی برای اپراتورهای ماهواره و ارائه‌دهندگان خدمات پرتاب فراهم می‌کند.",
+              "en": "The company uses its own infrastructure and local partnerships to provide ground access for satellite operators and launch-service providers.",
+              "ar": "تستخدم الشركة بنيتها التحتية وشراكاتها المحلية لتوفير الوصول الأرضي لمشغلي الأقمار ومقدمي خدمات الإطلاق.",
+              "kind": "technical",
+              "source_ids": [
+                "ssc_services"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "services",
+          "fa": "محصولات و خدمات",
+          "en": "Products & services",
+          "ar": "المنتجات والخدمات",
+          "items": [
+            {
+              "fa": "سبد خدمات شامل LEOP، دسترسی اقتصادی برای ماهواره‌های مدار پایین، خدمات ارتباطی حین عملیات مداری، ارتباطات قمری، ارتباطات اپتیکی، میزبانی آنتن و خدمات تلپورت است.",
+              "en": "The portfolio includes LEOP, cost-effective access for LEO spacecraft, on-orbit communications, lunar services, optical communications, antenna hosting and teleport services.",
+              "ar": "تشمل المحفظة خدمات LEOP والوصول الاقتصادي لمركبات المدار المنخفض والاتصالات أثناء التشغيل المداري والخدمات القمرية والاتصالات البصرية واستضافة الهوائيات وخدمات التليبورت.",
+              "kind": "technical",
+              "source_ids": [
+                "ssc_services"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "در خدمات میزبانی، SSC می‌تواند از طراحی و نصب آنتن تا عملیات و نگهداری زیرساخت مشتری پشتیبانی کند. این مدل با مالکیت SSC بر آنتن مشتری یکسان نیست.",
+              "en": "For hosting services, SSC can support antenna design, installation, operations and maintenance for customer infrastructure. This does not imply SSC owns the customer antenna.",
+              "ar": "في خدمات الاستضافة يمكن لـSSC دعم تصميم هوائيات العميل وتركيبها وتشغيلها وصيانتها. ولا يعني ذلك أن SSC تملك هوائي العميل.",
+              "kind": "technical",
+              "source_ids": [
+                "ssc_services"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و پوشش",
+          "en": "Network & footprint",
+          "ar": "الشبكة والتغطية",
+          "items": [
+            {
+              "fa": "شبکه جهانی SSC برای پوشش مدارهای مختلف از ایستگاه‌های واقع در عرض‌های جغرافیایی بالا و پایین استفاده می‌کند و خدمات را برای مأموریت‌های LEO تا ماه و اعماق فضا معرفی کرده است.",
+              "en": "SSC’s global network uses high- and low-latitude stations to support multiple orbital regimes, with services described for missions from LEO to lunar and deep-space environments.",
+              "ar": "تستخدم شبكة SSC العالمية محطات في خطوط العرض العالية والمنخفضة لدعم مدارات متعددة، وتعرض خدمات لمهمات من المدار المنخفض إلى القمر والفضاء العميق.",
+              "kind": "technical",
+              "source_ids": [
+                "ssc_services"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "صفحه رسمی تماس، سایت‌ها و دفاتر SSC را در چند کشور فهرست می‌کند. در رسپهر باید فقط تأسیسات فیزیکی تأییدشده به‌عنوان نشانگر ثبت شوند و دفاتر اداری از سایت‌های آنتنی جدا بمانند.",
+              "en": "SSC’s official contact page lists sites and offices in several countries. RASPEHR should map only verified physical facilities as station markers and keep administrative offices distinct from antenna sites.",
+              "ar": "تسرد صفحة الاتصال الرسمية مواقع ومكاتب SSC في عدة دول. وينبغي لـRASPEHR رسم المنشآت الفعلية المؤكدة فقط كمحطات، مع فصل المكاتب الإدارية عن مواقع الهوائيات.",
+              "kind": "technical",
+              "source_ids": [
+                "ssc_contact"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "capacity",
+          "fa": "عملکرد و ظرفیت",
+          "en": "Capability & capacity",
+          "ar": "القدرات والسعة",
+          "items": [
+            {
+              "fa": "توانمندی‌های شبکه شامل پشتیبانی TT&C، دریافت داده محموله، ارتباطات اپتیکی و خدمات مأموریت‌های قمری است. نرخ داده یا تعداد آنتن باید برای هر سایت و محصول جداگانه ثبت شود.",
+              "en": "Network capabilities include TT&C, payload-data downlink, optical communications and lunar-mission services. Data rates and antenna counts should be recorded per site and product rather than generalized.",
+              "ar": "تشمل قدرات الشبكة القياس والتحكم وتنزيل بيانات الحمولات والاتصالات البصرية وخدمات المهمات القمرية. وينبغي تسجيل معدلات البيانات وأعداد الهوائيات لكل موقع ومنتج على حدة.",
+              "kind": "technical",
+              "source_ids": [
+                "ssc_services"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "clients",
+          "fa": "ارتباطات عملیاتی",
+          "en": "Operational relationships",
+          "ar": "الروابط التشغيلية",
+          "items": [
+            {
+              "fa": "SSC از اپراتورهای ماهواره و ارائه‌دهندگان پرتاب به‌عنوان گروه‌های مشتری خود نام می‌برد. برای رسپهر، رابطه هر سایت با شبکه SSC باید با نوع رابطه مالکیت، اپراتوری یا میزبانی مشخص شود.",
+              "en": "SSC identifies satellite operators and launch-service providers among its customer groups. In RASPEHR, each site’s relationship to SSC should be classified as ownership, operation or hosting.",
+              "ar": "تذكر SSC مشغلي الأقمار ومقدمي خدمات الإطلاق ضمن فئات عملائها. وفي RASPEHR ينبغي تصنيف علاقة كل موقع بـSSC إلى ملكية أو تشغيل أو استضافة.",
+              "kind": "technical",
+              "source_ids": [
+                "ssc_services",
+                "ssc_contact"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "دفتر مرکزی",
+            "en": "Head office",
+            "ar": "المقر الرئيسي"
+          },
+          "value": {
+            "fa": "سولنا، سوئد",
+            "en": "Solna, Sweden",
+            "ar": "سولنا، السويد"
+          },
+          "note": {
+            "fa": "نشانی رسمی SSC Space AB.",
+            "en": "Official SSC Space AB address.",
+            "ar": "العنوان الرسمي لـSSC Space AB."
+          },
+          "source_ids": [
+            "ssc_contact"
+          ]
+        },
+        {
+          "label": {
+            "fa": "خدمات چرخه مأموریت",
+            "en": "Mission lifecycle services",
+            "ar": "خدمات دورة المهمة"
+          },
+          "value": {
+            "fa": "LEOP تا خدمات قمری",
+            "en": "LEOP to lunar services",
+            "ar": "من LEOP إلى الخدمات القمرية"
+          },
+          "note": {
+            "fa": "سبد خدمات اعلام‌شده توسط SSC.",
+            "en": "SSC-listed service portfolio.",
+            "ar": "محفظة الخدمات المعلنة من SSC."
+          },
+          "source_ids": [
+            "ssc_services"
+          ]
+        },
+        {
+          "label": {
+            "fa": "انواع ارتباط",
+            "en": "Link types",
+            "ar": "أنواع الاتصالات"
+          },
+          "value": {
+            "fa": "RF و اپتیکی",
+            "en": "RF and optical",
+            "ar": "لاسلكية وبصرية"
+          },
+          "note": {
+            "fa": "شامل خدمات اپتیکی و باندهای رادیویی.",
+            "en": "Includes optical and RF services.",
+            "ar": "تشمل الخدمات البصرية والترددات الراديوية."
+          },
+          "source_ids": [
+            "ssc_services"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": true,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "شناسنامه سه‌زبانه بر پایه منابع رسمی پیوندشده تهیه شده است. این رکورد نماینده ارائه‌دهنده خدمات است، نه مالکیت همه ایستگاه‌های شبکه؛ مختصات شرکت نیز در سطح دفتر مرکزی/محل معرفی‌شده و تقریبی است.",
+        "en": "Trilingual dossier based on linked official sources. This record represents the service provider, not ownership of every network station; the company coordinate is an approximate headquarters/provider-site reference.",
+        "ar": "ملف ثلاثي اللغة يستند إلى المصادر الرسمية المرتبطة. يمثل هذا السجل مزود الخدمة، لا ملكية جميع محطات الشبكة؛ وإحداثيات الشركة تقريبية على مستوى المقر أو الموقع المعلن."
+      }
+    },
+    "fa_d": "SSC Space بازوی خدمات زمینی و عملیات فضایی شرکت دولتی سوئدی SSC است. این مجموعه خدمات چرخه عمر مأموریت از مرحله پرتاب و ورود به مدار تا عملیات مداری، ارتباطات قمری، پیوندهای اپتیکی، میزبانی آنتن و خدمات تلپورت را عرضه می‌کند. شبکه آن از ایستگاه‌های عرض بالا و پایین و ظرفیت شرکای شبکه‌ای تشکیل شده است.",
+    "en_d": "SSC Space is the ground-services and space-operations business of Sweden’s Swedish Space Corporation. It offers mission-lifecycle services from launch and early orbit through on-orbit operations, lunar communications, optical links, antenna hosting and teleport services. Its footprint combines high- and low-latitude stations with partner-network capacity.",
+    "ar_d": "تُعد SSC Space ذراع الخدمات الأرضية والعمليات الفضائية لشركة SSC السويدية. وتقدم خدمات دورة حياة المهمة من الإطلاق والمرحلة المدارية المبكرة إلى العمليات المدارية والاتصالات القمرية والروابط البصرية واستضافة الهوائيات وخدمات الاتصالات الأرضية. وتجمع شبكتها بين محطات خطوط العرض العالية والمنخفضة وسعة الشركاء.",
+    "linked_entities": [
+      "orbita-ssc-kiruna",
+      "orbita-ssc-santiago",
+      "orbita-ssc-dongara",
+      "orbita-ssc-south-point"
+    ],
+    "logo": "assets/img/orbita-logo/raspehr-gs-ssc-space-mark.svg",
+    "logo_kind": "orbita_editorial_nonofficial"
+  },
+  {
+    "id": "raspehr-gs-spaceit",
+    "en": "Spaceit OÜ",
+    "fa": "اسپیس‌آیت",
+    "ar": "سبيس آيت",
+    "country": "Estonia",
+    "country_fa": "استونی",
+    "country_ar": "إستونيا",
+    "city": "Tallinn",
+    "city_fa": "تالین",
+    "city_ar": "تالين",
+    "lat": 59.437,
+    "lon": 24.7536,
+    "site": "https://spaceit.eu/company/",
+    "parent": "Independent Estonian space-software and operations provider",
+    "map": {
+      "fa": "نشانگر، مرجع تقریبی دفتر مرکزی یا محل معرفی‌شده ارائه‌دهنده است و مختصات آنتن‌های شبکه را نشان نمی‌دهد. سایت‌های فیزیکی باید به‌صورت رکوردهای مستقل ثبت شوند.",
+      "en": "The marker is an approximate corporate-headquarters or stated-provider-site reference, not the coordinates of the provider’s network antennas. Physical stations should be recorded separately.",
+      "ar": "تمثل العلامة موقعاً تقريبياً للمقر أو للموقع الذي يعلنه المزود، ولا تمثل إحداثيات هوائيات الشبكة. وينبغي تسجيل المحطات المادية بصورة مستقلة."
+    },
+    "cat": "ground_services",
+    "coordinate_precision": "corporate_hq_city_approximation",
+    "coordinates_are_exact_site_gps": false,
+    "org_type_fa": "ارائه‌دهنده خدمات بخش زمینی",
+    "org_type_en": "Ground-segment service provider",
+    "org_type_ar": "مزود خدمات القطاع الأرضي",
+    "brand_text_identifier": "SPA",
+    "map_action": "نشانگر شرکت در تالین؛ Spaceit اپراتور یک آنتن فیزیکی واحد نیست.",
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "ground_services",
+      "summary": {
+        "fa": "Spaceit شرکت فناوری فضایی استونیایی است که نرم‌افزار کنترل مأموریت، خدمات Mission Control as a Service و بازار اتصال اپراتورهای ایستگاه زمینی به مأموریت‌های ماهواره‌ای را ارائه می‌کند. نقش آن عمدتاً نرم‌افزاری و واسط عملیاتی است؛ بنابراین نباید به‌عنوان مالک همه ایستگاه‌های متصل به بازار ثبت شود.",
+        "en": "Spaceit is an Estonian space-technology company offering mission-control software, Mission Control as a Service and a marketplace connecting ground-station operators with satellite missions. Its role is primarily software and operational orchestration, not ownership of all stations connected to its marketplace.",
+        "ar": "Spaceit شركة تكنولوجيا فضائية إستونية تقدم برمجيات التحكم بالمهمات وخدمة التحكم بالمهمة كخدمة وسوقاً يربط مشغلي المحطات الأرضية بمهمات الأقمار. ويتمثل دورها أساساً في البرمجيات والتنسيق التشغيلي، وليس ملكية جميع المحطات المتصلة بسوقها."
+      },
+      "sources": [
+        {
+          "id": "spaceit_company",
+          "title": "Spaceit — Company Profile",
+          "url": "https://spaceit.eu/company/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "spaceit_market",
+          "title": "Spaceit — Ground Station Marketplace",
+          "url": "https://spaceit.eu/services/marketplace/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "spaceit_home",
+          "title": "Spaceit — Services and MCS",
+          "url": "https://spaceit.eu/",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "شناسنامه و مدل کسب‌وکار",
+          "en": "Identity & business model",
+          "ar": "التعريف ونموذج الأعمال",
+          "items": [
+            {
+              "fa": "Spaceit یک شرکت استونیایی و برآمده از تجربه مأموریت ماهواره‌ای ESTCube-1 معرفی شده است. شرکت بر کاهش پیچیدگی عملیات ماهواره برای تیم‌های کوچک و متوسط تمرکز دارد.",
+              "en": "Spaceit describes itself as an Estonian company originating from the ESTCube-1 satellite mission experience. It focuses on reducing the operational complexity of satellite missions for smaller teams.",
+              "ar": "تقدم Spaceit نفسها كشركة إستونية نشأت من تجربة مهمة القمر ESTCube-1. وتركز على تقليل تعقيد تشغيل الأقمار للفرق الصغيرة والمتوسطة.",
+              "kind": "technical",
+              "source_ids": [
+                "spaceit_company"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "در معرفی رسمی، خدمات Spaceit ترکیبی از نرم‌افزار ابری، اتصال به شبکه جهانی ایستگاه‌های زمینی و خدمات مدیریت ماهواره است.",
+              "en": "Spaceit’s official profile describes a combination of cloud software, access to a global ground-station network and satellite-management services.",
+              "ar": "يصف الملف الرسمي لـSpaceit مزيجاً من البرمجيات السحابية والوصول إلى شبكة عالمية من المحطات الأرضية وخدمات إدارة الأقمار.",
+              "kind": "technical",
+              "source_ids": [
+                "spaceit_company"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "services",
+          "fa": "محصولات و خدمات",
+          "en": "Products & services",
+          "ar": "المنتجات والخدمات",
+          "items": [
+            {
+              "fa": "سامانه Mission Control System ابری برای برنامه‌ریزی و اجرای عملیات ماهواره و مدیریت ناوگان ارائه می‌شود. شرکت این خدمت را Mission Control as a Service معرفی می‌کند.",
+              "en": "Its cloud-based Mission Control System supports satellite operations planning and execution and fleet management. The company markets this as Mission Control as a Service.",
+              "ar": "يوفر نظام التحكم بالمهمة السحابي تخطيط عمليات الأقمار وتنفيذها وإدارة الأسطول. وتسوق الشركة هذه الخدمة باسم التحكم بالمهمة كخدمة.",
+              "kind": "technical",
+              "source_ids": [
+                "spaceit_company",
+                "spaceit_home"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "بازار خدمات ایستگاه زمینی به اپراتورها امکان می‌دهد ظرفیت بلااستفاده خود را عرضه کنند و مأموریت‌ها نیز از یک بستر برای یافتن و رزرو تماس با ایستگاه‌های شریک استفاده کنند.",
+              "en": "The ground-station marketplace lets operators offer unused capacity while satellite missions use one platform to discover and book contacts with partner stations.",
+              "ar": "يتيح سوق المحطات الأرضية للمشغلين عرض السعة غير المستخدمة، بينما تستخدم المهمات منصة واحدة لاكتشاف وحجز الاتصالات مع محطات الشركاء.",
+              "kind": "technical",
+              "source_ids": [
+                "spaceit_market"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و پوشش",
+          "en": "Network & footprint",
+          "ar": "الشبكة والتغطية",
+          "items": [
+            {
+              "fa": "Spaceit به شبکه جهانی ایستگاه‌های زمینی متصل است، اما این شبکه از دارایی‌های اپراتورهای مختلف تشکیل می‌شود. محل فیزیکی هر ایستگاه باید به مالک یا اپراتور آن متصل شود، نه به مختصات دفتر Spaceit.",
+              "en": "Spaceit connects to a global ground-station network composed of multiple operators’ assets. Each physical station must be linked to its owner or operator, not to Spaceit’s office coordinates.",
+              "ar": "ترتبط Spaceit بشبكة عالمية من المحطات الأرضية تتكون من أصول مشغلين متعددين. ويجب ربط كل محطة فعلية بمالكها أو مشغلها، لا بإحداثيات مكتب Spaceit.",
+              "kind": "technical",
+              "source_ids": [
+                "spaceit_market",
+                "spaceit_company"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "دفتر شرکت در تالین برای نشانگر هویت شرکت مناسب است، اما نباید به‌عنوان یک ایستگاه زمینی یا مرکز کنترل عملیاتی تلقی شود.",
+              "en": "The company’s Tallinn office can serve as its corporate identity point, but must not be interpreted as a ground station or operational control centre.",
+              "ar": "يمكن استخدام مكتب الشركة في تالين كنقطة تعريف للشركة، لكن لا ينبغي اعتباره محطة أرضية أو مركز تحكم تشغيلياً.",
+              "kind": "technical",
+              "source_ids": [
+                "spaceit_company"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "capacity",
+          "fa": "عملکرد و ظرفیت",
+          "en": "Capability & capacity",
+          "ar": "القدرات والسعة",
+          "items": [
+            {
+              "fa": "ظرفیت خدمت به تعداد ایستگاه‌های شریک، زمان‌های قابل رزرو، مدار ماهواره و سازگاری ارتباطی وابسته است. Spaceit مدل پرداخت متناسب با استفاده و دسترسی ابری را معرفی می‌کند؛ عدد ثابت سراسری برای ظرفیت شبکه در این پرونده ثبت نمی‌شود.",
+              "en": "Service capacity depends on partner-station availability, reservable passes, satellite orbit and link compatibility. Spaceit describes cloud access and pay-as-you-go pricing; no fixed global network-capacity figure is recorded here.",
+              "ar": "تعتمد سعة الخدمة على توفر محطات الشركاء والمرور القابل للحجز ومدار القمر وتوافق الوصلة. وتعرض Spaceit وصولاً سحابياً وتسعيراً حسب الاستخدام؛ ولا يُسجل هنا رقم ثابت للسعة العالمية.",
+              "kind": "technical",
+              "source_ids": [
+                "spaceit_company",
+                "spaceit_market"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "clients",
+          "fa": "مأموریت‌ها و ارتباطات",
+          "en": "Missions & operational links",
+          "ar": "المهمات والروابط التشغيلية",
+          "items": [
+            {
+              "fa": "شرکت به همکاری با ESA و شرکای بین‌المللی اشاره می‌کند و نقش خود را در مأموریت OPS-SAT ORIOLE استونی معرفی کرده است. جزئیات مشارکت باید به همان مأموریت و منبع رسمی متصل شود.",
+              "en": "The company describes cooperation with ESA and international partners and identifies a role in Estonia’s OPS-SAT ORIOLE mission. Any participation detail should be linked to the specific mission and official source.",
+              "ar": "تشير الشركة إلى تعاونها مع ESA وشركاء دوليين، وتذكر دوراً لها في مهمة OPS-SAT ORIOLE الإستونية. وينبغي ربط تفاصيل المشاركة بالمهمة المحددة ومصدر رسمي.",
+              "kind": "technical",
+              "source_ids": [
+                "spaceit_company"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "کشور",
+            "en": "Country",
+            "ar": "الدولة"
+          },
+          "value": {
+            "fa": "استونی",
+            "en": "Estonia",
+            "ar": "إستونيا"
+          },
+          "note": {
+            "fa": "شرکت فناوری فضایی مستقر در استونی.",
+            "en": "Estonian space-technology company.",
+            "ar": "شركة تكنولوجيا فضائية إستونية."
+          },
+          "source_ids": [
+            "spaceit_company"
+          ]
+        },
+        {
+          "label": {
+            "fa": "مدل اصلی",
+            "en": "Core model",
+            "ar": "النموذج الأساسي"
+          },
+          "value": {
+            "fa": "MCS as a Service",
+            "en": "Mission Control as a Service",
+            "ar": "التحكم بالمهمة كخدمة"
+          },
+          "note": {
+            "fa": "سامانه کنترل مأموریت ابری.",
+            "en": "Cloud-based mission-control system.",
+            "ar": "نظام تحكم بالمهمة سحابي."
+          },
+          "source_ids": [
+            "spaceit_company"
+          ]
+        },
+        {
+          "label": {
+            "fa": "بازار شبکه زمینی",
+            "en": "Ground network marketplace",
+            "ar": "سوق الشبكات الأرضية"
+          },
+          "value": {
+            "fa": "اتصال اپراتورها و مأموریت‌ها",
+            "en": "Connects operators and missions",
+            "ar": "يربط المشغلين بالمهمات"
+          },
+          "note": {
+            "fa": "بازار ظرفیت ایستگاه‌های شریک.",
+            "en": "Marketplace for partner-station capacity.",
+            "ar": "سوق لسعة محطات الشركاء."
+          },
+          "source_ids": [
+            "spaceit_market"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": true,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "شناسنامه سه‌زبانه بر پایه منابع رسمی پیوندشده تهیه شده است. این رکورد نماینده ارائه‌دهنده خدمات است، نه مالکیت همه ایستگاه‌های شبکه؛ مختصات شرکت نیز در سطح دفتر مرکزی/محل معرفی‌شده و تقریبی است.",
+        "en": "Trilingual dossier based on linked official sources. This record represents the service provider, not ownership of every network station; the company coordinate is an approximate headquarters/provider-site reference.",
+        "ar": "ملف ثلاثي اللغة يستند إلى المصادر الرسمية المرتبطة. يمثل هذا السجل مزود الخدمة، لا ملكية جميع محطات الشبكة؛ وإحداثيات الشركة تقريبية على مستوى المقر أو الموقع المعلن."
+      }
+    },
+    "fa_d": "Spaceit شرکت فناوری فضایی استونیایی است که نرم‌افزار کنترل مأموریت، خدمات Mission Control as a Service و بازار اتصال اپراتورهای ایستگاه زمینی به مأموریت‌های ماهواره‌ای را ارائه می‌کند. نقش آن عمدتاً نرم‌افزاری و واسط عملیاتی است؛ بنابراین نباید به‌عنوان مالک همه ایستگاه‌های متصل به بازار ثبت شود.",
+    "en_d": "Spaceit is an Estonian space-technology company offering mission-control software, Mission Control as a Service and a marketplace connecting ground-station operators with satellite missions. Its role is primarily software and operational orchestration, not ownership of all stations connected to its marketplace.",
+    "ar_d": "Spaceit شركة تكنولوجيا فضائية إستونية تقدم برمجيات التحكم بالمهمات وخدمة التحكم بالمهمة كخدمة وسوقاً يربط مشغلي المحطات الأرضية بمهمات الأقمار. ويتمثل دورها أساساً في البرمجيات والتنسيق التشغيلي، وليس ملكية جميع المحطات المتصلة بسوقها.",
+    "logo": "assets/img/orbita-logo/raspehr-gs-spaceit-mark.svg",
+    "logo_kind": "orbita_editorial_nonofficial"
+  },
+  {
+    "id": "raspehr-gs-telespazio",
+    "en": "Telespazio S.p.A.",
+    "fa": "تل‌اسپازیو",
+    "ar": "تيليسبازيو",
+    "country": "Italy",
+    "country_fa": "ایتالیا",
+    "country_ar": "إيطاليا",
+    "city": "Rome",
+    "city_fa": "رم",
+    "city_ar": "روما",
+    "lat": 41.9028,
+    "lon": 12.4964,
+    "site": "https://www.telespazio.com/",
+    "parent": "Leonardo / Thales space-services joint venture",
+    "map": {
+      "fa": "نشانگر، مرجع تقریبی دفتر مرکزی یا محل معرفی‌شده ارائه‌دهنده است و مختصات آنتن‌های شبکه را نشان نمی‌دهد. سایت‌های فیزیکی باید به‌صورت رکوردهای مستقل ثبت شوند.",
+      "en": "The marker is an approximate corporate-headquarters or stated-provider-site reference, not the coordinates of the provider’s network antennas. Physical stations should be recorded separately.",
+      "ar": "تمثل العلامة موقعاً تقريبياً للمقر أو للموقع الذي يعلنه المزود، ولا تمثل إحداثيات هوائيات الشبكة. وينبغي تسجيل المحطات المادية بصورة مستقلة."
+    },
+    "cat": "ground_services",
+    "coordinate_precision": "corporate_hq_city_approximation",
+    "coordinates_are_exact_site_gps": false,
+    "org_type_fa": "ارائه‌دهنده خدمات بخش زمینی",
+    "org_type_en": "Ground-segment service provider",
+    "org_type_ar": "مزود خدمات القطاع الأرضي",
+    "brand_text_identifier": "TEL",
+    "map_action": "نشانگر شرکت در رم به‌صورت تقریبی؛ مرکز عملیاتی مهم Fucino باید یک سایت فیزیکی جداگانه و مرتبط باشد.",
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "ground_services",
+      "summary": {
+        "fa": "تل‌اسپازیو شرکت خدمات فضایی ایتالیایی فعال در کنترل ماهواره، مدیریت مأموریت، عملیات بخش زمینی، ارتباطات و خدمات داده است. مرکز فضایی پیرو فانتی در فوچینو یکی از زیرساخت‌های شاخص آن است که ۱۷۰ آنتن و فعالیت‌هایی مانند کنترل ماهواره‌های COSMO-SkyMed و میزبانی مرکز کنترل گالیله GCC-I را دربر می‌گیرد. دفتر شرکت و سایت عملیاتی فوچینو باید در رسپهر دو موجودیت مکانی متفاوت باشند.",
+        "en": "Telespazio is an Italian space-services company active in satellite control, mission management, ground-segment operations, communications and data services. Its Piero Fanti Fucino Space Centre is a major facility with 170 antennas and functions including COSMO-SkyMed satellite control and hosting Galileo GCC-I. The corporate office and Fucino operational site must remain distinct locations in RASPEHR.",
+        "ar": "تيليسبازيو شركة خدمات فضائية إيطالية تعمل في التحكم بالأقمار وإدارة المهمات وتشغيل القطاع الأرضي والاتصالات وخدمات البيانات. ويُعد مركز بييرو فانتي الفضائي في فوشينو منشأة رئيسية تضم 170 هوائياً ووظائف منها التحكم بأقمار COSMO-SkyMed واستضافة مركز غاليليو GCC-I. ويجب الفصل في RASPEHR بين مقر الشركة وموقع فوشينو التشغيلي."
+      },
+      "sources": [
+        {
+          "id": "telespazio_fucino",
+          "title": "Telespazio Fucino Space Centre leaflet",
+          "url": "https://www.telespazio.com/documents/559023/8275824/Leaflet_Fucino_ENG.pdf?t=1645608415129",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "telespazio_ease",
+          "title": "EASE-GROUND by Telespazio",
+          "url": "https://ease-ground.telespazio.com/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "telespazio_gov",
+          "title": "Italian Ministry of Foreign Affairs — Fucino visit",
+          "url": "https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2025/07/il-vice-ministro-cirielli-visita-il-centro-spaziale-del-fucino/",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "شناسنامه و جایگاه شرکت",
+          "en": "Identity & company role",
+          "ar": "التعريف ودور الشركة",
+          "items": [
+            {
+              "fa": "تل‌اسپازیو ارائه‌دهنده خدمات فضایی و زمینی است و فعالیت آن تنها به مالکیت یا بهره‌برداری آنتن محدود نمی‌شود؛ طراحی و یکپارچه‌سازی بخش زمینی، کنترل ماهواره و مدیریت مأموریت را نیز پوشش می‌دهد.",
+              "en": "Telespazio is a space and ground-segment service provider; its activity extends beyond antenna ownership or operation to ground-segment design and integration, satellite control and mission management.",
+              "ar": "تيليسبازيو مزود خدمات فضائية وأرضية، ولا يقتصر نشاطها على ملكية الهوائيات أو تشغيلها، بل يشمل تصميم القطاع الأرضي وتكامله والتحكم بالأقمار وإدارة المهمات.",
+              "kind": "technical",
+              "source_ids": [
+                "telespazio_fucino"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "مرکز فضایی فوچینو از سال ۱۹۶۳ فعال است و باید در رسپهر به‌عنوان تأسیسات فیزیکی عملیاتی مرتبط با شرکت ثبت شود؛ دفتر مرکزی شرکت در رم موضوع جداگانه‌ای است.",
+              "en": "The Fucino Space Centre has been active since 1963 and should be recorded as a physical operational facility linked to the company; the company’s Rome office is a separate entity location.",
+              "ar": "يعمل مركز فوشينو الفضائي منذ عام 1963 وينبغي تسجيله في RASPEHR كمنشأة تشغيلية فعلية مرتبطة بالشركة؛ أما مكتب الشركة في روما فهو موقع منفصل.",
+              "kind": "technical",
+              "source_ids": [
+                "telespazio_fucino",
+                "telespazio_gov"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "services",
+          "fa": "محصولات و خدمات",
+          "en": "Products & services",
+          "ar": "المنتجات والخدمات",
+          "items": [
+            {
+              "fa": "خدمات فوچینو شامل کنترل درمداری ماهواره، TT&C، مدیریت مأموریت فضایی، ارتباطات ماهواره‌ای، تلویزیون و خدمات چندرسانه‌ای است.",
+              "en": "Fucino services include in-orbit satellite control, TT&C, space-mission management, satellite telecommunications, television and multimedia services.",
+              "ar": "تشمل خدمات فوشينو التحكم المداري بالأقمار وTT&C وإدارة المهمات الفضائية والاتصالات الساتلية والتلفزيون وخدمات الوسائط المتعددة.",
+              "kind": "technical",
+              "source_ids": [
+                "telespazio_fucino"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "راهکار EASE-GROUND محصول Ground-as-a-Service تل‌اسپازیو است و می‌تواند به‌صورت خدمت ابری یا سامانه خصوصی در محیط ابری یا محل مشتری پیاده‌سازی شود.",
+              "en": "EASE-GROUND is Telespazio’s Ground-as-a-Service solution and can be deployed as a cloud service or as a private system in the cloud or at customer premises.",
+              "ar": "يُعد EASE-GROUND حلاً من تيليسبازيو لخدمات القطاع الأرضي كخدمة، ويمكن نشره كخدمة سحابية أو كنظام خاص في السحابة أو لدى العميل.",
+              "kind": "technical",
+              "source_ids": [
+                "telespazio_ease"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و تأسیسات",
+          "en": "Network & facilities",
+          "ar": "الشبكة والمنشآت",
+          "items": [
+            {
+              "fa": "بروشور رسمی فوچینو از ۱۷۰ آنتن و مساحت حدود ۳۷۰ هزار مترمربع برای این مرکز خبر می‌دهد. این ارقام به مرکز فوچینو مربوط‌اند و نباید به کل شبکه تل‌اسپازیو تعمیم داده شوند.",
+              "en": "Telespazio’s Fucino brochure reports 170 antennas and an area of about 370,000 m² for that centre. These figures refer to Fucino and must not be generalized to Telespazio’s entire network.",
+              "ar": "يذكر كتيب فوشينو الرسمي 170 هوائياً ومساحة تقارب 370 ألف متر مربع للمركز. وتتعلق هذه الأرقام بفوشينو ولا ينبغي تعميمها على شبكة تيليسبازيو بأكملها.",
+              "kind": "technical",
+              "source_ids": [
+                "telespazio_fucino"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "فوچینو میزبان مرکز کنترل و برنامه‌ریزی مأموریت منظومه COSMO-SkyMed و یکی از دو مرکز کنترل ماهواره‌های گالیله است. برای نقشه، این مراکز عملکردی باید به همان پردیس فیزیکی فوچینو متصل شوند.",
+              "en": "Fucino hosts the COSMO-SkyMed mission planning and control centre and one of the two Galileo satellite control centres. In the map model, these functional centres should link to the same Fucino physical campus.",
+              "ar": "يستضيف فوشينو مركز تخطيط ومراقبة مهمة COSMO-SkyMed وأحد مركزي التحكم بأقمار غاليليو. وينبغي ربط هذه المراكز الوظيفية بالحرم الفعلي نفسه في فوشينو على الخريطة.",
+              "kind": "technical",
+              "source_ids": [
+                "telespazio_fucino",
+                "telespazio_gov"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "capacity",
+          "fa": "توانمندی و فناوری",
+          "en": "Capability & technology",
+          "ar": "القدرات والتقنية",
+          "items": [
+            {
+              "fa": "مرکز فوچینو خدمات کنترل ماهواره و عملیات مأموریت را با تیم‌های مهندسی و عملیاتی ارائه می‌کند. آمار نیروی انسانی بروشور قدیمی است و برای نمایش وضعیت جاری باید به‌روزرسانی شود.",
+              "en": "Fucino provides satellite-control and mission-operation services through engineering and operational teams. Staffing figures in the brochure are dated and should be refreshed before being shown as current.",
+              "ar": "يقدم فوشينو خدمات التحكم بالأقمار وتشغيل المهمات عبر فرق هندسية وتشغيلية. وأرقام العاملين في الكتيب قديمة وينبغي تحديثها قبل عرضها بوصفها حالية.",
+              "kind": "technical",
+              "source_ids": [
+                "telespazio_fucino"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "clients",
+          "fa": "مأموریت‌ها و ارتباطات",
+          "en": "Missions & operational links",
+          "ar": "المهمات والروابط التشغيلية",
+          "items": [
+            {
+              "fa": "میزبانی عملیات COSMO-SkyMed و مرکز Galileo GCC-I دو ارتباط مأموریتی مهم و مستند برای شناسنامه فوچینو هستند. GCC-D در Oberpfaffenhofen قرار دارد و نباید به فوچینو نسبت داده شود.",
+              "en": "Hosting COSMO-SkyMed operations and Galileo GCC-I are two important documented mission links for Fucino. GCC-D is located at Oberpfaffenhofen and must not be attributed to Fucino.",
+              "ar": "يُعد استضافة عمليات COSMO-SkyMed ومركز Galileo GCC-I رابطتين مهمتين موثقتين لفوشينو. أما GCC-D فيقع في Oberpfaffenhofen ولا ينبغي نسبته إلى فوشينو.",
+              "kind": "technical",
+              "source_ids": [
+                "telespazio_fucino",
+                "telespazio_gov"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "آغاز فعالیت فوچینو",
+            "en": "Fucino operations began",
+            "ar": "بدء تشغيل فوشينو"
+          },
+          "value": {
+            "fa": "۱۹۶۳",
+            "en": "1963",
+            "ar": "1963"
+          },
+          "note": {
+            "fa": "مرکز فضایی پیرو فانتی.",
+            "en": "Piero Fanti Space Centre.",
+            "ar": "مركز بييرو فانتي الفضائي."
+          },
+          "source_ids": [
+            "telespazio_fucino"
+          ]
+        },
+        {
+          "label": {
+            "fa": "آنتن‌های فوچینو",
+            "en": "Fucino antennas",
+            "ar": "هوائيات فوشينو"
+          },
+          "value": {
+            "fa": "۱۷۰",
+            "en": "170",
+            "ar": "170"
+          },
+          "note": {
+            "fa": "آمار بروشور رسمی مرکز.",
+            "en": "Official centre brochure figure.",
+            "ar": "رقم وارد في كتيب المركز الرسمي."
+          },
+          "source_ids": [
+            "telespazio_fucino"
+          ]
+        },
+        {
+          "label": {
+            "fa": "مساحت مرکز",
+            "en": "Centre area",
+            "ar": "مساحة المركز"
+          },
+          "value": {
+            "fa": "حدود ۳۷۰٬۰۰۰ مترمربع",
+            "en": "About 370,000 m²",
+            "ar": "نحو 370,000 متر مربع"
+          },
+          "note": {
+            "fa": "مربوط به سایت فوچینو، نه کل شرکت.",
+            "en": "Fucino site only, not the whole company.",
+            "ar": "خاص بموقع فوشينو لا بالشركة كلها."
+          },
+          "source_ids": [
+            "telespazio_fucino"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": true,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "شناسنامه سه‌زبانه بر پایه منابع رسمی پیوندشده تهیه شده است. این رکورد نماینده ارائه‌دهنده خدمات است، نه مالکیت همه ایستگاه‌های شبکه؛ مختصات شرکت نیز در سطح دفتر مرکزی/محل معرفی‌شده و تقریبی است.",
+        "en": "Trilingual dossier based on linked official sources. This record represents the service provider, not ownership of every network station; the company coordinate is an approximate headquarters/provider-site reference.",
+        "ar": "ملف ثلاثي اللغة يستند إلى المصادر الرسمية المرتبطة. يمثل هذا السجل مزود الخدمة، لا ملكية جميع محطات الشبكة؛ وإحداثيات الشركة تقريبية على مستوى المقر أو الموقع المعلن."
+      }
+    },
+    "fa_d": "تل‌اسپازیو شرکت خدمات فضایی ایتالیایی فعال در کنترل ماهواره، مدیریت مأموریت، عملیات بخش زمینی، ارتباطات و خدمات داده است. مرکز فضایی پیرو فانتی در فوچینو یکی از زیرساخت‌های شاخص آن است که ۱۷۰ آنتن و فعالیت‌هایی مانند کنترل ماهواره‌های COSMO-SkyMed و میزبانی مرکز کنترل گالیله GCC-I را دربر می‌گیرد. دفتر شرکت و سایت عملیاتی فوچینو باید در رسپهر دو موجودیت مکانی متفاوت باشند.",
+    "en_d": "Telespazio is an Italian space-services company active in satellite control, mission management, ground-segment operations, communications and data services. Its Piero Fanti Fucino Space Centre is a major facility with 170 antennas and functions including COSMO-SkyMed satellite control and hosting Galileo GCC-I. The corporate office and Fucino operational site must remain distinct locations in RASPEHR.",
+    "ar_d": "تيليسبازيو شركة خدمات فضائية إيطالية تعمل في التحكم بالأقمار وإدارة المهمات وتشغيل القطاع الأرضي والاتصالات وخدمات البيانات. ويُعد مركز بييرو فانتي الفضائي في فوشينو منشأة رئيسية تضم 170 هوائياً ووظائف منها التحكم بأقمار COSMO-SkyMed واستضافة مركز غاليليو GCC-I. ويجب الفصل في RASPEHR بين مقر الشركة وموقع فوشينو التشغيلي.",
+    "linked_entities": [
+      "esa"
+    ],
+    "logo": "assets/img/logos/esa.png",
+    "logo_kind": "official_parent_organization_logo"
+  },
+  {
+    "id": "raspehr-gs-goonhilly-earth-station",
+    "en": "Goonhilly Earth Station Ltd",
+    "fa": "ایستگاه زمینی گون‌هیلی",
+    "ar": "محطة غونهيللي الأرضية",
+    "country": "United Kingdom",
+    "country_fa": "بریتانیا",
+    "country_ar": "المملكة المتحدة",
+    "city": "Goonhilly, Cornwall",
+    "city_fa": "گون‌هیلی، کورنوال",
+    "city_ar": "غونهيللي، كورنوال",
+    "lat": 50.041,
+    "lon": -5.177,
+    "site": "https://www.goonhilly.org/our-company",
+    "parent": "Wholly owned subsidiary of Intuitive Machines (acquired 3 August 2026)",
+    "map": {
+      "fa": "نشانگر، مرجع تقریبی دفتر مرکزی یا محل معرفی‌شده ارائه‌دهنده است و مختصات آنتن‌های شبکه را نشان نمی‌دهد. سایت‌های فیزیکی باید به‌صورت رکوردهای مستقل ثبت شوند.",
+      "en": "The marker is an approximate corporate-headquarters or stated-provider-site reference, not the coordinates of the provider’s network antennas. Physical stations should be recorded separately.",
+      "ar": "تمثل العلامة موقعاً تقريبياً للمقر أو للموقع الذي يعلنه المزود، ولا تمثل إحداثيات هوائيات الشبكة. وينبغي تسجيل المحطات المادية بصورة مستقلة."
+    },
+    "cat": "ground_services",
+    "coordinate_precision": "operator_facility_site_approximation",
+    "coordinates_are_exact_site_gps": false,
+    "org_type_fa": "ارائه‌دهنده خدمات بخش زمینی",
+    "org_type_en": "Ground-segment service provider",
+    "org_type_ar": "مزود خدمات القطاع الأرضي",
+    "brand_text_identifier": "GOO",
+    "map_action": "نشانگر تقریبی سایت اصلی Goonhilly در کورنوال؛ COMSAT و سایت‌های مشترک آمریکا باید جداگانه و بر اساس مکان فیزیکی ثبت شوند.",
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "ground_services",
+      "summary": {
+        "fa": "Goonhilly Earth Station Ltd شرکت بریتانیایی ارتباطات ماهواره‌ای و خدمات اعماق فضا است که سایت تاریخی Goonhilly در کورنوال را اداره می‌کند. این مجموعه خدمات ارتباطی GEO، MEO و LEO، ارتباطات قمری و اعماق فضا، آگاهی از محیط فضایی و میزبانی آنتن را ارائه می‌دهد. از ۳ اوت ۲۰۲۶ شرکت به‌طور کامل زیرمجموعه Intuitive Machines است.",
+        "en": "Goonhilly Earth Station Ltd is a UK satellite-communications and deep-space-services company operating the historic Goonhilly site in Cornwall. It provides GEO, MEO and LEO communications, lunar and deep-space links, Space Domain Awareness and antenna hosting. Since 3 August 2026, it has been wholly owned by Intuitive Machines.",
+        "ar": "Goonhilly Earth Station Ltd شركة بريطانية للاتصالات الساتلية وخدمات الفضاء العميق تدير موقع غونهيللي التاريخي في كورنوال. وتقدم اتصالات GEO وMEO وLEO وروابط القمر والفضاء العميق والوعي بالمجال الفضائي واستضافة الهوائيات. ومنذ 3 أغسطس 2026 أصبحت مملوكة بالكامل لشركة Intuitive Machines."
+      },
+      "sources": [
+        {
+          "id": "go_company",
+          "title": "Goonhilly — Our Company",
+          "url": "https://www.goonhilly.org/our-company",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "go_antennas",
+          "title": "Goonhilly — Antennas",
+          "url": "https://www.goonhilly.org/antennas",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "go_ground",
+          "title": "Goonhilly — Satellite Communications",
+          "url": "https://www.goonhilly.org/ground-stations",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "go_deep",
+          "title": "Goonhilly — Lunar & Deep Space",
+          "url": "https://www.goonhilly.org/deep-space",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "go_acq",
+          "title": "Intuitive Machines 8-K — Goonhilly acquisition completed 3 August 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1844452/000119312526330778/d323986d8k.htm",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "شناسنامه و مالکیت",
+          "en": "Identity & ownership",
+          "ar": "التعريف والملكية",
+          "items": [
+            {
+              "fa": "Goonhilly Earth Station Ltd در سال ۲۰۰۹ تأسیس شد و در سال ۲۰۱۴ سایت تاریخی Goonhilly را با اجاره بلندمدت در اختیار گرفت. خود سایت از سال ۱۹۶۲ در تاریخ ارتباطات ماهواره‌ای نقش داشته است.",
+              "en": "Goonhilly Earth Station Ltd was founded in 2009 and acquired the historic Goonhilly site on a long lease in 2014. The site itself has been part of satellite-communications history since 1962.",
+              "ar": "تأسست Goonhilly Earth Station Ltd عام 2009 واستحوذت على موقع غونهيللي التاريخي بعقد إيجار طويل عام 2014. ويعود تاريخ الموقع نفسه في الاتصالات الساتلية إلى عام 1962.",
+              "kind": "technical",
+              "source_ids": [
+                "go_company"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "در ۳ اوت ۲۰۲۶ خرید Goonhilly وCOMSAT توسط Intuitive Machines تکمیل شد. شرکت بریتانیایی به‌عنوان زیرمجموعه کاملاً متعلق به خریدار، با حفظ ثبت بریتانیایی و دفتر مرکزی کورنوال، فعالیت می‌کند. صفحه معرفی شرکت هنوز عبارت «شرکت خصوصی» را نشان می‌دهد؛ برای وضعیت مالکیت پس از خرید، گزارش رسمی 8-K خریدار در SEC مبنای معتبرتر و جدیدتر است.",
+              "en": "On 3 August 2026, Intuitive Machines completed the acquisition of Goonhilly and COMSAT. The UK company continues as a wholly owned subsidiary while retaining its UK registration and Cornwall headquarters. The company About page still displays “privately-owned”; for post-acquisition ownership, the buyer’s SEC 8-K is the more current controlling source.",
+              "ar": "في 3 أغسطس 2026 أكملت Intuitive Machines الاستحواذ على Goonhilly وCOMSAT. وتواصل الشركة البريطانية عملها كشركة تابعة مملوكة بالكامل مع الاحتفاظ بتسجيلها البريطاني ومقرها في كورنوال. وما زالت صفحة التعريف بالشركة تعرض وصف «شركة مملوكة للقطاع الخاص»؛ ويُعد تقرير 8-K الأحدث للمشتري لدى SEC المصدر الأحدث لحالة الملكية بعد الاستحواذ.",
+              "kind": "technical",
+              "source_ids": [
+                "go_acq",
+                "go_company"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "services",
+          "fa": "خدمات و تجهیزات",
+          "en": "Services & equipment",
+          "ar": "الخدمات والمعدات",
+          "items": [
+            {
+              "fa": "خدمات شامل ارتباط ماهواره‌ای برای GEO، MEO و LEO، تله‌متری و فرمان، uplink/downlink، عملیات مأموریت، خدمات آگاهی از محیط فضایی و میزبانی آنتن است.",
+              "en": "Services include GEO, MEO and LEO satellite communications, TT&C, uplink/downlink, mission operations, Space Domain Awareness and antenna hosting.",
+              "ar": "تشمل الخدمات اتصالات الأقمار في GEO وMEO وLEO والقياس والتحكم والروابط الصاعدة والهابطة وتشغيل المهمات والوعي بالمجال الفضائي واستضافة الهوائيات.",
+              "kind": "technical",
+              "source_ids": [
+                "go_antennas",
+                "go_ground",
+                "go_company"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "بخش اعماق فضا برای ارتباطات قمری و میان‌سیاره‌ای طراحی شده است. آنتن‌های ۳۲ و۳۰ متری پس از اصلاح و تأیید، برای پشتیبانی از شبکه‌های NASA DSN و ESA ESTRACK معرفی شده‌اند.",
+              "en": "The deep-space division supports lunar and interplanetary communications. Its modified and qualified 32 m and 30 m antennas are identified as supporting NASA DSN and ESA ESTRACK networks.",
+              "ar": "يدعم قسم الفضاء العميق الاتصالات القمرية وبين الكواكب. وقد عُدلت هوائيات 32 و30 متراً وتأهلت لدعم شبكتي NASA DSN وESA ESTRACK.",
+              "kind": "technical",
+              "source_ids": [
+                "go_deep"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و تأسیسات",
+          "en": "Network & facilities",
+          "ar": "الشبكة والمنشآت",
+          "items": [
+            {
+              "fa": "سایت کورنوال شامل مجموعه‌ای از آنتن‌های ارتباطی برای مدارهای مختلف است و شرکت اعلام می‌کند آنتن‌هایی تا قطر ۳۲ متر در مجموعه دارد. تعداد و وضعیت هر آنتن باید جداگانه ثبت شود.",
+              "en": "The Cornwall site contains a portfolio of antennas for multiple orbital regimes, and the company reports antennas up to 32 m in diameter. Each antenna’s count and status should be recorded individually.",
+              "ar": "يضم موقع كورنوال مجموعة هوائيات لاتصالات مدارية متعددة، وتذكر الشركة وجود هوائيات يصل قطرها إلى 32 متراً. وينبغي تسجيل عدد كل هوائي وحالته على حدة.",
+              "kind": "technical",
+              "source_ids": [
+                "go_antennas"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "Goonhilly و COMSAT سایت‌های عملیاتی در بریتانیا و آمریکا را به اشتراک می‌گذارند. در رسپهر باید شرکت و شبکه خدمات از هر سایت فیزیکی تفکیک شوند.",
+              "en": "Goonhilly and COMSAT share operational sites in the UK and US. RASPEHR should distinguish the corporate/service network from each physical site.",
+              "ar": "تتشارك Goonhilly وCOMSAT مواقع تشغيلية في المملكة المتحدة والولايات المتحدة. وينبغي لـRASPEHR التمييز بين شبكة الشركة والخدمات وبين كل موقع فعلي.",
+              "kind": "technical",
+              "source_ids": [
+                "go_company",
+                "go_acq"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "capacity",
+          "fa": "عملکرد و ظرفیت",
+          "en": "Capability & capacity",
+          "ar": "القدرات والسعة",
+          "items": [
+            {
+              "fa": "از ۲۰۲۱، شرکت پشتیبانی بیش از ۲۰ فضاپیما در مدارهای فراتر از زمین‌آهنگ را گزارش کرده است. این عدد، سابقه اعلام‌شده شرکت تا زمان انتشار صفحه است و باید همراه تاریخ بازبینی نمایش داده شود.",
+              "en": "Since 2021, the company reports supporting more than 20 spacecraft operating beyond geostationary orbit. This is a company-reported cumulative figure and should be displayed with its review date.",
+              "ar": "منذ عام 2021، تذكر الشركة أنها دعمت أكثر من 20 مركبة فضائية تعمل خارج المدار المتزامن مع الأرض. وهذا رقم تراكمي معلن من الشركة وينبغي عرضه مع تاريخ المراجعة.",
+              "kind": "technical",
+              "source_ids": [
+                "go_company"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "سامانه آنتن‌ها باندهای VHF، UHF، L، S، C، X، Ku وKa و برخی باندهای آزمایشی بالاتر را پوشش می‌دهد؛ پشتیبانی هر باند به آنتن مشخص وابسته است.",
+              "en": "The antenna portfolio covers VHF, UHF, L, S, C, X, Ku and Ka bands, plus selected higher experimental bands; band support is antenna-specific.",
+              "ar": "تغطي مجموعة الهوائيات نطاقات VHF وUHF وL وS وC وX وKu وKa، إضافة إلى نطاقات تجريبية أعلى مختارة؛ ويعتمد دعم كل نطاق على الهوائي المحدد.",
+              "kind": "technical",
+              "source_ids": [
+                "go_ground",
+                "go_antennas"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "clients",
+          "fa": "مأموریت‌ها و ارتباطات",
+          "en": "Missions & operational links",
+          "ar": "المهمات والروابط التشغيلية",
+          "items": [
+            {
+              "fa": "Goonhilly از پشتیبانی مأموریت‌های سازمان‌هایی مانند ESA، ISRO، Intuitive Machines و ispace نام می‌برد. این فهرست باید به‌عنوان مشتریان/شرکای معرفی‌شده توسط شرکت ثبت شود و در صورت نیاز با اطلاعیه‌های خود مأموریت تطبیق یابد.",
+              "en": "Goonhilly names support for organisations including ESA, ISRO, Intuitive Machines and ispace. This should be attributed as a company-reported customer/partner list and cross-checked against mission-owner announcements where needed.",
+              "ar": "تذكر Goonhilly دعم جهات منها ESA وISRO وIntuitive Machines وispace. وينبغي نسب هذه القائمة إلى الشركة والتحقق منها مقابل إعلانات أصحاب المهمات عند الحاجة.",
+              "kind": "technical",
+              "source_ids": [
+                "go_company",
+                "go_deep"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "تملک جدید",
+            "en": "Latest ownership",
+            "ar": "الملكية الحالية"
+          },
+          "value": {
+            "fa": "زیرمجموعه Intuitive Machines",
+            "en": "Intuitive Machines subsidiary",
+            "ar": "شركة تابعة لـIntuitive Machines"
+          },
+          "note": {
+            "fa": "تکمیل خرید در ۳ اوت ۲۰۲۶.",
+            "en": "Acquisition completed 3 August 2026.",
+            "ar": "اكتمل الاستحواذ في 3 أغسطس 2026."
+          },
+          "source_ids": [
+            "go_acq"
+          ]
+        },
+        {
+          "label": {
+            "fa": "بزرگ‌ترین آنتن اعماق فضا",
+            "en": "Largest deep-space antenna",
+            "ar": "أكبر هوائي للفضاء العميق"
+          },
+          "value": {
+            "fa": "۳۲ متر",
+            "en": "32 m",
+            "ar": "32 متراً"
+          },
+          "note": {
+            "fa": "آنتن GHY-6 در خدمات اعماق فضا.",
+            "en": "GHY-6 deep-space antenna.",
+            "ar": "هوائي GHY-6 للفضاء العميق."
+          },
+          "source_ids": [
+            "go_deep"
+          ]
+        },
+        {
+          "label": {
+            "fa": "فضاپیماهای پشتیبانی‌شده",
+            "en": "Spacecraft supported",
+            "ar": "المركبات المدعومة"
+          },
+          "value": {
+            "fa": "۲۰+",
+            "en": "20+",
+            "ar": "أكثر من 20"
+          },
+          "note": {
+            "fa": "گزارش شرکت از ۲۰۲۱ به بعد.",
+            "en": "Company-reported since 2021.",
+            "ar": "وفق الشركة منذ 2021."
+          },
+          "source_ids": [
+            "go_company"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": true,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "شناسنامه سه‌زبانه بر پایه منابع رسمی پیوندشده تهیه شده است. این رکورد نماینده ارائه‌دهنده خدمات است، نه مالکیت همه ایستگاه‌های شبکه؛ مختصات شرکت نیز در سطح دفتر مرکزی/محل معرفی‌شده و تقریبی است.",
+        "en": "Trilingual dossier based on linked official sources. This record represents the service provider, not ownership of every network station; the company coordinate is an approximate headquarters/provider-site reference.",
+        "ar": "ملف ثلاثي اللغة يستند إلى المصادر الرسمية المرتبطة. يمثل هذا السجل مزود الخدمة، لا ملكية جميع محطات الشبكة؛ وإحداثيات الشركة تقريبية على مستوى المقر أو الموقع المعلن."
+      }
+    },
+    "fa_d": "Goonhilly Earth Station Ltd شرکت بریتانیایی ارتباطات ماهواره‌ای و خدمات اعماق فضا است که سایت تاریخی Goonhilly در کورنوال را اداره می‌کند. این مجموعه خدمات ارتباطی GEO، MEO و LEO، ارتباطات قمری و اعماق فضا، آگاهی از محیط فضایی و میزبانی آنتن را ارائه می‌دهد. از ۳ اوت ۲۰۲۶ شرکت به‌طور کامل زیرمجموعه Intuitive Machines است.",
+    "en_d": "Goonhilly Earth Station Ltd is a UK satellite-communications and deep-space-services company operating the historic Goonhilly site in Cornwall. It provides GEO, MEO and LEO communications, lunar and deep-space links, Space Domain Awareness and antenna hosting. Since 3 August 2026, it has been wholly owned by Intuitive Machines.",
+    "ar_d": "Goonhilly Earth Station Ltd شركة بريطانية للاتصالات الساتلية وخدمات الفضاء العميق تدير موقع غونهيللي التاريخي في كورنوال. وتقدم اتصالات GEO وMEO وLEO وروابط القمر والفضاء العميق والوعي بالمجال الفضائي واستضافة الهوائيات. ومنذ 3 أغسطس 2026 أصبحت مملوكة بالكامل لشركة Intuitive Machines.",
+    "linked_entities": [
+      "orbita-intuitive-machines"
+    ],
+    "logo": "assets/img/orbita-logo/raspehr-gs-goonhilly-earth-station-mark.svg",
+    "logo_kind": "orbita_editorial_nonofficial"
+  },
+  {
+    "id": "raspehr-gs-spaceopal",
+    "en": "Spaceopal GmbH",
+    "fa": "اسپیس‌اوپال",
+    "ar": "سبيس أوبال",
+    "country": "Germany",
+    "country_fa": "آلمان",
+    "country_ar": "ألمانيا",
+    "city": "Munich, Bavaria",
+    "city_fa": "مونیخ، بایرن",
+    "city_ar": "ميونيخ، بافاريا",
+    "lat": 48.1372,
+    "lon": 11.5756,
+    "site": "https://spaceopal.com/about/",
+    "parent": "Joint venture of DLR Gesellschaft für Raumfahrtanwendungen (GfR) mbH and Telespazio",
+    "map": {
+      "fa": "نشانگر، مرجع تقریبی دفتر مرکزی یا محل معرفی‌شده ارائه‌دهنده است و مختصات آنتن‌های شبکه را نشان نمی‌دهد. سایت‌های فیزیکی باید به‌صورت رکوردهای مستقل ثبت شوند.",
+      "en": "The marker is an approximate corporate-headquarters or stated-provider-site reference, not the coordinates of the provider’s network antennas. Physical stations should be recorded separately.",
+      "ar": "تمثل العلامة موقعاً تقريبياً للمقر أو للموقع الذي يعلنه المزود، ولا تمثل إحداثيات هوائيات الشبكة. وينبغي تسجيل المحطات المادية بصورة مستقلة."
+    },
+    "cat": "ground_services",
+    "coordinate_precision": "corporate_hq_city_approximation",
+    "coordinates_are_exact_site_gps": false,
+    "org_type_fa": "ارائه‌دهنده خدمات بخش زمینی",
+    "org_type_en": "Ground-segment service provider",
+    "org_type_ar": "مزود خدمات القطاع الأرضي",
+    "brand_text_identifier": "SPA",
+    "map_action": "نشانگر دفتر ثبت‌شده مونیخ تقریبی است؛ مراکز کنترل Fucino و Oberpfaffenhofen و GSC در Torrejón سایت‌های فیزیکی جدا هستند.",
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "ground_services",
+      "summary": {
+        "fa": "Spaceopal شرکت مشترک DLR-GfR و تل‌اسپازیو و پیمانکار اصلی خدمات عملیاتی سامانه ناوبری ماهواره‌ای گالیله اتحادیه اروپا است. وظایف آن مدیریت عملیات منظومه، کنترل ماهواره‌ها، مدیریت دارایی‌های زمینی و هماهنگی خدمات ناوبری است. دو مرکز کنترل ماهواره‌ای در فوچینو و اوبرپفافنهوفن و مرکز خدمات GNSS در تورخون از اجزای کلیدی این ساختارند.",
+        "en": "Spaceopal is a joint venture of DLR-GfR and Telespazio and the prime contractor for operational services of the European Union’s Galileo satellite-navigation system. Its remit includes constellation operations, satellite control, ground-asset management and navigation-service coordination. Two satellite control centres are located at Fucino and Oberpfaffenhofen, with the GNSS Service Centre in Torrejón.",
+        "ar": "Spaceopal مشروع مشترك بين DLR-GfR وTelespazio والمقاول الرئيسي للخدمات التشغيلية لنظام غاليليو للملاحة الساتلية التابع للاتحاد الأوروبي. وتشمل مهامه تشغيل الكوكبة والتحكم بالأقمار وإدارة الأصول الأرضية وتنسيق خدمات الملاحة. ويقع مركزا التحكم بالأقمار في فوشينو وأوبرفافنهوفن، بينما يقع مركز خدمات GNSS في توريخون."
+      },
+      "sources": [
+        {
+          "id": "spaceopal_about",
+          "title": "Spaceopal — About and Galileo operations",
+          "url": "https://spaceopal.com/about/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "spaceopal_contact",
+          "title": "Spaceopal — Contact",
+          "url": "https://spaceopal.com/contact/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "spaceopal_imprint",
+          "title": "Spaceopal — Imprint",
+          "url": "https://spaceopal.com/imprint/",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "شناسنامه و ساختار مالکیت",
+          "en": "Identity & ownership",
+          "ar": "التعريف وهيكل الملكية",
+          "items": [
+            {
+              "fa": "Spaceopal GmbH یک شرکت مشترک میان DLR Gesellschaft für Raumfahrtanwendungen وTelespazio است. نشانی ثبت‌شده شرکت در مونیخ آلمان قرار دارد.",
+              "en": "Spaceopal GmbH is a joint venture between DLR Gesellschaft für Raumfahrtanwendungen and Telespazio. Its registered address is in Munich, Germany.",
+              "ar": "Spaceopal GmbH مشروع مشترك بين DLR Gesellschaft für Raumfahrtanwendungen وTelespazio. ويقع عنوانها المسجل في ميونيخ بألمانيا.",
+              "kind": "technical",
+              "source_ids": [
+                "spaceopal_about",
+                "spaceopal_contact",
+                "spaceopal_imprint"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "Spaceopal پیمانکار اصلی خدمات عملیاتی گالیله است و باید به‌عنوان اپراتور/ارائه‌دهنده خدمات منظومه ثبت شود، نه به‌عنوان مالک تمام مراکز کنترل یا ایستگاه‌های زمینی آن.",
+              "en": "Spaceopal is the prime contractor for Galileo operational services and should be recorded as a constellation service operator, not as the owner of every control centre or ground station.",
+              "ar": "Spaceopal هو المقاول الرئيسي للخدمات التشغيلية لغاليليو، وينبغي تسجيله كمشغل خدمات للكوكبة لا كمالك لجميع مراكز التحكم أو المحطات الأرضية.",
+              "kind": "technical",
+              "source_ids": [
+                "spaceopal_about"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "services",
+          "fa": "خدمات و مسئولیت‌ها",
+          "en": "Services & responsibilities",
+          "ar": "الخدمات والمسؤوليات",
+          "items": [
+            {
+              "fa": "این شرکت مدیریت عملیات منظومه گالیله، پایش ماهواره‌ها، کنترل دارایی‌های زمینی و پشتیبانی از تداوم خدمات موقعیت‌یابی و زمان‌سنجی را بر عهده دارد.",
+              "en": "The company manages Galileo constellation operations, satellite monitoring, ground-asset control and support for continuity of positioning and timing services.",
+              "ar": "تتولى الشركة إدارة عمليات كوكبة غاليليو ومراقبة الأقمار والتحكم بالأصول الأرضية ودعم استمرارية خدمات تحديد المواقع والتوقيت.",
+              "kind": "technical",
+              "source_ids": [
+                "spaceopal_about"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "فعالیت‌های عملیاتی شامل مدیریت مرکزهای کنترل، ایستگاه‌های ارسال فرمان و ایستگاه‌های پایش سیگنال ناوبری است. مرکز خدمات GNSS با کاربران و جوامع بهره‌بردار سامانه ارتباط دارد.",
+              "en": "Operational activities include management of control centres, mission-uplink and satellite-control transmitting stations, and navigation-signal monitoring stations. The GNSS Service Centre interfaces with user communities.",
+              "ar": "تشمل الأنشطة التشغيلية إدارة مراكز التحكم ومحطات إرسال أوامر المهمات ومحطات إرسال التحكم بالأقمار ومحطات مراقبة إشارات الملاحة. ويتعامل مركز خدمات GNSS مع مجتمعات المستخدمين.",
+              "kind": "technical",
+              "source_ids": [
+                "spaceopal_about"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و مراکز",
+          "en": "Network & centres",
+          "ar": "الشبكة والمراكز",
+          "items": [
+            {
+              "fa": "گالیله از دو مرکز کنترل ماهواره‌ای استفاده می‌کند: GCC-I در فوچینو ایتالیا و GCC-D در اوبرپفافنهوفن آلمان. این دو مرکز به‌صورت مشترک ماهواره‌ها و دارایی‌های زمینی منظومه را مدیریت می‌کنند.",
+              "en": "Galileo uses two satellite control centres: GCC-I at Fucino, Italy, and GCC-D at Oberpfaffenhofen, Germany. They jointly manage the constellation’s satellites and ground assets.",
+              "ar": "يستخدم غاليليو مركزي تحكم بالأقمار: GCC-I في فوشينو بإيطاليا وGCC-D في أوبرفافنهوفن بألمانيا. ويدير المركزان أقمار الكوكبة وأصولها الأرضية بصورة مشتركة.",
+              "kind": "technical",
+              "source_ids": [
+                "spaceopal_about"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "مرکز خدمات GNSS در Torrejón de Ardoz اسپانیا قرار دارد و خدمات سامانه را برای جوامع کاربری پشتیبانی می‌کند. این مرکز را نباید با دو مرکز کنترل ماهواره یکی دانست.",
+              "en": "The GNSS Service Centre is located in Torrejón de Ardoz, Spain, and supports Galileo services for user communities. It must not be conflated with the two satellite control centres.",
+              "ar": "يقع مركز خدمات GNSS في توريخون دي أردوز بإسبانيا ويدعم خدمات غاليليو لمجتمعات المستخدمين. ولا ينبغي الخلط بينه وبين مركزي التحكم بالأقمار.",
+              "kind": "technical",
+              "source_ids": [
+                "spaceopal_about"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "capacity",
+          "fa": "عملکرد و ظرفیت",
+          "en": "Capability & capacity",
+          "ar": "القدرات والسعة",
+          "items": [
+            {
+              "fa": "صفحه رسمی Spaceopal منظومه گالیله را متشکل از ۳۰ ماهواره معرفی می‌کند. این تعداد باید با تاریخ منبع ثبت شود، زیرا تعداد ماهواره‌های فعال و پشتیبان ممکن است در طول زمان تغییر کند.",
+              "en": "Spaceopal’s official page describes Galileo as a 30-satellite constellation. This figure should retain its source date because operational and spare satellite counts can change over time.",
+              "ar": "تصف صفحة Spaceopal الرسمية كوكبة غاليليو بأنها تضم 30 قمراً. وينبغي الاحتفاظ بتاريخ المصدر لأن أعداد الأقمار التشغيلية والاحتياطية قد تتغير.",
+              "kind": "technical",
+              "source_ids": [
+                "spaceopal_about"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "clients",
+          "fa": "مأموریت‌ها و ارتباطات",
+          "en": "Missions & operational links",
+          "ar": "المهمات والروابط التشغيلية",
+          "items": [
+            {
+              "fa": "مأموریت اصلی Spaceopal بهره‌برداری از سامانه گالیله برای اتحادیه اروپا و همکاری عملیاتی با EUSPA است. ارتباطات مراکز GCC-I، GCC-D و GSC باید به‌صورت روابط مکانی و عملکردی جداگانه در رسپهر ثبت شوند.",
+              "en": "Spaceopal’s primary mission is operation of Galileo for the European Union in partnership with EUSPA. GCC-I, GCC-D and GSC should be represented as distinct functional and geographic relationships in RASPEHR.",
+              "ar": "تتمثل مهمة Spaceopal الرئيسية في تشغيل غاليليو للاتحاد الأوروبي بالشراكة مع EUSPA. وينبغي تمثيل GCC-I وGCC-D وGSC كعلاقات وظيفية وجغرافية منفصلة في RASPEHR.",
+              "kind": "technical",
+              "source_ids": [
+                "spaceopal_about"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "منظومه گالیله",
+            "en": "Galileo constellation",
+            "ar": "كوكبة غاليليو"
+          },
+          "value": {
+            "fa": "۳۰ ماهواره",
+            "en": "30 satellites",
+            "ar": "30 قمراً"
+          },
+          "note": {
+            "fa": "طبق صفحه رسمی Spaceopal؛ عدد وابسته به تاریخ منبع.",
+            "en": "According to Spaceopal; date-dependent figure.",
+            "ar": "وفق Spaceopal؛ رقم مرتبط بتاريخ المصدر."
+          },
+          "source_ids": [
+            "spaceopal_about"
+          ]
+        },
+        {
+          "label": {
+            "fa": "مراکز کنترل ماهواره",
+            "en": "Satellite control centres",
+            "ar": "مراكز التحكم بالأقمار"
+          },
+          "value": {
+            "fa": "۲ مرکز",
+            "en": "2 centres",
+            "ar": "مركزان"
+          },
+          "note": {
+            "fa": "Fucino وOberpfaffenhofen.",
+            "en": "Fucino and Oberpfaffenhofen.",
+            "ar": "فوشينو وأوبرفافنهوفن."
+          },
+          "source_ids": [
+            "spaceopal_about"
+          ]
+        },
+        {
+          "label": {
+            "fa": "مرکز خدمات GNSS",
+            "en": "GNSS Service Centre",
+            "ar": "مركز خدمات GNSS"
+          },
+          "value": {
+            "fa": "Torrejón de Ardoz",
+            "en": "Torrejón de Ardoz",
+            "ar": "توريخون دي أردوز"
+          },
+          "note": {
+            "fa": "مرکز خدمات کاربران گالیله.",
+            "en": "Galileo user-service centre.",
+            "ar": "مركز خدمات مستخدمي غاليليو."
+          },
+          "source_ids": [
+            "spaceopal_about"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": true,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "شناسنامه سه‌زبانه بر پایه منابع رسمی پیوندشده تهیه شده است. این رکورد نماینده ارائه‌دهنده خدمات است، نه مالکیت همه ایستگاه‌های شبکه؛ مختصات شرکت نیز در سطح دفتر مرکزی/محل معرفی‌شده و تقریبی است.",
+        "en": "Trilingual dossier based on linked official sources. This record represents the service provider, not ownership of every network station; the company coordinate is an approximate headquarters/provider-site reference.",
+        "ar": "ملف ثلاثي اللغة يستند إلى المصادر الرسمية المرتبطة. يمثل هذا السجل مزود الخدمة، لا ملكية جميع محطات الشبكة؛ وإحداثيات الشركة تقريبية على مستوى المقر أو الموقع المعلن."
+      }
+    },
+    "fa_d": "Spaceopal شرکت مشترک DLR-GfR و تل‌اسپازیو و پیمانکار اصلی خدمات عملیاتی سامانه ناوبری ماهواره‌ای گالیله اتحادیه اروپا است. وظایف آن مدیریت عملیات منظومه، کنترل ماهواره‌ها، مدیریت دارایی‌های زمینی و هماهنگی خدمات ناوبری است. دو مرکز کنترل ماهواره‌ای در فوچینو و اوبرپفافنهوفن و مرکز خدمات GNSS در تورخون از اجزای کلیدی این ساختارند.",
+    "en_d": "Spaceopal is a joint venture of DLR-GfR and Telespazio and the prime contractor for operational services of the European Union’s Galileo satellite-navigation system. Its remit includes constellation operations, satellite control, ground-asset management and navigation-service coordination. Two satellite control centres are located at Fucino and Oberpfaffenhofen, with the GNSS Service Centre in Torrejón.",
+    "ar_d": "Spaceopal مشروع مشترك بين DLR-GfR وTelespazio والمقاول الرئيسي للخدمات التشغيلية لنظام غاليليو للملاحة الساتلية التابع للاتحاد الأوروبي. وتشمل مهامه تشغيل الكوكبة والتحكم بالأقمار وإدارة الأصول الأرضية وتنسيق خدمات الملاحة. ويقع مركزا التحكم بالأقمار في فوشينو وأوبرفافنهوفن، بينما يقع مركز خدمات GNSS في توريخون.",
+    "linked_entities": [
+      "esa",
+      "raspehr-gs-telespazio"
+    ],
+    "logo": "assets/img/logos/esa.png",
+    "logo_kind": "official_parent_organization_logo"
   }
 ]

@@ -1,0 +1,181 @@
+﻿id,category,name_en,section_id,item_index,missing_languages,show_langs,editorial_scope,source_ids
+orbita-ksat-svalbard,ground_station,KSAT Svalbard,overview,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-f3e873c95599
+orbita-ksat-svalbard,ground_station,KSAT Svalbard,overview,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-83c0f412ed44
+orbita-ksat-svalbard,ground_station,KSAT Svalbard,equipment,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-f3e873c95599
+orbita-ksat-svalbard,ground_station,KSAT Svalbard,missions,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-f3e873c95599
+orbita-ksat-svalbard,ground_station,KSAT Svalbard,missions,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-358fb36431e5
+orbita-ksat-svalbard,ground_station,KSAT Svalbard,coverage,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-f3e873c95599
+orbita-ksat-svalbard,ground_station,KSAT Svalbard,coverage,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-358fb36431e5
+orbita-ksat-svalbard,ground_station,KSAT Svalbard,coverage,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-f3e873c95599
+orbita-ksat-svalbard,ground_station,KSAT Svalbard,coverage,4,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-b102b66b0c03
+orbita-ksat-svalbard,ground_station,KSAT Svalbard,history,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-83c0f412ed44
+orbita-ksat-svalbard,ground_station,KSAT Svalbard,history,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-83c0f412ed44
+orbita-ksat-trollsat,ground_station,KSAT TrollSat,overview,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-f3e873c95599
+orbita-ksat-trollsat,ground_station,KSAT TrollSat,overview,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-83c0f412ed44
+orbita-ksat-trollsat,ground_station,KSAT TrollSat,equipment,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-f3e873c95599
+orbita-ksat-trollsat,ground_station,KSAT TrollSat,equipment,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-f3e873c95599
+orbita-ksat-trollsat,ground_station,KSAT TrollSat,missions,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-f3e873c95599
+orbita-ksat-trollsat,ground_station,KSAT TrollSat,missions,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-358fb36431e5
+orbita-ksat-trollsat,ground_station,KSAT TrollSat,coverage,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-358fb36431e5
+orbita-ksat-trollsat,ground_station,KSAT TrollSat,coverage,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-f3e873c95599
+orbita-ksat-trollsat,ground_station,KSAT TrollSat,coverage,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-b102b66b0c03
+orbita-ksat-trollsat,ground_station,KSAT TrollSat,history,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-b102b66b0c03
+orbita-ksat-trollsat,ground_station,KSAT TrollSat,history,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-b102b66b0c03
+orbita-ksat-trollsat,ground_station,KSAT TrollSat,history,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-83c0f412ed44
+orbita-ssc-kiruna,ground_station,SSC Kiruna,overview,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-f3e873c95599
+orbita-ssc-kiruna,ground_station,SSC Kiruna,overview,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-789c6e93c81c
+orbita-ssc-kiruna,ground_station,SSC Kiruna,equipment,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-f3e873c95599
+orbita-ssc-kiruna,ground_station,SSC Kiruna,equipment,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-74d956963896
+orbita-ssc-kiruna,ground_station,SSC Kiruna,missions,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-f3e873c95599
+orbita-ssc-kiruna,ground_station,SSC Kiruna,missions,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-74d956963896
+orbita-ssc-kiruna,ground_station,SSC Kiruna,coverage,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-358fb36431e5
+orbita-ssc-kiruna,ground_station,SSC Kiruna,coverage,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-f3e873c95599
+orbita-ssc-kiruna,ground_station,SSC Kiruna,coverage,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-74d956963896
+orbita-ssc-kiruna,ground_station,SSC Kiruna,history,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-f3e873c95599
+orbita-ssc-kiruna,ground_station,SSC Kiruna,history,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-74d956963896
+orbita-ssc-santiago,ground_station,SSC Santiago,overview,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-f3e873c95599
+orbita-ssc-santiago,ground_station,SSC Santiago,overview,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-a06dd957fadc
+orbita-ssc-santiago,ground_station,SSC Santiago,equipment,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-f3e873c95599
+orbita-ssc-santiago,ground_station,SSC Santiago,equipment,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-a06dd957fadc
+orbita-ssc-santiago,ground_station,SSC Santiago,missions,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-f3e873c95599
+orbita-ssc-santiago,ground_station,SSC Santiago,missions,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-a06dd957fadc
+orbita-ssc-santiago,ground_station,SSC Santiago,coverage,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-358fb36431e5
+orbita-ssc-santiago,ground_station,SSC Santiago,coverage,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-f3e873c95599
+orbita-ssc-santiago,ground_station,SSC Santiago,coverage,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-a06dd957fadc
+orbita-ssc-santiago,ground_station,SSC Santiago,history,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-a06dd957fadc
+orbita-ssc-santiago,ground_station,SSC Santiago,history,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-f3e873c95599
+orbita-ssc-dongara,ground_station,SSC Dongara,overview,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-f3e873c95599
+orbita-ssc-dongara,ground_station,SSC Dongara,overview,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-190f1d0f0059
+orbita-ssc-dongara,ground_station,SSC Dongara,equipment,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-f3e873c95599
+orbita-ssc-dongara,ground_station,SSC Dongara,equipment,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-f3e873c95599
+orbita-ssc-dongara,ground_station,SSC Dongara,missions,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-f3e873c95599
+orbita-ssc-dongara,ground_station,SSC Dongara,missions,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-358fb36431e5
+orbita-ssc-dongara,ground_station,SSC Dongara,coverage,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-358fb36431e5
+orbita-ssc-dongara,ground_station,SSC Dongara,coverage,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-f3e873c95599
+orbita-ssc-dongara,ground_station,SSC Dongara,coverage,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-190f1d0f0059
+orbita-ssc-dongara,ground_station,SSC Dongara,history,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-f3e873c95599
+orbita-ssc-south-point,ground_station,SSC South Point (Hawaii),overview,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-f3e873c95599
+orbita-ssc-south-point,ground_station,SSC South Point (Hawaii),overview,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-2d7c5705aecc
+orbita-ssc-south-point,ground_station,SSC South Point (Hawaii),equipment,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-f3e873c95599
+orbita-ssc-south-point,ground_station,SSC South Point (Hawaii),equipment,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-f3e873c95599
+orbita-ssc-south-point,ground_station,SSC South Point (Hawaii),equipment,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-2d7c5705aecc
+orbita-ssc-south-point,ground_station,SSC South Point (Hawaii),missions,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-f3e873c95599
+orbita-ssc-south-point,ground_station,SSC South Point (Hawaii),missions,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-2d7c5705aecc
+orbita-ssc-south-point,ground_station,SSC South Point (Hawaii),missions,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-358fb36431e5
+orbita-ssc-south-point,ground_station,SSC South Point (Hawaii),coverage,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-358fb36431e5
+orbita-ssc-south-point,ground_station,SSC South Point (Hawaii),coverage,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-f3e873c95599
+orbita-ssc-south-point,ground_station,SSC South Point (Hawaii),coverage,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-2d7c5705aecc
+orbita-ssc-south-point,ground_station,SSC South Point (Hawaii),history,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-f3e873c95599
+orbita-nasa-wallops-ground,ground_station,NASA Wallops Ground Station,overview,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-f3e873c95599
+orbita-nasa-wallops-ground,ground_station,NASA Wallops Ground Station,overview,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-e1b94a304da1
+orbita-nasa-wallops-ground,ground_station,NASA Wallops Ground Station,equipment,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-f3e873c95599
+orbita-nasa-wallops-ground,ground_station,NASA Wallops Ground Station,equipment,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-a63129425a9d
+orbita-nasa-wallops-ground,ground_station,NASA Wallops Ground Station,missions,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-f3e873c95599
+orbita-nasa-wallops-ground,ground_station,NASA Wallops Ground Station,coverage,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-f3e873c95599
+orbita-nasa-wallops-ground,ground_station,NASA Wallops Ground Station,coverage,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-f3e873c95599
+orbita-nasa-wallops-ground,ground_station,NASA Wallops Ground Station,history,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-e1b94a304da1
+orbita-nasa-wallops-ground,ground_station,NASA Wallops Ground Station,history,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-e1b94a304da1
+orbita-esa-new-norcia,ground_station,ESA New Norcia Deep Space Station,overview,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-724eded6b5aa
+orbita-esa-new-norcia,ground_station,ESA New Norcia Deep Space Station,overview,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-1dffe15b046e
+orbita-esa-new-norcia,ground_station,ESA New Norcia Deep Space Station,equipment,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-fa88cc536874
+orbita-esa-new-norcia,ground_station,ESA New Norcia Deep Space Station,equipment,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-984a4557e25b
+orbita-esa-new-norcia,ground_station,ESA New Norcia Deep Space Station,equipment,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-9bde7e6d8342
+orbita-esa-new-norcia,ground_station,ESA New Norcia Deep Space Station,missions,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-06bac1065987
+orbita-esa-new-norcia,ground_station,ESA New Norcia Deep Space Station,coverage,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-06bac1065987
+orbita-esa-new-norcia,ground_station,ESA New Norcia Deep Space Station,coverage,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-9bde7e6d8342
+orbita-esa-new-norcia,ground_station,ESA New Norcia Deep Space Station,history,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-984a4557e25b
+orbita-esa-new-norcia,ground_station,ESA New Norcia Deep Space Station,history,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-06bac1065987
+orbita-esa-new-norcia,ground_station,ESA New Norcia Deep Space Station,history,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-1dffe15b046e
+orbita-esa-malargue,ground_station,ESA Malargüe Deep Space Station,overview,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-724eded6b5aa
+orbita-esa-malargue,ground_station,ESA Malargüe Deep Space Station,overview,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-35ce88cc9de9
+orbita-esa-malargue,ground_station,ESA Malargüe Deep Space Station,equipment,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-fa88cc536874
+orbita-esa-malargue,ground_station,ESA Malargüe Deep Space Station,equipment,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-e426fadd996e
+orbita-esa-malargue,ground_station,ESA Malargüe Deep Space Station,equipment,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-e426fadd996e
+orbita-esa-malargue,ground_station,ESA Malargüe Deep Space Station,missions,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-e426fadd996e
+orbita-esa-malargue,ground_station,ESA Malargüe Deep Space Station,missions,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-86d74be6d721
+orbita-esa-malargue,ground_station,ESA Malargüe Deep Space Station,missions,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-e426fadd996e
+orbita-esa-malargue,ground_station,ESA Malargüe Deep Space Station,coverage,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-e426fadd996e
+orbita-esa-malargue,ground_station,ESA Malargüe Deep Space Station,coverage,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-0f797b375085
+orbita-esa-malargue,ground_station,ESA Malargüe Deep Space Station,history,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-e426fadd996e
+orbita-esa-malargue,ground_station,ESA Malargüe Deep Space Station,history,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-e426fadd996e
+orbita-esa-kiruna,ground_station,ESA Kiruna Ground Station,overview,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-724eded6b5aa
+orbita-esa-kiruna,ground_station,ESA Kiruna Ground Station,overview,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-789c6e93c81c
+orbita-esa-kiruna,ground_station,ESA Kiruna Ground Station,equipment,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-984a4557e25b
+orbita-esa-kiruna,ground_station,ESA Kiruna Ground Station,equipment,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-72431a8fad6f
+orbita-esa-kiruna,ground_station,ESA Kiruna Ground Station,equipment,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-789c6e93c81c
+orbita-esa-kiruna,ground_station,ESA Kiruna Ground Station,missions,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-46b1212456fb
+orbita-esa-kiruna,ground_station,ESA Kiruna Ground Station,coverage,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-724eded6b5aa
+orbita-esa-kiruna,ground_station,ESA Kiruna Ground Station,coverage,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-72431a8fad6f
+orbita-esa-kiruna,ground_station,ESA Kiruna Ground Station,coverage,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-46b1212456fb
+orbita-esa-kiruna,ground_station,ESA Kiruna Ground Station,coverage,4,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-789c6e93c81c
+orbita-esa-kiruna,ground_station,ESA Kiruna Ground Station,history,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-46b1212456fb
+orbita-esa-kiruna,ground_station,ESA Kiruna Ground Station,history,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-46b1212456fb
+orbita-esa-santa-maria,ground_station,ESA Santa Maria Ground Station,overview,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-724eded6b5aa
+orbita-esa-santa-maria,ground_station,ESA Santa Maria Ground Station,overview,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-fa88cc536874
+orbita-esa-santa-maria,ground_station,ESA Santa Maria Ground Station,equipment,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-fa88cc536874
+orbita-esa-santa-maria,ground_station,ESA Santa Maria Ground Station,equipment,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-c72781283cf4
+orbita-esa-santa-maria,ground_station,ESA Santa Maria Ground Station,equipment,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-c72781283cf4
+orbita-esa-santa-maria,ground_station,ESA Santa Maria Ground Station,missions,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-c72781283cf4
+orbita-esa-santa-maria,ground_station,ESA Santa Maria Ground Station,missions,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-c72781283cf4
+orbita-esa-santa-maria,ground_station,ESA Santa Maria Ground Station,coverage,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-c72781283cf4
+orbita-esa-santa-maria,ground_station,ESA Santa Maria Ground Station,history,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,WEB-c72781283cf4
+orbita-esa-santa-maria,ground_station,ESA Santa Maria Ground Station,history,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-c72781283cf4
+orbita-esa-santa-maria,ground_station,ESA Santa Maria Ground Station,history,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-fa88cc536874
+orbita-nasa-goldstone,ground_station,NASA Goldstone Deep Space Communications Complex,overview,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-2f72b197e6fb
+orbita-nasa-goldstone,ground_station,NASA Goldstone Deep Space Communications Complex,overview,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-2af0064c2c38
+orbita-nasa-goldstone,ground_station,NASA Goldstone Deep Space Communications Complex,equipment,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-aaf0984287e6
+orbita-nasa-goldstone,ground_station,NASA Goldstone Deep Space Communications Complex,equipment,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-aaf0984287e6
+orbita-nasa-goldstone,ground_station,NASA Goldstone Deep Space Communications Complex,equipment,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-2af0064c2c38
+orbita-nasa-goldstone,ground_station,NASA Goldstone Deep Space Communications Complex,missions,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-2f72b197e6fb
+orbita-nasa-goldstone,ground_station,NASA Goldstone Deep Space Communications Complex,missions,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-2af0064c2c38
+orbita-nasa-goldstone,ground_station,NASA Goldstone Deep Space Communications Complex,coverage,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-2af0064c2c38
+orbita-nasa-goldstone,ground_station,NASA Goldstone Deep Space Communications Complex,coverage,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-2af0064c2c38
+orbita-nasa-goldstone,ground_station,NASA Goldstone Deep Space Communications Complex,history,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-2af0064c2c38
+orbita-nasa-goldstone,ground_station,NASA Goldstone Deep Space Communications Complex,history,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-1268c665b38b
+orbita-nasa-madrid,ground_station,NASA Madrid Deep Space Communications Complex,overview,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-2f72b197e6fb
+orbita-nasa-madrid,ground_station,NASA Madrid Deep Space Communications Complex,overview,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-8225c7c1d731
+orbita-nasa-madrid,ground_station,NASA Madrid Deep Space Communications Complex,equipment,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-aaf0984287e6
+orbita-nasa-madrid,ground_station,NASA Madrid Deep Space Communications Complex,equipment,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-aaf0984287e6
+orbita-nasa-madrid,ground_station,NASA Madrid Deep Space Communications Complex,equipment,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-8225c7c1d731
+orbita-nasa-madrid,ground_station,NASA Madrid Deep Space Communications Complex,equipment,4,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-8225c7c1d731
+orbita-nasa-madrid,ground_station,NASA Madrid Deep Space Communications Complex,missions,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-2f72b197e6fb
+orbita-nasa-madrid,ground_station,NASA Madrid Deep Space Communications Complex,missions,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-8225c7c1d731
+orbita-nasa-madrid,ground_station,NASA Madrid Deep Space Communications Complex,coverage,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-6a7cfe413162
+orbita-nasa-madrid,ground_station,NASA Madrid Deep Space Communications Complex,history,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-6a7cfe413162
+orbita-nasa-madrid,ground_station,NASA Madrid Deep Space Communications Complex,history,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-6a7cfe413162
+orbita-nasa-canberra,ground_station,NASA Canberra Deep Space Communication Complex,overview,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-2f72b197e6fb
+orbita-nasa-canberra,ground_station,NASA Canberra Deep Space Communication Complex,overview,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-72136f2993ff
+orbita-nasa-canberra,ground_station,NASA Canberra Deep Space Communication Complex,equipment,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-aaf0984287e6
+orbita-nasa-canberra,ground_station,NASA Canberra Deep Space Communication Complex,equipment,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-aaf0984287e6
+orbita-nasa-canberra,ground_station,NASA Canberra Deep Space Communication Complex,equipment,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-e6e9d3981ba8
+orbita-nasa-canberra,ground_station,NASA Canberra Deep Space Communication Complex,equipment,4,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-e6e9d3981ba8
+orbita-nasa-canberra,ground_station,NASA Canberra Deep Space Communication Complex,missions,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-2f72b197e6fb
+orbita-nasa-canberra,ground_station,NASA Canberra Deep Space Communication Complex,missions,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-72136f2993ff
+orbita-nasa-canberra,ground_station,NASA Canberra Deep Space Communication Complex,coverage,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-5d5374057419
+orbita-nasa-canberra,ground_station,NASA Canberra Deep Space Communication Complex,history,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-5d5374057419
+orbita-nasa-canberra,ground_station,NASA Canberra Deep Space Communication Complex,history,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-5d5374057419
+orbita-nasa-canberra,ground_station,NASA Canberra Deep Space Communication Complex,history,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-e6e9d3981ba8
+orbita-dlr-gsoc,mission_control,DLR German Space Operations Center (GSOC),overview,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-7de67e8d0712
+orbita-dlr-gsoc,mission_control,DLR German Space Operations Center (GSOC),overview,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-01541145eb36
+orbita-dlr-gsoc,mission_control,DLR German Space Operations Center (GSOC),missions,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-7de67e8d0712
+orbita-dlr-gsoc,mission_control,DLR German Space Operations Center (GSOC),missions,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-7de67e8d0712
+orbita-dlr-gsoc,mission_control,DLR German Space Operations Center (GSOC),operations,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-7de67e8d0712
+orbita-dlr-gsoc,mission_control,DLR German Space Operations Center (GSOC),operations,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-7de67e8d0712
+orbita-dlr-gsoc,mission_control,DLR German Space Operations Center (GSOC),operations,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-7de67e8d0712
+orbita-dlr-gsoc,mission_control,DLR German Space Operations Center (GSOC),network,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-7de67e8d0712
+orbita-dlr-gsoc,mission_control,DLR German Space Operations Center (GSOC),network,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-01541145eb36
+orbita-dlr-gsoc,mission_control,DLR German Space Operations Center (GSOC),history,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-7de67e8d0712
+orbita-dlr-gsoc,mission_control,DLR German Space Operations Center (GSOC),history,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-7de67e8d0712
+orbita-dlr-gsoc,mission_control,DLR German Space Operations Center (GSOC),history,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-0cca3cfd4695
+orbita-dlr-columbus-control,mission_control,DLR Columbus Control Center (Col-CC),overview,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-7de67e8d0712
+orbita-dlr-columbus-control,mission_control,DLR Columbus Control Center (Col-CC),overview,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-52e98afebab7
+orbita-dlr-columbus-control,mission_control,DLR Columbus Control Center (Col-CC),missions,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-0cca3cfd4695
+orbita-dlr-columbus-control,mission_control,DLR Columbus Control Center (Col-CC),missions,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-52e98afebab7
+orbita-dlr-columbus-control,mission_control,DLR Columbus Control Center (Col-CC),operations,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-7de67e8d0712
+orbita-dlr-columbus-control,mission_control,DLR Columbus Control Center (Col-CC),operations,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-52e98afebab7
+orbita-dlr-columbus-control,mission_control,DLR Columbus Control Center (Col-CC),operations,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,SRC-52e98afebab7
+orbita-dlr-columbus-control,mission_control,DLR Columbus Control Center (Col-CC),operations,4,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-0cca3cfd4695
+orbita-dlr-columbus-control,mission_control,DLR Columbus Control Center (Col-CC),network,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-52e98afebab7
+orbita-dlr-columbus-control,mission_control,DLR Columbus Control Center (Col-CC),history,1,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-52e98afebab7
+orbita-dlr-columbus-control,mission_control,DLR Columbus Control Center (Col-CC),history,2,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-52e98afebab7
+orbita-dlr-columbus-control,mission_control,DLR Columbus Control Center (Col-CC),history,3,"en,ar",fa,FA_ORIGINAL_SOURCED_RESEARCH,UPG-52e98afebab7

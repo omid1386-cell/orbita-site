@@ -17,14 +17,14 @@
     "fa_d": "مرکز عملیات فضاپیما و مدیریت شبکه رهگیری آژانس فضایی اروپا در دارمشتات آلمان.",
     "en_d": "ESA spacecraft operations and ground-tracking network control centre in Darmstadt, Germany.",
     "ar_d": "مركز تشغيل المركبات الفضائية وإدارة شبكة التتبع الأرضي التابعة لـESA في دارمشتات بألمانيا.",
-    "logo": "assets/logos/orbita/esa-esoc.svg",
-    "logo_kind": "orbita_editorial_nonofficial",
+    "logo": "assets/img/logos/esa.png",
+    "logo_kind": "official_parent_organization_logo",
     "orbita_marker_code": "EO",
     "coordinate_precision": "city_center_approximation",
     "orbita_verified_profile": {
       "schema_version": 3,
       "profile_type": "mission_control",
-      "verified_on": "2026-11-13",
+      "verified_on": "2026-11-28",
       "review_scope": {
         "fa": "ارزیابی گزاره‌های منتخب بر اساس منابع رسمی موجود تا ۱۳ نوامبر ۲۰۲۶؛ نه ممیزی کامل همه مدل‌ها، ظرفیت‌های لحظه‌ای یا مشتریان. مشخصات مدل‌ها با شرایط مرجع منبع گزارش شده و نباید به سایر محصولات تعمیم یابد.",
         "en": "Selected claims reviewed against available official sources as of 13 November 2026; this is not an audit of every product model, real-time capacity or customer. Model specifications retain their source reference conditions.",
@@ -220,7 +220,7 @@
           ]
         }
       ],
-      "data_status": "verified_pilot",
+      "data_status": "verified_partial",
       "key_facts": [
         {
           "label": {
@@ -261,6 +261,26 @@
           "source_ids": [
             "es_history"
           ]
+        },
+        {
+          "label": {
+            "fa": "آغاز عملیات",
+            "en": "Operations began",
+            "ar": "بدء العمليات"
+          },
+          "value": {
+            "fa": "۱۹۶۷",
+            "en": "1967",
+            "ar": "1967"
+          },
+          "note": {
+            "fa": "تاریخ آغاز فعالیت عملیاتی مرکز بر اساس تاریخچه رسمی ESA.",
+            "en": "Centre operational start date from ESA’s official history.",
+            "ar": "تاريخ بدء تشغيل المركز وفق تاريخ ESA الرسمي."
+          },
+          "source_ids": [
+            "es_history"
+          ]
         }
       ]
     },
@@ -292,7 +312,7 @@
     "org_type_en": "Mission operations centre",
     "org_type_ar": "مركز عمليات المهمات",
     "parent_institution": "German Aerospace Center (DLR)",
-    "logo": "assets/logos/orbita/orbita-dlr-gsoc.svg",
+    "logo": "assets/img/orbita-logo/orbita-dlr-gsoc.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "GS",
     "orbita_verified_profile": {
@@ -345,45 +365,50 @@
           "ar": "التعريف بالمركز",
           "items": [
             {
-              "fa": "",
-              "en": "The German Space Operations Center (GSOC), located at DLR's Oberpfaffenhofen site, provides spacecraft operations and human-spaceflight support. It is an organizational operations center, not a separate incorporated company or every DLR laboratory combined.",
-              "ar": "مركز العمليات الفضائية الألماني GSOC في موقع DLR بأوبرفافنهوفن يوفر تشغيل المركبات الفضائية ودعم الرحلات المأهولة. وهو مركز عمليات ضمن مؤسسة وليس شركة مستقلة أو مجموع مختبرات DLR كلها.",
+              "fa": "مرکز عملیات فضایی آلمان (GSOC) در سایت Oberpfaffenhofen متعلق به DLR قرار دارد و عملیات فضاپیماها و پشتیبانی پروازهای سرنشین‌دار را ارائه می‌کند. این مرکز یک مرکز عملیاتی سازمانی است، نه شرکت ثبت‌شده مستقل یا مجموعه‌ای شامل تمام آزمایشگاه‌های DLR.",
+              "en": "The German Space Operations Center (GSOC) is at DLR's Oberpfaffenhofen site, providing spacecraft operations and human-spaceflight support. It is an organisational operations centre, not a separately incorporated company or an entity encompassing all DLR laboratories.",
+              "ar": "يقع مركز العمليات الفضائية الألماني (GSOC) في موقع DLR بأوبرفافنهوفن، ويقدم خدمات تشغيل المركبات الفضائية ودعم الرحلات المأهولة. وهو مركز عمليات تنظيمي، وليس شركة مسجلة مستقلة أو كياناً يشمل جميع مختبرات DLR.",
               "kind": "technical",
               "source_ids": [
                 "SRC-7de67e8d0712",
                 "UPG-01541145eb36"
               ],
               "show_langs": [
+                "fa",
                 "en",
                 "ar"
               ],
-              "editorial_scope": "EN_AR_SECTION_SYNOPSIS_NOT_FULL_CLAIM_PARITY"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "مرکز عملیات فضایی آلمان در اوبرفافنهوفن کنترل ماهواره و پشتیبانی مأموریت‌های سرنشین‌دار انجام می‌دهد.",
-              "en": "",
-              "ar": "",
+              "en": "The German Space Operations Center in Oberpfaffenhofen performs satellite control and supports crewed space missions.",
+              "ar": "يتولى مركز العمليات الفضائية الألماني في أوبرفافنهوفن التحكم بالأقمار الصناعية ودعم المهمات الفضائية المأهولة.",
               "kind": "identity",
               "source_ids": [
                 "SRC-7de67e8d0712"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "مرکز عملیات فضایی GSOC در تشکیلات DLR Space Operations and Astronaut Training فعالیت دارد و شناسنامه‌اش باید از آزمایشگاه‌ها و سایر مراکز DLR تفکیک شود.",
-              "en": "",
-              "ar": "",
+              "en": "GSOC operates within DLR Space Operations and Astronaut Training; its profile must distinguish it from DLR's laboratories and other centres.",
+              "ar": "يعمل GSOC ضمن قسم العمليات الفضائية وتدريب رواد الفضاء لدى DLR، ويجب تمييز الملف التعريفي للمركز عن مختبرات DLR ومراكزها الأخرى.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-01541145eb36"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             }
           ]
         },
@@ -394,44 +419,49 @@
           "ar": "المهمات والمركبات",
           "items": [
             {
-              "fa": "",
-              "en": "GSOC has managed or supported missions including TerraSAR-X (launched 2007), TanDEM-X (2010), EnMAP (2022), GRACE, CHAMP and BIRD. The operational status of each satellite must be dated and verified independently.",
-              "ar": "أدار GSOC أو دعم مهمات منها TerraSAR-X (أطلقت في 2007) وTanDEM-X (2010) وEnMAP (2022) وGRACE وCHAMP وBIRD. ويجب تأريخ حالة تشغيل كل قمر والتحقق منها بصورة مستقلة.",
+              "fa": "GSOC مأموریت‌هایی از جمله TerraSAR-X (پرتاب ۲۰۰۷)، TanDEM-X (۲۰۱۰)، EnMAP (۲۰۲۲)، GRACE، CHAMP و BIRD را مدیریت یا پشتیبانی کرده است. وضعیت عملیاتی هر ماهواره باید جداگانه و همراه با تاریخ بررسی شود.",
+              "en": "GSOC has operated or supported missions including TerraSAR-X (launched 2007), TanDEM-X (2010), EnMAP (2022), GRACE, CHAMP and BIRD. The operational status of each satellite must be checked separately and dated.",
+              "ar": "أدار GSOC أو دعم مهمات منها TerraSAR-X (أُطلق عام 2007) وTanDEM-X (2010) وEnMAP (2022) وGRACE وCHAMP وBIRD. ويجب التحقق من الحالة التشغيلية لكل قمر على حدة مع تسجيل تاريخ المراجعة.",
               "kind": "technical",
               "source_ids": [
                 "UPG-7de67e8d0712"
               ],
               "show_langs": [
+                "fa",
                 "en",
                 "ar"
               ],
-              "editorial_scope": "EN_AR_SECTION_SYNOPSIS_NOT_FULL_CLAIM_PARITY"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "از مأموریت‌های عملیاتی یا تاریخی GSOC می‌توان TerraSAR-X، TanDEM-X، EnMAP، GRACE، CHAMP و BIRD را نام برد؛ وضعیت عملیاتی هر ماهواره باید با تاریخ ثبت شود.",
-              "en": "",
-              "ar": "",
+              "en": "GSOC's current and historical missions include TerraSAR-X, TanDEM-X, EnMAP, GRACE, CHAMP and BIRD; each satellite's operational status should be recorded with a date.",
+              "ar": "تشمل المهمات التشغيلية والتاريخية لـGSOC كلاً من TerraSAR-X وTanDEM-X وEnMAP وGRACE وCHAMP وBIRD؛ وينبغي تسجيل الحالة التشغيلية لكل قمر مع تاريخها.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-7de67e8d0712"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "DLR پرتاب TerraSAR-X در ۱۵ ژوئن ۲۰۰۷، TanDEM-X در ۲۱ ژوئن ۲۰۱۰ و EnMAP در ۱ آوریل ۲۰۲۲ را در سابقه عملیاتی GSOC ذکر می‌کند.",
-              "en": "",
-              "ar": "",
+              "en": "DLR cites the launches of TerraSAR-X on 15 June 2007, TanDEM-X on 21 June 2010 and EnMAP on 1 April 2022 in GSOC's operational history.",
+              "ar": "تذكر DLR في التاريخ التشغيلي لـGSOC إطلاق TerraSAR-X في 15 يونيو 2007 وTanDEM-X في 21 يونيو 2010 وEnMAP في 1 أبريل 2022.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-7de67e8d0712"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             }
           ]
         },
@@ -442,58 +472,65 @@
           "ar": "القدرات التشغيلية",
           "items": [
             {
-              "fa": "",
-              "en": "Its functions include satellite subsystem monitoring, orbit determination/prediction, manoeuvre planning, spacecraft command, data reception and distribution, and ground-segment operations engineering. Satellite control and crewed-mission support are distinct service areas.",
-              "ar": "تشمل وظائفه مراقبة أنظمة الأقمار الفرعية وتحديد المدار والتنبؤ به وتخطيط المناورات وإرسال الأوامر واستقبال البيانات وتوزيعها وهندسة تشغيل القطاع الأرضي. ويُعد التحكم بالأقمار ودعم المهمات المأهولة مجالين مختلفين للخدمة.",
+              "fa": "وظایف GSOC شامل پایش زیرسامانه‌های ماهواره، تعیین و پیش‌بینی مدار، برنامه‌ریزی مانور، ارسال فرمان به فضاپیما، دریافت و توزیع داده و مهندسی عملیات بخش زمینی است. کنترل ماهواره و پشتیبانی مأموریت‌های سرنشین‌دار دو حوزه خدماتی متمایزند.",
+              "en": "GSOC duties include monitoring spacecraft subsystems, orbit determination and prediction, manoeuvre planning, command uplink, data reception and distribution, and ground-segment operations engineering. Satellite control and crewed-flight support are distinct service areas.",
+              "ar": "تشمل مهام GSOC مراقبة الأنظمة الفرعية للأقمار وتحديد المدار والتنبؤ به وتخطيط المناورات وإرسال الأوامر واستقبال البيانات وتوزيعها وهندسة عمليات القطاع الأرضي. والتحكم بالأقمار ودعم الرحلات المأهولة مجالان مختلفان للخدمة.",
               "kind": "technical",
               "source_ids": [
                 "SRC-7de67e8d0712",
                 "UPG-7de67e8d0712"
               ],
               "show_langs": [
+                "fa",
                 "en",
                 "ar"
               ],
-              "editorial_scope": "EN_AR_SECTION_SYNOPSIS_NOT_FULL_CLAIM_PARITY"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "GSOC در اوبرفافنهوفن خدمات کنترل ماهواره و پشتیبانی مأموریت سرنشین‌دار را انجام می‌دهد.",
-              "en": "",
-              "ar": "",
+              "en": "GSOC in Oberpfaffenhofen provides satellite-control services and crewed-mission support.",
+              "ar": "يقدم GSOC في أوبرفافنهوفن خدمات التحكم بالأقمار الصناعية ودعم المهمات المأهولة.",
               "kind": "operations",
               "source_ids": [
                 "SRC-7de67e8d0712"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "مرکز عملیات فضایی آلمان GSOC در Oberpfaffenhofen وظایفی شامل کنترل زیرسامانه‌های ماهواره، پایش مدار، برنامه‌ریزی مانور، دریافت و پردازش داده و طراحی بخش زمینی دارد؛ این وظایف از صفحه رسمی DLR مستند است.",
-              "en": "",
-              "ar": "",
+              "en": "The German Space Operations Center (GSOC) at Oberpfaffenhofen handles tasks including satellite subsystem control, orbit monitoring, manoeuvre planning, data reception and processing, and ground-segment design, as documented on DLR's official website.",
+              "ar": "يتولى مركز العمليات الفضائية الألماني (GSOC) في أوبرفافنهوفن مهام تشمل التحكم بالأنظمة الفرعية للأقمار ومراقبة المدارات وتخطيط المناورات واستقبال البيانات ومعالجتها وتصميم القطاع الأرضي، وفقاً للموقع الرسمي لـDLR.",
               "kind": "operations",
               "source_ids": [
                 "SRC-7de67e8d0712"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "GSOC مسئول کنترل و پایش زیرسامانه‌های ماهواره، برنامه‌ریزی مانور، پیش‌بینی مدار، دریافت و توزیع داده و نگهداری بخش کنترل زمینی است.",
-              "en": "",
-              "ar": "",
+              "en": "GSOC is responsible for satellite subsystem control and monitoring, manoeuvre planning, orbit prediction, data reception and distribution, and maintenance of the ground control segment.",
+              "ar": "يتولى GSOC التحكم بالأنظمة الفرعية للأقمار ومراقبتها وتخطيط المناورات والتنبؤ بالمدارات واستقبال البيانات وتوزيعها وصيانة قطاع التحكم الأرضي.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-7de67e8d0712"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             }
           ]
         },
@@ -504,45 +541,50 @@
           "ar": "شبكة الاتصالات الأرضية",
           "items": [
             {
-              "fa": "",
-              "en": "GSOC operates mission control rooms including K1–K4 and hosts the Columbus Control Center. The Weilheim ground station is an associated but geographically separate asset; site relationship does not automatically establish ownership of every network antenna.",
-              "ar": "يشغّل GSOC غرف تحكم منها K1–K4 ويستضيف مركز التحكم بوحدة Columbus. ومحطة Weilheim الأرضية أصل مرتبط لكنه منفصل جغرافياً؛ ولا تثبت علاقة الموقع ملكية كل هوائيات الشبكة تلقائياً.",
+              "fa": "GSOC اتاق‌های کنترل مأموریت از جمله K1 تا K4 را اداره می‌کند و میزبان مرکز کنترل Columbus است. ایستگاه زمینی Weilheim یک دارایی مرتبط اما از نظر جغرافیایی جداگانه است؛ رابطه سازمانی به‌تنهایی مالکیت تمام آنتن‌های شبکه را اثبات نمی‌کند.",
+              "en": "GSOC operates mission control rooms including K1–K4 and hosts the Columbus Control Center. The Weilheim ground station is a related but geographically separate asset; organisational relationships alone do not prove ownership of every network antenna.",
+              "ar": "يدير GSOC غرف تحكم بالمهمات تشمل K1 إلى K4 ويستضيف مركز التحكم بكولومبوس. ومحطة فايلهايم الأرضية أصل ذو صلة لكنه منفصل جغرافياً؛ ولا تثبت العلاقات التنظيمية وحدها ملكية جميع هوائيات الشبكة.",
               "kind": "technical",
               "source_ids": [
                 "SRC-7de67e8d0712",
                 "UPG-01541145eb36"
               ],
               "show_langs": [
+                "fa",
                 "en",
                 "ar"
               ],
-              "editorial_scope": "EN_AR_SECTION_SYNOPSIS_NOT_FULL_CLAIM_PARITY"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "مرکز GSOC دارای اتاق‌های کنترل K1 تا K4 برای مأموریت‌های ماهواره‌ای و آزمایشگاه اروپایی Columbus است؛ ایستگاه زمینی Weilheim به همین سازمان عملیاتی وابسته است ولی تأسیسات مستقلی است.",
-              "en": "",
-              "ar": "",
+              "en": "GSOC has K1–K4 control rooms for satellite missions and the European Columbus laboratory. Weilheim ground station belongs to the same operational organisation but is a separate facility.",
+              "ar": "يضم GSOC غرف التحكم K1 إلى K4 لمهمات الأقمار الصناعية ومختبر كولومبوس الأوروبي. وتنتمي محطة فايلهايم الأرضية إلى الجهة التشغيلية نفسها لكنها منشأة منفصلة.",
               "kind": "operations",
               "source_ids": [
                 "SRC-7de67e8d0712"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "GSOC در Oberpfaffenhofen وابسته به DLR قرار دارد و با ایستگاه‌های زمینی برای دسترسی مخابراتی به فضاپیماها کار می‌کند؛ مالکیت تمامی ایستگاه‌ها از این سند نتیجه نمی‌شود.",
-              "en": "",
-              "ar": "",
+              "en": "GSOC is part of DLR at Oberpfaffenhofen and works with ground stations to communicate with spacecraft; this evidence alone does not establish that it owns every station.",
+              "ar": "يقع GSOC ضمن DLR في أوبرفافنهوفن ويعمل مع المحطات الأرضية للاتصال بالمركبات الفضائية؛ ولا يثبت هذا الدليل وحده ملكيته لكل المحطات.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-01541145eb36"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             }
           ]
         },
@@ -553,67 +595,96 @@
           "ar": "التاريخ والتطور",
           "items": [
             {
-              "fa": "",
-              "en": "GSOC traces satellite operations to the AZUR launch on 8 November 1969, with later roles in Spacelab (1983) and the German D1 mission (1985). Its reported support for more than sixty space missions is a center-wide figure, not a claim solely for Columbus operations.",
-              "ar": "يرجع GSOC نشاط تشغيل الأقمار إلى إطلاق AZUR في 8 نوفمبر 1969، ثم المشاركة في Spacelab عام 1983 والمهمة الألمانية D1 عام 1985. ورقم دعم أكثر من ستين مهمة فضائية يخص المركز بأكمله، وليس عمليات Columbus وحدها.",
+              "fa": "تاریخچه عملیات ماهواره‌ای GSOC به پرتاب AZUR در ۸ نوامبر ۱۹۶۹ بازمی‌گردد و این مرکز بعدها در Spacelab (۱۹۸۳) و مأموریت آلمانی D1 (۱۹۸۵) نقش داشت. آمار پشتیبانی از بیش از ۶۰ مأموریت فضایی به کل مرکز مربوط است، نه فقط عملیات Columbus.",
+              "en": "GSOC's satellite-operations history dates to AZUR, launched on 8 November 1969, followed by roles in Spacelab (1983) and Germany's D1 mission (1985). Its record of support for more than 60 space missions concerns the whole centre, not only Columbus operations.",
+              "ar": "يعود تاريخ عمليات الأقمار لدى GSOC إلى مهمة AZUR التي أُطلقت في 8 نوفمبر 1969، ثم أدواره في سبيسلاب (1983) ومهمة D1 الألمانية (1985). ويخص سجل دعم أكثر من 60 مهمة فضائية المركز كله، لا عمليات كولومبوس وحدها.",
               "kind": "technical",
               "source_ids": [
                 "UPG-0cca3cfd4695",
                 "UPG-7de67e8d0712"
               ],
               "show_langs": [
+                "fa",
                 "en",
                 "ar"
               ],
-              "editorial_scope": "EN_AR_SECTION_SYNOPSIS_NOT_FULL_CLAIM_PARITY"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "مرکز عملیات فضایی آلمان GSOC از مأموریت AZUR که در ۸ نوامبر ۱۹۶۹ پرتاب شد، عملیات ماهواره‌ای انجام داده است.",
-              "en": "",
-              "ar": "",
+              "en": "GSOC has conducted satellite operations since the AZUR mission, launched on 8 November 1969.",
+              "ar": "ينفذ GSOC عمليات الأقمار الصناعية منذ مهمة AZUR التي أُطلقت في 8 نوفمبر 1969.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-7de67e8d0712"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "GSOC در ۱۹۸۳ به‌عنوان مرکز کاربری در مأموریت Spacelab مشارکت کرد و سپس در ۱۹۸۵ عملیات علمی مأموریت D1 را پشتیبانی کرد.",
-              "en": "",
-              "ar": "",
+              "en": "In 1983, GSOC participated in Spacelab as a user operations centre and subsequently supported scientific operations for the D1 mission in 1985.",
+              "ar": "شارك GSOC في سبيسلاب عام 1983 بوصفه مركز عمليات للمستخدمين، ثم دعم العمليات العلمية لمهمة D1 عام 1985.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-7de67e8d0712"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "مرکز GSOC در طول فعالیت خود بیش از ۶۰ مأموریت فضایی را پشتیبانی کرده است؛ این آمار متعلق به کل GSOC است نه مرکز جداگانه Columbus.",
-              "en": "",
-              "ar": "",
+              "en": "GSOC has supported more than 60 space missions over its history; the figure concerns GSOC as a whole, not the separate Columbus centre.",
+              "ar": "دعم GSOC أكثر من 60 مهمة فضائية طوال تاريخه؛ ويخص هذا العدد GSOC بأكمله لا مركز كولومبوس المنفصل وظيفياً.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-0cca3cfd4695"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             }
           ]
         }
       ],
-      "key_facts": [],
-      "verified_on": "2026-11-13",
+      "key_facts": [
+        {
+          "label": {
+            "fa": "محل",
+            "en": "Location",
+            "ar": "الموقع"
+          },
+          "value": {
+            "fa": "اوبرفافنهوفن، آلمان",
+            "en": "Oberpfaffenhofen, Germany",
+            "ar": "أوبرفافنهوفن، ألمانيا"
+          },
+          "note": {
+            "fa": "مرکز در پردیس DLR قرار دارد و با Col-CC هم‌مکان است.",
+            "en": "The centre is on the DLR campus and co-located with Col-CC.",
+            "ar": "يقع المركز في حرم DLR ويتشارك الموقع مع Col-CC."
+          },
+          "source_ids": [
+            "SRC-7de67e8d0712"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
       "release_status": "RESEARCH_PREVIEW_EDITORIAL_NOT_FINAL_VERIFICATION",
       "source_inventory_id": "DISC-0155",
-      "stage5_persian_detailed_items": 12
+      "stage5_persian_detailed_items": 12,
+      "data_status": "verified_partial"
     },
     "orbita_release_note": {
       "release_date": "2026-11-13",
@@ -653,7 +724,7 @@
     "org_type_en": "Mission operations centre",
     "org_type_ar": "مركز عمليات المهمات",
     "parent_institution": "German Aerospace Center (DLR) / GSOC",
-    "logo": "assets/logos/orbita/orbita-dlr-columbus-control.svg",
+    "logo": "assets/img/orbita-logo/orbita-dlr-columbus-control.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "CO",
     "orbita_verified_profile": {
@@ -708,45 +779,50 @@
           "ar": "التعريف بالمركز",
           "items": [
             {
-              "fa": "",
-              "en": "The Columbus Control Center (Col-CC) is a specialized European ISS-module operations facility within DLR's GSOC at Oberpfaffenhofen. It is not an independent legal company, and GSOC's other satellite missions should not be attributed to it.",
-              "ar": "مركز التحكم Columbus أو Col-CC منشأة متخصصة لعمليات الوحدة الأوروبية على محطة الفضاء الدولية، تقع ضمن GSOC التابع لـDLR في أوبرفافنهوفن. وهو ليس شركة قانونية مستقلة، ولا تُنسب إليه مهمات GSOC الأخرى.",
+              "fa": "مرکز کنترل Columbus (Col-CC) یک تأسیسات تخصصی عملیات ماژول اروپایی ایستگاه فضایی بین‌المللی درون GSOC متعلق به DLR در Oberpfaffenhofen است. این مرکز شرکت حقوقی مستقل نیست و نباید مأموریت‌های ماهواره‌ای دیگر GSOC به آن نسبت داده شوند.",
+              "en": "The Columbus Control Center (Col-CC) is a specialised operations facility for the European Columbus module on the International Space Station, located within DLR's GSOC in Oberpfaffenhofen. It is not a separate legal company and must not be credited with unrelated GSOC satellite missions.",
+              "ar": "مركز التحكم بكولومبوس (Col-CC) منشأة عمليات متخصصة لوحدة كولومبوس الأوروبية في محطة الفضاء الدولية، تقع داخل GSOC التابع لـDLR في أوبرفافنهوفن. وليس شركة قانونية مستقلة، ولا ينبغي نسبة مهمات الأقمار الأخرى لدى GSOC إليه.",
               "kind": "technical",
               "source_ids": [
                 "SRC-7de67e8d0712",
                 "UPG-52e98afebab7"
               ],
               "show_langs": [
+                "fa",
                 "en",
                 "ar"
               ],
-              "editorial_scope": "EN_AR_SECTION_SYNOPSIS_NOT_FULL_CLAIM_PARITY"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "DLR وظیفه مرکز کنترل ماژول کلمبوس ایستگاه فضایی را در GSOC توضیح می‌دهد.",
-              "en": "",
-              "ar": "",
+              "en": "DLR describes the Columbus module's control-centre function within GSOC.",
+              "ar": "توضح DLR وظيفة مركز التحكم بوحدة كولومبوس داخل GSOC.",
               "kind": "identity",
               "source_ids": [
                 "SRC-7de67e8d0712"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "DLR مرکز Col-CC را به‌عنوان مرکز اختصاصی کنترل ماژول اروپایی Columbus در ایستگاه فضایی بین‌المللی معرفی می‌کند؛ سایر فعالیت‌های GSOC به این مرکز نسبت داده نشوند.",
-              "en": "",
-              "ar": "",
+              "en": "DLR describes Col-CC as the dedicated control centre for the European Columbus module on the International Space Station; unrelated GSOC activities must not be attributed to it.",
+              "ar": "تصف DLR مركز Col-CC بأنه المركز المخصص للتحكم بوحدة كولومبوس الأوروبية في محطة الفضاء الدولية؛ ولا ينبغي نسبة أنشطة GSOC الأخرى إليه.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-52e98afebab7"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             }
           ]
         },
@@ -757,45 +833,50 @@
           "ar": "المهمات والمركبات",
           "items": [
             {
-              "fa": "",
-              "en": "Since the Columbus module's arrival at the ISS in February 2008, Col-CC has supported its regular operations. From 2008 to 2015 it also provided communications interconnection involving Toulouse, Houston and Moscow for ATV activities; that does not make it the controller of all ISS elements.",
-              "ar": "منذ وصول وحدة Columbus إلى محطة الفضاء الدولية في فبراير 2008، يدعم Col-CC عملياتها المنتظمة. وبين 2008 و2015 قدم أيضاً ربطاً اتصالاتياً بين تولوز وهيوستن وموسكو لأنشطة ATV؛ ولا يجعله ذلك مركز التحكم بجميع عناصر المحطة الدولية.",
+              "fa": "از زمان رسیدن ماژول Columbus به ایستگاه فضایی بین‌المللی در فوریه ۲۰۰۸، مرکز Col-CC از عملیات معمول آن پشتیبانی کرده است. این مرکز از ۲۰۰۸ تا ۲۰۱۵ ارتباطات بین تولوز، هیوستون و مسکو را برای فعالیت‌های ATV نیز برقرار می‌کرد؛ این نقش به معنای کنترل تمام اجزای ایستگاه فضایی نیست.",
+              "en": "Since the Columbus module reached the International Space Station in February 2008, Col-CC has supported its routine operations. Between 2008 and 2015 it also provided communications among Toulouse, Houston and Moscow for ATV activities; this does not mean it controlled the entire space station.",
+              "ar": "منذ وصول وحدة كولومبوس إلى محطة الفضاء الدولية في فبراير 2008، دعم Col-CC عملياتها الاعتيادية. وبين 2008 و2015 وفر أيضاً اتصالات بين تولوز وهيوستون وموسكو لأنشطة ATV؛ ولا يعني ذلك أنه كان يتحكم بالمحطة الفضائية كلها.",
               "kind": "technical",
               "source_ids": [
                 "UPG-0cca3cfd4695",
                 "UPG-52e98afebab7"
               ],
               "show_langs": [
+                "fa",
                 "en",
                 "ar"
               ],
-              "editorial_scope": "EN_AR_SECTION_SYNOPSIS_NOT_FULL_CLAIM_PARITY"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "در فوریه ۲۰۰۸، پس از انتقال آزمایشگاه Columbus به ایستگاه فضایی بین‌المللی، مرکز Col-CC مسئولیت عملیات آن را عهده‌دار شد.",
-              "en": "",
-              "ar": "",
+              "en": "In February 2008, after the Columbus laboratory was delivered to the International Space Station, Col-CC assumed responsibility for its operations.",
+              "ar": "في فبراير 2008، بعد وصول مختبر كولومبوس إلى محطة الفضاء الدولية، تولى Col-CC مسؤولية عملياته.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-0cca3cfd4695"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "Col-CC در ۲۰۰۸ تا ۲۰۱۵ خدمات مخابراتی بین مراکز تولوز، هیوستون و مسکو را برای عملیات فضاپیماهای ترابری ATV ارائه می‌کرد.",
-              "en": "",
-              "ar": "",
+              "en": "Between 2008 and 2015, Col-CC provided communications among Toulouse, Houston and Moscow control centres for ATV transport spacecraft operations.",
+              "ar": "بين 2008 و2015 وفر Col-CC الاتصالات بين مراكز التحكم في تولوز وهيوستون وموسكو لعمليات مركبات النقل ATV.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-52e98afebab7"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             }
           ]
         },
@@ -806,9 +887,9 @@
           "ar": "القدرات التشغيلية",
           "items": [
             {
-              "fa": "",
-              "en": "Working jointly with ESA, Col-CC oversees Columbus life support, thermal control, electrical power, data management, communications and video functions. Its STRATOS operations position handles specified module systems, not global station command.",
-              "ar": "يتولى Col-CC بالتعاون مع ESA الإشراف على دعم الحياة والتحكم الحراري والطاقة الكهربائية وإدارة البيانات والاتصالات والفيديو في Columbus. ويراقب موقع التشغيل STRATOS أنظمة محددة في الوحدة، لا القيادة الشاملة للمحطة الدولية.",
+              "fa": "Col-CC با همکاری ESA بر سامانه‌های پشتیبانی حیات، کنترل حرارتی، توان الکتریکی، مدیریت داده، ارتباطات و ویدئوی ماژول Columbus نظارت می‌کند. موقعیت عملیاتی STRATOS سامانه‌های مشخص این ماژول را مدیریت می‌کند، نه فرماندهی کل ایستگاه فضایی را.",
+              "en": "Working with ESA, Col-CC monitors the Columbus module's life-support, thermal-control, electrical-power, data-management, communications and video systems. The STRATOS console handles specific module systems, not command of the entire station.",
+              "ar": "يراقب Col-CC بالتعاون مع ESA أنظمة دعم الحياة والتحكم الحراري والطاقة الكهربائية وإدارة البيانات والاتصالات والفيديو لوحدة كولومبوس. وتدير منصة STRATOS أنظمة محددة في الوحدة، وليس قيادة المحطة بأكملها.",
               "kind": "technical",
               "source_ids": [
                 "SRC-52e98afebab7",
@@ -816,62 +897,71 @@
                 "UPG-0cca3cfd4695"
               ],
               "show_langs": [
+                "fa",
                 "en",
                 "ar"
               ],
-              "editorial_scope": "EN_AR_SECTION_SYNOPSIS_NOT_FULL_CLAIM_PARITY"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "DLR مرکز کنترل ماژول کلمبوس را در مجموعه GSOC معرفی می‌کند.",
-              "en": "",
-              "ar": "",
+              "en": "DLR identifies the Columbus module control centre as part of the GSOC complex.",
+              "ar": "تحدد DLR مركز التحكم بوحدة كولومبوس بوصفه جزءاً من مجمع GSOC.",
               "kind": "operations",
               "source_ids": [
                 "SRC-7de67e8d0712"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "مرکز کنترل Columbus موسوم به Col-CC بخشی از GSOC در Oberpfaffenhofen آلمان است و به‌طور مشترک با آژانس فضایی اروپا عملیات آزمایشگاه Columbus در ایستگاه فضایی بین‌المللی را مدیریت می‌کند.",
-              "en": "",
-              "ar": "",
+              "en": "The Columbus Control Center, or Col-CC, is part of GSOC in Oberpfaffenhofen, Germany, and jointly manages operations of the Columbus laboratory on the International Space Station with ESA.",
+              "ar": "مركز التحكم بكولومبوس المعروف باسم Col-CC جزء من GSOC في أوبرفافنهوفن بألمانيا، ويدير بالتعاون مع ESA عمليات مختبر كولومبوس على محطة الفضاء الدولية.",
               "kind": "operations",
               "source_ids": [
                 "SRC-52e98afebab7"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "موقعیت STRATOS در Col-CC بر سامانه‌های پشتیبانی حیات، کنترل حرارتی، توان، مدیریت داده، ارتباطات و ویدئو در ماژول Columbus نظارت می‌کند؛ این مسئولیت با کنترل همه اجزای ISS برابر نیست.",
-              "en": "",
-              "ar": "",
+              "en": "The STRATOS position at Col-CC monitors life support, thermal control, power, data management, communications and video systems in the Columbus module; this is not equivalent to controlling every component of the ISS.",
+              "ar": "تراقب محطة العمل STRATOS في Col-CC دعم الحياة والتحكم الحراري والطاقة وإدارة البيانات والاتصالات والفيديو في وحدة كولومبوس؛ ولا يعادل ذلك التحكم بجميع أجزاء محطة الفضاء الدولية.",
               "kind": "operations",
               "source_ids": [
                 "SRC-52e98afebab7"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "عملیات مرکز Columbus در قالب پشتیبانی ۲۴ساعته و هفت‌روزه آزمایشگاه اروپایی ایستگاه فضایی بین‌المللی انجام می‌شود.",
-              "en": "",
-              "ar": "",
+              "en": "Columbus control operations provide 24-hour, seven-day-a-week support for the European laboratory on the International Space Station.",
+              "ar": "توفر عمليات التحكم بكولومبوس دعماً على مدار 24 ساعة يومياً وطوال أيام الأسبوع للمختبر الأوروبي على محطة الفضاء الدولية.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-0cca3cfd4695"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             }
           ]
         },
@@ -882,31 +972,34 @@
           "ar": "شبكة الاتصالات الأرضية",
           "items": [
             {
-              "fa": "",
-              "en": "The center is co-located with GSOC, interfaces with international ISS mission-control centers and supports the European Columbus operating chain. The correct relationship is a specialized center within DLR/GSOC, not a distinct commercial operator.",
-              "ar": "يقع المركز ضمن موقع GSOC ويرتبط بمراكز التحكم الدولية لمحطة الفضاء الدولية ويدعم سلسلة تشغيل Columbus الأوروبية. والعلاقة الصحيحة هي مركز متخصص داخل DLR/GSOC، لا مشغل تجاري مستقل.",
+              "fa": "این مرکز در کنار GSOC قرار دارد، با مراکز کنترل مأموریت بین‌المللی ایستگاه فضایی ارتباط برقرار می‌کند و از زنجیره عملیاتی ماژول اروپایی Columbus پشتیبانی می‌کند. رابطه درست، مرکز تخصصی درون DLR/GSOC است، نه اپراتور تجاری مستقل.",
+              "en": "The centre is colocated with GSOC, communicates with the International Space Station's international mission control centres and supports the European Columbus module's operations chain. It is correctly described as a specialist centre within DLR/GSOC, not an independent commercial operator.",
+              "ar": "يقع المركز ضمن موقع GSOC، ويتواصل مع مراكز التحكم الدولية لمهمات محطة الفضاء الدولية، ويدعم سلسلة عمليات وحدة كولومبوس الأوروبية. والتصنيف الصحيح له مركز متخصص داخل DLR/GSOC وليس مشغلاً تجارياً مستقلاً.",
               "kind": "technical",
               "source_ids": [
                 "UPG-52e98afebab7"
               ],
               "show_langs": [
+                "fa",
                 "en",
                 "ar"
               ],
-              "editorial_scope": "EN_AR_SECTION_SYNOPSIS_NOT_FULL_CLAIM_PARITY"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "Col-CC مستقر در مجموعه GSOC در Oberpfaffenhofen است و با مراکز کنترل مأموریت بین‌المللی ایستگاه فضایی همکاری می‌کند؛ این یک مرکز تخصصی درون GSOC است نه شخص حقوقی مستقل.",
-              "en": "",
-              "ar": "",
+              "en": "Col-CC is located within GSOC at Oberpfaffenhofen and cooperates with international ISS mission control centres; it is a specialised GSOC centre, not an independent legal entity.",
+              "ar": "يقع Col-CC ضمن مجمع GSOC في أوبرفافنهوفن ويتعاون مع مراكز التحكم الدولية لمهمات محطة الفضاء الدولية؛ وهو مركز متخصص ضمن GSOC لا كيان قانوني مستقل.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-52e98afebab7"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             }
           ]
         },
@@ -917,66 +1010,96 @@
           "ar": "التاريخ والتطور",
           "items": [
             {
-              "fa": "",
-              "en": "ESA assigned DLR the Columbus control-center establishment task in 2002; Col-CC opened on 19 October 2004. It supported the Roberto Vittori flight in 2005 and Thomas Reiter's Astrolab mission in 2006 before regular Columbus operations from 2008.",
-              "ar": "كلفت ESA مؤسسة DLR بإنشاء مركز التحكم Columbus عام 2002، وافتتح Col-CC في 19 أكتوبر 2004. ودعم رحلة روبرتو فيتوري في 2005 ومهمة Astrolab لتوماس رايتر في 2006، قبل التشغيل المنتظم لوحدة Columbus ابتداء من 2008.",
+              "fa": "ESA در سال ۲۰۰۲ وظیفه ایجاد مرکز کنترل Columbus را به DLR سپرد؛ Col-CC در ۱۹ اکتبر ۲۰۰۴ افتتاح شد. این مرکز در سال ۲۰۰۵ از پرواز روبرتو ویتوری و در سال ۲۰۰۶ از مأموریت Astrolab توماس رایتر پشتیبانی کرد و سپس از سال ۲۰۰۸ وارد عملیات منظم Columbus شد.",
+              "en": "ESA assigned DLR the establishment of the Columbus Control Center in 2002, and Col-CC opened on 19 October 2004. It supported Roberto Vittori's flight in 2005 and Thomas Reiter's Astrolab mission in 2006, before starting routine Columbus operations in 2008.",
+              "ar": "كلفت ESA وكالة DLR بإنشاء مركز التحكم بكولومبوس عام 2002، وافتُتح Col-CC في 19 أكتوبر 2004. ودعم رحلة روبرتو فيتوري عام 2005 ومهمة أسترولاب لتوماس رايتر عام 2006، قبل بدء عمليات كولومبوس الاعتيادية في 2008.",
               "kind": "technical",
               "source_ids": [
                 "UPG-52e98afebab7"
               ],
               "show_langs": [
+                "fa",
                 "en",
                 "ar"
               ],
-              "editorial_scope": "EN_AR_SECTION_SYNOPSIS_NOT_FULL_CLAIM_PARITY"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "آژانس فضایی اروپا در ۲۰۰۲ وظیفه تأسیس مرکز کنترل Columbus را به DLR سپرد.",
-              "en": "",
-              "ar": "",
+              "en": "ESA tasked DLR with establishing the Columbus Control Center in 2002.",
+              "ar": "كلفت ESA وكالة DLR بإنشاء مركز التحكم بكولومبوس عام 2002.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-52e98afebab7"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "مرکز Col-CC در ۱۹ اکتبر ۲۰۰۴ افتتاح شد و در آوریل ۲۰۰۵ برای نخستین بار مأموریت روبرتو ویتوری به ایستگاه فضایی را پشتیبانی کرد.",
-              "en": "",
-              "ar": "",
+              "en": "Col-CC opened on 19 October 2004 and first supported Roberto Vittori's mission to the space station in April 2005.",
+              "ar": "افتُتح Col-CC في 19 أكتوبر 2004، ودعم للمرة الأولى مهمة روبرتو فيتوري إلى المحطة الفضائية في أبريل 2005.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-52e98afebab7"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
               "fa": "در سال ۲۰۰۶ مرکز Col-CC مأموریت Astrolab توماس رایتر را پشتیبانی کرد؛ سپس در ۲۰۰۸ به عملیات منظم Columbus وارد شد.",
-              "en": "",
-              "ar": "",
+              "en": "In 2006, Col-CC supported Thomas Reiter's Astrolab mission, then began routine Columbus operations in 2008.",
+              "ar": "دعم Col-CC مهمة أسترولاب لتوماس رايتر عام 2006، ثم بدأ عمليات كولومبوس الاعتيادية في 2008.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-52e98afebab7"
               ],
               "show_langs": [
-                "fa"
+                "fa",
+                "en",
+                "ar"
               ],
-              "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+              "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             }
           ]
         }
       ],
-      "key_facts": [],
-      "verified_on": "2026-11-13",
+      "key_facts": [
+        {
+          "label": {
+            "fa": "بخش تحت کنترل",
+            "en": "Controlled segment",
+            "ar": "القطاع الخاضع للتحكم"
+          },
+          "value": {
+            "fa": "آزمایشگاه کلمبوس ایستگاه فضایی بین‌المللی",
+            "en": "International Space Station Columbus laboratory",
+            "ar": "مختبر كولومبوس في محطة الفضاء الدولية"
+          },
+          "note": {
+            "fa": "مرکز Col-CC در پردیس GSOC قرار دارد.",
+            "en": "Col-CC is located on the GSOC campus.",
+            "ar": "يقع Col-CC في حرم GSOC."
+          },
+          "source_ids": [
+            "SRC-52e98afebab7",
+            "SRC-7de67e8d0712"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
       "release_status": "RESEARCH_PREVIEW_EDITORIAL_NOT_FINAL_VERIFICATION",
       "source_inventory_id": "DISC-0156",
-      "stage5_persian_detailed_items": 12
+      "stage5_persian_detailed_items": 12,
+      "data_status": "verified_partial"
     },
     "orbita_release_note": {
       "release_date": "2026-11-13",
@@ -1161,13 +1284,35 @@
           ]
         }
       ],
-      "key_facts": [],
-      "verified_on": "2026-11-13",
+      "key_facts": [
+        {
+          "label": {
+            "fa": "نقش شبکه",
+            "en": "Network role",
+            "ar": "دور الشبكة"
+          },
+          "value": {
+            "fa": "شبکه تله‌متری، رهگیری و فرمان‌دهی ISRO",
+            "en": "ISRO telemetry, tracking and command network",
+            "ar": "شبكة القياس عن بعد والتتبع وإرسال الأوامر لدى ISRO"
+          },
+          "note": {
+            "fa": "مرکز عملیات بنگلور بخشی از یک شبکه چندسایتی است؛ با MCF حسن و بوپال یکسان نیست.",
+            "en": "Bengaluru operations are part of a multi-site network and are distinct from MCF Hassan and Bhopal.",
+            "ar": "عمليات بنغالور جزء شبكة متعددة المواقع، وهي منفصلة عن MCF حسن وبوبال."
+          },
+          "source_ids": [
+            "SRC-dc156a06c9cf"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
       "hide_evidence_scope_in_ui": true,
       "release_status": "EDITORIAL_RESEARCH_PREVIEW_NEEDS_FINAL_EXPERT_SIGNOFF",
       "inventory_id": "DISC-0157",
       "geo_source_url": "https://www.isro.gov.in/ISTRAC.html",
-      "geo_precision": "approximate_neighbourhood_official_address"
+      "geo_precision": "approximate_neighbourhood_official_address",
+      "data_status": "verified_partial"
     },
     "orbita_release_note": {
       "release_date": "2026-11-13",
@@ -1179,5 +1324,2037 @@
       "geo_precision": "approximate_neighbourhood_official_address",
       "logo_status": "official_parent_org"
     }
+  },
+  {
+    "id": "raspehr-mc-nasa-mission-control-center-mcc-h",
+    "cat": "mission_control",
+    "en": "NASA Mission Control Center (MCC-H)",
+    "fa": "مرکز کنترل مأموریت کریستوفر کرافت ناسا",
+    "ar": "مركز كريستوفر كرافت للتحكم بالمهمات في ناسا",
+    "country": "United States",
+    "country_fa": "ایالات متحده آمریکا",
+    "country_ar": "الولايات المتحدة",
+    "city": "Houston, Texas, USA",
+    "city_fa": "هیوستون، تگزاس، ایالات متحده",
+    "city_ar": "هيوستن، تكساس، الولايات المتحدة",
+    "lat": 29.558195,
+    "lon": -95.088562,
+    "site": "https://www.nasa.gov/international-space-station/ground-facilities/",
+    "parent_institution": "NASA / Johnson Space Center",
+    "coordinate_precision": "building_30_loc_published_coordinate",
+    "coordinates_are_exact_site_gps": false,
+    "map_action": "نشانگر فیزیکی مستقل در پردیس مرکز فضایی جانسون؛ مختصات ساختمان کنترل باید دقیق شود.",
+    "linked_entities": [
+      "nasa"
+    ],
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "mission_control",
+      "summary": {
+        "fa": "مرکز کنترل مأموریت کریستوفر کرافت در مرکز فضایی جانسون ناسا در هیوستون، قطب کنترل پروازهای سرنشین‌دار آمریکاست. این مرکز به‌صورت شبانه‌روزی ایستگاه فضایی بین‌المللی را پایش می‌کند و مسئولیت نظارت بر مأموریت‌های آرتمیس را نیز بر عهده دارد.",
+        "en": "NASA’s Christopher C. Kraft Jr. Mission Control Center at Johnson Space Center in Houston is the hub of US human-spaceflight control. It operates around the clock monitoring the International Space Station and oversees NASA Artemis missions.",
+        "ar": "يُعد مركز كريستوفر كرافت للتحكم بالمهمات في مركز جونسون الفضائي بهيوستن محور التحكم الأمريكي في الرحلات البشرية. ويعمل على مدار الساعة لمراقبة محطة الفضاء الدولية، كما يشرف على مهمات أرتميس التابعة لناسا."
+      },
+      "sources": [
+        {
+          "id": "nasa_mcc",
+          "title": "NASA — JSC Mission Control Center",
+          "url": "https://www.nasa.gov/johnson/jsc-mission-control-center/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "nasa_ground_facilities",
+          "title": "NASA — Ground facilities and control-centre roles",
+          "url": "https://www.nasa.gov/international-space-station/ground-facilities/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "loc_mcc_coordinates",
+          "title": "Library of Congress — Building 30 coordinates and history",
+          "url": "https://www.loc.gov/resource/hhh.tx1134.sheet/?sp=1",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "معرفی و هویت",
+          "en": "Overview & identity",
+          "ar": "التعريف والهوية",
+          "items": [
+            {
+              "fa": "این مرکز در پردیس مرکز فضایی جانسون در هیوستون قرار دارد و با اتاق‌های کنترل پرواز، تیم‌های پشتیبانی و سامانه‌های ارتباطی، عملیات انسانی در مدار و مسیر ماه را هماهنگ می‌کند.",
+              "en": "The centre is located at Johnson Space Center in Houston and coordinates human operations in orbit and on lunar trajectories through flight-control rooms, support teams and communications systems.",
+              "ar": "يقع المركز في مجمع مركز جونسون الفضائي بهيوستن، وينسق العمليات البشرية في المدار وعلى المسارات القمرية عبر غرف التحكم وفرق الدعم وأنظمة الاتصالات.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "nasa_mcc"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "operations",
+          "fa": "عملیات و وظایف",
+          "en": "Operations & functions",
+          "ar": "العمليات والوظائف",
+          "items": [
+            {
+              "fa": "وظایف کنترلرها شامل پایش وضعیت فضاپیما و ایستگاه، برنامه‌ریزی فعالیت خدمه، هماهنگی راهپیمایی فضایی، مدیریت ورود و خروج فضاپیماهای بازدیدکننده و پشتیبانی تصمیم‌گیری در شرایط غیرعادی است.",
+              "en": "Flight-controller duties include spacecraft and station monitoring, crew-activity planning, spacewalk coordination, visiting-vehicle traffic management and anomaly-response support.",
+              "ar": "تشمل مهام مراقبي الطيران مراقبة المركبة والمحطة وتخطيط أنشطة الطاقم وتنسيق السير في الفضاء وإدارة حركة المركبات الزائرة ودعم الاستجابة للحالات غير الاعتيادية.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "nasa_mcc"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "missions",
+          "fa": "مأموریت‌ها و برنامه‌ها",
+          "en": "Missions & programmes",
+          "ar": "المهمات والبرامج",
+          "items": [
+            {
+              "fa": "ایستگاه فضایی بین‌المللی و مأموریت‌های آرتمیس در حوزه مسئولیت این مرکز قرار دارند. این مرکز همچنین در آماده‌سازی، شبیه‌سازی و تمرین سناریوهای پروازی نقش دارد.",
+              "en": "The International Space Station and Artemis missions fall within the centre’s remit. It also supports preparation, simulation and rehearsal of flight scenarios.",
+              "ar": "تقع محطة الفضاء الدولية ومهمات أرتميس ضمن مسؤوليات المركز. كما يشارك في التحضير والمحاكاة والتدريب على سيناريوهات الرحلات.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "nasa_mcc"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و ارتباطات",
+          "en": "Network & interfaces",
+          "ar": "الشبكة والروابط",
+          "items": [
+            {
+              "fa": "مرکز هیوستون با مرکز عملیات محموله‌های مارشال و مراکز کنترل شرکای بین‌المللی برای عملیات ایستگاه فضایی هماهنگ می‌شود.",
+              "en": "Houston coordinates with Marshall’s Payload Operations Center and international partner control centres for ISS operations.",
+              "ar": "ينسق مركز هيوستن مع مركز عمليات الحمولات في مارشال ومراكز التحكم التابعة للشركاء الدوليين لعمليات المحطة.",
+              "kind": "network",
+              "source_ids": [
+                "nasa_ground_facilities"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history",
+          "fa": "تاریخچه و وضعیت داده",
+          "en": "History & data status",
+          "ar": "التاريخ وحالة البيانات",
+          "items": [
+            {
+              "fa": "ساختمان ۳۰ در سال ۱۹۶۵ تکمیل شد و عملیات خود را با مأموریت جمینی ۴ آغاز کرد.",
+              "en": "Building 30 was completed in 1965 and began operations with Gemini 4.",
+              "ar": "اكتمل المبنى 30 عام 1965 وبدأ عملياته مع مهمة Gemini 4.",
+              "kind": "history",
+              "source_ids": [
+                "loc_mcc_coordinates"
+              ]
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "پوشش عملیاتی",
+            "en": "Operational coverage",
+            "ar": "نطاق التشغيل"
+          },
+          "value": {
+            "fa": "ISS و آرتمیس",
+            "en": "ISS and Artemis",
+            "ar": "محطة الفضاء الدولية وأرتميس"
+          },
+          "note": {
+            "fa": "طبق معرفی رسمی ناسا.",
+            "en": "According to NASA.",
+            "ar": "وفق ناسا."
+          },
+          "source_ids": [
+            "nasa_mcc"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": false,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "پیش‌نویس تکمیل‌شده بر پایه منابع رسمی و مراجع مکانی پیوندشده است. مختصات برخی مراکز در سطح ساختمان و برخی در سطح پردیس یا سایت مرجع است؛ سطح دقت در فیلد coordinate_precision ثبت شده و نباید به‌عنوان GPS ساختمان در همه موارد تفسیر شود.",
+        "en": "Completed draft based on linked official sources and geospatial references. Some coordinates are building-level; others are campus or site references. The precision class is recorded in coordinate_precision and should not be read as building GPS in every case.",
+        "ar": "مسودة مكتملة استناداً إلى المصادر الرسمية والمراجع الجغرافية المرتبطة. بعض الإحداثيات على مستوى المبنى وأخرى على مستوى الحرم أو الموقع المرجعي. وسُجلت درجة الدقة في coordinate_precision ولا ينبغي تفسيرها على أنها إحداثيات GPS للمبنى في جميع الحالات."
+      }
+    },
+    "fa_d": "مرکز کنترل مأموریت کریستوفر کرافت در مرکز فضایی جانسون ناسا در هیوستون، قطب کنترل پروازهای سرنشین‌دار آمریکاست. این مرکز به‌صورت شبانه‌روزی ایستگاه فضایی بین‌المللی را پایش می‌کند و مسئولیت نظارت بر مأموریت‌های آرتمیس را نیز بر عهده دارد.",
+    "en_d": "NASA’s Christopher C. Kraft Jr. Mission Control Center at Johnson Space Center in Houston is the hub of US human-spaceflight control. It operates around the clock monitoring the International Space Station and oversees NASA Artemis missions.",
+    "ar_d": "يُعد مركز كريستوفر كرافت للتحكم بالمهمات في مركز جونسون الفضائي بهيوستن محور التحكم الأمريكي في الرحلات البشرية. ويعمل على مدار الساعة لمراقبة محطة الفضاء الدولية، كما يشرف على مهمات أرتميس التابعة لناسا.",
+    "map": {
+      "fa": "مختصات این نشانگر در سطحی که در coordinate_precision ثبت شده تفسیر شود؛ در موارد پردیس‌محور، محل ساختمان اتاق کنترل نیست.",
+      "en": "Interpret this marker at the precision recorded in coordinate_precision; campus-level points are not the control-room building.",
+      "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
+    },
+    "logo": "assets/img/logos/nasa-logo.svg",
+    "logo_kind": "official_parent_organization_logo"
+  },
+  {
+    "id": "raspehr-mc-roscosmos-mission-control-center-tsup",
+    "cat": "mission_control",
+    "en": "Roscosmos Mission Control Center (TsUP)",
+    "fa": "مرکز کنترل مأموریت روسکاسموس (تسوپ)",
+    "ar": "مركز روسكوسموس للتحكم بالمهمات (TsUP)",
+    "country": "Russia",
+    "country_fa": "روسیه",
+    "country_ar": "روسيا",
+    "city": "Korolev, Moscow Oblast, Russia",
+    "city_fa": "کورولیوف، استان مسکو، روسیه",
+    "city_ar": "كوروليوف، مقاطعة موسكو، روسيا",
+    "lat": 55.912429,
+    "lon": 37.810316,
+    "site": "https://www.nasa.gov/international-space-station/ground-facilities/",
+    "parent_institution": "Roscosmos / TsNIIMASH",
+    "coordinate_precision": "osm_wikimedia_building_coordinate",
+    "coordinates_are_exact_site_gps": false,
+    "map_action": "نشانگر مستقل در کورولیوف؛ نه مرکز شهر مسکو.",
+    "linked_entities": [
+      "roscosmos"
+    ],
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "mission_control",
+      "summary": {
+        "fa": "مرکز کنترل مأموریت تسوپ در کورولیوف، خارج از مسکو و در مجموعه مؤسسه مرکزی پژوهش ماشین‌سازی قرار دارد. این مرکز تأسیسات اصلی روسیه برای کنترل پروازهای سرنشین‌دار و بخش روسی ایستگاه فضایی بین‌المللی است.",
+        "en": "Roscosmos Mission Control Center (TsUP) is located in Korolev, outside Moscow, at the Central Institute of Machine Building. It is Russia’s primary facility for human-spaceflight control and operation of the Russian ISS segment.",
+        "ar": "يقع مركز تسوب للتحكم بالمهمات في كوروليوف خارج موسكو ضمن معهد البحوث المركزي لبناء الآلات. وهو المنشأة الروسية الرئيسية للتحكم بالرحلات البشرية وتشغيل الجزء الروسي من محطة الفضاء الدولية."
+      },
+      "sources": [
+        {
+          "id": "ros_ts_up",
+          "title": "NASA — ISS Ground Facilities: Roscosmos",
+          "url": "https://www.nasa.gov/international-space-station/ground-facilities/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "nasa_ts_up_location",
+          "title": "NASA — Ground facilities: TsUP location and role",
+          "url": "https://www.nasa.gov/international-space-station/ground-facilities/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "tsup_geo",
+          "title": "Wikimedia Commons — Mission Control Center building location",
+          "url": "https://commons.wikimedia.org/wiki/File:Roscosmos_Mission_Control_Center.jpg",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "معرفی و هویت",
+          "en": "Overview & identity",
+          "ar": "التعريف والهوية",
+          "items": [
+            {
+              "fa": "مختصات مکانی این مرکز باید به کورولیوف نسبت داده شود؛ استفاده از مرکز مسکو باعث خطای مکانی قابل توجه خواهد شد.",
+              "en": "The centre’s location must be assigned to Korolev; using central Moscow would create a significant geographic error.",
+              "ar": "يجب إسناد موقع المركز إلى كوروليوف؛ فاستخدام وسط موسكو سيؤدي إلى خطأ جغرافي ملحوظ.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "ros_ts_up"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "operations",
+          "fa": "عملیات و وظایف",
+          "en": "Operations & functions",
+          "ar": "العمليات والوظائف",
+          "items": [
+            {
+              "fa": "تسوپ کنترل فعالیت‌های پرواز سرنشین‌دار روسیه و عملیات بخش روسی ایستگاه فضایی بین‌المللی را انجام می‌دهد.",
+              "en": "TsUP controls Russian human-spaceflight activities and operations of the Russian segment of the International Space Station.",
+              "ar": "يتولى TsUP التحكم بأنشطة الرحلات البشرية الروسية وعمليات الجزء الروسي من محطة الفضاء الدولية.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "ros_ts_up"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "missions",
+          "fa": "مأموریت‌ها و برنامه‌ها",
+          "en": "Missions & programmes",
+          "ar": "المهمات والبرامج",
+          "items": [
+            {
+              "fa": "منابع رسمی پیوندشده نقش عملیاتی مرکز را مشخص می‌کنند؛ فهرست کامل مأموریت‌ها باید در بررسی تکمیلی استخراج شود.",
+              "en": "The linked official sources establish the centre’s operational role; a complete mission list requires further review.",
+              "ar": "تحدد المصادر الرسمية المرتبطة الدور التشغيلي للمركز؛ ويتطلب إعداد قائمة كاملة بالمهمات مراجعة إضافية.",
+              "kind": "caution",
+              "source_ids": [
+                "ros_ts_up"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و ارتباطات",
+          "en": "Network & interfaces",
+          "ar": "الشبكة والروابط",
+          "items": [
+            {
+              "fa": "مرکز در کورولیوف و در مجموعه مؤسسه مرکزی پژوهش ماشین‌سازی قرار دارد؛ کنترل بخش روسی ایستگاه فضایی و پروازهای سرنشین‌دار روسیه را بر عهده دارد.",
+              "en": "The centre is in Korolev at the Central Research Institute of Machine Building and controls Russia’s human-spaceflight activities and the Russian ISS segment.",
+              "ar": "يقع المركز في كوروليوف ضمن معهد الأبحاث المركزي لبناء الآلات، ويتولى أنشطة الرحلات الروسية المأهولة والقطاع الروسي من المحطة.",
+              "kind": "network",
+              "source_ids": [
+                "nasa_ts_up_location"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history",
+          "fa": "تاریخچه و وضعیت داده",
+          "en": "History & data status",
+          "ar": "التاريخ وحالة البيانات",
+          "items": [
+            {
+              "fa": "منابع رسمی بررسی‌شده تاریخ تأسیس دقیق مرکز را در صفحه معرفی فعلی مشخص نمی‌کنند؛ از درج سال بدون سند خودداری شده است.",
+              "en": "The official sources reviewed do not specify an exact establishment date on the current profile page; no year is inferred.",
+              "ar": "لا تحدد المصادر الرسمية التي روجعت تاريخ التأسيس الدقيق في صفحة التعريف الحالية؛ ولم يُستنتج عام غير موثق.",
+              "kind": "history",
+              "source_ids": [
+                "nasa_ts_up_location"
+              ]
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "موقعیت",
+            "en": "Location",
+            "ar": "الموقع"
+          },
+          "value": {
+            "fa": "کورولیوف",
+            "en": "Korolev",
+            "ar": "كوروليوف"
+          },
+          "note": {
+            "fa": "خارج از مسکو.",
+            "en": "Outside Moscow.",
+            "ar": "خارج موسكو."
+          },
+          "source_ids": [
+            "ros_ts_up"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": false,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "پیش‌نویس تکمیل‌شده بر پایه منابع رسمی و مراجع مکانی پیوندشده است. مختصات برخی مراکز در سطح ساختمان و برخی در سطح پردیس یا سایت مرجع است؛ سطح دقت در فیلد coordinate_precision ثبت شده و نباید به‌عنوان GPS ساختمان در همه موارد تفسیر شود.",
+        "en": "Completed draft based on linked official sources and geospatial references. Some coordinates are building-level; others are campus or site references. The precision class is recorded in coordinate_precision and should not be read as building GPS in every case.",
+        "ar": "مسودة مكتملة استناداً إلى المصادر الرسمية والمراجع الجغرافية المرتبطة. بعض الإحداثيات على مستوى المبنى وأخرى على مستوى الحرم أو الموقع المرجعي. وسُجلت درجة الدقة في coordinate_precision ولا ينبغي تفسيرها على أنها إحداثيات GPS للمبنى في جميع الحالات."
+      }
+    },
+    "fa_d": "مرکز کنترل مأموریت تسوپ در کورولیوف، خارج از مسکو و در مجموعه مؤسسه مرکزی پژوهش ماشین‌سازی قرار دارد. این مرکز تأسیسات اصلی روسیه برای کنترل پروازهای سرنشین‌دار و بخش روسی ایستگاه فضایی بین‌المللی است.",
+    "en_d": "Roscosmos Mission Control Center (TsUP) is located in Korolev, outside Moscow, at the Central Institute of Machine Building. It is Russia’s primary facility for human-spaceflight control and operation of the Russian ISS segment.",
+    "ar_d": "يقع مركز تسوب للتحكم بالمهمات في كوروليوف خارج موسكو ضمن معهد البحوث المركزي لبناء الآلات. وهو المنشأة الروسية الرئيسية للتحكم بالرحلات البشرية وتشغيل الجزء الروسي من محطة الفضاء الدولية.",
+    "map": {
+      "fa": "مختصات این نشانگر در سطحی که در coordinate_precision ثبت شده تفسیر شود؛ در موارد پردیس‌محور، محل ساختمان اتاق کنترل نیست.",
+      "en": "Interpret this marker at the precision recorded in coordinate_precision; campus-level points are not the control-room building.",
+      "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
+    },
+    "logo": "assets/img/logos/roscosmos.png",
+    "logo_kind": "official_parent_organization_logo"
+  },
+  {
+    "id": "raspehr-mc-jaxa-tsukuba-space-center-mission-control",
+    "cat": "mission_control",
+    "en": "JAXA Tsukuba Space Center Mission Control",
+    "fa": "مرکز کنترل مأموریت تسوکوبا جاکسا و آزمایشگاه کیبو",
+    "ar": "مركز تسوكوبا للتحكم بالمهمات ومختبر كيبو التابع لـJAXA",
+    "country": "Japan",
+    "country_fa": "ژاپن",
+    "country_ar": "اليابان",
+    "city": "Tsukuba, Ibaraki, Japan",
+    "city_fa": "تسوکوبا، ایباراکی، ژاپن",
+    "city_ar": "تسوكوبا، إيباراكي، اليابان",
+    "lat": 36.0670297,
+    "lon": 140.1279114,
+    "site": "https://www.jaxa.jp/about/centers/tksc/",
+    "parent_institution": "JAXA",
+    "coordinate_precision": "jaxa_open_data_campus_coordinate",
+    "coordinates_are_exact_site_gps": false,
+    "map_action": "یک نشانگر برای پردیس تسوکوبا؛ اتاق کنترل کیبو و عملیات آزمایش‌ها به‌صورت عملکردهای مرتبط ثبت شوند.",
+    "linked_entities": [
+      "jaxa"
+    ],
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "mission_control",
+      "summary": {
+        "fa": "مرکز فضایی تسوکوبا محل کنترل از راه دور آزمایشگاه ژاپنی کیبو در ایستگاه فضایی بین‌المللی است. تیم کنترل پرواز جاکسا سامانه‌های کیبو و تجهیزات آزمایشگاهی را به‌صورت شبانه‌روزی پایش و مدیریت می‌کند.",
+        "en": "JAXA’s Tsukuba Space Center remotely operates the Kibo Japanese Experiment Module aboard the International Space Station. Its flight-control team monitors and manages Kibo systems and experiment equipment around the clock.",
+        "ar": "يدير مركز تسوكوبا الفضائي التابع لـJAXA وحدة كيبو اليابانية في محطة الفضاء الدولية عن بُعد. ويراقب فريق التحكم أنظمة كيبو ومعدات التجارب ويديرها على مدار الساعة."
+      },
+      "sources": [
+        {
+          "id": "jaxa_kibo",
+          "title": "JAXA — Operation of Kibo",
+          "url": "https://humans-in-space.jaxa.jp/en/kibo/operation/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "jaxa_ssof",
+          "title": "JAXA — Space Station Operations Facility",
+          "url": "https://iss.jaxa.jp/ssip/ssip_ssof_e.html",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "jaxa_tsukuba_official",
+          "title": "JAXA — Tsukuba Space Center location and functions",
+          "url": "https://www.jaxa.jp/about/centers/tksc/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "jaxa_centres_open_data",
+          "title": "JAXA field-centre open data and coordinates",
+          "url": "https://linkdata.org/work/rdf1s4409i/Jaxa_Field_Centers.html",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "معرفی و هویت",
+          "en": "Overview & identity",
+          "ar": "التعريف والهوية",
+          "items": [
+            {
+              "fa": "اتاق کنترل مأموریت کیبو و ناحیه عملیات کاربران در پردیس تسوکوبا قرار دارند؛ برای نقشه بهتر است یک نقطه فیزیکی برای پردیس و دو نقش عملکردی ثبت شود.",
+              "en": "The Kibo Mission Control Room and User Operations Area are located at the Tsukuba campus; the map should use one physical campus point with two functional roles.",
+              "ar": "تقع غرفة التحكم بمهمة كيبو ومنطقة عمليات المستخدمين في حرم تسوكوبا؛ والأفضل استخدام نقطة فعلية واحدة للحرم مع دورين وظيفيين.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "jaxa_kibo"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "operations",
+          "fa": "عملیات و وظایف",
+          "en": "Operations & functions",
+          "ar": "العمليات والوظائف",
+          "items": [
+            {
+              "fa": "تیم کنترل پرواز جاکسا وضعیت سامانه‌های کیبو، برق، کنترل حرارتی، ارتباطات و آزمایش‌ها را پایش می‌کند و فرمان‌های لازم را از زمین ارسال می‌کند.",
+              "en": "JAXA’s flight-control team monitors Kibo systems, power, thermal control, communications and experiments, and sends required commands from the ground.",
+              "ar": "يراقب فريق التحكم أنظمة كيبو والطاقة والتحكم الحراري والاتصالات والتجارب، ويرسل الأوامر اللازمة من الأرض.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "jaxa_kibo"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "missions",
+          "fa": "مأموریت‌ها و برنامه‌ها",
+          "en": "Missions & programmes",
+          "ar": "المهمات والبرامج",
+          "items": [
+            {
+              "fa": "این مرکز عملیات آزمایشگاه کیبو و پشتیبانی از آزمایش‌های علمی و فعالیت‌های فضانوردان را انجام می‌دهد و با مرکز کنترل ناسا و مراکز شرکای ایستگاه هماهنگ است.",
+              "en": "The centre operates Kibo and supports science experiments and astronaut activities in coordination with NASA Mission Control and partner ISS centres.",
+              "ar": "يشغل المركز وحدة كيبو ويدعم التجارب العلمية وأنشطة رواد الفضاء بالتنسيق مع مركز ناسا ومراكز شركاء المحطة.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "jaxa_kibo"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و ارتباطات",
+          "en": "Network & interfaces",
+          "ar": "الشبكة والروابط",
+          "items": [
+            {
+              "fa": "مرکز تسوکوبا توسعه و بهره‌برداری ماهواره‌ها، تحلیل تصاویر و عملیات آزمایشگاه کیبو را در یک پردیس پشتیبانی می‌کند.",
+              "en": "Tsukuba supports satellite development and operations, image analysis and Kibo laboratory operations within one campus.",
+              "ar": "يدعم تسوكوبا تطوير الأقمار وتشغيلها وتحليل الصور وعمليات مختبر كيبو ضمن حرم واحد.",
+              "kind": "network",
+              "source_ids": [
+                "jaxa_tsukuba_official"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history",
+          "fa": "تاریخچه و وضعیت داده",
+          "en": "History & data status",
+          "ar": "التاريخ وحالة البيانات",
+          "items": [
+            {
+              "fa": "مرکز فضایی تسوکوبا در سال ۱۹۷۲ افتتاح شد.",
+              "en": "Tsukuba Space Center opened in 1972.",
+              "ar": "افتُتح مركز تسوكوبا الفضائي عام 1972.",
+              "kind": "history",
+              "source_ids": [
+                "jaxa_tsukuba_official"
+              ]
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "شیفت عملیاتی",
+            "en": "Operations staffing",
+            "ar": "نظام التشغيل"
+          },
+          "value": {
+            "fa": "۲۴ ساعته",
+            "en": "24-hour operations",
+            "ar": "تشغيل على مدار 24 ساعة"
+          },
+          "note": {
+            "fa": "سه شیفت کنترل پرواز.",
+            "en": "Three flight-control shifts.",
+            "ar": "ثلاث نوبات للتحكم."
+          },
+          "source_ids": [
+            "jaxa_kibo"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": false,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "پیش‌نویس تکمیل‌شده بر پایه منابع رسمی و مراجع مکانی پیوندشده است. مختصات برخی مراکز در سطح ساختمان و برخی در سطح پردیس یا سایت مرجع است؛ سطح دقت در فیلد coordinate_precision ثبت شده و نباید به‌عنوان GPS ساختمان در همه موارد تفسیر شود.",
+        "en": "Completed draft based on linked official sources and geospatial references. Some coordinates are building-level; others are campus or site references. The precision class is recorded in coordinate_precision and should not be read as building GPS in every case.",
+        "ar": "مسودة مكتملة استناداً إلى المصادر الرسمية والمراجع الجغرافية المرتبطة. بعض الإحداثيات على مستوى المبنى وأخرى على مستوى الحرم أو الموقع المرجعي. وسُجلت درجة الدقة في coordinate_precision ولا ينبغي تفسيرها على أنها إحداثيات GPS للمبنى في جميع الحالات."
+      }
+    },
+    "fa_d": "مرکز فضایی تسوکوبا محل کنترل از راه دور آزمایشگاه ژاپنی کیبو در ایستگاه فضایی بین‌المللی است. تیم کنترل پرواز جاکسا سامانه‌های کیبو و تجهیزات آزمایشگاهی را به‌صورت شبانه‌روزی پایش و مدیریت می‌کند.",
+    "en_d": "JAXA’s Tsukuba Space Center remotely operates the Kibo Japanese Experiment Module aboard the International Space Station. Its flight-control team monitors and manages Kibo systems and experiment equipment around the clock.",
+    "ar_d": "يدير مركز تسوكوبا الفضائي التابع لـJAXA وحدة كيبو اليابانية في محطة الفضاء الدولية عن بُعد. ويراقب فريق التحكم أنظمة كيبو ومعدات التجارب ويديرها على مدار الساعة.",
+    "map": {
+      "fa": "مختصات این نشانگر در سطحی که در coordinate_precision ثبت شده تفسیر شود؛ در موارد پردیس‌محور، محل ساختمان اتاق کنترل نیست.",
+      "en": "Interpret this marker at the precision recorded in coordinate_precision; campus-level points are not the control-room building.",
+      "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
+    },
+    "logo": "assets/img/logos/jaxa.png",
+    "logo_kind": "official_parent_organization_logo"
+  },
+  {
+    "id": "raspehr-mc-beijing-aerospace-flight-control-center-bacc",
+    "cat": "mission_control",
+    "en": "Beijing Aerospace Flight Control Center (BACC)",
+    "fa": "مرکز کنترل پرواز فضایی پکن",
+    "ar": "مركز بكين للتحكم في الرحلات الفضائية",
+    "country": "China",
+    "country_fa": "چین",
+    "country_ar": "الصين",
+    "city": "Haidian, Beijing, China",
+    "city_fa": "هایدیان، پکن، چین",
+    "city_ar": "هايديان، بكين، الصين",
+    "lat": 40.0719889,
+    "lon": 116.2570917,
+    "site": "https://en.cmse.gov.cn/",
+    "parent_institution": "China Manned Space Engineering Office / Chinese space programme",
+    "coordinate_precision": "secondary_geospatial_campus_coordinate",
+    "coordinates_are_exact_site_gps": false,
+    "map_action": "نشانگر مستقل پس از تعیین مختصات دقیق پردیس Beijing Aerospace City.",
+    "linked_entities": [],
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "mission_control",
+      "summary": {
+        "fa": "مرکز کنترل پرواز فضایی پکن از مراکز اصلی کنترل مأموریت‌های سرنشین‌دار چین و پروژه‌های اکتشاف ماه است. وظایف آن شامل فرماندهی و زمان‌بندی، محاسبات کنترل پرواز، پردازش داده و مدیریت بلندمدت فضاپیماهاست.",
+        "en": "The Beijing Aerospace Flight Control Center is a principal Chinese centre for crewed-spaceflight and lunar-exploration mission control. Its functions include command and scheduling, flight-control computation, data processing and long-term spacecraft management.",
+        "ar": "يُعد مركز بكين للتحكم في الرحلات الفضائية أحد المراكز الرئيسية للتحكم بمهمات الصين المأهولة ومشروعات استكشاف القمر. وتشمل مهامه القيادة والجدولة وحسابات التحكم بالرحلة ومعالجة البيانات والإدارة طويلة الأمد للمركبات."
+      },
+      "sources": [
+        {
+          "id": "bacc",
+          "title": "China Manned Space Engineering Office — BACC introduction",
+          "url": "https://www.cmse.gov.cn/art/2008/9/27/art_1389_22918.html",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "cmse_bacc",
+          "title": "China Manned Space Engineering Office — mission control system and BACC",
+          "url": "https://en.cmse.gov.cn/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "bacc_geo",
+          "title": "Wikidata / OpenStreetMap — BACC location reference",
+          "url": "https://www.wikidata.org/wiki/Q3664824",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "معرفی و هویت",
+          "en": "Overview & identity",
+          "ar": "التعريف والهوية",
+          "items": [
+            {
+              "fa": "منبع رسمی CMSE موقعیت مرکز را در Beijing Aerospace City معرفی می‌کند؛ مختصات دقیق ساختمان باید پیش از ساخت نشانگر از منبع مکانی معتبر تأیید شود.",
+              "en": "The official CMSE source places the centre in Beijing Aerospace City; exact building coordinates must be verified from an authoritative location source before mapping.",
+              "ar": "يحدد مصدر CMSE الرسمي موقع المركز في مدينة بكين الفضائية؛ ويجب التحقق من إحداثيات المبنى الدقيقة من مصدر مكاني موثوق قبل رسمه.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "bacc"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "operations",
+          "fa": "عملیات و وظایف",
+          "en": "Operations & functions",
+          "ar": "العمليات والوظائف",
+          "items": [
+            {
+              "fa": "مرکز، مأموریت‌های سرنشین‌دار و اکتشاف ماه را پشتیبانی می‌کند و در کنترل پرواز، پردازش داده و مدیریت وضعیت فضاپیما نقش دارد.",
+              "en": "The centre supports crewed missions and lunar exploration, with roles in flight control, data processing and spacecraft-state management.",
+              "ar": "يدعم المركز المهمات المأهولة واستكشاف القمر، ويؤدي أدواراً في التحكم بالرحلات ومعالجة البيانات وإدارة حالة المركبات.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "bacc"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "missions",
+          "fa": "مأموریت‌ها و برنامه‌ها",
+          "en": "Missions & programmes",
+          "ar": "المهمات والبرامج",
+          "items": [
+            {
+              "fa": "منابع رسمی پیوندشده نقش عملیاتی مرکز را مشخص می‌کنند؛ فهرست کامل مأموریت‌ها باید در بررسی تکمیلی استخراج شود.",
+              "en": "The linked official sources establish the centre’s operational role; a complete mission list requires further review.",
+              "ar": "تحدد المصادر الرسمية المرتبطة الدور التشغيلي للمركز؛ ويتطلب إعداد قائمة كاملة بالمهمات مراجعة إضافية.",
+              "kind": "caution",
+              "source_ids": [
+                "bacc"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و ارتباطات",
+          "en": "Network & interfaces",
+          "ar": "الشبكة والروابط",
+          "items": [
+            {
+              "fa": "BACC در شبکه کنترل پروازهای سرنشین‌دار چین و عملیات اکتشاف ماه نقش دارد؛ مرکز کنترل ماهواره شی‌آن و مرکز دونگ‌فنگ باید به‌عنوان گره‌های مرتبط اما مستقل بررسی شوند.",
+              "en": "BACC supports China’s crewed-flight control network and lunar exploration operations; Xi’an and Dongfeng should be treated as related but distinct nodes pending organizational verification.",
+              "ar": "يدعم BACC شبكة التحكم بالرحلات الصينية المأهولة وعمليات استكشاف القمر؛ وينبغي التعامل مع شيآن ودونغفنغ كعقدتين مرتبطتين لكن مستقلتين إلى حين التحقق التنظيمي.",
+              "kind": "network",
+              "source_ids": [
+                "cmse_bacc"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history",
+          "fa": "تاریخچه و وضعیت داده",
+          "en": "History & data status",
+          "ar": "التاريخ وحالة البيانات",
+          "items": [
+            {
+              "fa": "منابع معرفی‌شده، تغییر نام مرکز به Beijing Aerospace Flight Control Center را در سال ۲۰۰۶ ثبت می‌کنند؛ این تاریخ را نباید با تاریخ تأسیس اولیه یکی دانست.",
+              "en": "The referenced profile history records the name change to Beijing Aerospace Flight Control Center in 2006; this should not be confused with the original establishment date.",
+              "ar": "يسجل تاريخ الملف تغيير الاسم إلى Beijing Aerospace Flight Control Center عام 2006؛ ولا ينبغي الخلط بين ذلك وتاريخ التأسيس الأصلي.",
+              "kind": "history",
+              "source_ids": [
+                "cmse_bacc"
+              ]
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "تأسیس",
+            "en": "Established",
+            "ar": "التأسيس"
+          },
+          "value": {
+            "fa": "۱۹۹۶",
+            "en": "1996",
+            "ar": "1996"
+          },
+          "note": {
+            "fa": "طبق تاریخچه رسمی CMSE.",
+            "en": "According to CMSE history.",
+            "ar": "وفق تاريخ CMSE."
+          },
+          "source_ids": [
+            "bacc"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": false,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "پیش‌نویس تکمیل‌شده بر پایه منابع رسمی و مراجع مکانی پیوندشده است. مختصات برخی مراکز در سطح ساختمان و برخی در سطح پردیس یا سایت مرجع است؛ سطح دقت در فیلد coordinate_precision ثبت شده و نباید به‌عنوان GPS ساختمان در همه موارد تفسیر شود.",
+        "en": "Completed draft based on linked official sources and geospatial references. Some coordinates are building-level; others are campus or site references. The precision class is recorded in coordinate_precision and should not be read as building GPS in every case.",
+        "ar": "مسودة مكتملة استناداً إلى المصادر الرسمية والمراجع الجغرافية المرتبطة. بعض الإحداثيات على مستوى المبنى وأخرى على مستوى الحرم أو الموقع المرجعي. وسُجلت درجة الدقة في coordinate_precision ولا ينبغي تفسيرها على أنها إحداثيات GPS للمبنى في جميع الحالات."
+      }
+    },
+    "fa_d": "مرکز کنترل پرواز فضایی پکن از مراکز اصلی کنترل مأموریت‌های سرنشین‌دار چین و پروژه‌های اکتشاف ماه است. وظایف آن شامل فرماندهی و زمان‌بندی، محاسبات کنترل پرواز، پردازش داده و مدیریت بلندمدت فضاپیماهاست.",
+    "en_d": "The Beijing Aerospace Flight Control Center is a principal Chinese centre for crewed-spaceflight and lunar-exploration mission control. Its functions include command and scheduling, flight-control computation, data processing and long-term spacecraft management.",
+    "ar_d": "يُعد مركز بكين للتحكم في الرحلات الفضائية أحد المراكز الرئيسية للتحكم بمهمات الصين المأهولة ومشروعات استكشاف القمر. وتشمل مهامه القيادة والجدولة وحسابات التحكم بالرحلة ومعالجة البيانات والإدارة طويلة الأمد للمركبات.",
+    "map": {
+      "fa": "مختصات این نشانگر در سطحی که در coordinate_precision ثبت شده تفسیر شود؛ در موارد پردیس‌محور، محل ساختمان اتاق کنترل نیست.",
+      "en": "Interpret this marker at the precision recorded in coordinate_precision; campus-level points are not the control-room building.",
+      "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
+    },
+    "logo": "assets/img/orbita-logo/raspehr-mc-beijing-aerospace-flight-control-center-bacc-mark.svg",
+    "logo_kind": "orbita_editorial_nonofficial"
+  },
+  {
+    "id": "raspehr-mc-inpe-satellite-control-center-ccs",
+    "cat": "mission_control",
+    "en": "INPE Satellite Control Center (CCS)",
+    "fa": "مرکز کنترل ماهواره‌های اینپه",
+    "ar": "مركز التحكم بالأقمار التابع لـINPE",
+    "country": "Brazil",
+    "country_fa": "برزیل",
+    "country_ar": "البرازيل",
+    "city": "São José dos Campos, São Paulo, Brazil",
+    "city_fa": "سائو ژوزه دوس کامپوس، سائوپائولو، برزیل",
+    "city_ar": "ساو جوزيه دوس كامبوس، ساو باولو، البرازيل",
+    "lat": -23.2112,
+    "lon": -45.85973,
+    "site": "https://www.inpe.br/crc/",
+    "parent_institution": "INPE / Brazilian Ministry of Science, Technology and Innovation",
+    "coordinate_precision": "address_geocoded_campus_approximation",
+    "coordinates_are_exact_site_gps": false,
+    "map_action": "نشانگر مرکز کنترل CCS در سائو ژوزه دوس کامپوس؛ ایستگاه‌های کویابا و آلکانتارا جداگانه و مرتبط باقی بمانند.",
+    "linked_entities": [
+      "raspehr-gs-inpe-cuiaba",
+      "raspehr-gs-inpe-alcantara"
+    ],
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "mission_control",
+      "summary": {
+        "fa": "مرکز کنترل ماهواره‌های INPE بخشی از سامانه یکپارچه COCRC است که برنامه‌ریزی و اجرای عملیات کنترل ماهواره‌های ملی و مشارکتی را بر عهده دارد. این سامانه به‌صورت شبانه‌روزی با ایستگاه‌های زمینی کویابا و آلکانتارا در ارتباط است.",
+        "en": "INPE’s Satellite Control Centre is part of the integrated COCRC system and plans and executes control operations for national and cooperative spacecraft. It operates continuously with the Cuiabá and Alcântara ground stations.",
+        "ar": "يُعد مركز التحكم بالأقمار في INPE جزءاً من نظام COCRC المتكامل، ويتولى تخطيط وتنفيذ عمليات التحكم بالمركبات الوطنية والتعاونية. ويعمل على مدار الساعة مع محطتي كويابا وألكانتارا الأرضيتين."
+      },
+      "sources": [
+        {
+          "id": "inpe_ccs",
+          "title": "INPE — Satellite Tracking and Control Centre (COCRC)",
+          "url": "https://www.inpe.br/crc/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "inpe_cocrc",
+          "title": "INPE — COCRC integrated tracking and satellite control system",
+          "url": "https://www.inpe.br/crc/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "inpe_ccs_geo",
+          "title": "INPE CCS address reference and geospatial location",
+          "url": "https://www.inpe.br/crc/",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "معرفی و هویت",
+          "en": "Overview & identity",
+          "ar": "التعريف والهوية",
+          "items": [
+            {
+              "fa": "COCRC یک سامانه متشکل از مرکز کنترل، ایستگاه‌های زمینی، سامانه‌های ارتباط داده و تیم‌های عملیاتی است؛ CCS مرکز برنامه‌ریزی و اجرای فرمان‌های ماهواره‌ای این شبکه است.",
+              "en": "COCRC is an integrated system of a control centre, ground stations, data links and operational teams; CCS is the unit responsible for planning and executing satellite-control activities.",
+              "ar": "COCRC نظام متكامل يضم مركز تحكم ومحطات أرضية وروابط بيانات وفرق تشغيل؛ ويُعد CCS الوحدة المسؤولة عن تخطيط وتنفيذ أنشطة التحكم بالأقمار.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "inpe_ccs"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "operations",
+          "fa": "عملیات و وظایف",
+          "en": "Operations & functions",
+          "ar": "العمليات والوظائف",
+          "items": [
+            {
+              "fa": "CCS داده تله‌متری را برای پایش سلامت ماهواره تحلیل می‌کند، فرمان‌های لازم را ارسال می‌کند و مانورهای اصلاح مدار و وضعیت را برنامه‌ریزی و اجرا می‌کند. ایستگاه‌های Cuiabá و Alcântara داده را دریافت و به CCS منتقل می‌کنند.",
+              "en": "CCS analyses telemetry for spacecraft health, sends commands and plans and executes orbit and attitude-correction manoeuvres. Cuiabá and Alcântara stations receive data and relay it to CCS.",
+              "ar": "يحلل CCS القياس عن بعد لمراقبة صحة المركبات ويرسل الأوامر ويخطط وينفذ مناورات تصحيح المدار والوضعية. وتستقبل محطتا كويابا وألكانتارا البيانات وتنقلانها إلى CCS.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "inpe_ccs"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "missions",
+          "fa": "مأموریت‌ها و برنامه‌ها",
+          "en": "Missions & programmes",
+          "ar": "المهمات والبرامج",
+          "items": [
+            {
+              "fa": "منابع رسمی پیوندشده نقش عملیاتی مرکز را مشخص می‌کنند؛ فهرست کامل مأموریت‌ها باید در بررسی تکمیلی استخراج شود.",
+              "en": "The linked official sources establish the centre’s operational role; a complete mission list requires further review.",
+              "ar": "تحدد المصادر الرسمية المرتبطة الدور التشغيلي للمركز؛ ويتطلب إعداد قائمة كاملة بالمهمات مراجعة إضافية.",
+              "kind": "caution",
+              "source_ids": [
+                "inpe_ccs"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و ارتباطات",
+          "en": "Network & interfaces",
+          "ar": "الشبكة والروابط",
+          "items": [
+            {
+              "fa": "CCS هسته عملیاتی سامانه COCRC است و از طریق شبکه داده اختصاصی با ایستگاه‌های زمینی کویابا و آلکانتارا ارتباط دارد.",
+              "en": "CCS is the operational core of the COCRC system and connects through a dedicated data network to the Cuiabá and Alcântara ground stations.",
+              "ar": "يمثل CCS النواة التشغيلية لنظام COCRC، ويرتبط عبر شبكة بيانات مخصصة بمحطتي كويابا وألكانتارا الأرضيتين.",
+              "kind": "network",
+              "source_ids": [
+                "inpe_cocrc"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history",
+          "fa": "تاریخچه و وضعیت داده",
+          "en": "History & data status",
+          "ar": "التاريخ وحالة البيانات",
+          "items": [
+            {
+              "fa": "INPE تاریخ تأسیس مستقل CCS را در صفحه COCRC مشخص نمی‌کند؛ تاریخچه سازمانی باید جداگانه بررسی شود.",
+              "en": "INPE’s COCRC page does not specify a separate founding date for CCS; institutional history requires separate review.",
+              "ar": "لا تحدد صفحة COCRC لدى INPE تاريخ تأسيس منفصلاً لـCCS؛ ويتطلب التاريخ المؤسسي مراجعة مستقلة.",
+              "kind": "history",
+              "source_ids": [
+                "inpe_cocrc"
+              ]
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "ساعت کاری",
+            "en": "Operating schedule",
+            "ar": "نظام التشغيل"
+          },
+          "value": {
+            "fa": "۲۴/۷",
+            "en": "24/7",
+            "ar": "24/7"
+          },
+          "note": {
+            "fa": "سامانه یکپارچه COCRC.",
+            "en": "Integrated COCRC system.",
+            "ar": "نظام COCRC المتكامل."
+          },
+          "source_ids": [
+            "inpe_ccs"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": false,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "پیش‌نویس تکمیل‌شده بر پایه منابع رسمی و مراجع مکانی پیوندشده است. مختصات برخی مراکز در سطح ساختمان و برخی در سطح پردیس یا سایت مرجع است؛ سطح دقت در فیلد coordinate_precision ثبت شده و نباید به‌عنوان GPS ساختمان در همه موارد تفسیر شود.",
+        "en": "Completed draft based on linked official sources and geospatial references. Some coordinates are building-level; others are campus or site references. The precision class is recorded in coordinate_precision and should not be read as building GPS in every case.",
+        "ar": "مسودة مكتملة استناداً إلى المصادر الرسمية والمراجع الجغرافية المرتبطة. بعض الإحداثيات على مستوى المبنى وأخرى على مستوى الحرم أو الموقع المرجعي. وسُجلت درجة الدقة في coordinate_precision ولا ينبغي تفسيرها على أنها إحداثيات GPS للمبنى في جميع الحالات."
+      }
+    },
+    "fa_d": "مرکز کنترل ماهواره‌های INPE بخشی از سامانه یکپارچه COCRC است که برنامه‌ریزی و اجرای عملیات کنترل ماهواره‌های ملی و مشارکتی را بر عهده دارد. این سامانه به‌صورت شبانه‌روزی با ایستگاه‌های زمینی کویابا و آلکانتارا در ارتباط است.",
+    "en_d": "INPE’s Satellite Control Centre is part of the integrated COCRC system and plans and executes control operations for national and cooperative spacecraft. It operates continuously with the Cuiabá and Alcântara ground stations.",
+    "ar_d": "يُعد مركز التحكم بالأقمار في INPE جزءاً من نظام COCRC المتكامل، ويتولى تخطيط وتنفيذ عمليات التحكم بالمركبات الوطنية والتعاونية. ويعمل على مدار الساعة مع محطتي كويابا وألكانتارا الأرضيتين.",
+    "map": {
+      "fa": "مختصات این نشانگر در سطحی که در coordinate_precision ثبت شده تفسیر شود؛ در موارد پردیس‌محور، محل ساختمان اتاق کنترل نیست.",
+      "en": "Interpret this marker at the precision recorded in coordinate_precision; campus-level points are not the control-room building.",
+      "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
+    },
+    "logo": "assets/img/orbita-logo/raspehr-mc-inpe-satellite-control-center-ccs-mark.svg",
+    "logo_kind": "orbita_editorial_nonofficial"
+  },
+  {
+    "id": "raspehr-mc-mbrsc-mission-control-and-satellite-operations",
+    "cat": "mission_control",
+    "en": "MBRSC Mission Control and Satellite Operations",
+    "fa": "مرکز کنترل مأموریت مرکز فضایی محمد بن راشد",
+    "ar": "مركز التحكم بالمهمات في مركز محمد بن راشد للفضاء",
+    "country": "United Arab Emirates",
+    "country_fa": "امارات متحده عربی",
+    "country_ar": "الإمارات العربية المتحدة",
+    "city": "Al Khawaneej, Dubai, United Arab Emirates",
+    "city_fa": "الخَوانیج، دبی، امارات متحده عربی",
+    "city_ar": "الخوانيج، دبي، الإمارات العربية المتحدة",
+    "lat": 25.22628,
+    "lon": 55.46512,
+    "site": "https://www.mbrsc.ae/",
+    "parent_institution": "Mohammed Bin Rashid Space Centre (MBRSC)",
+    "coordinate_precision": "secondary_geospatial_site_approximation",
+    "coordinates_are_exact_site_gps": false,
+    "map_action": "پروفایل عملکردی متصل به نشانگر سازمانی موجود MBRSC؛ نشانگر جدید نسازد مگر ساختمان مستقل تأیید شود.",
+    "linked_entities": [
+      "mbrsc"
+    ],
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "mission_control",
+      "summary": {
+        "fa": "مرکز کنترل مأموریت MBRSC مدیریت عملیاتی ماهواره‌های این مرکز از جمله MBZ-SAT را بر عهده دارد. تیم‌های تخصصی عملیات ماهواره را پایش می‌کنند و داده‌های دریافتی را تحلیل می‌کنند.",
+        "en": "MBRSC’s Mission Control Centre manages operations of the centre’s satellites, including MBZ-SAT. Specialist teams monitor spacecraft operations and analyse the data received on Earth.",
+        "ar": "يتولى مركز التحكم بالمهمات في MBRSC إدارة تشغيل أقمار المركز، ومنها MBZ-SAT. وتراقب الفرق المتخصصة عمليات المركبة وتحلل البيانات المستقبلة على الأرض."
+      },
+      "sources": [
+        {
+          "id": "mbrsc_mbz",
+          "title": "MBRSC — Successful launch of MBZ-SAT and Mission Control",
+          "url": "https://www.mbrsc.ae/mbrsc-announces-the-successful-launch-of-mbz-sat-the-most-advanced-satellite-in-the-region/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "mbrsc_official",
+          "title": "Mohammed Bin Rashid Space Centre — official programmes and operations",
+          "url": "https://www.mbrsc.ae/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "mbrsc_geo",
+          "title": "MBRSC site location reference",
+          "url": "https://www.aerovia.org/facilities/mohammed-bin-rashid-space-centre-dubai",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "معرفی و هویت",
+          "en": "Overview & identity",
+          "ar": "التعريف والهوية",
+          "items": [
+            {
+              "fa": "مرکز کنترل مأموریت بخشی از ساختار MBRSC در دبی است و باید به موجودیت سازمانی MBRSC متصل شود.",
+              "en": "The Mission Control Centre is part of MBRSC in Dubai and should be linked to the existing MBRSC agency entity.",
+              "ar": "مركز التحكم بالمهمات جزء من MBRSC في دبي وينبغي ربطه بسجل وكالة MBRSC الموجود.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "mbrsc_mbz"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "operations",
+          "fa": "عملیات و وظایف",
+          "en": "Operations & functions",
+          "ar": "العمليات والوظائف",
+          "items": [
+            {
+              "fa": "مرکز کنترل مأموریت MBRSC مدیریت عملیاتی ماهواره‌های این مرکز از جمله MBZ-SAT را بر عهده دارد. تیم‌های تخصصی عملیات ماهواره را پایش می‌کنند و داده‌های دریافتی را تحلیل می‌کنند.",
+              "en": "MBRSC’s Mission Control Centre manages operations of the centre’s satellites, including MBZ-SAT. Specialist teams monitor spacecraft operations and analyse the data received on Earth.",
+              "ar": "يتولى مركز التحكم بالمهمات في MBRSC إدارة تشغيل أقمار المركز، ومنها MBZ-SAT. وتراقب الفرق المتخصصة عمليات المركبة وتحلل البيانات المستقبلة على الأرض.",
+              "kind": "technical",
+              "source_ids": [
+                "mbrsc_mbz"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "missions",
+          "fa": "مأموریت‌ها و برنامه‌ها",
+          "en": "Missions & programmes",
+          "ar": "المهمات والبرامج",
+          "items": [
+            {
+              "fa": "MBZ-SAT پس از ورود به مدار از طریق مرکز کنترل مأموریت MBRSC مدیریت می‌شود؛ تیم‌ها عملیات ماهواره و تحلیل داده‌های بازگشتی را انجام می‌دهند.",
+              "en": "Once in orbit, MBZ-SAT is managed through the MBRSC Mission Control Centre, where teams operate the spacecraft and analyse returned data.",
+              "ar": "تُدار MBZ-SAT بعد دخول المدار عبر مركز التحكم بالمهمات في MBRSC، حيث تشغل الفرق القمر وتحلل البيانات العائدة.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "mbrsc_mbz"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و ارتباطات",
+          "en": "Network & interfaces",
+          "ar": "الشبكة والروابط",
+          "items": [
+            {
+              "fa": "عملیات کنترل و بهره‌برداری ماهواره در کنار زیرساخت دریافت و پردازش داده زمینی MBRSC انجام می‌شود؛ مرکز کنترل را نباید با دفتر مرکزی سازمان در مرکز دبی یکی دانست.",
+              "en": "Satellite control and operations are linked to MBRSC’s ground data-reception and processing infrastructure; the operations site should not be conflated with the organization’s city-centre reference.",
+              "ar": "تُجرى عمليات التحكم بالأقمار وتشغيلها ضمن بنية استقبال البيانات الأرضية ومعالجتها لدى MBRSC؛ ولا ينبغي الخلط بين موقع العمليات والمرجع الحضري لمقر المؤسسة.",
+              "kind": "network",
+              "source_ids": [
+                "mbrsc_official"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history",
+          "fa": "تاریخچه و وضعیت داده",
+          "en": "History & data status",
+          "ar": "التاريخ وحالة البيانات",
+          "items": [
+            {
+              "fa": "برای تاریخ آغاز فعالیت مرکز کنترل در منابع رسمی پیوندشده سند کافی در دسترس نیست؛ این فیلد برای تحقیق بعدی باز می‌ماند.",
+              "en": "The linked official sources do not provide sufficient evidence for the control centre’s start date; this field remains open for further research.",
+              "ar": "لا توفر المصادر الرسمية المرتبطة دليلاً كافياً على تاريخ بدء مركز التحكم؛ ويظل هذا الحقل مفتوحاً لمزيد من البحث.",
+              "kind": "history",
+              "source_ids": [
+                "mbrsc_official"
+              ]
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "مأموریت نمونه",
+            "en": "Example mission",
+            "ar": "مهمة نموذجية"
+          },
+          "value": {
+            "fa": "MBZ-SAT",
+            "en": "MBZ-SAT",
+            "ar": "MBZ-SAT"
+          },
+          "note": {
+            "fa": "طبق اعلام رسمی MBRSC.",
+            "en": "According to MBRSC.",
+            "ar": "وفق إعلان MBRSC."
+          },
+          "source_ids": [
+            "mbrsc_mbz"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": false,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "پیش‌نویس تکمیل‌شده بر پایه منابع رسمی و مراجع مکانی پیوندشده است. مختصات برخی مراکز در سطح ساختمان و برخی در سطح پردیس یا سایت مرجع است؛ سطح دقت در فیلد coordinate_precision ثبت شده و نباید به‌عنوان GPS ساختمان در همه موارد تفسیر شود.",
+        "en": "Completed draft based on linked official sources and geospatial references. Some coordinates are building-level; others are campus or site references. The precision class is recorded in coordinate_precision and should not be read as building GPS in every case.",
+        "ar": "مسودة مكتملة استناداً إلى المصادر الرسمية والمراجع الجغرافية المرتبطة. بعض الإحداثيات على مستوى المبنى وأخرى على مستوى الحرم أو الموقع المرجعي. وسُجلت درجة الدقة في coordinate_precision ولا ينبغي تفسيرها على أنها إحداثيات GPS للمبنى في جميع الحالات."
+      }
+    },
+    "fa_d": "مرکز کنترل مأموریت MBRSC مدیریت عملیاتی ماهواره‌های این مرکز از جمله MBZ-SAT را بر عهده دارد. تیم‌های تخصصی عملیات ماهواره را پایش می‌کنند و داده‌های دریافتی را تحلیل می‌کنند.",
+    "en_d": "MBRSC’s Mission Control Centre manages operations of the centre’s satellites, including MBZ-SAT. Specialist teams monitor spacecraft operations and analyse the data received on Earth.",
+    "ar_d": "يتولى مركز التحكم بالمهمات في MBRSC إدارة تشغيل أقمار المركز، ومنها MBZ-SAT. وتراقب الفرق المتخصصة عمليات المركبة وتحلل البيانات المستقبلة على الأرض.",
+    "map": {
+      "fa": "مختصات این نشانگر در سطحی که در coordinate_precision ثبت شده تفسیر شود؛ در موارد پردیس‌محور، محل ساختمان اتاق کنترل نیست.",
+      "en": "Interpret this marker at the precision recorded in coordinate_precision; campus-level points are not the control-room building.",
+      "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
+    },
+    "logo": "assets/img/orbita-logo/raspehr-mc-mbrsc-mission-control-and-satellite-operations-mark.svg",
+    "logo_kind": "orbita_editorial_nonofficial"
+  },
+  {
+    "id": "raspehr-mc-jpl-space-flight-operations-facility-sfof",
+    "cat": "mission_control",
+    "en": "JPL Space Flight Operations Facility (SFOF)",
+    "fa": "مرکز عملیات شبکه اعماق فضا جی‌پی‌ال ناسا",
+    "ar": "مركز عمليات شبكة الفضاء العميق في JPL التابعة لناسا",
+    "country": "United States",
+    "country_fa": "ایالات متحده آمریکا",
+    "country_ar": "الولايات المتحدة",
+    "city": "La Cañada Flintridge / Pasadena, California, USA",
+    "city_fa": "لا کانادا فلینتریج / پاسادینا، کالیفرنیا، ایالات متحده",
+    "city_ar": "لا كانيادا فلينتريدج / باسادينا، كاليفورنيا، الولايات المتحدة",
+    "lat": 34.2013889,
+    "lon": -118.1741204,
+    "site": "https://www.jpl.nasa.gov/jpl-and-the-community/directions-and-maps/",
+    "parent_institution": "NASA / Jet Propulsion Laboratory (Caltech)",
+    "coordinate_precision": "ntia_jpl_campus_polygon_centroid_approximation",
+    "coordinates_are_exact_site_gps": false,
+    "map_action": "نشانگر مرکز عملیاتی در پردیس JPL پاسادینا؛ از MCC هیوستون و ایستگاه‌های سه‌گانه DSN متمایز است.",
+    "linked_entities": [
+      "nasa"
+    ],
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "mission_control",
+      "summary": {
+        "fa": "شبکه اعماق فضای ناسا از سه مجتمع آنتنی در گلدستون، مادرید و کانبرا تشکیل شده و از طریق مرکز عملیات شبکه در آزمایشگاه پیشرانش جت مدیریت می‌شود. این مرکز پیوند عملیاتی میان فضاپیماهای اعماق فضا و تیم‌های مأموریت است.",
+        "en": "NASA’s Deep Space Network consists of antenna complexes at Goldstone, Madrid and Canberra and is operated through the Network Operations Control Center at the Jet Propulsion Laboratory. This centre links deep-space spacecraft with mission teams.",
+        "ar": "تتكون شبكة ناسا للفضاء العميق من مجمعات هوائيات في غولدستون ومدريد وكانبيرا، وتدار عبر مركز عمليات الشبكة في مختبر الدفع النفاث. ويربط هذا المركز المركبات البعيدة بفرق المهمات."
+      },
+      "sources": [
+        {
+          "id": "jpl_dsn",
+          "title": "NASA JPL — Deep Space Network",
+          "url": "https://www.jpl.nasa.gov/missions/dsn/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "jpl_sfof_2026",
+          "title": "JPL — Supporting Artemis II From JPL’s Space Flight Operations Facility, 8 April 2026",
+          "url": "https://www.jpl.nasa.gov/images/pia26741-supporting-artemis-ii-from-jpls-space-flight-operations-facility/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "jpl_directions",
+          "title": "JPL — official address and maps",
+          "url": "https://www.jpl.nasa.gov/jpl-and-the-community/directions-and-maps/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "ntia_jpl_geo",
+          "title": "NTIA — authorized JPL operating area coordinates",
+          "url": "https://redbook.ntia.gov/view/C-9",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "معرفی و هویت",
+          "en": "Overview & identity",
+          "ar": "التعريف والهوية",
+          "items": [
+            {
+              "fa": "مرکز عملیات شبکه در JPL پاسادینا قرار دارد؛ مجتمع‌های آنتنی گلدستون، مادرید و کانبرا سایت‌های فیزیکی جداگانه‌اند و نباید با ساختمان کنترل یکی شوند.",
+              "en": "The Network Operations Control Center is at JPL in Pasadena; Goldstone, Madrid and Canberra antenna complexes are separate physical sites and must not be conflated with the control building.",
+              "ar": "يقع مركز عمليات الشبكة في JPL بباسادينا؛ أما مجمعات هوائيات غولدستون ومدريد وكانبيرا فهي مواقع فعلية منفصلة ولا ينبغي الخلط بينها وبين مبنى التحكم.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "jpl_dsn",
+                "jpl_sfof_2026"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "operations",
+          "fa": "عملیات و وظایف",
+          "en": "Operations & functions",
+          "ar": "العمليات والوظائف",
+          "items": [
+            {
+              "fa": "شبکه برای ارسال فرمان و دریافت داده علمی از فضاپیماهای میان‌سیاره‌ای و برخی مأموریت‌های مدار زمین به کار می‌رود. سه مجتمع با فاصله طولی نزدیک به ۱۲۰ درجه، امکان تداوم ارتباط هنگام چرخش زمین را فراهم می‌کنند.",
+              "en": "The network sends commands and receives science data from interplanetary spacecraft and selected Earth-orbiting missions. The three complexes, spaced roughly 120 degrees apart in longitude, maintain contact as Earth rotates.",
+              "ar": "تُستخدم الشبكة لإرسال الأوامر واستقبال البيانات العلمية من المركبات بين الكواكب وبعض مهمات مدار الأرض. وتتيح المجمعات الثلاثة المتباعدة بنحو 120 درجة طولية استمرار الاتصال أثناء دوران الأرض.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "jpl_dsn",
+                "jpl_sfof_2026"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "missions",
+          "fa": "مأموریت‌ها و برنامه‌ها",
+          "en": "Missions & programmes",
+          "ar": "المهمات والبرامج",
+          "items": [
+            {
+              "fa": "منابع رسمی پیوندشده نقش عملیاتی مرکز را مشخص می‌کنند؛ فهرست کامل مأموریت‌ها باید در بررسی تکمیلی استخراج شود.",
+              "en": "The linked official sources establish the centre’s operational role; a complete mission list requires further review.",
+              "ar": "تحدد المصادر الرسمية المرتبطة الدور التشغيلي للمركز؛ ويتطلب إعداد قائمة كاملة بالمهمات مراجعة إضافية.",
+              "kind": "caution",
+              "source_ids": [
+                "jpl_dsn"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و ارتباطات",
+          "en": "Network & interfaces",
+          "ar": "الشبكة والروابط",
+          "items": [
+            {
+              "fa": "SFOF مرکز عملیات شبکه اعماق فضای ناساست که ارتباط سه مجموعه گلدستون، مادرید و کانبرا را در عملیات مأموریت‌های اعماق فضا هماهنگ می‌کند.",
+              "en": "SFOF is the operations hub for NASA’s Deep Space Network, coordinating the Goldstone, Madrid and Canberra complexes for deep-space missions.",
+              "ar": "يمثل SFOF مركز عمليات شبكة الفضاء العميق التابعة لناسا، وينسق مجمعات غولدستون ومدريد وكانبرا لمهمات الفضاء العميق.",
+              "kind": "network",
+              "source_ids": [
+                "jpl_dsn"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history",
+          "fa": "تاریخچه و وضعیت داده",
+          "en": "History & data status",
+          "ar": "التاريخ وحالة البيانات",
+          "items": [
+            {
+              "fa": "مختصات نقشه، مرکز تقریبی محدوده عملیاتی پردیس JPL است و به ساختمان مشخص SFOF نسبت داده نمی‌شود.",
+              "en": "The map coordinate is an approximate centroid of the JPL operating area and is not attributed to the specific SFOF building.",
+              "ar": "إحداثيات الخريطة مركز تقريبي لمنطقة JPL التشغيلية ولا تُنسب إلى مبنى SFOF المحدد.",
+              "kind": "history",
+              "source_ids": [
+                "ntia_jpl_geo"
+              ]
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "مجتمع‌های آنتنی",
+            "en": "Antenna complexes",
+            "ar": "مجمعات الهوائيات"
+          },
+          "value": {
+            "fa": "۳ سایت",
+            "en": "3 sites",
+            "ar": "3 مواقع"
+          },
+          "note": {
+            "fa": "Goldstone، Madrid، Canberra.",
+            "en": "Goldstone, Madrid and Canberra.",
+            "ar": "غولدستون ومدريد وكانبيرا."
+          },
+          "source_ids": [
+            "jpl_dsn"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": false,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "پیش‌نویس تکمیل‌شده بر پایه منابع رسمی و مراجع مکانی پیوندشده است. مختصات برخی مراکز در سطح ساختمان و برخی در سطح پردیس یا سایت مرجع است؛ سطح دقت در فیلد coordinate_precision ثبت شده و نباید به‌عنوان GPS ساختمان در همه موارد تفسیر شود.",
+        "en": "Completed draft based on linked official sources and geospatial references. Some coordinates are building-level; others are campus or site references. The precision class is recorded in coordinate_precision and should not be read as building GPS in every case.",
+        "ar": "مسودة مكتملة استناداً إلى المصادر الرسمية والمراجع الجغرافية المرتبطة. بعض الإحداثيات على مستوى المبنى وأخرى على مستوى الحرم أو الموقع المرجعي. وسُجلت درجة الدقة في coordinate_precision ولا ينبغي تفسيرها على أنها إحداثيات GPS للمبنى في جميع الحالات."
+      }
+    },
+    "fa_d": "شبکه اعماق فضای ناسا از سه مجتمع آنتنی در گلدستون، مادرید و کانبرا تشکیل شده و از طریق مرکز عملیات شبکه در آزمایشگاه پیشرانش جت مدیریت می‌شود. این مرکز پیوند عملیاتی میان فضاپیماهای اعماق فضا و تیم‌های مأموریت است.",
+    "en_d": "NASA’s Deep Space Network consists of antenna complexes at Goldstone, Madrid and Canberra and is operated through the Network Operations Control Center at the Jet Propulsion Laboratory. This centre links deep-space spacecraft with mission teams.",
+    "ar_d": "تتكون شبكة ناسا للفضاء العميق من مجمعات هوائيات في غولدستون ومدريد وكانبيرا، وتدار عبر مركز عمليات الشبكة في مختبر الدفع النفاث. ويربط هذا المركز المركبات البعيدة بفرق المهمات.",
+    "map": {
+      "fa": "مختصات این نشانگر در سطحی که در coordinate_precision ثبت شده تفسیر شود؛ در موارد پردیس‌محور، محل ساختمان اتاق کنترل نیست.",
+      "en": "Interpret this marker at the precision recorded in coordinate_precision; campus-level points are not the control-room building.",
+      "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
+    },
+    "logo": "assets/img/logos/nasa-logo.svg",
+    "logo_kind": "official_parent_organization_logo"
+  },
+  {
+    "id": "raspehr-mc-noaa-satellite-operations-control-center-socc",
+    "cat": "mission_control",
+    "en": "NOAA Satellite Operations Control Center (SOCC)",
+    "fa": "مرکز کنترل عملیات ماهواره‌ای نوآ",
+    "ar": "مركز NOAA للتحكم بعمليات الأقمار",
+    "country": "United States",
+    "country_fa": "ایالات متحده آمریکا",
+    "country_ar": "الولايات المتحدة",
+    "city": "Suitland, Maryland, USA",
+    "city_fa": "سوتلند، مریلند، ایالات متحده",
+    "city_ar": "سوتلاند، ماريلاند، الولايات المتحدة",
+    "lat": 38.85208,
+    "lon": -76.93611,
+    "site": "https://www.ospo.noaa.gov/",
+    "parent_institution": "NOAA / NESDIS / Office of Satellite and Product Operations",
+    "coordinate_precision": "osm_nso_facility_coordinate",
+    "coordinates_are_exact_site_gps": false,
+    "map_action": "نشانگر در ساختمان NSOF سوتلند؛ USMCC در همان پردیس هم‌مکان است و نشانگر جدا نمی‌خواهد.",
+    "linked_entities": [],
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "mission_control",
+      "summary": {
+        "fa": "مرکز کنترل عملیات ماهواره‌ای نوآ در تأسیسات ماهواره‌ای NSOF در سوتلند مریلند قرار دارد و عملیات ماهواره‌های محیطی نوآ را هدایت می‌کند. این مرکز با تأسیسات دریافت و فرمان Wallops و Fairbanks در ارتباط است.",
+        "en": "NOAA’s Satellite Operations Control Center is located at the NSOF in Suitland, Maryland, and directs operations of NOAA environmental satellites. It works with the command-and-data-acquisition facilities at Wallops and Fairbanks.",
+        "ar": "يقع مركز NOAA للتحكم بعمليات الأقمار في منشأة NSOF في سوتلاند بولاية ماريلاند، ويدير عمليات أقمار NOAA البيئية. ويتعاون مع مرافق القيادة واكتساب البيانات في والوبس وفيربانكس."
+      },
+      "sources": [
+        {
+          "id": "noaa_ops",
+          "title": "NOAA OSPO — Satellite Operations",
+          "url": "https://ospo.noaa.gov/operations/operational-satellites/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "noaa_nsof",
+          "title": "NOAA — NSOF One-Pager, February 2026",
+          "url": "https://www.ospo.noaa.gov/about/docs/NSOF%20One-Pager_02.25.2026.pdf",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "noaa_ospo",
+          "title": "NOAA — Office of Satellite and Product Operations",
+          "url": "https://www.ospo.noaa.gov/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "noaa_nsof_geo",
+          "title": "OpenStreetMap-based NSOF coordinate reference",
+          "url": "https://mapcarta.com/W824278712",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "معرفی و هویت",
+          "en": "Overview & identity",
+          "ar": "التعريف والهوية",
+          "items": [
+            {
+              "fa": "SOCC در برج سه‌طبقه تأسیسات NSOF قرار دارد. این پردیس علاوه بر اتاق کنترل ماهواره، اتاق کنترل پرتاب و مراکز داده رایانه‌ای را نیز در خود جای داده است.",
+              "en": "SOCC is housed in the three-storey tower of the NSOF facility. The campus also contains a launch control room and computer data centres.",
+              "ar": "يقع SOCC في البرج المكون من ثلاثة طوابق في منشأة NSOF. ويضم الحرم أيضاً غرفة للتحكم بالإطلاق ومراكز بيانات حاسوبية.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "noaa_nsof"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "operations",
+          "fa": "عملیات و وظایف",
+          "en": "Operations & functions",
+          "ar": "العمليات والوظائف",
+          "items": [
+            {
+              "fa": "دفتر عملیات ماهواره‌ای NOAA فرمان‌دهی و کنترل ماهواره‌ها، ردیابی، دریافت و پردازش داده، پشتیبانی از پرتاب و فعال‌سازی و ارزیابی ناهنجاری‌های سامانه ماهواره و بخش زمینی را بر عهده دارد.",
+              "en": "NOAA’s satellite operations office commands and controls satellites, tracks them, acquires and processes data, supports launch and activation, and assesses satellite and ground-system anomalies.",
+              "ar": "يتولى مكتب عمليات الأقمار في NOAA قيادة الأقمار والتحكم بها وتتبعها واستقبال البيانات ومعالجتها ودعم الإطلاق والتفعيل وتقييم أعطال الأقمار والقطاع الأرضي.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "noaa_ops"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "missions",
+          "fa": "مأموریت‌ها و برنامه‌ها",
+          "en": "Missions & programmes",
+          "ar": "المهمات والبرامج",
+          "items": [
+            {
+              "fa": "منابع رسمی پیوندشده نقش عملیاتی مرکز را مشخص می‌کنند؛ فهرست کامل مأموریت‌ها باید در بررسی تکمیلی استخراج شود.",
+              "en": "The linked official sources establish the centre’s operational role; a complete mission list requires further review.",
+              "ar": "تحدد المصادر الرسمية المرتبطة الدور التشغيلي للمركز؛ ويتطلب إعداد قائمة كاملة بالمهمات مراجعة إضافية.",
+              "kind": "caution",
+              "source_ids": [
+                "noaa_ops"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و ارتباطات",
+          "en": "Network & interfaces",
+          "ar": "الشبكة والروابط",
+          "items": [
+            {
+              "fa": "مرکز SOCC در تأسیسات NSOF قرار دارد و با شبکه ایستگاه‌های دریافت و فرمان NOAA از جمله WCDAS و FCDAS در ارتباط عملیاتی است.",
+              "en": "SOCC is housed at NSOF and operates with NOAA’s satellite command and data-acquisition network, including WCDAS and FCDAS.",
+              "ar": "يقع SOCC في منشأة NSOF ويعمل ضمن شبكة NOAA للقيادة واستقبال البيانات، بما في ذلك WCDAS وFCDAS.",
+              "kind": "network",
+              "source_ids": [
+                "noaa_ospo"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history",
+          "fa": "تاریخچه و وضعیت داده",
+          "en": "History & data status",
+          "ar": "التاريخ وحالة البيانات",
+          "items": [
+            {
+              "fa": "منابع عمومی بررسی‌شده تاریخ افتتاح مستقل NSOF یا SOCC را برای درج در این شناسنامه تثبیت نمی‌کنند.",
+              "en": "The public sources reviewed do not establish a separate opening date for NSOF or SOCC for inclusion in this dossier.",
+              "ar": "لا تثبت المصادر العامة التي روجعت تاريخ افتتاح مستقل لـNSOF أو SOCC لإدراجه في هذا الملف.",
+              "kind": "history",
+              "source_ids": [
+                "noaa_ospo"
+              ]
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "مکان",
+            "en": "Location",
+            "ar": "الموقع"
+          },
+          "value": {
+            "fa": "NSOF، سوتلند",
+            "en": "NSOF, Suitland",
+            "ar": "NSOF، سوتلاند"
+          },
+          "note": {
+            "fa": "مرکز فرمان و پردازش داده ماهواره‌های NOAA.",
+            "en": "NOAA satellite command and data processing facility.",
+            "ar": "منشأة قيادة ومعالجة بيانات أقمار NOAA."
+          },
+          "source_ids": [
+            "noaa_nsof"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": false,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "پیش‌نویس تکمیل‌شده بر پایه منابع رسمی و مراجع مکانی پیوندشده است. مختصات برخی مراکز در سطح ساختمان و برخی در سطح پردیس یا سایت مرجع است؛ سطح دقت در فیلد coordinate_precision ثبت شده و نباید به‌عنوان GPS ساختمان در همه موارد تفسیر شود.",
+        "en": "Completed draft based on linked official sources and geospatial references. Some coordinates are building-level; others are campus or site references. The precision class is recorded in coordinate_precision and should not be read as building GPS in every case.",
+        "ar": "مسودة مكتملة استناداً إلى المصادر الرسمية والمراجع الجغرافية المرتبطة. بعض الإحداثيات على مستوى المبنى وأخرى على مستوى الحرم أو الموقع المرجعي. وسُجلت درجة الدقة في coordinate_precision ولا ينبغي تفسيرها على أنها إحداثيات GPS للمبنى في جميع الحالات."
+      }
+    },
+    "fa_d": "مرکز کنترل عملیات ماهواره‌ای نوآ در تأسیسات ماهواره‌ای NSOF در سوتلند مریلند قرار دارد و عملیات ماهواره‌های محیطی نوآ را هدایت می‌کند. این مرکز با تأسیسات دریافت و فرمان Wallops و Fairbanks در ارتباط است.",
+    "en_d": "NOAA’s Satellite Operations Control Center is located at the NSOF in Suitland, Maryland, and directs operations of NOAA environmental satellites. It works with the command-and-data-acquisition facilities at Wallops and Fairbanks.",
+    "ar_d": "يقع مركز NOAA للتحكم بعمليات الأقمار في منشأة NSOF في سوتلاند بولاية ماريلاند، ويدير عمليات أقمار NOAA البيئية. ويتعاون مع مرافق القيادة واكتساب البيانات في والوبس وفيربانكس.",
+    "map": {
+      "fa": "مختصات این نشانگر در سطحی که در coordinate_precision ثبت شده تفسیر شود؛ در موارد پردیس‌محور، محل ساختمان اتاق کنترل نیست.",
+      "en": "Interpret this marker at the precision recorded in coordinate_precision; campus-level points are not the control-room building.",
+      "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
+    },
+    "logo": "assets/img/orbita-logo/raspehr-mc-noaa-satellite-operations-control-center-socc-mark.svg",
+    "logo_kind": "orbita_editorial_nonofficial"
+  },
+  {
+    "id": "raspehr-mc-isro-master-control-facility-mcf-hassan",
+    "cat": "mission_control",
+    "en": "ISRO Master Control Facility (MCF), Hassan",
+    "fa": "مرکز کنترل اصلی ماهواره‌های هند در حسن",
+    "ar": "منشأة التحكم الرئيسية للأقمار الهندية — حسن",
+    "country": "India",
+    "country_fa": "هند",
+    "country_ar": "الهند",
+    "city": "Hassan, Karnataka, India",
+    "city_fa": "هَسَن، کارناتاکا، هند",
+    "city_ar": "حسن، كارناتاكا، الهند",
+    "lat": 13.07078,
+    "lon": 76.09852,
+    "site": "https://www.mcf.gov.in/website/about",
+    "parent_institution": "ISRO / Department of Space",
+    "coordinate_precision": "osm_site_coordinate_crosschecked_official_isro",
+    "coordinates_are_exact_site_gps": false,
+    "map_action": "نشانگر فیزیکی مستقل؛ هر دو سایت به پروفایل/شبکه مشترک MCF متصل شوند.",
+    "linked_entities": [
+      "isro"
+    ],
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "mission_control",
+      "summary": {
+        "fa": "تأسیسات کنترل اصلی ISRO در حسن، کارناتاکا یکی از دو محل شبکه MCF است که ماهواره‌های زمین‌آهنگ و زمین‌ثابت هند را پایش و کنترل می‌کند. هر دو سایت در عملیات LEOP، آزمون محموله و کنترل مداری چرخه عمر ماهواره مشارکت دارند.",
+        "en": "ISRO’s Master Control Facility at Hassan, Karnataka is one of the two MCF sites monitoring and controlling India’s geostationary and geosynchronous satellites. Both sites support LEOP, payload testing and on-orbit operations across spacecraft lifecycles.",
+        "ar": "تُعد منشأة التحكم الرئيسية التابعة لـISRO في حسن، كارناتاكا أحد موقعي شبكة MCF اللذين يراقبان أقمار الهند الثابتة والمتزامنة مع الأرض ويتحكمان بها. ويدعم الموقعان مرحلة LEOP واختبار الحمولات والعمليات المدارية طوال دورة حياة المركبة."
+      },
+      "sources": [
+        {
+          "id": "isro_mcf",
+          "title": "ISRO — Master Control Facility",
+          "url": "https://www.isro.gov.in/MCF.html",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "isro_transfer",
+          "title": "ISRO — Transfer Orbit Service and site coordinates",
+          "url": "https://www.isro.gov.in/TransferOrbitService.html",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "mcf_official_about",
+          "title": "ISRO Master Control Facility — capabilities and operations",
+          "url": "https://www.mcf.gov.in/website/about",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "mcf_isro_transfer",
+          "title": "ISRO — Transfer Orbit Service and MCF technical capabilities",
+          "url": "https://www.isro.gov.in/TransferOrbitService.html",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "mcf_hassan_geo",
+          "title": "Master Control Facility Hassan — geospatial location reference",
+          "url": "https://mapcarta.com/W288781304",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "معرفی و هویت",
+          "en": "Overview & identity",
+          "ar": "التعريف والهوية",
+          "items": [
+            {
+              "fa": "ISRO دو محل MCF را در حسن و بوپال معرفی می‌کند. این دو محل از نظر جغرافیایی مستقل‌اند و باید دو نشانگر داشته باشند، اما به یک سامانه عملیاتی و سازمان مادر متصل شوند.",
+              "en": "ISRO identifies two MCF locations at Hassan and Bhopal. They are geographically distinct and should have separate markers while linking to one operational system and parent agency.",
+              "ar": "تحدد ISRO موقعين لمنشأة MCF في حسن وبوبال. وهما منفصلان جغرافياً وينبغي أن تكون لهما علامتان مستقلتان مع ربطهما بنظام تشغيلي ووكالة أم واحدة.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "isro_mcf"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "operations",
+          "fa": "عملیات و وظایف",
+          "en": "Operations & functions",
+          "ar": "العمليات والوظائف",
+          "items": [
+            {
+              "fa": "وظایف شامل بالا‌بردن مدار انتقالی، آزمون درمداری محموله، پایش سلامت ماهواره، کنترل وضعیت و مدار، مدیریت گرفتگی، مانور حفظ موقعیت و رسیدگی به وضعیت‌های اضطراری است.",
+              "en": "Functions include transfer-orbit raising, in-orbit payload testing, spacecraft health monitoring, attitude and orbit control, eclipse management, station-keeping and contingency response.",
+              "ar": "تشمل الوظائف رفع المدار الانتقالي واختبار الحمولات في المدار ومراقبة صحة المركبة والتحكم بالوضعية والمدار وإدارة الكسوف ومناورات حفظ الموقع والاستجابة للطوارئ.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "isro_mcf"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "missions",
+          "fa": "مأموریت‌ها و برنامه‌ها",
+          "en": "Missions & programmes",
+          "ar": "المهمات والبرامج",
+          "items": [
+            {
+              "fa": "منابع رسمی پیوندشده نقش عملیاتی مرکز را مشخص می‌کنند؛ فهرست کامل مأموریت‌ها باید در بررسی تکمیلی استخراج شود.",
+              "en": "The linked official sources establish the centre’s operational role; a complete mission list requires further review.",
+              "ar": "تحدد المصادر الرسمية المرتبطة الدور التشغيلي للمركز؛ ويتطلب إعداد قائمة كاملة بالمهمات مراجعة إضافية.",
+              "kind": "caution",
+              "source_ids": [
+                "isro_mcf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و ارتباطات",
+          "en": "Network & interfaces",
+          "ar": "الشبكة والروابط",
+          "items": [
+            {
+              "fa": "MCF حسن و بوپال به‌صورت یک شبکه سایت‌متنوع برای کنترل ماهواره‌های زمین‌آهنگ و زمین‌ثابت ISRO عمل می‌کنند؛ این رکورد فقط سایت حسن را نمایش می‌دهد.",
+              "en": "Hassan and Bhopal operate as a site-diverse network for ISRO geostationary and geosynchronous satellites; this record represents the Hassan site only.",
+              "ar": "يعمل موقعا حسن وبوبال كشبكة ذات تنوع مكاني للتحكم بأقمار ISRO الثابتة والمتزامنة؛ ويمثل هذا السجل موقع حسن فقط.",
+              "kind": "network",
+              "source_ids": [
+                "mcf_isro_transfer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history",
+          "fa": "تاریخچه و وضعیت داده",
+          "en": "History & data status",
+          "ar": "التاريخ وحالة البيانات",
+          "items": [
+            {
+              "fa": "MCF حسن از سال ۱۹۸۲ در منابع تاریخی معرفی می‌شود؛ تاریخچه توسعه سایت بوپال باید در پرونده مستقل آن ثبت شود.",
+              "en": "MCF Hassan is described in historical sources as established in 1982; the development history of the Bhopal site should be recorded separately.",
+              "ar": "تذكر المصادر التاريخية أن MCF حسن أُنشئت عام 1982؛ وينبغي تسجيل تاريخ تطوير موقع بوبال في ملف مستقل.",
+              "kind": "history",
+              "source_ids": [
+                "mcf_official_about"
+              ]
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "مختصات منتشرشده",
+            "en": "Published coordinates",
+            "ar": "الإحداثيات المنشورة"
+          },
+          "value": {
+            "fa": "13.07°N, 76.098°E",
+            "en": "13.07°N, 76.098°E",
+            "ar": "13.07°N, 76.098°E"
+          },
+          "note": {
+            "fa": "مختصات سایت در صفحه رسمی ISRO.",
+            "en": "Site coordinates on ISRO official page.",
+            "ar": "إحداثيات الموقع في صفحة ISRO الرسمية."
+          },
+          "source_ids": [
+            "isro_transfer"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": false,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "پیش‌نویس تکمیل‌شده بر پایه منابع رسمی و مراجع مکانی پیوندشده است. مختصات برخی مراکز در سطح ساختمان و برخی در سطح پردیس یا سایت مرجع است؛ سطح دقت در فیلد coordinate_precision ثبت شده و نباید به‌عنوان GPS ساختمان در همه موارد تفسیر شود.",
+        "en": "Completed draft based on linked official sources and geospatial references. Some coordinates are building-level; others are campus or site references. The precision class is recorded in coordinate_precision and should not be read as building GPS in every case.",
+        "ar": "مسودة مكتملة استناداً إلى المصادر الرسمية والمراجع الجغرافية المرتبطة. بعض الإحداثيات على مستوى المبنى وأخرى على مستوى الحرم أو الموقع المرجعي. وسُجلت درجة الدقة في coordinate_precision ولا ينبغي تفسيرها على أنها إحداثيات GPS للمبنى في جميع الحالات."
+      }
+    },
+    "fa_d": "تأسیسات کنترل اصلی ISRO در حسن، کارناتاکا یکی از دو محل شبکه MCF است که ماهواره‌های زمین‌آهنگ و زمین‌ثابت هند را پایش و کنترل می‌کند. هر دو سایت در عملیات LEOP، آزمون محموله و کنترل مداری چرخه عمر ماهواره مشارکت دارند.",
+    "en_d": "ISRO’s Master Control Facility at Hassan, Karnataka is one of the two MCF sites monitoring and controlling India’s geostationary and geosynchronous satellites. Both sites support LEOP, payload testing and on-orbit operations across spacecraft lifecycles.",
+    "ar_d": "تُعد منشأة التحكم الرئيسية التابعة لـISRO في حسن، كارناتاكا أحد موقعي شبكة MCF اللذين يراقبان أقمار الهند الثابتة والمتزامنة مع الأرض ويتحكمان بها. ويدعم الموقعان مرحلة LEOP واختبار الحمولات والعمليات المدارية طوال دورة حياة المركبة.",
+    "map": {
+      "fa": "مختصات این نشانگر در سطحی که در coordinate_precision ثبت شده تفسیر شود؛ در موارد پردیس‌محور، محل ساختمان اتاق کنترل نیست.",
+      "en": "Interpret this marker at the precision recorded in coordinate_precision; campus-level points are not the control-room building.",
+      "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
+    },
+    "logo": "assets/img/logos/isro-parent-logo.png",
+    "logo_kind": "official_parent_organization_logo"
+  },
+  {
+    "id": "raspehr-mc-galileo-control-centre-gcc-i-fucino",
+    "cat": "mission_control",
+    "en": "Galileo Control Centre GCC-I, Fucino",
+    "fa": "مرکز کنترل گالیله GCC-I در فوچینو",
+    "ar": "مركز غاليليو للتحكم GCC-I في فوشينو",
+    "country": "Italy",
+    "country_fa": "ایتالیا",
+    "country_ar": "إيطاليا",
+    "city": "Fucino, Abruzzo, Italy",
+    "city_fa": "فوچینو، آبروتزو، ایتالیا",
+    "city_ar": "فوتشينو، أبروتسو، إيطاليا",
+    "lat": 41.97895,
+    "lon": 13.60191,
+    "site": "https://spaceopal.com/about/",
+    "parent_institution": "Spaceopal / Telespazio; EU Galileo programme",
+    "coordinate_precision": "osm_facility_coordinate",
+    "coordinates_are_exact_site_gps": false,
+    "map_action": "پروفایل عملکردی در پردیس فیزیکی Fucino؛ با مرکز خدمات Telespazio/سایت آنتن یک پردیس مشترک.",
+    "linked_entities": [
+      "raspehr-gs-spaceopal",
+      "raspehr-gs-telespazio",
+      "esa"
+    ],
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "mission_control",
+      "summary": {
+        "fa": "مرکز کنترل گالیله GCC-I در فوچینو ایتالیا یکی از دو مرکز کنترل ماهواره‌ای منظومه ناوبری گالیله است. این مرکز همراه GCC-D در اوبرپفافنهوفن، ماهواره‌ها و دارایی‌های زمینی سامانه را مدیریت می‌کند.",
+        "en": "Galileo Control Centre GCC-I at Fucino, Italy, is one of the two satellite control centres for the Galileo navigation constellation. Together with GCC-D at Oberpfaffenhofen, it manages the constellation’s satellites and ground assets.",
+        "ar": "يُعد مركز غاليليو للتحكم GCC-I في فوشينو بإيطاليا أحد مركزي التحكم بأقمار كوكبة غاليليو للملاحة. ويدير مع GCC-D في أوبرفافنهوفن أقمار الكوكبة وأصولها الأرضية."
+      },
+      "sources": [
+        {
+          "id": "galileo_spaceopal",
+          "title": "Spaceopal — Galileo operations and control centres",
+          "url": "https://spaceopal.com/about/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "spaceopal_control_centres",
+          "title": "Spaceopal — Galileo control centres and operating roles",
+          "url": "https://spaceopal.com/about/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "fucino_geo",
+          "title": "Fucino Space Centre — site location reference",
+          "url": "https://mapcarta.com/W27351142",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "معرفی و هویت",
+          "en": "Overview & identity",
+          "ar": "التعريف والهوية",
+          "items": [
+            {
+              "fa": "GCC-I در مرکز فضایی Fucino متعلق به Telespazio ساخته شده است؛ بنابراین باید به همان پردیس فیزیکی متصل شود و نشانگر مستقل در فاصله‌ای از سایت Fucino نسازد.",
+              "en": "GCC-I is located at Telespazio’s Fucino Space Centre; it should link to the same physical campus rather than create a separate nearby map pin.",
+              "ar": "يقع GCC-I في مركز فوشينو الفضائي التابع لـTelespazio؛ لذلك يجب ربطه بالحرم الفعلي نفسه بدلاً من إنشاء علامة قريبة منفصلة.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "galileo_spaceopal"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "operations",
+          "fa": "عملیات و وظایف",
+          "en": "Operations & functions",
+          "ar": "العمليات والوظائف",
+          "items": [
+            {
+              "fa": "دو مرکز GCC-I و GCC-D به‌صورت مشترک کنترل ماهواره‌های گالیله، دارایی‌های زمینی و فعالیت‌های عملیاتی سامانه ناوبری اروپا را انجام می‌دهند.",
+              "en": "GCC-I and GCC-D jointly control Galileo satellites, ground assets and operational activities of the European navigation system.",
+              "ar": "يتولى المركزان GCC-I وGCC-D بصورة مشتركة التحكم بأقمار غاليليو وأصوله الأرضية والأنشطة التشغيلية لنظام الملاحة الأوروبي.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "galileo_spaceopal"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "missions",
+          "fa": "مأموریت‌ها و برنامه‌ها",
+          "en": "Missions & programmes",
+          "ar": "المهمات والبرامج",
+          "items": [
+            {
+              "fa": "منابع رسمی پیوندشده نقش عملیاتی مرکز را مشخص می‌کنند؛ فهرست کامل مأموریت‌ها باید در بررسی تکمیلی استخراج شود.",
+              "en": "The linked official sources establish the centre’s operational role; a complete mission list requires further review.",
+              "ar": "تحدد المصادر الرسمية المرتبطة الدور التشغيلي للمركز؛ ويتطلب إعداد قائمة كاملة بالمهمات مراجعة إضافية.",
+              "kind": "caution",
+              "source_ids": [
+                "galileo_spaceopal"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و ارتباطات",
+          "en": "Network & interfaces",
+          "ar": "الشبكة والروابط",
+          "items": [
+            {
+              "fa": "GCC-I در فوچینو و GCC-D در اوبرفافنهوفن به‌صورت مشترک ماهواره‌ها، دارایی‌های زمینی و عملیات سامانه ناوبری گالیله را مدیریت می‌کنند.",
+              "en": "GCC-I in Fucino and GCC-D in Oberpfaffenhofen jointly manage Galileo satellites, ground assets and operational activities.",
+              "ar": "يدير GCC-I في فوتشينو وGCC-D في أوبرفافنهوفن معاً أقمار غاليليو وأصولها الأرضية وأنشطتها التشغيلية.",
+              "kind": "network",
+              "source_ids": [
+                "spaceopal_control_centres"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history",
+          "fa": "تاریخچه و وضعیت داده",
+          "en": "History & data status",
+          "ar": "التاريخ وحالة البيانات",
+          "items": [
+            {
+              "fa": "تأسیسات فضایی فوچینو در سال ۱۹۶۷ آغاز به کار کرده است؛ این تاریخ به مجموعه فضایی میزبان مربوط است، نه لزوماً به GCC-I.",
+              "en": "The Fucino Space Centre dates to 1967; this is the history of the host space centre, not necessarily the GCC-I control centre itself.",
+              "ar": "يعود تاريخ مركز فوتشينو الفضائي إلى عام 1967؛ وهذا تاريخ المركز المضيف وليس بالضرورة مركز التحكم GCC-I نفسه.",
+              "kind": "history",
+              "source_ids": [
+                "fucino_geo"
+              ]
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "مرکزهای کنترل",
+            "en": "Control centres",
+            "ar": "مراكز التحكم"
+          },
+          "value": {
+            "fa": "۲ مرکز",
+            "en": "2 centres",
+            "ar": "مركزان"
+          },
+          "note": {
+            "fa": "Fucino وOberpfaffenhofen.",
+            "en": "Fucino and Oberpfaffenhofen.",
+            "ar": "فوشينو وأوبرفافنهوفن."
+          },
+          "source_ids": [
+            "galileo_spaceopal"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": false,
+      "release_status": "stage1_import_candidate_pending_media_review",
+      "data_status": "verified_partial",
+      "review_scope": {
+        "fa": "پیش‌نویس تکمیل‌شده بر پایه منابع رسمی و مراجع مکانی پیوندشده است. مختصات برخی مراکز در سطح ساختمان و برخی در سطح پردیس یا سایت مرجع است؛ سطح دقت در فیلد coordinate_precision ثبت شده و نباید به‌عنوان GPS ساختمان در همه موارد تفسیر شود.",
+        "en": "Completed draft based on linked official sources and geospatial references. Some coordinates are building-level; others are campus or site references. The precision class is recorded in coordinate_precision and should not be read as building GPS in every case.",
+        "ar": "مسودة مكتملة استناداً إلى المصادر الرسمية والمراجع الجغرافية المرتبطة. بعض الإحداثيات على مستوى المبنى وأخرى على مستوى الحرم أو الموقع المرجعي. وسُجلت درجة الدقة في coordinate_precision ولا ينبغي تفسيرها على أنها إحداثيات GPS للمبنى في جميع الحالات."
+      }
+    },
+    "fa_d": "مرکز کنترل گالیله GCC-I در فوچینو ایتالیا یکی از دو مرکز کنترل ماهواره‌ای منظومه ناوبری گالیله است. این مرکز همراه GCC-D در اوبرپفافنهوفن، ماهواره‌ها و دارایی‌های زمینی سامانه را مدیریت می‌کند.",
+    "en_d": "Galileo Control Centre GCC-I at Fucino, Italy, is one of the two satellite control centres for the Galileo navigation constellation. Together with GCC-D at Oberpfaffenhofen, it manages the constellation’s satellites and ground assets.",
+    "ar_d": "يُعد مركز غاليليو للتحكم GCC-I في فوشينو بإيطاليا أحد مركزي التحكم بأقمار كوكبة غاليليو للملاحة. ويدير مع GCC-D في أوبرفافنهوفن أقمار الكوكبة وأصولها الأرضية.",
+    "map": {
+      "fa": "مختصات این نشانگر در سطحی که در coordinate_precision ثبت شده تفسیر شود؛ در موارد پردیس‌محور، محل ساختمان اتاق کنترل نیست.",
+      "en": "Interpret this marker at the precision recorded in coordinate_precision; campus-level points are not the control-room building.",
+      "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
+    },
+    "logo": "assets/img/logos/esa.png",
+    "logo_kind": "official_parent_organization_logo"
+  },
+  {
+    "id": "raspehr-mc-isro-mcf-bhopal",
+    "cat": "mission_control",
+    "en": "ISRO Master Control Facility — Bhopal",
+    "fa": "مرکز کنترل اصلی ماهواره‌های هند در بوپال",
+    "ar": "منشأة التحكم الرئيسية للأقمار الهندية — بوبال",
+    "country": "India",
+    "country_fa": "هند",
+    "country_ar": "الهند",
+    "city": "Bhopal, Madhya Pradesh",
+    "city_fa": "بوپال، مادیا پرادش",
+    "city_ar": "بوبال، ماديا براديش",
+    "lat": 23.2871875,
+    "lon": 77.465765625,
+    "site": "https://www.isro.gov.in/MCF.html",
+    "parent_institution": "ISRO / Department of Space",
+    "coordinate_precision": "google_plus_code_derived_place_pin_7FP8_V8C",
+    "coordinates_are_exact_site_gps": false,
+    "map_action": "نشانگر از Plus Code مکان ثبت‌شده MCF Bhopal بازیابی شده است؛ مختصات GPS رسمی ساختمان نیست و باید با برداشت/نقشه رسمی جایگزین شود.",
+    "linked_entities": [
+      "isro"
+    ],
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "mission_control",
+      "summary": {
+        "fa": "تأسیسات کنترل اصلی ISRO در بوپال، مادیا پرادش یکی از دو محل شبکه MCF است که ماهواره‌های زمین‌آهنگ و زمین‌ثابت هند را پایش و کنترل می‌کند. هر دو سایت در عملیات LEOP، آزمون محموله و کنترل مداری چرخه عمر ماهواره مشارکت دارند.",
+        "en": "ISRO’s Master Control Facility at Bhopal, Madhya Pradesh is one of the two MCF sites monitoring and controlling India’s geostationary and geosynchronous satellites. Both sites support LEOP, payload testing and on-orbit operations across spacecraft lifecycles.",
+        "ar": "تُعد منشأة التحكم الرئيسية التابعة لـISRO في بوبال، ماديا براديش أحد موقعي شبكة MCF اللذين يراقبان أقمار الهند الثابتة والمتزامنة مع الأرض ويتحكمان بها. ويدعم الموقعان مرحلة LEOP واختبار الحمولات والعمليات المدارية طوال دورة حياة المركبة."
+      },
+      "sources": [
+        {
+          "id": "isro_mcf",
+          "title": "ISRO — Master Control Facility",
+          "url": "https://www.isro.gov.in/MCF.html",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "isro_transfer",
+          "title": "ISRO — Transfer Orbit Service and site coordinates",
+          "url": "https://www.isro.gov.in/TransferOrbitService.html",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "mcf_bhopal_official_address",
+          "title": "ISRO Master Control Facility — official address and functions",
+          "url": "https://www.isro.gov.in/MCF.html",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "mcf_bhopal_plus_code_listing",
+          "title": "MCF ISRO Bhopal — place listing with Plus Code 7FP8+V8C",
+          "url": "https://de.cybo.com/IN-biz/mcf-isro-bhopal",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "معرفی و هویت",
+          "en": "Overview & identity",
+          "ar": "التعريف والهوية",
+          "items": [
+            {
+              "fa": "ISRO دو محل MCF را در حسن و بوپال معرفی می‌کند. این دو محل از نظر جغرافیایی مستقل‌اند و باید دو نشانگر داشته باشند، اما به یک سامانه عملیاتی و سازمان مادر متصل شوند.",
+              "en": "ISRO identifies two MCF locations at Hassan and Bhopal. They are geographically distinct and should have separate markers while linking to one operational system and parent agency.",
+              "ar": "تحدد ISRO موقعين لمنشأة MCF في حسن وبوبال. وهما منفصلان جغرافياً وينبغي أن تكون لهما علامتان مستقلتان مع ربطهما بنظام تشغيلي ووكالة أم واحدة.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "isro_mcf"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "operations",
+          "fa": "عملیات و وظایف",
+          "en": "Operations & functions",
+          "ar": "العمليات والوظائف",
+          "items": [
+            {
+              "fa": "وظایف شامل بالا‌بردن مدار انتقالی، آزمون درمداری محموله، پایش سلامت ماهواره، کنترل وضعیت و مدار، مدیریت گرفتگی، مانور حفظ موقعیت و رسیدگی به وضعیت‌های اضطراری است.",
+              "en": "Functions include transfer-orbit raising, in-orbit payload testing, spacecraft health monitoring, attitude and orbit control, eclipse management, station-keeping and contingency response.",
+              "ar": "تشمل الوظائف رفع المدار الانتقالي واختبار الحمولات في المدار ومراقبة صحة المركبة والتحكم بالوضعية والمدار وإدارة الكسوف ومناورات حفظ الموقع والاستجابة للطوارئ.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "isro_mcf"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "missions",
+          "fa": "مأموریت‌ها و برنامه‌ها",
+          "en": "Missions & programmes",
+          "ar": "المهمات والبرامج",
+          "items": [
+            {
+              "fa": "فهرست کامل مأموریت‌ها در منابع بررسی‌شده در دسترس نیست و برای تکمیل نیازمند بررسی بیشتر است.",
+              "en": "A complete mission list is not available in the reviewed sources and requires further research.",
+              "ar": "لا تتوفر قائمة كاملة بالمهمات في المصادر التي روجعت، وتتطلب مزيداً من البحث.",
+              "kind": "caution",
+              "source_ids": []
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و ارتباطات",
+          "en": "Network & interfaces",
+          "ar": "الشبكة والروابط",
+          "items": [
+            {
+              "fa": "مختصات دقیق محل هنوز تأیید نشده است؛ بنابراین هیچ نشانگر جغرافیایی در فایل فعال ساخته نشده است.",
+              "en": "The precise site coordinate is not yet verified; no geographic marker has been created in the active data file.",
+              "ar": "لم يتم التحقق بعد من إحداثيات الموقع الدقيقة؛ لذلك لم تُنشأ علامة جغرافية في ملف البيانات النشط.",
+              "kind": "caution",
+              "source_ids": []
+            }
+          ]
+        },
+        {
+          "id": "history",
+          "fa": "تاریخچه و وضعیت داده",
+          "en": "History & data status",
+          "ar": "التاريخ وحالة البيانات",
+          "items": [
+            {
+              "fa": "تاریخچه و جزئیات تکمیلی پس از تثبیت هویت مکانی و دریافت منبع رسمی تکمیل می‌شود.",
+              "en": "History and additional details will be completed after the physical location is established and an official source is obtained.",
+              "ar": "سيُستكمل التاريخ والتفاصيل الإضافية بعد تثبيت الموقع المادي والحصول على مصدر رسمي.",
+              "kind": "caution",
+              "source_ids": []
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "مختصات منتشرشده",
+            "en": "Published coordinates",
+            "ar": "الإحداثيات المنشورة"
+          },
+          "value": {
+            "fa": "23.2°N, 77.3°E",
+            "en": "23.2°N, 77.3°E",
+            "ar": "23.2°N, 77.3°E"
+          },
+          "note": {
+            "fa": "مختصات سایت در صفحه رسمی ISRO.",
+            "en": "Site coordinates on ISRO official page.",
+            "ar": "إحداثيات الموقع في صفحة ISRO الرسمية."
+          },
+          "source_ids": [
+            "isro_transfer"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": true,
+      "release_status": "research_draft_not_imported",
+      "data_status": "pending_coordinate_verification",
+      "review_scope": {
+        "fa": "پیش‌نویس پژوهشی سه‌زبانه بر پایه منابع رسمی و سازمانی پیوندشده؛ مختصات دقیق، هویت پردیس و روابط عملکردی باید پیش از ورود به بانک اصلی بازبینی شوند.",
+        "en": "Trilingual research draft based on linked official and institutional sources; exact coordinates, campus identity and functional relationships must be reviewed before import.",
+        "ar": "مسودة بحثية ثلاثية اللغة تستند إلى المصادر الرسمية والمؤسسية المرتبطة؛ ويجب مراجعة الإحداثيات الدقيقة وهوية الحرم والعلاقات الوظيفية قبل الإدراج."
+      }
+    },
+    "map": {
+      "fa": "مختصات از Plus Code فهرست مکانی MCF Bhopal بازیابی شده و نقطه مرجع مکان است؛ برداشت GPS رسمی ساختمان نیست.",
+      "en": "Coordinates were recovered from the place listing Plus Code for MCF Bhopal; this is a place-reference point, not an official building GPS survey.",
+      "ar": "استُعيدت الإحداثيات من رمز الموقع المختصر المدرج لـMCF Bhopal؛ وهي نقطة مرجعية للمكان وليست مسح GPS رسمياً للمبنى."
+    },
+    "logo": "assets/img/logos/isro-parent-logo.png",
+    "logo_kind": "official_parent_organization_logo"
   }
 ]

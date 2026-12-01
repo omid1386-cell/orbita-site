@@ -1,0 +1,30 @@
+{
+  "version": "V25",
+  "baseline": "RASPEHR_V24_FULL_WORKING_2026-11-27.zip",
+  "changed": [
+    "assets/js/upcoming-landing-browser.js",
+    "index.html",
+    "tests/recovery_ar.test.cjs",
+    "tests/upcoming-event-display.test.cjs",
+    "tests/upcoming-event-theme-parity-v21.test.cjs"
+  ],
+  "added": [
+    "tests/landing_display_v25.test.cjs",
+    "tests/v25_browser_smoke.py",
+    "assets/css/raspehr-landing-display-v25.css",
+    "RELEASE_DOCS/RASPEHR_V25/RASPEHR_V25_QA_AND_HANDOFF_FA.md",
+    "RELEASE_DOCS/RASPEHR_V25/PROFILE_SCOPE_58.json"
+  ],
+  "file_sha256": {
+    "RELEASE_DOCS/RASPEHR_V25/PROFILE_SCOPE_58.json": "039bbe03e547ae44ffdb2cb1519e1c00260a4a5b0340f235e191eeb08c42d1ae",
+    "RELEASE_DOCS/RASPEHR_V25/RASPEHR_V25_QA_AND_HANDOFF_FA.md": "92fadfa086ebaeb1d3bcae5a41825b16c6192ad4c621ec25d7c3e8fbcb529f0f",
+    "assets/css/raspehr-landing-display-v25.css": "33d7a8edcb28272d72ea6f5614f57d37d1ce2de259fbc3375bf10f825c2d53f8",
+    "assets/js/upcoming-landing-browser.js": "cb31cbd128b5c24e241a385eeb6f0824a1078e80a2d231f2970f20ef39b8b187",
+    "index.html": "354be2ca4ea4b81d77b864b4625183edb3da89e1e38d3579b483eac5b7b61495",
+    "tests/landing_display_v25.test.cjs": "67c7fdab8101ee754a879671ca11088a6f0ce1bce6a2128e5bd27b26ea05f3d6",
+    "tests/recovery_ar.test.cjs": "32a723e6431a472e0dc3e0af6f8f5109a2476cd50c2f23fb49f63369a1c1e4a0",
+    "tests/upcoming-event-display.test.cjs": "7dcee38385f9b1c52af57a64e3537bc807872c254879badf949354b25d4bd139",
+    "tests/upcoming-event-theme-parity-v21.test.cjs": "2dc4b3fbed7b1e26215a718d3af41d5fd750bc490816465ed72166203db6a6a5",
+    "tests/v25_browser_smoke.py": "47a7b784fe182be4ba83379f39a5b8f578b11e5aa22e8d131a35cd698158bfe2"
+  }
+}

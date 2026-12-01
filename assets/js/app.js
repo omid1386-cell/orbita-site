@@ -579,8 +579,8 @@
   // Category-slice rows; propulsion includes three explicit secondary memberships and one linked alias.
   // Counts represent reviewed records in ORBITA, not a worldwide census.
   var COMPANY_CATEGORY_COUNTS = { launch: 68, propulsion: 68, agency: 96, satmaker: 37,
-    components: 19, payloads: 3, ground_services: 3, inspace_services: 4,
-    university_space: 5, test_facility: 4, ground_station: 16, mission_control: 4 };
+    components: 17, payloads: 2, ground_services: 12, inspace_services: 4,
+    university_space: 5, test_facility: 4, ground_station: 39, mission_control: 15 };
   var COMPANY_CATEGORY_STATE = { launch: "idle", propulsion: "idle", agency: "idle", satmaker: "idle",
     components: "idle", payloads: "idle", ground_services: "idle", inspace_services: "idle",
     university_space: "idle", test_facility: "idle", ground_station: "idle", mission_control: "idle" };
@@ -10858,9 +10858,9 @@
       '</div><div class="verified-profile-header-text"><p class="d-kicker">'+esc(role)+'</p>' +
       '<h2 class="d-title">'+esc(name(o))+'</h2><p class="d-desc verified-profile-sub">' +
       esc(verifiedText(pf.summary) || desc(o)) + '</p>' +
-      (isFourteen ? '<small class="verified-profile-editorial">'+esc(o.logo ? tr('نشان سازمان مادر','Parent organization emblem','شعار الجهة الأم') :
+      (o.logo_kind === 'official_parent_organization_logo' ? '<small class="verified-profile-editorial">'+esc(tr('نشان رسمی سازمان مادر','Official parent-organization logo','الشعار الرسمي للجهة الأم'))+'</small>' : (isFourteen ? '<small class="verified-profile-editorial">'+esc(o.logo ? tr('نشان سازمان مادر','Parent organization emblem','شعار الجهة الأم') :
        tr('شناسه نوشتاری؛ لوگوی رسمی هنوز ثبت نشده','Typographic identifier; official logo not yet provided','معرّف نصّي؛ لم يُدرج الشعار الرسمي بعد'))+'</small>' :
-       '<small class="verified-profile-editorial">'+esc(labels.mark)+'</small>') + '</div></header>';
+       '<small class="verified-profile-editorial">'+esc(labels.mark)+'</small>')) + '</div></header>';
     html += '<div class="grid2 verified-profile-overview">' +
       '<div class="cell"><small>'+esc(t('country'))+'</small><b>'+esc(LANG==='fa'?(o.country_fa||o.country):LANG==='ar'?(o.country_ar||o.country):o.country)+'</b></div>' +
       '<div class="cell"><small>'+esc(t('city'))+'</small><b>'+esc(LANG==='fa'?(o.city_fa||o.city):LANG==='ar'?(o.city_ar||o.city):o.city)+'</b></div>' +
@@ -11002,7 +11002,7 @@
         if (!other) return;
         h += '<article class="verified-claim"><div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px">' +
           '<strong>' + esc(graphNodeName(other)) + '</strong>' +
-          '<span class="verified-profile-editorial">' + esc(other.kind === 'map_entity' ? layerName(other.category, false) : (other.kind === 'mission' ? (LANG === 'fa' ? 'مأموریت' : LANG === 'ar' ? 'مهمة' : 'Mission') : other.kind === 'product' ? (LANG === 'fa' ? 'محصول' : LANG === 'ar' ? 'منتج' : 'Product') : other.kind === 'vehicle' ? (LANG === 'fa' ? 'فضاپیما' : LANG === 'ar' ? 'مركبة' : 'Vehicle') : (LANG === 'fa' ? 'خدمت' : LANG === 'ar' ? 'خدمة' : 'Service'))) + '</span></div>' +
+          '<span class="verified-profile-editorial">' + esc(other.kind === 'map_entity' ? layerName(other.category, false) : (other.kind === 'mission' ? (LANG === 'fa' ? 'مأموریت' : LANG === 'ar' ? 'مهمة' : 'Mission') : other.kind === 'product' ? (LANG === 'fa' ? 'محصول' : LANG === 'ar' ? 'منتج' : 'Product') : other.kind === 'vehicle' ? (LANG === 'fa' ? 'فضاپیما' : LANG === 'ar' ? 'مركبة' : 'Vehicle') : other.kind === 'facility' ? (LANG === 'fa' ? 'تأسیسات' : LANG === 'ar' ? 'منشأة' : 'Facility') : (LANG === 'fa' ? 'خدمت' : LANG === 'ar' ? 'خدمة' : 'Service'))) + '</span></div>' +
           '<p>' + esc(verifiedText(edge)) + '</p>' +
           '<div class="verified-claim-sources"><a href="' + esc(edge.source_url) + '" target="_blank" rel="noopener noreferrer">' + esc(graphCopy('source')) + ' ↗</a> · ' + esc(edge.scope) + '</div>';
         if (other.kind === 'map_entity') {
@@ -11033,7 +11033,7 @@
     if (!p || !p.o || !p.o.id) return;
     var id = String(p.o.id);
     // Only load relations for indexed pilots and two existing directly related dossiers.
-    var allowed = !!p.o.orbita_verified_profile || id === 'esa' || id === 'sstl' || id === 'spacex';
+    var allowed = !!p.o.orbita_verified_profile || id === 'esa' || id === 'sstl' || id === 'spacex' || id === 'eumetsat' || id === 'csa-canada';
     if (!allowed) return;
     loadVerifiedRelationGraph().then(function (graph) {
       if (!graph || token !== openDetail._renderToken) return;
@@ -11816,7 +11816,7 @@
   function loadCountryProfileFastData() {
     if (countryProfileFastData) return Promise.resolve(true);
     if (countryProfileFastPromise) return countryProfileFastPromise;
-    countryProfileFastPromise = fetch('data/country_profile_fast_v1.json?v=20261127-v19')
+    countryProfileFastPromise = fetch('data/country_profile_fast_v1.json?v=20261128-stage1')
       .then(function(r) { if (!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
       .then(function(data) {
         if (!data || data.schema_version !== 1 ||

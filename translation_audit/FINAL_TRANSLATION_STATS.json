@@ -1,0 +1,14 @@
+{
+  "base_missing_list_rows": 180,
+  "additional_unlisted_missing_items": 80,
+  "total_translated_items": 260,
+  "total_translated_fields": 520,
+  "records_affected": 16,
+  "ground_station_profiles": 39,
+  "mission_control_profiles": 15,
+  "missing_translations_remaining_in_two_categories": 0,
+  "numeric_review_flags_extra80": 0,
+  "base_files": 73,
+  "source_version": "V25 stage1 ground-segment integration",
+  "published": false
+}

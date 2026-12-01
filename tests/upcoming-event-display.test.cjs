@@ -12,8 +12,10 @@ const land=fs.readFileSync(path.join(root,'assets/js/upcoming-landing-browser.js
 test('source event data remains untouched',()=>{
  const a=JSON.parse(fs.readFileSync(path.join(root,'data/upcoming_global.json'),'utf8'));
  const b=JSON.parse(fs.readFileSync(path.join(root,'data/upcoming_global_landings.json'),'utf8'));
- assert.equal(a.coverage_status,'awaiting_first_successful_sync');
- assert.equal(b.coverage_status,'awaiting_first_successful_sync');
+ assert.equal(a.coverage_status,'complete_from_source_at_fetch_time');
+ assert.equal(b.coverage_status,'partial_source_coverage');
+ assert.equal(a.count,a.launches.length);
+ assert.equal(b.count,b.landings.length);
 });
 test('launch time respects source precision, including unknown and approximate dates',()=>{
  const instant='2026-12-01T13:45:29Z';

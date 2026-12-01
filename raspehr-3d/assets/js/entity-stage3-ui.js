@@ -31,7 +31,7 @@
      this.engine=engine;this.markers=markers;this.catalog=catalog;this.showEntityCallback=showEntity;
      this.explore=global.RaspehrEntityExplore;
      this.categories=new Set(['agency','site']);
-     this.query='';this.country='';this.filtered=[];this.view=null;this.timer=null;
+     this.query='';this.country='';this.filtered=[];this.searchMatches=[];this.view=null;this.timer=null;
      this.lastCamera='';this.lastClusterAt=0;this.pinnedKey='';this.clusterPointerHeld=false;this.clusterHoldUntil=0;this.overlay=document.createElement('div');
      this.overlay.id='clusterOverlay';this.overlay.className='cluster-overlay';
      $('globeMount').appendChild(this.overlay);
@@ -67,29 +67,23 @@
        clearTimeout(debounce);debounce=setTimeout(()=>this.refreshFilters(),120);
      });
      $('entitySearch').addEventListener('keydown',event=>{
-       if(event.key==='Enter' && this.filtered.length){event.preventDefault();this.selectRecord(this.filtered[0]);}
+       if(event.key==='Enter' && this.searchMatches.length){event.preventDefault();this.selectRecord(this.searchMatches[0]);}
      });
      countryList.addEventListener('change',event=>{
        this.country=event.target.value;this.refreshFilters();
-       if(this.country && this.filtered.length){
-         const center=this.explore.centralGeo(this.filtered);
+       if(this.country && this.searchMatches.length){
+         const center=this.explore.centralGeo(this.searchMatches);
          if(typeof this.engine.flyToGeo==='function')this.engine.flyToGeo(center.lat,center.lon,4.0,{duration:1250});
          else this.markers.focus(center);
        }
      });
-     document.querySelectorAll('[data-category-preset]').forEach(button=>button.addEventListener('click',()=>{
-       const presets={site:['site'],agency:['agency'],starter:['agency','site'],all:Object.keys(defs)};
-       this.categories=new Set(presets[button.dataset.categoryPreset]||['agency','site']);
-       this.syncCheckboxes();this.refreshFilters();
-       const panel=global.RaspehrMobileSheet;
-       if(panel&&typeof panel.setSection==='function')panel.setSection('explore');
-       if(panel&&panel.getState&&panel.getState().enabled)panel.setTab('filters',{snap:'half'});
-     }));
      $('categoryAll').addEventListener('click',()=>{this.categories=new Set(Object.keys(defs));this.syncCheckboxes();this.refreshFilters();});
      $('categoryNone').addEventListener('click',()=>{this.categories.clear();this.syncCheckboxes();this.refreshFilters();});
      $('entityClear').addEventListener('click',()=>{
        $('entitySearch').value='';$('entityCountry').value='';this.query='';this.country='';
-       this.categories=new Set(Object.keys(defs));this.syncCheckboxes();this.refreshFilters();
+       // Search and globe layers are independent in V24. Clearing one does
+       // not silently rewrite the 14 chosen map categories.
+       this.refreshFilters();
      });
      $('clusterFocusBtn').addEventListener('click',()=>{
        if(this.activeCluster)this.focusCluster(this.activeCluster);
@@ -108,12 +102,6 @@
      document.querySelectorAll('.category-checkbox').forEach(checkbox=>{checkbox.checked=this.categories.has(checkbox.value);});
    }
    refreshFilters(){
-     const buttons=[...document.querySelectorAll('[data-category-preset]')];
-     const keys=[...this.categories].sort().join('|');
-     for(const button of buttons){
-       const active=keys===({site:'site',agency:'agency',starter:'agency|site',all:Object.keys(global.RaspehrEntityData.CATEGORIES).sort().join('|')}[button.dataset.categoryPreset]);
-       button.classList.toggle('is-active',active);button.setAttribute('aria-pressed',String(active));
-     }
      const selectionCount=$('atlasLayerSelectionCount');
      if(selectionCount)selectionCount.textContent= this.categories.size.toLocaleString('fa-IR')+' دسته از '+Object.keys(global.RaspehrEntityData.CATEGORIES).length.toLocaleString('fa-IR')+' دسته نقشه فعال است';
      this.filtered=this.explore.filter(this.catalog.markers,{
@@ -128,10 +116,13 @@
    }
    populateResults(){
      const results=$('entityResults');results.replaceChildren();
-     const shouldShow=this.query.trim().length>0 || this.country || this.categories.size!==Object.keys(global.RaspehrEntityData.CATEGORIES).length;
+     // Search independently across all 420 mapped records, even when its
+     // category is currently hidden on the globe by the Layers tab.
+     this.searchMatches=this.explore.filter(this.catalog.markers,{query:this.query,country:this.country});
+     const shouldShow=this.query.trim().length>0 || !!this.country;
      results.hidden=!shouldShow;
      if(!shouldShow)return;
-     const visible=this.filtered.slice(0,24);
+     const visible=this.searchMatches.slice(0,24);
      if(!visible.length){
        const empty=document.createElement('p');empty.className='entity-note';empty.textContent='موردی مطابق این فیلترها پیدا نشد.';results.appendChild(empty);return;
      }
@@ -142,7 +133,7 @@
        subtitle.textContent=[row.countryFa||row.country,row.cityFa||row.city,(row.precision||'').startsWith('approximate')?'نشانگر تقریبی':null].filter(Boolean).join(' · ');
        button.append(name,subtitle);button.addEventListener('click',()=>this.selectRecord(row));results.appendChild(button);
      }
-     if(this.filtered.length>visible.length){
+     if(this.searchMatches.length>visible.length){
        const note=document.createElement('p');note.className='entity-note';
        note.textContent='فقط '+format(visible.length)+' نتیجه نخست نمایش داده شده است؛ جست‌وجو را دقیق‌تر کنید.';
        results.appendChild(note);
@@ -182,7 +173,10 @@
    }
    refreshView(force){
      if(!$('markerToggle').checked){
-       this.overlay.replaceChildren();this.overlay.hidden=true;return;
+       this.overlay.replaceChildren();this.overlay.hidden=true;
+       const list=$('atlasDiscoverList'),count=$('atlasDiscoverCount');
+       if(list)list.replaceChildren();if(count)count.textContent='نمایش نشانگرها غیرفعال است';
+       this._atlasVisibleKey=null;return;
      }
      const now=performance.now(), signature=this.cameraSignature();
      if(!force){
@@ -217,7 +211,51 @@
      this.markers.setDisplay(view.singles,view.clusters);
      this.showClusters(view);
      this.positionClusters();
-     $('entityResultCount').textContent=format(this.filtered.length)+' از '+format(this.catalog.counts.markers)+' مکان منطبق با فیلترها · '+format(view.visibleCount)+' در سمت قابل مشاهده کره · '+format(view.clusters.length)+' خوشه';
+     $('entityResultCount').textContent=(this.query.trim()||this.country?format(this.searchMatches.length)+' نتیجه جستجو در کل اطلس · ':'')+format(this.filtered.length)+' مکان روی لایه‌های فعال · '+format(view.visibleCount)+' در نمای فعلی کره';
+     this.renderExploreVisible(view,project);
+   }
+   renderExploreVisible(view,project){
+     const list=$('atlasDiscoverList'),count=$('atlasDiscoverCount');
+     if(!list||!count)return;
+     count.textContent=format(view.visibleCount)+' مکان قابل مشاهده';
+     const rect=this.engine.renderer.domElement.getBoundingClientRect();
+     const cx=rect.width/2,cy=rect.height/2;
+     const candidates=[];
+     for(const row of view.singles){
+       const at=project(row);
+       if(!at)continue;
+       candidates.push({key:row.key,record:row,x:at.x,y:at.y});
+     }
+     for(const cluster of view.clusters){
+       if(!cluster.anchor)continue;
+       candidates.push({key:cluster.key,record:cluster,x:cluster.x,y:cluster.y});
+     }
+     candidates.sort((a,b)=>((a.x-cx)**2+(a.y-cy)**2)-((b.x-cx)**2+(b.y-cy)**2));
+     const chosen=candidates.slice(0,5);
+     const key=chosen.map(item=>item.key).join('::');
+     if(key===this._atlasVisibleKey)return;
+     this._atlasVisibleKey=key;
+     list.replaceChildren();
+     if(!chosen.length){
+       const empty=document.createElement('p');empty.className='atlas-discover-empty';
+       empty.textContent='در این نما نشانگری دیده نمی‌شود. کره را بچرخانید یا از بخش لایه‌ها، دسته‌های دیگر را فعال کنید.';
+       list.appendChild(empty);return;
+     }
+     for(const item of chosen){
+       const row=item.record;
+       const button=document.createElement('button');button.type='button';button.className='atlas-discover-result';
+       const copy=document.createElement('span');copy.className='atlas-discover-result-copy';
+       const name=document.createElement('strong');
+       name.textContent=row.isCluster?format(row.count)+' مکان در یک محدوده':row.fa;
+       const desc=document.createElement('small');
+       desc.textContent=row.isCluster?'مشاهده مکان‌های این خوشه':([row.cityFa||row.city,row.countryFa||row.country].filter(Boolean).join('، ')||'نمایش مکان روی کره');
+       copy.append(name,desc);
+       const icon=document.createElement('span');icon.className='atlas-discover-result-arrow';icon.setAttribute('aria-hidden','true');icon.textContent='‹';
+       button.append(copy,icon);
+       button.setAttribute('aria-label',row.isCluster?'مشاهده '+format(row.count)+' مکان در خوشه':'مشاهده '+row.fa);
+       button.addEventListener('click',()=>row.isCluster?this.selectCluster(row):this.selectRecord(row));
+       list.appendChild(button);
+     }
    }
    showClusters(view){
      this.overlay.hidden=false;
@@ -305,6 +343,12 @@
    }
    selectRecord(row){
      if(!row)return;
+     // The search can return a company whose layer is hidden. Make only its
+     // required category visible before selecting, without resetting filters.
+     if(!this.filtered.some(item=>item.key===row.key)){
+       if(!(row.categories||[]).some(cat=>this.categories.has(cat)))this.categories.add(row.category);
+       this.syncCheckboxes();this.refreshFilters();
+     }
      this.hideCluster();
      this.pinnedKey=row.key;
      this.markers.select(row,true);

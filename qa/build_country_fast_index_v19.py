@@ -51,7 +51,7 @@ payload={'schema_version':1,'source':'canonical dossiers in current ORBITA categ
          'companies':[compact(x) for x in companies],
          'sites':[compact(x) for x in sites],
          'recoveries':[compact(x) for x in recoveries]}
-assert len(payload['companies'])==320 and len(payload['sites'])==79 and len(payload['recoveries'])==20, 'Unexpected source counts; review and update expected validation'
+assert len(payload['companies'])==363 and len(payload['sites'])==79 and len(payload['recoveries'])==20, 'Unexpected source counts; review and update expected validation'
 for path in logo_dir.iterdir():
     if path.is_file() and path.name not in expected:raise RuntimeError(f'Orphan projected logo; review before deleting: {path}')
 filename=root/'data/country_profile_fast_v1.json'

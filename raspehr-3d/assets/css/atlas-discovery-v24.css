@@ -1,0 +1,69 @@
+/* RASPEHR V24 — task-oriented explorer/search split and contextual nearby places.
+   Loaded last: retains all canonical data/control IDs and Three.js engine. */
+.stage-panel[data-atlas-section="search"] [data-atlas-view="search"]{display:block}
+.stage-panel .atlas-desktop-nav{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;padding-inline:12px}
+.stage-panel .atlas-desktop-nav button{font-size:10px;gap:4px;min-height:44px;padding:6px 3px}
+.stage-panel .atlas-desktop-nav button span{font-size:15px}
+@media(min-width:701px){
+  .stage-panel .atlas-desktop-nav:has(#atlasDesktopPlaceTab:not([hidden])){grid-template-columns:repeat(5,minmax(0,1fr))}
+  .stage-panel .atlas-desktop-nav:has(#atlasDesktopPlaceTab:not([hidden])) button{font-size:9.5px;gap:3px}
+}
+.atlas-discover-intro{padding:15px 15px 14px;background:linear-gradient(145deg,rgba(219,179,106,.12),rgba(14,42,62,.48));border:1px solid rgba(231,193,118,.26);border-radius:16px;margin-bottom:15px}
+.atlas-discover-intro small{display:block;color:#ddbb83;font-size:10px;font-weight:650}
+.atlas-discover-intro h2{font-size:19px;line-height:1.6;margin:3px 0 6px;color:#fff0d1}
+.atlas-discover-intro p{color:#c2d3dd;font-size:11px;line-height:1.95;margin:0}
+.atlas-discover-visible{padding:12px 11px;border:1px solid rgba(170,203,219,.16);border-radius:15px;background:rgba(6,24,40,.60)}
+.atlas-discover-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 3px 10px}
+.atlas-discover-heading strong{font-size:13px;color:#f9dfb1}
+.atlas-discover-heading small{font-size:10px;color:#afc5d3;line-height:1.6;text-align:left}
+.atlas-discover-list{display:grid;gap:7px}
+.stage-panel .atlas-discover-result{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:54px;padding:9px 11px;border:1px solid rgba(155,187,207,.20);border-radius:11px;background:#102e42;color:#f5f8fb;text-align:right;cursor:pointer}
+.stage-panel .atlas-discover-result:hover,.stage-panel .atlas-discover-result:focus-visible{background:#1b4055;border-color:#e8c38a}
+.atlas-discover-result-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
+.atlas-discover-result-copy strong{font-size:12px;line-height:1.6;overflow-wrap:anywhere}
+.atlas-discover-result-copy small{font-size:10px;line-height:1.4;color:#a9c4d0}
+.atlas-discover-result-arrow{color:#ebc888;font-size:22px;flex:none}
+.atlas-discover-empty{font-size:12px;line-height:2;color:#b4c8d4;margin:2px}
+.atlas-discover-footnote{margin:12px 4px 0;font-size:10px;line-height:1.9;color:#8ca9bb}
+/* Cluster detail must be the first thing seen when the user chooses a bubble. */
+#atlasExplore #clusterCard{margin:0 0 12px;padding:12px;border:1px solid rgba(225,184,109,.40);border-radius:14px;background:rgba(14,42,61,.85)}
+#atlasExplore #clusterCard>strong{color:#ffdfaa;font-size:15px}
+#atlasExplore #clusterCard .cluster-members{display:grid;gap:6px;max-height:min(50dvh,360px);overflow-y:auto;overscroll-behavior:contain;padding-block:6px}
+#atlasExplore #clusterCard .cluster-members button{width:100%;min-height:44px;text-align:right}
+/* Search's existing filter/result widgets are preserved, only relocated. */
+#atlasSearch .atlas-recent{margin-top:12px}
+#atlasSearch .atlas-regions{margin-top:13px}
+#atlasSearch .atlas-howto{margin-top:10px}
+#atlasSearch .atlas-section-title{margin-bottom:16px}
+#atlasSearch .entity-summary{margin-top:12px}
+/* Immediate contextual discovery in the *selected location* card. */
+.selected-location-card .atlas-nearby{padding:12px;margin:11px 0;border:1px solid rgba(227,184,109,.40);border-radius:12px;background:linear-gradient(135deg,rgba(224,182,110,.10),rgba(12,37,55,.81))}
+.selected-location-card .atlas-nearby-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.selected-location-card .atlas-nearby-heading strong{color:#ffe3ae;font-size:13px;line-height:1.6}
+.selected-location-card .atlas-nearby-heading small{color:#c0d3df;font-size:10px;line-height:1.6}
+.selected-location-card .atlas-nearby-hint{color:#bdcdd8;font-size:10px;line-height:1.8;margin:5px 0 10px}
+.selected-location-card .atlas-nearby-list{display:grid;gap:7px}
+.selected-location-card .atlas-nearby-item{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:8px;width:100%;padding:9px 10px;min-height:49px;border:1px solid rgba(170,198,213,.22);border-radius:10px;background:#102f44;color:#f6f9fc;text-align:right;cursor:pointer}
+.selected-location-card .atlas-nearby-item strong{font-size:11.5px;line-height:1.55;overflow-wrap:anywhere;grid-column:1;grid-row:1}
+.selected-location-card .atlas-nearby-item small{font-size:10px;color:#bad1df;grid-column:1;grid-row:2;line-height:1.5}
+.selected-location-card .atlas-nearby-item span{color:#ebc887;font-size:21px;grid-column:2;grid-row:1/3}
+.selected-location-card .atlas-nearby-item:hover,.selected-location-card .atlas-nearby-item:focus-visible{border-color:#ebc887;background:#1e445c}
+.selected-location-card .atlas-nearby-more{color:#adbfcd;font-size:10px;line-height:1.8}
+@media(max-width:700px){
+  body.mobile-sheet-ready .mobile-sheet-tabs{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-top:6px}
+  /* Place selection has more content than navigation; reveal names without scrolling. */
+  body.mobile-sheet-ready .stage-panel[data-mobile-tab="place"][data-mobile-snap="half"]{height:min(66dvh,var(--sheet-full-height))}
+  body.mobile-sheet-ready .mobile-sheet-tabs button{font-size:10px;min-height:44px;padding:6px 1px;letter-spacing:-.15px;white-space:nowrap}
+  body.mobile-sheet-ready .atlas-discover-intro{padding:11px 12px;margin-bottom:11px}
+  body.mobile-sheet-ready .atlas-discover-intro h2{font-size:17px}
+  body.mobile-sheet-ready .atlas-discover-intro p{font-size:10.5px}
+  body.mobile-sheet-ready .atlas-discover-visible{padding:10px}
+  body.mobile-sheet-ready .atlas-discover-result{min-height:47px}
+  body.mobile-sheet-ready #atlasExplore #clusterCard .cluster-members{max-height:45dvh}
+  body.mobile-sheet-ready .atlas-nearby{margin-top:10px}
+}
+@media(max-width:360px){
+  body.mobile-sheet-ready .mobile-sheet-tabs{gap:2px}
+  body.mobile-sheet-ready .mobile-sheet-tabs button{font-size:9px;letter-spacing:-.3px}
+}
+@media(prefers-reduced-motion:reduce){.atlas-discover-result{transition:none!important}}

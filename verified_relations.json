@@ -1,0 +1,1687 @@
+{
+  "schema_version": 1,
+  "graph_scope": "documented_pilot_links_not_worldwide_graph",
+  "reviewed_on": "2026-11-28",
+  "provenance_policy": "Evidence from first-party operator, manufacturer, university or agency; scope limits are part of each edge.",
+  "nodes": [
+    {
+      "id": "cubespace",
+      "kind": "map_entity",
+      "category": "satmaker",
+      "fa": "کیوب‌اسپیس",
+      "en": "CubeSpace Satellite Systems",
+      "ar": "أنظمة الأقمار الصناعية CubeSpace"
+    },
+    {
+      "id": "blue-canyon",
+      "kind": "map_entity",
+      "category": "satmaker",
+      "fa": "بلو کنیون",
+      "en": "Blue Canyon Technologies",
+      "ar": "بلو كانيون للتقنيات"
+    },
+    {
+      "id": "dhv-technology",
+      "kind": "map_entity",
+      "category": "components",
+      "fa": "دی‌اچ‌وی تکنولوژی",
+      "en": "DHV Technology",
+      "ar": "دي إتش في تكنولوجي"
+    },
+    {
+      "id": "surrey-space-centre",
+      "kind": "map_entity",
+      "category": "university_space",
+      "fa": "مرکز فضایی دانشگاه ساری",
+      "en": "Surrey Space Centre",
+      "ar": "مركز سَري للفضاء"
+    },
+    {
+      "id": "stanford-space-rendezvous-lab",
+      "kind": "map_entity",
+      "category": "university_space",
+      "fa": "آزمایشگاه ملاقات فضایی دانشگاه استنفورد",
+      "en": "Stanford Space Rendezvous Laboratory (SLAB)",
+      "ar": "مختبر الالتقاء الفضائي بجامعة ستانفورد"
+    },
+    {
+      "id": "dragonfly-space",
+      "kind": "map_entity",
+      "category": "satmaker",
+      "fa": "دراگون‌فلای ایروسپیس",
+      "en": "Dragonfly Aerospace",
+      "ar": "دراغونفلاي إيروسبيس"
+    },
+    {
+      "id": "ksat-ground-services",
+      "kind": "map_entity",
+      "category": "ground_services",
+      "fa": "کُنگسبرگ ستلایت سرویسز (کی‌ست)",
+      "en": "Kongsberg Satellite Services (KSAT)",
+      "ar": "خدمات كونغسبيرغ للأقمار الصناعية (KSAT)"
+    },
+    {
+      "id": "d-orbit",
+      "kind": "map_entity",
+      "category": "inspace_services",
+      "fa": "دی‌اوربیت",
+      "en": "D-Orbit",
+      "ar": "دي-أوربيت"
+    },
+    {
+      "id": "esa-estec-test-centre",
+      "kind": "map_entity",
+      "category": "test_facility",
+      "fa": "مرکز آزمون استک آژانس فضایی اروپا",
+      "en": "ESA ESTEC Test Centre",
+      "ar": "مركز اختبارات ESTEC التابع لوكالة الفضاء الأوروبية"
+    },
+    {
+      "id": "esa-cebreros-dsa2",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه فضای دور سبروس (DSA 2)",
+      "en": "ESA Cebreros Deep Space Antenna (DSA 2)",
+      "ar": "محطة ثيبريروس للفضاء العميق (DSA 2)"
+    },
+    {
+      "id": "esa-esoc",
+      "kind": "map_entity",
+      "category": "mission_control",
+      "fa": "مرکز عملیات فضایی اروپا (اسوک)",
+      "en": "ESA European Space Operations Centre (ESOC)",
+      "ar": "المركز الأوروبي للعمليات الفضائية (ESOC)"
+    },
+    {
+      "id": "esa",
+      "kind": "map_entity",
+      "category": "agency",
+      "fa": "آژانس فضایی اروپا",
+      "en": "European Space Agency (ESA)",
+      "ar": "وكالة الفضاء الأوروبية (ESA)"
+    },
+    {
+      "id": "sstl",
+      "kind": "map_entity",
+      "category": "satmaker",
+      "fa": "اس‌اس‌تی‌ال (سوری)",
+      "en": "Surrey Satellite Technology (SSTL)",
+      "ar": "ساري لتقنيات الأقمار الصناعية (SSTL)"
+    },
+    {
+      "id": "spacex",
+      "kind": "map_entity",
+      "category": "launch",
+      "fa": "اسپیس‌ایکس",
+      "en": "SpaceX",
+      "ar": "سبيس إكس"
+    },
+    {
+      "id": "product:cubespace-adcs",
+      "kind": "product",
+      "fa": "سامانه‌های کنترل وضعیت CubeSpace",
+      "en": "CubeSpace ADCS systems",
+      "ar": "أنظمة التحكم بالاتجاه من CubeSpace"
+    },
+    {
+      "id": "product:cubespace-startrackers",
+      "kind": "product",
+      "fa": "ردیاب‌های ستاره‌ای CubeSpace",
+      "en": "CubeSpace star trackers",
+      "ar": "متتبعات النجوم من CubeSpace"
+    },
+    {
+      "id": "product:blue-canyon-wheels",
+      "kind": "product",
+      "fa": "چرخ‌های عکس‌العملی Blue Canyon",
+      "en": "Blue Canyon reaction wheels",
+      "ar": "عجلات ردّ الفعل من Blue Canyon"
+    },
+    {
+      "id": "product:dhv-solar",
+      "kind": "product",
+      "fa": "پنل‌ها و آرایه‌های خورشیدی DHV",
+      "en": "DHV satellite solar panels and arrays",
+      "ar": "الألواح والمصفوفات الشمسية الفضائية من DHV"
+    },
+    {
+      "id": "product:dhv-pcdu",
+      "kind": "product",
+      "fa": "سامانه توان و واحد توزیع برق DHV",
+      "en": "DHV EPS and PCDU",
+      "ar": "نظام الطاقة ووحدة توزيع القدرة من DHV"
+    },
+    {
+      "id": "product:dragoneye",
+      "kind": "product",
+      "fa": "دوربین فضایی DragonEye",
+      "en": "DragonEye space imager",
+      "ar": "كاميرا التصوير الفضائي DragonEye"
+    },
+    {
+      "id": "mission:eossat-1",
+      "kind": "mission",
+      "fa": "ماهواره EOSSAT-1",
+      "en": "EOSSAT-1 satellite mission",
+      "ar": "مهمة القمر الصناعي EOSSAT-1"
+    },
+    {
+      "id": "service:ksatlite",
+      "kind": "service",
+      "fa": "خدمات زمینی KSATlite",
+      "en": "KSATlite ground services",
+      "ar": "خدمة المحطات الأرضية KSATlite"
+    },
+    {
+      "id": "vehicle:ion",
+      "kind": "vehicle",
+      "fa": "حامل مداری ION",
+      "en": "ION Satellite Carrier",
+      "ar": "ناقلة الأقمار المدارية ION"
+    },
+    {
+      "id": "mission:visors",
+      "kind": "mission",
+      "fa": "مأموریت VISORS",
+      "en": "VISORS mission",
+      "ar": "مهمة VISORS"
+    },
+    {
+      "id": "mission:starfox",
+      "kind": "mission",
+      "fa": "آزمایش StarFOX در مأموریت Starling",
+      "en": "StarFOX experiment on Starling",
+      "ar": "تجربة StarFOX ضمن مهمة Starling"
+    },
+    {
+      "id": "mission:strand-1",
+      "kind": "mission",
+      "fa": "ماهواره STRaND-1",
+      "en": "STRaND-1 satellite mission",
+      "ar": "مهمة القمر الصناعي STRaND-1"
+    },
+    {
+      "id": "mission:bepicolombo",
+      "kind": "mission",
+      "fa": "مأموریت بپی‌کلمبو",
+      "en": "BepiColombo mission",
+      "ar": "مهمة بيبي كولومبو"
+    },
+    {
+      "id": "orbita-ksat-svalbard",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه سوالبارد کی‌ست",
+      "en": "KSAT Svalbard",
+      "ar": "محطة سفالبارد KSAT"
+    },
+    {
+      "id": "orbita-ksat-trollsat",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه ترول‌ست کی‌ست",
+      "en": "KSAT TrollSat",
+      "ar": "محطة ترول سات KSAT"
+    },
+    {
+      "id": "orbita-ssc-kiruna",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه زمینی اسرنگ (کی‌رونا)",
+      "en": "SSC Esrange Ground Station (Kiruna)",
+      "ar": "محطة إسرانج الأرضية (كيرونا)"
+    },
+    {
+      "id": "orbita-ssc-santiago",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه سانتیاگوی اس‌اس‌سی",
+      "en": "SSC Santiago",
+      "ar": "محطة سانتياغو SSC"
+    },
+    {
+      "id": "orbita-ssc-dongara",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "مرکز فضایی استرالیای غربی اس‌اس‌سی (WASC)",
+      "en": "SSC Western Australia Space Centre (WASC)",
+      "ar": "مركز غرب أستراليا الفضائي التابع لـSSC (WASC)"
+    },
+    {
+      "id": "orbita-ssc-south-point",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه ساوث پوینت اس‌اس‌سی",
+      "en": "SSC South Point (Hawaii)",
+      "ar": "محطة ساوث بوينت SSC"
+    },
+    {
+      "id": "orbita-nasa-wallops-ground",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه زمینی والوپس ناسا",
+      "en": "NASA Wallops Ground Station",
+      "ar": "محطة والوبس الأرضية التابعة لناسا"
+    },
+    {
+      "id": "orbita-esa-new-norcia",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه فضای دور نیو نورسیا",
+      "en": "ESA New Norcia Deep Space Station",
+      "ar": "محطة نيو نورسيا للفضاء العميق"
+    },
+    {
+      "id": "orbita-esa-malargue",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه فضای دور مالارگوئه",
+      "en": "ESA Malargüe Deep Space Station",
+      "ar": "محطة مالارغويه للفضاء العميق"
+    },
+    {
+      "id": "orbita-esa-kiruna",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه کیرونای آژانس فضایی اروپا",
+      "en": "ESA Kiruna Ground Station",
+      "ar": "محطة كيرونا التابعة لوكالة الفضاء الأوروبية"
+    },
+    {
+      "id": "orbita-esa-santa-maria",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه سانتا ماریای آژانس فضایی اروپا",
+      "en": "ESA Santa Maria Ground Station",
+      "ar": "محطة سانتا ماريا التابعة لوكالة الفضاء الأوروبية"
+    },
+    {
+      "id": "orbita-nasa-goldstone",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "مجموعه ارتباطات اعماق فضای گلدستون",
+      "en": "NASA Goldstone Deep Space Communications Complex",
+      "ar": "مجمع غولدستون لاتصالات الفضاء العميق"
+    },
+    {
+      "id": "orbita-nasa-madrid",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "مجموعه ارتباطات اعماق فضای مادرید",
+      "en": "NASA Madrid Deep Space Communications Complex",
+      "ar": "مجمع مدريد لاتصالات الفضاء العميق"
+    },
+    {
+      "id": "orbita-nasa-canberra",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "مجموعه ارتباطات اعماق فضای کانبرا",
+      "en": "NASA Canberra Deep Space Communication Complex",
+      "ar": "مجمع كانبيرا لاتصالات الفضاء العميق"
+    },
+    {
+      "id": "raspehr-0131-noaa-fairbanks-command-and-data-acq",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه دریافت و فرمان فربنکس نوآ",
+      "en": "NOAA Fairbanks Command and Data Acquisition Station",
+      "ar": "محطة فيربانكس لاستقبال البيانات والأوامر التابعة لـ NOAA"
+    },
+    {
+      "id": "raspehr-gs-esa-kourou",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه زمینی کورو آژانس فضایی اروپا",
+      "en": "ESA Kourou Station",
+      "ar": "محطة كورو الأرضية التابعة لوكالة الفضاء الأوروبية"
+    },
+    {
+      "id": "raspehr-gs-esa-redu",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه زمینی ردو آژانس فضایی اروپا",
+      "en": "ESA Redu Station",
+      "ar": "محطة ريدو الأرضية التابعة لوكالة الفضاء الأوروبية"
+    },
+    {
+      "id": "raspehr-gs-jaxa-katsuura",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه رهگیری و ارتباطات کاتسورا جاکسا",
+      "en": "JAXA Katsuura Tracking and Communications Station",
+      "ar": "محطة كاتسورا للتتبع والاتصالات التابعة لـJAXA"
+    },
+    {
+      "id": "raspehr-gs-jaxa-usuda",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "مرکز اعماق فضای اوسودا جاکسا",
+      "en": "JAXA Usuda Deep Space Center",
+      "ar": "مركز أوسودا للفضاء العميق التابع لـJAXA"
+    },
+    {
+      "id": "raspehr-gs-jaxa-misasa",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه اعماق فضای میساسا جاکسا",
+      "en": "JAXA Misasa Deep Space Station",
+      "ar": "محطة ميساسا للفضاء العميق التابعة لـJAXA"
+    },
+    {
+      "id": "raspehr-gs-jaxa-okinawa",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه رهگیری و ارتباطات اوکیناوا جاکسا",
+      "en": "JAXA Okinawa Tracking and Communications Station",
+      "ar": "محطة أوكيناوا للتتبع والاتصالات التابعة لـJAXA"
+    },
+    {
+      "id": "raspehr-gs-inpe-cuiaba",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه زمینی کویابا مؤسسه پژوهش‌های فضایی برزیل",
+      "en": "INPE Cuiabá Earth Station (ETC)",
+      "ar": "محطة كويابا الأرضية التابعة لمعهد أبحاث الفضاء البرازيلي"
+    },
+    {
+      "id": "raspehr-gs-inpe-alcantara",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه زمینی آلکانتارا مؤسسه پژوهش‌های فضایی برزیل",
+      "en": "INPE Alcântara Earth Station (ETA)",
+      "ar": "محطة ألكانتارا الأرضية التابعة لمعهد أبحاث الفضاء البرازيلي"
+    },
+    {
+      "id": "raspehr-gs-sansa-hartebeesthoek",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه زمینی هارتبستهوک سازمان فضایی آفریقای جنوبی",
+      "en": "SANSA Hartebeesthoek Ground Station",
+      "ar": "محطة هارتبيستهوك الأرضية التابعة لوكالة الفضاء الوطنية لجنوب أفريقيا"
+    },
+    {
+      "id": "raspehr-gs-ssc-clewiston",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه زمینی کلیویستون اس‌اس‌سی",
+      "en": "SSC Clewiston Ground Station",
+      "ar": "محطة كليويستون الأرضية التابعة لـSSC"
+    },
+    {
+      "id": "raspehr-gs-ssc-irbene",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه زمینی ایربنه اس‌اس‌سی",
+      "en": "SSC Irbene Ground Station",
+      "ar": "محطة إيربيني الأرضية التابعة لـSSC"
+    },
+    {
+      "id": "raspehr-gs-ssc-north-pole",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه زمینی نورث‌پل اس‌اس‌سی",
+      "en": "SSC North Pole Ground Station",
+      "ar": "محطة نورث بول الأرضية التابعة لـSSC"
+    },
+    {
+      "id": "raspehr-gs-ssc-siracha",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه زمینی سیراچا اس‌اس‌سی",
+      "en": "SSC Siracha Ground Station",
+      "ar": "محطة سيراتشا الأرضية التابعة لـSSC"
+    },
+    {
+      "id": "raspehr-gs-kari-yeoju",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "آنتن ۳۵متری اعماق فضای یوجو مؤسسه پژوهش هوافضای کره",
+      "en": "KARI Yeoju 35 m Deep Space Ground Antenna",
+      "ar": "هوائي يوجو للفضاء العميق بقطر 35 متراً التابع لمعهد أبحاث الفضاء الكوري"
+    },
+    {
+      "id": "raspehr-gs-nasa-asf-fairbanks",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "سایت اصلی مرکز ماهواره‌ای آلاسکا در فربنکس",
+      "en": "NASA Alaska Satellite Facility — Fairbanks Main Site",
+      "ar": "الموقع الرئيسي لمرفق ألاسكا للأقمار الصناعية في فيربانكس"
+    },
+    {
+      "id": "raspehr-gs-nasa-asf-richardson-as4",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "سایت ریچاردسون آنتن AS4 مرکز ماهواره‌ای آلاسکا",
+      "en": "NASA Alaska Satellite Facility — Richardson AS4 Site",
+      "ar": "موقع ريتشاردسون للهوائي AS4 التابع لمرفق ألاسكا للأقمار الصناعية"
+    },
+    {
+      "id": "raspehr-gs-nasa-kennedy-uplink",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه ارسال فرمان کندی ناسا",
+      "en": "NASA Kennedy Uplink Station",
+      "ar": "محطة الإرسال الصاعد في كينيدي التابعة لناسا"
+    },
+    {
+      "id": "raspehr-gs-nasa-ponce-de-leon",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه پونس د لئون ناسا",
+      "en": "NASA Ponce de Leon Station",
+      "ar": "محطة بونس دي ليون التابعة لناسا"
+    },
+    {
+      "id": "raspehr-gs-nasa-white-sands-complex",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "مجموعه وایت سندز ناسا",
+      "en": "NASA White Sands Complex",
+      "ar": "مجمع وايت ساندز التابع لناسا"
+    },
+    {
+      "id": "raspehr-gs-nasa-mcmurdo",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه زمینی مک‌موردو ناسا",
+      "en": "NASA McMurdo Ground Station",
+      "ar": "محطة ماكموردو الأرضية التابعة لناسا"
+    },
+    {
+      "id": "raspehr-gs-ksat-singapore",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه زمینی ماهواره‌ای کی‌ست در سنگاپور",
+      "en": "KSAT Singapore Satellite Ground Station",
+      "ar": "محطة KSAT الأرضية للأقمار الصناعية في سنغافورة"
+    },
+    {
+      "id": "raspehr-gs-noaa-wcdas",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "ایستگاه فرمان‌دهی و دریافت داده والاپس NOAA",
+      "en": "NOAA Wallops Command and Data Acquisition Station (WCDAS)",
+      "ar": "محطة والوبس للقيادة واستقبال البيانات التابعة لـNOAA"
+    },
+    {
+      "id": "raspehr-gs-noaa-utqiagvik",
+      "kind": "map_entity",
+      "category": "ground_station",
+      "fa": "سایت آنتن دوردست اوتکیگاویک NOAA",
+      "en": "NOAA Utqiagvik Remote Antenna Site",
+      "ar": "موقع هوائيات أوتكياجفيك البعيد التابع لـNOAA"
+    },
+    {
+      "id": "raspehr-0057-leaf-space",
+      "kind": "map_entity",
+      "category": "ground_services",
+      "fa": "لیف اسپیس",
+      "en": "Leaf Space",
+      "ar": "ليف سبيس"
+    },
+    {
+      "id": "raspehr-0062-infostellar",
+      "kind": "map_entity",
+      "category": "ground_services",
+      "fa": "اینفوستلار",
+      "en": "Infostellar",
+      "ar": "إنفوستيلار"
+    },
+    {
+      "id": "orbita-dlr-gsoc",
+      "kind": "map_entity",
+      "category": "mission_control",
+      "fa": "مرکز عملیات فضایی آلمان (GSOC)",
+      "en": "DLR German Space Operations Center (GSOC)",
+      "ar": "المركز الألماني للعمليات الفضائية"
+    },
+    {
+      "id": "orbita-dlr-columbus-control",
+      "kind": "map_entity",
+      "category": "mission_control",
+      "fa": "مرکز کنترل کلمبوس",
+      "en": "DLR Columbus Control Center (Col-CC)",
+      "ar": "مركز التحكم بكولومبوس"
+    },
+    {
+      "id": "raspehr-0157-isro-istrac-mission-operations",
+      "kind": "map_entity",
+      "category": "mission_control",
+      "fa": "مرکز عملیات مأموریت ایستراک ایسرو",
+      "en": "ISRO ISTRAC Mission Operations",
+      "ar": "مركز عمليات المهمات ISTRAC التابع لإيسرو"
+    },
+    {
+      "id": "raspehr-mc-nasa-mission-control-center-mcc-h",
+      "kind": "map_entity",
+      "category": "mission_control",
+      "fa": "مرکز کنترل مأموریت کریستوفر کرافت ناسا",
+      "en": "NASA Mission Control Center (MCC-H)",
+      "ar": "مركز كريستوفر كرافت للتحكم بالمهمات في ناسا"
+    },
+    {
+      "id": "raspehr-mc-roscosmos-mission-control-center-tsup",
+      "kind": "map_entity",
+      "category": "mission_control",
+      "fa": "مرکز کنترل مأموریت روسکاسموس (تسوپ)",
+      "en": "Roscosmos Mission Control Center (TsUP)",
+      "ar": "مركز روسكوسموس للتحكم بالمهمات (TsUP)"
+    },
+    {
+      "id": "raspehr-mc-jaxa-tsukuba-space-center-mission-control",
+      "kind": "map_entity",
+      "category": "mission_control",
+      "fa": "مرکز کنترل مأموریت تسوکوبا جاکسا و آزمایشگاه کیبو",
+      "en": "JAXA Tsukuba Space Center Mission Control",
+      "ar": "مركز تسوكوبا للتحكم بالمهمات ومختبر كيبو التابع لـJAXA"
+    },
+    {
+      "id": "raspehr-mc-beijing-aerospace-flight-control-center-bacc",
+      "kind": "map_entity",
+      "category": "mission_control",
+      "fa": "مرکز کنترل پرواز فضایی پکن",
+      "en": "Beijing Aerospace Flight Control Center (BACC)",
+      "ar": "مركز بكين للتحكم في الرحلات الفضائية"
+    },
+    {
+      "id": "raspehr-mc-inpe-satellite-control-center-ccs",
+      "kind": "map_entity",
+      "category": "mission_control",
+      "fa": "مرکز کنترل ماهواره‌های اینپه",
+      "en": "INPE Satellite Control Center (CCS)",
+      "ar": "مركز التحكم بالأقمار التابع لـINPE"
+    },
+    {
+      "id": "raspehr-mc-mbrsc-mission-control-and-satellite-operations",
+      "kind": "map_entity",
+      "category": "mission_control",
+      "fa": "مرکز کنترل مأموریت مرکز فضایی محمد بن راشد",
+      "en": "MBRSC Mission Control and Satellite Operations",
+      "ar": "مركز التحكم بالمهمات في مركز محمد بن راشد للفضاء"
+    },
+    {
+      "id": "raspehr-mc-jpl-space-flight-operations-facility-sfof",
+      "kind": "map_entity",
+      "category": "mission_control",
+      "fa": "مرکز عملیات شبکه اعماق فضا جی‌پی‌ال ناسا",
+      "en": "JPL Space Flight Operations Facility (SFOF)",
+      "ar": "مركز عمليات شبكة الفضاء العميق في JPL التابعة لناسا"
+    },
+    {
+      "id": "raspehr-mc-noaa-satellite-operations-control-center-socc",
+      "kind": "map_entity",
+      "category": "mission_control",
+      "fa": "مرکز کنترل عملیات ماهواره‌ای نوآ",
+      "en": "NOAA Satellite Operations Control Center (SOCC)",
+      "ar": "مركز NOAA للتحكم بعمليات الأقمار"
+    },
+    {
+      "id": "raspehr-mc-isro-master-control-facility-mcf-hassan",
+      "kind": "map_entity",
+      "category": "mission_control",
+      "fa": "مرکز کنترل اصلی ماهواره‌های هند در حسن",
+      "en": "ISRO Master Control Facility (MCF), Hassan",
+      "ar": "منشأة التحكم الرئيسية للأقمار الهندية — حسن"
+    },
+    {
+      "id": "raspehr-mc-galileo-control-centre-gcc-i-fucino",
+      "kind": "map_entity",
+      "category": "mission_control",
+      "fa": "مرکز کنترل گالیله GCC-I در فوچینو",
+      "en": "Galileo Control Centre GCC-I, Fucino",
+      "ar": "مركز غاليليو للتحكم GCC-I في فوشينو"
+    },
+    {
+      "id": "nasa",
+      "kind": "map_entity",
+      "category": "agency",
+      "fa": "ناسا",
+      "en": "NASA",
+      "ar": "ناسا"
+    },
+    {
+      "id": "roscosmos",
+      "kind": "map_entity",
+      "category": "agency",
+      "fa": "شرکت دولتی فضایی روسکاسموس",
+      "en": "Roscosmos State Corporation",
+      "ar": "شركة روسكوسموس الحكومية للفضاء"
+    },
+    {
+      "id": "isro",
+      "kind": "map_entity",
+      "category": "agency",
+      "fa": "سازمان تحقیقات فضایی هند",
+      "en": "ISRO",
+      "ar": "منظمة أبحاث الفضاء الهندية (ISRO)"
+    },
+    {
+      "id": "jaxa",
+      "kind": "map_entity",
+      "category": "agency",
+      "fa": "جاکسا - آژانس اکتشافات هوافضای ژاپن",
+      "en": "JAXA",
+      "ar": "وكالة استكشاف الفضاء اليابانية (JAXA)"
+    },
+    {
+      "id": "kari",
+      "kind": "map_entity",
+      "category": "agency",
+      "fa": "پژوهشگاه هوافضای کره (KARI)",
+      "en": "Korea Aerospace Research Institute (KARI)",
+      "ar": "معهد أبحاث الفضاء الجوي الكوري (KARI)"
+    },
+    {
+      "id": "mbrsc",
+      "kind": "map_entity",
+      "category": "agency",
+      "fa": "مرکز فضایی محمد بن راشد (MBRSC)",
+      "en": "Mohammed Bin Rashid Space Centre (MBRSC)",
+      "ar": "مركز محمد بن راشد للفضاء (MBRSC)"
+    },
+    {
+      "id": "sansa",
+      "kind": "map_entity",
+      "category": "agency",
+      "fa": "سازمان فضایی ملی آفریقای جنوبی (SANSA)",
+      "en": "South African National Space Agency (SANSA)",
+      "ar": "الوكالة الوطنية الجنوب أفريقية للفضاء (SANSA)"
+    },
+    {
+      "id": "csa-canada",
+      "kind": "map_entity",
+      "category": "agency",
+      "fa": "آژانس فضایی کانادا (CSA / ASC)",
+      "en": "Canadian Space Agency (CSA / ASC)",
+      "ar": "وكالة الفضاء الكندية (CSA/ASC)"
+    },
+    {
+      "id": "eumetsat",
+      "kind": "map_entity",
+      "category": "agency",
+      "fa": "سازمان اروپایی بهره‌برداری از ماهواره‌های هواشناسی (EUMETSAT)",
+      "en": "European Organisation for the Exploitation of Meteorological Satellites (EUMETSAT)",
+      "ar": "المنظمة الأوروبية لاستغلال الأقمار الاصطناعية للأرصاد الجوية (EUMETSAT)"
+    },
+    {
+      "id": "raspehr-gs-atlas-space-operations",
+      "kind": "map_entity",
+      "category": "ground_services",
+      "fa": "اطلس اسپیس آپریشنز",
+      "en": "ATLAS Space Operations",
+      "ar": "أطلس لعمليات الفضاء"
+    },
+    {
+      "id": "raspehr-gs-rbc-signals",
+      "kind": "map_entity",
+      "category": "ground_services",
+      "fa": "آر‌بی‌سی سیگنالز",
+      "en": "RBC Signals",
+      "ar": "آر بي سي سيغنلز"
+    },
+    {
+      "id": "raspehr-gs-aws-ground-station",
+      "kind": "map_entity",
+      "category": "ground_services",
+      "fa": "خدمات ایستگاه زمینی آمازون وب سرویسز",
+      "en": "Amazon Web Services Ground Station",
+      "ar": "خدمة المحطات الأرضية من أمازون ويب سيرفيسز"
+    },
+    {
+      "id": "raspehr-gs-viasat-real-time-earth",
+      "kind": "map_entity",
+      "category": "ground_services",
+      "fa": "ویاسات ریل‌تایم ارث",
+      "en": "Viasat Real-Time Earth",
+      "ar": "فيا سات ريل تايم إيرث"
+    },
+    {
+      "id": "raspehr-gs-ssc-space",
+      "kind": "map_entity",
+      "category": "ground_services",
+      "fa": "شرکت فضایی اس‌اس‌سی",
+      "en": "SSC Space AB",
+      "ar": "شركة SSC Space"
+    },
+    {
+      "id": "raspehr-gs-spaceit",
+      "kind": "map_entity",
+      "category": "ground_services",
+      "fa": "اسپیس‌آیت",
+      "en": "Spaceit OÜ",
+      "ar": "سبيس آيت"
+    },
+    {
+      "id": "raspehr-gs-telespazio",
+      "kind": "map_entity",
+      "category": "ground_services",
+      "fa": "تل‌اسپازیو",
+      "en": "Telespazio S.p.A.",
+      "ar": "تيليسبازيو"
+    },
+    {
+      "id": "raspehr-gs-goonhilly-earth-station",
+      "kind": "map_entity",
+      "category": "ground_services",
+      "fa": "ایستگاه زمینی گون‌هیلی",
+      "en": "Goonhilly Earth Station Ltd",
+      "ar": "محطة غونهيللي الأرضية"
+    },
+    {
+      "id": "raspehr-gs-spaceopal",
+      "kind": "map_entity",
+      "category": "ground_services",
+      "fa": "اسپیس‌اوپال",
+      "en": "Spaceopal GmbH",
+      "ar": "سبيس أوبال"
+    },
+    {
+      "id": "facility:eumetsat-mission-control-centre",
+      "kind": "facility",
+      "fa": "مرکز کنترل مأموریت ایومت‌ست",
+      "en": "EUMETSAT Mission Control Centre",
+      "ar": "مركز إيوميتسات للتحكم بالمهام"
+    },
+    {
+      "id": "facility:csa-satellite-operations-centre",
+      "kind": "facility",
+      "fa": "مرکز عملیات ماهواره‌ای آژانس فضایی کانادا",
+      "en": "CSA Satellite Operations Centre / Primary Control Facility",
+      "ar": "مركز عمليات الأقمار الصناعية التابع لوكالة الفضاء الكندية"
+    },
+    {
+      "id": "facility:dongfeng-flight-control-center",
+      "kind": "facility",
+      "fa": "مرکز فرماندهی و کنترل پرتاب دونگ‌فنگ",
+      "en": "Dongfeng Flight Control Center",
+      "ar": "مركز دونغفنغ لقيادة ومراقبة الإطلاق"
+    },
+    {
+      "id": "raspehr-mc-isro-mcf-bhopal",
+      "kind": "map_entity",
+      "category": "mission_control",
+      "fa": "مرکز کنترل اصلی ماهواره‌های هند در بوپال",
+      "en": "ISRO Master Control Facility — Bhopal",
+      "ar": "منشأة التحكم الرئيسية للأقمار الهندية — بوبال"
+    },
+    {
+      "id": "facility:jiuquan-launch-site",
+      "kind": "facility",
+      "fa": "مرکز پرتاب ماهواره‌ای جیوچوان",
+      "en": "Jiuquan Satellite Launch Center",
+      "ar": "مركز جيوتشيوان لإطلاق الأقمار الصناعية"
+    }
+  ],
+  "edges": [
+    {
+      "id": "rel-001",
+      "from_id": "cubespace",
+      "to_id": "product:cubespace-adcs",
+      "relation_type": "manufactures",
+      "fa": "این شرکت سامانه‌های کنترل وضعیت ماهواره را در سبد محصولات خود ارائه می‌کند.",
+      "en": "The company offers satellite attitude determination and control systems in its product range.",
+      "ar": "تقدّم الشركة أنظمة تحديد الاتجاه والتحكم به ضمن منتجاتها.",
+      "source_url": "https://www.cubespace.co.za/products/",
+      "source_authority": "manufacturer_statement",
+      "checked_on": "2026-11-12",
+      "scope": "documented"
+    },
+    {
+      "id": "rel-002",
+      "from_id": "cubespace",
+      "to_id": "product:cubespace-startrackers",
+      "relation_type": "manufactures",
+      "fa": "ردیاب‌های ستاره‌ای از محصولات معرفی‌شده این شرکت هستند.",
+      "en": "Star trackers are listed among this company’s products.",
+      "ar": "متتبعات النجوم من المنتجات التي تعرضها هذه الشركة.",
+      "source_url": "https://www.cubespace.co.za/products/star-trackers/",
+      "source_authority": "manufacturer_statement",
+      "checked_on": "2026-11-12",
+      "scope": "documented"
+    },
+    {
+      "id": "rel-003",
+      "from_id": "blue-canyon",
+      "to_id": "product:blue-canyon-wheels",
+      "relation_type": "manufactures",
+      "fa": "بلو کنیون خانواده‌ای از چرخ‌های عکس‌العملی را معرفی و عرضه می‌کند.",
+      "en": "Blue Canyon publishes a range of reaction-wheel products.",
+      "ar": "تطرح بلو كانيون مجموعة من عجلات ردّ الفعل.",
+      "source_url": "https://www.bluecanyontech.com/components/reaction-wheels/",
+      "source_authority": "manufacturer_statement",
+      "checked_on": "2026-11-12",
+      "scope": "documented"
+    },
+    {
+      "id": "rel-004",
+      "from_id": "dhv-technology",
+      "to_id": "product:dhv-solar",
+      "relation_type": "manufactures",
+      "fa": "DHV پنل‌ها و آرایه‌های خورشیدی ویژه ماهواره‌ها عرضه می‌کند.",
+      "en": "DHV offers solar panels and arrays for satellites.",
+      "ar": "توفّر DHV ألواحاً ومصفوفات شمسية للأقمار الصناعية.",
+      "source_url": "https://dhvtechnology.com/products/",
+      "source_authority": "manufacturer_statement",
+      "checked_on": "2026-11-12",
+      "scope": "documented"
+    },
+    {
+      "id": "rel-005",
+      "from_id": "dhv-technology",
+      "to_id": "product:dhv-pcdu",
+      "relation_type": "manufactures",
+      "fa": "سامانه توان الکتریکی و واحد کنترل و توزیع توان در کاتالوگ DHV آمده است.",
+      "en": "EPS and PCDU products appear in DHV’s portfolio.",
+      "ar": "تشمل منتجات DHV أنظمة القدرة الكهربائية ووحدات تكييف القدرة وتوزيعها.",
+      "source_url": "https://dhvtechnology.com/products/",
+      "source_authority": "manufacturer_statement",
+      "checked_on": "2026-11-12",
+      "scope": "documented"
+    },
+    {
+      "id": "rel-006",
+      "from_id": "dragonfly-space",
+      "to_id": "product:dragoneye",
+      "relation_type": "manufactures",
+      "fa": "شرکت دراگون‌فلای سازنده دوربین‌های DragonEye است.",
+      "en": "Dragonfly Aerospace makes DragonEye imaging payloads.",
+      "ar": "تصنع دراغونفلاي أنظمة التصوير DragonEye.",
+      "source_url": "https://dragonflyaerospace.com/eossat-1/",
+      "source_authority": "manufacturer_statement",
+      "checked_on": "2026-11-12",
+      "scope": "documented"
+    },
+    {
+      "id": "rel-007",
+      "from_id": "product:dragoneye",
+      "to_id": "mission:eossat-1",
+      "relation_type": "installed_on",
+      "fa": "دو دوربین DragonEye در ماهواره EOSSAT-1 نصب شده‌اند.",
+      "en": "Two DragonEye imagers were installed aboard EOSSAT-1.",
+      "ar": "ثُبّتت كاميرتا DragonEye على القمر EOSSAT-1.",
+      "source_url": "https://dragonflyaerospace.com/eossat-1/",
+      "source_authority": "manufacturer_statement",
+      "checked_on": "2026-11-12",
+      "scope": "flight_documented"
+    },
+    {
+      "id": "rel-008",
+      "from_id": "dragonfly-space",
+      "to_id": "mission:eossat-1",
+      "relation_type": "built_satellite",
+      "fa": "دراگون‌فلای سازنده ماهواره تصویربرداری EOSSAT-1 است.",
+      "en": "Dragonfly Aerospace manufactured the EOSSAT-1 imaging satellite.",
+      "ar": "صنعت دراغونفلاي قمر التصوير EOSSAT-1.",
+      "source_url": "https://dragonflyaerospace.com/eossat-1/",
+      "source_authority": "manufacturer_statement",
+      "checked_on": "2026-11-12",
+      "scope": "flight_documented"
+    },
+    {
+      "id": "rel-009",
+      "from_id": "ksat-ground-services",
+      "to_id": "service:ksatlite",
+      "relation_type": "operates_service",
+      "fa": "KSAT سرویس خودکار بخش زمینی KSATlite را ارائه می‌دهد.",
+      "en": "KSAT provides the automated ground-segment service KSATlite.",
+      "ar": "توفّر KSAT خدمة القطاع الأرضي المؤتمتة KSATlite.",
+      "source_url": "https://www.ksat.no/ground-network-services/ksatlite/",
+      "source_authority": "operator_official",
+      "checked_on": "2026-11-12",
+      "scope": "documented"
+    },
+    {
+      "id": "rel-010",
+      "from_id": "d-orbit",
+      "to_id": "vehicle:ion",
+      "relation_type": "manufactures_operates",
+      "fa": "دی‌اوربیت از حامل مداری اختصاصی ION برای خدمات حمل و استقرار ماهواره استفاده می‌کند.",
+      "en": "D-Orbit uses its proprietary ION Satellite Carrier for orbital transportation and satellite deployment.",
+      "ar": "تستخدم D-Orbit ناقلة الأقمار المدارية الخاصة بها ION للنقل المداري ونشر الأقمار الصناعية.",
+      "source_url": "https://dorbit.space/about-us/",
+      "source_authority": "manufacturer_statement",
+      "checked_on": "2026-11-12",
+      "scope": "operational_vehicle"
+    },
+    {
+      "id": "rel-011",
+      "from_id": "stanford-space-rendezvous-lab",
+      "to_id": "mission:visors",
+      "relation_type": "gnc_development",
+      "fa": "آزمایشگاه استنفورد مسئول توسعه زیرسامانه هدایت، ناوبری و کنترل VISORS است.",
+      "en": "Stanford’s laboratory develops the VISORS guidance, navigation and control subsystem.",
+      "ar": "يطوّر مختبر ستانفورد نظام التوجيه والملاحة والتحكم لمهمة VISORS.",
+      "source_url": "https://slab.stanford.edu/projects/visors",
+      "source_authority": "academic_official",
+      "checked_on": "2026-11-12",
+      "scope": "mission_role"
+    },
+    {
+      "id": "rel-012",
+      "from_id": "blue-canyon",
+      "to_id": "mission:visors",
+      "relation_type": "spacecraft_bus_supplier",
+      "fa": "براساس گزارش دانشگاه استنفورد، بلو کنیون سازنده باس فضاپیماهای VISORS است.",
+      "en": "Stanford identifies Blue Canyon as the VISORS spacecraft-bus supplier.",
+      "ar": "تُعرّف ستانفورد بلو كانيون بأنها مورّد حافلات مركبات VISORS.",
+      "source_url": "https://slab.stanford.edu/projects/visors",
+      "source_authority": "academic_official",
+      "checked_on": "2026-11-12",
+      "scope": "mission_role"
+    },
+    {
+      "id": "rel-013",
+      "from_id": "stanford-space-rendezvous-lab",
+      "to_id": "mission:starfox",
+      "relation_type": "experiment_contributor",
+      "fa": "آزمایش StarFOX در مأموریت Starling ناسا از پروژه‌های رسمی آزمایشگاه استنفورد است.",
+      "en": "StarFOX on NASA’s Starling mission is listed among the Stanford lab’s flight experiments.",
+      "ar": "تُدرج تجربة StarFOX ضمن مهمة Starling التابعة لناسا في مشاريع مختبر ستانفورد.",
+      "source_url": "https://slab.stanford.edu/projects",
+      "source_authority": "academic_official",
+      "checked_on": "2026-11-12",
+      "scope": "mission_role"
+    },
+    {
+      "id": "rel-014",
+      "from_id": "surrey-space-centre",
+      "to_id": "sstl",
+      "relation_type": "mission_collaborator",
+      "fa": "مرکز فضایی ساری و SSTL در توسعه مأموریت STRaND-1 همکاری مستند دارند؛ این رابطه به معنی مالکیت امروزی نیست.",
+      "en": "Surrey Space Centre and SSTL collaborated on STRaND-1; this does not assert current ownership.",
+      "ar": "تعاون مركز ساري الفضائي وSSTL في مهمة STRaND-1؛ ولا يدل ذلك على ملكية حالية.",
+      "source_url": "https://www.surrey.ac.uk/surrey-space-centre/missions/strand-1",
+      "source_authority": "academic_official",
+      "checked_on": "2026-11-12",
+      "scope": "historical_project"
+    },
+    {
+      "id": "rel-015",
+      "from_id": "surrey-space-centre",
+      "to_id": "mission:strand-1",
+      "relation_type": "research_mission",
+      "fa": "مرکز فضایی ساری مأموریت تحقیقاتی STRaND-1 را به‌همراه SSTL توسعه داد.",
+      "en": "Surrey Space Centre developed STRaND-1 together with SSTL.",
+      "ar": "طوّر مركز ساري الفضائي مهمة STRaND-1 بالتعاون مع SSTL.",
+      "source_url": "https://www.surrey.ac.uk/surrey-space-centre/missions/strand-1",
+      "source_authority": "academic_official",
+      "checked_on": "2026-11-12",
+      "scope": "flight_documented"
+    },
+    {
+      "id": "rel-016",
+      "from_id": "sstl",
+      "to_id": "mission:strand-1",
+      "relation_type": "mission_collaborator",
+      "fa": "SSTL به‌عنوان همکار توسعه مأموریت STRaND-1 در منابع دانشگاه ساری ذکر شده است.",
+      "en": "The University of Surrey identifies SSTL as a STRaND-1 development partner.",
+      "ar": "تذكر جامعة ساري شركة SSTL شريكاً في تطوير STRaND-1.",
+      "source_url": "https://www.surrey.ac.uk/surrey-space-centre/missions/strand-1",
+      "source_authority": "academic_official",
+      "checked_on": "2026-11-12",
+      "scope": "historical_project"
+    },
+    {
+      "id": "rel-017",
+      "from_id": "esa",
+      "to_id": "esa-estec-test-centre",
+      "relation_type": "institutional_facility",
+      "fa": "مرکز آزمون ESTEC از زیرساخت‌های آزمون آژانس فضایی اروپاست و ETS آن را از طرف آژانس اداره می‌کند.",
+      "en": "ESTEC Test Centre is an ESA facility operated on the agency’s behalf by ETS.",
+      "ar": "مركز اختبار ESTEC منشأة تابعة للوكالة الأوروبية وتديرها ETS نيابةً عنها.",
+      "source_url": "https://technology.esa.int/lab/test-centre",
+      "source_authority": "institution_official",
+      "checked_on": "2026-11-12",
+      "scope": "documented"
+    },
+    {
+      "id": "rel-018",
+      "from_id": "esa",
+      "to_id": "esa-esoc",
+      "relation_type": "institutional_facility",
+      "fa": "ESOC مرکز عملیات فضایی آژانس فضایی اروپا در دارمشتات است.",
+      "en": "ESOC is ESA’s space operations centre in Darmstadt.",
+      "ar": "ESOC مركز العمليات الفضائية التابع لوكالة الفضاء الأوروبية في دارمشتات.",
+      "source_url": "https://www.esa.int/establishment/about-us/meet-us/sites-and-establishments/esa-esoc/esa-esoc",
+      "source_authority": "institution_official",
+      "checked_on": "2026-11-12",
+      "scope": "documented"
+    },
+    {
+      "id": "rel-019",
+      "from_id": "esa",
+      "to_id": "esa-cebreros-dsa2",
+      "relation_type": "ground_network_member",
+      "fa": "ایستگاه سبروس از شبکه ردیابی و ارتباطی آژانس فضایی اروپا است.",
+      "en": "Cebreros is an ESA deep-space ground station in the Estrack network.",
+      "ar": "محطة سيبريروس محطة أرضية للفضاء العميق ضمن شبكة إستراك التابعة للوكالة الأوروبية.",
+      "source_url": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Estrack_ESA_s_global_ground_station_network",
+      "source_authority": "institution_official",
+      "checked_on": "2026-11-12",
+      "scope": "documented"
+    },
+    {
+      "id": "rel-020",
+      "from_id": "esa-esoc",
+      "to_id": "esa-cebreros-dsa2",
+      "relation_type": "remote_station_control",
+      "fa": "کنترل عملیات عادی ایستگاه سبروس از مرکز ESOC انجام می‌شود.",
+      "en": "Routine Cebreros station control is performed from ESOC.",
+      "ar": "تُدار عمليات محطة سيبريروس الاعتيادية من مركز ESOC.",
+      "source_url": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Cebreros_-_DSA_2",
+      "source_authority": "institution_official",
+      "checked_on": "2026-11-12",
+      "scope": "operational_role_public"
+    },
+    {
+      "id": "rel-021",
+      "from_id": "esa-estec-test-centre",
+      "to_id": "mission:bepicolombo",
+      "relation_type": "mission_tested",
+      "fa": "سازه فضایی بپی‌کلمبو در سال ۲۰۱۷ در مرکز آزمون ESA آزمایش ارتعاشی را گذراند.",
+      "en": "BepiColombo underwent vibration testing at ESA’s test centre in 2017.",
+      "ar": "خضعت مركبة بيبي كولومبو لاختبار الاهتزاز في مركز اختبار الوكالة عام 2017.",
+      "source_url": "https://www.esa.int/ESA_Multimedia/Videos/2017/07/BepiColombo_vibration_test",
+      "source_authority": "institution_official",
+      "checked_on": "2026-11-12",
+      "scope": "historical_test"
+    },
+    {
+      "id": "rel-022",
+      "from_id": "esa-cebreros-dsa2",
+      "to_id": "mission:bepicolombo",
+      "relation_type": "ground_support",
+      "fa": "ایستگاه سبروس برای ارتباطات مأموریت بپی‌کلمبو در مرحله انتقال میان‌سیاره‌ای به کار گرفته شده است.",
+      "en": "Cebreros provides deep-space communications support for BepiColombo during its cruise.",
+      "ar": "توفّر محطة سيبريروس دعم الاتصالات الفضائية العميقة لمهمة بيبي كولومبو خلال الرحلة.",
+      "source_url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-operations",
+      "source_authority": "institution_official",
+      "checked_on": "2026-11-12",
+      "scope": "mission_role"
+    },
+    {
+      "id": "rel-023",
+      "from_id": "esa-esoc",
+      "to_id": "mission:bepicolombo",
+      "relation_type": "mission_control",
+      "fa": "ESOC مدیریت عملیات فضاپیمای بپی‌کلمبو را در طول سفر به عطارد بر عهده دارد.",
+      "en": "ESOC coordinates BepiColombo spacecraft operations during the cruise to Mercury.",
+      "ar": "ينسّق ESOC عمليات مركبة بيبي كولومبو خلال الرحلة إلى عطارد.",
+      "source_url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-operations",
+      "source_authority": "institution_official",
+      "checked_on": "2026-11-12",
+      "scope": "mission_role"
+    },
+    {
+      "id": "rel-024",
+      "from_id": "d-orbit",
+      "to_id": "spacex",
+      "relation_type": "documented_launch_service",
+      "fa": "دی‌اوربیت در اکتبر ۲۰۲۶ از پرتاب حامل ION خود با فالکون ۹ اسپیس‌ایکس در مأموریت Transporter-18 خبر داده است؛ این رابطه فقط همین پرتاب را پوشش می‌دهد.",
+      "en": "D-Orbit reports launching an ION vehicle on SpaceX Falcon 9 Transporter-18 in October 2026; the link is limited to that launch.",
+      "ar": "أعلنت D-Orbit إطلاق مركبة ION على صاروخ فالكون 9 من SpaceX في مهمة Transporter-18 خلال أكتوبر 2026؛ ويقتصر الربط على ذلك الإطلاق.",
+      "source_url": "https://dorbit.space/into-the-quiet-dark-october-2026/",
+      "source_authority": "manufacturer_statement",
+      "checked_on": "2026-11-12",
+      "scope": "single_launch_2026"
+    },
+    {
+      "id": "rel-025",
+      "from_id": "esa-cebreros-dsa2",
+      "to_id": "esa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با آژانس فضایی اروپا مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with European Space Agency (ESA); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـوكالة الفضاء الأوروبية (ESA)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Cebreros_-_DSA_2",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-026",
+      "from_id": "esa-cebreros-dsa2",
+      "to_id": "esa-esoc",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با مرکز عملیات فضایی اروپا (اسوک) مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with ESA European Space Operations Centre (ESOC); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـالمركز الأوروبي للعمليات الفضائية (ESOC)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Cebreros_-_DSA_2",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-027",
+      "from_id": "raspehr-gs-esa-kourou",
+      "to_id": "esa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با آژانس فضایی اروپا مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with European Space Agency (ESA); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـوكالة الفضاء الأوروبية (ESA)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Kourou_station",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-028",
+      "from_id": "raspehr-gs-esa-redu",
+      "to_id": "esa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با آژانس فضایی اروپا مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with European Space Agency (ESA); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـوكالة الفضاء الأوروبية (ESA)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://esoc.esa.int/explore-our-ground-stations",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-029",
+      "from_id": "raspehr-gs-jaxa-katsuura",
+      "to_id": "jaxa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با جاکسا - آژانس اکتشافات هوافضای ژاپن مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with JAXA; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـوكالة استكشاف الفضاء اليابانية (JAXA)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://track.sfo.jaxa.jp/en/facilities/katsuura.html",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-030",
+      "from_id": "raspehr-gs-jaxa-usuda",
+      "to_id": "jaxa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با جاکسا - آژانس اکتشافات هوافضای ژاپن مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with JAXA; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـوكالة استكشاف الفضاء اليابانية (JAXA)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://track.sfo.jaxa.jp/en/facilities/usuda.html",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-031",
+      "from_id": "raspehr-gs-jaxa-misasa",
+      "to_id": "jaxa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با جاکسا - آژانس اکتشافات هوافضای ژاپن مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with JAXA; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـوكالة استكشاف الفضاء اليابانية (JAXA)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://track.sfo.jaxa.jp/en/facilities/usuda.html",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-032",
+      "from_id": "raspehr-gs-jaxa-okinawa",
+      "to_id": "jaxa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با جاکسا - آژانس اکتشافات هوافضای ژاپن مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with JAXA; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـوكالة استكشاف الفضاء اليابانية (JAXA)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://track.sfo.jaxa.jp/en/facilities/okinawa.html",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-033",
+      "from_id": "raspehr-gs-sansa-hartebeesthoek",
+      "to_id": "sansa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با سازمان فضایی ملی آفریقای جنوبی (SANSA) مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with South African National Space Agency (SANSA); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـالوكالة الوطنية الجنوب أفريقية للفضاء (SANSA)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.sansa.org.za/products-and-services/space-operations/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-034",
+      "from_id": "raspehr-gs-kari-yeoju",
+      "to_id": "kari",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با پژوهشگاه هوافضای کره (KARI) مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with Korea Aerospace Research Institute (KARI); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـمعهد أبحاث الفضاء الجوي الكوري (KARI)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.kari.re.kr/eng/contents/189",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-035",
+      "from_id": "raspehr-gs-nasa-kennedy-uplink",
+      "to_id": "nasa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با ناسا مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with NASA; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـناسا؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.nasa.gov/technology/space-comms/near-space-network-complexes/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-036",
+      "from_id": "raspehr-gs-nasa-ponce-de-leon",
+      "to_id": "nasa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با ناسا مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with NASA; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـناسا؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.nasa.gov/technology/space-comms/near-space-network-complexes/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-037",
+      "from_id": "raspehr-gs-nasa-white-sands-complex",
+      "to_id": "nasa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با ناسا مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with NASA; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـناسا؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.nasa.gov/centers-and-facilities/white-sands/enabling-vital-data-transfers/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-038",
+      "from_id": "raspehr-gs-nasa-mcmurdo",
+      "to_id": "nasa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با ناسا مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with NASA; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـناسا؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.nasa.gov/technology/space-comms/near-space-network-complexes/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-039",
+      "from_id": "raspehr-gs-ksat-singapore",
+      "to_id": "ksat-ground-services",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با کُنگسبرگ ستلایت سرویسز (کی‌ست) مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with Kongsberg Satellite Services (KSAT); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـخدمات كونغسبيرغ للأقمار الصناعية (KSAT)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.nasa.gov/technology/space-comms/near-space-network-complexes/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-040",
+      "from_id": "esa-esoc",
+      "to_id": "esa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با آژانس فضایی اروپا مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with European Space Agency (ESA); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـوكالة الفضاء الأوروبية (ESA)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.esa.int/establishment/about-us/meet-us/sites-and-establishments/esa-esoc/esa-esoc",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-041",
+      "from_id": "esa-esoc",
+      "to_id": "esa-cebreros-dsa2",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با ایستگاه فضای دور سبروس (DSA 2) مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with ESA Cebreros Deep Space Antenna (DSA 2); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـمحطة ثيبريروس للفضاء العميق (DSA 2)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.esa.int/establishment/about-us/meet-us/sites-and-establishments/esa-esoc/esa-esoc",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-042",
+      "from_id": "raspehr-mc-nasa-mission-control-center-mcc-h",
+      "to_id": "nasa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با ناسا مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with NASA; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـناسا؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.nasa.gov/johnson/jsc-mission-control-center/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-043",
+      "from_id": "raspehr-mc-roscosmos-mission-control-center-tsup",
+      "to_id": "roscosmos",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با شرکت دولتی فضایی روسکاسموس مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with Roscosmos State Corporation; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـشركة روسكوسموس الحكومية للفضاء؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.nasa.gov/international-space-station/ground-facilities/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-044",
+      "from_id": "raspehr-mc-jaxa-tsukuba-space-center-mission-control",
+      "to_id": "jaxa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با جاکسا - آژانس اکتشافات هوافضای ژاپن مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with JAXA; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـوكالة استكشاف الفضاء اليابانية (JAXA)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://humans-in-space.jaxa.jp/en/kibo/operation/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-045",
+      "from_id": "raspehr-mc-inpe-satellite-control-center-ccs",
+      "to_id": "raspehr-gs-inpe-cuiaba",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با ایستگاه زمینی کویابا مؤسسه پژوهش‌های فضایی برزیل مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with INPE Cuiabá Earth Station (ETC); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـمحطة كويابا الأرضية التابعة لمعهد أبحاث الفضاء البرازيلي؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.inpe.br/crc/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-046",
+      "from_id": "raspehr-mc-inpe-satellite-control-center-ccs",
+      "to_id": "raspehr-gs-inpe-alcantara",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با ایستگاه زمینی آلکانتارا مؤسسه پژوهش‌های فضایی برزیل مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with INPE Alcântara Earth Station (ETA); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـمحطة ألكانتارا الأرضية التابعة لمعهد أبحاث الفضاء البرازيلي؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.inpe.br/crc/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-047",
+      "from_id": "raspehr-mc-mbrsc-mission-control-and-satellite-operations",
+      "to_id": "mbrsc",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با مرکز فضایی محمد بن راشد (MBRSC) مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with Mohammed Bin Rashid Space Centre (MBRSC); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـمركز محمد بن راشد للفضاء (MBRSC)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.mbrsc.ae/mbrsc-announces-the-successful-launch-of-mbz-sat-the-most-advanced-satellite-in-the-region/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-048",
+      "from_id": "raspehr-mc-jpl-space-flight-operations-facility-sfof",
+      "to_id": "nasa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با ناسا مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with NASA; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـناسا؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.jpl.nasa.gov/missions/dsn/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-049",
+      "from_id": "raspehr-mc-isro-master-control-facility-mcf-hassan",
+      "to_id": "isro",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با سازمان تحقیقات فضایی هند مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with ISRO; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـمنظمة أبحاث الفضاء الهندية (ISRO)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.isro.gov.in/MCF.html",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-050",
+      "from_id": "raspehr-mc-galileo-control-centre-gcc-i-fucino",
+      "to_id": "esa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با آژانس فضایی اروپا مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with European Space Agency (ESA); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـوكالة الفضاء الأوروبية (ESA)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://spaceopal.com/about/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-051",
+      "from_id": "raspehr-gs-ssc-clewiston",
+      "to_id": "raspehr-gs-ssc-space",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با شرکت فضایی اس‌اس‌سی مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with SSC Space AB; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـشركة SSC Space؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://sscspace.com/services/satellite-ground-stations/our-stations/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-052",
+      "from_id": "raspehr-gs-ssc-irbene",
+      "to_id": "raspehr-gs-ssc-space",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با شرکت فضایی اس‌اس‌سی مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with SSC Space AB; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـشركة SSC Space؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://sscspace.com/services/satellite-ground-stations/our-stations/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-053",
+      "from_id": "raspehr-gs-ssc-north-pole",
+      "to_id": "raspehr-gs-ssc-space",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با شرکت فضایی اس‌اس‌سی مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with SSC Space AB; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـشركة SSC Space؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://sscspace.com/services/satellite-ground-stations/our-stations/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-054",
+      "from_id": "raspehr-gs-ssc-siracha",
+      "to_id": "raspehr-gs-ssc-space",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با شرکت فضایی اس‌اس‌سی مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with SSC Space AB; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـشركة SSC Space؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://sscspace.com/services/satellite-ground-stations/our-stations/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-055",
+      "from_id": "raspehr-gs-ssc-space",
+      "to_id": "orbita-ssc-kiruna",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با ایستگاه زمینی اسرنگ (کی‌رونا) مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with SSC Esrange Ground Station (Kiruna); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـمحطة إسرانج الأرضية (كيرونا)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://sscspace.com/services/satellite-ground-stations/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-056",
+      "from_id": "raspehr-gs-ssc-space",
+      "to_id": "orbita-ssc-santiago",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با ایستگاه سانتیاگوی اس‌اس‌سی مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with SSC Santiago; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـمحطة سانتياغو SSC؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://sscspace.com/services/satellite-ground-stations/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-057",
+      "from_id": "raspehr-gs-ssc-space",
+      "to_id": "orbita-ssc-dongara",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با مرکز فضایی استرالیای غربی اس‌اس‌سی (WASC) مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with SSC Western Australia Space Centre (WASC); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـمركز غرب أستراليا الفضائي التابع لـSSC (WASC)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://sscspace.com/services/satellite-ground-stations/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-058",
+      "from_id": "raspehr-gs-ssc-space",
+      "to_id": "orbita-ssc-south-point",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با ایستگاه ساوث پوینت اس‌اس‌سی مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with SSC South Point (Hawaii); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـمحطة ساوث بوينت SSC؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://sscspace.com/services/satellite-ground-stations/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-059",
+      "from_id": "raspehr-gs-telespazio",
+      "to_id": "esa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با آژانس فضایی اروپا مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with European Space Agency (ESA); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـوكالة الفضاء الأوروبية (ESA)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://www.telespazio.com/documents/559023/8275824/Leaflet_Fucino_ENG.pdf?t=1645608415129",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-060",
+      "from_id": "raspehr-gs-spaceopal",
+      "to_id": "esa",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با آژانس فضایی اروپا مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with European Space Agency (ESA); this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـوكالة الفضاء الأوروبية (ESA)؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://spaceopal.com/about/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-061",
+      "from_id": "raspehr-gs-spaceopal",
+      "to_id": "raspehr-gs-telespazio",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با تل‌اسپازیو مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with Telespazio S.p.A.; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـتيليسبازيو؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://spaceopal.com/about/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-062",
+      "from_id": "raspehr-mc-galileo-control-centre-gcc-i-fucino",
+      "to_id": "raspehr-gs-spaceopal",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با اسپیس‌اوپال مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with Spaceopal GmbH; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـسبيس أوبال؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://spaceopal.com/about/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "id": "rel-063",
+      "from_id": "raspehr-mc-galileo-control-centre-gcc-i-fucino",
+      "to_id": "raspehr-gs-telespazio",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این رکورد در منابع رسمی خود با تل‌اسپازیو مرتبط معرفی شده است؛ این پیوند به‌تنهایی مالکیت حقوقی تمام زیرساخت‌ها را اثبات نمی‌کند.",
+      "en": "The official record links this facility or provider with Telespazio S.p.A.; this relationship alone does not establish legal ownership of every underlying asset.",
+      "ar": "يربط المصدر الرسمي هذا السجل بـتيليسبازيو؛ ولا تثبت هذه الصلة وحدها الملكية القانونية لجميع الأصول الأساسية.",
+      "source_url": "https://spaceopal.com/about/",
+      "source_authority": "official_profile_or_operator_page",
+      "checked_on": "2026-11-28",
+      "scope": "documented_association_not_ownership_claim"
+    },
+    {
+      "from_id": "eumetsat",
+      "to_id": "facility:eumetsat-mission-control-centre",
+      "relation_type": "hosts_operational_facility",
+      "fa": "مرکز کنترل مأموریت ایومت‌ست در مقر این سازمان در دارمشتات قرار دارد و دو اتاق کنترل اصلی برای مأموریت‌های زمین‌آهنگ و مدار پایین دارد.",
+      "en": "EUMETSAT’s Mission Control Centre is based at the agency headquarters in Darmstadt and contains main control rooms for geostationary and low-Earth-orbit missions.",
+      "ar": "يقع مركز التحكم بالمهام التابع لإيوميتسات في مقر الوكالة بمدينة دارمشتات، ويضم غرفتي تحكم رئيسيتين لمهام المدار الثابت والمدار الأرضي المنخفض.",
+      "source_url": "https://www.eumetsat.int/ground-segment",
+      "source_authority": "operator_official",
+      "scope": "same_headquarters_campus_no_separate_map_marker",
+      "checked_on": "2026-11-28",
+      "id": "rel-064"
+    },
+    {
+      "from_id": "csa-canada",
+      "to_id": "facility:csa-satellite-operations-centre",
+      "relation_type": "hosts_operational_facility",
+      "fa": "مرکز عملیات ماهواره‌ای و مرکز کنترل اصلی آژانس فضایی کانادا در پردیس مرکز فضایی جان اچ. چپمن در لانگوی قرار دارد؛ برای جلوگیری از نشانگر هم‌مکان، با نشانگر مقر سازمان نمایش داده می‌شود.",
+      "en": "The Canadian Space Agency Satellite Operations Centre / Primary Control Facility is located at the John H. Chapman Space Centre in Longueuil; it reuses the agency headquarters marker to avoid a duplicate campus pin.",
+      "ar": "يقع مركز عمليات الأقمار الصناعية ومرفق التحكم الرئيسي لوكالة الفضاء الكندية في مركز جون إتش تشابمان الفضائي في لونغوي؛ ويُعرض عبر علامة مقر الوكالة لتجنب تكرار علامة الحرم نفسه.",
+      "source_url": "https://www.asc-csa.gc.ca/eng/transparency/briefing-materials/2020-book-3-programs-and-activities.asp",
+      "source_authority": "agency_official",
+      "scope": "same_headquarters_campus_no_separate_map_marker",
+      "checked_on": "2026-11-28",
+      "id": "rel-065"
+    },
+    {
+      "from_id": "facility:dongfeng-flight-control-center",
+      "to_id": "facility:jiuquan-launch-site",
+      "relation_type": "associated_subfacility",
+      "fa": "منبع رسمی چین، مرکز دونگ‌فنگ را واحد فرماندهی و سازماندهی مرحله آماده‌سازی و صعود پرتاب معرفی می‌کند؛ این رکورد به زیرساخت پرتاب جیوچوان مرتبط است و نشانگر مستقل ندارد.",
+      "en": "China’s official source describes Dongfeng as the command-and-organization unit for launch standby and ascent; it is associated with Jiuquan launch infrastructure and is not assigned a separate map marker.",
+      "ar": "يصف المصدر الصيني الرسمي دونغفنغ بأنه وحدة القيادة والتنظيم لمرحلتي الاستعداد والصعود؛ ويرتبط ببنية الإطلاق في جيوتشيوان من دون علامة مستقلة على الخريطة.",
+      "source_url": "https://www.cmse.gov.cn/kpjy/htzs/bktl/200809/t20080917_37373.html",
+      "source_authority": "national_space_program_official",
+      "scope": "operational_subfacility_not_independent_site",
+      "checked_on": "2026-11-28",
+      "id": "rel-066"
+    },
+    {
+      "id": "rel-067",
+      "from_id": "raspehr-mc-isro-mcf-bhopal",
+      "to_id": "isro",
+      "relation_type": "operated_by_or_related_to",
+      "fa": "این مرکز یکی از دو سایت شبکه MCF متعلق به ISRO است و در کنترل ماهواره‌های زمین‌آهنگ و زمین‌ثابت هند مشارکت دارد.",
+      "en": "This is one of the two ISRO MCF sites and participates in the control of India’s geostationary and geosynchronous satellites.",
+      "ar": "هذا أحد موقعي شبكة MCF التابعة لـISRO ويشارك في التحكم بأقمار الهند الثابتة والمتزامنة مع الأرض.",
+      "source_url": "https://www.isro.gov.in/MCF.html",
+      "source_authority": "agency_official",
+      "scope": "documented_parent_organization"
+    }
+  ]
+}

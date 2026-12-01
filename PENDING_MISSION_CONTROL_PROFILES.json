@@ -1,0 +1,481 @@
+[
+  {
+    "id": "pending-nasa-payload-operations-and-integration-center-poic",
+    "cat": "mission_control",
+    "en": "NASA Payload Operations and Integration Center (POIC)",
+    "fa": "مرکز عملیات و یکپارچه‌سازی محموله ناسا",
+    "ar": "مركز ناسا لعمليات الحمولات وتكاملها",
+    "country": "United States",
+    "country_fa": "ایالات متحده آمریکا",
+    "country_ar": "الولايات المتحدة",
+    "city": "Building 4663, Marshall Space Flight Center, Huntsville, Alabama, USA",
+    "city_fa": "ساختمان ۴۶۶۳، مرکز پرواز فضایی مارشال، هانتسویل، آلاباما، آمریکا",
+    "city_ar": "المبنى 4663، مركز مارشال لرحلات الفضاء، هانتسفيل، ألاباما، الولايات المتحدة",
+    "lat": null,
+    "lon": null,
+    "site": "https://www.nasa.gov/missions/station/marshalls-payload-operations-center-the-place-to-get-support-for-mission-operations/",
+    "parent_institution": "NASA / Marshall Space Flight Center",
+    "coordinate_precision": "building_address_verified_coordinate_pending",
+    "coordinates_are_exact_site_gps": false,
+    "map_action": "شناسنامه از نظر هویت و ساختمان محل استقرار تأیید شده است؛ نشانگر تا دریافت مختصات ساختمان 4663 مستقل فعال نشود.",
+    "linked_entities": [
+      "nasa"
+    ],
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "mission_control",
+      "summary": {
+        "fa": "مرکز عملیات و یکپارچه‌سازی محموله ناسا در مرکز پروازهای فضایی مارشال در هانتسویل قرار دارد و عملیات آزمایش‌ها و محموله‌های آمریکایی ایستگاه فضایی بین‌المللی را هماهنگ می‌کند.",
+        "en": "NASA’s Payload Operations and Integration Center at Marshall Space Flight Center in Huntsville coordinates operations of US experiments and payloads aboard the International Space Station.",
+        "ar": "يقع مركز ناسا لعمليات الحمولات وتكاملها في مركز مارشال للرحلات الفضائية بهانتسفيل، وينسق تشغيل التجارب والحمولات الأمريكية على متن محطة الفضاء الدولية."
+      },
+      "sources": [
+        {
+          "id": "nasa_ground",
+          "title": "NASA — ISS Ground Facilities",
+          "url": "https://www.nasa.gov/international-space-station/ground-facilities/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "nasa_poic_building_4663",
+          "title": "NASA — Marshall’s Payload Operations Center / Building 4663",
+          "url": "https://www.nasa.gov/missions/station/marshalls-payload-operations-center-the-place-to-get-support-for-mission-operations/",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "nasa_poic_overview_pdf",
+          "title": "NASA Marshall Space Flight Center — POIC Overview (PDF)",
+          "url": "https://ntrs.nasa.gov/api/citations/20130000685/downloads/20130000685.pdf",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "معرفی و هویت",
+          "en": "Overview & identity",
+          "ar": "التعريف والهوية",
+          "items": [
+            {
+              "fa": "POIC یک مرکز تخصصی عملیات محموله است و نباید با مرکز کنترل پرواز فضاپیما در هیوستون یکی دانسته شود.",
+              "en": "POIC is a specialist payload-operations centre and must not be conflated with the spacecraft flight-control centre in Houston.",
+              "ar": "يُعد POIC مركزاً متخصصاً في عمليات الحمولات ولا ينبغي الخلط بينه وبين مركز التحكم بمركبات الفضاء في هيوستن.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "nasa_ground"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "operations",
+          "fa": "عملیات و وظایف",
+          "en": "Operations & functions",
+          "ar": "العمليات والوظائف",
+          "items": [
+            {
+              "fa": "این مرکز برنامه‌ریزی علمی، هماهنگی آزمایش‌ها، عملیات تجهیزات و پشتیبانی از محققان و خدمه ایستگاه را انجام می‌دهد و با MCC هیوستون و مراکز شریک هماهنگ است.",
+              "en": "The centre plans science activities, coordinates experiments, operates payload systems and supports researchers and station crews in coordination with Houston MCC and partner centres.",
+              "ar": "يخطط المركز للأنشطة العلمية وينسق التجارب ويشغل أنظمة الحمولات ويدعم الباحثين وطاقم المحطة بالتنسيق مع مركز هيوستن ومراكز الشركاء.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "nasa_ground"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "missions",
+          "fa": "مأموریت‌ها و برنامه‌ها",
+          "en": "Missions & programmes",
+          "ar": "المهمات والبرامج",
+          "items": [
+            {
+              "fa": "تمرکز اصلی POIC بر محموله‌ها و آزمایش‌های مستقر در بخش آمریکایی ایستگاه فضایی بین‌المللی است.",
+              "en": "POIC primarily supports payloads and experiments in the US segment of the International Space Station.",
+              "ar": "يركز POIC أساساً على الحمولات والتجارب في الجزء الأمريكي من محطة الفضاء الدولية.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "nasa_ground"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و ارتباطات",
+          "en": "Network & interfaces",
+          "ar": "الشبكة والروابط",
+          "items": [
+            {
+              "fa": "مختصات دقیق محل هنوز تأیید نشده است؛ بنابراین هیچ نشانگر جغرافیایی در فایل فعال ساخته نشده است.",
+              "en": "The precise site coordinate is not yet verified; no geographic marker has been created in the active data file.",
+              "ar": "لم يتم التحقق بعد من إحداثيات الموقع الدقيقة؛ لذلك لم تُنشأ علامة جغرافية في ملف البيانات النشط.",
+              "kind": "caution",
+              "source_ids": []
+            }
+          ]
+        },
+        {
+          "id": "history",
+          "fa": "تاریخچه و وضعیت داده",
+          "en": "History & data status",
+          "ar": "التاريخ وحالة البيانات",
+          "items": [
+            {
+              "fa": "تاریخچه و جزئیات تکمیلی پس از تثبیت هویت مکانی و دریافت منبع رسمی تکمیل می‌شود.",
+              "en": "History and additional details will be completed after the physical location is established and an official source is obtained.",
+              "ar": "سيُستكمل التاريخ والتفاصيل الإضافية بعد تثبيت الموقع المادي والحصول على مصدر رسمي.",
+              "kind": "caution",
+              "source_ids": []
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "مأموریت اصلی",
+            "en": "Primary role",
+            "ar": "الدور الرئيسي"
+          },
+          "value": {
+            "fa": "عملیات محموله‌های ISS",
+            "en": "ISS payload operations",
+            "ar": "عمليات حمولات محطة الفضاء الدولية"
+          },
+          "note": {
+            "fa": "مرکز مارشال در هانتسویل.",
+            "en": "Marshall centre in Huntsville.",
+            "ar": "مركز مارشال في هانتسفيل."
+          },
+          "source_ids": [
+            "nasa_ground"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": true,
+      "release_status": "research_draft_not_imported",
+      "data_status": "pending_coordinate_verification",
+      "review_scope": {
+        "fa": "پیش‌نویس پژوهشی سه‌زبانه بر پایه منابع رسمی و سازمانی پیوندشده؛ مختصات دقیق، هویت پردیس و روابط عملکردی باید پیش از ورود به بانک اصلی بازبینی شوند.",
+        "en": "Trilingual research draft based on linked official and institutional sources; exact coordinates, campus identity and functional relationships must be reviewed before import.",
+        "ar": "مسودة بحثية ثلاثية اللغة تستند إلى المصادر الرسمية والمؤسسية المرتبطة؛ ويجب مراجعة الإحداثيات الدقيقة وهوية الحرم والعلاقات الوظيفية قبل الإدراج."
+      }
+    },
+    "map_status": "hold_pending_precise_site_coordinate",
+    "hold_reason_fa": "نشانی ساختمان ۴۶۶۳ و قرارگیری POIC درون Huntsville Operations Support Center با منبع رسمی ناسا تأیید شد؛ مختصات دقیق ساختمان هنوز به‌صورت عددی از منبع مکانی قابل اتکا استخراج نشده است."
+  },
+  {
+    "id": "pending-kari-jeju-national-satellite-operations-center",
+    "cat": "mission_control",
+    "en": "KARI Jeju National Satellite Operations Center",
+    "fa": "مرکز ملی عملیات ماهواره‌ای ججو",
+    "ar": "المركز الوطني لتشغيل الأقمار في جيجو",
+    "country": "South Korea",
+    "country_fa": "کره جنوبی",
+    "country_ar": "كوريا الجنوبية",
+    "city": "Deokcheon-ri, Gujwa-eup, Jeju-si, Jeju-do, South Korea",
+    "city_fa": "دوکچئون‌ری، گوژوا-اوپ، شهر ججو، کره جنوبی",
+    "city_ar": "دوكشون-ري، غوجوا-أوب، مدينة جيجو، كوريا الجنوبية",
+    "lat": null,
+    "lon": null,
+    "site": "https://www.kari.re.kr/eng/contents/189",
+    "parent_institution": "Korea Aerospace Research Institute (KARI) / Korea AeroSpace Administration",
+    "coordinate_precision": "official_area_and_parcel_address_no_public_site_gps",
+    "coordinates_are_exact_site_gps": false,
+    "map_action": "نشانی محلی تا سطح قطعه/روستا تأیید شده؛ نشانگر مستقل تا استخراج مختصات معتبر سایت فعال نشود.",
+    "linked_entities": [
+      "kari"
+    ],
+    "orbita_verified_profile": {
+      "schema_version": 3,
+      "profile_type": "mission_control",
+      "summary": {
+        "fa": "مرکز ملی عملیات ماهواره‌ای ججو بخشی از زیرساخت عملیاتی کره جنوبی برای مدیریت ماهواره‌های ملی است. این مرکز سامانه یکپارچه عملیات ماهواره‌ای را در خود جای داده و عملیات ماهواره‌های مدار پایین را مدیریت می‌کند.",
+        "en": "KARI’s Jeju National Satellite Operations Center is part of South Korea’s national satellite-operations infrastructure. It houses the integrated national satellite-operations system and manages LEO satellite operations.",
+        "ar": "يُعد المركز الوطني لتشغيل الأقمار في جيجو جزءاً من البنية الوطنية الكورية لتشغيل الأقمار. ويضم نظام التشغيل الوطني المتكامل ويدير عمليات أقمار المدار المنخفض."
+      },
+      "sources": [
+        {
+          "id": "kari_jeju",
+          "title": "KARI — Satellite Operation Technology Research",
+          "url": "https://www.kari.re.kr/eng/contents/189",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "kari_jeju_address_listing",
+          "title": "Korea Satellite Operations Center — Deokcheon-ri address listing",
+          "url": "https://m.namu.moe/w/%EA%B5%AD%EA%B0%80%EC%9C%84%EC%84%B1%EC%9A%B4%EC%98%81%EC%84%BC%ED%84%B0",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "معرفی و هویت",
+          "en": "Overview & identity",
+          "ar": "التعريف والهوية",
+          "items": [
+            {
+              "fa": "منبع رسمی KARI مرکز ججو را هم در فهرست ایستگاه‌های زمینی و هم به‌عنوان محل سامانه یکپارچه عملیات ملی معرفی می‌کند؛ بنابراین یک نشانگر فیزیکی با چند نقش مناسب‌تر است.",
+              "en": "KARI’s official source lists Jeju both as a ground-station site and as the location of the integrated national operations system; one physical marker with multiple roles is appropriate.",
+              "ar": "يذكر مصدر KARI الرسمي جيجو كموقع محطة أرضية وموقع لنظام التشغيل الوطني المتكامل؛ لذا فإن علامة فعلية واحدة متعددة الأدوار هي الأنسب.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "kari_jeju"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "operations",
+          "fa": "عملیات و وظایف",
+          "en": "Operations & functions",
+          "ar": "العمليات والوظائف",
+          "items": [
+            {
+              "fa": "سامانه یکپارچه برای مدیریت عملیات ماهواره‌های ملی و کنترل ماهواره‌های مدار پایین طراحی شده است و بخشی از زنجیره ملی دریافت و استفاده از داده‌های ماهواره‌ای به شمار می‌رود.",
+              "en": "The integrated system is designed to manage national satellite operations and control LEO satellites, forming part of the national satellite-data acquisition and utilization chain.",
+              "ar": "صُمم النظام المتكامل لإدارة عمليات الأقمار الوطنية والتحكم بأقمار المدار المنخفض، ويشكل جزءاً من سلسلة استقبال البيانات الساتلية الوطنية واستخدامها.",
+              "kind": "editorially_localized_research_draft",
+              "source_ids": [
+                "kari_jeju"
+              ],
+              "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            }
+          ]
+        },
+        {
+          "id": "missions",
+          "fa": "مأموریت‌ها و برنامه‌ها",
+          "en": "Missions & programmes",
+          "ar": "المهمات والبرامج",
+          "items": [
+            {
+              "fa": "فهرست کامل مأموریت‌ها در منابع بررسی‌شده در دسترس نیست و برای تکمیل نیازمند بررسی بیشتر است.",
+              "en": "A complete mission list is not available in the reviewed sources and requires further research.",
+              "ar": "لا تتوفر قائمة كاملة بالمهمات في المصادر التي روجعت، وتتطلب مزيداً من البحث.",
+              "kind": "caution",
+              "source_ids": []
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "fa": "شبکه و ارتباطات",
+          "en": "Network & interfaces",
+          "ar": "الشبكة والروابط",
+          "items": [
+            {
+              "fa": "مختصات دقیق محل هنوز تأیید نشده است؛ بنابراین هیچ نشانگر جغرافیایی در فایل فعال ساخته نشده است.",
+              "en": "The precise site coordinate is not yet verified; no geographic marker has been created in the active data file.",
+              "ar": "لم يتم التحقق بعد من إحداثيات الموقع الدقيقة؛ لذلك لم تُنشأ علامة جغرافية في ملف البيانات النشط.",
+              "kind": "caution",
+              "source_ids": []
+            }
+          ]
+        },
+        {
+          "id": "history",
+          "fa": "تاریخچه و وضعیت داده",
+          "en": "History & data status",
+          "ar": "التاريخ وحالة البيانات",
+          "items": [
+            {
+              "fa": "تاریخچه و جزئیات تکمیلی پس از تثبیت هویت مکانی و دریافت منبع رسمی تکمیل می‌شود.",
+              "en": "History and additional details will be completed after the physical location is established and an official source is obtained.",
+              "ar": "سيُستكمل التاريخ والتفاصيل الإضافية بعد تثبيت الموقع المادي والحصول على مصدر رسمي.",
+              "kind": "caution",
+              "source_ids": []
+            }
+          ]
+        }
+      ],
+      "key_facts": [
+        {
+          "label": {
+            "fa": "نقش",
+            "en": "Role",
+            "ar": "الدور"
+          },
+          "value": {
+            "fa": "عملیات ماهواره‌های LEO",
+            "en": "LEO satellite operations",
+            "ar": "تشغيل أقمار المدار المنخفض"
+          },
+          "note": {
+            "fa": "طبق صفحه رسمی KARI.",
+            "en": "According to KARI.",
+            "ar": "وفق KARI."
+          },
+          "source_ids": [
+            "kari_jeju"
+          ]
+        }
+      ],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": true,
+      "release_status": "research_draft_not_imported",
+      "data_status": "pending_coordinate_verification",
+      "review_scope": {
+        "fa": "پیش‌نویس پژوهشی سه‌زبانه بر پایه منابع رسمی و سازمانی پیوندشده؛ مختصات دقیق، هویت پردیس و روابط عملکردی باید پیش از ورود به بانک اصلی بازبینی شوند.",
+        "en": "Trilingual research draft based on linked official and institutional sources; exact coordinates, campus identity and functional relationships must be reviewed before import.",
+        "ar": "مسودة بحثية ثلاثية اللغة تستند إلى المصادر الرسمية والمؤسسية المرتبطة؛ ويجب مراجعة الإحداثيات الدقيقة وهوية الحرم والعلاقات الوظيفية قبل الإدراج."
+      }
+    },
+    "map_status": "hold_pending_precise_site_coordinate",
+    "hold_reason_fa": "نشانی دقیق‌تر Deokcheon-ri، Gujwa-eup از فهرست مکانی و محل Gujwa-eup از مرجع رسمی KARI تأیید شد؛ مختصات GPS ساختمان هنوز در منبع رسمی در دسترس نیست."
+  },
+  {
+    "id": "pending-xian-satellite-control-center",
+    "cat": "mission_control",
+    "en": "Xi'an Satellite Control Center (XSCC)",
+    "fa": "مرکز کنترل ماهواره‌ای شی‌آن",
+    "ar": "مركز شيآن للتحكم بالأقمار الصناعية",
+    "country": "China",
+    "country_fa": "چین",
+    "country_ar": "الصين",
+    "city": "Xi'an, Shaanxi, China",
+    "city_fa": "شی‌آن، استان شانشی، چین",
+    "city_ar": "شيآن، شنشي، الصين",
+    "lat": null,
+    "lon": null,
+    "site": "https://www.cmse.gov.cn/kpjy/htzs/bktl/200809/t20080917_37373.html",
+    "parent_institution": "China Aerospace TT&C network",
+    "coordinate_precision": "city_only_no_public_facility_coordinate",
+    "coordinates_are_exact_site_gps": false,
+    "map_action": "شناسنامه پژوهشی آماده؛ نشانگر تا یافتن مختصات تأسیسات واقعی فعال نشود.",
+    "linked_entities": [],
+    "orbita_verified_profile": {
+      "schema_version": "1.0",
+      "profile_type": "mission_control",
+      "summary": {
+        "fa": "مرکز کنترل ماهواره‌ای شی‌آن یکی از مراکز کلیدی شبکه اندازه‌گیری، رهگیری و کنترل فضایی چین است. این مرکز وظایف پردازش داده، تبادل اطلاعات، فرماندهی و ارتباطات را انجام می‌دهد و از کنترل ماهواره‌ها در مدارهای مختلف پشتیبانی می‌کند.",
+        "en": "Xi'an Satellite Control Center is a key node in China's space tracking, telemetry and command network. It performs data processing, information exchange, command-and-control and communications functions, supporting satellites in different orbits.",
+        "ar": "يُعد مركز شيآن للتحكم بالأقمار الصناعية عقدة رئيسية في شبكة الصين للقياس والتتبع والقيادة الفضائية. ويتولى معالجة البيانات وتبادل المعلومات والقيادة والاتصالات، ويدعم التحكم بالأقمار في مدارات مختلفة."
+      },
+      "sources": [
+        {
+          "id": "cmse_control_centres",
+          "title": "China Manned Space Engineering — Space Control Centres",
+          "url": "https://www.cmse.gov.cn/kpjy/htzs/bktl/200809/t20080917_37373.html",
+          "checked_on": "2026-11-28"
+        },
+        {
+          "id": "cmse_tianhe_tracking",
+          "title": "China Manned Space Engineering — Xi’an Satellite Control Center supports Tianhe launch tracking",
+          "url": "https://www.cmse.gov.cn/xwzx/zhxw/202105/t20210510_47911.html",
+          "checked_on": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "fa": "معرفی و هویت",
+          "en": "Overview & identity",
+          "ar": "التعريف والهوية",
+          "items": [
+            {
+              "fa": "مرکز کنترل ماهواره‌ای شی‌آن، مرکز تبادل اطلاعات، پردازش داده، فرماندهی و ارتباطات شبکه اندازه‌گیری و کنترل فضایی چین است.",
+              "en": "Xi'an Satellite Control Center serves as the information-exchange, data-processing, command-and-control and communications centre of China's space tracking and control network.",
+              "ar": "يعمل مركز شيآن للتحكم بالأقمار الصناعية مركزاً لتبادل المعلومات ومعالجة البيانات والقيادة والاتصالات ضمن شبكة الصين للقياس والتحكم الفضائي.",
+              "source_ids": [
+                "cmse_control_centres"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "structure",
+          "fa": "ساختار و سامانه‌ها",
+          "en": "Structure & systems",
+          "ar": "البنية والأنظمة",
+          "items": [
+            {
+              "fa": "ساختار معرفی‌شده مرکز شامل سامانه پردازش داده، سامانه ارتباطات، سامانه فرماندهی و پایش و سامانه یکپارچه‌سازی زمان است.",
+              "en": "The officially described centre comprises data-processing, communications, command-and-monitoring, and time-synchronization systems.",
+              "ar": "تتكون البنية الموصوفة رسمياً من أنظمة معالجة البيانات والاتصالات والقيادة والمراقبة وتوحيد التوقيت.",
+              "source_ids": [
+                "cmse_control_centres"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "missions",
+          "fa": "مأموریت‌ها و توانمندی‌ها",
+          "en": "Missions & capabilities",
+          "ar": "المهام والقدرات",
+          "items": [
+            {
+              "fa": "مرکز می‌تواند مدار و وضعیت ماهواره‌های واقع در مدارهای مختلف را تعیین و مدیریت کند و توانایی مدیریت هم‌زمان چند ماهواره را دارد.",
+              "en": "The centre can determine orbits and attitudes and manage satellites in different orbital regimes, including simultaneous management of multiple spacecraft.",
+              "ar": "يستطيع المركز تحديد المدارات والاتجاهات وإدارة الأقمار في مدارات مختلفة، بما في ذلك إدارة عدة مركبات فضائية في الوقت نفسه.",
+              "source_ids": [
+                "cmse_control_centres"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "operations",
+          "fa": "عملیات و شبکه",
+          "en": "Operations & network",
+          "ar": "العمليات والشبكة",
+          "items": [
+            {
+              "fa": "در مأموریت پرتاب هسته مرکزی تیانه در سال ۲۰۲۱، مرکز شی‌آن شبکه ایستگاه‌های زمینی از جمله ایستگاه سانیا را هماهنگ کرد و رهگیری پایدار موشک و محموله را تا ورود به مدار پشتیبانی کرد. این مرکز همچنین نقش پشتیبان مرکز پکن را در محاسبات و کنترل مدار ایفا می‌کند.",
+              "en": "During the 2021 Tianhe core-module launch, Xi’an coordinated tracking assets including the Sanya station and supported sustained tracking of the launch vehicle and spacecraft through orbital insertion. It also serves as a backup to Beijing for orbital computation and control.",
+              "ar": "خلال إطلاق الوحدة الأساسية تيانخه عام 2021، نسّق مركز شيآن موارد التتبع، بما فيها محطة سانيا، ودعم التتبع المستمر للصاروخ والمركبة حتى الدخول إلى المدار. كما يعمل مركزاً احتياطياً لبكين في حساب المدار والتحكم به.",
+              "source_ids": [
+                "cmse_tianhe_tracking"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history",
+          "fa": "تاریخچه",
+          "en": "History",
+          "ar": "التاريخ",
+          "items": [
+            {
+              "fa": "محل اولیه مرکز در شهر وِینان در استان شانشی بود. این مرکز در سال ۱۹۸۷ به شی‌آن منتقل شد تا با توسعه سریع فعالیت‌های فضایی چین و گسترش تعاملات فنی بین‌المللی سازگار شود؛ هم‌زمان تجهیزات آن نیز به‌طور گسترده به‌روزرسانی شد.",
+              "en": "The centre was originally located in Weinan, Shaanxi. It moved to Xi’an in 1987 to accommodate the rapid growth of China’s space programme and expanded international technical exchanges; its equipment was comprehensively upgraded at the same time.",
+              "ar": "كان الموقع الأصلي للمركز في مدينة وينان بمقاطعة شنشي. وانتقل إلى شيآن عام 1987 لمواكبة النمو السريع للبرنامج الفضائي الصيني وتوسّع التبادل التقني الدولي، مع تحديث شامل لمعداته في الوقت نفسه.",
+              "source_ids": [
+                "cmse_control_centres"
+              ]
+            }
+          ]
+        }
+      ],
+      "key_facts": [],
+      "verified_on": "2026-11-28",
+      "hide_evidence_scope_in_ui": false,
+      "release_status": "research_ready_coordinate_hold",
+      "data_status": "official_identity_and_function_verified",
+      "review_scope": {
+        "fa": "هویت و وظایف بر اساس منبع رسمی برنامه فضایی سرنشین‌دار چین ثبت شده است؛ مختصات دقیق تأسیسات و نشانی قابل انتشار هنوز تأیید نشده است.",
+        "en": "Identity and functions are supported by an official China Manned Space Engineering source; the precise facility coordinates and publishable street address remain unverified.",
+        "ar": "تم توثيق الهوية والوظائف بمصدر رسمي لبرنامج الفضاء المأهول الصيني؛ ولا تزال إحداثيات المنشأة الدقيقة والعنوان القابل للنشر غير مؤكّدين."
+      }
+    },
+    "fa_d": "مرکز کنترل ماهواره‌ای شی‌آن یکی از مراکز کلیدی شبکه رهگیری و کنترل فضایی چین است. مختصات دقیق تأسیسات هنوز تأیید نشده است.",
+    "en_d": "Xi'an Satellite Control Center is a key node in China's space tracking and control network. Exact facility coordinates remain unverified.",
+    "ar_d": "يُعد مركز شيآن للتحكم بالأقمار الصناعية عقدة رئيسية في شبكة الصين للتتبع والتحكم الفضائي. ولا تزال إحداثيات المنشأة الدقيقة غير مؤكدة.",
+    "map": {
+      "fa": "مختصات تأسیسات منتشر نشده؛ فعلاً نشانگر نقشه ساخته نشود.",
+      "en": "Facility coordinates are not publicly verified; do not create a map pin yet.",
+      "ar": "لم تُتحقق إحداثيات المنشأة علناً؛ لا تُنشأ علامة على الخريطة حالياً."
+    },
+    "map_status": "hold_coordinate_only",
+    "hold_reason_fa": "هویت، وظایف و تاریخ انتقال به شی‌آن از منبع رسمی تأیید شده‌اند؛ مختصات دقیق مرکز و نشانی ساختمانی آن منتشر نشده است."
+  }
+]
