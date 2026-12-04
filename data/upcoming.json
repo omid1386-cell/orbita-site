@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03",
- "window_end": "2027-03-03",
+ "updated": "2026-12-04",
+ "window_end": "2027-03-04",
  "sites_covered": [
   "ccsfs",
   "vandenberg",
@@ -128,7 +128,7 @@
   {
    "site": "vandenberg",
    "ll2_id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-   "net": "2026-12-06T15:44:00Z",
+   "net": "2026-12-06T15:54:00Z",
    "rocket_fa": "فالکون ۹ بلاک ۵",
    "rocket_en": "Falcon 9 Block 5",
    "payload_fa": "OneWeb 21",
@@ -143,20 +143,20 @@
    "desc_en": "Falcon 9 Block 5 launching OneWeb 21; schedule: November 2026.",
    "calendar_url": "",
    "stream_url": "",
-   "status": "TBC",
-   "status_fa": "در انتظار تأیید",
+   "status": "Go",
+   "status_fa": "تأیید شده",
    "precision": "day",
    "precision_fa": "روز و ساعت مشخص",
    "precision_en": "Confirmed date & time",
    "date_label_fa": "2026-12-06",
    "date_label_en": "2026-12-06",
-   "time_fa": "ساعت 15:44 به وقت جهانی",
-   "time_en": "15:44 UTC"
+   "time_fa": "ساعت 15:54 به وقت جهانی",
+   "time_en": "15:54 UTC"
   },
   {
    "site": "vandenberg",
    "ll2_id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-   "net": "2026-12-10T13:50:00Z",
+   "net": "2026-12-10T14:01:00Z",
    "rocket_fa": "فالکون ۹ بلاک ۵",
    "rocket_en": "Falcon 9 Block 5",
    "payload_fa": "NROL-53",
@@ -171,15 +171,15 @@
    "desc_en": "Falcon 9 Block 5 launching NROL-53; schedule: 2026-12-10.",
    "calendar_url": "",
    "stream_url": "",
-   "status": "TBC",
-   "status_fa": "در انتظار تأیید",
+   "status": "Go",
+   "status_fa": "تأیید شده",
    "precision": "day",
    "precision_fa": "روز و ساعت مشخص",
    "precision_en": "Confirmed date & time",
    "date_label_fa": "2026-12-10",
    "date_label_en": "2026-12-10",
-   "time_fa": "ساعت 13:50 به وقت جهانی",
-   "time_en": "13:50 UTC"
+   "time_fa": "ساعت 14:01 به وقت جهانی",
+   "time_en": "14:01 UTC"
   },
   {
    "site": "vandenberg",
