@@ -100,7 +100,7 @@
   {
    "site": "vandenberg",
    "ll2_id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-   "net": "2026-12-04T20:02:00Z",
+   "net": "2026-12-04T20:17:56Z",
    "rocket_fa": "فالکون ۹ بلاک ۵",
    "rocket_en": "Falcon 9 Block 5",
    "payload_fa": "NROL-132",
@@ -122,8 +122,8 @@
    "precision_en": "Confirmed date & time",
    "date_label_fa": "2026-12-04",
    "date_label_en": "2026-12-04",
-   "time_fa": "ساعت 20:02 به وقت جهانی",
-   "time_en": "20:02 UTC"
+   "time_fa": "ساعت 20:17 به وقت جهانی",
+   "time_en": "20:17 UTC"
   },
   {
    "site": "vandenberg",
@@ -152,6 +152,34 @@
    "date_label_en": "2026-12-06",
    "time_fa": "ساعت 15:54 به وقت جهانی",
    "time_en": "15:54 UTC"
+  },
+  {
+   "site": "jiuquan",
+   "ll2_id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
+   "net": "2026-12-09T23:25:00Z",
+   "rocket_fa": "لانگ مارچ ۴B",
+   "rocket_en": "Long March 4B",
+   "payload_fa": "محمولهٔ نامشخص",
+   "payload_en": "Unknown Payload",
+   "mtype_fa": "Unknown",
+   "mtype_en": "Unknown",
+   "orbit_fa": "Unknown",
+   "orbit_en": "Unknown",
+   "customer_fa": "کاسک (چین)",
+   "customer_en": "China Aerospace Science and Technology Corporation",
+   "desc_fa": "پرتاب لانگ مارچ ۴B با محمولهٔ محمولهٔ نامشخص؛ زمان‌بندی: 2026-12-09.",
+   "desc_en": "Long March 4B launching Unknown Payload; schedule: 2026-12-09.",
+   "calendar_url": "",
+   "stream_url": "",
+   "status": "Go",
+   "status_fa": "تأیید شده",
+   "precision": "day",
+   "precision_fa": "روز و ساعت مشخص",
+   "precision_en": "Confirmed date & time",
+   "date_label_fa": "2026-12-09",
+   "date_label_en": "2026-12-09",
+   "time_fa": "ساعت 23:25 به وقت جهانی",
+   "time_en": "23:25 UTC"
   },
   {
    "site": "vandenberg",
