@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04",
- "window_end": "2027-03-04",
+ "updated": "2026-12-05",
+ "window_end": "2027-03-05",
  "sites_covered": [
   "ccsfs",
   "vandenberg",
@@ -70,37 +70,9 @@
  "note_fa": "داده‌ها از فهرست رسمی The Space Devs گردآوری و به دست انسان دوزبانه شده‌اند. هم‌زمانی زندهٔ تاریخ‌ها در خود برنامه انجام می‌شود.",
  "launches": [
   {
-   "site": "ccsfs",
-   "ll2_id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-   "net": "2026-12-04T12:55:00Z",
-   "date_label_fa": "2026-12-04",
-   "date_label_en": "2026-12-04",
-   "precision": "day",
-   "precision_fa": "روز و ساعت مشخص",
-   "precision_en": "Confirmed date & time",
-   "time_fa": "ساعت 12:55 به وقت جهانی",
-   "time_en": "12:55 UTC",
-   "rocket_fa": "فالکون ۹ بلاک ۵",
-   "rocket_en": "Falcon 9 Block 5",
-   "payload_fa": "منظومهٔ راداری کروس",
-   "payload_en": "CHORUS",
-   "mtype_fa": "سنجش از دور و علوم زمین",
-   "mtype_en": "Earth Science",
-   "orbit_fa": "مدار پایین زمین (LEO)",
-   "orbit_en": "Low Earth Orbit",
-   "customer_fa": "ام‌دی‌ای (کانادا)",
-   "customer_en": "MDA (Canada)",
-   "desc_fa": "مأموریت راداری شرکت کانادایی ام‌دی‌ای و دنبالهٔ کار رادارست-۲. تصویربرداری راداری باند C برای پایش دریا و خشکی.",
-   "desc_en": "MDA’s CHORUS radar mission, successor to RADARSAT-2, provides C-band imaging of land and sea.",
-   "calendar_url": "https://www.spacex.com/launches/",
-   "stream_url": "https://x.com/SpaceX",
-   "status": "Go",
-   "status_fa": "تأیید شده"
-  },
-  {
    "site": "vandenberg",
    "ll2_id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-   "net": "2026-12-04T20:17:56Z",
+   "net": "2026-12-05T19:48:00Z",
    "rocket_fa": "فالکون ۹ بلاک ۵",
    "rocket_en": "Falcon 9 Block 5",
    "payload_fa": "NROL-132",
@@ -120,15 +92,15 @@
    "precision": "day",
    "precision_fa": "روز و ساعت مشخص",
    "precision_en": "Confirmed date & time",
-   "date_label_fa": "2026-12-04",
-   "date_label_en": "2026-12-04",
-   "time_fa": "ساعت 20:17 به وقت جهانی",
-   "time_en": "20:17 UTC"
+   "date_label_fa": "2026-12-05",
+   "date_label_en": "2026-12-05",
+   "time_fa": "ساعت 19:48 به وقت جهانی",
+   "time_en": "19:48 UTC"
   },
   {
    "site": "vandenberg",
    "ll2_id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-   "net": "2026-12-06T15:54:00Z",
+   "net": "2026-12-07T15:50:00Z",
    "rocket_fa": "فالکون ۹ بلاک ۵",
    "rocket_en": "Falcon 9 Block 5",
    "payload_fa": "OneWeb 21",
@@ -148,10 +120,10 @@
    "precision": "day",
    "precision_fa": "روز و ساعت مشخص",
    "precision_en": "Confirmed date & time",
-   "date_label_fa": "2026-12-06",
-   "date_label_en": "2026-12-06",
-   "time_fa": "ساعت 15:54 به وقت جهانی",
-   "time_en": "15:54 UTC"
+   "date_label_fa": "2026-12-07",
+   "date_label_en": "2026-12-07",
+   "time_fa": "ساعت 15:50 به وقت جهانی",
+   "time_en": "15:50 UTC"
   },
   {
    "site": "jiuquan",
