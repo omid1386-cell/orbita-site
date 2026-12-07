@@ -3,17 +3,17 @@
   "source": "Launch Library 2 (The Space Devs), v2.3.0",
   "scope": "all_upcoming_launches_reported_by_source",
   "coverage_status": "complete_from_source_at_fetch_time",
-  "updated_utc": "2026-12-06T14:32:13Z",
-  "window_start_utc": "2026-12-06T14:32:13Z",
-  "window_end_utc_exclusive": "2027-04-05T14:32:13Z",
+  "updated_utc": "2026-12-07T02:41:33Z",
+  "window_start_utc": "2026-12-07T02:41:33Z",
+  "window_end_utc_exclusive": "2027-04-06T02:41:33Z",
   "horizon_days": 120,
-  "count": 70,
+  "count": 71,
   "pages_fetched": 1,
   "country_quality": {
-    "operator_covered": 68,
-    "operator_with_id": 70,
-    "site_covered": 70,
-    "site_with_pad_id": 70
+    "operator_covered": 69,
+    "operator_with_id": 71,
+    "site_covered": 71,
+    "site_with_pad_id": 71
   },
   "launches": [
     {
@@ -1485,6 +1485,27 @@
       "location_name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "launch_country_code": "NZL",
       "last_updated": "2026-06-26T04:53:01Z"
+    },
+    {
+      "ll2_id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
+      "event_kind": "launch",
+      "net": "2027-03-31T00:00:00Z",
+      "net_precision": "Quarter 1",
+      "status": "TBD",
+      "status_name": "To Be Determined",
+      "launch_name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
+      "rocket_name": "Starship V3",
+      "mission_name": "Starlink Group 30-1 (Starship Flight 17)",
+      "mission_type": "Communications",
+      "operator_id": 121,
+      "operator_name": "SpaceX",
+      "operator_country_code": "USA",
+      "pad_id": 203,
+      "pad_name": "Launch Complex 39A Starship Pad",
+      "location_id": 27,
+      "location_name": "Kennedy Space Center, FL, USA",
+      "launch_country_code": "USA",
+      "last_updated": "2026-12-06T23:17:33Z"
     }
   ]
 }
