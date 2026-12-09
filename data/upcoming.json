@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08",
- "window_end": "2027-03-08",
+ "updated": "2026-12-09",
+ "window_end": "2027-03-09",
  "sites_covered": [
   "ccsfs",
   "vandenberg",
@@ -100,7 +100,7 @@
   {
    "site": "vandenberg",
    "ll2_id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-   "net": "2026-12-10T14:01:00Z",
+   "net": "2026-12-10T14:00:00Z",
    "rocket_fa": "فالکون ۹ بلاک ۵",
    "rocket_en": "Falcon 9 Block 5",
    "payload_fa": "NROL-53",
@@ -122,8 +122,8 @@
    "precision_en": "Confirmed date & time",
    "date_label_fa": "2026-12-10",
    "date_label_en": "2026-12-10",
-   "time_fa": "ساعت 14:01 به وقت جهانی",
-   "time_en": "14:01 UTC"
+   "time_fa": "ساعت 14:00 به وقت جهانی",
+   "time_en": "14:00 UTC"
   },
   {
    "site": "taiyuan",
