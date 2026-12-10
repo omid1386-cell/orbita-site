@@ -22,15 +22,23 @@
      global.openDetail({kind:'country',cat:'country',country_en:id,country_fa:countryFa});
    }else{
      if(kind==='company' && !validCategory.has(cat))throw new Error('دسته شناسنامه معتبر نیست.');
-     const layer=kind==='company'?cat:kind==='site'?'sites':'recoveries';
-     const loaded=await global.retryLayer(layer);
-     if(!loaded)throw new Error('بارگذاری اطلاعات شناسنامه ناموفق بود.');
+     let row=null;
+     if(data.record && typeof data.record==='object' && String(data.record.id)===id &&
+        typeof global.RASPEHR_PROFILE_HYDRATE_RECORD==='function'){
+       if(!global.RASPEHR_PROFILE_HYDRATE_RECORD(kind,cat,data.record))throw new Error('دادهٔ آماده‌شده با شناسنامه انتخابی تطبیق ندارد.');
+       row=data.record;
+     }else{
+       const layer=kind==='company'?cat:kind==='site'?'sites':'recoveries';
+       const loaded=await global.retryLayer(layer);
+       if(!loaded)throw new Error('بارگذاری اطلاعات شناسنامه ناموفق بود.');
+       if(sequence!==requestSequence)return;
+       const registry=global.DATA || {};
+       const rows=kind==='company'?registry.companies:kind==='site'?registry.sites:registry.recoveries;
+       if(!Array.isArray(rows))throw new Error('فهرست شناسنامه موجود نیست.');
+       row=rows.find(item=>item && String(item.id)===id);
+       if(!row)throw new Error('شناسه انتخاب‌شده در داده‌های اصلی پیدا نشد.');
+     }
      if(sequence!==requestSequence)return;
-     const registry=global.DATA || {};
-     const rows=kind==='company'?registry.companies:kind==='site'?registry.sites:registry.recoveries;
-     if(!Array.isArray(rows))throw new Error('فهرست شناسنامه موجود نیست.');
-     const row=rows.find(item=>item && String(item.id)===id);
-     if(!row)throw new Error('شناسه انتخاب‌شده در داده‌های اصلی پیدا نشد.');
      // The verified specialist renderer uses the entity's primary category.
      const dossierCategory=kind==='company' && validCategory.has(row.cat) ? row.cat : (kind==='company'?cat:kind);
      global.openDetail({kind,cat:dossierCategory,o:row});

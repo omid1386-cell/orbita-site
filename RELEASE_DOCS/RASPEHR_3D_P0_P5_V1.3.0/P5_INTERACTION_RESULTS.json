@@ -1,0 +1,134 @@
+[
+  {
+    "name": "mobile active",
+    "pass_": true,
+    "observed": "True",
+    "expected": "True"
+  },
+  {
+    "name": "initial collapsed",
+    "pass_": true,
+    "observed": "collapsed",
+    "expected": "collapsed"
+  },
+  {
+    "name": "collapsed touch handle",
+    "pass_": true,
+    "observed": "collapsed",
+    "expected": "collapsed"
+  },
+  {
+    "name": "handle tap to half",
+    "pass_": true,
+    "observed": "half",
+    "expected": "half"
+  },
+  {
+    "name": "keyboard up to full",
+    "pass_": true,
+    "observed": "full",
+    "expected": "full"
+  },
+  {
+    "name": "keyboard down to half",
+    "pass_": true,
+    "observed": "half",
+    "expected": "half"
+  },
+  {
+    "name": "minimize to collapsed",
+    "pass_": true,
+    "observed": "collapsed",
+    "expected": "collapsed"
+  },
+  {
+    "name": "shortcut goes to search",
+    "pass_": true,
+    "observed": "search",
+    "expected": "search"
+  },
+  {
+    "name": "shortcut opens panel and focuses search",
+    "pass_": true,
+    "observed": "full",
+    "expected": "full"
+  },
+  {
+    "name": "keyboard focus expands to full",
+    "pass_": true,
+    "observed": "full",
+    "expected": "full"
+  },
+  {
+    "name": "keyboard blur restores half",
+    "pass_": true,
+    "observed": "half",
+    "expected": "half"
+  },
+  {
+    "name": "selection moves to place",
+    "pass_": true,
+    "observed": "place",
+    "expected": "place"
+  },
+  {
+    "name": "card has single live instance",
+    "pass_": true,
+    "observed": "1",
+    "expected": "1"
+  },
+  {
+    "name": "card moved into slot",
+    "pass_": true,
+    "observed": "True",
+    "expected": "True"
+  },
+  {
+    "name": "place tab enabled",
+    "pass_": true,
+    "observed": "False",
+    "expected": "False"
+  },
+  {
+    "name": "place tab disabled when hidden",
+    "pass_": true,
+    "observed": "True",
+    "expected": "True"
+  },
+  {
+    "name": "place fallback to explore",
+    "pass_": true,
+    "observed": "filters",
+    "expected": "filters"
+  },
+  {
+    "name": "desktop mode activated",
+    "pass_": true,
+    "observed": "False",
+    "expected": "False"
+  },
+  {
+    "name": "card returned to globe",
+    "pass_": true,
+    "observed": "True",
+    "expected": "True"
+  },
+  {
+    "name": "desktop panel collapse",
+    "pass_": true,
+    "observed": "True",
+    "expected": "True"
+  },
+  {
+    "name": "desktop reopen visible",
+    "pass_": true,
+    "observed": "False",
+    "expected": "False"
+  },
+  {
+    "name": "desktop panel reopen",
+    "pass_": true,
+    "observed": "False",
+    "expected": "False"
+  }
+]

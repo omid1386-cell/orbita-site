@@ -1,0 +1,167 @@
+{
+  "project": "RASPEHR 3D",
+  "version": "V1.3.0",
+  "date": "2026-12-10",
+  "scope": "P0-P5 cumulative staged release",
+  "base": "four-part user-uploaded orbita-site archive, not verified bit-for-bit against current GitHub",
+  "deployment_status": "NOT DEPLOYED",
+  "limitations": [
+    "WebGL/live mobile untested",
+    "P2 live dossier latency unmeasured",
+    "newer GitHub edits may need merge",
+    "independent gallery V3.3 not included"
+  ],
+  "runtime_files": [
+    "index.html",
+    "assets/js/app.js",
+    "assets/js/raspehr-profile-bridge.js",
+    "assets/js/raspehr-splash.js",
+    "raspehr-3d/index.html",
+    "raspehr-3d/assets/js/entity-stage4-dossier.js",
+    "raspehr-3d/assets/js/mobile-bottom-sheet.js",
+    "raspehr-3d/assets/css/prototype.css",
+    "raspehr-3d/assets/css/atlas-controls-20261210.css",
+    "raspehr-3d/assets/css/atlas-sheet-p3-v120.css",
+    "raspehr-3d/assets/css/atlas-visual-p4-v130.css"
+  ],
+  "test_files": [
+    "raspehr-3d/tests/atlas_controls_p0p1.test.cjs",
+    "raspehr-3d/tests/p3_sheet_logic.test.cjs",
+    "raspehr-3d/tests/stage4_bridge.test.cjs",
+    "raspehr-3d/tests/stage4_preload.test.cjs",
+    "raspehr-3d/tests/stage4_embed_asset_policy.test.cjs",
+    "raspehr-3d/tests/stage4_dossier_dom.py"
+  ],
+  "checksums": [
+    {
+      "path": "RELEASE_DOCS/RASPEHR_3D_P0_P5_V1.3.0/CHANGELOG_FA.md",
+      "size": 1504,
+      "sha256": "6ad2645f1b4f3c59a5722975dbabced57e0784f486d42078bce5d7c919a0f10c"
+    },
+    {
+      "path": "RELEASE_DOCS/RASPEHR_3D_P0_P5_V1.3.0/P5_BROWSER_GEOMETRY.json",
+      "size": 32963,
+      "sha256": "882cbf4a0c80f62b080128b8fc48727ba57af2fc431cb7b4a8b7d2d26d0d2b8f"
+    },
+    {
+      "path": "RELEASE_DOCS/RASPEHR_3D_P0_P5_V1.3.0/P5_INTERACTION_RESULTS.json",
+      "size": 2551,
+      "sha256": "a46c1171efcc3281beb41f3844037655082e436ac3aa8f7b4ff691c16ddb3993"
+    },
+    {
+      "path": "RELEASE_DOCS/RASPEHR_3D_P0_P5_V1.3.0/P5_NODE_REGRESSION.log",
+      "size": 2154,
+      "sha256": "218b0181cc6e14c1f7ffad6e9c34c40899030cf91a7131740ec1a4886653abb6"
+    },
+    {
+      "path": "RELEASE_DOCS/RASPEHR_3D_P0_P5_V1.3.0/P5_STATIC_RELEASE.json",
+      "size": 1644,
+      "sha256": "a5e82eb70f33269dece02baffc00e5f6cde061744137d6db3861c02670efdb34"
+    },
+    {
+      "path": "RELEASE_DOCS/RASPEHR_3D_P0_P5_V1.3.0/QA_REPORT_FA.md",
+      "size": 3292,
+      "sha256": "2eb6c04e483cc87c652d07c5e5a54c90c7c4ffbc07dd474160f7baf20d2faaf2"
+    },
+    {
+      "path": "RELEASE_DOCS/RASPEHR_3D_P0_P5_V1.3.0/README_INSTALL_FA.md",
+      "size": 5060,
+      "sha256": "238267c34c236cf1bd5b23f6badd689b2551102c3207a48ade55807c0aa501b5"
+    },
+    {
+      "path": "assets/js/app.js",
+      "size": 886970,
+      "sha256": "b0dd1cf594a0c1c3ab6c881538a54e71b9cdcbe5b4a84af1793e859ac4b867c3"
+    },
+    {
+      "path": "assets/js/raspehr-profile-bridge.js",
+      "size": 4578,
+      "sha256": "cd169ef7db9be9aad77488998ee58829b143c91dc8000262f3cd304d84f2bf3e"
+    },
+    {
+      "path": "assets/js/raspehr-splash.js",
+      "size": 1376,
+      "sha256": "430d0153e4ef973f591c9c52b3fa46ad9207cf0d43b7609a6cb766bc9797ceda"
+    },
+    {
+      "path": "index.html",
+      "size": 69083,
+      "sha256": "70eec2b445d8f73a0b68753233ea3c480279bace3a08903ea42487ae8a571051"
+    },
+    {
+      "path": "raspehr-3d/assets/css/atlas-controls-20261210.css",
+      "size": 9922,
+      "sha256": "4299bd9bd43f4c5d3e807c4a4a76c13783308169fb4fd004b5fbef3227332b55"
+    },
+    {
+      "path": "raspehr-3d/assets/css/atlas-sheet-p3-v120.css",
+      "size": 10013,
+      "sha256": "1ea24a1eef81f0209aa865564bed5df6e6ab76a6e2848acb0f5724030fa04f8e"
+    },
+    {
+      "path": "raspehr-3d/assets/css/atlas-visual-p4-v130.css",
+      "size": 14300,
+      "sha256": "6bb483d3848b1f7f7371cbba7becf555af4cd7f37c0e7dadd9c043b5a0f2d3ee"
+    },
+    {
+      "path": "raspehr-3d/assets/css/prototype.css",
+      "size": 26952,
+      "sha256": "e1920a1dc68ac5ebecbd607f8a81326e20cf592720cba2310602dd4351c23285"
+    },
+    {
+      "path": "raspehr-3d/assets/js/entity-stage4-dossier.js",
+      "size": 11975,
+      "sha256": "c5fd7b51a7d49c7e2fa8758617fa000a8cf6063b4819bcd380b816924ba7e382"
+    },
+    {
+      "path": "raspehr-3d/assets/js/mobile-bottom-sheet.js",
+      "size": 14839,
+      "sha256": "0edc2052b067fd41479dcb82a1bba2d197c7fe236d61246b2d8c832188c145b2"
+    },
+    {
+      "path": "raspehr-3d/index.html",
+      "size": 34628,
+      "sha256": "a69a8ac80a61840c5889e9735650c627fccc225d8225b8d6e6031471b8807dd5"
+    },
+    {
+      "path": "raspehr-3d/tests/atlas_controls_p0p1.test.cjs",
+      "size": 2048,
+      "sha256": "016f9e5940c22338ad0f247d868b5f17277a75a7befe55c74d8ebf0becb81cc0"
+    },
+    {
+      "path": "raspehr-3d/tests/p3_sheet_logic.test.cjs",
+      "size": 7972,
+      "sha256": "974e4a67a39b53b937a93ceedd51b01515ded7131a6ed6dba8d6cd0b66dee839"
+    },
+    {
+      "path": "raspehr-3d/tests/stage4_bridge.test.cjs",
+      "size": 3619,
+      "sha256": "c3325ea48e05bc5a6324f0decae5219cb1327fd0af3faa12cc67ea3c1b605add"
+    },
+    {
+      "path": "raspehr-3d/tests/stage4_dossier_dom.py",
+      "size": 5104,
+      "sha256": "70266f5e0e544c9651c72d55959762ccb3c3ea5f23d3ef4dd45153feae7f1bec"
+    },
+    {
+      "path": "raspehr-3d/tests/stage4_embed_asset_policy.test.cjs",
+      "size": 3557,
+      "sha256": "a7c08e9d405987376536c204a0b9ff66dfaccc05669bca5353adb868e0aae5e5"
+    },
+    {
+      "path": "raspehr-3d/tests/stage4_preload.test.cjs",
+      "size": 4881,
+      "sha256": "8533084eb0465931358b4c2af89853a960261385aa2698133b4f49cf180edea4"
+    }
+  ],
+  "original_files_sha256": {
+    "index.html": "9424529a14464d70ea31c6ff3610a3bfca312df32799bc4f6caefd8e5ca0567d",
+    "assets/js/app.js": "dd1ac14ffe2f3a9e426635f26f03780d6782a24184865eb8f289a7d243a1b983",
+    "assets/js/raspehr-profile-bridge.js": "718d56222513248ae650cc22eb816b35960eae079528d54ad24b682c8edfb2ad",
+    "assets/js/raspehr-splash.js": "aa1b69b07e84616e45df05aef66493d27afdb31f93b66e4f4a9e2aec783796dc",
+    "raspehr-3d/index.html": "e136076969e38f62351cbfd1beb988b435f996bead772d5f6362caedf441de0a",
+    "raspehr-3d/assets/js/entity-stage4-dossier.js": "9cc02f366d345b97c41ccc8eb74fd2fe02a9538251ecbdccdf677ecef7b86409",
+    "raspehr-3d/assets/js/mobile-bottom-sheet.js": "72d188e2c53238222376944a45035d6bd768cb0a9fc84917a400da3aaa13fc31",
+    "raspehr-3d/assets/css/prototype.css": "7d37fb47d7c96a4f1ef3265395708fd64509771a4ec98198aebd6433e6bab486"
+  }
+}

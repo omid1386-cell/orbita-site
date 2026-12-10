@@ -1,0 +1,217 @@
+/* RASPEHR / P3 v1.2.0 — mobile Bottom Sheet and explorer. 2026-12-10
+ * Loaded AFTER existing V20/V22/V24 and P0/P1. Mobile only; no engine changes.
+ * All marker, layer, filter and dossier IDs remain untouched.
+ */
+@media (max-width:700px){
+  body.mobile-sheet-ready .stage-panel{
+    --sheet-collapsed-height:90px;
+    --sheet-half-height:52dvh;
+    --sheet-full-height:calc(100dvh - max(8px,env(safe-area-inset-top,0px)));
+    border:1px solid rgba(148,192,205,.33);
+    border-bottom:0;
+    border-radius:22px 22px 0 0;
+    background:linear-gradient(170deg,#0d2739 0%,#061827 100%);
+    box-shadow:0 -16px 44px rgba(0,6,16,.58);
+    isolation:isolate;
+    overscroll-behavior:contain;
+    transition:height .24s cubic-bezier(.22,.72,.2,1);
+  }
+  body.mobile-sheet-ready .stage-panel[data-sheet-dragging="true"],
+  body.mobile-sheet-ready .stage4-dossier-overlay[data-sheet-dragging="true"]{
+    height:var(--rs3-drag-height)!important;
+    transition:none!important;
+  }
+  body.mobile-sheet-ready .mobile-sheet-header{
+    display:flex;flex-direction:column;flex:none;
+    padding:0 13px 7px;
+    gap:0;
+    background:linear-gradient(180deg,rgba(16,43,60,.99),rgba(10,31,46,.99));
+    border-bottom:1px solid rgba(137,175,193,.22);
+  }
+  body.mobile-sheet-ready .stage-panel[data-mobile-snap="collapsed"] .mobile-sheet-header{
+    padding-bottom:calc(7px + env(safe-area-inset-bottom,0px));
+    border-bottom:0;
+  }
+  body.mobile-sheet-ready .mobile-sheet-handle{
+    display:flex;align-items:center;justify-content:center;
+    width:100%;height:38px;min-height:38px;flex:none;
+    margin:0;padding:0;background:transparent;border:0;box-shadow:none;
+    touch-action:none;cursor:ns-resize;
+    -webkit-tap-highlight-color:transparent;
+  }
+  body.mobile-sheet-ready .mobile-sheet-handle span{
+    width:43px;height:5px;border-radius:20px;
+    background:#99b8c9;
+    box-shadow:0 1px 6px rgba(0,0,0,.22);
+    transition:background-color .15s,width .15s;
+  }
+  body.mobile-sheet-ready .mobile-sheet-handle:active span,
+  body.mobile-sheet-ready .stage-panel[data-sheet-dragging="true"] .mobile-sheet-handle span{
+    width:53px;background:#efcb8b;
+  }
+  body.mobile-sheet-ready .mobile-sheet-headline{
+    display:flex;align-items:center;justify-content:space-between;
+    flex:none;min-height:45px;gap:10px;
+    touch-action:none;
+    user-select:none;
+    -webkit-user-select:none;
+  }
+  body.mobile-sheet-ready .mobile-sheet-caption{
+    display:grid;align-content:center;gap:2px;min-width:0;flex:1;
+  }
+  body.mobile-sheet-ready #mobileSheetTitle{
+    display:block;color:#f6ecd8;font-size:14px;font-weight:750;
+    line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  }
+  body.mobile-sheet-ready #mobileSheetHint{
+    display:block;color:#a9c3cf;font-size:10px;line-height:1.55;
+    overflow:hidden;white-space:nowrap;text-overflow:ellipsis;
+  }
+  body.mobile-sheet-ready .atlas-mobile-snap-actions{
+    display:flex;align-items:center;gap:7px;flex:none;
+  }
+  body.mobile-sheet-ready .atlas-mobile-snap-actions button{
+    display:grid;place-items:center;
+    width:44px;height:44px;min-width:44px;min-height:44px;
+    padding:0;border-radius:12px;
+    border:1px solid rgba(157,190,205,.29);
+    background:rgba(25,56,72,.75);
+    box-shadow:none;color:#f1e6cc;
+    touch-action:manipulation;
+  }
+  body.mobile-sheet-ready .atlas-mobile-snap-actions button svg{
+    width:20px;height:20px;fill:none;stroke:currentColor;
+    stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;
+    transition:transform .18s;
+  }
+  body.mobile-sheet-ready .stage-panel[data-mobile-snap="full"] #mobileSheetMaximize svg{transform:rotate(180deg)}
+  body.mobile-sheet-ready .stage-panel[data-mobile-snap="collapsed"] #mobileSheetMinimize{display:none!important}
+  body.mobile-sheet-ready .stage-panel[data-mobile-snap="collapsed"] #mobileSheetMaximize{
+    border-color:rgba(235,180,78,.46);color:#ffe0a1;background:rgba(173,118,31,.16);
+  }
+  body.mobile-sheet-ready .mobile-sheet-snap-buttons{display:none!important}
+  body.mobile-sheet-ready .mobile-sheet-tabs{
+    display:grid;grid-template-columns:repeat(5,minmax(0,1fr));
+    gap:4px;min-width:0;margin:9px 0 0;
+    direction:rtl;
+  }
+  body.mobile-sheet-ready .mobile-sheet-tabs button{
+    position:relative;display:flex;flex-direction:column;align-items:center;
+    justify-content:center;gap:3px;
+    min-width:0;width:100%;min-height:55px;
+    padding:6px 1px;border-radius:11px;
+    border:1px solid transparent;
+    background:transparent;box-shadow:none;
+    color:#b4cbd8;font-size:10px;font-weight:600;
+    letter-spacing:0;line-height:1.35;white-space:nowrap;
+    touch-action:manipulation;
+  }
+  body.mobile-sheet-ready .mobile-sheet-tabs button svg{
+    display:block;width:18px;height:18px;flex:none;
+    fill:none;stroke:currentColor;stroke-width:1.7;
+    stroke-linecap:round;stroke-linejoin:round;
+  }
+  body.mobile-sheet-ready .mobile-sheet-tabs button span{
+    max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:clip;
+  }
+  body.mobile-sheet-ready .mobile-sheet-tabs button.is-active{
+    border-color:rgba(235,180,78,.35);
+    background:rgba(224,183,103,.13);color:#ffe6b1;
+  }
+  body.mobile-sheet-ready .mobile-sheet-tabs button:disabled{
+    opacity:.47;cursor:not-allowed;
+  }
+  body.mobile-sheet-ready .stage-panel[data-mobile-snap="collapsed"] .mobile-sheet-tabs{display:none!important}
+  body.mobile-sheet-ready .mobile-sheet-body{
+    display:block;min-height:0;flex:1;
+    overflow-y:auto;overflow-x:hidden;
+    padding:13px max(13px,env(safe-area-inset-right,0px))
+      calc(18px + env(safe-area-inset-bottom,0px))
+      max(13px,env(safe-area-inset-left,0px));
+    scrollbar-width:thin;
+    overscroll-behavior-y:contain;
+    -webkit-overflow-scrolling:touch;
+    touch-action:pan-y;
+  }
+  body.mobile-sheet-ready .stage-panel[data-mobile-snap="collapsed"] .mobile-sheet-body{
+    visibility:hidden;overflow:hidden;padding:0;
+    pointer-events:none;
+  }
+  /* In the first expanded view, show useful current-hemisphere places immediately. */
+  body.mobile-sheet-ready .stage-panel[data-mobile-tab="filters"][data-mobile-snap="half"] .atlas-discover-intro{display:none!important}
+  body.mobile-sheet-ready .atlas-discover-visible{
+    padding:12px;border-radius:13px;
+    background:rgba(10,34,50,.63);border-color:rgba(129,172,192,.24);
+  }
+  body.mobile-sheet-ready .atlas-discover-heading{margin-bottom:10px}
+  body.mobile-sheet-ready .atlas-discover-heading strong{color:#f7d49b;font-size:13px}
+  body.mobile-sheet-ready .atlas-discover-result{
+    min-height:54px;border-radius:11px;
+    border-color:rgba(132,182,199,.22);
+    background:#102f42;
+  }
+  body.mobile-sheet-ready .atlas-section .stage3-search input,
+  body.mobile-sheet-ready .atlas-section .stage3-search select{
+    min-height:48px;font-size:16px; /* prevents iOS input auto-zoom */
+  }
+  body.mobile-sheet-ready .stage-panel[data-mobile-tab="place"] .mobile-selected-slot{
+    display:block;min-width:0;
+  }
+  body.mobile-sheet-ready .mobile-selected-slot .selected-location-card{
+    display:block;position:relative;inset:auto;max-width:100%;width:100%;
+    max-height:none;overflow:visible;padding:12px;
+    border-radius:13px;background:rgba(8,28,44,.55);
+    border:1px solid rgba(214,179,117,.26);
+    box-shadow:none;backdrop-filter:none;
+  }
+  body.mobile-sheet-ready .mobile-selected-slot .selected-location-card[hidden]{display:none!important}
+  body.mobile-sheet-ready .selected-location-head strong{font-size:15px;line-height:1.5}
+  body.mobile-sheet-ready .selected-location-actions button{min-height:44px!important}
+  body.mobile-sheet-ready .mobile-sheet-tabs button:focus-visible,
+  body.mobile-sheet-ready .mobile-sheet-handle:focus-visible,
+  body.mobile-sheet-ready .atlas-mobile-snap-actions button:focus-visible{
+    outline:2px solid #f1cc87;outline-offset:2px;
+  }
+  body.mobile-sheet-ready.rs3-keyboard-open .stage-panel{
+    bottom:var(--rs3-keyboard-inset,0px);
+    max-height:var(--rs3-vv-height,100dvh);
+  }
+  body.mobile-sheet-ready.rs3-keyboard-open .stage-panel[data-mobile-snap="full"]{
+    height:calc(var(--rs3-vv-height,100dvh) - 8px);
+  }
+  /* Dossier sheet uses the same comfortable gesture target, not the page scroll. */
+  body.mobile-sheet-ready .mobile-dossier-bar{padding:0 12px 7px;gap:1px}
+  body.mobile-sheet-ready .mobile-dossier-snap-buttons{
+    display:flex;gap:5px;align-self:stretch;justify-content:center;
+  }
+  body.mobile-sheet-ready .mobile-dossier-snap-buttons button{
+    flex:1;min-height:42px;border-radius:10px;font-size:11px;
+    background:rgba(25,55,73,.78);border:1px solid rgba(144,181,201,.21);
+  }
+  body.mobile-sheet-ready .mobile-dossier-snap-buttons button.is-active{
+    background:rgba(224,181,106,.16);border-color:rgba(232,193,125,.47);
+    color:#ffe7ba;
+  }
+}
+@media(max-width:700px) and (max-width:350px){
+  body.mobile-sheet-ready .mobile-sheet-header{padding-inline:9px}
+  body.mobile-sheet-ready .mobile-sheet-tabs{gap:2px}
+  body.mobile-sheet-ready .mobile-sheet-tabs button{font-size:9px;padding-inline:0}
+  body.mobile-sheet-ready .mobile-sheet-tabs button svg{width:17px;height:17px}
+  body.mobile-sheet-ready .mobile-sheet-caption small{font-size:9px}
+}
+@media(max-width:700px) and (orientation:landscape) and (max-height:520px){
+  body.mobile-sheet-ready .stage-panel{
+    --sheet-half-height:75dvh;
+    --sheet-full-height:calc(100dvh - 6px);
+  }
+  body.mobile-sheet-ready .mobile-sheet-handle{height:30px;min-height:30px}
+  body.mobile-sheet-ready .mobile-sheet-tabs button{min-height:46px;flex-direction:row;gap:5px}
+  body.mobile-sheet-ready .mobile-sheet-tabs button svg{width:15px;height:15px}
+  body.mobile-sheet-ready .stage-panel[data-mobile-snap="half"] .mobile-sheet-body{padding-top:10px}
+}
+@media(prefers-reduced-motion:reduce){
+  body.mobile-sheet-ready .stage-panel,
+  body.mobile-sheet-ready .mobile-sheet-handle span,
+  body.mobile-sheet-ready .atlas-mobile-snap-actions button svg{transition:none!important}
+}

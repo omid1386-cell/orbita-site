@@ -21,7 +21,7 @@ with sync_playwright() as p:
   if k.startswith('data/') and (root/k).is_file():return json.loads((root/k).read_text('utf8'))
   raise ValueError('unavailable:'+k)
  page.expose_function('readRaspehrJson',loadfile)
- page.evaluate('''()=>{window.fetch=async u=>{const url=String(u);if(!url.startsWith('data/'))throw Error('offline');try{const obj=await window.readRaspehrJson(url);return{ok:true,status:200,json:async()=>obj};}catch(e){return{ok:false,status:404,json:async()=>null};}}}''')
+ page.evaluate('''()=>{window.__fetches=[];window.fetch=async u=>{const url=String(u);window.__fetches.push(url);if(!url.startsWith('data/'))throw Error('offline:'+url);try{const obj=await window.readRaspehrJson(url);return{ok:true,status:200,json:async()=>obj,arrayBuffer:async()=>new ArrayBuffer(0)};}catch(e){return{ok:false,status:404,json:async()=>null,arrayBuffer:async()=>new ArrayBuffer(0)};}}}''')
  # MapLibre not instantiated in profile-only mode; none of these dependencies are needed.
  for path in ['assets/js/app.js','assets/js/media-bank.js','assets/js/media-gallery.js']:
   page.add_script_tag(content=(root/path).read_text('utf8'))
@@ -30,8 +30,8 @@ with sync_playwright() as p:
  assert page.locator('#map canvas').count()==0
  print('APP LOADED NO MAP; errors:',errors[:3])
  tests=[]
- for kind,layer,id_,cat in [('company','agency','nasa','agency'),('site','sites','ksc39a','site'),('recovery','recoveries',None,'recovery')]:
-  info=page.evaluate('''async cfg=>{const ok=await window.retryLayer(cfg.layer);if(!ok)throw Error('failed layer '+cfg.layer);const rows=cfg.kind==='company'?window.DATA.companies:cfg.kind==='site'?window.DATA.sites:window.DATA.recoveries;const row=cfg.id ? rows.find(x=>x.id===cfg.id):rows[0];if(!row)throw Error('missing record');window.openDetail({kind:cfg.kind,cat:cfg.cat,o:row}); return {id:row.id,fa:row.fa,rows:rows.length};}''',{'kind':kind,'layer':layer,'id':id_,'cat':cat})
+ for kind,source,id_,cat in [('company','data/companies_agency.json','nasa','agency'),('site','data/sites.json','ksc39a','site'),('recovery','data/recovery_sites.json',None,'recovery')]:
+  info=page.evaluate('''async cfg=>{const data=await window.readRaspehrJson(cfg.source);const rows=cfg.kind==='recovery'?data.sites:data;const row=cfg.id?rows.find(x=>String(x.id)===cfg.id):rows[0];if(!row)throw Error('missing record');if(!window.RASPEHR_PROFILE_HYDRATE_RECORD(cfg.kind,cfg.cat,row))throw Error('record hydration rejected');window.openDetail({kind:cfg.kind,cat:cfg.cat,o:row});return {id:row.id,fa:row.fa,sourceRows:rows.length};}''',{'kind':kind,'source':source,'id':id_,'cat':cat})
   page.wait_for_selector('#detail.open',timeout=15000)
   heading=page.locator('#detail .d-title').first.inner_text() if page.locator('#detail .d-title').count()>0 else '<none>'
   tabs=page.locator('#detail .site-tab-btn').count()
@@ -49,5 +49,10 @@ with sync_playwright() as p:
  print('country',page.locator('#detail .d-title').first.inner_text(),'tabs',page.locator('#detail .country-profile-tab').count())
  print('JS errors',errors[:12])
  assert not errors,errors
+ fetched=page.evaluate('window.__fetches')
+ assert not any('companies_agency.json' in u or 'sites.json' in u or 'recovery_sites.json' in u for u in fetched),f'primary dossier file was fetched again: {fetched}'
+ assert not any('ll.thespacedevs.com' in u for u in fetched),f'profile-only iframe attempted live API polling: {fetched}'
+ assert any('upcoming.json' in u for u in fetched),'static upcoming data for site dossiers must remain available'
+ print('PROFILE-ONLY FETCHES',fetched)
  browser.close()
 print('STAGE4 DOM RENDERER TEST PASS')

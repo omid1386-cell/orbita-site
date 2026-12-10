@@ -1,0 +1,87 @@
+[
+  {
+    "test": "no duplicate IDs",
+    "passed": true,
+    "details": "152 IDs"
+  },
+  {
+    "test": "P4 stylesheet ordered last",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "5 SVG desktop nav tabs",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "5 SVG mobile nav tabs",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "legacy functional controls preserved",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "no remote script/style/font dependencies in 3D",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "3D HTML asset references resolve in full snapshot",
+    "passed": true,
+    "details": "[]"
+  },
+  {
+    "test": "CSS parser atlas-controls-20261210.css",
+    "passed": true,
+    "details": "errors=0"
+  },
+  {
+    "test": "CSS parser atlas-sheet-p3-v120.css",
+    "passed": true,
+    "details": "errors=0"
+  },
+  {
+    "test": "CSS parser atlas-visual-p4-v130.css",
+    "passed": true,
+    "details": "errors=0"
+  },
+  {
+    "test": "P4 reduced-motion coverage",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "P4 small-landscape fix",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "2D root profile embed guard",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "2D root keeps 2D page and map tags",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "JS file nonempty app.js",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "JS file nonempty raspehr-profile-bridge.js",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "JS file nonempty entity-stage4-dossier.js",
+    "passed": true,
+    "details": ""
+  }
+]

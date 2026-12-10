@@ -1,0 +1,261 @@
+/* RASPEHR 3D | P4 visual system | V1.3.0 | 2026-12-10
+   Final visual layer AFTER P1 and P3. Only 3D surface; no 2D map overrides.
+   Original IDs, marker hit zones, canvas geometry, and functional bindings remain intact.
+   Theme: deep navy / restrained teal (#007d91) / warm gold (#ebb40f).
+*/
+:root {
+  --rs-ui-bg:#071724;
+  --rs-ui-panel:#0c2433;
+  --rs-ui-panel-raised:#132e40;
+  --rs-ui-line:rgba(150,193,210,.23);
+  --rs-ui-line-strong:rgba(150,193,210,.42);
+  --rs-ui-white:#f5f8fa;
+  --rs-ui-muted:#b3cad6;
+  --rs-ui-quiet:#8eabba;
+  --rs-ui-teal:#007d91;
+  --rs-ui-teal-bright:#53bdcb;
+  --rs-ui-gold:#ebb40f;
+  --rs-ui-gold-text:#f5d58c;
+  --rs-ui-focus:#ffd77f;
+  --rs-ui-radius:14px;
+  --rs-ui-shadow:0 16px 38px rgba(0,5,13,.34);
+  color-scheme:dark;
+}
+/* Typography and consistent surface primitives. */
+.app-shell, .stage4-dossier-overlay { font-family:Tahoma,'Segoe UI',system-ui,sans-serif; }
+.app-shell { color:var(--rs-ui-white); }
+.app-shell button, .stage4-dossier-overlay button { font-family:inherit; letter-spacing:normal; }
+.app-shell button:disabled { cursor:not-allowed; }
+.app-shell :is(button,a,input,select,summary):focus-visible,
+.stage4-dossier-overlay :is(button,a):focus-visible {
+  outline:2px solid var(--rs-ui-focus);
+  outline-offset:2px;
+}
+.stage-panel {
+  background:linear-gradient(177deg,#102b3a,#081b29 53%,#071724);
+  border-color:var(--rs-ui-line);
+}
+.stage-panel .atlas-panel-header { padding:18px 17px 16px; }
+.stage-panel .atlas-brand-symbol {
+  width:42px;height:42px;border-radius:13px;
+  background:linear-gradient(145deg,rgba(0,125,145,.19),rgba(7,23,36,.16));
+  border:1px solid rgba(85,189,203,.42);color:#8be1e6;
+  box-shadow:none;
+}
+.stage-panel .atlas-brand-symbol svg {width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+.stage-panel .atlas-panel-identity strong {color:var(--rs-ui-white);font-size:15px;line-height:1.5;}
+.stage-panel .atlas-panel-identity bdi {color:var(--rs-ui-gold-text);font-size:10px;}
+.stage-panel .atlas-panel-identity small {color:var(--rs-ui-muted);font-size:11px;}
+.stage-panel .atlas-icon-btn {width:42px;height:42px;min-width:42px;min-height:42px;border-radius:12px;background:var(--rs-ui-panel-raised);border-color:var(--rs-ui-line-strong);}
+/* Desktop section navigation: same five-view vocabulary as mobile. */
+.stage-panel .atlas-desktop-nav {gap:5px;padding:0 13px 13px;border-color:var(--rs-ui-line);}
+.stage-panel .atlas-desktop-nav button {
+  display:flex;flex-direction:column;gap:5px;min-height:61px;
+  border:1px solid transparent;border-radius:12px;
+  background:rgba(255,255,255,.025);color:var(--rs-ui-muted);
+  font-size:11px;font-weight:650;line-height:1.25;
+}
+.stage-panel .atlas-desktop-nav button svg {
+  display:block;width:18px;height:18px;flex:none;
+  fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;
+}
+.stage-panel .atlas-desktop-nav button.is-active {
+  border-color:rgba(235,180,15,.48);
+  background:rgba(235,180,15,.105);color:var(--rs-ui-gold-text);
+  box-shadow:inset 0 0 0 1px rgba(235,180,15,.035);
+}
+.stage-panel .atlas-desktop-nav button:hover:not(:disabled),
+.stage-panel .mobile-sheet-tabs button:hover:not(:disabled) {
+  background:rgba(83,189,203,.09);
+}
+.stage-panel .atlas-desktop-nav button:disabled {opacity:.42;}
+.stage-panel .mobile-sheet-body {scrollbar-color:#526c7c transparent;}
+/* Section headers, input controls, actions and discover list. */
+.stage-panel .atlas-section-title {margin-bottom:14px;align-items:center;}
+.stage-panel .atlas-section-title h2 {color:var(--rs-ui-white);font-size:16px;font-weight:740;line-height:1.65;}
+.stage-panel .atlas-section-title small {color:var(--rs-ui-gold-text);}
+.stage-panel .atlas-section-glyph {border-color:var(--rs-ui-line);background:rgba(0,125,145,.1);color:#83d1dd;}
+.stage-panel .atlas-section .stage3-search :is(input,select) {
+  min-height:46px;border:1px solid #426276;background:#071c2a;
+  color:var(--rs-ui-white);border-radius:12px;
+}
+.stage-panel .atlas-section .stage3-search input::placeholder {color:#9db5c3;}
+.stage-panel .atlas-section :is(.entity-result,.atlas-discover-result,.legend-item,.option-grid label),
+.stage-panel .atlas-disclosure {border-color:var(--rs-ui-line);}
+.stage-panel .atlas-section :is(.entity-result,.atlas-discover-result):hover {border-color:rgba(83,189,203,.6);background:#19384a;}
+.stage-panel .atlas-discover-visible {
+  border:1px solid var(--rs-ui-line);background:rgba(5,24,38,.53);
+  border-radius:var(--rs-ui-radius);
+}
+.stage-panel .atlas-discover-heading strong {color:var(--rs-ui-gold-text);}
+.stage-panel .atlas-discover-heading small, .stage-panel .atlas-discover-footnote {color:var(--rs-ui-muted);}
+.stage-panel .atlas-discover-result {background:#102e3d;box-shadow:none;}
+.stage-panel .atlas-discover-result-copy strong {color:var(--rs-ui-white);}
+.stage-panel .atlas-discover-result-copy small {color:var(--rs-ui-muted);}
+.stage-panel .atlas-disclosure {border-radius:12px;background:rgba(18,45,63,.38);}
+.stage-panel .atlas-disclosure>summary {color:#e7f0f4;}
+.stage-panel .atlas-disclosure>summary::after {color:var(--rs-ui-gold-text);}
+.stage-panel .atlas-section .option-grid label:has(input:checked),
+.stage-panel .atlas-layers-panel .legend-item:has(input:checked) {
+  border-color:rgba(83,189,203,.56);background:rgba(0,125,145,.12);
+}
+.stage-panel :is(input[type=checkbox],input[type=radio]) {accent-color:#33a9b8;}
+.stage-panel button:active:not(:disabled) {filter:brightness(1.13);}
+/* Map overlays: quiet, information-first, consistent rhythm. */
+.globe-panel .stage6-brand {font-weight:700;color:#f5f8fa;text-shadow:0 2px 10px rgba(0,0,0,.65);}
+.globe-panel .stage6-brand-orbit {color:var(--rs-ui-gold-text);filter:none;}
+.globe-panel .stage6-scene-meta {
+  border-color:rgba(118,179,199,.25);background:rgba(6,24,38,.78);
+  border-radius:12px;color:#c5dce6;box-shadow:none;
+}
+.globe-panel .stage6-live-dot {color:#e9e2d3;}
+.globe-panel .stage6-live-dot::before {background:#5ad4ba;box-shadow:0 0 0 3px rgba(90,212,186,.12);}
+.globe-panel .atlas-globe-toolbar .atlas-globe-tool,
+.globe-panel .mobile-map-shortcuts button {
+  background:#0f2a3b;border-color:var(--rs-ui-line);color:var(--rs-ui-white);
+  box-shadow:none;transition:background-color .13s,border-color .13s,transform .13s;
+}
+.globe-panel .atlas-globe-toolbar .atlas-globe-tool:active:not(:disabled),
+.globe-panel .mobile-map-shortcuts button:active:not(:disabled) {transform:scale(.96);}
+.globe-panel .atlas-zoom-tools {
+  background:rgba(8,28,43,.91);border:1px solid var(--rs-ui-line-strong);
+  border-radius:16px;box-shadow:0 7px 23px rgba(0,0,0,.32);
+}
+.globe-panel .atlas-globe-toolbar .atlas-map-return {
+  background:rgba(9,29,43,.96);border:1px solid rgba(235,180,15,.48);
+  color:var(--rs-ui-gold-text);font-weight:650;
+}
+.globe-panel .mobile-map-shortcuts button svg {color:#83d1dd;}
+.globe-panel .atlas-map-notice {
+  background:rgba(10,36,51,.96);color:#ecf3f6;
+  border:1px solid rgba(83,189,203,.47);
+  border-radius:12px;box-shadow:var(--rs-ui-shadow);
+}
+/* Selected location information hierarchy, buttons and metadata. */
+.globe-panel .selected-location-card,
+.mobile-selected-slot .selected-location-card {
+  background:linear-gradient(170deg,#102c3d,#071d2b);
+  border:1px solid rgba(124,186,203,.47);
+  border-radius:16px;box-shadow:var(--rs-ui-shadow);
+  color:var(--rs-ui-white);
+}
+.selected-location-card .selected-location-title small {color:var(--rs-ui-gold-text);font-size:11px;}
+.selected-location-card .selected-location-title strong {color:#fff;font-size:16px;line-height:1.6;}
+.selected-location-card .selected-location-title span {color:var(--rs-ui-muted);}
+.selected-location-card :is(.selected-location-place,.selected-location-category) {color:#d2e2e9;line-height:1.75;}
+.selected-location-card .atlas-position-status {border-radius:10px;border-color:var(--rs-ui-line);background:rgba(6,27,40,.65);}
+.selected-location-card .atlas-position-label {color:var(--rs-ui-gold-text);}
+.selected-location-card #selectedLocationClose {min-width:40px;min-height:40px;width:40px;height:40px;border-radius:11px;background:#19394a;border-color:var(--rs-ui-line-strong);}
+.selected-location-card .selected-location-actions {gap:8px;}
+.selected-location-card .selected-location-actions button {min-height:46px;border-radius:11px;font-size:12px;font-weight:650;}
+.selected-location-card .selected-location-primary {
+  background:#08798b;border:1px solid #51bfcc;color:#fff;
+  box-shadow:0 5px 18px rgba(0,125,145,.2);
+}
+.selected-location-card .selected-location-primary:hover:not(:disabled) {background:#0a8d9c;}
+.selected-location-card #selectedLocationFocus {background:#1b3545;border-color:var(--rs-ui-line-strong);color:#ebf4f6;}
+.selected-location-card .atlas-nearby {border-color:rgba(83,189,203,.35);background:rgba(0,125,145,.075);}
+.selected-location-card .atlas-nearby-heading strong {color:#e5edf0;}
+.selected-location-card .atlas-nearby-item {background:#102e40;border-color:var(--rs-ui-line);}
+.selected-location-card .atlas-nearby-item:hover {border-color:#67c5d1;background:#17394b;}
+.selected-location-card .atlas-place-photo-wrap {border-radius:11px;overflow:hidden;}
+.selected-location-card .atlas-place-utility-details>summary,
+.selected-location-card .atlas-place-details>summary,
+.selected-location-card .atlas-external-maps>summary {min-height:44px;color:#dbe9ed;}
+.selected-location-card .atlas-image-unavailable {color:var(--rs-ui-muted);}
+/* Dossier: recognizable modal above the atlas, readable header and loading state. */
+.stage4-dossier-overlay {background:#071a28;border-color:rgba(235,180,15,.32);}
+.stage4-dossier-head {
+  background:#0d2939;border-bottom:1px solid var(--rs-ui-line);
+  gap:12px;padding:13px 17px;
+}
+.stage4-dossier-title {min-width:0;}
+.stage4-dossier-title small {color:var(--rs-ui-gold-text);font-size:11px;}
+.stage4-dossier-title strong {color:var(--rs-ui-white);font-weight:750;line-height:1.6;}
+#dossierClose {
+  background:#17384b;border:1px solid rgba(160,200,213,.35);
+  border-radius:11px;color:#f6f8fa;min-height:44px;padding:10px 12px;
+}
+#dossierStatus {margin:0;color:#d7e6ed;background:rgba(0,125,145,.07);border-bottom:1px solid rgba(83,189,203,.19);}
+.stage4-dossier-overlay #dossierFrame {background:#071a28;}
+/* Mobile: stable visual rhythm; P3 owns the sheet mechanics. */
+@media(max-width:700px) {
+  body.mobile-sheet-ready .stage-panel {
+    background:linear-gradient(180deg,#0f2a3a,#071b29);
+    border-color:rgba(125,181,202,.42);
+    box-shadow:0 -12px 38px rgba(0,5,14,.49);
+  }
+  body.mobile-sheet-ready .mobile-sheet-header {
+    background:linear-gradient(180deg,#102d3d,#092333);
+    border-bottom-color:var(--rs-ui-line);
+  }
+  body.mobile-sheet-ready #mobileSheetTitle {color:var(--rs-ui-white);font-size:14px;}
+  body.mobile-sheet-ready #mobileSheetHint {color:#b5cbd5;font-size:10px;}
+  body.mobile-sheet-ready .mobile-sheet-handle span {background:#92b8c4;}
+  body.mobile-sheet-ready .mobile-sheet-tabs button {
+    color:#bcd1dc;border-radius:11px;
+  }
+  body.mobile-sheet-ready .mobile-sheet-tabs button.is-active {
+    background:rgba(0,125,145,.22);border-color:rgba(83,189,203,.53);
+    color:#a8e6eb;
+  }
+  body.mobile-sheet-ready .mobile-sheet-tabs button.is-active::after {
+    content:'';position:absolute;bottom:2px;left:36%;right:36%;height:2px;
+    border-radius:2px;background:#60c3ce;
+  }
+  body.mobile-sheet-ready .mobile-sheet-tabs button:disabled {opacity:.42;}
+  body.mobile-sheet-ready .atlas-mobile-snap-actions button {
+    background:#173748;border-color:rgba(125,181,202,.42);
+    color:#edf4f6;
+  }
+  body.mobile-sheet-ready .mobile-selected-slot .selected-location-card {
+    box-shadow:none;padding:12px;
+  }
+  body.mobile-sheet-ready .mobile-sheet-body {padding-top:12px;}
+  body.mobile-sheet-ready .globe-panel .mobile-map-shortcuts button {
+    border-radius:13px;font-size:11px;font-weight:650;
+    background:rgba(12,39,55,.94);
+  }
+  body.mobile-sheet-ready .globe-panel .stage6-brand {font-size:12px;color:#f1f6f9;}
+  body.mobile-sheet-ready .mobile-dossier-snap-buttons button {
+    border-color:var(--rs-ui-line);background:#133145;color:#cfdee8;
+  }
+  body.mobile-sheet-ready .mobile-dossier-snap-buttons button.is-active {
+    border-color:rgba(83,189,203,.52);
+    background:rgba(0,125,145,.21);color:#aee7ed;
+  }
+  .stage4-dossier-head {padding:10px 12px;}
+  #dossierClose {font-size:12px;}
+}
+@media(max-width:360px) {
+  body.mobile-sheet-ready .globe-panel .mobile-map-shortcuts button {gap:4px;font-size:10px;padding-inline:3px;}
+  body.mobile-sheet-ready .mobile-sheet-tabs button {font-size:9px;}
+  body.mobile-sheet-ready .selected-location-actions {flex-wrap:wrap;}
+  body.mobile-sheet-ready .selected-location-actions button {flex:1 1 125px;}
+}
+@media(prefers-reduced-motion:reduce) {
+  .app-shell .atlas-section,.globe-panel .atlas-globe-toolbar .atlas-globe-tool,
+  .globe-panel .mobile-map-shortcuts button {animation:none!important;transition:none!important;}
+}
+@media(forced-colors:active) {
+  .app-shell button:focus-visible,.stage4-dossier-overlay button:focus-visible{outline:2px solid Highlight;}
+  .stage-panel .atlas-desktop-nav button.is-active,
+  body.mobile-sheet-ready .mobile-sheet-tabs button.is-active {border:2px solid Highlight;}
+}
+/* Brand is a direct child of .app-shell, not .globe-panel. */
+.app-shell > .stage6-brand {color:#f5f8fa;font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,.66);}
+.app-shell > .stage6-brand .stage6-brand-orbit {color:var(--rs-ui-gold-text);filter:none;}
+@media(max-width:700px){
+  body.mobile-sheet-ready .app-shell > .stage6-brand {
+    top:calc(13px + env(safe-area-inset-top,0px));
+    left:13px;right:auto;inset-inline-start:auto;inset-inline-end:auto;
+    font-size:12px;z-index:14;
+  }
+}
+/* P5 verified compact landscape: protect visible map area and 44px touch targets.
+   The brand is a child of app-shell, so legacy globe-panel selectors miss it. */
+@media(max-width:700px) and (orientation:landscape) and (max-height:520px){
+  body.mobile-sheet-ready .app-shell > .stage6-brand {display:none;}
+  body.mobile-sheet-ready .stage-panel {--sheet-half-height:53dvh;}
+  body.mobile-sheet-ready .stage-panel .mobile-sheet-tabs button {min-height:44px;padding-block:7px;}
+}

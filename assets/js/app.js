@@ -4190,15 +4190,16 @@
   function loadSiteUpcomingData() {
     fetch("data/upcoming.json?v=" + (window.ORBITA_V || "1"))
       .then(function (r) { if (!r.ok) throw new Error("upcoming data unavailable"); return r.json(); })
-      .then(function (j) { UPC.data = j; syncUpcomingLive(); })
+      .then(function (j) { UPC.data = j; if (!window.RASPEHR_PROFILE_EMBEDDED) syncUpcomingLive(); })
       .catch(function (e) { console.warn("upcoming:", e.message); });
     fetch("data/upcoming_landings.json?v=" + (window.ORBITA_V || "1"))
       .then(function (r) { if (!r.ok) throw new Error("upcoming landings unavailable"); return r.json(); })
-      .then(function (j) { UPL.data = j; renderNextLandingAnnouncement(); })
-      .catch(function (e) { console.warn("upcoming landings:", e.message); hideLandingBar(); });
+      .then(function (j) { UPL.data = j; if (!window.RASPEHR_PROFILE_EMBEDDED) renderNextLandingAnnouncement(); })
+      .catch(function (e) { console.warn("upcoming landings:", e.message); if (!window.RASPEHR_PROFILE_EMBEDDED) hideLandingBar(); });
   }
 
   function syncUpcomingLive() {
+    if (window.RASPEHR_PROFILE_EMBEDDED) return;
     try {
       var c = localStorage.getItem("upcSyncV1");
       if (c) {
@@ -11702,7 +11703,11 @@
   /* ================= boot: local map first, core data in parallel, optional data on demand ================= */
   var LAYER_STATE = { sites: "idle", recoveries: "idle" };
   var LAYER_PROMISES = Object.create(null);
-  function refreshMapUI() { buildLayerBar(); renderMarkers(); renderList(); }
+  function refreshMapUI() {
+    // Profile-only iframe has no map renderer; avoid rebuilding hidden map DOM.
+    if (window.RASPEHR_PROFILE_EMBEDDED) return;
+    buildLayerBar(); renderMarkers(); renderList();
+  }
   function loadLayer(key, url, assign, after) {
     if (LAYER_STATE[key] === "ready") return Promise.resolve(true);
     if (LAYER_PROMISES[key]) return LAYER_PROMISES[key];
@@ -11859,6 +11864,34 @@
     if (COMPANY_CATEGORY_FILES[k]) return loadCompanyCategory(k);
     if (BOOT_LOADERS[k]) return BOOT_LOADERS[k]();
   };
+  // The 3D parent may send the already-fetched canonical row. Hydrate only that
+  // row; do not mark its whole category/layer as loaded. Related records still
+  // use the original lazy loaders when a visitor follows a cross-link.
+  window.RASPEHR_PROFILE_HYDRATE_RECORD = function (kind, category, row) {
+    if (!window.RASPEHR_PROFILE_EMBEDDED || !row || typeof row !== "object" || row.id == null) return false;
+    var id = String(row.id);
+    if (!id || id.length > 180) return false;
+    if (kind === "company") {
+      if (!COMPANY_CATEGORY_FILES[category]) return false;
+      var belongs = row.cat === category || (Array.isArray(row.secondary_categories) && row.secondary_categories.indexOf(category) >= 0);
+      if (!belongs) return false;
+      var companyIndex = (DATA.companies || []).findIndex(function (item) { return item && String(item.id) === id; });
+      if (companyIndex >= 0) DATA.companies[companyIndex] = row;
+      else DATA.companies.push(row);
+      return true;
+    }
+    if (kind === "site") {
+      DATA.sites = (DATA.sites || []).filter(function (item) { return item && String(item.id) !== id; });
+      DATA.sites.push(row);
+      return true;
+    }
+    if (kind === "recovery") {
+      DATA.recoveries = (DATA.recoveries || []).filter(function (item) { return item && String(item.id) !== id; });
+      DATA.recoveries.push(row);
+      return true;
+    }
+    return false;
+  };
   // Stage 05 adapter lives inside the existing app closure, with access to the
   // real MapLibre map, layer filters and canonical dossier renderer.
   if (!window.RASPEHR_PROFILE_EMBEDDED) window.RaspehrStage5MapAdapter = {
@@ -11900,8 +11933,8 @@
   };
   applyI18n();
   initLogoZoom();
-  initLayerPanelControls();
   if (!window.RASPEHR_PROFILE_EMBEDDED) {
+    initLayerPanelControls();
     // The original 2D app follows its unmodified boot path.
     initMap(); buildLayerBar(); renderList();
     var initialMapLoads = [];
@@ -11916,8 +11949,8 @@
     });
   } else {
     // The dossier iframe renders the *same* original profiles and media, but
-    // intentionally does not initialize another MapLibre/WebGL renderer.
-    buildLayerBar();
+    // intentionally skips map controls, a second map renderer, and live API polling.
+    // Static upcoming snapshots remain available to the site/recovery dossier tabs.
     loadSiteUpcomingData();
   }
 })();

@@ -3,6 +3,10 @@
   'use strict';
   var splash = document.getElementById('raspehrSplash');
   if (!splash) return;
+  // The profile-only iframe omits this script and therefore never downloads
+  // the splash logo. The normal 2D path still starts the preloaded image here.
+  var logo = splash.querySelector('.raspehr-espash[data-raspehr-src]');
+  if (logo) logo.src = logo.getAttribute('data-raspehr-src');
   var finished = false;
   window.RASPEHR_READY = function () {
     if (finished) return;

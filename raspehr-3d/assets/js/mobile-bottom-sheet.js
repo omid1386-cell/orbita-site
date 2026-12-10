@@ -1,4 +1,4 @@
-/* RASPEHR Atlas Panel v2 — desktop sections + lightweight mobile sheet.
+/* RASPEHR Atlas Panel P3 v1.2.0 — desktop sections + accessible mobile sheet.
  * One real DOM and one 3D renderer. Original marker/filter/profile handlers stay intact.
  * The selected card MOVES between the globe and sheet; it is never cloned.
  */
@@ -16,7 +16,12 @@
  const state={enabled:false,snap:'collapsed',tab:'filters',section:'explore',dossierSnap:'full',dragging:false,desktopCollapsed:false};
  const cardParent=card.parentNode,cardNext=card.nextSibling;
  let selectionWasOpen=!card.hidden,clusterWasOpen=!$('clusterCard').hidden;
- const dragThreshold=50;
+ const dragThreshold=42;
+ const hint=$('mobileSheetHint');
+ const headline=$('mobileSheetHeadline');
+ let focusRestoreSnap=null;
+ const isTextEntry=element=>element&&element.matches&&element.matches('textarea,input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="range"]):not([type="file"])');
+ const snapDescription={collapsed:'برای بازکردن پنل، روی دستگیره بزنید یا بالا بکشید',half:'برای دیدن جزئیات بیشتر، پنل را بالا بکشید',full:'برای دیدن بیشتر کره، پنل را پایین بکشید'};
  // A single scroll container serves multiple panels; remember independent positions.
  const scrollMemory={explore:0,layers:0,settings:0,place:0};
  scrollMemory.search=0; // V24: independently preserve Search scrolling
@@ -41,11 +46,17 @@
    return section;
  }
  function setSnap(value){
-   state.snap=validSnap(value);panel.dataset.mobileSnap=state.snap;
-   syncButtons('button[data-mobile-snap]',state.snap,'data-mobile-snap');
-   $('mobileSheetHandle').setAttribute('aria-expanded',String(state.snap!=='collapsed'));
-   $('mobileSheetMaximize').setAttribute('aria-label',state.snap==='full'?'نمای نیمه‌باز پنل':'نمایش تمام‌صفحه پنل');
-   return state.snap;
+   const next=validSnap(value),previous=state.snap;
+   state.snap=next;panel.dataset.mobileSnap=next;
+   syncButtons('button[data-mobile-snap]',next,'data-mobile-snap');
+   $('mobileSheetHandle').setAttribute('aria-expanded',String(next!=='collapsed'));
+   $('mobileSheetHandle').setAttribute('aria-label',next==='collapsed'?'بازکردن پنل کاوش؛ با ضربه یا کشیدن به بالا':'تغییر اندازه پنل؛ کشیدن یا کلیدهای جهت');
+   $('mobileSheetMaximize').setAttribute('aria-label',next==='collapsed'?'باز کردن پنل کاوش':(next==='full'?'نمای نیمه‌باز پنل':'نمایش تمام‌صفحه پنل'));
+   $('mobileSheetMaximize').setAttribute('aria-expanded',String(next!=='collapsed'));
+   $('mobileSheetMinimize').setAttribute('aria-expanded',String(next!=='collapsed'));
+   if(hint)hint.textContent=snapDescription[next];
+   if(previous!==next)global.dispatchEvent(new CustomEvent('raspehr:sheet-snap',{detail:{snap:next,previous}}));
+   return next;
  }
  function setTab(value,opts){
    const next=(value==='place'&&card.hidden)?'filters':(tabNames[value]?value:'filters');
@@ -57,7 +68,7 @@
    if(sectionNames[next])setSection(sectionNames[next]);
    if(opts&&opts.snap)setSnap(opts.snap);
    if(changed)restore(viewKey());
-   if(opts&&opts.focusSearch&&next==='search')$('entitySearch').focus({preventScroll:true});
+   if(opts&&opts.focusSearch&&next==='search')global.requestAnimationFrame(()=>{if(state.enabled&&state.tab==='search')$('entitySearch').focus({preventScroll:true});});
    return next;
  }
  function setDossierSnap(value){
@@ -128,39 +139,65 @@
    }
    restore(viewKey());
    syncSelection();
+   syncVisualViewport();
  }
- // Gestures are restricted to the drag handle, so list scrolling and map
- // pointer gestures do not fight with the bottom sheet.
- function bindHandle(handle,getSnap,setMode){
-   let startY=null,started=null,id=null;
+ // Only the handle or the empty headline area starts a sheet gesture.
+ // The card, tab bar and scrolling content retain native touch/scroll behavior.
+ function bindHandle(handle,getSnap,setMode,sheet){
+   let active=null;
+   const clear=()=>{
+     if(!active)return;
+     active=null;state.dragging=false;
+     sheet.removeAttribute('data-sheet-dragging');
+     sheet.style.removeProperty('--rs3-drag-height');
+   };
+   const adjacent=(origin,direction,far)=>{
+     const at=states.indexOf(origin);
+     const steps=far?2:1;
+     return states[Math.max(0,Math.min(2,at+direction*steps))];
+   };
    handle.addEventListener('pointerdown',event=>{
-     if(event.isPrimary===false||(event.pointerType==='mouse'&&event.button!==0))return;
-     event.preventDefault(); // do not turn a sheet gesture into map selection or page scrolling
-     startY=event.clientY;started=getSnap();id=event.pointerId;state.dragging=true;
-     try{handle.setPointerCapture(id);}catch(_){/* browser without capture */}
+     if(!state.enabled||event.isPrimary===false||(event.pointerType==='mouse'&&event.button!==0))return;
+     if(event.target.closest&&event.target.closest('button')!==handle&&event.target.closest('button'))return;
+     event.preventDefault();
+     active={id:event.pointerId,y:event.clientY,origin:getSnap(),height:sheet.getBoundingClientRect().height,dy:0};
+     state.dragging=true;
+     try{handle.setPointerCapture(event.pointerId);}catch(_){/* graceful fallback */}
+   });
+   handle.addEventListener('pointermove',event=>{
+     if(!active||active.id!==event.pointerId)return;
+     const dy=event.clientY-active.y;
+     active.dy=dy;
+     if(Math.abs(dy)<7)return;
+     event.preventDefault();
+     const minimum=Math.max(70,Math.min(95,global.innerHeight*.14));
+     const maximum=Math.max(minimum+20,Math.min(global.innerHeight,global.visualViewport?.height||global.innerHeight));
+     sheet.style.setProperty('--rs3-drag-height',Math.max(minimum,Math.min(maximum,active.height-dy))+'px');
+     sheet.setAttribute('data-sheet-dragging','true');
    });
    handle.addEventListener('pointerup',event=>{
-     if(id!==event.pointerId||startY===null)return;
-     const dy=event.clientY-startY;
-     if(Math.abs(dy)>=dragThreshold){
-       const at=states.indexOf(started);
-       setMode(states[Math.max(0,Math.min(2,at+(dy<0?1:-1)))],true);
-     }else setMode(getSnap()==='collapsed'?'half':'collapsed',true);
-     startY=null;started=null;id=null;state.dragging=false;
+     if(!active||active.id!==event.pointerId)return;
+     const {origin,dy}=active;
+     clear();
+     if(Math.abs(dy)<dragThreshold){
+       if(Math.abs(dy)<14)setMode(origin==='collapsed'?'half':'collapsed');
+       else setMode(origin); // minor movement is not an intentional swipe
+       return;
+     }
+     setMode(adjacent(origin,dy<0?1:-1,Math.abs(dy)>global.innerHeight*.43));
    });
-   const cancel=()=>{startY=null;started=null;id=null;state.dragging=false;};
-   handle.addEventListener('pointercancel',cancel);
-   handle.addEventListener('lostpointercapture',()=>{if(startY!==null)cancel();});
+   handle.addEventListener('pointercancel',clear);
+   handle.addEventListener('lostpointercapture',clear);
    handle.addEventListener('keydown',event=>{
-     if(event.key!=='ArrowUp'&&event.key!=='ArrowDown'&&event.key!=='Enter'&&event.key!==' ')return;
+     if(!['ArrowUp','ArrowDown','Enter',' '].includes(event.key))return;
      event.preventDefault();
-     if(event.key==='Enter'||event.key===' '){setMode(getSnap()==='collapsed'?'half':'collapsed',true);return;}
-     const at=states.indexOf(getSnap());
-     setMode(states[Math.max(0,Math.min(2,at+(event.key==='ArrowUp'?1:-1)))],true);
+     if(event.key==='Enter'||event.key===' '){setMode(getSnap()==='collapsed'?'half':'collapsed');return;}
+     setMode(adjacent(getSnap(),event.key==='ArrowUp'?1:-1,false));
    });
  }
- bindHandle($('mobileSheetHandle'),()=>state.snap,setSnap);
- bindHandle($('mobileDossierHandle'),()=>state.dossierSnap,setDossierSnap);
+ bindHandle($('mobileSheetHandle'),()=>state.snap,setSnap,panel);
+ bindHandle(headline,()=>state.snap,setSnap,panel);
+ bindHandle($('mobileDossierHandle'),()=>state.dossierSnap,setDossierSnap,dossier);
  for(const b of document.querySelectorAll('button[data-mobile-snap]'))b.addEventListener('click',()=>setSnap(b.dataset.mobileSnap));
  for(const b of document.querySelectorAll('[data-dossier-snap]'))b.addEventListener('click',()=>setDossierSnap(b.dataset.dossierSnap));
  for(const b of document.querySelectorAll('button[data-mobile-tab]')){
@@ -173,9 +210,40 @@
    b.addEventListener('click',()=>setSection(b.dataset.atlasTab));
  }
  $('mobileSheetMinimize').addEventListener('click',()=>setSnap('collapsed'));
- $('mobileSheetMaximize').addEventListener('click',()=>setSnap(state.snap==='full'?'half':'full'));
+ $('mobileSheetMaximize').addEventListener('click',()=>setSnap(state.snap==='collapsed'?'half':state.snap==='full'?'half':'full'));
  $('atlasPanelCollapse').addEventListener('click',()=>setDesktopCollapsed(true));
  $('atlasPanelOpen').addEventListener('click',()=>setDesktopCollapsed(false));
+ // Adapt the sheet to the visual viewport when the software keyboard is open.
+ // In browsers that already resize the layout viewport the inset is zero.
+ function syncVisualViewport(){
+   const vv=global.visualViewport;
+   const inset=vv?Math.max(0,Math.round(global.innerHeight-vv.height-vv.offsetTop)):0;
+   const visibleHeight=vv?Math.max(220,Math.round(vv.height)):global.innerHeight;
+   document.documentElement.style.setProperty('--rs3-vv-height',visibleHeight+'px');
+   document.documentElement.style.setProperty('--rs3-keyboard-inset',inset+'px');
+   document.body.classList.toggle('rs3-keyboard-open',state.enabled&&inset>110&&isTextEntry(document.activeElement));
+ }
+ document.addEventListener('focusin',event=>{
+   if(!state.enabled||!panel.contains(event.target)||!isTextEntry(event.target))return;
+   if(focusRestoreSnap===null)focusRestoreSnap=state.snap;
+   setSnap('full');
+   global.requestAnimationFrame(syncVisualViewport);
+ });
+ document.addEventListener('focusout',()=>{
+   if(focusRestoreSnap===null)return;
+   global.setTimeout(()=>{
+     if(isTextEntry(document.activeElement)&&panel.contains(document.activeElement))return;
+     const previous=focusRestoreSnap;focusRestoreSnap=null;
+     document.body.classList.remove('rs3-keyboard-open');
+     if(state.enabled&&state.snap==='full')setSnap(previous==='collapsed'?'half':previous);
+     syncVisualViewport();
+   },0);
+ });
+ if(global.visualViewport){
+   global.visualViewport.addEventListener('resize',syncVisualViewport,{passive:true});
+   global.visualViewport.addEventListener('scroll',syncVisualViewport,{passive:true});
+ }
+ global.addEventListener('resize',syncVisualViewport,{passive:true});
  new MutationObserver(syncSelection).observe(card,{attributes:true,attributeFilter:['hidden']});
  // Explicit place-selection event avoids incidental DOM mutations re-opening the sheet
  // or downgrading a user's intentionally expanded full-screen panel.
@@ -193,5 +261,7 @@
  else media.addListener(onChange);
  setSection('explore');
  activate(media.matches);
+ setSnap(state.snap);
+ syncVisualViewport();
  global.RaspehrMobileSheet={setSnap,setTab,setDossierSnap,setSection,setDesktopCollapsed,revealPlace,getState:()=>({...state})};
 })(window);

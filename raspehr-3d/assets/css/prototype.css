@@ -68,6 +68,16 @@
 .stage4-open-btn,#countryProfileBtn{font-weight:700;background:linear-gradient(135deg,#856126,#422f16)!important;color:#fff5da!important;border-color:#e0bb68!important}
 #entityFullProfile:disabled,#countryProfileBtn:disabled{opacity:.5;cursor:not-allowed}
 .stage4-dossier-overlay[hidden]{display:none!important}
+/* Stage 2: warm the canonical dossier iframe off-screen after a place is selected.
+   It keeps a real viewport for layout/rendering but is invisible and inert. */
+.stage4-dossier-overlay.stage4-dossier-prewarm{
+  inset:0 auto auto -12000px!important;left:-12000px!important;right:auto!important;
+  width:min(760px,100vw)!important;height:100dvh!important;max-height:100dvh!important;
+  opacity:0!important;visibility:hidden!important;pointer-events:none!important;
+  z-index:-1!important;box-shadow:none!important;
+}
+.stage4-dossier-overlay.stage4-dossier-prewarm #dossierStatus{display:none!important}
+
 .stage4-dossier-overlay{position:fixed;z-index:50;inset:0 0 0 auto;width:min(760px,100vw);height:100vh;height:100dvh;display:flex;flex-direction:column;background:#091626;border-inline-start:1px solid #bd9859;box-shadow:-14px 0 60px #000a;color:#f4f0e7}
 .stage4-dossier-head{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:75px;padding:12px 16px;background:#0c2032;border-bottom:1px solid #70542c}
 .stage4-dossier-title{display:grid;gap:4px;min-width:0}

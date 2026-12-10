@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>رسپهر | اطلس سه‌بعدی صنعت فضایی</title>
-  <link rel="stylesheet" href="assets/css/prototype.css?v=20261125-imagery-fix1">
+  <link rel="stylesheet" href="assets/css/prototype.css?v=20261210-stage2-v1">
   <link rel="stylesheet" href="assets/css/priority5-visual.css?v=20261125-p6">
   <link rel="stylesheet" href="assets/css/site-views.css?v=20261125-gallery1">
   <link rel="stylesheet" href="assets/css/atlas-panel-v2.css?v=20261125-atlas-panel-v3">
@@ -14,6 +14,9 @@
   <link rel="stylesheet" href="assets/css/atlas-ux-step4-v20.css?v=20261127-v20">
   <link rel="stylesheet" href="assets/css/atlas-viewport-v22.css?v=20261127-v22">
   <link rel="stylesheet" href="assets/css/atlas-discovery-v24.css?v=20261127-v24">
+  <link rel="stylesheet" href="assets/css/atlas-controls-20261210.css?v=20261210-p0p1-v1">
+  <link rel="stylesheet" href="assets/css/atlas-sheet-p3-v120.css?v=20261210-p3-v120">
+  <link rel="stylesheet" href="assets/css/atlas-visual-p4-v130.css?v=20261210-p4-v130">
 </head>
 <body>
   <main class="app-shell">
@@ -22,27 +25,29 @@
     <section class="stage-panel" id="mobileMainSheet" data-mobile-snap="collapsed" data-mobile-tab="filters" data-atlas-section="explore" aria-label="کاوش و تنظیمات کره سه‌بعدی">
       <header class="atlas-panel-header">
         <div class="atlas-panel-identity">
-          <span class="atlas-brand-symbol" aria-hidden="true">✦</span>
+          <span class="atlas-brand-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><ellipse cx="12" cy="12" rx="10" ry="4.1" transform="rotate(-27 12 12)"/><circle cx="12" cy="12" r="4"/><circle cx="20.4" cy="8" r="1.3" fill="currentColor" stroke="none"/></svg></span>
           <div><strong>رسپهر <bdi dir="ltr">RASPEHR</bdi></strong><small>اطلس تعاملی صنعت فضایی</small></div>
         </div>
         <button id="atlasPanelCollapse" class="atlas-icon-btn" type="button" aria-label="جمع کردن پنل و گسترش نقشه" aria-controls="mobileMainSheet" title="گسترش نقشه">‹</button>
       </header>
       <nav class="atlas-desktop-nav" aria-label="بخش‌های پنل سه‌بعدی">
-        <button type="button" data-atlas-tab="explore" class="is-active" aria-pressed="true"><span aria-hidden="true">✧</span> کاوش</button>
-        <button type="button" data-atlas-tab="search" aria-pressed="false"><span aria-hidden="true">⌕</span> جستجو</button>
-        <button type="button" data-atlas-tab="layers" aria-pressed="false"><span aria-hidden="true">▧</span> لایه‌ها</button>
-        <button type="button" data-atlas-tab="settings" aria-pressed="false"><span aria-hidden="true">⚙</span> نمایش</button>
-        <button type="button" id="atlasDesktopPlaceTab" aria-pressed="false" aria-controls="mobileSelectedSlot" disabled hidden><span aria-hidden="true">◎</span> مکان</button>
+        <button type="button" data-atlas-tab="explore" class="is-active" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/></svg> کاوش</button>
+        <button type="button" data-atlas-tab="search" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg> جستجو</button>
+        <button type="button" data-atlas-tab="layers" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 10 9 5 9-5M3 18l9 5 9-5"/></svg> لایه‌ها</button>
+        <button type="button" data-atlas-tab="settings" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg> نمایش</button>
+        <button type="button" id="atlasDesktopPlaceTab" aria-pressed="false" aria-controls="mobileSelectedSlot" disabled hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> مکان</button>
       </nav>
       <div class="mobile-sheet-header" id="mobileSheetHeader" hidden>
-        <button id="mobileSheetHandle" class="mobile-sheet-handle" type="button" aria-label="گسترش یا جمع کردن پنل؛ با کشیدن به بالا یا پایین" aria-controls="mobileSheetBody"><span aria-hidden="true"></span></button>
-        <div class="mobile-sheet-headline">
-          <strong id="mobileSheetTitle">کاوش مکان‌ها</strong>
-          <div class="atlas-mobile-snap-actions">
-            <button id="mobileSheetMinimize" type="button" aria-label="جمع کردن پنل" title="جمع کردن">⌄</button>
-            <button id="mobileSheetMaximize" type="button" aria-label="نمایش تمام‌صفحه پنل" title="تمام‌صفحه">⤢</button>
+        <button id="mobileSheetHandle" class="mobile-sheet-handle" type="button" aria-label="باز و بسته کردن پنل کاوش؛ با کشیدن یا کلیدهای جهت" aria-controls="mobileSheetBody" aria-expanded="false"><span aria-hidden="true"></span></button>
+        <div class="mobile-sheet-headline" id="mobileSheetHeadline">
+          <div class="mobile-sheet-caption">
+            <strong id="mobileSheetTitle">کاوش مکان‌ها</strong>
+            <small id="mobileSheetHint">برای کاوش پنل را بالا بکشید</small>
           </div>
-          <!-- Backward-compatible snap hooks remain hidden, not shown as three extra buttons. -->
+          <div class="atlas-mobile-snap-actions">
+            <button id="mobileSheetMinimize" type="button" aria-controls="mobileSheetBody" aria-label="جمع کردن پنل" title="جمع کردن"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 10l6 6 6-6"/></svg></button>
+            <button id="mobileSheetMaximize" type="button" aria-controls="mobileSheetBody" aria-label="باز کردن پنل کاوش" title="تغییر اندازه پنل"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 15l6-6 6 6"/></svg></button>
+          </div>
           <div class="mobile-sheet-snap-buttons" hidden aria-hidden="true">
             <button type="button" data-mobile-snap="collapsed">کم</button>
             <button type="button" data-mobile-snap="half">نیمه</button>
@@ -50,11 +55,11 @@
           </div>
         </div>
         <nav class="mobile-sheet-tabs" aria-label="بخش‌های پنل موبایل">
-          <button type="button" data-mobile-tab="filters" aria-controls="atlasExplore" aria-pressed="true">کاوش</button>
-          <button type="button" data-mobile-tab="search" aria-controls="atlasSearch" aria-pressed="false">جستجو</button>
-          <button type="button" data-mobile-tab="layers" aria-controls="atlasLayers" aria-pressed="false">لایه‌ها</button>
-          <button type="button" data-mobile-tab="place" id="mobileLocationTab" aria-controls="mobileSelectedSlot" disabled>مکان</button>
-          <button type="button" data-mobile-tab="controls" aria-controls="atlasSettings" aria-pressed="false">تنظیمات</button>
+          <button type="button" data-mobile-tab="filters" aria-controls="atlasExplore" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/></svg><span>کاوش</span></button>
+          <button type="button" data-mobile-tab="search" aria-controls="atlasSearch" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>جستجو</span></button>
+          <button type="button" data-mobile-tab="layers" aria-controls="atlasLayers" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 10 9 5 9-5M3 18l9 5 9-5"/></svg><span>لایه‌ها</span></button>
+          <button type="button" data-mobile-tab="place" id="mobileLocationTab" aria-controls="mobileSelectedSlot" aria-pressed="false" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>مکان</span></button>
+          <button type="button" data-mobile-tab="controls" aria-controls="atlasSettings" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg><span>نمایش</span></button>
         </nav>
       </div>
       <div class="mobile-sheet-body" id="mobileSheetBody">
@@ -204,14 +209,14 @@
         <div class="atlas-zoom-tools" role="group" aria-label="بزرگ‌نمایی و بازنشانی کره">
           <button id="zoomIn" class="atlas-globe-tool" type="button" aria-label="بزرگ‌نمایی کره" title="بزرگ‌نمایی">+</button>
           <button id="zoomOut" class="atlas-globe-tool" type="button" aria-label="کوچک‌نمایی کره" title="کوچک‌نمایی">−</button>
-          <button id="resetBtn" class="atlas-globe-tool" type="button" aria-label="بازگشت به نمای جهانی" title="نمای جهانی">⌖</button>
+          <button id="resetBtn" class="atlas-globe-tool" type="button" aria-label="بازگشت به نمای جهانی" title="نمای جهانی"><svg viewBox="0 0 24 24" focusable="false" aria-hidden="true"><path d="M4.3 9A8 8 0 1 1 4 14.5"/><path d="M4.3 4.5V9H9"/><path d="M9 12h6M12 9v6"/></svg></button>
         </div>
-        <button id="stage5BackToMap" class="atlas-globe-tool atlas-map-return" type="button" hidden>بازگشت به نقشه دوبعدی</button>
+        <button id="stage5BackToMap" class="atlas-globe-tool atlas-map-return" type="button" aria-label="بازگشت به نقشه دوبعدی" hidden><svg viewBox="0 0 24 24" focusable="false" aria-hidden="true"><path d="M3 6.5 9 3l6 3.5L21 3v14.5L15 21l-6-3.5L3 21z"/><path d="M9 3v14.5M15 6.5V21"/></svg><span>نقشه دوبعدی</span></button>
       </nav>
       <nav class="mobile-map-shortcuts" id="mobileMapShortcuts" aria-label="دسترسی سریع روی نقشه" hidden>
-        <button type="button" data-mobile-quick="search" aria-controls="mobileMainSheet">⌕ جست‌وجو</button>
-        <button type="button" data-mobile-quick="place" id="mobileMapPlace" aria-controls="mobileMainSheet" disabled>◎ مکان</button>
-        <button type="button" data-mobile-quick="controls" aria-controls="mobileMainSheet">⚙ کنترل</button>
+        <button type="button" data-mobile-quick="search" aria-controls="mobileMainSheet"><svg viewBox="0 0 24 24" focusable="false" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>جست‌وجو</span></button>
+        <button type="button" data-mobile-quick="place" id="mobileMapPlace" aria-controls="mobileMainSheet" disabled><svg viewBox="0 0 24 24" focusable="false" aria-hidden="true"><path d="M20 10c0 5.2-8 11-8 11S4 15.2 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg><span>مکان</span></button>
+        <button type="button" data-mobile-quick="controls" aria-controls="mobileMainSheet"><svg viewBox="0 0 24 24" focusable="false" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2.2"/><circle cx="16" cy="12" r="2.2"/><circle cx="8" cy="18" r="2.2"/></svg><span>نمایش</span></button>
       </nav>
       <div class="stage6-scene-meta" aria-hidden="true"><span>EARTH / GEO ATLAS</span><span class="stage6-live-dot">نمای تعاملی</span></div>
       <div id="globeMount"></div>
@@ -341,7 +346,7 @@
       <button id="dossierClose" type="button" aria-label="بازگشت به کره سه‌بعدی">✕ بازگشت به کره</button>
     </header>
     <p id="dossierStatus" role="status" aria-live="polite">برای بازکردن شناسنامه، یک نشانگر را انتخاب کنید.</p>
-    <iframe id="dossierFrame" title="شناسنامه اصلی رسپهر" loading="lazy" referrerpolicy="same-origin" hidden></iframe>
+    <iframe id="dossierFrame" title="شناسنامه اصلی رسپهر" loading="eager" referrerpolicy="same-origin" hidden></iframe>
   </section>
   <script src="../assets/vendor/three.min.js"></script>
   <script src="assets/js/terrain-source.js?v=20261125-p6"></script>
@@ -352,7 +357,7 @@
   <script src="assets/js/entity-markers.js?v=20261125-atlas-v6"></script>
   <script src="assets/js/entity-explore.js?v=20261125-p6"></script>
   <script src="assets/js/entity-stage3-ui.js?v=20261127-v24"></script>
-  <script src="assets/js/entity-stage4-dossier.js?v=20261125-p6"></script>
+  <script src="assets/js/entity-stage4-dossier.js?v=20261210-stage2-v1"></script>
   <script src="assets/js/local-facility-view.js?v=20261125-imagery-fix1"></script>
   <script src="../assets/js/raspehr-stage5-state.js?v=20261125-p6"></script>
   <script src="assets/js/stage5-integration.js?v=20261125-atlas-v7"></script>
@@ -360,7 +365,7 @@
   <script src="assets/js/place-journey-v4.js?v=20261127-v24"></script>
   <script src="assets/js/external-map-links-v1.js?v=20261126-v16-final-release"></script>
   <script src="assets/js/prototype.js?v=20261125-imagery-fix1"></script>
-  <script src="assets/js/mobile-bottom-sheet.js?v=20261127-v24"></script>
+  <script src="assets/js/mobile-bottom-sheet.js?v=20261210-p3-v120"></script>
   <script src="assets/js/atlas-ux-step4-v20.js?v=20261127-v20"></script>
 </body>
 </html>

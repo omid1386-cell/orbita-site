@@ -1,0 +1,1821 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "snap": "collapsed",
+    "issues": [],
+    "positions": {
+      "sheet": {
+        "x": 0,
+        "y": 478,
+        "width": 320,
+        "height": 90,
+        "right": 320,
+        "bottom": 568,
+        "visible": true
+      },
+      "toolbar": {
+        "x": 9,
+        "y": 116,
+        "width": 117.640625,
+        "height": 200,
+        "right": 126.640625,
+        "bottom": 316,
+        "visible": true
+      },
+      "shortcuts": {
+        "x": 9,
+        "y": 56,
+        "width": 302,
+        "height": 46,
+        "right": 311,
+        "bottom": 102,
+        "visible": true
+      },
+      "brand": {
+        "x": 236.953125,
+        "y": 13,
+        "width": 83.046875,
+        "height": 19,
+        "right": 320,
+        "bottom": 32,
+        "visible": true
+      },
+      "tabs": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 568,
+        "right": 320,
+        "bottom": 568,
+        "visible": true
+      },
+      "globe": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 568,
+        "right": 320,
+        "bottom": 568,
+        "visible": true
+      },
+      "body": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      }
+    },
+    "targets": [
+      {
+        "id": "zoomIn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "zoomOut",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "resetBtn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "stage5BackToMap",
+        "w": 117.640625,
+        "h": 44
+      },
+      {
+        "id": "search",
+        "w": 97.328125,
+        "h": 46
+      },
+      {
+        "id": "mobileMapPlace",
+        "w": 97.328125,
+        "h": 46
+      },
+      {
+        "id": "controls",
+        "w": 97.34375,
+        "h": 46
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "snap": "half",
+    "issues": [],
+    "positions": {
+      "sheet": {
+        "x": 0,
+        "y": 272.640625,
+        "width": 320,
+        "height": 295.359375,
+        "right": 320,
+        "bottom": 568,
+        "visible": true
+      },
+      "toolbar": {
+        "x": 10,
+        "y": 115,
+        "width": 271.640625,
+        "height": 52,
+        "right": 281.640625,
+        "bottom": 167,
+        "visible": true
+      },
+      "shortcuts": {
+        "x": 9,
+        "y": 56,
+        "width": 302,
+        "height": 46,
+        "right": 311,
+        "bottom": 102,
+        "visible": true
+      },
+      "brand": {
+        "x": 236.953125,
+        "y": 13,
+        "width": 83.046875,
+        "height": 19,
+        "right": 320,
+        "bottom": 32,
+        "visible": true
+      },
+      "tabs": {
+        "x": 10,
+        "y": 365.640625,
+        "width": 300,
+        "height": 46.140625,
+        "right": 310,
+        "bottom": 411.78125,
+        "visible": true
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 568,
+        "right": 320,
+        "bottom": 568,
+        "visible": true
+      },
+      "globe": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 568,
+        "right": 320,
+        "bottom": 568,
+        "visible": true
+      },
+      "body": {
+        "x": 1,
+        "y": 419.78125,
+        "width": 318,
+        "height": 148.21875,
+        "right": 319,
+        "bottom": 568,
+        "visible": true
+      }
+    },
+    "targets": [
+      {
+        "id": "filters",
+        "w": 58.390625,
+        "h": 46.140625
+      },
+      {
+        "id": "search",
+        "w": 58.40625,
+        "h": 46.140625
+      },
+      {
+        "id": "layers",
+        "w": 58.390625,
+        "h": 46.140625
+      },
+      {
+        "id": "mobileLocationTab",
+        "w": 58.40625,
+        "h": 46.140625
+      },
+      {
+        "id": "controls",
+        "w": 58.40625,
+        "h": 46.140625
+      },
+      {
+        "id": "zoomIn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "zoomOut",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "resetBtn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "stage5BackToMap",
+        "w": 117.640625,
+        "h": 44
+      },
+      {
+        "id": "search",
+        "w": 97.328125,
+        "h": 46
+      },
+      {
+        "id": "mobileMapPlace",
+        "w": 97.328125,
+        "h": 46
+      },
+      {
+        "id": "controls",
+        "w": 97.34375,
+        "h": 46
+      }
+    ]
+  },
+  {
+    "width": 360,
+    "height": 740,
+    "snap": "collapsed",
+    "issues": [],
+    "positions": {
+      "sheet": {
+        "x": 0,
+        "y": 650,
+        "width": 360,
+        "height": 90,
+        "right": 360,
+        "bottom": 740,
+        "visible": true
+      },
+      "toolbar": {
+        "x": 9,
+        "y": 116,
+        "width": 117.640625,
+        "height": 200,
+        "right": 126.640625,
+        "bottom": 316,
+        "visible": true
+      },
+      "shortcuts": {
+        "x": 9,
+        "y": 56,
+        "width": 342,
+        "height": 46,
+        "right": 351,
+        "bottom": 102,
+        "visible": true
+      },
+      "brand": {
+        "x": 276.953125,
+        "y": 13,
+        "width": 83.046875,
+        "height": 19,
+        "right": 360,
+        "bottom": 32,
+        "visible": true
+      },
+      "tabs": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 740,
+        "right": 360,
+        "bottom": 740,
+        "visible": true
+      },
+      "globe": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 740,
+        "right": 360,
+        "bottom": 740,
+        "visible": true
+      },
+      "body": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      }
+    },
+    "targets": [
+      {
+        "id": "zoomIn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "zoomOut",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "resetBtn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "stage5BackToMap",
+        "w": 117.640625,
+        "h": 44
+      },
+      {
+        "id": "search",
+        "w": 110.65625,
+        "h": 46
+      },
+      {
+        "id": "mobileMapPlace",
+        "w": 110.671875,
+        "h": 46
+      },
+      {
+        "id": "controls",
+        "w": 110.65625,
+        "h": 46
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "snap": "half",
+    "issues": [],
+    "positions": {
+      "sheet": {
+        "x": 0,
+        "y": 320.171875,
+        "width": 375,
+        "height": 346.828125,
+        "right": 375,
+        "bottom": 667,
+        "visible": true
+      },
+      "toolbar": {
+        "x": 10,
+        "y": 115,
+        "width": 271.640625,
+        "height": 52,
+        "right": 281.640625,
+        "bottom": 167,
+        "visible": true
+      },
+      "shortcuts": {
+        "x": 12,
+        "y": 56,
+        "width": 351,
+        "height": 46,
+        "right": 363,
+        "bottom": 102,
+        "visible": true
+      },
+      "brand": {
+        "x": 291.953125,
+        "y": 13,
+        "width": 83.046875,
+        "height": 19,
+        "right": 375,
+        "bottom": 32,
+        "visible": true
+      },
+      "tabs": {
+        "x": 14,
+        "y": 413.171875,
+        "width": 347,
+        "height": 48.5,
+        "right": 361,
+        "bottom": 461.671875,
+        "visible": true
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 667,
+        "right": 375,
+        "bottom": 667,
+        "visible": true
+      },
+      "globe": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 667,
+        "right": 375,
+        "bottom": 667,
+        "visible": true
+      },
+      "body": {
+        "x": 1,
+        "y": 469.671875,
+        "width": 373,
+        "height": 197.328125,
+        "right": 374,
+        "bottom": 667,
+        "visible": true
+      }
+    },
+    "targets": [
+      {
+        "id": "filters",
+        "w": 66.1875,
+        "h": 48.5
+      },
+      {
+        "id": "search",
+        "w": 66.203125,
+        "h": 48.5
+      },
+      {
+        "id": "layers",
+        "w": 66.203125,
+        "h": 48.5
+      },
+      {
+        "id": "mobileLocationTab",
+        "w": 66.203125,
+        "h": 48.5
+      },
+      {
+        "id": "controls",
+        "w": 66.1875,
+        "h": 48.5
+      },
+      {
+        "id": "zoomIn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "zoomOut",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "resetBtn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "stage5BackToMap",
+        "w": 117.640625,
+        "h": 44
+      },
+      {
+        "id": "search",
+        "w": 112.328125,
+        "h": 46
+      },
+      {
+        "id": "mobileMapPlace",
+        "w": 112.328125,
+        "h": 46
+      },
+      {
+        "id": "controls",
+        "w": 112.34375,
+        "h": 46
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "snap": "collapsed",
+    "issues": [],
+    "positions": {
+      "sheet": {
+        "x": 0,
+        "y": 754,
+        "width": 390,
+        "height": 90,
+        "right": 390,
+        "bottom": 844,
+        "visible": true
+      },
+      "toolbar": {
+        "x": 12,
+        "y": 116,
+        "width": 117.640625,
+        "height": 200,
+        "right": 129.640625,
+        "bottom": 316,
+        "visible": true
+      },
+      "shortcuts": {
+        "x": 12,
+        "y": 56,
+        "width": 366,
+        "height": 46,
+        "right": 378,
+        "bottom": 102,
+        "visible": true
+      },
+      "brand": {
+        "x": 306.953125,
+        "y": 13,
+        "width": 83.046875,
+        "height": 19,
+        "right": 390,
+        "bottom": 32,
+        "visible": true
+      },
+      "tabs": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844,
+        "right": 390,
+        "bottom": 844,
+        "visible": true
+      },
+      "globe": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844,
+        "right": 390,
+        "bottom": 844,
+        "visible": true
+      },
+      "body": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      }
+    },
+    "targets": [
+      {
+        "id": "zoomIn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "zoomOut",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "resetBtn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "stage5BackToMap",
+        "w": 117.640625,
+        "h": 44
+      },
+      {
+        "id": "search",
+        "w": 117.328125,
+        "h": 46
+      },
+      {
+        "id": "mobileMapPlace",
+        "w": 117.328125,
+        "h": 46
+      },
+      {
+        "id": "controls",
+        "w": 117.34375,
+        "h": 46
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "snap": "half",
+    "issues": [],
+    "positions": {
+      "sheet": {
+        "x": 0,
+        "y": 405.125,
+        "width": 390,
+        "height": 438.875,
+        "right": 390,
+        "bottom": 844,
+        "visible": true
+      },
+      "toolbar": {
+        "x": 12,
+        "y": 116,
+        "width": 117.640625,
+        "height": 200,
+        "right": 129.640625,
+        "bottom": 316,
+        "visible": true
+      },
+      "shortcuts": {
+        "x": 12,
+        "y": 56,
+        "width": 366,
+        "height": 46,
+        "right": 378,
+        "bottom": 102,
+        "visible": true
+      },
+      "brand": {
+        "x": 306.953125,
+        "y": 13,
+        "width": 83.046875,
+        "height": 19,
+        "right": 390,
+        "bottom": 32,
+        "visible": true
+      },
+      "tabs": {
+        "x": 14,
+        "y": 498.125,
+        "width": 362,
+        "height": 48.5,
+        "right": 376,
+        "bottom": 546.625,
+        "visible": true
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844,
+        "right": 390,
+        "bottom": 844,
+        "visible": true
+      },
+      "globe": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844,
+        "right": 390,
+        "bottom": 844,
+        "visible": true
+      },
+      "body": {
+        "x": 1,
+        "y": 554.625,
+        "width": 388,
+        "height": 289.375,
+        "right": 389,
+        "bottom": 844,
+        "visible": true
+      }
+    },
+    "targets": [
+      {
+        "id": "filters",
+        "w": 69.1875,
+        "h": 48.5
+      },
+      {
+        "id": "search",
+        "w": 69.203125,
+        "h": 48.5
+      },
+      {
+        "id": "layers",
+        "w": 69.203125,
+        "h": 48.5
+      },
+      {
+        "id": "mobileLocationTab",
+        "w": 69.203125,
+        "h": 48.5
+      },
+      {
+        "id": "controls",
+        "w": 69.1875,
+        "h": 48.5
+      },
+      {
+        "id": "zoomIn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "zoomOut",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "resetBtn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "stage5BackToMap",
+        "w": 117.640625,
+        "h": 44
+      },
+      {
+        "id": "search",
+        "w": 117.328125,
+        "h": 46
+      },
+      {
+        "id": "mobileMapPlace",
+        "w": 117.328125,
+        "h": 46
+      },
+      {
+        "id": "controls",
+        "w": 117.34375,
+        "h": 46
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "snap": "full",
+    "issues": [],
+    "positions": {
+      "sheet": {
+        "x": 0,
+        "y": 8,
+        "width": 390,
+        "height": 836,
+        "right": 390,
+        "bottom": 844,
+        "visible": true
+      },
+      "toolbar": {
+        "x": 12,
+        "y": 116,
+        "width": 117.640625,
+        "height": 200,
+        "right": 129.640625,
+        "bottom": 316,
+        "visible": false
+      },
+      "shortcuts": {
+        "x": 12,
+        "y": 56,
+        "width": 366,
+        "height": 46,
+        "right": 378,
+        "bottom": 102,
+        "visible": false
+      },
+      "brand": {
+        "x": 306.953125,
+        "y": 13,
+        "width": 83.046875,
+        "height": 19,
+        "right": 390,
+        "bottom": 32,
+        "visible": true
+      },
+      "tabs": {
+        "x": 14,
+        "y": 101,
+        "width": 362,
+        "height": 48.5,
+        "right": 376,
+        "bottom": 149.5,
+        "visible": true
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844,
+        "right": 390,
+        "bottom": 844,
+        "visible": true
+      },
+      "globe": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844,
+        "right": 390,
+        "bottom": 844,
+        "visible": true
+      },
+      "body": {
+        "x": 1,
+        "y": 157.5,
+        "width": 388,
+        "height": 686.5,
+        "right": 389,
+        "bottom": 844,
+        "visible": true
+      }
+    },
+    "targets": [
+      {
+        "id": "filters",
+        "w": 69.1875,
+        "h": 48.5
+      },
+      {
+        "id": "search",
+        "w": 69.203125,
+        "h": 48.5
+      },
+      {
+        "id": "layers",
+        "w": 69.203125,
+        "h": 48.5
+      },
+      {
+        "id": "mobileLocationTab",
+        "w": 69.203125,
+        "h": 48.5
+      },
+      {
+        "id": "controls",
+        "w": 69.1875,
+        "h": 48.5
+      }
+    ]
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "snap": "half",
+    "issues": [],
+    "positions": {
+      "sheet": {
+        "x": 0,
+        "y": 439.203125,
+        "width": 412,
+        "height": 475.796875,
+        "right": 412,
+        "bottom": 915,
+        "visible": true
+      },
+      "toolbar": {
+        "x": 12,
+        "y": 116,
+        "width": 117.640625,
+        "height": 200,
+        "right": 129.640625,
+        "bottom": 316,
+        "visible": true
+      },
+      "shortcuts": {
+        "x": 12,
+        "y": 56,
+        "width": 388,
+        "height": 46,
+        "right": 400,
+        "bottom": 102,
+        "visible": true
+      },
+      "brand": {
+        "x": 328.953125,
+        "y": 13,
+        "width": 83.046875,
+        "height": 19,
+        "right": 412,
+        "bottom": 32,
+        "visible": true
+      },
+      "tabs": {
+        "x": 14,
+        "y": 532.203125,
+        "width": 384,
+        "height": 48.5,
+        "right": 398,
+        "bottom": 580.703125,
+        "visible": true
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "width": 412,
+        "height": 915,
+        "right": 412,
+        "bottom": 915,
+        "visible": true
+      },
+      "globe": {
+        "x": 0,
+        "y": 0,
+        "width": 412,
+        "height": 915,
+        "right": 412,
+        "bottom": 915,
+        "visible": true
+      },
+      "body": {
+        "x": 1,
+        "y": 588.703125,
+        "width": 410,
+        "height": 326.296875,
+        "right": 411,
+        "bottom": 915,
+        "visible": true
+      }
+    },
+    "targets": [
+      {
+        "id": "filters",
+        "w": 73.59375,
+        "h": 48.5
+      },
+      {
+        "id": "search",
+        "w": 73.59375,
+        "h": 48.5
+      },
+      {
+        "id": "layers",
+        "w": 73.609375,
+        "h": 48.5
+      },
+      {
+        "id": "mobileLocationTab",
+        "w": 73.59375,
+        "h": 48.5
+      },
+      {
+        "id": "controls",
+        "w": 73.59375,
+        "h": 48.5
+      },
+      {
+        "id": "zoomIn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "zoomOut",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "resetBtn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "stage5BackToMap",
+        "w": 117.640625,
+        "h": 44
+      },
+      {
+        "id": "search",
+        "w": 124.65625,
+        "h": 46
+      },
+      {
+        "id": "mobileMapPlace",
+        "w": 124.671875,
+        "h": 46
+      },
+      {
+        "id": "controls",
+        "w": 124.65625,
+        "h": 46
+      }
+    ]
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "snap": "collapsed",
+    "issues": [],
+    "positions": {
+      "sheet": {
+        "x": 0,
+        "y": 285,
+        "width": 667,
+        "height": 90,
+        "right": 667,
+        "bottom": 375,
+        "visible": true
+      },
+      "toolbar": {
+        "x": 10,
+        "y": 68,
+        "width": 271.640625,
+        "height": 52,
+        "right": 281.640625,
+        "bottom": 120,
+        "visible": true
+      },
+      "shortcuts": {
+        "x": 347,
+        "y": 8,
+        "width": 320,
+        "height": 46,
+        "right": 667,
+        "bottom": 54,
+        "visible": true
+      },
+      "brand": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "tabs": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "width": 667,
+        "height": 375,
+        "right": 667,
+        "bottom": 375,
+        "visible": true
+      },
+      "globe": {
+        "x": 0,
+        "y": 0,
+        "width": 667,
+        "height": 375,
+        "right": 667,
+        "bottom": 375,
+        "visible": true
+      },
+      "body": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      }
+    },
+    "targets": [
+      {
+        "id": "zoomIn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "zoomOut",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "resetBtn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "stage5BackToMap",
+        "w": 117.640625,
+        "h": 44
+      },
+      {
+        "id": "search",
+        "w": 102,
+        "h": 46
+      },
+      {
+        "id": "mobileMapPlace",
+        "w": 102,
+        "h": 46
+      },
+      {
+        "id": "controls",
+        "w": 102,
+        "h": 46
+      }
+    ]
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "snap": "half",
+    "issues": [],
+    "positions": {
+      "sheet": {
+        "x": 0,
+        "y": 176.25,
+        "width": 667,
+        "height": 198.75,
+        "right": 667,
+        "bottom": 375,
+        "visible": true
+      },
+      "toolbar": {
+        "x": 10,
+        "y": 115,
+        "width": 271.640625,
+        "height": 52,
+        "right": 281.640625,
+        "bottom": 167,
+        "visible": true
+      },
+      "shortcuts": {
+        "x": 347,
+        "y": 8,
+        "width": 320,
+        "height": 46,
+        "right": 667,
+        "bottom": 54,
+        "visible": true
+      },
+      "brand": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "tabs": {
+        "x": 14,
+        "y": 261.25,
+        "width": 639,
+        "height": 44,
+        "right": 653,
+        "bottom": 305.25,
+        "visible": true
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "width": 667,
+        "height": 375,
+        "right": 667,
+        "bottom": 375,
+        "visible": true
+      },
+      "globe": {
+        "x": 0,
+        "y": 0,
+        "width": 667,
+        "height": 375,
+        "right": 667,
+        "bottom": 375,
+        "visible": true
+      },
+      "body": {
+        "x": 1,
+        "y": 313.25,
+        "width": 665,
+        "height": 61.75,
+        "right": 666,
+        "bottom": 375,
+        "visible": true
+      }
+    },
+    "targets": [
+      {
+        "id": "filters",
+        "w": 124.59375,
+        "h": 44
+      },
+      {
+        "id": "search",
+        "w": 124.59375,
+        "h": 44
+      },
+      {
+        "id": "layers",
+        "w": 124.609375,
+        "h": 44
+      },
+      {
+        "id": "mobileLocationTab",
+        "w": 124.59375,
+        "h": 44
+      },
+      {
+        "id": "controls",
+        "w": 124.59375,
+        "h": 44
+      },
+      {
+        "id": "zoomIn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "zoomOut",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "resetBtn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "stage5BackToMap",
+        "w": 117.640625,
+        "h": 44
+      },
+      {
+        "id": "search",
+        "w": 102,
+        "h": 46
+      },
+      {
+        "id": "mobileMapPlace",
+        "w": 102,
+        "h": 46
+      },
+      {
+        "id": "controls",
+        "w": 102,
+        "h": 46
+      }
+    ]
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "snap": "half",
+    "issues": [],
+    "positions": {
+      "sheet": {
+        "x": 544,
+        "y": 0,
+        "width": 300,
+        "height": 390,
+        "right": 844,
+        "bottom": 390,
+        "visible": true
+      },
+      "toolbar": {
+        "x": 18,
+        "y": 88,
+        "width": 117.640625,
+        "height": 200,
+        "right": 135.640625,
+        "bottom": 288,
+        "visible": true
+      },
+      "shortcuts": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "brand": {
+        "x": 24,
+        "y": 20,
+        "width": 87.984375,
+        "height": 19,
+        "right": 111.984375,
+        "bottom": 39,
+        "visible": true
+      },
+      "tabs": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "nav": {
+        "x": 545,
+        "y": 76,
+        "width": 299,
+        "height": 75,
+        "right": 844,
+        "bottom": 151,
+        "visible": true
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "width": 544,
+        "height": 390,
+        "right": 544,
+        "bottom": 390,
+        "visible": true
+      },
+      "globe": {
+        "x": 0,
+        "y": 0,
+        "width": 544,
+        "height": 390,
+        "right": 544,
+        "bottom": 390,
+        "visible": true
+      },
+      "body": {
+        "x": 545,
+        "y": 151,
+        "width": 299,
+        "height": 239,
+        "right": 844,
+        "bottom": 390,
+        "visible": true
+      }
+    },
+    "targets": [
+      {
+        "id": "zoomIn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "zoomOut",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "resetBtn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "stage5BackToMap",
+        "w": 117.640625,
+        "h": 44
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "height": 950,
+    "snap": "desktop",
+    "issues": [],
+    "positions": {
+      "sheet": {
+        "x": 468,
+        "y": 0,
+        "width": 300,
+        "height": 950,
+        "right": 768,
+        "bottom": 950,
+        "visible": true
+      },
+      "toolbar": {
+        "x": 18,
+        "y": 88,
+        "width": 117.640625,
+        "height": 200,
+        "right": 135.640625,
+        "bottom": 288,
+        "visible": true
+      },
+      "shortcuts": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "brand": {
+        "x": 24,
+        "y": 20,
+        "width": 87.984375,
+        "height": 19,
+        "right": 111.984375,
+        "bottom": 39,
+        "visible": true
+      },
+      "tabs": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "nav": {
+        "x": 469,
+        "y": 76,
+        "width": 299,
+        "height": 75,
+        "right": 768,
+        "bottom": 151,
+        "visible": true
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "width": 468,
+        "height": 950,
+        "right": 468,
+        "bottom": 950,
+        "visible": true
+      },
+      "globe": {
+        "x": 0,
+        "y": 0,
+        "width": 468,
+        "height": 950,
+        "right": 468,
+        "bottom": 950,
+        "visible": true
+      },
+      "body": {
+        "x": 469,
+        "y": 151,
+        "width": 299,
+        "height": 799,
+        "right": 768,
+        "bottom": 950,
+        "visible": true
+      }
+    },
+    "targets": [
+      {
+        "id": "zoomIn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "zoomOut",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "resetBtn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "stage5BackToMap",
+        "w": 117.640625,
+        "h": 44
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "snap": "desktop",
+    "issues": [],
+    "positions": {
+      "sheet": {
+        "x": 676,
+        "y": 0,
+        "width": 348,
+        "height": 768,
+        "right": 1024,
+        "bottom": 768,
+        "visible": true
+      },
+      "toolbar": {
+        "x": 18,
+        "y": 88,
+        "width": 117.640625,
+        "height": 200,
+        "right": 135.640625,
+        "bottom": 288,
+        "visible": true
+      },
+      "shortcuts": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "brand": {
+        "x": 24,
+        "y": 20,
+        "width": 87.984375,
+        "height": 19,
+        "right": 111.984375,
+        "bottom": 39,
+        "visible": true
+      },
+      "tabs": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "nav": {
+        "x": 677,
+        "y": 76,
+        "width": 347,
+        "height": 75,
+        "right": 1024,
+        "bottom": 151,
+        "visible": true
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "width": 676,
+        "height": 768,
+        "right": 676,
+        "bottom": 768,
+        "visible": true
+      },
+      "globe": {
+        "x": 0,
+        "y": 0,
+        "width": 676,
+        "height": 768,
+        "right": 676,
+        "bottom": 768,
+        "visible": true
+      },
+      "body": {
+        "x": 677,
+        "y": 151,
+        "width": 347,
+        "height": 617,
+        "right": 1024,
+        "bottom": 768,
+        "visible": true
+      }
+    },
+    "targets": [
+      {
+        "id": "zoomIn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "zoomOut",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "resetBtn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "stage5BackToMap",
+        "w": 117.640625,
+        "h": 44
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "snap": "desktop",
+    "issues": [],
+    "positions": {
+      "sheet": {
+        "x": 1092,
+        "y": 0,
+        "width": 348,
+        "height": 900,
+        "right": 1440,
+        "bottom": 900,
+        "visible": true
+      },
+      "toolbar": {
+        "x": 18,
+        "y": 88,
+        "width": 117.640625,
+        "height": 200,
+        "right": 135.640625,
+        "bottom": 288,
+        "visible": true
+      },
+      "shortcuts": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "brand": {
+        "x": 24,
+        "y": 20,
+        "width": 87.984375,
+        "height": 19,
+        "right": 111.984375,
+        "bottom": 39,
+        "visible": true
+      },
+      "tabs": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "nav": {
+        "x": 1093,
+        "y": 76,
+        "width": 347,
+        "height": 75,
+        "right": 1440,
+        "bottom": 151,
+        "visible": true
+      },
+      "scene": {
+        "x": 0,
+        "y": 0,
+        "width": 1092,
+        "height": 900,
+        "right": 1092,
+        "bottom": 900,
+        "visible": true
+      },
+      "globe": {
+        "x": 0,
+        "y": 0,
+        "width": 1092,
+        "height": 900,
+        "right": 1092,
+        "bottom": 900,
+        "visible": true
+      },
+      "body": {
+        "x": 1093,
+        "y": 151,
+        "width": 347,
+        "height": 749,
+        "right": 1440,
+        "bottom": 900,
+        "visible": true
+      }
+    },
+    "targets": [
+      {
+        "id": "zoomIn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "zoomOut",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "resetBtn",
+        "w": 44,
+        "h": 44
+      },
+      {
+        "id": "stage5BackToMap",
+        "w": 117.640625,
+        "h": 44
+      }
+    ]
+  }
+]
