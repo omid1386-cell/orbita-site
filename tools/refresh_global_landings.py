@@ -38,7 +38,7 @@ PAGE_SIZE = 100
 MAX_PAGES = 8
 MAX_UPCOMING_PAGES = 4
 DAYS = 120
-UA = 'ORBITA/1.0 (https://www.espash.ir)'
+UA = 'ORBITA/1.0 (https://orbita-site.onrender.com)'
 
 # Fixed, unambiguous operator affiliations; not derived from vessel registration.
 CURATED_OPERATOR_COUNTRY = {

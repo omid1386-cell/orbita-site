@@ -48,18 +48,6 @@ jobs:
             git commit -m "Auto-refresh worldwide 120-day launches $(date -u +%Y-%m-%dT%H:%M)Z"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
-      - name: Publish validated JSON to external host if configured
-        env:
-          RASPEHR_SYNC_URL: ${{ secrets.RASPEHR_SYNC_URL }}
-          RASPEHR_SYNC_USER: ${{ secrets.RASPEHR_SYNC_USER }}
-          RASPEHR_SYNC_PASSWORD: ${{ secrets.RASPEHR_SYNC_PASSWORD }}
-          RASPEHR_SFTP_KNOWN_HOSTS: ${{ secrets.RASPEHR_SFTP_KNOWN_HOSTS }}
-          RASPEHR_REQUIRE_SYNC: ${{ vars.RASPEHR_REQUIRE_SYNC }}
-        run: |
-          if [[ "${RASPEHR_SYNC_URL:-}" == sftp://* ]]; then
-            python -m pip install --quiet 'paramiko>=3.4,<5'
-          fi
-          bash tools/publish_launch_json.sh data/upcoming_global.json
       - name: Report outcome
         if: always()
         run: |

@@ -29,7 +29,7 @@ from upcoming_event_contract import EventContractError, utc_datetime
 BASE = Path(__file__).resolve().parents[1]
 DATA = BASE / 'data' / 'upcoming_global.json'
 API = API_ROOT + 'upcoming/'
-UA = 'ORBITA/1.0 (https://www.espash.ir)'
+UA = 'ORBITA/1.0 (https://orbita-site.onrender.com)'
 PAGE_SIZE = 100
 MAX_PAGES = 12
 HORIZON_DAYS = 120
