@@ -1,0 +1,43 @@
+/* RASPEHR Defence Space Ecosystem Directory v1.6.0 — scoped and reversible */
+.raspehr-ecosystem-trigger{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;color:var(--gold-ink)}
+.raspehr-ecosystem-trigger svg{flex:none;color:var(--gold)}
+.raspehr-ecosystem-dialog{width:min(1050px,96vw);height:min(780px,90dvh);max-width:none;max-height:none;padding:0;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);background:var(--panel-solid);color:var(--text);font:inherit;overflow:hidden}
+.raspehr-ecosystem-dialog::backdrop{background:rgba(1,9,22,.78);backdrop-filter:blur(3px)}
+.raspehr-ecosystem-shell{height:100%;display:flex;flex-direction:column;min-height:0}
+.raspehr-ecosystem-header{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;padding:19px 23px 13px;border-bottom:1px solid var(--line)}
+.raspehr-ecosystem-kicker{display:block;font-size:10px;letter-spacing:.13em;color:var(--gold);font-family:system-ui,sans-serif;direction:ltr;text-align:start}
+.raspehr-ecosystem-title{font-size:20px;line-height:1.6;margin:4px 0 1px;font-weight:800}
+.raspehr-ecosystem-intro{font-size:12px;color:var(--muted);line-height:1.8;margin:0}
+.raspehr-ecosystem-close{flex:none;display:grid;place-items:center;border:1px solid var(--line);border-radius:9px;color:var(--text);background:var(--row2);width:36px;height:36px;font-size:24px;cursor:pointer}
+.raspehr-ecosystem-controls{display:flex;gap:9px;align-items:center;padding:12px 20px;background:var(--row2);border-bottom:1px solid var(--line)}
+.raspehr-ecosystem-search,.raspehr-ecosystem-country{border:1px solid var(--line);border-radius:9px;background:var(--bg2);color:var(--text);height:38px;padding:0 12px;outline-offset:2px;min-width:0}
+.raspehr-ecosystem-search{flex:1;min-width:150px}
+.raspehr-ecosystem-country{width:min(230px,35%);flex:none}
+.raspehr-ecosystem-count{font-size:11px;color:var(--muted);white-space:nowrap}
+.raspehr-ecosystem-content{display:grid;grid-template-columns:minmax(235px,38%) minmax(0,1fr);flex:1;min-height:0}
+.raspehr-ecosystem-list{padding:12px;overflow-y:auto;border-inline-end:1px solid var(--line);background:var(--row)}
+.raspehr-ecosystem-row{display:flex;align-items:center;gap:10px;width:100%;text-align:start;padding:11px;border:1px solid transparent;border-radius:11px;background:transparent;cursor:pointer;margin:0 0 5px}
+.raspehr-ecosystem-row:hover{background:var(--row2);border-color:var(--line)}
+.raspehr-ecosystem-row.selected{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--row2))}
+.raspehr-ecosystem-row-icon{display:grid;place-items:center;flex:none;width:35px;height:35px;border:1px solid color-mix(in srgb,var(--gold) 40%,var(--line));color:var(--gold);border-radius:10px}
+.raspehr-ecosystem-row-copy{min-width:0;display:flex;flex-direction:column;gap:3px}
+.raspehr-ecosystem-row-copy strong{font-size:12.6px;line-height:1.7;color:var(--text)}
+.raspehr-ecosystem-row-copy small{font-size:11px;color:var(--muted)}
+.raspehr-ecosystem-detail{overflow-y:auto;padding:25px 28px;background:var(--panel-solid)}
+.raspehr-ecosystem-detail-head{display:flex;align-items:flex-start;gap:14px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.raspehr-ecosystem-detail-icon{display:grid;place-items:center;flex:none;width:52px;height:52px;color:var(--gold);border-radius:15px;background:color-mix(in srgb,var(--gold) 13%,var(--bg2));border:1px solid color-mix(in srgb,var(--gold) 35%,var(--line))}
+.raspehr-ecosystem-detail-icon svg{width:30px;height:30px}
+.raspehr-ecosystem-detail h3{font-size:18px;line-height:1.6;margin:0 0 4px}
+.raspehr-ecosystem-official-name{font-size:12px;color:var(--muted);margin:0;direction:ltr;unicode-bidi:plaintext}
+.raspehr-ecosystem-field{padding:17px 0;border-bottom:1px solid var(--line)}
+.raspehr-ecosystem-field-label{font-size:11px;color:var(--gold);font-weight:700}
+.raspehr-ecosystem-field p{font-size:13px;line-height:2;margin:7px 0 0}
+.raspehr-ecosystem-meta{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0}
+.raspehr-ecosystem-meta span{border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:10px;color:var(--muted)}
+.raspehr-ecosystem-source{display:inline-flex;align-items:center;gap:5px;color:var(--accent-tx);font-weight:700;text-decoration:none;border-bottom:1px solid currentColor;padding:3px 0;font-size:13px}
+.raspehr-ecosystem-note{padding:11px 20px;margin:0;border-top:1px solid var(--line);font-size:11px;line-height:1.7;color:var(--muted)}
+.raspehr-ecosystem-status,.raspehr-ecosystem-error{padding:18px 10px;font-size:13px;line-height:1.9;color:var(--muted)}
+.raspehr-ecosystem-error{color:var(--rose)}
+.raspehr-ecosystem-retry{padding:8px 15px;border:1px solid var(--line);background:var(--row2);border-radius:9px;cursor:pointer}
+@media(max-width:800px){.raspehr-ecosystem-dialog{width:99vw;height:94dvh;border-radius:13px}.raspehr-ecosystem-header{padding:12px 14px}.raspehr-ecosystem-title{font-size:16px}.raspehr-ecosystem-intro{font-size:11px}.raspehr-ecosystem-controls{padding:9px 12px;flex-wrap:wrap}.raspehr-ecosystem-search{flex:1 1 52%}.raspehr-ecosystem-country{width:42%;flex:1 1 30%}.raspehr-ecosystem-count{width:100%}.raspehr-ecosystem-content{grid-template-columns:1fr;grid-template-rows:minmax(100px,43%) minmax(0,57%)}.raspehr-ecosystem-list{border-inline-end:0;border-bottom:1px solid var(--line);padding:7px 10px}.raspehr-ecosystem-row{padding:8px}.raspehr-ecosystem-detail{padding:15px}.raspehr-ecosystem-note{padding:7px 12px}.raspehr-ecosystem-trigger{padding-inline:9px}.raspehr-ecosystem-trigger-label{font-size:11px}}
+@media(max-width:440px){.raspehr-ecosystem-trigger-label{font-size:10px}.raspehr-ecosystem-trigger svg{width:15px}.raspehr-ecosystem-intro{display:none}}

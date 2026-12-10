@@ -54,14 +54,15 @@
 <script defer src="assets/js/raspehr-splash.js?v=20261113-speed-v1"></script>
 <script defer src="assets/vendor/maplibre-gl.js?v=3"></script>
 <script defer src="assets/js/raspehr-stage5-state.js?v=20261123-stage5"></script>
-<script defer src="assets/js/app.js?_t=20261128-stage1-graph-v1"></script>
+<script defer src="assets/js/launch-feed.js?v=20261201-live-v1"></script>
+<script defer src="assets/js/app.js?_t=20261201-espash-host-v1"></script>
 <script defer src="assets/js/raspehr-stage5-switch.js?v=20261127-ux-v22"></script>
 <script defer src="assets/js/media-bank.js?v=20261121-stage2-v1"></script>
 <script defer src="assets/js/media-gallery.js?v=20261121-stage3-v1"></script>
 <script defer src="assets/js/raspehr-profile-bridge.js?v=20261123-stage4"></script>
 <script defer src="assets/js/upcoming-launch-filters.js?v=20261121-step3-4"></script>
 <script defer src="assets/js/upcoming-event-display.js?v=20261121-step7"></script>
-<script defer src="assets/js/upcoming-launch-browser.js?v=20261127-ux-v21"></script>
+<script defer src="assets/js/upcoming-launch-browser.js?v=20261201-live-v1"></script>
 <script defer src="assets/js/upcoming-landing-browser.js?v=20261128-landing-display-v25"></script>
 <script>
   // Only the dedicated 3D dossier iframe enters profile-only mode.
@@ -76,10 +77,33 @@
   window.ORBITA_UPCOMING_LANDINGS_V = "20261128-landing-display-v25";
 
 
-  // Public API URL only; never place the Resend key or another secret here.
-  window.ORBITA_REPORT_API_URL = "https://orbita-report-api.onrender.com/api/report";
+  // Public WordPress REST URL only; never place SMTP credentials or secrets here.
+  // The feedback API is hosted by WordPress on the SAME domain as the app.
+  // Use a relative-to-origin endpoint, so domain changes require no source edits.
+  window.ORBITA_REPORT_API_URL = window.location.origin + "/wp-json/raspehr/v1/report";
 
 </script>
+
+<!-- RASPEHR_MILITARY_DIRECTORY_V14: addon; no military map pins -->
+<link rel="stylesheet" href="assets/css/military-directory.css?v=20261209-v14" />
+<script defer src="assets/js/military-directory-v20.js?v=20261209-v20"></script>
+
+<!-- RASPEHR_MILITARY_FACILITIES_V15: 20 profiles / 7 public map pins -->
+<link rel="stylesheet" href="assets/css/military-facilities.css?v=20261209-v15" />
+<script defer src="assets/js/military-facilities-v20.js?v=20261209-v20"></script>
+
+<!-- RASPEHR_MILITARY_V16: 18 public/regional facility profiles + 43 ecosystem profiles -->
+<link rel="stylesheet" href="assets/css/military-facilities-v16.css?v=20261209-v16" />
+<link rel="stylesheet" href="assets/css/military-ecosystem-v16.css?v=20261209-v16" />
+<script defer src="assets/js/military-ecosystem-v20.js?v=20261209-v20"></script>
+
+<!-- RASPEHR_MILITARY_V17: publication QA for 43 ecosystem records; 33 scoped-reviewed visible -->
+
+<!-- RASPEHR_MILITARY_V18: 39 USSF organizations / 22 public site relations; no exact military coordinates -->
+<link rel="stylesheet" href="assets/css/military-ussf-v18.css?v=20261209-v18" />
+<script defer src="assets/js/military-ussf-v20.js?v=20261209-v20"></script>
+<!-- RASPEHR_MILITARY_V19: completed multilingual profiles; added Space Deltas 5 and 15 -->
+<!-- RASPEHR_MILITARY_V20: source-scoped audited profiles; no new military coordinates -->
 </head>
 <body>
 

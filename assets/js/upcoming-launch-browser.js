@@ -169,7 +169,7 @@
     return key === "confirmed" ? "is-confirmed" : key === "tentative" ? "is-tentative" : key === "hold" ? "is-hold" : key === "cancelled" ? "is-cancelled" : "is-unknown";
   }
   function activeData() {
-    return state.data && state.data.coverage_status === "complete_from_source_at_fetch_time" && Array.isArray(state.data.launches);
+    return state.data && ["complete_from_source_at_fetch_time", "partial_recent_only"].indexOf(state.data.coverage_status) >= 0 && Array.isArray(state.data.launches);
   }
 
   function loadCountries() {
@@ -198,37 +198,31 @@
   function loadLaunchData(force) {
     if (state.data && !force) return Promise.resolve(state.data);
     if (state.dataPromise) return state.dataPromise;
-    state.loading = true;
+    state.loading = !state.data;
     state.error = "";
-    renderResults();
-    var version = window.ORBITA_UPCOMING_GLOBAL_V || window.ORBITA_V || "1";
-    state.dataPromise = fetch("data/upcoming_global.json?v=" + encodeURIComponent(version), { cache: "no-store" })
-      .then(function (response) { if (!response.ok) throw new Error("HTTP " + response.status); return response.json(); })
-      .then(function (doc) {
-        if (!doc || doc.schema_version !== 1 || !Array.isArray(doc.launches) || doc.count !== doc.launches.length) {
-          throw new Error("Invalid global launch snapshot");
-        }
-        state.data = doc;
-        state.loading = false;
-        state.error = "";
-        state.refreshError = "";
-        state.dataPromise = null;
-        renderResults();
-        return doc;
-      })
-      .catch(function (error) {
-        state.loading = false;
-        var message = error && error.message ? error.message : "load failed";
-        if (activeData()) {
-          state.refreshError = message;
-          state.error = "";
-        } else {
-          state.error = message;
-        }
-        state.dataPromise = null;
-        renderResults();
-        return null;
-      });
+    if (!state.data) renderResults();
+    var feed = window.RASPEHRLaunchFeed;
+    var request = feed ? feed.load(!!force) : Promise.reject(new Error("Shared launch feed not loaded"));
+    state.dataPromise = request.then(function (doc) {
+      if (!doc || !Array.isArray(doc.launches)) {
+        throw new Error("No valid launch snapshot available");
+      }
+      state.data = doc;
+      state.loading = false;
+      state.error = "";
+      state.refreshError = doc.fallback ? "snapshot update failed" : "";
+      state.dataPromise = null;
+      renderResults();
+      return doc;
+    }).catch(function (error) {
+      state.loading = false;
+      var message = error && error.message ? error.message : "load failed";
+      if (activeData()) { state.refreshError = message; state.error = ""; }
+      else state.error = message;
+      state.dataPromise = null;
+      renderResults();
+      return null;
+    });
     return state.dataPromise;
   }
 
@@ -364,7 +358,8 @@
     var clock = $("#globalLaunchClockNote");
     var stamp = state.data && state.data.updated_utc;
     var condition = Display.freshness(stamp, Date.now());
-    if (updated) updated.textContent = tr("updated") + ": " + formatUpdated(stamp);
+    if (updated) updated.textContent = tr("updated") + ": " + formatUpdated(stamp) + (state.data && state.data.near_updated_utc ?
+      " · " + (lang() === "fa" ? "آخرین همگام‌سازی نزدیک‌مدت: " : lang() === "ar" ? "آخر تحديث قريب المدى: " : "Near-term sync: ") + formatUpdated(state.data.near_updated_utc) : "");
     if (freshness) {
       freshness.className = "event-display-freshness is-" + condition;
       freshness.textContent = tr(condition === "fresh" ? "fresh" : condition === "stale" ? "staleLabel" : condition === "invalid" ? "syncInvalid" : "syncPending");
@@ -400,7 +395,7 @@
       results.innerHTML = renderEmpty(tr("error"), "error");
       return;
     }
-    if (!state.data || state.data.coverage_status !== "complete_from_source_at_fetch_time") {
+    if (!activeData()) {
       countEl.textContent = "—";
       stateEl.className = "global-launch-feed-state is-pending";
       stateEl.textContent = tr("waiting");
@@ -420,7 +415,9 @@
     var feedHealth = Display.freshness(state.data.updated_utc, Date.now());
     var feedHealthText = tr(feedHealth === "fresh" ? "fresh" : feedHealth === "stale" ? "stale" : feedHealth === "invalid" ? "syncInvalid" : "syncPending");
     stateEl.className = "global-launch-feed-state is-ready" + (feedHealth === "fresh" && !state.refreshError ? "" : " is-stale");
-    stateEl.textContent = (state.refreshError ? tr("refreshFailed") + " · " : "") + feedHealthText;
+    stateEl.textContent = (state.data.partial ?
+      (lang() === "fa" ? "پوشش موقت فقط تا ۷۲ ساعت · " : lang() === "ar" ? "تغطية مؤقتة ٧٢ ساعة · " : "Limited 72-hour coverage · ") : "") +
+      (state.refreshError ? tr("refreshFailed") + " · " : "") + feedHealthText;
     if (!rows.length) {
       results.innerHTML = renderEmpty(tr("noResults"), "empty", true);
       return;
@@ -567,4 +564,9 @@
   var langButton = $("#langBtn");
   if (langButton) langButton.addEventListener("click", function () { setTimeout(renderChrome, 0); });
   renderChrome();
+  // Revalidate the global list while an already-open dialog remains visible.
+  // No upstream per-user requests: just same-origin cached JSON snapshots.
+  setInterval(function () {
+    if (dialog.open && document.visibilityState !== "hidden") loadLaunchData(true);
+  }, 5 * 60 * 1000);
 })();

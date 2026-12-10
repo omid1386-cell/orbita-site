@@ -1,0 +1,6 @@
+# RASPEHR: Apache/LiteSpeed host compatibility. Do not rewrite app data to WordPress.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|js|css)$">
+    Header set Cache-Control "public, max-age=300, must-revalidate"
+  </FilesMatch>
+</IfModule>

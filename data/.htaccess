@@ -1,0 +1,6 @@
+# Live launch and landing feeds must not remain cached for hours after updates.
+<IfModule mod_headers.c>
+  <FilesMatch "\.json$">
+    Header set Cache-Control "public, max-age=120, must-revalidate"
+  </FilesMatch>
+</IfModule>
