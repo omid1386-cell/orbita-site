@@ -1,0 +1,1474 @@
+{
+  "schema_version": "1.0.0",
+  "version": "V3.1-LIGHT",
+  "generated_at": "2026-12-10",
+  "scope": "noncore_176_not_yet_in_base_catalog",
+  "items": [
+    {
+      "profile_key": "company_or_organization:ground_services:raspehr-gs-atlas-space-operations",
+      "name_en": "ATLAS Space Operations",
+      "name_fa": "اطلس اسپیس آپریشنز",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_services:raspehr-gs-aws-ground-station",
+      "name_en": "Amazon Web Services Ground Station",
+      "name_fa": "خدمات ایستگاه زمینی آمازون وب سرویسز",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_services:raspehr-gs-goonhilly-earth-station",
+      "name_en": "Goonhilly Earth Station Ltd",
+      "name_fa": "ایستگاه زمینی گون‌هیلی",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_services:raspehr-gs-rbc-signals",
+      "name_en": "RBC Signals",
+      "name_fa": "آر‌بی‌سی سیگنالز",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_services:raspehr-gs-spaceit",
+      "name_en": "Spaceit OÜ",
+      "name_fa": "اسپیس‌آیت",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_services:raspehr-gs-spaceopal",
+      "name_en": "Spaceopal GmbH",
+      "name_fa": "اسپیس‌اوپال",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_services:raspehr-gs-ssc-space",
+      "name_en": "SSC Space AB",
+      "name_fa": "شرکت فضایی اس‌اس‌سی",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_services:raspehr-gs-telespazio",
+      "name_en": "Telespazio S.p.A.",
+      "name_fa": "تل‌اسپازیو",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_services:raspehr-gs-viasat-real-time-earth",
+      "name_en": "Viasat Real-Time Earth",
+      "name_fa": "ویاسات ریل‌تایم ارث",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-esa-kourou",
+      "name_en": "ESA Kourou Station",
+      "name_fa": "ایستگاه زمینی کورو آژانس فضایی اروپا",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-esa-redu",
+      "name_en": "ESA Redu Station",
+      "name_fa": "ایستگاه زمینی ردو آژانس فضایی اروپا",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-inpe-alcantara",
+      "name_en": "INPE Alcântara Earth Station (ETA)",
+      "name_fa": "ایستگاه زمینی آلکانتارا مؤسسه پژوهش‌های فضایی برزیل",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-inpe-cuiaba",
+      "name_en": "INPE Cuiabá Earth Station (ETC)",
+      "name_fa": "ایستگاه زمینی کویابا مؤسسه پژوهش‌های فضایی برزیل",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-jaxa-katsuura",
+      "name_en": "JAXA Katsuura Tracking and Communications Station",
+      "name_fa": "ایستگاه رهگیری و ارتباطات کاتسورا جاکسا",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-jaxa-misasa",
+      "name_en": "JAXA Misasa Deep Space Station",
+      "name_fa": "ایستگاه اعماق فضای میساسا جاکسا",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-jaxa-okinawa",
+      "name_en": "JAXA Okinawa Tracking and Communications Station",
+      "name_fa": "ایستگاه رهگیری و ارتباطات اوکیناوا جاکسا",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-jaxa-usuda",
+      "name_en": "JAXA Usuda Deep Space Center",
+      "name_fa": "مرکز اعماق فضای اوسودا جاکسا",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-kari-yeoju",
+      "name_en": "KARI Yeoju 35 m Deep Space Ground Antenna",
+      "name_fa": "آنتن ۳۵متری اعماق فضای یوجو مؤسسه پژوهش هوافضای کره",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-ksat-singapore",
+      "name_en": "KSAT Singapore Satellite Ground Station",
+      "name_fa": "ایستگاه زمینی ماهواره‌ای کی‌ست در سنگاپور",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-nasa-asf-fairbanks",
+      "name_en": "NASA Alaska Satellite Facility — Fairbanks Main Site",
+      "name_fa": "سایت اصلی مرکز ماهواره‌ای آلاسکا در فربنکس",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-nasa-asf-richardson-as4",
+      "name_en": "NASA Alaska Satellite Facility — Richardson AS4 Site",
+      "name_fa": "سایت ریچاردسون آنتن AS4 مرکز ماهواره‌ای آلاسکا",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-nasa-kennedy-uplink",
+      "name_en": "NASA Kennedy Uplink Station",
+      "name_fa": "ایستگاه ارسال فرمان کندی ناسا",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-nasa-mcmurdo",
+      "name_en": "NASA McMurdo Ground Station",
+      "name_fa": "ایستگاه زمینی مک‌موردو ناسا",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-nasa-ponce-de-leon",
+      "name_en": "NASA Ponce de Leon Station",
+      "name_fa": "ایستگاه پونس د لئون ناسا",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-nasa-white-sands-complex",
+      "name_en": "NASA White Sands Complex",
+      "name_fa": "مجموعه وایت سندز ناسا",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-noaa-utqiagvik",
+      "name_en": "NOAA Utqiagvik Remote Antenna Site",
+      "name_fa": "سایت آنتن دوردست اوتکیگاویک NOAA",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-noaa-wcdas",
+      "name_en": "NOAA Wallops Command and Data Acquisition Station (WCDAS)",
+      "name_fa": "ایستگاه فرمان‌دهی و دریافت داده والاپس NOAA",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-sansa-hartebeesthoek",
+      "name_en": "SANSA Hartebeesthoek Ground Station",
+      "name_fa": "ایستگاه زمینی هارتبستهوک سازمان فضایی آفریقای جنوبی",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-ssc-clewiston",
+      "name_en": "SSC Clewiston Ground Station",
+      "name_fa": "ایستگاه زمینی کلیویستون اس‌اس‌سی",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-ssc-irbene",
+      "name_en": "SSC Irbene Ground Station",
+      "name_fa": "ایستگاه زمینی ایربنه اس‌اس‌سی",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-ssc-north-pole",
+      "name_en": "SSC North Pole Ground Station",
+      "name_fa": "ایستگاه زمینی نورث‌پل اس‌اس‌سی",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:ground_station:raspehr-gs-ssc-siracha",
+      "name_en": "SSC Siracha Ground Station",
+      "name_fa": "ایستگاه زمینی سیراچا اس‌اس‌سی",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:mission_control:raspehr-mc-beijing-aerospace-flight-control-center-bacc",
+      "name_en": "Beijing Aerospace Flight Control Center (BACC)",
+      "name_fa": "مرکز کنترل پرواز فضایی پکن",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:mission_control:raspehr-mc-galileo-control-centre-gcc-i-fucino",
+      "name_en": "Galileo Control Centre GCC-I, Fucino",
+      "name_fa": "مرکز کنترل گالیله GCC-I در فوچینو",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:mission_control:raspehr-mc-inpe-satellite-control-center-ccs",
+      "name_en": "INPE Satellite Control Center (CCS)",
+      "name_fa": "مرکز کنترل ماهواره‌های اینپه",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:mission_control:raspehr-mc-isro-master-control-facility-mcf-hassan",
+      "name_en": "ISRO Master Control Facility (MCF), Hassan",
+      "name_fa": "مرکز کنترل اصلی ماهواره‌های هند در حسن",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:mission_control:raspehr-mc-isro-mcf-bhopal",
+      "name_en": "ISRO Master Control Facility — Bhopal",
+      "name_fa": "مرکز کنترل اصلی ماهواره‌های هند در بوپال",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:mission_control:raspehr-mc-jaxa-tsukuba-space-center-mission-control",
+      "name_en": "JAXA Tsukuba Space Center Mission Control",
+      "name_fa": "مرکز کنترل مأموریت تسوکوبا جاکسا و آزمایشگاه کیبو",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:mission_control:raspehr-mc-jpl-space-flight-operations-facility-sfof",
+      "name_en": "JPL Space Flight Operations Facility (SFOF)",
+      "name_fa": "مرکز عملیات شبکه اعماق فضا جی‌پی‌ال ناسا",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:mission_control:raspehr-mc-mbrsc-mission-control-and-satellite-operations",
+      "name_en": "MBRSC Mission Control and Satellite Operations",
+      "name_fa": "مرکز کنترل مأموریت مرکز فضایی محمد بن راشد",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:mission_control:raspehr-mc-nasa-mission-control-center-mcc-h",
+      "name_en": "NASA Mission Control Center (MCC-H)",
+      "name_fa": "مرکز کنترل مأموریت کریستوفر کرافت ناسا",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:mission_control:raspehr-mc-noaa-satellite-operations-control-center-socc",
+      "name_en": "NOAA Satellite Operations Control Center (SOCC)",
+      "name_fa": "مرکز کنترل عملیات ماهواره‌ای نوآ",
+      "media": []
+    },
+    {
+      "profile_key": "company_or_organization:mission_control:raspehr-mc-roscosmos-mission-control-center-tsup",
+      "name_en": "Roscosmos Mission Control Center (TsUP)",
+      "name_fa": "مرکز کنترل مأموریت روسکاسموس (تسوپ)",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-003",
+      "name_en": "Space Development Agency (SDA)",
+      "name_fa": "سازمان توسعه فضایی آمریکا",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-015",
+      "name_en": "MDA Space Ltd.",
+      "name_fa": "ام‌دی‌ای اسپیس",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-016",
+      "name_en": "Telesat Corporation / Telesat LEO ULC",
+      "name_fa": "تله‌ست",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-019",
+      "name_en": "National Space Operations Centre (NSpOC)",
+      "name_fa": "مرکز ملی عملیات فضایی بریتانیا",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-021",
+      "name_en": "Direction générale de l’armement (DGA)",
+      "name_fa": "اداره کل تسلیحات فرانسه",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-027",
+      "name_en": "Weltraumlagezentrum (WRLageZ) / German Space Situational Awareness Centre",
+      "name_fa": "مرکز وضعیت فضایی آلمان",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-030",
+      "name_en": "Capability Acquisition and Sustainment Group (CASG)",
+      "name_fa": "گروه خرید و پشتیبانی قابلیت دفاعی",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-038",
+      "name_en": "DDR&D Space Program Office / Space and Satellite Administration",
+      "name_fa": "دفتر برنامه فضایی وزارت دفاع اسرائیل",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-040",
+      "name_en": "TÜBİTAK Space Technologies Research Institute (TÜBİTAK UZAY)",
+      "name_fa": "پژوهشگاه فناوری‌های فضایی توبیتاک",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-041",
+      "name_en": "Telecomunicações Brasileiras S.A. (Telebras)",
+      "name_fa": "تله‌براس",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-042",
+      "name_en": "Visiona Tecnologia Espacial S.A.",
+      "name_fa": "ویژونا فناوری فضایی",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-045",
+      "name_en": "Denel SOC Ltd / Spaceteq",
+      "name_fa": "دنل / اسپیس‌تک",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/d75fb5d780c81ac1f613a8bf.webp",
+          "sha256": "d75fb5d780c81ac1f613a8bf05145f0354d4cbcb1a884a9640c35c6731a3ee50",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ADenel_Land_Systems_headquarters.jpg",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:mil-eco-P2-052",
+      "name_en": "Babcock International Group PLC",
+      "name_fa": "بابکاک اینترنشنال",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-056",
+      "name_en": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr (BAAINBw)",
+      "name_fa": "اداره فدرال تجهیزات، فناوری اطلاعات و بهره‌برداری بوندس‌وهر",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/970c558f5e11c87af2bff243.webp",
+          "sha256": "970c558f5e11c87af2bff2433e3d3365756a374f16cc20c36ba7fa643f0d8a05",
+          "role": "facility",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AHeadquarters_of_the_Federal_Office_of_Bundeswehr_Equipment%2C_Information_Technology_and_In-Service_Support%2C_Koblenz%2C_Germany.jpg",
+          "review_state": "PRIMARY_CANDIDATE",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:mil-eco-P2-059",
+      "name_en": "Fucino Space Centre “Piero Fanti”",
+      "name_fa": "مرکز فضایی فوچینو",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-066",
+      "name_en": "Defence Research and Development Organisation (DRDO)",
+      "name_fa": "سازمان پژوهش و توسعه دفاعی هند",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-069",
+      "name_en": "NewSpace India Limited (NSIL)",
+      "name_fa": "نیواسپیس ایندیا",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/ebc0313657a6a46e3d945ca5.webp",
+          "sha256": "ebc0313657a6a46e3d945ca5562e56947eb85e4ade21f9c937acd5e00c46e0ea",
+          "role": "facility",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A9th_Bengaluru_Space_Expo_2026%2C_Bangalore_International_Exhibition_Centre_199.jpg",
+          "review_state": "PRIMARY_CANDIDATE",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:mil-eco-P2-077",
+      "name_en": "Defense Acquisition Program Administration (DAPA)",
+      "name_fa": "اداره برنامه خرید دفاعی کره جنوبی",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-086",
+      "name_en": "ELTA Systems Ltd.",
+      "name_fa": "التا سیستمز",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/73c906a25dae38b9db31e095.webp",
+          "sha256": "73c906a25dae38b9db31e0952182e4f832e84446c751165fe425f45170f4628e",
+          "role": "facility",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AELM-2106NG_Radar_Mockup.JPG",
+          "review_state": "PRIMARY_CANDIDATE",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:mil-eco-P2-087",
+      "name_en": "Elbit Systems Ltd.",
+      "name_fa": "البیت سیستمز",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-088",
+      "name_en": "Turkish Aerospace Industries Inc. (TUSAŞ / Turkish Aerospace)",
+      "name_fa": "صنایع هوافضای ترکیه",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-089",
+      "name_en": "Secretariat of Defence Industries (SSB)",
+      "name_fa": "ریاست صنایع دفاعی ترکیه",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-091",
+      "name_en": "ASELSAN A.Ş.",
+      "name_fa": "آسل‌سان",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-eco-P2-095",
+      "name_en": "Denel Houwteq Assembly, Integration and Test Facility",
+      "name_fa": "مرکز یکپارچه‌سازی و آزمون هاوتک",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-fac-P2-006",
+      "name_en": "Schriever Space Force Base",
+      "name_fa": "پایگاه فضایی شریور",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-fac-P2-007",
+      "name_en": "Cape Cod Space Force Station",
+      "name_fa": "ایستگاه فضایی کیپ کاد",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/84f22b8ce311dbadca551547.webp",
+          "sha256": "84f22b8ce311dbadca551547e70bc3116e06fbd8c810822ea780b4fba07755c9",
+          "role": "facility",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AMissile_Warning_Radar_at_Cape_Cod_Space_Force_Station_%288550850%29.jpg",
+          "review_state": "V2_9_REVIEWED",
+          "origin": "V2_9"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:mil-fac-P2-008",
+      "name_en": "Clear Space Force Station",
+      "name_fa": "ایستگاه فضایی کلیر",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/ee95bb592f7f88f599d07228.webp",
+          "sha256": "ee95bb592f7f88f599d072280c22866306629e474858de3cda513743912ac49f",
+          "role": "facility",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AA_Clear_Mission_%282829514%29.jpeg",
+          "review_state": "APPROVED_STRONG",
+          "origin": "V2_10"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:mil-fac-P2-018",
+      "name_en": "RAF Fylingdales",
+      "name_fa": "ایستگاه فضایی فیلینگدیلز",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/baba5a4d2043347135ecbc6c.webp",
+          "sha256": "baba5a4d2043347135ecbc6c5f963ca43a818f90e0bbd5414830f70c655bf069",
+          "role": "facility",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ABallistic_Missile_Early_Warning_System_-_180327-F-O3755-0002.jpg",
+          "review_state": "V2_9_REVIEWED",
+          "origin": "V2_9"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:mil-fac-P2-028",
+      "name_en": "Pituffik Space Base (formerly Thule Air Base)",
+      "name_fa": "پایگاه فضایی پیتوفیک",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/791d501153e76fed0f6410bb.webp",
+          "sha256": "791d501153e76fed0f6410bb8aaed1c49f52ee06cc3e8225f5d290230c2b3d9e",
+          "role": "facility",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A1961_Eyes_of_the_North_-_minute_4-51_--_BMEWS_arcs_and_Q_points.png",
+          "review_state": "APPROVED_TEMPORARY",
+          "origin": "V2_10"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:mil-fac-P2-031",
+      "name_en": "Space Surveillance Telescope (SST), Exmouth",
+      "name_fa": "تلسکوپ پایش فضایی اکسماوث",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-fac-P2-043",
+      "name_en": "Centro de Operações Espaciais Principal (COPE-P)",
+      "name_fa": "مرکز اصلی عملیات فضایی",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-fac-P2-044",
+      "name_en": "Centro de Operações Espaciais Secundário (COPE-S)",
+      "name_fa": "مرکز ثانویه عملیات فضایی",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-fac-P2-048",
+      "name_en": "Space Fence (AN/FSY-3), Kwajalein",
+      "name_fa": "رادار پایش فضایی اسپیس فنس",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-fac-P2-051",
+      "name_en": "RAF Oakhanger",
+      "name_fa": "ایستگاه زمینی اوکهَنگر",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-fac-P2-053",
+      "name_en": "Base aérienne 101 « général Robert Aubinière »",
+      "name_fa": "پایگاه هوایی فضایی ۱۰۱ تولوز",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-fac-P2-054",
+      "name_en": "German Experimental Surveillance and Tracking Radar (GESTRA)",
+      "name_fa": "رادار پایش فضایی گِسترا",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-fac-P2-057",
+      "name_en": "Centro Interforze di Gestione e Controllo SICRAL (CIGC SICRAL)",
+      "name_fa": "مرکز مشترک مدیریت و کنترل سیکرال",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-fac-P2-058",
+      "name_en": "Centro Interforze Telerilevamento Satellitare (CITS)",
+      "name_fa": "مرکز مشترک سنجش از دور ماهواره‌ای ایتالیا",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-fac-P2-062",
+      "name_en": "Pituffik Upgraded Early Warning Radar (UEWR / AN-FPS-132)",
+      "name_fa": "رادار هشدار اولیه پیتوفیک",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-fac-P2-063",
+      "name_en": "Pituffik Tracking Station (POGO)",
+      "name_fa": "ایستگاه ردیابی ماهواره‌ای پیتوفیک",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-fac-P2-065",
+      "name_en": "Holt C-Band Space Surveillance Radar",
+      "name_fa": "رادار پایش فضایی سی‌باند هولت",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-fac-P2-072",
+      "name_en": "Hofu Kita radar district SSA radar",
+      "name_fa": "رادار پایش فضایی هوفو کیتا",
+      "media": []
+    },
+    {
+      "profile_key": "military:mil-fac-P2-082",
+      "name_en": "Titov Main Test and Space Systems Control Centre",
+      "name_fa": "مرکز اصلی آزمایش و کنترل فضایی تیتوف",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-001",
+      "name_en": "United States Space Force (USSF)",
+      "name_fa": "نیروی فضایی ایالات متحده",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-002",
+      "name_en": "United States Space Command (USSPACECOM)",
+      "name_fa": "فرماندهی فضایی ایالات متحده",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/0bdcae682f629d0c2f2514bf.webp",
+          "sha256": "0bdcae682f629d0c2f2514bf4c0be17dbc52d3b1faedfa393cddab3f060a9b9d",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACSO%2C_Members_of_Congress%2C_and_NATO_Parliamentary_Assembly_Members_visit_SpOC_%287671138%29.jpeg",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-004",
+      "name_en": "U.S. Space Forces–Space (S4S)",
+      "name_fa": "نیروهای فضایی آمریکا–فضا",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/a4e5019d463b5f4088d054cf.webp",
+          "sha256": "a4e5019d463b5f4088d054cfe4f30258bc668346d9d2a3c8ee965ed0b02d17c1",
+          "role": "mission",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:United_States_Space_Forces_–_Space_emblem.png",
+          "review_state": "APPROVED_STRONG",
+          "origin": "V2_10"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-013",
+      "name_en": "3 Canadian Space Division (3 CSD)",
+      "name_fa": "لشکر فضایی سوم کانادا",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-014",
+      "name_en": "Canadian Space Operations Centre (CANSpOC)",
+      "name_fa": "مرکز عملیات فضایی کانادا",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-017",
+      "name_en": "UK Space Command",
+      "name_fa": "فرماندهی فضایی بریتانیا",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-020",
+      "name_en": "Commandement de l’espace (CDE)",
+      "name_fa": "فرماندهی فضایی فرانسه",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/514e58dff5faba1fc6f694b8.webp",
+          "sha256": "514e58dff5faba1fc6f694b8600a004ed864681048d364348106dc1e0931160c",
+          "role": "mission",
+          "image_type": "photo",
+          "source_page_url": "https://fr.wikipedia.org/wiki/Commandement_de_l'espace",
+          "review_state": "APPROVED_TEMPORARY",
+          "origin": "V2_10"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-025",
+      "name_en": "Comando delle Operazioni Spaziali (COS)",
+      "name_fa": "فرماندهی عملیات فضایی ایتالیا",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-026",
+      "name_en": "Weltraumkommando der Bundeswehr (WRKdoBw)",
+      "name_fa": "فرماندهی فضایی بوندس‌وهر",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-029",
+      "name_en": "Space Command (Australia)",
+      "name_fa": "فرماندهی فضایی استرالیا",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-032",
+      "name_en": "Defence Space Agency (DSA)",
+      "name_fa": "آژانس فضایی دفاعی هند",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-033",
+      "name_en": "Space Operations Group → 1st Space Operations Group",
+      "name_fa": "گروه عملیات فضایی ژاپن / گروه یکم",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-034",
+      "name_en": "U.S. Space Forces – Korea (SPACEFOR-KOR)",
+      "name_fa": "نیروهای فضایی آمریکا در کره",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-035",
+      "name_en": "People’s Liberation Army Aerospace Force (ASF; 军事航天部队)",
+      "name_fa": "نیروی هوافضایی ارتش آزادی‌بخش خلق چین",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-046",
+      "name_en": "Space Systems Command (SSC)",
+      "name_fa": "فرماندهی سامانه‌های فضایی",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/6b00fc47dedc95c97f88bc78.webp",
+          "sha256": "6b00fc47dedc95c97f88bc78fd8f65f17893b7bdcbc9b0847ca8998ac0d4810b",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A2024_Cyber_Expo_Brings_Cyber-Resilient_Capabilities_to_SSC_%288366555%29.jpg",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-047",
+      "name_en": "18th Space Defense Squadron (18 SDS)",
+      "name_fa": "اسکادران هجدهم دفاع فضایی",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/f8771ddbfed387def2935cbd.webp",
+          "sha256": "f8771ddbfed387def2935cbd58b928e52ac2670de5a08f80e467d539f8956265",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A18_SDS%2C_France%E2%80%99s_COSMOS_integrate_SDA_knowledge_during_%E2%80%98Operator_Exchange%E2%80%99_event_%287477300%29.jpeg",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-050",
+      "name_en": "7 Wing (Space)",
+      "name_fa": "بال هفتم فضایی کانادا",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-060",
+      "name_en": "821st Space Base Group (821 SBG)",
+      "name_fa": "گروه پایگاه فضایی ۸۲۱",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-061",
+      "name_en": "12th Space Warning Squadron (12 SWS)",
+      "name_fa": "اسکادران هشدار فضایی دوازدهم",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/f86c7f73fc28224a89a63f25.webp",
+          "sha256": "f86c7f73fc28224a89a63f253294acbd0c5183470ebe8b5638ead2e6f6862900",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ADanish_defense_Minister_visits_Team_Thule_%282000551178%29.jpg",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-064",
+      "name_en": "No. 1 Space Surveillance Unit (1SSU)",
+      "name_fa": "واحد یکم پایش فضایی استرالیا",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-070",
+      "name_en": "Space Operations Wing (宇宙作戦団)",
+      "name_fa": "بال عملیات فضایی ژاپن",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-071",
+      "name_en": "2nd Space Operations Group (第２宇宙作戦群)",
+      "name_fa": "گروه دوم عملیات فضایی ژاپن",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-074",
+      "name_en": "Republic of Korea Air Force Space Operations Group",
+      "name_fa": "گروه عملیات فضایی نیروی هوایی کره جنوبی",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/e03df00edd1a14ecddce252b.webp",
+          "sha256": "e03df00edd1a14ecddce252bb0197cd426f5a6c7f462956ff02e422bbc4f6727",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://www.dvidshub.net/image/9580228/chief-science-officer-space-force-visits-us-space-forces-korea-republic-korea-air-forces-space-operations-group",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-076",
+      "name_en": "73rd Intelligence, Surveillance and Reconnaissance Squadron, Detachment 2",
+      "name_fa": "گروهان دومِ اسکادران ۷۳ اطلاعات، مراقبت و شناسایی فضایی آمریکا",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-085",
+      "name_en": "IDF Intelligence Directorate Unit 9900",
+      "name_fa": "واحد ۹۹۰۰ اطلاعات ارتش اسرائیل",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-090",
+      "name_en": "Turkish Air Force Reconnaissance Satellite Battalion",
+      "name_fa": "گردان ماهواره شناسایی نیروی هوایی ترکیه",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-092",
+      "name_en": "Comando de Atividades Espaciais (COES)",
+      "name_fa": "فرماندهی فعالیت‌های فضایی",
+      "media": []
+    },
+    {
+      "profile_key": "military:raspehr-mil-p2-096",
+      "name_en": "South African Air Force Space Command Section (in formation)",
+      "name_fa": "بخش فرماندهی فضایی نیروی هوایی آفریقای جنوبی (در حال شکل‌گیری)",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-central",
+      "name_en": "U.S. Space Forces–Central (SPACECENT)",
+      "name_fa": "نیروهای فضایی آمریکا در فرماندهی مرکزی",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-cfc",
+      "name_en": "Combat Forces Command (CFC)",
+      "name_fa": "فرماندهی نیروهای رزمی فضایی",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-eurafr",
+      "name_en": "U.S. Space Forces Europe–Africa",
+      "name_fa": "نیروهای فضایی آمریکا در اروپا و آفریقا",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-indopac",
+      "name_en": "U.S. Space Forces–Indo-Pacific",
+      "name_fa": "نیروهای فضایی آمریکا در هند–آرام",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-japan",
+      "name_en": "U.S. Space Forces–Japan",
+      "name_fa": "نیروهای فضایی آمریکا در ژاپن",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-md2",
+      "name_en": "Mission Delta 2 — Space Domain Awareness",
+      "name_fa": "دلتای مأموریتی 2 — پایش و شناخت محیط فضایی",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-md3",
+      "name_en": "Mission Delta 3 — Space Electromagnetic Warfare",
+      "name_fa": "دلتای مأموریتی 3 — جنگ الکترومغناطیسی فضایی",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-md31",
+      "name_en": "Mission Delta 31 — Satellite Control and Navigation Warfare",
+      "name_fa": "دلتای مأموریتی 31 — کنترل ماهواره و جنگ ناوبری",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-md4",
+      "name_en": "Mission Delta 4 — Missile Warning and Tracking",
+      "name_fa": "دلتای مأموریتی 4 — هشدار و رهگیری موشکی",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-md6",
+      "name_en": "Mission Delta 6 — Cyberspace Warfare",
+      "name_fa": "دلتای مأموریتی 6 — دفاع و عملیات سایبری",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-md7",
+      "name_en": "Mission Delta 7 — Intelligence, Surveillance and Reconnaissance",
+      "name_fa": "دلتای مأموریتی 7 — اطلاعات، مراقبت و شناسایی",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-md8",
+      "name_en": "Mission Delta 8 — Satellite Communications",
+      "name_fa": "دلتای مأموریتی 8 — ارتباطات ماهواره‌ای",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-md9",
+      "name_en": "Mission Delta 9 — Orbital Warfare",
+      "name_fa": "دلتای مأموریتی 9 — عملیات و حفاظت مداری",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/59fafb74321dd1ab2acd594a.webp",
+          "sha256": "59fafb74321dd1ab2acd594a85026d74ed92e7409fd1b41a80f696abaa5eaf8e",
+          "role": "other",
+          "image_type": "logo",
+          "source_page_url": "https://www.dvidshub.net/video/850792/space-delta-9-orbital-warfare-mission-video",
+          "review_state": "LOGO_FALLBACK_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-org-north",
+      "name_en": "U.S. Space Forces–Northern",
+      "name_fa": "نیروهای فضایی آمریکا در فرماندهی شمالی",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/60aea53b32489c5250b89327.webp",
+          "sha256": "60aea53b32489c5250b8932797d2e7e034e2b4e4906db013cfa2e6a7d0b40566",
+          "role": "mission",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:US_Space_Forces_Northern.png",
+          "review_state": "APPROVED_STRONG",
+          "origin": "V2_10"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-org-nro-element",
+      "name_en": "U.S. Space Force Element at NRO",
+      "name_fa": "بخش نیروی فضایی آمریکا در سازمان شناسایی ملی",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-nsic",
+      "name_en": "National Space Intelligence Center (NSIC)",
+      "name_fa": "مرکز ملی اطلاعات فضایی",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-sbd1",
+      "name_en": "Space Base Delta 1",
+      "name_fa": "دلتای پشتیبانی پایگاه 1",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/cdd2eb77060f03f090e2d45c.webp",
+          "sha256": "cdd2eb77060f03f090e2d45c685574b86fe5108430e66d5ff981af6ac6fb4e7a",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A2025_SBD_1_Annual_Awards_%289552520%29.jpg",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-org-sbd2",
+      "name_en": "Space Base Delta 2",
+      "name_fa": "دلتای پشتیبانی پایگاه 2",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/d7b6b5497166672d50390d29.webp",
+          "sha256": "d7b6b5497166672d50390d293be9149b4893aeba4da127ee237531360ff76bef",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ASBD_2_Commander_Visits_Clear_SFS%2C_Highlights_Infrastructure_Modernization_%289327940%29.jpg",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-org-sbd3",
+      "name_en": "Space Base Delta 3",
+      "name_fa": "دلتای پشتیبانی پایگاه 3",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-sbd41",
+      "name_en": "Space Base Delta 41",
+      "name_fa": "دلتای پشتیبانی پایگاه 41",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-sd1",
+      "name_en": "Space Delta 1 — Training",
+      "name_fa": "دلتای فضایی 1 — آموزش",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-sd10",
+      "name_en": "Space Delta 10 — Doctrine and Wargaming",
+      "name_fa": "دلتای فضایی 10 — دکترین و بازی جنگ",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-sd11",
+      "name_en": "Space Delta 11 — Range and Aggressor",
+      "name_fa": "دلتای فضایی 11 — محیط آزمون و تهدید شبیه‌سازی‌شده",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-sd12",
+      "name_en": "Space Delta 12 — Test and Evaluation",
+      "name_fa": "دلتای فضایی 12 — آزمون و ارزیابی",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/bdd97faada3f613586964554.webp",
+          "sha256": "bdd97faada3f6135869645547437cd70e07613e0f975d4a6412870c6072f3570",
+          "role": "other",
+          "image_type": "logo",
+          "source_page_url": "https://www.dvidshub.net/video/932572/space-delta-12-test-evaluation",
+          "review_state": "LOGO_FALLBACK_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-org-sd13",
+      "name_en": "Space Delta 13 — Education",
+      "name_fa": "دلتای فضایی 13 — آموزش دانشگاهی",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-sld30",
+      "name_en": "Space Launch Delta 30",
+      "name_fa": "دلتای پرتاب فضایی 30",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/589a4ec1436fdaa1eacc668a.webp",
+          "sha256": "589a4ec1436fdaa1eacc668ae394b486c2d85d278a9f54bbcca54c6923ba5a43",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A30th_Space_Wing_Safety_Office_protects_Vandenberg_%285174916%29.jpg",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-org-sld45",
+      "name_en": "Space Launch Delta 45",
+      "name_fa": "دلتای پرتاب فضایی 45",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/b8f9e4b256c4afef773c2040.webp",
+          "sha256": "b8f9e4b256c4afef773c20400157887fda9c19f0a349b8617b6e1687e9dccdb4",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A2025_Apollo_1_Memorial_Ceremony_%288858163%29.jpg",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-org-south",
+      "name_en": "U.S. Space Forces–Southern",
+      "name_fa": "نیروهای فضایی آمریکا در فرماندهی جنوبی",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-sprco",
+      "name_en": "Space Rapid Capabilities Office (SpRCO)",
+      "name_fa": "دفتر توانمندی‌های سریع فضایی",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/2df4212badbe2a73a165efe4.webp",
+          "sha256": "2df4212badbe2a73a165efe4668c16f9dd389cc9e8c5ffbebea1f8123213df11",
+          "role": "mission",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Space_Rapid_Capabilities_Office_logo.png",
+          "review_state": "APPROVED_STRONG",
+          "origin": "V2_10"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-org-starcom",
+      "name_en": "Space Training and Readiness Command (STARCOM)",
+      "name_fa": "فرماندهی آموزش و آمادگی فضایی",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/32faa682dbd85585854e299f.webp",
+          "sha256": "32faa682dbd85585854e299fa8bb718f872229f8e6d42b727cb71d6cd658bcdf",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A537th_Training_Squadron_graduates_latest_Officer_Training_Course_class_%2810064795%29.jpg",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-org-swac",
+      "name_en": "Space Warfighting Analysis Center (SWAC)",
+      "name_fa": "مرکز تحلیل نبرد فضایی",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-syd80",
+      "name_en": "System Delta 80 — Assured Access to Space",
+      "name_fa": "دلتای سامانه‌ای 80 — دسترسی فضایی",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/940768cc79627742f3800d26.webp",
+          "sha256": "940768cc79627742f3800d261808d6beb11c7ffde9f90d68dc9cb18414d25d96",
+          "role": "other",
+          "image_type": "logo",
+          "source_page_url": "https://en.wikipedia.org/wiki/System_Delta_80",
+          "review_state": "LOGO_FALLBACK_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-org-syd81",
+      "name_en": "System Delta 81 — Operational Test and Training Infrastructure",
+      "name_fa": "دلتای سامانه‌ای 81 — زیرساخت آزمون و آموزش عملیاتی",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-syd810",
+      "name_en": "System Delta 810 — Space-Based Sensing and Targeting",
+      "name_fa": "دلتای سامانه‌ای 810 — حسگری فضایی",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-syd831",
+      "name_en": "System Delta 831 — Navigation Warfare",
+      "name_fa": "دلتای سامانه‌ای 831 — جنگ ناوبری",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-syd84",
+      "name_en": "System Delta 84 — Space-Based Missile Warning and Tracking",
+      "name_fa": "دلتای سامانه‌ای 84 — هشدار و رهگیری موشکی فضابنیان",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-syd85",
+      "name_en": "System Delta 85 — Battle Management, C3 and Space Intelligence",
+      "name_fa": "دلتای سامانه‌ای 85 — مدیریت نبرد، فرماندهی، کنترل و اطلاعات",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-syd88",
+      "name_en": "System Delta 88 — Satellite Communications",
+      "name_fa": "دلتای سامانه‌ای 88 — ارتباطات ماهواره‌ای",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-org-syd89",
+      "name_en": "System Delta 89 — Space Combat Power",
+      "name_fa": "دلتای سامانه‌ای 89 — توان رزمی فضایی",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-site-albuquerque",
+      "name_en": "Albuquerque (SpRCO office)",
+      "name_fa": "آلبوکرکی؛ دفتر SpRCO",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-site-andrews",
+      "name_en": "Joint Base Andrews (STARCOM Delta 13)",
+      "name_fa": "پایگاه مشترک اندروز؛ دلتای فضایی ۱۳",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/b959a5dfeeec3fdace17b5fc.webp",
+          "sha256": "b959a5dfeeec3fdace17b5fcf85cbd5c9d251d7d75fce5bc0069ccf23635b448",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A2014_US_Air_Force_Senior_Leader_Orientation_140730-D-KC128-087.jpg",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-site-beale",
+      "name_en": "Beale Air Force Base",
+      "name_fa": "پایگاه هوایی بیل",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/840f5e35fe4bd2542c85b77c.webp",
+          "sha256": "840f5e35fe4bd2542c85b77cf3c1d5a61f231cb69f64cd194cd89c7350cecec7",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A446_FSS_provides_reinforcements_at_Beale_AFB_150423-F-KW318-008.jpg",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-site-buckley",
+      "name_en": "Buckley Space Force Base",
+      "name_fa": "پایگاه فضایی باکلی",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/ce9065aeda5e886e08a7a363.webp",
+          "sha256": "ce9065aeda5e886e08a7a363fecf1dffe8d60060e167689a32ac393e42e90ad6",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A460th_CES_gains_new_commander_%284518867%29.jpg",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-site-cavalier",
+      "name_en": "Cavalier Space Force Station",
+      "name_fa": "ایستگاه فضایی کاوالیر",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/6253ba00e25a142f7cda9006.webp",
+          "sha256": "6253ba00e25a142f7cda900638ab792c3816ac42c9c570e9f78750ccc7e8dc8a",
+          "role": "facility",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AUSSPACECOM_commander_visits_Cavalier_AFS_%284%29.jpg",
+          "review_state": "APPROVED_STRONG",
+          "origin": "V2_10"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-site-cheyenne",
+      "name_en": "Cheyenne Mountain Space Force Station",
+      "name_fa": "ایستگاه فضایی کوه شاین",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/3b2a9e1f8af0715d3cd13aab.webp",
+          "sha256": "3b2a9e1f8af0715d3cd13aab467af04524d6549d5ad3519f442ff40ad18aa3f8",
+          "role": "facility",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACH-47_Chinook_lands_at_Cheyenne_Mountain_Space_Force_Station_%286988956%29.jpeg",
+          "review_state": "APPROVED_STRONG",
+          "origin": "V2_10"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-site-dahlgren",
+      "name_en": "Naval Support Facility Dahlgren",
+      "name_fa": "تأسیسات پشتیبانی دریایی دالگرن",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/9750fff1ca15efbf49830b52.webp",
+          "sha256": "9750fff1ca15efbf49830b52726026e77f0a2adcd4e34ed66314940862d669c0",
+          "role": "facility",
+          "image_type": "photo",
+          "source_page_url": "https://www.dvidshub.net/image/2645419/naval-support-facility-nsf-dahlgren-main-gate",
+          "review_state": "APPROVED_TEMPORARY",
+          "origin": "V2_10"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-site-davis",
+      "name_en": "Davis–Monthan Air Force Base",
+      "name_fa": "پایگاه هوایی دیویس–مانتن",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/b9a5f53cfa4a9813105e040c.webp",
+          "sha256": "b9a5f53cfa4a9813105e040c617290235e55820caf1e55960997501aa3817ff4",
+          "role": "facility",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A309th_AMARG_at_Davis-Monthan_Air_Force_Base_150327-N-MV308-544.jpg",
+          "review_state": "APPROVED_STRONG",
+          "origin": "V2_10"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-site-diego",
+      "name_en": "Naval Support Facility Diego Garcia",
+      "name_fa": "تأسیسات پشتیبانی دریایی دیه‌گو گارسیا",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/ba3af222c981166527bd89f7.webp",
+          "sha256": "ba3af222c981166527bd89f7af7830fb493b2d9cdacbbb98c60fe2e80ba48f94",
+          "role": "facility",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A260402-N-WN046-1006_%E2%80%93_An_antenna_at_Detachment_3%2C_22nd_Space_Operations_Squadron_%28DET_3%2C_22_SOPS%29%2C_Naval_Support_Facility_Diego_Garcia_tracks_the_Artemis_II_spacecraft_as_it_departs_Earth%E2%80%99s_upper_atmosphere%2C_April_2%2C_20_%289634135%29.jpg",
+          "review_state": "APPROVED_STRONG",
+          "origin": "V2_10"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-site-eglin",
+      "name_en": "Eglin AFB Site C-6",
+      "name_fa": "محدوده C-6 پایگاه هوایی اگلین",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/3c2886b2acc43a75aebcd3b8.webp",
+          "sha256": "3c2886b2acc43a75aebcd3b87bd1043464f02794afd2e42cb562d24b888e08f8",
+          "role": "facility",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AAN-FPS-85_radar_aerial_view.jpg",
+          "review_state": "PRIMARY_CANDIDATE",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-site-kaena",
+      "name_en": "Kaʻena Point Space Force Station",
+      "name_fa": "ایستگاه فضایی کائنا پوینت",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-site-kirtland",
+      "name_en": "Kirtland AFB / Starfire Optical Range",
+      "name_fa": "پایگاه هوایی کرتلند و محدوده اپتیکی استارفایر",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-site-macdill",
+      "name_en": "MacDill AFB (SPACECENT)",
+      "name_fa": "پایگاه هوایی مک‌دیل؛ SPACECENT",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-site-maui",
+      "name_en": "Maui Space Surveillance Complex",
+      "name_fa": "مجتمع پایش فضایی مائویی",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/baadfb0b207226e9a14e354d.webp",
+          "sha256": "baadfb0b207226e9a14e354df9bcd105e766c32f3736931eccdbac6798e292b7",
+          "role": "facility",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACSO_visits_15th_SPSS_at_Maui_Space_Surveillance_Complex_%289326154%29.jpg",
+          "review_state": "APPROVED_STRONG",
+          "origin": "V2_10"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-site-newboston",
+      "name_en": "New Boston Space Force Station",
+      "name_fa": "ایستگاه فضایی نیو بوستون",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/efa2f2ac50c4df23ab6cccc8.webp",
+          "sha256": "efa2f2ac50c4df23ab6cccc83e88566a3fa6ae41e0b3ae4371461dd01adbfee9",
+          "role": "facility",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ANew_boston_air_force_station.jpg",
+          "review_state": "APPROVED_STRONG",
+          "origin": "V2_10"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-site-patrick",
+      "name_en": "Patrick Space Force Base",
+      "name_fa": "پایگاه فضایی پاتریک",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/19d848018fd799f69bf14524.webp",
+          "sha256": "19d848018fd799f69bf14524ef19db764727a8b6b9d990caa824921a6675040a",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A181st_Civil_Engineering_Squadron_does_Proficiency_Training_at_Patrick_Air_Force_Base%2C_Fla._140509-Z-PH492-134.jpg",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-site-pearl",
+      "name_en": "Joint Base Pearl Harbor–Hickam",
+      "name_fa": "پایگاه مشترک پرل هاربر–هیکام",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/a6976588b271f48cd58d97c4.webp",
+          "sha256": "a6976588b271f48cd58d97c41fb0ead9dc794c423adfb030aae2beccd071ada5",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A20171108_170811-D-PB383-007.jpg",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-site-ramstein",
+      "name_en": "Ramstein Air Base (USSPACEFOR-EURAF)",
+      "name_fa": "پایگاه هوایی رامشتاین",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/24d1deaaf58ba107eba797cd.webp",
+          "sha256": "24d1deaaf58ba107eba797cd6ca93215cc3473a468612aa90f71cc6f5a310071",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A240715-F-VH914-1028_U.S._and_Portuguese_forces_enhance_NATO_interoperability_capabilities_-_Image_1_of_8.jpg",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf18-site-stallion",
+      "name_en": "Stallion Army Airfield / White Sands",
+      "name_fa": "میدان هوایی استالیون در وایت سندز",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-site-wright",
+      "name_en": "Wright-Patterson AFB (NSIC)",
+      "name_fa": "پایگاه هوایی رایت–پترسون؛ مرکز NSIC",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf18-site-yokota",
+      "name_en": "Yokota Air Base",
+      "name_fa": "پایگاه هوایی یوکوتا",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/c6514936020d32c9651d9808.webp",
+          "sha256": "c6514936020d32c9651d9808cd57ba19926912ca83ed0dd4968c7e5d4205cc3f",
+          "role": "operations",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A374th_Civil_Engineer_Squadron_Heating_Ventilation_and_Air_Conditioning_Airmen_150421-F-WH816-006.jpg",
+          "review_state": "CONTEXT_ONLY",
+          "origin": "V2_11_SELECTED"
+        }
+      ]
+    },
+    {
+      "profile_key": "military:ussf19-org-sd15",
+      "name_en": "Space Delta 15 — National Space Defense Center",
+      "name_fa": "دلتای فضایی ۱۵ — مرکز دفاع فضایی ملی",
+      "media": []
+    },
+    {
+      "profile_key": "military:ussf19-org-sd5",
+      "name_en": "Space Delta 5 — Combined Space Operations Center",
+      "name_fa": "دلتای فضایی ۵ — مرکز عملیات فضایی مشترک",
+      "media": [
+        {
+          "file_path": "assets/media/raspehr-unified/42475d1dfa9bcaddf763324a.webp",
+          "sha256": "42475d1dfa9bcaddf763324accd0b216ab77aebd826cea90183fb6f7bcc15036",
+          "role": "mission",
+          "image_type": "photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/Category:Combined_Space_Operations_Center",
+          "review_state": "APPROVED_TEMPORARY",
+          "origin": "V2_10"
+        }
+      ]
+    }
+  ]
+}
