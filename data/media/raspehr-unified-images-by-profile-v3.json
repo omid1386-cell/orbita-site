@@ -43,18 +43,6 @@
     ],
     "company_or_organization:agency:esa": [
       {
-        "src": "assets/media/raspehr-unified/8e0965db2d6a8d5e3aba075b.webp",
-        "sha256": "8e0965db2d6a8d5e3aba075bf9d78a004cf15d83bf3242831f5d8f132360eec7",
-        "role": "mission",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با آژانس فضایی اروپا",
-        "caption_en": "European Space Agency (ESA) — image",
-        "source": "https://www.esa.int/ESA_Multimedia/Images/2012/06/Main_Control_Room_at_ESA_s_Space_Operations_Centre",
-        "license_claim": "CC BY-SA 3.0 IGO",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/924d950d3310d42f5728d0a7.webp",
         "sha256": "924d950d3310d42f5728d0a7b65171ff49180ecb0ec4d829461d11c3845547ed",
         "role": "operations",
@@ -68,18 +56,6 @@
       }
     ],
     "company_or_organization:agency:roscosmos": [
-      {
-        "src": "assets/media/raspehr-unified/8e485b9a5335eae991c11dd3.webp",
-        "sha256": "8e485b9a5335eae991c11dd3fdf0d842622678d3f118e7fbae6d7ca5dce331c8",
-        "role": "mission",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با شرکت دولتی فضایی روسکاسموس",
-        "caption_en": "Roscosmos State Corporation — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Soyuz_MS-26_at_Baikonur.jpg",
-        "license_claim": "Public domain — https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/e8770745e5b8ed57886a806b.webp",
         "sha256": "e8770745e5b8ed57886a806b2728fd6c9b2b282b35450bce61dc1f1a5685f686",
@@ -150,18 +126,6 @@
         "origin": "V2_10"
       },
       {
-        "src": "assets/media/raspehr-unified/45e958fd0b00dc3a4e0722ca.webp",
-        "sha256": "45e958fd0b00dc3a4e0722ca077a60e41ed6ce2d22c084cf8298300da8800ad0",
-        "role": "product",
-        "kind": "product",
-        "caption_fa": "سازمان فضایی ایران — product",
-        "caption_en": "Iranian Space Agency (ISA) — product",
-        "source": "https://commons.wikimedia.org/wiki/File:Omid_0650.jpg",
-        "license_claim": "CC BY-SA 3.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
-      },
-      {
         "src": "assets/media/raspehr-unified/18c6b3a1ded9401bfd10b190.webp",
         "sha256": "18c6b3a1ded9401bfd10b1907864e3355434b6298e4c1814ec2636c0ab029bba",
         "role": "operations",
@@ -189,18 +153,6 @@
       }
     ],
     "company_or_organization:agency:mbrsc": [
-      {
-        "src": "assets/media/raspehr-unified/93b3b974e579ddf17a7ef20d.webp",
-        "sha256": "93b3b974e579ddf17a7ef20dbf7233593af8ce4646e0a1b1daa4bf8834e4c11c",
-        "role": "mission",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با مرکز فضایی محمد بن راشد (MBRSC)",
-        "caption_en": "Mohammed Bin Rashid Space Centre (MBRSC) — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Sheikh_Hamdan_bin_Mohammed_Al_Maktoum_with_MBRSC_team.jpg",
-        "license_claim": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-        "status": "APPROVED_TEMPORARY",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/a47427999330980f64767504.webp",
         "sha256": "a47427999330980f647675044f03dc85e9396a4dd95a6596f98a70f0eedb67c2",
@@ -320,18 +272,6 @@
         "origin": "V2_10"
       },
       {
-        "src": "assets/media/raspehr-unified/d2ba0b3b4209d9d78857ebb3.webp",
-        "sha256": "d2ba0b3b4209d9d78857ebb3f9cee1c975b8b79aaee5966ad7c15840dd84d066",
-        "role": "landing",
-        "kind": "landing",
-        "caption_fa": "اسپیس‌ایکس — landing",
-        "caption_en": "SpaceX — landing",
-        "source": "https://commons.wikimedia.org/wiki/File:SpaceX_NG-20_Landing_%28KSC-20240130-PH-KLS01_0111%29.jpg",
-        "license_claim": "Public Domain",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
-      },
-      {
         "src": "assets/media/raspehr-unified/332049aae3e0dd58bc783504.webp",
         "sha256": "332049aae3e0dd58bc7835047102b9261e8c96449dc50ae19f5fa4c862d06663",
         "role": "launch",
@@ -357,30 +297,6 @@
       }
     ],
     "company_or_organization:launch:ula": [
-      {
-        "src": "assets/media/raspehr-unified/dea10276bf9cfd99e58bcebc.webp",
-        "sha256": "dea10276bf9cfd99e58bcebcad8b5fa89a6ae728af6274b99d2db52e99195c6d",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با یونایتد لانچ الاینس",
-        "caption_en": "United Launch Alliance (ULA) — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Vulcan_Centaur_rollout_%28Peregrine%29.jpg",
-        "license_claim": "NASA public domain – PD-USGov-NASA",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
-      {
-        "src": "assets/media/raspehr-unified/14ab0facb075fc9160dbd90a.webp",
-        "sha256": "14ab0facb075fc9160dbd90ab4b0dd9c2bcf510dd57a2ba8af8ad4ee7dd0abd7",
-        "role": "launch",
-        "kind": "launch",
-        "caption_fa": "یونایتد لانچ الاینس — launch",
-        "caption_en": "United Launch Alliance (ULA) — launch",
-        "source": "https://commons.wikimedia.org/wiki/File:Vulcan_Centaur_rollout_(Peregrine).jpg",
-        "license_claim": "Public Domain",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
-      },
       {
         "src": "assets/media/raspehr-unified/7517eafabaa23f0b7d0c38a0.webp",
         "sha256": "7517eafabaa23f0b7d0c38a0234ccfe26a0d734a1aad3f6ece6e24ebcd03d479",
@@ -432,18 +348,6 @@
         "license_claim": "Public domain (NASA)",
         "status": "V2_9_REVIEWED",
         "origin": "V2_9"
-      },
-      {
-        "src": "assets/media/raspehr-unified/f67096ca89d18692bf17e999.webp",
-        "sha256": "f67096ca89d18692bf17e999243444e0ef0250c58e8cc68fd6b71bed7162b4b9",
-        "role": "launch",
-        "kind": "launch",
-        "caption_fa": "راکت لب — launch",
-        "caption_en": "Rocket Lab — launch",
-        "source": "https://commons.wikimedia.org/wiki/File:Rocket_Lab_PREFIRE-1_Launch_(KSC-20240525-PH-RKL01_0006).jpg",
-        "license_claim": "Public Domain",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:launch:firefly": [
@@ -462,18 +366,6 @@
     ],
     "company_or_organization:launch:relativity": [],
     "company_or_organization:launch:stoke": [
-      {
-        "src": "assets/media/raspehr-unified/6e57db580fc183662ef846e5.webp",
-        "sha256": "6e57db580fc183662ef846e57c48265f78f545246db7d8222d938a5f1b10f353",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با استوک اسپیس",
-        "caption_en": "Stoke Space — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Stoke_Space%27s_FFSC_Engine_(June_11th_2024_Hotfire).jpg",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/fcdd5adfa9a3d243bf241f8e.webp",
         "sha256": "fcdd5adfa9a3d243bf241f8eb0e52fdb5ed4c5ecbe5b7d773ae785b4df2cdeb7",
@@ -499,33 +391,9 @@
         "license_claim": "CC BY 2.0",
         "status": "APPROVED_STRONG",
         "origin": "V2_10"
-      },
-      {
-        "src": "assets/media/raspehr-unified/6980350fef6203f1ad431138.webp",
-        "sha256": "6980350fef6203f1ad431138bdc1498767621883149501ba2dc149f511a6dc97",
-        "role": "launch",
-        "kind": "launch",
-        "caption_fa": "نورث‌راپ گرومن — launch",
-        "caption_en": "Northrop Grumman Space Systems — launch",
-        "source": "https://commons.wikimedia.org/wiki/File:NG15_Launch_(WFF-2021-007-002).jpg",
-        "license_claim": "CC BY 2.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:launch:sierraspace": [
-      {
-        "src": "assets/media/raspehr-unified/b9df5de58107aca0f106ffac.webp",
-        "sha256": "b9df5de58107aca0f106ffac749a7ff774624e084942a8903591ae72939bd261",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با سیرا اسپیس",
-        "caption_en": "Sierra Space — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Sierra_Space_Dream_Chaser_Spaceplane_at_the_Space_Environments_Complex_%28GRC-2024-C-01582%29.jpg",
-        "license_claim": "NASA public domain – PD-USGov-NASA",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/06ff2b5f1f3654d21f15938d.webp",
         "sha256": "06ff2b5f1f3654d21f15938d692492221ccb7df5b32328e524dc79683a959520",
@@ -553,18 +421,6 @@
     ],
     "company_or_organization:launch:abl": [],
     "company_or_organization:launch:astra": [
-      {
-        "src": "assets/media/raspehr-unified/dc09748f8255b28a21993460.webp",
-        "sha256": "dc09748f8255b28a219934603edb32288e2b9bd97772afde178cdf7ef74c067b",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با آسترا اسپیس",
-        "caption_en": "Astra Space — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Astra_Rocket_3.0_first_mission.jpg",
-        "license_claim": "PD-USGov / DARPA",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/375e238de140437ddda8f6b8.webp",
         "sha256": "375e238de140437ddda8f6b8c1b63d075a45c0c70a17332afe45324b733c5b37",
@@ -594,18 +450,6 @@
     ],
     "company_or_organization:launch:boeing": [
       {
-        "src": "assets/media/raspehr-unified/f53287de2087afec28992c95.webp",
-        "sha256": "f53287de2087afec28992c957e676b6cf3986c58ee90cd4f888f4e87cafd879f",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با بوئینگ (بخش دفاع و فضا)",
-        "caption_en": "Boeing Defense, Space & Security — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Boeing_CFT_Starliner_Lift_and_Mate_(KSC-20240416-PH-KLS02_0016).jpg",
-        "license_claim": "NASA / US Government public domain",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/04eedbf221f9e3614405bad0.webp",
         "sha256": "04eedbf221f9e3614405bad0d731cea9c954d43e52027cd10acd978b969be8a9",
         "role": "operations",
@@ -619,18 +463,6 @@
       }
     ],
     "company_or_organization:launch:lockheed": [
-      {
-        "src": "assets/media/raspehr-unified/b3c3ecf10bf49ed1fc7aae43.webp",
-        "sha256": "b3c3ecf10bf49ed1fc7aae43420af648076a44b2979f69499a1bede6924af39d",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با لاکهید مارتین (بخش فضا)",
-        "caption_en": "Lockheed Martin Space — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Artemis_II_Orion_Lift_Pre_Saw_Installation_(KSC-20250222-PH-CSH01_0044).jpg",
-        "license_claim": "NASA / US Government public domain",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/581013b84ac4c63940b1c8b4.webp",
         "sha256": "581013b84ac4c63940b1c8b4634b40f503f01a1b63620870635809c4658ec0e3",
@@ -670,18 +502,6 @@
         "license_claim": "CC BY 3.0 Germany",
         "status": "APPROVED_STRONG",
         "origin": "V2_10"
-      },
-      {
-        "src": "assets/media/raspehr-unified/0a3ed1921fb53fa829845957.webp",
-        "sha256": "0a3ed1921fb53fa829845957965794207b7c2c67877ea6cdbea676ffdf44e0af",
-        "role": "product",
-        "kind": "product",
-        "caption_fa": "آریان‌گروپ — product",
-        "caption_en": "ArianeGroup — product",
-        "source": "https://commons.wikimedia.org/wiki/File:Ariane_6_upper_stage_unpacked_at_DLR_Lampoldshausen_01.jpg",
-        "license_claim": "CC BY 3.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:launch:avio": [
@@ -696,18 +516,6 @@
         "license_claim": "CC BY-SA 2.0",
         "status": "APPROVED_STRONG",
         "origin": "V2_10"
-      },
-      {
-        "src": "assets/media/raspehr-unified/2ff45363ab3766068388fbf4.webp",
-        "sha256": "2ff45363ab3766068388fbf4e8f7dc79663842307b6315832e46db13a45aa37b",
-        "role": "product",
-        "kind": "product",
-        "caption_fa": "آویو — product",
-        "caption_en": "Avio — product",
-        "source": "https://commons.wikimedia.org/wiki/File:Vega_and_Sentinel-2_ready_and_waiting_on_the_launch_pad.jpg",
-        "license_claim": "CC BY-SA 2.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:launch:isar": [],
@@ -727,18 +535,6 @@
       }
     ],
     "company_or_organization:launch:orbex": [
-      {
-        "src": "assets/media/raspehr-unified/d4c5bd7368cf4c9c6586a5b7.webp",
-        "sha256": "d4c5bd7368cf4c9c6586a5b7ffe773226d75690e49c02109dbe231c526e400ba",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با اوربکس",
-        "caption_en": "Orbex — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Orbex_Prime_rocket_second_stage.jpg",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/24f32b50378035bfe11cf8b8.webp",
         "sha256": "24f32b50378035bfe11cf8b852f5b35742c6369b36e9dc9a4b1e5584f4fe6224",
@@ -764,18 +560,6 @@
         "license_claim": "CC BY-SA 4.0",
         "status": "APPROVED_STRONG",
         "origin": "V2_10"
-      },
-      {
-        "src": "assets/media/raspehr-unified/a3a015d58f2d729a440453d6.webp",
-        "sha256": "a3a015d58f2d729a440453d66ed694897cef4538ef2bd5c074cf695bdda17ee9",
-        "role": "product",
-        "kind": "product",
-        "caption_fa": "اسکای‌رورا — product",
-        "caption_en": "Skyrora — product",
-        "source": "https://commons.wikimedia.org/wiki/File:Skylark_L.jpg",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:launch:pldspace": [
@@ -802,18 +586,6 @@
         "license_claim": "CC BY-SA 4.0",
         "status": "SOURCE_AGENT_CLAIM",
         "origin": "LOCALIZED_145"
-      },
-      {
-        "src": "assets/media/raspehr-unified/06366d29e20568a1174c7114.webp",
-        "sha256": "06366d29e20568a1174c711464ce646fb9c03c9ddcbaa638f4fa665913ac39d7",
-        "role": "launch",
-        "kind": "launch",
-        "caption_fa": "پی‌ال‌دی اسپیس — launch",
-        "caption_en": "PLD Space — launch",
-        "source": "https://commons.wikimedia.org/wiki/File:Motor_TEPREL-C_durante_el_lanzamiento_exitoso_del_cohete_MIURA_1.jpg",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:launch:latitude": [
@@ -828,34 +600,10 @@
         "license_claim": "CC BY-SA 4.0",
         "status": "APPROVED_TEMPORARY",
         "origin": "V2_10"
-      },
-      {
-        "src": "assets/media/raspehr-unified/fdaf79360fed5de9e9373e0b.webp",
-        "sha256": "fdaf79360fed5de9e9373e0bbb6f044a914ddefb38e933120444f64347a8d5e0",
-        "role": "product",
-        "kind": "product",
-        "caption_fa": "لتیتود — product",
-        "caption_en": "Latitude — product",
-        "source": "https://commons.wikimedia.org/wiki/File:Latitude_Zephyr_rendering_1.jpg",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:launch:maiaspace": [],
     "company_or_organization:launch:progress-rocket": [
-      {
-        "src": "assets/media/raspehr-unified/d0ca9af5da311ba7d54a0405.webp",
-        "sha256": "d0ca9af5da311ba7d54a0405880e495478381f5eea68a4d92417de4f4ea8f0e6",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با مرکز فضایی-موشکی پراگرس",
-        "caption_en": "Progress Rocket Space Centre — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Rollout_of_Soyuz_rocket_in_Baikonur.jpg",
-        "license_claim": "CC BY 4.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/12f027a8a467591ddb4ec960.webp",
         "sha256": "12f027a8a467591ddb4ec960bdc5193ad25bcb1d78bdd3fcc2e9df0b9066612d",
@@ -870,18 +618,6 @@
       }
     ],
     "company_or_organization:launch:khrunichev": [
-      {
-        "src": "assets/media/raspehr-unified/73658c835463c63a506fafee.webp",
-        "sha256": "73658c835463c63a506fafee362307244fd17fa5f6fc5ee763849fb457e6e01e",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با مرکز خرونیچف",
-        "caption_en": "Khrunichev Center — image",
-        "source": "https://commons.wikimedia.org/wiki/File:The_rollout_of_Proton-M_rocket_with_MLM-U_Nauka.jpg",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/92f7ad65f945450f5ab7fa48.webp",
         "sha256": "92f7ad65f945450f5ab7fa488af0b29f43d32e275edd78ac7fc716cbfb241404",
@@ -919,33 +655,9 @@
         "license_claim": "CC BY-SA 4.0",
         "status": "SOURCE_AGENT_CLAIM",
         "origin": "LOCALIZED_145"
-      },
-      {
-        "src": "assets/media/raspehr-unified/a44e714a49bec33d92d032e7.webp",
-        "sha256": "a44e714a49bec33d92d032e729058f99adb7a0952a15f3ecc5c6b37476ca78c4",
-        "role": "operations",
-        "kind": "historical",
-        "caption_fa": "انرژیا — historical",
-        "caption_en": "RSC Energia — historical",
-        "source": "https://commons.wikimedia.org/wiki/File:Vostok-2M_%288A292M%29_in_Korolyov%2C_Moscow_Oblast.jpg",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:launch:calt": [
-      {
-        "src": "assets/media/raspehr-unified/01e42d91f9e0b34ab789d124.webp",
-        "sha256": "01e42d91f9e0b34ab789d1241c74d8cc19e7437fdb7c496c3f21d4a3aba0b2d0",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با آکادمی فناوری پرتابگر چین",
-        "caption_en": "CALT (China Academy of Launch Vehicle Technology) — image",
-        "source": "https://commons.wikimedia.org/wiki/File:New_generation_of_LM_rockets.jpg",
-        "license_claim": "CC BY 4.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/5ea89a119ea4b2e1fc43023f.webp",
         "sha256": "5ea89a119ea4b2e1fc43023f6c8ea15921d7d79d8f0dd9f0e19d7e98ed0cf43d",
@@ -960,18 +672,6 @@
       }
     ],
     "company_or_organization:launch:sast": [
-      {
-        "src": "assets/media/raspehr-unified/11a6388a0ce5510004bc659e.webp",
-        "sha256": "11a6388a0ce5510004bc659ee7efea6041de24f4400adc634c361b8401d849d4",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با آکادمی فناوری فضایی شانگهای",
-        "caption_en": "SAST (Shanghai Academy of Spaceflight Technology) — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Long_March_6_at_IAC_2018.jpg",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/311cd44c8766d15b197b6954.webp",
         "sha256": "311cd44c8766d15b197b695432ca42958e3610266bf6b4cc0dbefe902a08d55b",
@@ -1011,18 +711,6 @@
         "license_claim": "CC BY-SA 4.0",
         "status": "APPROVED_STRONG",
         "origin": "V2_10"
-      },
-      {
-        "src": "assets/media/raspehr-unified/02533713d1ef8701e35c2fbe.webp",
-        "sha256": "02533713d1ef8701e35c2fbe70092d00daf5e09569bc86c64eaa86b3a64d12cd",
-        "role": "product",
-        "kind": "product",
-        "caption_fa": "لند اسپیس — product",
-        "caption_en": "LandSpace — product",
-        "source": "https://commons.wikimedia.org/wiki/File:Zhuque-2.jpg",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:launch:ispace-cn": [],
@@ -1038,18 +726,6 @@
         "license_claim": "CC BY-SA 4.0",
         "status": "APPROVED_TEMPORARY",
         "origin": "V2_10"
-      },
-      {
-        "src": "assets/media/raspehr-unified/b709103ad7c68687468cb420.webp",
-        "sha256": "b709103ad7c68687468cb42062973d23d0f06590017126d6253b3818cbda8f22",
-        "role": "product",
-        "kind": "product",
-        "caption_fa": "گلکتیک انرژی — product",
-        "caption_en": "Galactic Energy — product",
-        "source": "https://commons.wikimedia.org/wiki/File:CERES-1.png",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:launch:space-pioneer": [],
@@ -1080,18 +756,6 @@
         "license_claim": "CC BY 4.0",
         "status": "APPROVED_STRONG",
         "origin": "V2_10"
-      },
-      {
-        "src": "assets/media/raspehr-unified/99712a0fd6209424f4bdbfba.webp",
-        "sha256": "99712a0fd6209424f4bdbfba4497c7626a798b5691a48705b3e1d61761b078b8",
-        "role": "launch",
-        "kind": "launch",
-        "caption_fa": "سی‌ای‌اس اسپیس — launch",
-        "caption_en": "CAS Space — launch",
-        "source": "https://commons.wikimedia.org/wiki/File:ZK-1A_launch.jpg",
-        "license_claim": "CC BY 4.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:launch:skyroot": [
@@ -1106,18 +770,6 @@
         "license_claim": "Government Open Data License India (GODL)",
         "status": "APPROVED_STRONG",
         "origin": "V2_10"
-      },
-      {
-        "src": "assets/media/raspehr-unified/fe9dc21fa7080a5595d28862.webp",
-        "sha256": "fe9dc21fa7080a5595d288625c97629d2e0bb72e3232bcb22ba9c9ec643922f4",
-        "role": "launch",
-        "kind": "launch",
-        "caption_fa": "اسکای‌روت ایروسپیس — launch",
-        "caption_en": "Skyroot Aerospace — launch",
-        "source": "https://commons.wikimedia.org/wiki/File:Vikram-S_rocket%27s_Mission_Prarambh.png",
-        "license_claim": "GODL-India",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:launch:agnikul": [],
@@ -1136,18 +788,6 @@
       }
     ],
     "company_or_organization:propulsion:ihi": [
-      {
-        "src": "assets/media/raspehr-unified/f1610a64b815a2c771360596.webp",
-        "sha256": "f1610a64b815a2c7713605963a4d44c76d5f4a1132e846a96a2c786e834f6969",
-        "role": "product",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با آی‌اچ‌آی ایروسپیس",
-        "caption_en": "IHI Aerospace — image",
-        "source": "https://commons.wikimedia.org/wiki/File:CKT20111-C18-16_IHI_Aerospace_Tomioka_Plant.jpg",
-        "license_claim": "Government of Japan Standard Terms 2.0 (CC BY 4.0 compatible)",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/0cd4032bb39f99756897ca17.webp",
         "sha256": "0cd4032bb39f99756897ca17853bf1f2a10324b13eae03c8a19d7ac26f9edfb9",
@@ -1188,33 +828,9 @@
         "license_claim": "CC BY-SA 4.0",
         "status": "APPROVED_STRONG",
         "origin": "V2_10"
-      },
-      {
-        "src": "assets/media/raspehr-unified/f7b5b21be11effedc37413f6.webp",
-        "sha256": "f7b5b21be11effedc37413f633cee1f5b5db59fc3cfc5ac341a4fb9bc7ac94a6",
-        "role": "product",
-        "kind": "product",
-        "caption_fa": "اینواسپیس — product",
-        "caption_en": "Innospace — product",
-        "source": "https://commons.wikimedia.org/wiki/File:HANBIT-Nano_IAC_2022_(cropped).jpg",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:launch:gilmour": [
-      {
-        "src": "assets/media/raspehr-unified/fb9a9cb559bae885ff55d860.webp",
-        "sha256": "fb9a9cb559bae885ff55d860d6bc20b5f5468117afcfd37cb8a53e4b22b2d2f0",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با گیلمور اسپیس",
-        "caption_en": "Gilmour Space Technologies — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Gilmour_Space_large_hybrid_engine_test-fire.png",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/ed39cbb5cc14918f8580c414.webp",
         "sha256": "ed39cbb5cc14918f8580c414793f13b4a758a90f75cfe0a2f00370035b8795f9",
@@ -1240,18 +856,6 @@
         "license_claim": "CC BY-SA 4.0",
         "status": "APPROVED_TEMPORARY",
         "origin": "V2_10"
-      },
-      {
-        "src": "assets/media/raspehr-unified/92d8a58d56185f68f9bfb52c.webp",
-        "sha256": "92d8a58d56185f68f9bfb52c7ad6bd6a5aa845c08cc122e03c8753a6239bfb86",
-        "role": "operations",
-        "kind": "equipment",
-        "caption_fa": "صنایع هوافضای اسرائیل — equipment",
-        "caption_en": "Israel Aerospace Industries — equipment",
-        "source": "https://commons.wikimedia.org/wiki/File:AUS-51_third_stage_engine.jpg",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:launch:aio-iran": [],
@@ -1272,18 +876,6 @@
     ],
     "company_or_organization:launch:pivdenmash": [
       {
-        "src": "assets/media/raspehr-unified/2e71592438f109111fdb3bac.webp",
-        "sha256": "2e71592438f109111fdb3bac410f414b57fe8a8b24ad40d8c4e6e1189eaf5aa5",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با پیودنماش (یوژماش)",
-        "caption_en": "Pivdenmash (Yuzhmash) — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Pivdenmash%2C_formerly_Yuzhmash.jpg",
-        "license_claim": "CC0 1.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/c4b7941a8826aed877c11279.webp",
         "sha256": "c4b7941a8826aed877c112799b978ff0665669ffc2bca53aad227b40bb87e2f6",
         "role": "facility",
@@ -1298,18 +890,6 @@
     ],
     "company_or_organization:launch:pivdenne": [
       {
-        "src": "assets/media/raspehr-unified/322b8280e86cc22c6cd2f280.webp",
-        "sha256": "322b8280e86cc22c6cd2f2801c6b4a168b16c6c3535c347de1825c05fda23a8d",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با دفتر طراحی دولتی پیودننه (یوژنویه)",
-        "caption_en": "Pivdenne (Yuzhnoye) State Design Office — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Korpus55.jpg",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/1c5ffd2bc2c52b1352361dcb.webp",
         "sha256": "1c5ffd2bc2c52b1352361dcbf4200178fa69331814ed6f1b32a6594b0c08ceba",
         "role": "facility",
@@ -1323,18 +903,6 @@
       }
     ],
     "company_or_organization:propulsion:rocketdyne": [
-      {
-        "src": "assets/media/raspehr-unified/23b7d3e91da4056a5a3fb556.webp",
-        "sha256": "23b7d3e91da4056a5a3fb556869dcb7ede447aa333f9371b803100d018df764a",
-        "role": "product",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با راکت‌داین (Rocketdyne)",
-        "caption_en": "Rocketdyne — image",
-        "source": "https://commons.wikimedia.org/wiki/File:NASA_Tests_New_RS-25_Engine_(new-rs-25-engine).jpg",
-        "license_claim": "NASA / US Government public domain",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/59288f441d0dad8f2c17a8d4.webp",
         "sha256": "59288f441d0dad8f2c17a8d4aa8282b0e2166e47130d9beef0ae78bd7919fba7",
@@ -1362,18 +930,6 @@
     ],
     "company_or_organization:propulsion:l3harris": [
       {
-        "src": "assets/media/raspehr-unified/bb498e2774ad681a2d5db857.webp",
-        "sha256": "bb498e2774ad681a2d5db8575825867c539691f8f419665dbf306330c506d1f3",
-        "role": "product",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با ال۳هریس (RS-25 و پیشرانش دفاعی)",
-        "caption_en": "L3Harris Technologies (RS-25 & Defense Propulsion) — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Gateway_Hardware_Milestone-_First_AEPS_Thruster_for_Power_and_Propulsion_Element_Delivered_to_NASA_Glenn_(GRC-2025-C-01660).jpg",
-        "license_claim": "NASA / US Government public domain",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/a174fc948bf6e05fa6824375.webp",
         "sha256": "a174fc948bf6e05fa6824375c2301bbf14418e67802cab08e24fda8eea19ef20",
         "role": "operations",
@@ -1387,18 +943,6 @@
       }
     ],
     "company_or_organization:propulsion:ngpropulsion": [
-      {
-        "src": "assets/media/raspehr-unified/d5d52c553ee58ef6cd78b018.webp",
-        "sha256": "d5d52c553ee58ef6cd78b018b7973f85df366315bd96ed9713e311c3d4c53f34",
-        "role": "product",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با سامانه‌های پیشران نورث‌راپ گرومن",
-        "caption_en": "Northrop Grumman Propulsion Systems — image",
-        "source": "https://commons.wikimedia.org/wiki/File:NASA,_Northrop_Grumman_Test_Fire_SLS_BOLE_Booster_(Water_tower).jpg",
-        "license_claim": "NASA work — US public domain",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/174124b136e4a9aba123c7ea.webp",
         "sha256": "174124b136e4a9aba123c7ea1eba9c1980c47b9c6c8f1c254ac71ff2dab2ef9d",
@@ -1439,18 +983,6 @@
         "license_claim": "CC BY-SA 4.0",
         "status": "SOURCE_AGENT_CLAIM",
         "origin": "LOCALIZED_145"
-      },
-      {
-        "src": "assets/media/raspehr-unified/21859a3372105be2bb8c9b88.webp",
-        "sha256": "21859a3372105be2bb8c9b885c325dc890309a83d9b6802acc788f7552e9c97a",
-        "role": "operations",
-        "kind": "equipment",
-        "caption_fa": "بوسک — equipment",
-        "caption_en": "Busek — equipment",
-        "source": "https://commons.wikimedia.org/wiki/File:RF_Ion_Propellants.jpg",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:propulsion:benchmark": [],
@@ -1458,18 +990,6 @@
     "company_or_organization:propulsion:nammo": [],
     "company_or_organization:propulsion:safran-vernon": [],
     "company_or_organization:propulsion:exotrail": [
-      {
-        "src": "assets/media/raspehr-unified/7615b2ae96ada860953431e8.webp",
-        "sha256": "7615b2ae96ada860953431e8cefd0fd5ba761ac6728a8299a44a5f159de4162a",
-        "role": "product",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با اگزوترِیل",
-        "caption_en": "Exotrail — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Hall_effect_thruster_ExoMG_Exotrail.jpg",
-        "license_claim": "CC BY-SA 4.0 (VRT permission filed)",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/b23e6dcb494ae670e92ede69.webp",
         "sha256": "b23e6dcb494ae670e92ede69ba5984c9f240c581d44fdecda9116685548e18d9",
@@ -1497,18 +1017,6 @@
     ],
     "company_or_organization:propulsion:thrustme": [
       {
-        "src": "assets/media/raspehr-unified/7ffd093ec40787f3f5ab29ac.webp",
-        "sha256": "7ffd093ec40787f3f5ab29ac01ac4b91576d518335c3745f2edb3af4d4b916a3",
-        "role": "product",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با تراست‌می",
-        "caption_en": "ThrustMe — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Moteur_de_ThrustMe_au_Salon_du_Bourget_2025.jpg",
-        "license_claim": "CC BY 4.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/f519689cca63de07a37ce792.webp",
         "sha256": "f519689cca63de07a37ce7924dfbc3a02e34a3e5b3e89f617c00dd4078710144",
         "role": "operations",
@@ -1533,18 +1041,6 @@
         "license_claim": "CC BY-SA 3.0",
         "status": "APPROVED_STRONG",
         "origin": "V2_10"
-      },
-      {
-        "src": "assets/media/raspehr-unified/05814043587697e83d963acc.webp",
-        "sha256": "05814043587697e83d963accaffeb7da30ea873da474878313fdb7dc67a1f11c",
-        "role": "operations",
-        "kind": "historical",
-        "caption_fa": "ان‌پی‌او انرگومash — historical",
-        "caption_en": "NPO Energomash — historical",
-        "source": "https://commons.wikimedia.org/wiki/File:RD-170_rocket_engine.jpg",
-        "license_claim": "CC BY-SA 3.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:propulsion:kbkha": [
@@ -1633,18 +1129,6 @@
     ],
     "company_or_organization:propulsion:spacex-engine": [
       {
-        "src": "assets/media/raspehr-unified/15ac6d1faa42ee6259f71923.webp",
-        "sha256": "15ac6d1faa42ee6259f71923508546a0868f7c2632fb827af7f39ec9cc655d56",
-        "role": "product",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با بخش موتورهای پیشران اسپیس‌ایکس",
-        "caption_en": "SpaceX Propulsion Division — image",
-        "source": "https://commons.wikimedia.org/wiki/File:NASA_and_SpaceX_leadership_view_the_engines_of_Starship.jpg",
-        "license_claim": "NASA / US Government public domain",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/c71460e07d09b934fa1366d8.webp",
         "sha256": "c71460e07d09b934fa1366d86d747abd32dbeea8e909ed9a7c17ce8213f488ef",
         "role": "operations",
@@ -1691,35 +1175,11 @@
         "license_claim": "CC BY 3.0 Germany",
         "status": "APPROVED_STRONG",
         "origin": "V2_10"
-      },
-      {
-        "src": "assets/media/raspehr-unified/7c7961d13b71b8e3b9b094e7.webp",
-        "sha256": "7c7961d13b71b8e3b9b094e7299b5cc73b1fea1eb65629baba3abc167f282856",
-        "role": "facility",
-        "kind": "facility",
-        "caption_fa": "مرکز تست پیشرانه لامپولدس‌هاوزن آلمان — facility",
-        "caption_en": "DLR Lampoldshausen Test Center — facility",
-        "source": "https://commons.wikimedia.org/wiki/File:Ariane_6_upper_stage_unpacked_at_DLR_Lampoldshausen_03.jpg",
-        "license_claim": "CC BY 3.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:propulsion:nasa-stennis": [],
     "company_or_organization:propulsion:airborne-eng": [],
     "company_or_organization:propulsion:nasa-wstf": [
-      {
-        "src": "assets/media/raspehr-unified/db5241895294328e926a1334.webp",
-        "sha256": "db5241895294328e926a1334e33a98e0afbe2e3e10bfa65bc465768a5bb300ff",
-        "role": "product",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با پایگاه تست وایت سندز ناسا",
-        "caption_en": "NASA White Sands Test Facility — image",
-        "source": "https://commons.wikimedia.org/wiki/File:White_Sands_Test_Facility.webp",
-        "license_claim": "NASA / US Government public domain",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/0b4975e56b62be44e0e2a1eb.webp",
         "sha256": "0b4975e56b62be44e0e2a1ebf25b5b1d96b0fa71c9c43f30e77b89710cbd1a5e",
@@ -1744,18 +1204,6 @@
     "company_or_organization:propulsion:spacefields": [],
     "company_or_organization:agency:cnsa": [
       {
-        "src": "assets/media/raspehr-unified/cdb6065475dad0754be98796.webp",
-        "sha256": "cdb6065475dad0754be98796fb070dbf65fe99a81eb3849bb13c1bea7933d101",
-        "role": "mission",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با ادارهٔ ملی فضایی چین (CNSA)",
-        "caption_en": "China National Space Administration (CNSA) — image",
-        "source": "https://commons.wikimedia.org/wiki/File:First_Look-_Chang%27e_6_(LROC1374).png",
-        "license_claim": "Public domain — https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "status": "APPROVED_TEMPORARY",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/4047180a8774b6ca6bc9e686.webp",
         "sha256": "4047180a8774b6ca6bc9e68657162d7d18947e2bfbbcd34fbd822601e9fedbd0",
         "role": "mission",
@@ -1770,18 +1218,6 @@
     ],
     "company_or_organization:agency:suparco": [],
     "company_or_organization:agency:tua": [
-      {
-        "src": "assets/media/raspehr-unified/94dad89e110010f81acf67eb.webp",
-        "sha256": "94dad89e110010f81acf67eba77816929441310f4c11174c92ce25833edbfe1e",
-        "role": "mission",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با سازمان فضایی ترکیه (TUA)",
-        "caption_en": "Turkish Space Agency (TUA) — image",
-        "source": "https://commons.wikimedia.org/wiki/File:T%C3%BCrkiye_Artemis_Accords_Signing_(NHQ202608310011).jpg",
-        "license_claim": "NASA U.S. Government work — https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/2e6241d091931967f3f7b8cb.webp",
         "sha256": "2e6241d091931967f3f7b8cb4cd909a2360ca2ece72af7e2e5d77f4f0cee4f70",
@@ -1874,18 +1310,6 @@
     "company_or_organization:launch:space-epoch": [],
     "company_or_organization:launch:nordspace": [
       {
-        "src": "assets/media/raspehr-unified/5faf94a3c73d8ab85bf18219.webp",
-        "sha256": "5faf94a3c73d8ab85bf182191fdb3f061138a129860631ee340c494aa586abc5",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با نوردسپیس",
-        "caption_en": "NordSpace — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Darkhorse_Engine_Test_Cell.png",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/f3ca7c352de5b752eed7d6e7.webp",
         "sha256": "f3ca7c352de5b752eed7d6e7a948a400242856d88a25b5be33543a0ae6f31564",
         "role": "facility",
@@ -1960,18 +1384,6 @@
         "license_claim": "CC0 1.0",
         "status": "APPROVED_STRONG",
         "origin": "V2_10"
-      },
-      {
-        "src": "assets/media/raspehr-unified/648e10a516aca7dce1060442.webp",
-        "sha256": "648e10a516aca7dce1060442169570beccaaa3203e75d39d6e58aeaf95e950db",
-        "role": "product",
-        "kind": "product",
-        "caption_fa": "هوندا (بخش فضایی) — product",
-        "caption_en": "Honda (Space Development) — product",
-        "source": "https://commons.wikimedia.org/wiki/File:Honda_Reusable_Launch_Vehicle_at_the_Japan_Mobility_Show_2025.jpg",
-        "license_claim": "CC0 1.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:launch:nakuja-space": [],
@@ -2003,18 +1415,6 @@
       }
     ],
     "company_or_organization:satmaker:thales-alenia": [
-      {
-        "src": "assets/media/raspehr-unified/db02d4a08f91135325ed33d2.webp",
-        "sha256": "db02d4a08f91135325ed33d27b0e0a78152d7e8460545cd8f989a3e5a2e4c74a",
-        "role": "product",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با تالس آلنیا اسپیس",
-        "caption_en": "Thales Alenia Space — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Thales_Alenia_Space_sede_Roma.jpg",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/6a7b58dec2a9dfbcdee44452.webp",
         "sha256": "6a7b58dec2a9dfbcdee444520e730da3480707b3800e96cdbb2818cc1d147e3e",
@@ -2058,18 +1458,6 @@
     ],
     "company_or_organization:satmaker:sstl": [
       {
-        "src": "assets/media/raspehr-unified/ade0f5758e9b880bf052c3ca.webp",
-        "sha256": "ade0f5758e9b880bf052c3ca54f0683e5ba27e6aea591ed961308eb115b478c8",
-        "role": "product",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با اس‌اس‌تی‌ال (سوری)",
-        "caption_en": "Surrey Satellite Technology (SSTL) — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Surrey_Satellite_Technology_Ltd_-_geograph.org.uk_-_7947938_(cropped).jpg",
-        "license_claim": "CC BY-SA 2.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/35fed1288585e9118c061914.webp",
         "sha256": "35fed1288585e9118c061914e0011ea0d302c42e833f88c5181b4075a04b8552",
         "role": "facility",
@@ -2112,18 +1500,6 @@
     "company_or_organization:satmaker:york-space": [],
     "company_or_organization:satmaker:astranis": [
       {
-        "src": "assets/media/raspehr-unified/de02d9b30ac5f82a820ff2ff.webp",
-        "sha256": "de02d9b30ac5f82a820ff2ffa286dbc49e14aaad82dce63251315c3c791da9e7",
-        "role": "product",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با آسترانیس",
-        "caption_en": "Astranis — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Astranis_microGEO_Satellite.jpg",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "APPROVED_TEMPORARY",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/f3ac7607e21c3c5a81e76b1b.webp",
         "sha256": "f3ac7607e21c3c5a81e76b1b6fcc76a1f647c3f67eb90846243fc6dc339c1862",
         "role": "product",
@@ -2137,18 +1513,6 @@
       }
     ],
     "company_or_organization:satmaker:iceye": [
-      {
-        "src": "assets/media/raspehr-unified/ffa0d559d1be14482c1168d3.webp",
-        "sha256": "ffa0d559d1be14482c1168d32b9d4f9ddaf8bbc81d8855a33fcd780f4aebea50",
-        "role": "product",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با آیس‌آی",
-        "caption_en": "ICEYE — image",
-        "source": "https://commons.wikimedia.org/wiki/File:ICEYE_SAR_satellite_Netherlands_2.jpg",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/30268d3c4164f9547991d66f.webp",
         "sha256": "30268d3c4164f9547991d66f8622ce55af723589878f162e7fa7d565897fa36b",
@@ -2191,18 +1555,6 @@
     "company_or_organization:satmaker:cast": [],
     "company_or_organization:satmaker:blue-canyon": [
       {
-        "src": "assets/media/raspehr-unified/f90accb3edb95536ba4aa79a.webp",
-        "sha256": "f90accb3edb95536ba4aa79a7e1a8864e55c751f2f99d13fdee654a73de6cd91",
-        "role": "product",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با بلو کنیون",
-        "caption_en": "Blue Canyon Technologies — image",
-        "source": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Pandora_Satellite_to_Explore_Exoplanets_and_Stars_(SVS14945_-_integrated_BCT).jpg",
-        "license_claim": "Public domain — NASA",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/de9ebd16df3d33f3af28f141.webp",
         "sha256": "de9ebd16df3d33f3af28f141fc47de4452ac3f8924729bdb7625cda9de532c59",
         "role": "product",
@@ -2216,18 +1568,6 @@
       }
     ],
     "company_or_organization:satmaker:gomspace": [
-      {
-        "src": "assets/media/raspehr-unified/a1f92ac67000f85e821be698.webp",
-        "sha256": "a1f92ac67000f85e821be6982932c127157de5886f2d76ff31c9d972f39744ea",
-        "role": "product",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با گوم‌اسپیس",
-        "caption_en": "GomSpace — image",
-        "source": "https://gomspace.com/gallery/",
-        "license_claim": "GomSpace Media Gallery: editorial and press use only; all photos must be credited to GomSpace",
-        "status": "APPROVED_TEMPORARY",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/cb52859b397b059587f8ddf4.webp",
         "sha256": "cb52859b397b059587f8ddf4b99152a59a7896fcdf90bee3385db4bceae1753a",
@@ -2279,18 +1619,6 @@
     ],
     "company_or_organization:satmaker:nanoavionics": [
       {
-        "src": "assets/media/raspehr-unified/3c301788a1f80ef337aeb908.webp",
-        "sha256": "3c301788a1f80ef337aeb908215ec9d62336ef2136c61cf2b22f6d9d273f9997",
-        "role": "product",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با نانوآویونیکس",
-        "caption_en": "Kongsberg NanoAvionics — image",
-        "source": "https://commons.wikimedia.org/wiki/File:NanoAvionics_Production.jpg",
-        "license_claim": "CC BY-SA 4.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/115b2d051ee825c4d3323feb.webp",
         "sha256": "115b2d051ee825c4d3323feb3609bb6378194420917efe4c2098d047eae620ca",
         "role": "operations",
@@ -2320,18 +1648,6 @@
     "company_or_organization:satmaker:aac-clyde": [],
     "company_or_organization:satmaker:redwire": [
       {
-        "src": "assets/media/raspehr-unified/721931f52785f291f42682b0.webp",
-        "sha256": "721931f52785f291f42682b0a21ed226207a9aa5df24fb131d32b25ccf1cac15",
-        "role": "product",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با ردوایر",
-        "caption_en": "Redwire — image",
-        "source": "https://commons.wikimedia.org/wiki/File:BioFabrication_Facility_(BFF)_and_the_ADvanced_Space_Experiment_Processor_(ADSEP)_together_(jsc2022e072969).jpeg",
-        "license_claim": "Public domain — NASA",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/e48bd48454efe724b7d24052.webp",
         "sha256": "e48bd48454efe724b7d2405208bb31f3f695e8e1eb0448d23b694db637e3a2f0",
         "role": "operations",
@@ -2346,18 +1662,6 @@
     ],
     "company_or_organization:agency:nsas": [],
     "company_or_organization:agency:kasa": [
-      {
-        "src": "assets/media/raspehr-unified/97f17da0e58e40867b83f2a2.webp",
-        "sha256": "97f17da0e58e40867b83f2a2e632772d8b03cc5362ceaebae812228b2cb3b917",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "مراسم افتتاح سازمان هوافضای کره در سال ۲۰۲۴؛ تصویر رویداد، نه ساختمان",
-        "caption_en": "Korea AeroSpace Administration (KASA) — facility or operations photo",
-        "source": "https://commons.wikimedia.org/wiki/File:Korea_AeroSpace_Administration_Opening_Ceremony_20240530_(04).jpg",
-        "license_claim": "KOGL Type 1",
-        "status": "V2_9_REVIEWED",
-        "origin": "V2_9"
-      },
       {
         "src": "assets/media/raspehr-unified/84cd9bf6f88ed99d3be1f110.webp",
         "sha256": "84cd9bf6f88ed99d3be1f1107c755ffd0d722ec10ccd35cf87a0186df9fd2344",
@@ -2387,18 +1691,6 @@
     ],
     "company_or_organization:agency:mysa": [],
     "company_or_organization:agency:tasa": [
-      {
-        "src": "assets/media/raspehr-unified/8b06dd875ed3b2ddf6e71ae8.webp",
-        "sha256": "8b06dd875ed3b2ddf6e71ae8218d96dc3506358d9c40c05fcc19089814232c38",
-        "role": "mission",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با سازمان فضایی تایوان (TASA)",
-        "caption_en": "Taiwan Space Agency (TASA) — image",
-        "source": "https://commons.wikimedia.org/wiki/File:FORMOSAT-7.jpg",
-        "license_claim": "CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/aee41ad6f8cb9e5e9daa01e8.webp",
         "sha256": "aee41ad6f8cb9e5e9daa01e8824c19619acea7b867c0acb81b115d21e4cc96e2",
@@ -2435,18 +1727,6 @@
     "company_or_organization:agency:bahrain-space-agency": [],
     "company_or_organization:agency:apsco": [],
     "company_or_organization:agency:uae-space-agency": [
-      {
-        "src": "assets/media/raspehr-unified/046f615d8c0877f854648c0a.webp",
-        "sha256": "046f615d8c0877f854648c0ad25a707243615b33c77215f31bb3799e5a690429",
-        "role": "mission",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با آژانس فضایی امارات متحده عربی",
-        "caption_en": "UAE Space Agency — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Mars_-_Atmosphere_and_Cassini_Crater_-_Hope_Mission,_Orbit_19_(52252929420).png",
-        "license_claim": "CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/",
-        "status": "APPROVED_TEMPORARY",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/73180757c657166f17af541b.webp",
         "sha256": "73180757c657166f17af541b48803d570c30c95334d2ca7cf7b22bf41dbd76ee",
@@ -2530,18 +1810,6 @@
         "license_claim": "CC BY-SA 4.0",
         "status": "SOURCE_AGENT_CLAIM",
         "origin": "LOCALIZED_145"
-      },
-      {
-        "src": "assets/media/raspehr-unified/1019274b4589003528466b80.webp",
-        "sha256": "1019274b4589003528466b8009b60172193c51a259c0c8269bda953fc5ed626a",
-        "role": "operations",
-        "kind": "equipment",
-        "caption_fa": "سریوس اسپیس سرویسز — equipment",
-        "caption_en": "Sirius Space Services — equipment",
-        "source": "https://commons.wikimedia.org/wiki/File:Moteur-fus%C3%A9e_de_Sirius_Space_Services_au_Salon_du_Bourget_2025.jpg",
-        "license_claim": "CC BY 4.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:launch:hyprspace": [],
@@ -2575,18 +1843,6 @@
         "license_claim": "CC BY-SA 3.0",
         "status": "APPROVED_STRONG",
         "origin": "V2_10"
-      },
-      {
-        "src": "assets/media/raspehr-unified/f723185a51fcbfb8a9877ca0.webp",
-        "sha256": "f723185a51fcbfb8a9877ca01707d55d9108ea2fc203f736d7e90bb8229ad398",
-        "role": "operations",
-        "kind": "historical",
-        "caption_fa": "پیشرانش فضاپیمای سفران — historical",
-        "caption_en": "Safran Spacecraft Propulsion — historical",
-        "source": "https://commons.wikimedia.org/wiki/File:Snecma_PPS_1350_Bourget_2007.jpg",
-        "license_claim": "CC BY-SA 3.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:propulsion:ion-x": [],
@@ -2618,18 +1874,6 @@
         "caption_en": "UEC-Kuznetsov — equipment",
         "source": "https://commons.wikimedia.org/wiki/File:Kusnezow_NK-33_engine_Mockup.jpg",
         "license_claim": "CC BY-SA 3.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
-      },
-      {
-        "src": "assets/media/raspehr-unified/47cf247e5bf3fa41a4595d2a.webp",
-        "sha256": "47cf247e5bf3fa41a4595d2a373b49eda5bebd95e7be20d102157765cac3a9db",
-        "role": "operations",
-        "kind": "equipment",
-        "caption_fa": "او‌ای‌سی-کوزنتسوف — equipment",
-        "caption_en": "UEC-Kuznetsov — equipment",
-        "source": "https://commons.wikimedia.org/wiki/File:NK-33,_NK-43_at_the_MAKS-2011_(01).jpg",
-        "license_claim": "Photographer public-domain release",
         "status": "SOURCE_AGENT_CLAIM",
         "origin": "LOCALIZED_145"
       }
@@ -2665,18 +1909,6 @@
     "company_or_organization:components:dhv-technology": [],
     "company_or_organization:university_space:surrey-space-centre": [
       {
-        "src": "assets/media/raspehr-unified/344d84c6f39ae49802c77f6d.webp",
-        "sha256": "344d84c6f39ae49802c77f6db8d3f40298bff6278d9b03f19a1641beba97586d",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با مرکز فضایی دانشگاه ساری",
-        "caption_en": "Surrey Space Centre — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Surrey_Space_Centre,_front.jpg",
-        "license_claim": "CC BY-SA 3.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/841740944cf0813d0ba00434.webp",
         "sha256": "841740944cf0813d0ba00434ca89e93ff0688144750ed2093a51450ae03c42cc",
         "role": "facility",
@@ -2692,18 +1924,6 @@
     "company_or_organization:university_space:stanford-space-rendezvous-lab": [],
     "company_or_organization:ground_services:ksat-ground-services": [
       {
-        "src": "assets/media/raspehr-unified/eb465f8cad062d6ae86abee7.webp",
-        "sha256": "eb465f8cad062d6ae86abee7b4d1e960804e5f2d2578f100b1dc051d7cd5a1c4",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با کُنگسبرگ ستلایت سرویسز (کی‌ست)",
-        "caption_en": "Kongsberg Satellite Services (KSAT) — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Post0266_-_Flickr_-_NOAA_Photo_Library.jpg",
-        "license_claim": "CC BY 2.0",
-        "status": "APPROVED_TEMPORARY",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/d29afb348ff2eac87c9572a4.webp",
         "sha256": "d29afb348ff2eac87c9572a497f09ebb9478b04bb376f36c9c3154d94fb36741",
         "role": "facility",
@@ -2718,18 +1938,6 @@
     ],
     "company_or_organization:inspace_services:d-orbit": [],
     "company_or_organization:test_facility:esa-estec-test-centre": [
-      {
-        "src": "assets/media/raspehr-unified/8a2da2987a0d9fff9897d53c.webp",
-        "sha256": "8a2da2987a0d9fff9897d53c489f157268dc584c5e9ef9ddcb6e4e8ca2a6a7b3",
-        "role": "facility",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با مرکز آزمون استک آژانس فضایی اروپا",
-        "caption_en": "ESA ESTEC Test Centre — image",
-        "source": "https://commons.wikimedia.org/wiki/File:ESTEC_Test_setup_for_MetOp-C_(29582128582).jpg",
-        "license_claim": "CC BY-SA 2.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/247b26e065c89669aae618e1.webp",
         "sha256": "247b26e065c89669aae618e10c8688afd77dfd789c154102b0199b5d0bfdc47a",
@@ -2757,18 +1965,6 @@
     ],
     "company_or_organization:ground_station:esa-cebreros-dsa2": [
       {
-        "src": "assets/media/raspehr-unified/3e49f43fc038b475220b99e7.webp",
-        "sha256": "3e49f43fc038b475220b99e7bf8df27906a55e8c5d18220b3c99c4b67c6f58e0",
-        "role": "facility",
-        "kind": "photo",
-        "caption_fa": "نمای آنتن ۳۵ متری ایستگاه سبروس آژانس فضایی اروپا",
-        "caption_en": "ESA Cebreros Deep Space Antenna (DSA 2) — facility or operations photo",
-        "source": "https://commons.wikimedia.org/wiki/File:Cebreros_antenna_ESA231119.jpg",
-        "license_claim": "CC BY-SA 3.0 IGO",
-        "status": "V2_9_REVIEWED",
-        "origin": "V2_9"
-      },
-      {
         "src": "assets/media/raspehr-unified/2beb9cc2dc5353224ddf3919.webp",
         "sha256": "2beb9cc2dc5353224ddf3919d8651e7732663dedd5501cc35097b07f0b453852",
         "role": "facility",
@@ -2795,18 +1991,6 @@
     ],
     "company_or_organization:mission_control:esa-esoc": [
       {
-        "src": "assets/media/raspehr-unified/f1cc2239db417e9e24ce7296.webp",
-        "sha256": "f1cc2239db417e9e24ce72966623f959ccaca27b2912d7db1098ad23e17d2af3",
-        "role": "facility",
-        "kind": "photo",
-        "caption_fa": "اتاق کنترل اصلی ESOC با تیم مأموریت Hera در سال ۲۰۲۴",
-        "caption_en": "ESA European Space Operations Centre (ESOC) — facility or operations photo",
-        "source": "https://commons.wikimedia.org/wiki/File:ESA-ESOC_Main_Control_Room.jpg",
-        "license_claim": "CC BY 4.0",
-        "status": "V2_9_REVIEWED",
-        "origin": "V2_9"
-      },
-      {
         "src": "assets/media/raspehr-unified/6a094b9fbb56d5e06636194b.webp",
         "sha256": "6a094b9fbb56d5e06636194b62e5400a38117faa0e27cada7b77752f4c3fa36b",
         "role": "operations",
@@ -2832,18 +2016,6 @@
     "company_or_organization:components:orbita-nec-space-technologies": [],
     "company_or_organization:components:orbita-arcsec": [],
     "company_or_organization:inspace_services:orbita-intuitive-machines": [
-      {
-        "src": "assets/media/raspehr-unified/ed2abfeb8445b9f41a71e31b.webp",
-        "sha256": "ed2abfeb8445b9f41a71e31b14c8d7fcf67efdf225ec823db443bf1cc5bc0343",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با اینتویتیو ماشینز",
-        "caption_en": "Intuitive Machines — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Intuitive_Machines%E2%80%99_Nova-C_lunar_lander_(IM_00309).jpg",
-        "license_claim": "Public domain — NASA",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/3df709b3a1ad3eb65b380ebe.webp",
         "sha256": "3df709b3a1ad3eb65b380ebe5a9a7f63889ca3a71d7664488a9c49f7ac321a10",
@@ -2873,18 +2045,6 @@
     ],
     "company_or_organization:test_facility:orbita-inpe-lit": [
       {
-        "src": "assets/media/raspehr-unified/0c46888a9a7e07a3fe338933.webp",
-        "sha256": "0c46888a9a7e07a3fe3389336d8e6878fe35c4b44f75d96241e9a626cbfcbbb2",
-        "role": "facility",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با آزمایشگاه یکپارچه‌سازی و آزمون اینپه",
-        "caption_en": "INPE Laboratório de Integração e Testes (LIT) — image",
-        "source": "https://commons.wikimedia.org/wiki/File:30_11_2020_Visita_ao_Laborat%C3%B3rio_de_Integra%C3%A7%C3%A3o_e_Testes_(50666079533).jpg",
-        "license_claim": "CC BY 2.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/f158372b3ae60853e6f9a934.webp",
         "sha256": "f158372b3ae60853e6f9a934829b5d8e7c338c828ae15a2dfd24d2f3d5b22dc2",
         "role": "facility",
@@ -2898,18 +2058,6 @@
       }
     ],
     "company_or_organization:ground_station:orbita-ksat-svalbard": [
-      {
-        "src": "assets/media/raspehr-unified/4a4c5de3cdf07ec56b2fbb9b.webp",
-        "sha256": "4a4c5de3cdf07ec56b2fbb9b6671d0878b19844531143f6c33ee65a31aedeb39",
-        "role": "facility",
-        "kind": "photo",
-        "caption_fa": "نمای تأسیسات ایستگاه ماهواره‌ای سوالبارد",
-        "caption_en": "KSAT Svalbard — facility or operations photo",
-        "source": "https://commons.wikimedia.org/wiki/File:Svalbard_Satellite_Station_2015-03-23_05.jpg",
-        "license_claim": "CC BY 2.0",
-        "status": "V2_9_REVIEWED",
-        "origin": "V2_9"
-      },
       {
         "src": "assets/media/raspehr-unified/078585dd2a550fd93f112e66.webp",
         "sha256": "078585dd2a550fd93f112e663922c6640b76b777f26c662b33c5c8c98869460f",
@@ -2925,18 +2073,6 @@
     ],
     "company_or_organization:ground_station:orbita-ksat-trollsat": [],
     "company_or_organization:ground_station:orbita-ssc-kiruna": [
-      {
-        "src": "assets/media/raspehr-unified/f568e9dbd151f2dbfb4a5e4c.webp",
-        "sha256": "f568e9dbd151f2dbfb4a5e4cdd2624032cfbd2120f571777cbc1f84394351146",
-        "role": "facility",
-        "kind": "photo",
-        "caption_fa": "آنتن‌های ارتباطی اس‌رنج؛ مجوز در صفحه تصویر تغییرات تاریخی دارد، شروط انتساب حفظ شود",
-        "caption_en": "SSC Esrange Ground Station (Kiruna) — facility or operations photo",
-        "source": "https://commons.wikimedia.org/wiki/File:Parabolantenner,_Esrange_Sverige_(3).jpg",
-        "license_claim": "CC BY 2.5 Denmark",
-        "status": "V2_9_REVIEWED",
-        "origin": "V2_9"
-      },
       {
         "src": "assets/media/raspehr-unified/b1641f0ac6525ed80b11ea60.webp",
         "sha256": "b1641f0ac6525ed80b11ea60af9b02f0bfad174e980b6ae758d59d388722b2ea",
@@ -2990,33 +2126,9 @@
         "license_claim": "Public domain (NOAA)",
         "status": "V2_9_REVIEWED",
         "origin": "V2_9"
-      },
-      {
-        "src": "assets/media/raspehr-unified/4c9b05d86801ff8a88960c78.webp",
-        "sha256": "4c9b05d86801ff8a88960c7810970fc2cc9c1e1e322facd9ba90a0c17ac5e421",
-        "role": "operations",
-        "kind": "equipment",
-        "caption_fa": "ایستگاه زمینی والوپس ناسا — equipment",
-        "caption_en": "NASA Wallops Ground Station — equipment",
-        "source": "https://commons.wikimedia.org/wiki/File:Satellite_antenna_at_Wallops_Island,_Virginia_(2268-464).jpg",
-        "license_claim": "Public Domain",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:ground_station:orbita-esa-new-norcia": [
-      {
-        "src": "assets/media/raspehr-unified/6ed51f0539fb7c575718c994.webp",
-        "sha256": "6ed51f0539fb7c575718c994596a88303230a15d59820c0f635dc6c1dcafb99c",
-        "role": "facility",
-        "kind": "photo",
-        "caption_fa": "نمای آنتن خورشیدی ایستگاه نیو نورسیا",
-        "caption_en": "ESA New Norcia Deep Space Station — facility or operations photo",
-        "source": "https://commons.wikimedia.org/wiki/File:Solar_powered_ESA_antenna_(9257).jpg",
-        "license_claim": "CC BY-SA 3.0 IGO",
-        "status": "V2_9_REVIEWED",
-        "origin": "V2_9"
-      },
       {
         "src": "assets/media/raspehr-unified/51f8adaca113ca04cad94305.webp",
         "sha256": "51f8adaca113ca04cad94305e8a303d5ef43de0eb524dc5104487ec9299d111b",
@@ -3066,33 +2178,9 @@
         "license_claim": "CC BY-SA 4.0",
         "status": "SOURCE_AGENT_CLAIM",
         "origin": "LOCALIZED_145"
-      },
-      {
-        "src": "assets/media/raspehr-unified/7a7f88019b84377bb3e359ed.webp",
-        "sha256": "7a7f88019b84377bb3e359ed4de23ce699a27e2cb6da7e1012a85577d22740ff",
-        "role": "operations",
-        "kind": "historical",
-        "caption_fa": "ایستگاه فضای دور مالارگوئه — historical",
-        "caption_en": "ESA Malargüe Deep Space Station — historical",
-        "source": "https://commons.wikimedia.org/wiki/File:Malarg%C3%BCe_station_construction_(20061194363).jpg",
-        "license_claim": "CC BY-SA 2.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:ground_station:orbita-esa-kiruna": [
-      {
-        "src": "assets/media/raspehr-unified/2c48495dad82e19c1e520091.webp",
-        "sha256": "2c48495dad82e19c1e5200910ee53a79b658a0804c2fcdee4c927ab800726bad",
-        "role": "facility",
-        "kind": "photo",
-        "caption_fa": "نمای هوایی ایستگاه زمینی کیرونای ESA",
-        "caption_en": "ESA Kiruna Ground Station — facility or operations photo",
-        "source": "https://commons.wikimedia.org/wiki/File:Kiruna_station_(23882677736).jpg",
-        "license_claim": "CC BY-SA 2.0",
-        "status": "V2_9_REVIEWED",
-        "origin": "V2_9"
-      },
       {
         "src": "assets/media/raspehr-unified/abb44194d74f22e22bf41b8a.webp",
         "sha256": "abb44194d74f22e22bf41b8a51c5cfc38de02925bb83c86a3cd1f425fbd17f51",
@@ -3108,18 +2196,6 @@
     ],
     "company_or_organization:ground_station:orbita-esa-santa-maria": [
       {
-        "src": "assets/media/raspehr-unified/33ad3a950429f5f03585cb92.webp",
-        "sha256": "33ad3a950429f5f03585cb92fb354588fb913dd29c0c99e7088632d1d71e80c0",
-        "role": "facility",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با ایستگاه سانتا ماریای آژانس فضایی اروپا",
-        "caption_en": "ESA Santa Maria Ground Station — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Estrack_engineers_at_Santa_Maria_(16750289610).jpg",
-        "license_claim": "CC BY-SA 2.0",
-        "status": "APPROVED_TEMPORARY",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/9c0e0984a426068f85ccdcf3.webp",
         "sha256": "9c0e0984a426068f85ccdcf313ceef14fcb71998f00e6b5f7291cddf229a4e7c",
         "role": "operations",
@@ -3134,18 +2210,6 @@
     ],
     "company_or_organization:ground_station:orbita-nasa-goldstone": [
       {
-        "src": "assets/media/raspehr-unified/7e3f82e2d4118c5e84582cff.webp",
-        "sha256": "7e3f82e2d4118c5e84582cff63560f37078307b7481d318b7a8f3ed4588eb487",
-        "role": "facility",
-        "kind": "photo",
-        "caption_fa": "آنتن شبکه ارتباطات اعماق فضای گلدستون",
-        "caption_en": "NASA Goldstone Deep Space Communications Complex — facility or operations photo",
-        "source": "https://commons.wikimedia.org/wiki/File:Goldstone_DSN_antenna.jpg",
-        "license_claim": "Public domain (NASA)",
-        "status": "V2_9_REVIEWED",
-        "origin": "V2_9"
-      },
-      {
         "src": "assets/media/raspehr-unified/2f7104a43c8781d5907de691.webp",
         "sha256": "2f7104a43c8781d5907de691f5e0b3d106c43da346fa72a36f146568f0c9b678",
         "role": "facility",
@@ -3159,18 +2223,6 @@
       }
     ],
     "company_or_organization:ground_station:orbita-nasa-madrid": [
-      {
-        "src": "assets/media/raspehr-unified/de7497a6f5e48b7c13d345ee.webp",
-        "sha256": "de7497a6f5e48b7c13d345ee623d688c7260795b78b798b0047ec2349a8cdbe1",
-        "role": "facility",
-        "kind": "photo",
-        "caption_fa": "نمای آنتن DSS-63 در مجتمع ارتباطات اعماق فضای مادرید",
-        "caption_en": "NASA Madrid Deep Space Communications Complex — facility or operations photo",
-        "source": "https://commons.wikimedia.org/wiki/File:Madrid-70-04.jpg",
-        "license_claim": "Public domain (NASA)",
-        "status": "V2_9_REVIEWED",
-        "origin": "V2_9"
-      },
       {
         "src": "assets/media/raspehr-unified/b616b6c96fb7169efa90c2f1.webp",
         "sha256": "b616b6c96fb7169efa90c2f1984dd5a633fbf911e58c255d33b0d4d35e927a91",
@@ -3196,33 +2248,9 @@
         "license_claim": "CC BY 3.0",
         "status": "V2_9_REVIEWED",
         "origin": "V2_9"
-      },
-      {
-        "src": "assets/media/raspehr-unified/5b81bd07d31917fb018c7aa6.webp",
-        "sha256": "5b81bd07d31917fb018c7aa6b98b4a995afec240c9732cec3546c407bb5a4727",
-        "role": "facility",
-        "kind": "facility",
-        "caption_fa": "مجموعه ارتباطات اعماق فضای کانبرا — facility",
-        "caption_en": "NASA Canberra Deep Space Communication Complex — facility",
-        "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_10808_The_70_metre_antenna_DSS_43_at_the_Canberra_Deep_Space_Communication_Complex.jpg",
-        "license_claim": "CC BY 3.0",
-        "status": "SOURCE_AGENT_CLAIM",
-        "origin": "LOCALIZED_145"
       }
     ],
     "company_or_organization:mission_control:orbita-dlr-gsoc": [
-      {
-        "src": "assets/media/raspehr-unified/2ce920d1da7505850762a070.webp",
-        "sha256": "2ce920d1da7505850762a070550774f75afcfbccdbdb8be0b6c0d6d290beacf9",
-        "role": "facility",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با مرکز عملیات فضایی آلمان (GSOC)",
-        "caption_en": "DLR German Space Operations Center (GSOC) — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Raumfahrt-Kontrollzentrum_9900.jpg",
-        "license_claim": "CC BY-SA 3.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/3fa018004dcf064c72667d4f.webp",
         "sha256": "3fa018004dcf064c72667d4f26e6599b9cd678703c80a94b0cb842621c562475",
@@ -3282,18 +2310,6 @@
     "company_or_organization:components:raspehr-0019-meisei-electric-co-ltd": [],
     "company_or_organization:components:raspehr-0023-mitsubishi-electric-corporation": [
       {
-        "src": "assets/media/raspehr-unified/0f951b331b8e410a1f3dc0a9.webp",
-        "sha256": "0f951b331b8e410a1f3dc0a9991940d37f24e916f5c4e7b5bf6a8df7a192864d",
-        "role": "product",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با میتسوبیشی الکتریک",
-        "caption_en": "Mitsubishi Electric Corporation — image",
-        "source": "https://commons.wikimedia.org/wiki/File:Michibiki_Unit_7_(satellite_panoramic_view,_with_logo_panel)_(251201-092).jpg",
-        "license_claim": "CC BY 4.0",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/3168af1e704f26dc86768323.webp",
         "sha256": "3168af1e704f26dc867683237c38c73584ceca8211aa39e9699cf0b65c96a0cb",
         "role": "product",
@@ -3313,18 +2329,6 @@
     "company_or_organization:ground_services:raspehr-0062-infostellar": [],
     "company_or_organization:inspace_services:raspehr-0091-momentus": [],
     "company_or_organization:test_facility:raspehr-0106-isro-isite-satellite-integration-an": [
-      {
-        "src": "assets/media/raspehr-unified/477e0ed6847fa260eb0d53ec.webp",
-        "sha256": "477e0ed6847fa260eb0d53ecf8b0070a8fd6c905cbb6ec77cb5c323832ac19f6",
-        "role": "facility",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با مرکز یکپارچه‌سازی و آزمون ماهواره ایسرو (ISITE)",
-        "caption_en": "ISRO ISITE Satellite Integration and Test Establishment — image",
-        "source": "https://commons.wikimedia.org/wiki/File:GSAT-19_Undergoing_Test_at_Compact_Antenna_Test_Facility.jpg",
-        "license_claim": "Government Open Data License - India (GODL-India)",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/f41e42f391684cf956dec1d6.webp",
         "sha256": "f41e42f391684cf956dec1d6821fe0402ca07a9640f0808588f31a233bcb499e",
@@ -3376,18 +2380,6 @@
     ],
     "company_or_organization:test_facility:raspehr-0113-nasa-in-space-propulsion-facility": [
       {
-        "src": "assets/media/raspehr-unified/a83734db0036506274090955.webp",
-        "sha256": "a83734db0036506274090955a41eeb430d402b7192c9e8825c7283d3fab8960a",
-        "role": "facility",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با تأسیسات آزمون پیشرانش در فضا ناسا",
-        "caption_en": "NASA In-Space Propulsion Facility — image",
-        "source": "https://commons.wikimedia.org/wiki/File:In-Space_Propulsion_Facility_(ISP)_(GRC-2024-C-08529).jpg",
-        "license_claim": "Public domain — NASA",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
-      {
         "src": "assets/media/raspehr-unified/0882cb5258ae0e97a7c1f802.webp",
         "sha256": "0882cb5258ae0e97a7c1f8028d7762a9251dbf09e4532b1ee98d99f96bde2672",
         "role": "facility",
@@ -3401,18 +2393,6 @@
       }
     ],
     "company_or_organization:ground_station:raspehr-0131-noaa-fairbanks-command-and-data-acq": [
-      {
-        "src": "assets/media/raspehr-unified/961d5ecf5a8457c153448c61.webp",
-        "sha256": "961d5ecf5a8457c153448c6166d50b6ec31cc825a418efd67aef663b7bd840b8",
-        "role": "facility",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با ایستگاه دریافت و فرمان فربنکس نوآ",
-        "caption_en": "NOAA Fairbanks Command and Data Acquisition Station — image",
-        "source": "https://commons.wikimedia.org/wiki/File:The_large_Command_and_Data_Acquisition_Station_antenna_at_Gillmore_Creek_Thisis_13_miles_north_of_Fairbanks,_Alaska_(2268-199).jpg",
-        "license_claim": "Public domain — NOAA",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/89d8059998e5888533d94b81.webp",
         "sha256": "89d8059998e5888533d94b818c27ab8bd012a6859436eb7fbe6c616ce7950469",
@@ -4338,18 +3318,6 @@
     "launch_site:launch_site:jiupeng": [],
     "launch_site:launch_site:sonmiani": [],
     "launch_site:launch_site:pameungpeuk": [
-      {
-        "src": "assets/media/raspehr-unified/13cd7199054f9d1e92df426d.webp",
-        "sha256": "13cd7199054f9d1e92df426d325a1febb08b947c0d480a91bddddb9cf8732849",
-        "role": "operations",
-        "kind": "photo",
-        "caption_fa": "نمای مرتبط با میدان آزمون راکت پامئونگ‌پئوک",
-        "caption_en": "Pameungpeuk Rocket Test Range — image",
-        "source": "https://commons.wikimedia.org/wiki/File:R-han_122b_launching_vehicle_tested_at_Pameungpeuk%2C_Garut%2C_23-25_October_2018.jpg",
-        "license_claim": "Public domain in Indonesia — Government of Indonesia, Article 43 of Law 28/2014",
-        "status": "APPROVED_STRONG",
-        "origin": "V2_10"
-      },
       {
         "src": "assets/media/raspehr-unified/af54b1f69d08d84a95c36e3c.webp",
         "sha256": "af54b1f69d08d84a95c36e3c688ee080da394d136a9f2fda4ee18458f3fac808",

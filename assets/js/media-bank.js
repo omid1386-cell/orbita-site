@@ -1,4 +1,4 @@
-/* RASPEHR media bank v3.2 — additive gallery adapter for the locally hosted
+/* RASPEHR media bank v3.3 — additive gallery adapter for the locally hosted
    unified image bank. Keeps the current profile renderer and video catalog.
    No external image URL is returned by published(). Does not alter map or UI.
    Source: ORBITA_MEDIA_BANK v1 with localized media overlay, 2026-12-10. */
@@ -15,7 +15,7 @@
   ];
   var memo = null;
   var inFlight = null;
-  var unifiedImagesUrl = 'data/media/raspehr-unified-images-by-profile-v3.json';
+  var unifiedImagesUrl = 'data/media/raspehr-unified-images-by-profile-v3.json?v=3.3';
   var imagePathRE = /^assets\/media\/raspehr-unified\/[a-f0-9]{24}\.webp$/i;
 
   function keyFor(cat, id) {
@@ -70,12 +70,38 @@
 
   function published(catalog, entityKey) {
     var entity = byKey(catalog, entityKey);
-    return entity && Array.isArray(entity.media) ? entity.media.filter(isAllowed) : [];
+    if (!entity || !Array.isArray(entity.media)) return [];
+    var found=Object.create(null);
+    return entity.media.filter(function(media){
+      if (!isAllowed(media))return false;
+      if (media.kind !== 'image')return true; // all video records preserved
+      var fileKey=media.file_path ? 'file:' + media.file_path : '';
+      var sourceKey=singleFileSourceKey(media.source && media.source.url);
+      if ((fileKey && found[fileKey]) || (sourceKey && found['source:'+sourceKey]))return false;
+      if (fileKey)found[fileKey]=true;
+      if (sourceKey)found['source:'+sourceKey]=true;
+      return true;
+    });
   }
 
   // Small local-file adapter. Original caption and rights metadata are kept
   // if an original catalog record links to the same source page.
   function isHttps(u) { return typeof u === 'string' && /^https:\/\/[^\s/]+/i.test(u); }
+  // Only single-file media pages get URL-level de-duplication. A gallery page
+  // can correctly contain multiple DIFFERENT photos from the same URL.
+  function singleFileSourceKey(url) {
+    if (!isHttps(url)) return '';
+    try {
+      var u = new URL(url);
+      var host = u.hostname.toLowerCase();
+      var path = decodeURIComponent(u.pathname).toLowerCase().replace(/\/+/g, '/');
+      if (/^commons\.wikimedia\.org$/.test(host) && /\/wiki\/file:/.test(path))
+        return host + path;
+      if (/\.(?:jpe?g|png|webp|gif|svg)$/.test(path)) return host + path;
+    } catch (e) { /* malformed source: do not remove any photo */ }
+    return '';
+  }
+
   function makeLocalImage(row, key, ordinal, prior) {
     if (!row || !imagePathRE.test(row.src || '')) return null;
     var src = row.src;
@@ -131,16 +157,25 @@
       var keptLocal=originalImages.filter(function(x){return typeof x.file_path==='string' &&
         /^assets\/media\/[\w./-]+$/i.test(x.file_path);});
       var dedup=Object.create(null);
-      keptLocal.forEach(function(x){dedup[x.file_path]=true;});
+      var seenSingleFileSource=Object.create(null);
+      keptLocal.forEach(function(x){
+        dedup[x.file_path]=true;
+        var sourceKey=singleFileSourceKey(x.source && x.source.url);
+        if(sourceKey)seenSingleFileSource[sourceKey]=true;
+      });
       var merged=keptLocal.slice();
       rows.forEach(function(row,i){
         if(!row || !imagePathRE.test(row.src || '') || dedup[row.src])return;
+        var sourceKey=singleFileSourceKey(row.source);
+        if(sourceKey && seenSingleFileSource[sourceKey])return;
         var prior=originalImages.find(function(x){
           return x.source && isHttps(row.source) && x.source.url===row.source;
         });
         var image=makeLocalImage(row,key,i,prior);
         if(!image)return;
-        dedup[row.src]=true;merged.push(image);
+        dedup[row.src]=true;
+        if(sourceKey)seenSingleFileSource[sourceKey]=true;
+        merged.push(image);
       });
       entity.media=merged.concat(originalVideo);
     });
