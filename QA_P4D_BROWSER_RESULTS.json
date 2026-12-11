@@ -1,0 +1,73 @@
+[
+  {
+    "lang": "fa",
+    "viewport": "(1280, 800)",
+    "status": "PASS",
+    "count": 463,
+    "focus_restored": true
+  },
+  {
+    "lang": "fa",
+    "viewport": "(390, 844)",
+    "status": "PASS",
+    "count": 463,
+    "focus_restored": true
+  },
+  {
+    "lang": "en",
+    "viewport": "(1280, 800)",
+    "status": "PASS",
+    "count": 463,
+    "focus_restored": true
+  },
+  {
+    "lang": "en",
+    "viewport": "(390, 844)",
+    "status": "PASS",
+    "count": 463,
+    "focus_restored": true
+  },
+  {
+    "lang": "ar",
+    "viewport": "(1280, 800)",
+    "status": "PASS",
+    "count": 463,
+    "focus_restored": true
+  },
+  {
+    "lang": "ar",
+    "viewport": "(390, 844)",
+    "status": "PASS",
+    "count": 463,
+    "focus_restored": true
+  },
+  {
+    "case": "offline index -> retry",
+    "status": "PASS",
+    "count": 463
+  },
+  {
+    "case": "stale facet quarantined",
+    "status": "PASS"
+  },
+  {
+    "case": "stale relations quarantined",
+    "status": "PASS"
+  },
+  {
+    "case": "localized numerals in product titles",
+    "status": "PASS",
+    "samples": [
+      "آزمون پرواز مداری ۱",
+      "آزمون پرواز مداری ۲",
+      "اوربکام؛ نخستین فرود زمینی فالکون ۹"
+    ]
+  },
+  {
+    "case": "warm search benchmark / parity",
+    "status": "PASS",
+    "baseline_ms": 8389.7,
+    "new_ms": 164.5,
+    "queries": 120
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "case": "three-language comparison and search bridging",
+    "lang": "fa",
+    "width": 1280,
+    "status": "PASS",
+    "pagination": 80,
+    "rows": 10
+  },
+  {
+    "case": "three-language comparison and search bridging",
+    "lang": "en",
+    "width": 390,
+    "status": "PASS",
+    "pagination": 80,
+    "rows": 10
+  },
+  {
+    "case": "three-language comparison and search bridging",
+    "lang": "ar",
+    "width": 390,
+    "status": "PASS",
+    "pagination": 80,
+    "rows": 10
+  },
+  {
+    "case": "optional extended data missing fallback",
+    "status": "PASS"
+  },
+  {
+    "case": "no duplicate selection across dialogs",
+    "status": "PASS"
+  }
+]

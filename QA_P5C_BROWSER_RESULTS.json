@@ -1,0 +1,48 @@
+[
+  {
+    "case": "focus, mobile toggler and comparison table",
+    "lang": "fa",
+    "width": 390,
+    "height": 780,
+    "status": "PASS"
+  },
+  {
+    "case": "focus, mobile toggler and comparison table",
+    "lang": "en",
+    "width": 390,
+    "height": 530,
+    "status": "PASS"
+  },
+  {
+    "case": "focus, mobile toggler and comparison table",
+    "lang": "ar",
+    "width": 375,
+    "height": 680,
+    "status": "PASS"
+  },
+  {
+    "case": "focus, mobile toggler and comparison table",
+    "lang": "fa",
+    "width": 1280,
+    "height": 800,
+    "status": "PASS"
+  },
+  {
+    "case": "more choices preserves scroll and focus",
+    "status": "PASS",
+    "scrollBefore": 1760,
+    "scrollAfter": 1760
+  },
+  {
+    "case": "dossier navigation keeps destination focus",
+    "status": "PASS"
+  },
+  {
+    "case": "industrial-search to comparator",
+    "status": "PASS"
+  },
+  {
+    "case": "slow fetch close and reopen",
+    "status": "PASS"
+  }
+]

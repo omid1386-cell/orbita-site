@@ -24,7 +24,8 @@
       'assets/css/raspehr-profile-host.css?v=20261123-stage4',
       'assets/css/raspehr-country-dashboard.css?v=20261211-package-a2-v160',
       'assets/css/raspehr-relations.css?v=20261211-package-d-v190',
-      'assets/css/raspehr-news.css?v=20261211-package-f-v210'
+      'assets/css/raspehr-news.css?v=20261211-package-f-v210',
+      'assets/css/raspehr-launch-operations-v214.css?v=20261211-v215'
     ] : [
       'assets/vendor/maplibre-gl.css?v=3',
       'assets/css/app.css?_t=20261121-global-launch-browser-step3-4',
@@ -38,7 +39,11 @@
       'assets/css/raspehr-country-dashboard.css?v=20261211-package-a2-v160',
       'assets/css/mission-bank-c-v180.css?v=20261211-final-v211',
       'assets/css/raspehr-relations.css?v=20261211-package-d-v190',
+      'assets/css/raspehr-infrastructure-bank-v230.css?v=20261211-p3d-v233',
+      'assets/css/raspehr-industrial-search-v240.css?v=20261211-p4b-v241-p4c-v242-p4d-v243-p5b-v251',
+      'assets/css/raspehr-comparison-v250.css?v=20261211-p5c-v252',
       'assets/css/raspehr-news.css?v=20261211-package-f-v210',
+      'assets/css/raspehr-launch-operations-v214.css?v=20261211-v215',
       'assets/css/raspehr-usability-v212.css?v=20261211-v212'
     ];
     if (!embedded) {
@@ -49,7 +54,10 @@
     }
     styles.forEach(function (href) { document.write('<link rel="stylesheet" href="' + href + '">'); });
     var scripts = embedded ? [
-      'assets/js/app.js?_t=20261211-final-v211',
+      'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
+      'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',
+      'assets/js/raspehr-launch-operations-v216-data.js?v=20261211-v216',
+      'assets/js/app.js?_t=20261211-v214',
       'assets/js/raspehr-country-dashboard.js?v=20261211-package-a2-v160',
       'assets/js/media-bank.js?v=20261211-refresh-current',
       'assets/js/media-gallery.js?v=20261121-stage3-v1',
@@ -59,7 +67,10 @@
       'assets/js/raspehr-splash.js?v=20261210-stage2-splash-v1',
       'assets/vendor/maplibre-gl.js?v=3',
       'assets/js/raspehr-stage5-state.js?v=20261123-stage5',
-      'assets/js/app.js?_t=20261211-final-v211',
+      'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
+      'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',
+      'assets/js/raspehr-launch-operations-v216-data.js?v=20261211-v216',
+      'assets/js/app.js?_t=20261211-v214',
       'assets/js/raspehr-country-dashboard.js?v=20261211-package-a2-v160',
       'assets/js/raspehr-stage5-switch.js?v=20261127-ux-v22',
       'assets/js/media-bank.js?v=20261211-refresh-current',
@@ -71,6 +82,9 @@
       'assets/js/upcoming-landing-browser.js?v=20261128-landing-display-v25',
       'assets/js/mission-bank-c-v180.js?v=20261211-ui-v212',
       'assets/js/raspehr-relations.js?v=20261211-ui-v212',
+      'assets/js/raspehr-infrastructure-bank-v230.js?v=20261211-p3d-v233',
+      'assets/js/raspehr-industrial-search-v240.js?v=20261211-p4b-v241-p4c-v242-p4d-v243-p5b-v251',
+      'assets/js/raspehr-comparison-v250.js?v=20261211-p5c-v252',
       'assets/js/raspehr-news.js?v=20261211-package-f-v210'
     ];
     scripts.forEach(function (src) { document.write('<script defer src="' + src + '"><\/script>'); });
@@ -102,7 +116,7 @@
 </style>
 <script>
   if (window.RASPEHR_PROFILE_EMBEDDED) document.documentElement.classList.add('raspehr-profile-host');
-  window.ORBITA_V = "20261128-stage1-data-v1";
+  window.ORBITA_V = "20261211-ground-stations-p2d-v220";
   window.ORBITA_APP_V = "20261211-package-d-v190";
   window.ORBITA_CSS_V = "20261114-country-profile-light-contrast-v2-final";
   window.ORBITA_COMPANIES_V = "20261128-stage1-companies-v1";
@@ -153,6 +167,19 @@
     <button class="tab rsrel-header-tab" id="raspehrRelationsBtn" type="button"
       aria-haspopup="dialog" aria-controls="raspehrRelationsDialog" aria-expanded="false">
       <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 7.3 10.8 16m5.2-8.7L13.2 16M8.4 6h7.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span class="rsrel-entry-label">شبکه ارتباطات</span>
+    </button>
+    <button class="tab rsif-header-tab" id="rsif-open" type="button"
+      aria-haspopup="dialog" aria-controls="rsif-dialog" aria-expanded="false"
+      title="بانک محدودات و زیرساخت‌های فضایی">
+      <span aria-hidden="true">▦</span><span class="rsif-entry-label">بانک زیرساخت‌ها</span>
+    </button>
+    <button class="tab rsis-header-tab" id="rsis-open" type="button"
+      aria-haspopup="dialog" aria-controls="rsis-dialog" aria-expanded="false" title="جست‌وجوی ترکیبی صنعتی" aria-label="جست‌وجوی ترکیبی صنعتی">
+      <span aria-hidden="true">⌕</span><span class="rsis-entry-label">جست‌وجوی صنعتی</span>
+    </button>
+    <button class="tab rsc-header-tab" id="rsc-open" type="button"
+      aria-haspopup="dialog" aria-controls="rsc-dialog" aria-expanded="false" title="مقایسه شرکت‌ها و پایگاه‌ها">
+      <span aria-hidden="true">⇄</span><span class="rsc-entry-label">مقایسه</span>
     </button>
     <button class="tab upcoming-launch-tab" id="upcomingLandingsBtn" type="button"
       aria-haspopup="dialog" aria-controls="globalLandingDialog" aria-expanded="false">
@@ -402,6 +429,82 @@
     </div>
     <footer class="rsrel-footer"><span id="rsrel-footer-note">این شبکه گزیده است و پوشش کامل روابط صنعت فضایی جهان را ادعا نمی‌کند.</span><span id="rsrel-load-state" role="status"></span></footer>
     <div id="rsrel-loading" class="rsrel-loading" role="status" hidden>در حال بارگذاری شبکه…</div>
+  </div>
+</dialog>
+
+<!-- ============ PRIORITY 5 / STAGE A: CATALOG-GROUNDED COMPARISON ============ -->
+<dialog id="rsc-dialog" class="rsc-dialog" aria-labelledby="rsc-title">
+ <div class="rsc-shell">
+  <header class="rsc-head"><div><h2 id="rsc-title">مقایسه شرکت‌ها و پایگاه‌ها</h2><p id="rsc-intro">از دو تا چهار مورد را انتخاب کنید.</p></div><button id="rsc-close" type="button" aria-label="بستن">×</button></header>
+  <div class="rsc-controls">
+   <label class="rsc-field"><span id="rsc-search-label">افزودن مورد</span><input id="rsc-search" type="search" autocomplete="off" spellcheck="false" placeholder="جست‌وجو…"></label>
+   <label class="rsc-field"><span id="rsc-kind-label">نوع</span><select id="rsc-kind"><option value="all">همه انواع</option></select></label>
+  </div>
+  <div class="rsc-body">
+   <section class="rsc-search-pane" aria-labelledby="rsc-results-title"><div class="rsc-picker-head"><h3 id="rsc-results-title">گزینه‌های قابل انتخاب</h3><button id="rsc-picker-toggle" class="rsc-action rsc-picker-toggle" type="button" aria-controls="rsc-options" aria-expanded="true">بستن فهرست انتخاب</button></div><div id="rsc-options" class="rsc-options" aria-live="polite"></div></section>
+   <section class="rsc-comparison-pane" aria-labelledby="rsc-selected-title">
+    <div class="rsc-selection-head"><h3 id="rsc-selected-title">موارد انتخاب‌شده</h3><span id="rsc-selection-count">0 / 4</span><button class="rsc-action" id="rsc-clear" type="button">پاک‌کردن</button><button class="rsc-action" id="rsc-compare" type="button" disabled>مقایسه انتخاب‌ها</button></div>
+    <div id="rsc-selected" class="rsc-selected" role="group" aria-label="موارد انتخاب‌شده"></div>
+    <div id="rsc-table-container" class="rsc-table-container" aria-live="polite"></div>
+   </section>
+  </div>
+  <div id="rsc-notice" role="status" hidden></div><div id="rsc-loading" role="status" hidden>در حال بارگذاری…</div>
+  <div id="rsc-error" role="alert" hidden></div><button class="rsc-action" id="rsc-retry" type="button" hidden>تلاش دوباره</button>
+  <footer id="rsc-disclaimer" class="rsc-foot">داده‌ها برگرفته از شناسنامه‌های رسپهر است و مستقل تأیید نشده‌اند؛ نبود داده به معنی صفر نیست.</footer>
+ </div>
+</dialog>
+
+<!-- ============ PRIORITY 3 / STAGE B: INFRASTRUCTURE LINKED INDEX ============ -->
+<!-- Priority 4 Stage A — source-derived industrial cross-search, no duplicate markers -->
+<dialog id="rsis-dialog" class="rsis-dialog" aria-labelledby="rsis-title">
+ <div class="rsis-shell">
+  <header class="rsis-head"><div><h2 id="rsis-title">جست‌وجوی ترکیبی صنعتی</h2><p id="rsis-subtitle">جست‌وجوی یکپارچه بانک‌های رسپهر</p></div><button id="rsis-close" type="button" aria-label="بستن">×</button></header>
+  <div class="rsis-filters">
+   <label class="rsis-control rsis-keyword"><span id="rsis-keyword-label">نام، موضوع یا محصول</span><input id="rsis-keyword" type="search" autocomplete="off" spellcheck="false" placeholder="نام شرکت، محصول یا فناوری…"></label>
+   <label class="rsis-control"><span id="rsis-sector-label">حوزه فعالیت</span><select id="rsis-sector"><option value="">همه حوزه‌ها</option></select></label>
+   <label class="rsis-control"><span id="rsis-country-label">کشور</span><select id="rsis-country"><option value="">همه کشورها</option></select></label>
+   <label class="rsis-control rsis-tech"><span id="rsis-tech-label">محصول یا فناوری (اختیاری)</span><input id="rsis-tech" type="search" autocomplete="off" spellcheck="false" placeholder="مثلاً Falcon 9 یا سنجنده"></label>
+  </div>
+  <div class="rsis-secondary-filters">
+   <label class="rsis-control"><span id="rsis-evidence-label">نوع شواهد رابطه</span><select id="rsis-evidence"><option value="all">همه رکوردها</option></select></label>
+   <label class="rsis-control"><span id="rsis-sort-label">ترتیب نتایج</span><select id="rsis-sort"><option value="relevance">مرتبط‌ترین</option></select></label>
+   <label class="rsis-control"><span id="rsis-tech-mode-label">دامنه بررسی فناوری</span><select id="rsis-tech-mode"><option value="broad">شرح‌ها و روابط</option><option value="listed">فقط محصولات ثبت‌شده</option></select></label>
+  </div>
+  <div id="rsis-product-suggest" class="rsis-product-suggest" role="group" aria-label="محصولات ثبت‌شده" hidden></div>
+  <p id="rsis-product-status" class="rsis-evidence-status" role="status" hidden></p>
+  <p id="rsis-evidence-status" class="rsis-evidence-status" role="status" hidden></p>
+  <div class="rsis-summary"><span id="rsis-count" role="status" aria-live="polite"></span><button type="button" id="rsis-reset">پاک‌کردن فیلترها</button></div>
+  <div class="rsis-layout"><section class="rsis-results-pane" aria-labelledby="rsis-result-label"><h3 id="rsis-result-label">نتایج</h3><div class="rsis-results" id="rsis-results" aria-live="polite"></div><button id="rsis-more" type="button" hidden>نمایش بیشتر</button></section><section class="rsis-detail-pane" aria-labelledby="rsis-detail-label"><h3 id="rsis-detail-label">شناسنامه خلاصه</h3><div id="rsis-detail" class="rsis-detail"></div></section></div>
+  <footer id="rsis-caution">نتایج از داده‌های فعلی نقشه استخراج شده‌اند و تأیید مستقل همه محصولات، مختصات یا وضعیت عملیاتی نیستند.</footer>
+  <p id="rsis-loading" role="status" hidden>در حال بارگذاری نمایه…</p><p id="rsis-error" role="alert" hidden></p><button id="rsis-retry" type="button" hidden>تلاش دوباره</button>
+ </div>
+</dialog>
+
+<dialog id="rsif-dialog" class="rsif-dialog" aria-labelledby="rsif-title">
+  <div class="rsif-shell">
+    <header class="rsif-head"><div>
+      <h2 id="rsif-title">بانک محدودات و زیرساخت‌های فضایی</h2>
+      <p id="rsif-subtitle">مرحله نخست: بانک زیرساخت‌ها و سایت‌های ثبت‌شده</p>
+      </div><button id="rsif-close" type="button" aria-label="بستن">×</button>
+    </header>
+    <div class="rsif-filters">
+      <label class="rsif-control rsif-search"><span>جستجو</span><input id="rsif-search" type="search" autocomplete="off" placeholder="جستجو…"></label>
+      <label class="rsif-control"><span id="rsif-type-label">نوع زیرساخت</span><select id="rsif-type"><option value="">همه انواع</option></select></label>
+      <label class="rsif-control"><span id="rsif-country-label">کشور</span><select id="rsif-country"><option value="">همه کشورها</option></select></label>
+      <label class="rsif-control"><span id="rsif-rel-label">وضعیت رابطه مکانی</span><select id="rsif-rel"><option value="all">همه رکوردها</option></select></label>
+      <label class="rsif-control"><span id="rsif-audit-label">بررسی منابع مستقل</span><select id="rsif-audit"><option value="all">همه رکوردها</option></select></label>
+    </div>
+    <div class="rsif-layout">
+      <aside class="rsif-list-pane"><div class="rsif-list-head"><strong id="rsif-list-label">زیرساخت‌های ثبت‌شده</strong><span id="rsif-count">—</span></div>
+        <div id="rsif-list" class="rsif-list" aria-live="polite"></div><span id="rsif-showing" class="rsif-muted" style="padding-inline:12px"></span>
+        <button id="rsif-more" class="rsif-more" type="button" hidden>نمایش موارد بیشتر</button>
+      </aside>
+      <section class="rsif-detail-pane" aria-labelledby="rsif-detail-label"><div class="rsif-list-head"><strong id="rsif-detail-label">جزئیات رکورد</strong></div>
+        <div id="rsif-detail" class="rsif-detail"></div></section>
+    </div>
+    <footer id="rsif-coverage-note" class="rsif-footer">رکوردها از داده‌های موجود رسپهر استخراج شده‌اند؛ وجود منبع در شناسنامه، تأیید جزئیات همه تجهیزات نیست.</footer>
+    <div id="rsif-loading" class="rsif-loading" role="status" hidden>در حال بارگذاری بانک…</div>
+    <div id="rsif-error" class="rsif-error" role="alert" hidden></div>
   </div>
 </dialog>
 

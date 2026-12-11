@@ -1,0 +1,26 @@
+{
+  "version": "V2.3.3-P3D",
+  "total": 137,
+  "category_counts": {
+    "launch_site": 79,
+    "ground_station": 39,
+    "mission_control": 15,
+    "test_facility": 4
+  },
+  "no_new_markers": true,
+  "original_catalogue_only": 77,
+  "reviewed_original_catalogue_only": 64,
+  "pending_original_catalogue_only": 13,
+  "new_reviewed_in_stage_D": 32,
+  "relationship_counts": {
+    "coordinate_review": 1,
+    "verified_relation": 13
+  },
+  "constraints": {
+    "operational_geofences_added": 0,
+    "status": "scope_pending",
+    "do_not_infer_from_proximity": true
+  },
+  "coordinates_modified": 0,
+  "source_scope": "Identity, historical or proposed role; not precise coordinate/active status certification"
+}

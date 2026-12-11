@@ -1,0 +1,60 @@
+[
+  {
+    "language": "fa",
+    "viewport": "1280x820",
+    "status": "PASS",
+    "items": 2,
+    "types": "mixed"
+  },
+  {
+    "language": "fa",
+    "viewport": "390x780",
+    "status": "PASS",
+    "items": 2,
+    "types": "mixed"
+  },
+  {
+    "language": "en",
+    "viewport": "1280x820",
+    "status": "PASS",
+    "items": 2,
+    "types": "mixed"
+  },
+  {
+    "language": "en",
+    "viewport": "390x780",
+    "status": "PASS",
+    "items": 2,
+    "types": "mixed"
+  },
+  {
+    "language": "ar",
+    "viewport": "1280x820",
+    "status": "PASS",
+    "items": 2,
+    "types": "mixed"
+  },
+  {
+    "language": "ar",
+    "viewport": "390x780",
+    "status": "PASS",
+    "items": 2,
+    "types": "mixed"
+  },
+  {
+    "case": "max four / duplicate controls",
+    "status": "PASS"
+  },
+  {
+    "case": "optional facets offline / basic comparison",
+    "status": "PASS"
+  },
+  {
+    "case": "main index failed then recovered",
+    "status": "PASS"
+  },
+  {
+    "case": "query and type filter",
+    "status": "PASS"
+  }
+]

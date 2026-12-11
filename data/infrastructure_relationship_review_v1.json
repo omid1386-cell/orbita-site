@@ -1,0 +1,569 @@
+{
+  "schema_version": 1,
+  "version": "V2.3.3-P3D",
+  "built_on": "2026-12-11",
+  "method": {
+    "distance_km": "haversine_from_existing_index_points_only",
+    "candidate_threshold_km": 5.2,
+    "meaning": "proximity is a research queue, not proof of same building/site, ownership or duplicate",
+    "no_auto_merge": true,
+    "published_boundary_data": false,
+    "status_live": false,
+    "constraint_term_unresolved": true,
+    "notes_v232": "Source-backed site roles; no added precise coordinates or site merges. Kourou still disputed."
+  },
+  "reviewed_pairs": [
+    {
+      "id": "relation:ground_station:raspehr-gs-esa-kourou|launch_site:kourou",
+      "a": "ground_station:raspehr-gs-esa-kourou",
+      "b": "launch_site:kourou",
+      "index_distance_km": 4.377,
+      "decision": "coordinate_review",
+      "relationship": "published_esa_distance_and_reference_conflict",
+      "label": {
+        "fa": "تعارض توصیف‌های مکانی خود ESA",
+        "en": "Inconsistent ESA reference descriptions",
+        "ar": "تعارض أوصاف ESA للموقع"
+      },
+      "note": {
+        "fa": "ESA برای Kourou 93 فاصله ۱۹ کیلومتری تا CSG و حدود ۵ کیلومتری تا سکوهای آریان را منتشر کرده است؛ مرجع این دو فاصله یکسان نیست. فاصله حدود ۴٫۳۸ کیلومتری دو نقطه نمایه، مختصات ایستگاه را تأیید نمی‌کند و باید ممیزی شود.",
+        "en": "ESA cites 19 km to the CSG reference and approximately 5 km to Ariane launch complexes—different reference points. The 4.38 km separation of index pins cannot validate the station coordinates; review remains open.",
+        "ar": "تذكر ESA مسافة 19 كم إلى مرجع CSG ونحو 5 كم إلى مجمعات إطلاق آريان؛ وهما مرجعان مختلفان. لا تصدق مسافة 4.38 كم بين علامتي الفهرس الإحداثيات، ويبقى التدقيق مفتوحاً."
+      },
+      "sources": [
+        {
+          "url": "https://esoc.esa.int/kourou",
+          "title": "ESA ESOC — Kourou (19 km)"
+        },
+        {
+          "url": "https://www.esa.int/ESA_Multimedia/Images/2004/03/Aerial_view_of_Kourou_ground_station",
+          "title": "ESA — aerial view / CSG campus"
+        },
+        {
+          "url": "https://www.esa.int/ESA_Multimedia/Images/2012/10/Diane_S-band_station",
+          "title": "ESA — Diane ~5 km from Ariane complexes"
+        }
+      ],
+      "reference_frame_audit": {
+        "19_km": "ESA station to broad CSG reference",
+        "5_km": "ESA Diane station to Ariane launch complexes",
+        "index_points_km": 4.377,
+        "finding": "not_directly_comparable_reference_points",
+        "position_updated": false
+      }
+    },
+    {
+      "id": "relation:mission_control:orbita-dlr-columbus-control|mission_control:orbita-dlr-gsoc",
+      "a": "mission_control:orbita-dlr-columbus-control",
+      "b": "mission_control:orbita-dlr-gsoc",
+      "index_distance_km": 0.0,
+      "decision": "verified_relation",
+      "relationship": "subunit_in_center",
+      "label": {
+        "fa": "مرکز کنترل تخصصی در مجموعه GSOC",
+        "en": "Control room within GSOC",
+        "ar": "مركز تحكم متخصص داخل GSOC"
+      },
+      "note": {
+        "fa": "به گزارش DLR، مرکز کنترل کلمبوس بخشی از مرکز عملیات فضایی GSOC در اوبرفافنهوفن است؛ دو شناسنامه با یک مختصات، دو وظیفه متمایز دارند.",
+        "en": "DLR states Col-CC is part of GSOC at Oberpfaffenhofen. Matching index points do not make the two dossier functions duplicates.",
+        "ar": "وفق DLR، مركز كولومبوس جزء من GSOC في أوبرفافنهوفن؛ لا تُحذف وظيفتاهما المختلفتان بسبب تطابق نقطة الفهرسة."
+      },
+      "sources": [
+        {
+          "url": "https://www.dlr.de/en/rb/research-operation/infrastructure/columbus-control-center",
+          "title": "DLR — Columbus Control Center"
+        }
+      ]
+    },
+    {
+      "id": "relation:mission_control:raspehr-mc-inpe-satellite-control-center-ccs|test_facility:orbita-inpe-lit",
+      "a": "mission_control:raspehr-mc-inpe-satellite-control-center-ccs",
+      "b": "test_facility:orbita-inpe-lit",
+      "index_distance_km": 0.246,
+      "decision": "verified_relation",
+      "relationship": "same_city_distinct_functions",
+      "label": {
+        "fa": "دو مرکز تخصصی متفاوت INPE",
+        "en": "Different specialized INPE facilities",
+        "ar": "منشأتان متخصصتان مختلفتان لـ INPE"
+      },
+      "note": {
+        "fa": "INPE مرکز کنترل ماهواره‌ها (CCS) و آزمایشگاه مونتاژ و آزمون (LIT) را در سائو ژوزه دوس کامپوس معرفی می‌کند؛ فاصله کم نشانگرها، یکی‌بودن ساختمان را اثبات نمی‌کند.",
+        "en": "INPE describes satellite control (CCS) and integration/test (LIT) as distinct roles in São José dos Campos; exact co-building is not verified.",
+        "ar": "يصف INPE التحكم بالأقمار (CCS) ومختبر التكامل والاختبار (LIT) كوظيفتين مستقلتين في ساو جوزيه؛ لم يُثبت مبنى مشترك."
+      },
+      "sources": [
+        {
+          "url": "https://www.inpe.br/crc/",
+          "title": "INPE — Satellite Tracking and Control"
+        },
+        {
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/montagem-integracao-e-testes/sobre",
+          "title": "INPE — LIT"
+        }
+      ]
+    },
+    {
+      "id": "relation:ground_station:raspehr-gs-noaa-wcdas|launch_site:wallops",
+      "a": "ground_station:raspehr-gs-noaa-wcdas",
+      "b": "launch_site:wallops",
+      "index_distance_km": 0.781,
+      "decision": "verified_relation",
+      "relationship": "different_functions_wallops_area",
+      "label": {
+        "fa": "تأسیسات متفاوت در منطقه والاپس",
+        "en": "Different facilities in Wallops area",
+        "ar": "منشأتان مختلفتان في منطقة والوبس"
+      },
+      "note": {
+        "fa": "ایستگاه دریافت داده NOAA و مجموعه پرتاب/پژوهش ناسا در والاپس دو فعالیت متمایز دارند؛ فاصله نمایه مجوز یکسان‌دانستن ساختمان‌های آن‌ها نیست.",
+        "en": "NOAA WCDAS and the NASA Wallops launch/research facility are distinct functions; proximity of index points does not imply the same building.",
+        "ar": "تختلف وظيفة محطة NOAA عن منشأة ناسا في والوبس؛ قرب نقطتي الفهرسة لا يدل على المبنى نفسه."
+      },
+      "sources": [
+        {
+          "url": "https://www.nesdis.noaa.gov/about/our-offices/office-of-satellite-and-product-operations-ospo/wallops-command-and-data-acquisition-station",
+          "title": "NOAA — Wallops CDAS"
+        },
+        {
+          "url": "https://www.nasa.gov/wallops/",
+          "title": "NASA — Wallops Flight Facility"
+        }
+      ]
+    },
+    {
+      "id": "relation:ground_station:raspehr-gs-jaxa-misasa|ground_station:raspehr-gs-jaxa-usuda",
+      "a": "ground_station:raspehr-gs-jaxa-misasa",
+      "b": "ground_station:raspehr-gs-jaxa-usuda",
+      "index_distance_km": 1.351,
+      "decision": "verified_relation",
+      "relationship": "different_sites_common_center",
+      "label": {
+        "fa": "دو سایت فیزیکی متفاوت در یک شبکه",
+        "en": "Different physical sites, same center network",
+        "ar": "موقعان مختلفان ضمن شبكة مركز واحد"
+      },
+      "note": {
+        "fa": "JAXA میساسا را متعلق به مرکز فضای دور اوسودا معرفی می‌کند، ولی آن را در سایت فیزیکی جداگانه‌ای مستقر می‌داند؛ این دو رکورد ادغام نمی‌شوند.",
+        "en": "JAXA associates Misasa with Usuda Deep Space Center but describes it as a different physical site. Keep both records.",
+        "ar": "تربط JAXA ميساسا بمركز أوسودا، ولكنها موقع مادي منفصل؛ احتفظ بكلا السجلين."
+      },
+      "sources": [
+        {
+          "url": "https://track.sfo.jaxa.jp/en/facilities/usuda.html",
+          "title": "JAXA — Usuda / Misasa facilities"
+        },
+        {
+          "url": "https://www.isas.jaxa.jp/home/great/english/access1en.html",
+          "title": "JAXA ISAS — Misasa access"
+        }
+      ]
+    },
+    {
+      "id": "relation:ground_station:orbita-ssc-kiruna|launch_site:esrange",
+      "a": "ground_station:orbita-ssc-kiruna",
+      "b": "launch_site:esrange",
+      "index_distance_km": 2.123,
+      "decision": "verified_relation",
+      "relationship": "function_at_named_center",
+      "label": {
+        "fa": "ایستگاه زمینی در مجموعه اسرانگ",
+        "en": "Ground station at Esrange complex",
+        "ar": "محطة أرضية في مجمع إسرانج"
+      },
+      "note": {
+        "fa": "SSC ایستگاه زمینی اسرانگ را در مجموعه Esrange Space Center معرفی می‌کند. نقش ایستگاه زمینی و پایگاه پرتاب جداگانه ثبت می‌شود.",
+        "en": "SSC places its ground-station services at Esrange Space Center; a ground station and a launch center are different functions.",
+        "ar": "تضع SSC محطة التتبع في مركز إسرانج الفضائي؛ وظيفة المحطة الأرضية تختلف عن وظيفة موقع الإطلاق."
+      },
+      "sources": [
+        {
+          "url": "https://sscspace.com/services/satellite-ground-stations/our-stations/esrange-ground-station/",
+          "title": "SSC — Esrange Ground Station"
+        }
+      ]
+    },
+    {
+      "id": "relation:launch_site:ksc39a|launch_site:ksc39b",
+      "a": "launch_site:ksc39a",
+      "b": "launch_site:ksc39b",
+      "index_distance_km": 2.639,
+      "decision": "verified_relation",
+      "relationship": "separate_pads_in_complex",
+      "label": {
+        "fa": "دو سکوی مستقل در مجتمع LC-39",
+        "en": "Distinct pads within LC-39",
+        "ar": "منصتان منفصلتان في مجمع LC-39"
+      },
+      "note": {
+        "fa": "ناسا سکوهای 39A و 39B را دو سکوی مستقل در مجتمع پرتاب ۳۹ معرفی می‌کند؛ نزدیکی نشانگرها نباید موجب ادغام آن‌ها شود.",
+        "en": "NASA identifies 39A and 39B as separate pads of Launch Complex 39; they must not be deduplicated.",
+        "ar": "تحدد ناسا 39A و39B منصتين منفصلتين في مجمع 39؛ لا يجوز دمج السجلين."
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/centers-and-facilities/kennedy/nasa-celebrates-50th-anniversary-of-launch-complex-39b-prepares-for-next-mission/",
+          "title": "NASA — Launch Complex 39 A and B"
+        }
+      ]
+    },
+    {
+      "id": "relation:launch_site:ccsfs|launch_site:lc36",
+      "a": "launch_site:ccsfs",
+      "b": "launch_site:lc36",
+      "index_distance_km": 4.207,
+      "decision": "verified_relation",
+      "relationship": "pad_within_named_base",
+      "label": {
+        "fa": "سکوی اختصاصی در پایگاه کیپ کاناورال",
+        "en": "Launch complex within Cape Canaveral base",
+        "ar": "مجمع إطلاق داخل قاعدة كيب كانافيرال"
+      },
+      "note": {
+        "fa": "طبق FAA، مجموعه پرتاب ۳۶ برای نیو گلن در پایگاه نیروی فضایی کیپ کاناورال قرار دارد؛ سکوی ۳۶ زیرساختی با هویت مستقل است.",
+        "en": "FAA places SLC-36 at Cape Canaveral Space Force Station; the pad is a distinct facility within the broader base.",
+        "ar": "تضع FAA مجمع SLC-36 داخل قاعدة كيب كانافيرال الفضائية؛ هو مرفق مستقل داخل القاعدة."
+      },
+      "sources": [
+        {
+          "url": "https://www.faa.gov/space/stakeholderengagement/blue-origin-new-glenn",
+          "title": "FAA — New Glenn at SLC-36"
+        }
+      ]
+    },
+    {
+      "id": "relation:ground_station:orbita-nasa-wallops-ground|launch_site:wallops",
+      "a": "ground_station:orbita-nasa-wallops-ground",
+      "b": "launch_site:wallops",
+      "index_distance_km": 1.918,
+      "decision": "verified_relation",
+      "relationship": "ground_station_at_wallops_facility",
+      "label": {
+        "fa": "ایستگاه شبکه نزدیک‌زمین در مجموعه والاپس",
+        "en": "Ground station serving Wallops facility",
+        "ar": "محطة أرضية ضمن منشأة والوبس"
+      },
+      "note": {
+        "fa": "ناسا از ایستگاه زمینی والاپس در شبکه ارتباطی نزدیک‌زمین خود نام می‌برد؛ این نقش با سایت پرتاب والاپس متمایز است و محل دقیق آنتن‌ها از این داده نتیجه نمی‌شود.",
+        "en": "NASA documents its Wallops ground station as part of the near-Earth communications network. This is distinct from launch-range operations and does not pinpoint each antenna.",
+        "ar": "تذكر ناسا المحطة الأرضية في والوبس ضمن شبكة الاتصالات القريبة من الأرض؛ وهي وظيفة مختلفة عن نطاق الإطلاق ولا تحدد موقع كل هوائي."
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/wallops/",
+          "title": "NASA — Wallops Flight Facility"
+        },
+        {
+          "url": "https://www.nasa.gov/centers-and-facilities/wallops/nasa-retires-uhf-smallsat-tracking-site-ops-at-wallops/",
+          "title": "NASA — Wallops tracking station"
+        }
+      ]
+    },
+    {
+      "id": "relation:ground_station:raspehr-gs-nasa-asf-richardson-as4|ground_station:raspehr-gs-ssc-north-pole",
+      "a": "ground_station:raspehr-gs-nasa-asf-richardson-as4",
+      "b": "ground_station:raspehr-gs-ssc-north-pole",
+      "index_distance_km": 2.147,
+      "decision": "verified_relation",
+      "relationship": "different_operators_and_facility_identities",
+      "label": {
+        "fa": "تأسیسات ASF و SSC با هویت مستقل",
+        "en": "Different ASF and SSC facility identities",
+        "ar": "هويتان منفصلتان لمحطتي ASF وSSC"
+      },
+      "note": {
+        "fa": "ASF آنتن AS4 را در مسیر Richardson Highway معرفی کرده و SSC ایستگاه North Pole خود را جداگانه توصیف می‌کند. این به معنی اثبات جدایی دقیق زمین‌ها یا تأیید مختصات پین‌ها نیست.",
+        "en": "ASF identifies its AS4 at a Richardson Highway site; SSC separately documents its North Pole Ground Station. Separate institutional facilities are substantiated, not cadastral boundary separation or precise marker points.",
+        "ar": "توثق ASF هوائي AS4 على طريق ريتشاردسون بينما توثق SSC محطة نورث بول الخاصة بها، دون إثبات حدود الأرض أو مواضع العلامات بدقة."
+      },
+      "sources": [
+        {
+          "url": "https://asf.alaska.edu/museum-groundstation/",
+          "title": "ASF — AS4 at Richardson Highway"
+        },
+        {
+          "url": "https://sscspace.com/services/satellite-ground-stations/our-stations/north-pole-station/",
+          "title": "SSC — North Pole Ground Station"
+        }
+      ],
+      "evidence_scope": "different_operators_not_coordinate_validation"
+    },
+    {
+      "id": "relation:ground_station:orbita-nasa-wallops-ground|ground_station:raspehr-gs-noaa-wcdas",
+      "a": "ground_station:orbita-nasa-wallops-ground",
+      "b": "ground_station:raspehr-gs-noaa-wcdas",
+      "index_distance_km": 2.695,
+      "decision": "verified_relation",
+      "relationship": "separate_agencies_and_roles_in_wallops_area",
+      "label": {
+        "fa": "دو شبکه ارتباطی متعلق به دو سازمان",
+        "en": "Distinct NASA and NOAA ground systems",
+        "ar": "نظامان أرضيان تابعان لوكالتين"
+      },
+      "note": {
+        "fa": "ناسا ایستگاه شبکه نزدیک‌زمین خود را در والاپس معرفی می‌کند و NOAA از تأسیسات مستقل WCDAS نام می‌برد؛ وجود دو شبکه به معنی یکی‌بودن ساختمان یا فاصله دقیق نیست.",
+        "en": "NASA documents its Wallops tracking service, while NOAA describes WCDAS for environmental satellites. Different operating organizations and roles; no exact shared-building inference.",
+        "ar": "تصف ناسا محطة تتبع في والوبس بينما تصف NOAA محطة WCDAS؛ تختلف الجهات والمهام ولا يثبت أنهما في المبنى نفسه."
+      },
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/centers-and-facilities/wallops/nasa-retires-uhf-smallsat-tracking-site-ops-at-wallops/",
+          "title": "NASA — Wallops antenna operations"
+        },
+        {
+          "url": "https://www.nesdis.noaa.gov/about/our-offices/office-of-satellite-and-product-operations-ospo/wallops-command-and-data-acquisition-station",
+          "title": "NOAA — WCDAS"
+        }
+      ]
+    },
+    {
+      "id": "relation:launch_site:hainan-commercial|launch_site:wenchang",
+      "a": "launch_site:hainan-commercial",
+      "b": "launch_site:wenchang",
+      "index_distance_km": 2.85,
+      "decision": "verified_relation",
+      "relationship": "separate_named_launch_centers_in_wenchang",
+      "label": {
+        "fa": "دو پایگاه با مدیریت و مأموریت متمایز",
+        "en": "Two separately identified launch centers",
+        "ar": "مركزا إطلاق منفصلان بالاسم والإدارة"
+      },
+      "note": {
+        "fa": "CNSA پایگاه تجاری هاینان و پایگاه دولتی ونچانگ را جداگانه معرفی می‌کند. فاصله دو نقطه نمایه، فاصله دقیق تأسیسات یا دیوار محوطه را نشان نمی‌دهد.",
+        "en": "CNSA describes Hainan Commercial Launch Site and Wenchang Space Launch Site as distinct named/managed facilities. Their exact boundary separation is not verified by this index.",
+        "ar": "تذكر CNSA موقع هاينان التجاري وموقع ونتشانغ الحكومي كمنشأتين منفصلتين إدارياً، دون توثيق حدود الموقعين أو المسافة الدقيقة."
+      },
+      "sources": [
+        {
+          "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10636340/content.html",
+          "title": "CNSA — Hainan commercial launch site"
+        },
+        {
+          "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10466900/content.html",
+          "title": "CNSA — Wenchang launch site"
+        }
+      ],
+      "evidence_scope": "separate_facility_identity_not_surveyed_boundaries"
+    },
+    {
+      "id": "relation:ground_station:raspehr-gs-inpe-alcantara|launch_site:alcantara",
+      "a": "ground_station:raspehr-gs-inpe-alcantara",
+      "b": "launch_site:alcantara",
+      "index_distance_km": 4.433,
+      "decision": "verified_relation",
+      "relationship": "ground_station_inside_named_launch_center",
+      "label": {
+        "fa": "ایستگاه زمینی در محدوده پایگاه پرتاب",
+        "en": "Ground station within launch centre",
+        "ar": "محطة أرضية داخل مركز الإطلاق"
+      },
+      "note": {
+        "fa": "INPE به‌صراحت اعلام می‌کند ایستگاه زمینی آلکانتارا در سال ۱۹۹۳ درون مرکز پرتاب آلکانتارا (CLA) نصب شد؛ دو نقش حفظ می‌شوند، بدون تغییر مختصات.",
+        "en": "INPE explicitly states that the Alcântara Earth Station was installed within the Alcântara Launch Center (CLA) in 1993. Keep the distinct functions and unchanged index points.",
+        "ar": "يوضح INPE أن محطة ألكانتارا الأرضية أُنشئت داخل مركز الإطلاق CLA عام 1993؛ يحتفظ بدوريهما دون تغيير الإحداثيات."
+      },
+      "sources": [
+        {
+          "url": "https://www.inpe.br/crc/estacoes/alcantara/",
+          "title": "INPE — Estação Terrena de Alcântara"
+        }
+      ]
+    },
+    {
+      "id": "relation:ground_station:orbita-esa-kiruna|ground_station:orbita-ssc-kiruna",
+      "a": "ground_station:orbita-esa-kiruna",
+      "b": "ground_station:orbita-ssc-kiruna",
+      "index_distance_km": 5.105,
+      "decision": "verified_relation",
+      "relationship": "different_station_sites_in_kiruna_region",
+      "label": {
+        "fa": "ایستگاه‌های جداگانه ESA و SSC",
+        "en": "Separate ESA and SSC station sites",
+        "ar": "موقعان منفصلان لمحطتي ESA وSSC"
+      },
+      "note": {
+        "fa": "ESA ایستگاه خود را در سالمی‌یروی و در فاصله تقریبی ۱۰ کیلومتری اسرانگ معرفی می‌کند، درحالی‌که SSC ایستگاه خود را در مجموعه اسرانگ ثبت کرده است. این دو سایت فیزیکی یکی نیستند؛ اختلاف مسافت‌های گزارش‌شده نیازمند بازبینی نقاط مرجع است.",
+        "en": "ESA places its station at Salmijärvi, about 10 km from Esrange; SSC identifies its station at Esrange itself. They are separate sites, while exact index-point distance still merits review.",
+        "ar": "تحدد ESA محطتها في سالميايرفي على بعد نحو ١٠ كم من إسرانج، فيما تحدد SSC محطتها في إسرانج؛ الموقعان منفصلان ويجب مراجعة نقاط الفهرسة."
+      },
+      "sources": [
+        {
+          "url": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/ESA_s_polar_station_marks_three_decades_satellite_tracking",
+          "title": "ESA — Kiruna site 10 km from Esrange"
+        },
+        {
+          "url": "https://sscspace.com/services/satellite-ground-stations/our-stations/esrange-ground-station/",
+          "title": "SSC — Esrange ground station"
+        }
+      ]
+    }
+  ],
+  "verified_facts": [
+    {
+      "id": "gsoc-colcc",
+      "record_id": "mission_control:orbita-dlr-columbus-control",
+      "claim": {
+        "fa": "مرکز کنترل کلمبوس یکی از بخش‌های GSOC در اوبرفافنهوفن است.",
+        "en": "Columbus Control Center is part of GSOC in Oberpfaffenhofen.",
+        "ar": "مركز تحكم كولومبوس جزء من GSOC في أوبرفافنهوفن."
+      },
+      "source": {
+        "url": "https://www.dlr.de/en/rb/research-operation/infrastructure/columbus-control-center",
+        "title": "DLR — Columbus Control Center"
+      },
+      "reviewed_on": "2026-12-11",
+      "verification_scope": "specific_published_fact_not_real_time"
+    },
+    {
+      "id": "jaxa-misasa-54m",
+      "record_id": "ground_station:raspehr-gs-jaxa-misasa",
+      "claim": {
+        "fa": "JAXA آنتن ۵۴متری را برای میساسا معرفی می‌کند؛ این یک مشخصه منتشرشده است، نه تأیید وضعیت لحظه‌ای.",
+        "en": "JAXA lists a 54-m antenna at Misasa; this is a published specification, not live equipment status.",
+        "ar": "تذكر JAXA هوائيًا بقطر ٥٤ مترًا في ميساسا؛ هذه مواصفة منشورة وليست حالة تشغيل لحظية."
+      },
+      "source": {
+        "url": "https://track.sfo.jaxa.jp/en/facilities/usuda.html",
+        "title": "JAXA — Ground facilities"
+      },
+      "reviewed_on": "2026-12-11",
+      "verification_scope": "specific_published_fact_not_real_time"
+    },
+    {
+      "id": "jaxa-usuda-64m",
+      "record_id": "ground_station:raspehr-gs-jaxa-usuda",
+      "claim": {
+        "fa": "در معرفی رسمی اوسودا، آنتن ۶۴متری باند S/X ثبت شده است؛ وضعیت بهره‌برداری جاری از این اطلاعات استنباط نمی‌شود.",
+        "en": "JAXA documents a 64-m S/X-band antenna at Usuda; current operational status is not inferred.",
+        "ar": "توثق JAXA هوائي أوسودا بقطر ٦٤ مترًا للنطاقين S/X؛ لا نستنتج حالته التشغيلية الحالية."
+      },
+      "source": {
+        "url": "https://www.isas.jaxa.jp/en/about/facilities/usuda.html",
+        "title": "JAXA ISAS — Usuda center"
+      },
+      "reviewed_on": "2026-12-11",
+      "verification_scope": "specific_published_fact_not_real_time"
+    },
+    {
+      "id": "ssc-esrange-ttc",
+      "record_id": "ground_station:orbita-ssc-kiruna",
+      "claim": {
+        "fa": "طبق SSC، مجموعه ایستگاه زمینی اسرانگ شامل سامانه‌های مستقل TT&C باند S و آنتن‌هایی با قطر ۷٫۳ تا ۱۳٫۵ متر است.",
+        "en": "SSC describes independent S-band TT&C systems with 7.3–13.5 m antennas at Esrange Ground Station.",
+        "ar": "تذكر SSC أنظمة TT&C مستقلة بنطاق S وهوائيات بقطر ٧٫٣ إلى ١٣٫٥ متر في محطة إسرانج."
+      },
+      "source": {
+        "url": "https://sscspace.com/services/satellite-ground-stations/our-stations/esrange-ground-station/",
+        "title": "SSC — Esrange Ground Station"
+      },
+      "reviewed_on": "2026-12-11",
+      "verification_scope": "specific_published_fact_not_real_time"
+    },
+    {
+      "id": "nasa-lc39a",
+      "record_id": "launch_site:ksc39a",
+      "claim": {
+        "fa": "LC-39A یکی از سکوهای مستقل مجتمع پرتاب ۳۹ کندی است؛ با LC-39B یکسان نیست.",
+        "en": "LC-39A is a separate launch pad within Kennedy Launch Complex 39, distinct from LC-39B.",
+        "ar": "LC-39A منصة مستقلة في مجمع كينيدي ٣٩، تختلف عن LC-39B."
+      },
+      "source": {
+        "url": "https://www.nasa.gov/centers-and-facilities/kennedy/nasa-celebrates-50th-anniversary-of-launch-complex-39b-prepares-for-next-mission/",
+        "title": "NASA — LC-39A / LC-39B"
+      },
+      "reviewed_on": "2026-12-11",
+      "verification_scope": "specific_published_fact_not_real_time"
+    },
+    {
+      "id": "nasa-lc39b",
+      "record_id": "launch_site:ksc39b",
+      "claim": {
+        "fa": "LC-39B سکویی مجزا در مجتمع پرتاب ۳۹ است؛ نزدیکی مکانی به LC-39A دلیل حذف رکورد نیست.",
+        "en": "LC-39B is a distinct pad in LC-39; proximity to LC-39A is not a duplicate.",
+        "ar": "LC-39B منصة منفصلة في المجمع ٣٩؛ قربها من LC-39A لا يجعلها سجلًا مكررًا."
+      },
+      "source": {
+        "url": "https://www.nasa.gov/centers-and-facilities/kennedy/nasa-celebrates-50th-anniversary-of-launch-complex-39b-prepares-for-next-mission/",
+        "title": "NASA — LC-39B"
+      },
+      "reviewed_on": "2026-12-11",
+      "verification_scope": "specific_published_fact_not_real_time"
+    },
+    {
+      "id": "faa-lc36",
+      "record_id": "launch_site:lc36",
+      "claim": {
+        "fa": "FAA مجموعه پرتاب ۳۶ را محل پرتاب نیو گلن در پایگاه نیروی فضایی کیپ کاناورال معرفی می‌کند.",
+        "en": "FAA lists SLC-36 at Cape Canaveral Space Force Station as a New Glenn launch location.",
+        "ar": "تدرج FAA المجمع SLC-36 في قاعدة كيب كانافيرال موقعًا لإطلاق نيو غلين."
+      },
+      "source": {
+        "url": "https://www.faa.gov/space/stakeholderengagement/blue-origin-new-glenn",
+        "title": "FAA — New Glenn SLC-36"
+      },
+      "reviewed_on": "2026-12-11",
+      "verification_scope": "specific_published_fact_not_real_time"
+    },
+    {
+      "id": "noaa-wcdas",
+      "record_id": "ground_station:raspehr-gs-noaa-wcdas",
+      "claim": {
+        "fa": "NOAA ایستگاه والاپس را برای دریافت داده ماهواره‌های محیط‌زیستی و عملیات فرمان و داده معرفی می‌کند.",
+        "en": "NOAA identifies WCDAS as a satellite command/data-acquisition facility supporting environmental satellite operations.",
+        "ar": "تصف NOAA محطة والوبس كمرفق لاستقبال بيانات الأقمار البيئية والاتصال بها."
+      },
+      "source": {
+        "url": "https://www.nesdis.noaa.gov/about/our-offices/office-of-satellite-and-product-operations-ospo/wallops-command-and-data-acquisition-station",
+        "title": "NOAA — WCDAS"
+      },
+      "reviewed_on": "2026-12-11",
+      "verification_scope": "specific_published_fact_not_real_time"
+    },
+    {
+      "id": "inpe-lit",
+      "record_id": "test_facility:orbita-inpe-lit",
+      "claim": {
+        "fa": "INPE آزمایشگاه LIT را زیرساخت مونتاژ، یکپارچه‌سازی و آزمون سامانه‌های فضایی معرفی می‌کند.",
+        "en": "INPE describes LIT as an integration, assembly and test infrastructure for space systems.",
+        "ar": "تصف INPE مختبر LIT كبنية لتجميع الأنظمة الفضائية وتكاملها واختبارها."
+      },
+      "source": {
+        "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/montagem-integracao-e-testes/sobre",
+        "title": "INPE — LIT"
+      },
+      "reviewed_on": "2026-12-11",
+      "verification_scope": "specific_published_fact_not_real_time"
+    },
+    {
+      "id": "inpe-ccs",
+      "record_id": "mission_control:raspehr-mc-inpe-satellite-control-center-ccs",
+      "claim": {
+        "fa": "INPE مرکز CCS سائو ژوزه دوس کامپوس را مسئول برنامه‌ریزی و اجرای کنترل ماهواره‌ها معرفی می‌کند.",
+        "en": "INPE identifies CCS in São José dos Campos as a satellite-control operations center.",
+        "ar": "تعرف INPE مركز CCS في ساو جوزيه مركزًا لعمليات التحكم بالأقمار الصناعية."
+      },
+      "source": {
+        "url": "https://www.inpe.br/crc/",
+        "title": "INPE — CCS"
+      },
+      "reviewed_on": "2026-12-11",
+      "verification_scope": "specific_published_fact_not_real_time"
+    },
+    {
+      "id": "esa-kourou-15m",
+      "record_id": "ground_station:raspehr-gs-esa-kourou",
+      "claim": {
+        "fa": "ESA برای ایستگاه Kourou 93 آنتن ۱۵متری باندهای S و X ثبت کرده است؛ موقعیت دقیق سایت جداگانه به بازبینی نیاز دارد.",
+        "en": "ESA lists a 15-m S/X-band antenna at Kourou 93. Its index coordinates require separate review.",
+        "ar": "تذكر ESA هوائيًا بقطر ١٥ مترًا للنطاقين S وX في Kourou 93؛ تحتاج إحداثيات الفهرسة للمراجعة."
+      },
+      "source": {
+        "url": "https://esoc.esa.int/kourou",
+        "title": "ESA OPS — Kourou station"
+      },
+      "reviewed_on": "2026-12-11",
+      "verification_scope": "specific_published_fact_not_real_time"
+    }
+  ]
+}

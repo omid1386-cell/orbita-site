@@ -1,0 +1,80 @@
+﻿site_id,name_en,name_fa,recorded_status,pad_field_present,rockets_count,listed_infra_true,verified_facility_facts_v214,reviewed_by_operational_module,has_photo_in_snapshot,older_source_reviewed_on,future_work
+ksc39a,Kennedy Space Center – LC-39A,مرکز فضایی کندی، سکوی ۳۹A,active,True,5,15,1,selected officially sourced claims,True,2026-11-25,expand source review to all facilities
+ksc39b,Kennedy Space Center – LC-39B,مرکز فضایی کندی، سکوی ۳۹B,active,True,3,15,2,selected officially sourced claims,True,,expand source review to all facilities
+ccsfs,Cape Canaveral Space Force Station,پایگاه نیروی فضایی کیپ کاناورال,active,True,4,15,0,no new operational-source review,True,,field-by-field official-source audit
+vandenberg,Vandenberg Space Force Base,پایگاه نیروی فضایی ونندنبرگ,active,True,4,15,2,selected officially sourced claims,True,,expand source review to all facilities
+starbase,Starbase (Boca Chica),استاربیس (بوکا چیکا),active,True,1,15,0,no new operational-source review,True,,field-by-field official-source audit
+wallops,Wallops Flight Facility / MARS,پایگاه پروازی والوپس,active,True,3,13,2,selected officially sourced claims,True,,expand source review to all facilities
+kodiak,Pacific Spaceport Complex – Alaska,مجتمع فضایی پاسیفیک، آلاسکا,active,True,3,15,0,no new operational-source review,True,,field-by-field official-source audit
+spaceportamerica,Spaceport America,اسپیس‌پورت آمریکا,active,True,2,15,0,no new operational-source review,True,,field-by-field official-source audit
+kwajalein,Omelek Island / Kwajalein Atoll,جزیرهٔ اومِلِک، آتول کواجالین,inactive,True,1,15,0,no new operational-source review,True,,field-by-field official-source audit
+mahia,Rocket Lab Launch Complex 1 – Māhia,مجتمع پرتاب ۱ راکت‌لب، ماهیا,active,True,2,15,3,selected officially sourced claims,True,,expand source review to all facilities
+kourou,Guiana Space Centre (CSG) – Kourou,پایگاه فضایی گویان، کورو,active,True,3,15,3,selected officially sourced claims,True,,expand source review to all facilities
+andoya,Andøya Spaceport,پایگاه فضایی آندویا,active,True,2,15,0,no new operational-source review,True,,field-by-field official-source audit
+esrange,Esrange Space Center,مرکز فضایی اسرنج,active,True,2,13,0,no new operational-source review,True,,field-by-field official-source audit
+saxavord,SaxaVord Spaceport,پایگاه فضایی ساکساورد,under_construction,True,3,13,0,no new operational-source review,True,,field-by-field official-source audit
+sutherland,Sutherland Spaceport,پایگاه فضایی ساترلند,dormant,True,1,13,0,no new operational-source review,True,,field-by-field official-source audit
+elarenosillo,El Arenosillo (CEDEA),ال آرنوسیو (سدآ),active,True,2,15,0,no new operational-source review,True,,field-by-field official-source audit
+malbusca,Malbusca Launch Centre,مرکز پرتاب مالبوسکا,active,True,1,0,0,no new operational-source review,False,2026-11-07,field-by-field official-source audit
+plesetsk,Plesetsk Cosmodrome,پایگاه فضایی پلستسک,active,True,3,15,0,no new operational-source review,True,,field-by-field official-source audit
+baikonur,Baikonur Cosmodrome,پایگاه فضایی بایکونور,active,True,3,15,0,no new operational-source review,True,,field-by-field official-source audit
+vostochny,Vostochny Cosmodrome,پایگاه فضایی واستوچنی,active,True,2,15,0,no new operational-source review,True,,field-by-field official-source audit
+kapyar,Kapustin Yar,کاپوستین یار,active,True,2,15,0,no new operational-source review,True,,field-by-field official-source audit
+jiuquan,Jiuquan Satellite Launch Center,مرکز پرتاب ماهوارهٔ جیوچوان,active,True,3,15,0,no new operational-source review,True,,field-by-field official-source audit
+taiyuan,Taiyuan Satellite Launch Center,مرکز پرتاب ماهوارهٔ تای‌یوان,active,True,3,15,0,no new operational-source review,True,,field-by-field official-source audit
+xichang,Xichang Satellite Launch Center,مرکز پرتاب ماهوارهٔ شی‌چانگ,active,True,2,15,0,no new operational-source review,True,,field-by-field official-source audit
+wenchang,Wenchang Space Launch Site,پایگاه پرتاب فضایی ون‌چانگ,active,True,3,15,0,no new operational-source review,True,,field-by-field official-source audit
+haiyang,Haiyang / Yellow Sea Sea Launch,پرتاب دریایی های‌یانگ (دریای زرد),active,True,4,15,0,no new operational-source review,True,,field-by-field official-source audit
+sriharikota,Satish Dhawan Space Centre (SHAR),مرکز فضایی ساتیش دهاوان (شار),active,True,4,15,3,selected officially sourced claims,True,2026-11-25,expand source review to all facilities
+kulasekarapattinam,Kulasekarapattinam Spaceport,پایگاه فضایی کولاسکاراپاتینام,under_construction,True,2,13,0,no new operational-source review,True,,field-by-field official-source audit
+tanegashima,Tanegashima Space Center,مرکز فضایی تانگاشیما,active,True,3,15,0,no new operational-source review,True,,field-by-field official-source audit
+uchinoura,Uchinoura Space Center,مرکز فضایی اوچینورا,active,True,2,15,0,no new operational-source review,True,,field-by-field official-source audit
+kii,Spaceport Kii,پایگاه فضایی کی‌ای,active,True,1,15,0,no new operational-source review,True,,field-by-field official-source audit
+taiki,Hokkaido Spaceport (Taiki),پایگاه فضایی هوکایدو (تایکی),active,True,2,15,0,no new operational-source review,True,,field-by-field official-source audit
+naro,Naro Space Center,مرکز فضایی نارو,active,True,2,15,0,no new operational-source review,True,,field-by-field official-source audit
+sohae,Sohae Satellite Launching Station,ایستگاه پرتاب ماهوارهٔ سوهه,active,True,2,15,0,no new operational-source review,True,,field-by-field official-source audit
+palmachim,Palmachim Airbase,پایگاه هوایی پالماخیم,active,True,1,15,0,no new operational-source review,True,,field-by-field official-source audit
+imam-khomeini,Imam Khomeini Spaceport (Semnan),پایگاه فضایی امام خمینی (سمنان),active,True,3,15,0,no new operational-source review,True,,field-by-field official-source audit
+shahroud,Shahroud Space Center,پایگاه فضایی شاهرود,active,True,3,15,0,no new operational-source review,True,,field-by-field official-source audit
+chabahar,Chabahar Space Center,مرکز فضایی چابهار,under_construction,True,1,13,0,no new operational-source review,True,,field-by-field official-source audit
+emamshahr,Emamshahr Test Range,محدودهٔ آزمون امام‌شهر,active,True,1,13,0,no new operational-source review,True,,field-by-field official-source audit
+alcantara,Alcântara Launch Center,مرکز پرتاب آلکانترا,active,True,3,15,0,no new operational-source review,True,,field-by-field official-source audit
+woomera,Woomera Range Complex,مجتمع محدودهٔ ووومرا,active,True,3,15,0,no new operational-source review,True,,field-by-field official-source audit
+bowen,Bowen Orbital Spaceport,پایگاه مداری بووِن,active,True,1,15,0,no new operational-source review,True,,field-by-field official-source audit
+arnhem,Arnhem Space Centre,مرکز فضایی آرنهم,active,True,1,15,0,no new operational-source review,True,,field-by-field official-source audit
+koonibba,Koonibba Test Range,محدودهٔ آزمون کونیبا,active,True,1,15,0,no new operational-source review,True,,field-by-field official-source audit
+whalersway,Whalers Way Orbital Launch Complex,مجتمع پرتاب مداری ویلرز وی,under_construction,True,1,13,0,no new operational-source review,True,,field-by-field official-source audit
+sanmarco,Broglio Space Centre (San Marco),مرکز فضایی برولیو (سن مارکو),inactive,True,1,1,0,no new operational-source review,True,,field-by-field official-source audit
+hammaguir,Hammaguir Launch Site,پایگاه پرتاب حماگیر,inactive,True,2,0,0,no new operational-source review,True,,field-by-field official-source audit
+sea-launch,Odyssey Sea Launch Platform,سکوی دریایی اودیسه,inactive,True,1,15,0,no new operational-source review,True,,field-by-field official-source audit
+vostochny-angara,Svobodny (historic),سووابودنی (تاریخی),inactive,True,1,15,0,no new operational-source review,True,,field-by-field official-source audit
+jeju,Jeju Hanwha Test Site,پایگاه آزمون هانوا (ججو),active,True,1,15,0,no new operational-source review,True,,field-by-field official-source audit
+vandenberg-slc6,Vandenberg SLC-6,سکوی SLC-6 ونندنبرگ,active,True,2,15,0,no new operational-source review,True,,field-by-field official-source audit
+lc36,Cape Canaveral LC-36 (Blue Origin),سکوی LC-36 کیپ کاناورال,active,True,1,15,0,no new operational-source review,True,,field-by-field official-source audit
+corn-ranch,Corn Ranch – Launch Site One,کورن رنچ (پایگاه شمارهٔ یک),active,True,1,15,0,no new operational-source review,True,,field-by-field official-source audit
+mcgregor,SpaceX McGregor Test Facility,مرکز آزمون مک‌گرگور اسپیس‌ایکس,active,True,1,15,0,no new operational-source review,True,,field-by-field official-source audit
+stennis,NASA Stennis Space Center,مرکز فضایی استنیس ناسا,active,True,2,15,0,no new operational-source review,True,,field-by-field official-source audit
+pad0a,MARS Pad 0A – Wallops,سکوی 0A والوپس,active,True,2,15,1,selected officially sourced claims,True,,expand source review to all facilities
+overberg,Overberg Test Range,پایگاه آزمون اووربرگ,active,True,2,15,0,no new operational-source review,True,,field-by-field official-source audit
+djibouti-spaceport,Proposed Djibouti Spaceport (Obock),طرح پیشنهادی پایگاه فضایی اوبوک (جیبوتی),dormant,True,0,0,0,no new operational-source review,True,,field-by-field official-source audit
+mojave,Mojave Air and Space Port,بندر هوافضایی موهاوی,active,True,4,6,0,no new operational-source review,True,,field-by-field official-source audit
+cornwall,Spaceport Cornwall,بندر فضایی کورنوال,dormant,True,1,4,0,no new operational-source review,True,,field-by-field official-source audit
+thumba,Thumba Equatorial Rocket Launching Station (TERLS),پایگاه پرتاب راکت استوایی تومبا,active,True,4,5,0,no new operational-source review,True,,field-by-field official-source audit
+tonghae,Tonghae Satellite Launching Ground (Musudan-ri),پایگاه پرتاب ماهوارهٔ تونگهه (موسودان-ری),inactive,True,3,4,0,no new operational-source review,True,,field-by-field official-source audit
+yasny,Yasny Launch Base (Dombarovsky),پایگاه پرتاب یاسنی (دومباروفسکی),dormant,True,1,5,0,no new operational-source review,True,,field-by-field official-source audit
+white-sands,White Sands Missile Range,بُرد موشکی وایت سندز,active,True,3,5,0,no new operational-source review,True,,field-by-field official-source audit
+etlaq,Etlaq Spaceport,بندر فضایی اتلاق,active,True,3,3,0,no new operational-source review,True,,field-by-field official-source audit
+somalia-spaceport,Somalia Spaceport Project (Warsheikh area),طرح پایگاه فضایی سومالی (محدوده ورشیخ),under_construction,True,0,0,0,no new operational-source review,False,,field-by-field official-source audit
+kipini-spaceport,Proposed Kipini Commercial Spaceport (study area),پایگاه تجاری فضایی پیشنهادی کیپینی (محدوده مطالعه),planned,True,0,0,0,no new operational-source review,False,,field-by-field official-source audit
+epe-lagoon-test-site,Epe Lagoon Mobile Rocket-Test Area (CSTP),محدوده آزمون متحرک راکت در تالاب ایپه (CSTP),inactive,True,1,0,0,no new operational-source review,False,,field-by-field official-source audit
+isiolo-test-range,Isiolo School of Infantry Range (Nakuja field-test site),میدان مدرسه پیاده‌نظام ایزیولو (محل آزمون میدانی Nakuja),inactive,True,1,0,0,no new operational-source review,False,,field-by-field official-source audit
+reggane,Reggane Sounding-Rocket Range (historic),محدوده تاریخی راکت کاوشی رقان,inactive,True,2,0,0,no new operational-source review,False,,field-by-field official-source audit
+shaba-north,Shaba North / Kapani Tonneo OTRAG Range (historic),میدان تاریخی شابا نورث / کاپانی تونئو (OTRAG),inactive,True,1,0,0,no new operational-source review,False,,field-by-field official-source audit
+tawiwa,Tawiwa / Sebha Oasis OTRAG Test Range (historic),میدان آزمون تاریخی تاویوا / واحه سبها (OTRAG),inactive,True,1,0,0,no new operational-source review,False,,field-by-field official-source audit
+nouadhibou,Nouadhibou Sounding-Rocket Launch Area (historic),محدوده تاریخی پرتاب راکت کاوشی نواذیبو,inactive,True,1,0,0,no new operational-source review,False,,field-by-field official-source audit
+hainan-commercial,Hainan Commercial Spacecraft Launch Site,پایگاه تجاری پرتاب فضایی هاینان,active,True,2,0,0,no new operational-source review,False,,field-by-field official-source audit
+xuhai,Xuhai Research Rocket Launch Site,پایگاه پژوهشی پرتاب راکت شُوهای,active,True,1,0,0,no new operational-source review,False,,field-by-field official-source audit
+jiupeng,Jiupeng Rocket Test Range,میدان آزمون راکت جیوپِنگ,active,True,1,0,0,no new operational-source review,False,,field-by-field official-source audit
+sonmiani,Sonmiani Rocket Range,میدان موشکی سونمیانی,unknown,True,2,0,0,no new operational-source review,False,,field-by-field official-source audit
+pameungpeuk,Pameungpeuk Rocket Test Range,میدان آزمون راکت پامئونگ‌پئوک,unknown,True,1,0,0,no new operational-source review,False,,field-by-field official-source audit
+biak,Biak Proposed Spaceport,پایگاه فضایی پیشنهادی بایک,planned,True,0,0,0,no new operational-source review,False,,field-by-field official-source audit

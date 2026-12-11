@@ -1,0 +1,132 @@
+[
+  {
+    "site": "malbusca",
+    "theme": "light",
+    "width": 366,
+    "lang": "fa",
+    "facts": 2,
+    "statuses": [
+      "برنامه اعلام‌شده",
+      "مرکز آزمون"
+    ],
+    "viewport": 390,
+    "text": "rgb(24, 58, 75)",
+    "block": "rgb(247, 250, 251)",
+    "link": "https://ptspace.pt/portugal-awards-first-licence-to-operate-spaceport/",
+    "heading": "مشخصات فنی و عملیاتی پایگاه",
+    "errors": []
+  },
+  {
+    "site": "somalia-spaceport",
+    "theme": "navy",
+    "width": 366,
+    "lang": "ar",
+    "facts": 1,
+    "statuses": [
+      "قيد التطوير"
+    ],
+    "viewport": 390,
+    "text": "rgb(230, 239, 244)",
+    "block": "rgb(13, 36, 54)",
+    "link": "https://sonna.so/en/article/somalia-turkiye-advance-strategic-cooperation-on-spaceport-project",
+    "heading": "المواصفات التشغيلية ومرافق الإطلاق",
+    "errors": []
+  },
+  {
+    "site": "vostochny-angara",
+    "theme": "light",
+    "width": 730,
+    "lang": "en",
+    "facts": 1,
+    "statuses": [
+      "Historical activity"
+    ],
+    "viewport": 1280,
+    "text": "rgb(24, 58, 75)",
+    "block": "rgb(247, 250, 251)",
+    "link": "https://spaceportdb.com/spaceports/svobodny-cosmodrome-russian-federation/",
+    "heading": "Launch-site operations & facilities",
+    "errors": []
+  },
+  {
+    "site": "wenchang",
+    "theme": "navy",
+    "width": 730,
+    "lang": "fa",
+    "facts": 1,
+    "statuses": [
+      "کاربری مستند"
+    ],
+    "viewport": 1280,
+    "text": "rgb(230, 239, 244)",
+    "block": "rgb(13, 36, 54)",
+    "link": "https://english.news.cn/20260713/23dc32612023428f8779301797d6a29a/c.html",
+    "heading": "مشخصات فنی و عملیاتی پایگاه",
+    "errors": []
+  },
+  {
+    "site": "isiolo-test-range",
+    "theme": "light",
+    "width": 366,
+    "lang": "en",
+    "facts": 1,
+    "statuses": [
+      "Test facility"
+    ],
+    "viewport": 390,
+    "text": "rgb(24, 58, 75)",
+    "block": "rgb(247, 250, 251)",
+    "link": "https://spaceinafrica.com/2024/05/10/ksa-jkuat-and-jica-achieve-milestone-in-nakuja-3-5-rocket-field-tests/",
+    "heading": "Launch-site operations & facilities",
+    "errors": []
+  },
+  {
+    "site": "etlaq",
+    "theme": "light",
+    "width": 730,
+    "lang": "fa",
+    "facts": 2,
+    "statuses": [
+      "مرکز آزمون",
+      "مرکز آزمون"
+    ],
+    "viewport": 1280,
+    "text": "rgb(24, 58, 75)",
+    "block": "rgb(247, 250, 251)",
+    "link": "https://www.etlaq.om/launches/duqm-1",
+    "heading": "مشخصات فنی و عملیاتی پایگاه",
+    "errors": []
+  },
+  {
+    "site": "palmachim",
+    "theme": "navy",
+    "width": 366,
+    "lang": "fa",
+    "facts": 1,
+    "statuses": [
+      "سابقه تاریخی"
+    ],
+    "viewport": 390,
+    "text": "rgb(230, 239, 244)",
+    "block": "rgb(13, 36, 54)",
+    "link": "https://spaceportdb.com/pads/shavit-launch-pad/",
+    "heading": "مشخصات فنی و عملیاتی پایگاه",
+    "errors": []
+  },
+  {
+    "site": "biak",
+    "theme": "navy",
+    "width": 730,
+    "lang": "ar",
+    "facts": 1,
+    "statuses": [
+      "خطة معلنة"
+    ],
+    "viewport": 1280,
+    "text": "rgb(230, 239, 244)",
+    "block": "rgb(13, 36, 54)",
+    "link": "https://www.brin.go.id/en/news/129109/supported-by-new-regulation-brin-facilitates-discussions-between-urpi-and-glavkosmos-on-spaceport-development",
+    "heading": "المواصفات التشغيلية ومرافق الإطلاق",
+    "errors": []
+  }
+]

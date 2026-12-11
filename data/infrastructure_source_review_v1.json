@@ -1,0 +1,1259 @@
+{
+  "schema_version": 1,
+  "version": "V2.3.3-P3D",
+  "built_on": "2026-12-11",
+  "scope": {
+    "identification_only": true,
+    "claim_scoped": true,
+    "no_coordinate_validation": true,
+    "no_live_status_validation": true,
+    "no_new_markers": true,
+    "constraints_still_not_scoped": true,
+    "original_catalogue_untouched": true,
+    "multi_tier_authoritative_sources": true
+  },
+  "original_catalogue_only_total": 77,
+  "reviewed_count": 64,
+  "remaining_without_reviewed_official_source": 13,
+  "reviewed_sources": [
+    {
+      "record_id": "launch_site:alcantara",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «مرکز پرتاب آلکانترا» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Alcântara Launch Center”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «مركز ألكانتارا للإطلاق»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.gov.br/aeb/pt-br/acoes-e-programas/aplicacoes-espaciais/infraestrutura-de-solo/centros-de-lancamento",
+        "title": "Brazilian Space Agency — launch centers"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:andoya",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «پایگاه فضایی آندویا» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Andøya Spaceport”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «ميناء أندويا الفضائي»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://andoyaspace.no/spaceport/",
+        "title": "Andøya Space — spaceport"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:arnhem",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «مرکز فضایی آرنهم» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Arnhem Space Centre”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «مركز آرنهيم الفضائي»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.space.gov.au/australian-space-milestones",
+        "title": "Australian Space Agency — Arnhem sounding rockets"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:bowen",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «پایگاه مداری بووِن» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Bowen Orbital Spaceport”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «ميناء بوين الفضائي المداري»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.space.gov.au/news-and-media/historic-licence-for-queensland-spaceport",
+        "title": "Australian Space Agency — Bowen orbital spaceport"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:ccsfs",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «پایگاه نیروی فضایی کیپ کاناورال» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Cape Canaveral Space Force Station”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «محطة كيب كانافيرال لقوة الفضاء»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.patrick.spaceforce.mil/About-Us/Space-Launch-Delta-45-History/",
+        "title": "USSF — Cape Canaveral SFS"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:lc36",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «سکوی LC-36 کیپ کاناورال» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Cape Canaveral LC-36 (Blue Origin)”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «كيب كانافيرال LC-36 (Blue Origin)»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.faa.gov/space/stakeholderengagement/blue-origin-new-glenn",
+        "title": "FAA — Blue Origin SLC-36"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:corn-ranch",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «کورن رنچ (پایگاه شمارهٔ یک)» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Corn Ranch – Launch Site One”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «كورن رانش – موقع الإطلاق 1»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.blueorigin.com/news/new-shepard-ns-37-mission",
+        "title": "Blue Origin — West Texas Launch Site One"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:esrange",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «مرکز فضایی اسرنج» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Esrange Space Center”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «مركز إسرانج الفضائي»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://sscspace.com/services/satellite-ground-stations/our-stations/esrange-ground-station/",
+        "title": "SSC Space — Esrange"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:etlaq",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «بندر فضایی اتلاق» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Etlaq Spaceport”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «ميناء Etlaq الفضائي»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.etlaq.om/about",
+        "title": "Etlaq Spaceport — Al Duqm"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:kourou",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «پایگاه فضایی گویان، کورو» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Guiana Space Centre (CSG) – Kourou”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «مركز غيانا الفضائي (CSG) – كورو»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://esoc.esa.int/kourou",
+        "title": "ESA — CSG spaceport reference"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:ksc39b",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «مرکز فضایی کندی، سکوی ۳۹B» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Kennedy Space Center – LC-39B”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «مركز كينيدي للفضاء – LC-39B»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.nasa.gov/kennedy/partnerships/physicalassetsfaqs/",
+        "title": "NASA — LC-39B"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:koonibba",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «محدودهٔ آزمون کونیبا» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Koonibba Test Range”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «ميدان كونيبا للاختبار»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.southernlaunch.space/koonibba-test-range",
+        "title": "Southern Launch — Koonibba"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:kulasekarapattinam",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «پایگاه فضایی کولاسکاراپاتینام» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Kulasekarapattinam Spaceport”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «ميناء كولاسيكاراباتينام الفضائي»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.isro.gov.in/Second_Spaceport_FoundationStone_Laid_Hon_PrimeMinister.html",
+        "title": "ISRO — Kulasekarapattinam"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:mahia",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «مجتمع پرتاب ۱ راکت‌لب، ماهیا» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Rocket Lab Launch Complex 1 – Māhia”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «مجمع الإطلاق 1 لروكيت لاب – ماهيا»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://rocketlabcorp.com/launch/launch-with-us/",
+        "title": "Rocket Lab — Launch Complex 1"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:mojave",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «بندر هوافضایی موهاوی» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Mojave Air and Space Port”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «ميناء موهافي الجوي والفضائي»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.faa.gov/space/spaceports_by_state",
+        "title": "FAA — Mojave Air and Space Port"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:kodiak",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «مجتمع فضایی پاسیفیک، آلاسکا» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Pacific Spaceport Complex – Alaska”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «مجمع المحيط الهادئ الفضائي – ألاسكا»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://akaerospace.com/",
+        "title": "Alaska Aerospace — Pacific Spaceport Complex"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:saxavord",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «پایگاه فضایی ساکساورد» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “SaxaVord Spaceport”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «ميناء ساكساڤورد الفضائي»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.caa.co.uk/newsroom/news/saxavord-granted-spaceport-licence-by-uk-civil-aviation-authority/",
+        "title": "UK CAA — SaxaVord licence"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:spaceportamerica",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «اسپیس‌پورت آمریکا» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Spaceport America”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «ميناء أمريكا الفضائي»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.spaceportamerica.com/visit/",
+        "title": "Spaceport America — facility"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:cornwall",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «بندر فضایی کورنوال» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Spaceport Cornwall”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «ميناء كورنوال الفضائي»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://spaceportcornwall.com/operational-enquiries/",
+        "title": "Spaceport Cornwall — horizontal spaceport"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:stennis",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «مرکز فضایی استنیس ناسا» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “NASA Stennis Space Center”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «مركز ستينيس الفضائي التابع لناسا»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.nasa.gov/stennis/about-stennis/",
+        "title": "NASA — Stennis propulsion test site"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:tanegashima",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «مرکز فضایی تانگاشیما» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Tanegashima Space Center”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «مركز تانيغاشيما الفضائي»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://global.jaxa.jp/about/centers/tnsc/index.html?level=1",
+        "title": "JAXA — Tanegashima Space Center"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:uchinoura",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «مرکز فضایی اوچینورا» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Uchinoura Space Center”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «مركز أوتشينورا الفضائي»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.isas.jaxa.jp/en/about/facilities/uchinoura.html",
+        "title": "JAXA — Uchinoura Space Center"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:thumba",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «پایگاه پرتاب راکت استوایی تومبا» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Thumba Equatorial Rocket Launching Station (TERLS)”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «محطة ثمبا الاستوائية لإطلاق الصواريخ (TERLS)»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.isro.gov.in/FAQ_AboutISRO.html",
+        "title": "ISRO — TERLS"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:vandenberg",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «پایگاه نیروی فضایی ونندنبرگ» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Vandenberg Space Force Base”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «قاعدة فاندنبرغ لقوة الفضاء»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.spaceforce.mil/News/Article-Display/Article/4034711/vsfb-achieves-historic-milestone-with-51-launches-in-2024/",
+        "title": "US Space Force — Vandenberg"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:vandenberg-slc6",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «سکوی SLC-6 ونندنبرگ» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Vandenberg SLC-6”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «فاندنبرغ SLC-6»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4519296/vandenberg-space-force-base-modernizes-historic-space-launch-complex-6-for-next/",
+        "title": "USSF — SLC-6 modernization"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:wallops",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «پایگاه پروازی والوپس» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Wallops Flight Facility / MARS”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «مرفق والوبس للرحلات الفضائية / MARS»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.nasa.gov/wallops/about/",
+        "title": "NASA — Wallops Flight Facility"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:pad0a",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «سکوی 0A والوپس» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “MARS Pad 0A – Wallops”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «MARS، منصة 0A – والوبس»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.nasa.gov/wallopsrange/",
+        "title": "NASA — Wallops Pad 0A"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:whalersway",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «مجتمع پرتاب مداری ویلرز وی» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Whalers Way Orbital Launch Complex”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «مجمع ويلرز واي للإطلاق المداري»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.southernlaunch.space/about-us",
+        "title": "Southern Launch — Whalers Way"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:kii",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «پایگاه فضایی کی‌ای» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Spaceport Kii”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «ميناء كِي الفضائي»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.space-one.co.jp/site/index_e.html",
+        "title": "Space One — Spaceport Kii"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:starbase",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «استاربیس (بوکا چیکا)» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Starbase (Boca Chica)”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «ستارباز (بوكا تشيكا)»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.faa.gov/space/stakeholder_engagement/spacex_starship",
+        "title": "FAA — Starbase Boca Chica"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:mcgregor",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «مرکز آزمون مک‌گرگور اسپیس‌ایکس» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “SpaceX McGregor Test Facility”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «منشأة ماكغريغور للاختبار التابعة لـSpaceX»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://public.ksc.nasa.gov/kscsma/range-locations/",
+        "title": "NASA — SpaceX McGregor range listing"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:woomera",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "این منبع رسمی نام یا نقش تأسیسات «مجتمع محدودهٔ ووومرا» را تأیید می‌کند؛ مختصات نمایه و وضعیت فعالیت کنونی از آن نتیجه‌گیری نشده است.",
+        "en": "This authoritative source identifies the facility or published role of “Woomera Range Complex”; its index coordinates and live operating status are not verified here.",
+        "ar": "يؤكد هذا المصدر الرسمي اسم أو دور «مجمع ميدان ووميرا»؛ ولا يؤكد إحداثيات الفهرس أو حالته التشغيلية الراهنة."
+      },
+      "source": {
+        "url": "https://www.airforce.gov.au/about-us/bases/woomera-range-complex",
+        "title": "Australian Air Force — Woomera"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false
+    },
+    {
+      "record_id": "launch_site:baikonur",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «پایگاه فضایی بایکونور» را در محدوده «launch_complex_identity» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Baikonur Cosmodrome” (launch_complex_identity); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «ميناء بايكونور الفضائي» ضمن النطاق launch_complex_identity، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.nasa.gov/international-space-station/ground-facilities/",
+        "title": "NASA — Baikonur Cosmodrome"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "institutional",
+      "scope_note": "launch_complex_identity"
+    },
+    {
+      "record_id": "launch_site:biak",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «پایگاه فضایی پیشنهادی بایک» را در محدوده «proposed_not_completed» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Biak Proposed Spaceport” (proposed_not_completed); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «ميناء بياك الفضائي المقترح» ضمن النطاق proposed_not_completed، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.brin.go.id/en/news/129109/supported-by-new-regulation-brin-facilitates-discussions-between-urpi-and-glavkosmos-on-spaceport-development",
+        "title": "BRIN — Biak planned spaceport"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "primary",
+      "scope_note": "proposed_not_completed"
+    },
+    {
+      "record_id": "launch_site:sanmarco",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «مرکز فضایی برولیو (سن مارکو)» را در محدوده «historical» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Broglio Space Centre (San Marco)” (historical); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «مركز بروليو الفضائي (سان ماركو)» ضمن النطاق historical، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.esa.int/articles/about-us/who-we-are/history/antonio-fabrizi-from-nuts-and-bolts-to-europe-s-launchers-of-tomorrow",
+        "title": "ESA — Historic San Marco platform near Kenya"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "institutional",
+      "scope_note": "historical"
+    },
+    {
+      "record_id": "launch_site:elarenosillo",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «ال آرنوسیو (سدآ)» را در محدوده «sounding_rocket_and_test_range» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “El Arenosillo (CEDEA)” (sounding_rocket_and_test_range); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «إل أرينوسيو (CEDEA)» ضمن النطاق sounding_rocket_and_test_range، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.inta.es/INTA/en/donde-estamos/Centros-de-ensayos/",
+        "title": "INTA — CEDEA/El Arenosillo"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "primary",
+      "scope_note": "sounding_rocket_and_test_range"
+    },
+    {
+      "record_id": "launch_site:hainan-commercial",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «پایگاه تجاری پرتاب فضایی هاینان» را در محدوده «separate_from_wenchang» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Hainan Commercial Spacecraft Launch Site” (separate_from_wenchang); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «موقع هاينان التجاري لإطلاق المركبات الفضائية» ضمن النطاق separate_from_wenchang، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10652361/content.html",
+        "title": "CNSA — Hainan commercial launch site"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "primary",
+      "scope_note": "separate_from_wenchang"
+    },
+    {
+      "record_id": "launch_site:haiyang",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «پرتاب دریایی های‌یانگ (دریای زرد)» را در محدوده «mobile_at_sea_not_fixed_pad» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Haiyang / Yellow Sea Sea Launch” (mobile_at_sea_not_fixed_pad); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «هايانغ / الإطلاق البحري في البحر الأصفر» ضمن النطاق mobile_at_sea_not_fixed_pad، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10767738/content.html",
+        "title": "CNSA — Offshore launch near Haiyang"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "primary",
+      "scope_note": "mobile_at_sea_not_fixed_pad"
+    },
+    {
+      "record_id": "launch_site:hammaguir",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «پایگاه پرتاب حماگیر» را در محدوده «historical» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Hammaguir Launch Site” (historical); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «موقع حمّاقير للإطلاق» ضمن النطاق historical، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.esa.int/articles/about-us/who-we-are/history/blamont-and-lust-two-greats-of-european-space-research",
+        "title": "ESA — Hammaguir historic rocket launches"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "institutional",
+      "scope_note": "historical"
+    },
+    {
+      "record_id": "launch_site:taiki",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «پایگاه فضایی هوکایدو (تایکی)» را در محدوده «operator_site_identity» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Hokkaido Spaceport (Taiki)” (operator_site_identity); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «ميناء هوكايدو الفضائي (تايكي)» ضمن النطاق operator_site_identity، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://hokkaidospaceport.com/en/launch/",
+        "title": "Hokkaido Spaceport — launch service"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "primary",
+      "scope_note": "operator_site_identity"
+    },
+    {
+      "record_id": "launch_site:imam-khomeini",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «پایگاه فضایی امام خمینی (سمنان)» را در محدوده «role_identification_not_live_status» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Imam Khomeini Spaceport (Semnan)” (role_identification_not_live_status); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «ميناء الإمام الخميني الفضائي (سمنان)» ضمن النطاق role_identification_not_live_status، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.iiss.org/online-analysis/military-balance/2026/10/irans-space-launch-capability-grounded",
+        "title": "IISS — Imam Khomeini Space Centre"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "expert_secondary",
+      "scope_note": "role_identification_not_live_status"
+    },
+    {
+      "record_id": "launch_site:jiupeng",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «میدان آزمون راکت جیوپِنگ» را در محدوده «planned_facility_existing_test_area_not_completed» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Jiupeng Rocket Test Range” (planned_facility_existing_test_area_not_completed); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «ميدان جيو بنغ لاختبار الصواريخ» ضمن النطاق planned_facility_existing_test_area_not_completed، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.ocac.gov.tw/OCAC/Eng/Pages/Detail.aspx?nodeid=329&pid=92975419",
+        "title": "Taiwan OCAC — Jiupeng launch facility plans"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "government_reporting",
+      "scope_note": "planned_facility_existing_test_area_not_completed"
+    },
+    {
+      "record_id": "launch_site:jiuquan",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «مرکز پرتاب ماهوارهٔ جیوچوان» را در محدوده «launch_center_identification» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Jiuquan Satellite Launch Center” (launch_center_identification); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «مركز جيوتشيوان لإطلاق الأقمار الصناعية» ضمن النطاق launch_center_identification، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10760200/content.html",
+        "title": "CNSA — Jiuquan Satellite Launch Center"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "primary",
+      "scope_note": "launch_center_identification"
+    },
+    {
+      "record_id": "launch_site:kapyar",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «کاپوستین یار» را در محدوده «range_identity_only» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Kapustin Yar” (range_identity_only); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «كابوستين يار» ضمن النطاق range_identity_only، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://public.ksc.nasa.gov/kscsma/foreign-launch-sites/",
+        "title": "NASA — Kapustin Yar foreign range listing"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "institutional",
+      "scope_note": "range_identity_only"
+    },
+    {
+      "record_id": "launch_site:malbusca",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «مرکز پرتاب مالبوسکا» را در محدوده «sounding_rocket_not_operational_orbital_spaceport» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Malbusca Launch Centre” (sounding_rocket_not_operational_orbital_spaceport); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «مركز إطلاق مالبوسكا» ضمن النطاق sounding_rocket_not_operational_orbital_spaceport، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://portal.azores.gov.pt/en/web/comunicacao/news-detail?id=16238355",
+        "title": "Azores Government — Malbusca atmospheric launches"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "primary",
+      "scope_note": "sounding_rocket_not_operational_orbital_spaceport"
+    },
+    {
+      "record_id": "launch_site:naro",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «مرکز فضایی نارو» را در محدوده «launch_complex_identity» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Naro Space Center” (launch_complex_identity); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «مركز نارو الفضائي» ضمن النطاق launch_complex_identity، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.kari.re.kr/eng/contents/185",
+        "title": "KARI — Naro Space Center"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "primary",
+      "scope_note": "launch_complex_identity"
+    },
+    {
+      "record_id": "launch_site:sea-launch",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «سکوی دریایی اودیسه» را در محدوده «historical_mobile_platform_not_fixed_site» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Odyssey Sea Launch Platform” (historical_mobile_platform_not_fixed_site); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «منصة أوديسي للإطلاق البحري» ضمن النطاق historical_mobile_platform_not_fixed_site، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://nssdc.gsfc.nasa.gov/spacewarn/spx545.html",
+        "title": "NASA — Odyssey floating launch platform 1999"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "institutional",
+      "scope_note": "historical_mobile_platform_not_fixed_site"
+    },
+    {
+      "record_id": "launch_site:kwajalein",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «جزیرهٔ اومِلِک، آتول کواجالین» را در محدوده «historical_site» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Omelek Island / Kwajalein Atoll” (historical_site); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «جزيرة أوميليك / أتول كواجالين» ضمن النطاق historical_site، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://netspublic.grc.nasa.gov/main/2021-1%20TSIS-2.html",
+        "title": "NASA — Omelek Island Falcon launch listing"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "institutional",
+      "scope_note": "historical_site"
+    },
+    {
+      "record_id": "launch_site:overberg",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «پایگاه آزمون اووربرگ» را در محدوده «test_range_and_suborbital_only» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Overberg Test Range” (test_range_and_suborbital_only); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «ميدان أوفربيرغ للاختبار» ضمن النطاق test_range_and_suborbital_only، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.sansa.org.za/2024/12/sansa-payload-takes-flight-at-south-africas-new-rocket-gantry/",
+        "title": "SANSA — Overberg test range sounding rocket gantry"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "primary",
+      "scope_note": "test_range_and_suborbital_only"
+    },
+    {
+      "record_id": "launch_site:palmachim",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «پایگاه هوایی پالماخیم» را در محدوده «airbase_identity_only_not_launch_approval» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Palmachim Airbase” (airbase_identity_only_not_launch_approval); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «قاعدة بالماخيم الجوية» ضمن النطاق airbase_identity_only_not_launch_approval، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.gov.il/en/pages/epmpalmachim",
+        "title": "Government press office — Palmachim air base"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "primary",
+      "scope_note": "airbase_identity_only_not_launch_approval"
+    },
+    {
+      "record_id": "launch_site:pameungpeuk",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «میدان آزمون راکت پامئونگ‌پئوک» را در محدوده «historical_test_launch» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Pameungpeuk Rocket Test Range” (historical_test_launch); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «ميدان باميونغبيوك لاختبار الصواريخ» ضمن النطاق historical_test_launch، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://ejournal.brin.go.id/ijoa/article/view/12835",
+        "title": "BRIN journal — historic rocket launch at Pameungpeuk"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "institutional",
+      "scope_note": "historical_test_launch"
+    },
+    {
+      "record_id": "launch_site:plesetsk",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «پایگاه فضایی پلستسک» را در محدوده «launch_center_identity» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Plesetsk Cosmodrome” (launch_center_identity); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «ميناء بليسيتسك الفضائي» ضمن النطاق launch_center_identity، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/earth-from-space-plesetsk-cosmodrome",
+        "title": "ESA — Plesetsk Cosmodrome"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "institutional",
+      "scope_note": "launch_center_identity"
+    },
+    {
+      "record_id": "launch_site:shahroud",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «پایگاه فضایی شاهرود» را در محدوده «role_identification_not_live_status» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Shahroud Space Center” (role_identification_not_live_status); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «مركز شاهرود الفضائي» ضمن النطاق role_identification_not_live_status، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.iiss.org/online-analysis/military-balance/2026/10/irans-space-launch-capability-grounded",
+        "title": "IISS — Shahroud space centre"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "expert_secondary",
+      "scope_note": "role_identification_not_live_status"
+    },
+    {
+      "record_id": "launch_site:sohae",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «ایستگاه پرتاب ماهوارهٔ سوهه» را در محدوده «independent_imagery_and_site_identity» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Sohae Satellite Launching Station” (independent_imagery_and_site_identity); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «محطة سوهـاي لإطلاق الأقمار الصناعية» ضمن النطاق independent_imagery_and_site_identity، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.38north.org/2026/04/villages-bordering-sohae-satellite-launching-station-razed/",
+        "title": "38 North — Sohae facility review"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "expert_secondary",
+      "scope_note": "independent_imagery_and_site_identity"
+    },
+    {
+      "record_id": "launch_site:sutherland",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «پایگاه فضایی ساترلند» را در محدوده «paused_project_not_operational» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Sutherland Spaceport” (paused_project_not_operational); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «ميناء ساذرلاند الفضائي» ضمن النطاق paused_project_not_operational، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.gov.uk/government/publications/uk-space-agency-annual-report-and-accounts-2024-2025/uk-space-agency-annual-report-2024-2025",
+        "title": "UKSA — Sutherland project paused"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "primary",
+      "scope_note": "paused_project_not_operational"
+    },
+    {
+      "record_id": "launch_site:vostochny-angara",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «سووابودنی (تاریخی)» را در محدوده «historic_svobodny_not_current_vostochny_pad» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Svobodny (historic)” (historic_svobodny_not_current_vostochny_pad); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «سفوبودني (تاريخي)» ضمن النطاق historic_svobodny_not_current_vostochny_pad، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://public.ksc.nasa.gov/kscsma/foreign-launch-sites/",
+        "title": "NASA — Svobodny Cosmodrome historical listing"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "institutional",
+      "scope_note": "historic_svobodny_not_current_vostochny_pad"
+    },
+    {
+      "record_id": "launch_site:taiyuan",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «مرکز پرتاب ماهوارهٔ تای‌یوان» را در محدوده «launch_center_identity» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Taiyuan Satellite Launch Center” (launch_center_identity); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «مركز تاييوان لإطلاق الأقمار الصناعية» ضمن النطاق launch_center_identity، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c6478925/content.html",
+        "title": "CNSA — Taiyuan Satellite Launch Center"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "primary",
+      "scope_note": "launch_center_identity"
+    },
+    {
+      "record_id": "launch_site:tonghae",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «پایگاه پرتاب ماهوارهٔ تونگهه (موسودان-ری)» را در محدوده «historical» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Tonghae Satellite Launching Ground (Musudan-ri)” (historical); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «ميدان تونغهاي لإطلاق الأقمار الصناعية (موسودان-ري)» ضمن النطاق historical، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.38north.org/2022/03/a-north-korean-satellite-launch-what-to-watch-for/",
+        "title": "38 North — historic Tonghae launches"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "expert_secondary",
+      "scope_note": "historical"
+    },
+    {
+      "record_id": "launch_site:vostochny",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «پایگاه فضایی واستوچنی» را در محدوده «launch_center_identity» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Vostochny Cosmodrome” (launch_center_identity); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «ميناء فوستوتشني الفضائي» ضمن النطاق launch_center_identity، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://public.ksc.nasa.gov/kscsma/foreign-launch-sites/",
+        "title": "NASA — Vostochny Cosmodrome listing"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "institutional",
+      "scope_note": "launch_center_identity"
+    },
+    {
+      "record_id": "launch_site:wenchang",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «پایگاه پرتاب فضایی ون‌چانگ» را در محدوده «state_spaceport_distinct_from_commercial» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Wenchang Space Launch Site” (state_spaceport_distinct_from_commercial); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «موقع ونتشانغ للإطلاق الفضائي» ضمن النطاق state_spaceport_distinct_from_commercial، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10466900/content.html",
+        "title": "CNSA — Wenchang launch site"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "primary",
+      "scope_note": "state_spaceport_distinct_from_commercial"
+    },
+    {
+      "record_id": "launch_site:white-sands",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «بُرد موشکی وایت سندز» را در محدوده «sounding_rocket_site» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “White Sands Missile Range” (sounding_rocket_site); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «ميدان وايت ساندز لاختبار الصواريخ» ضمن النطاق sounding_rocket_site، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.nasa.gov/soundingrockets/launch-locations/",
+        "title": "NASA — White Sands sounding rocket range"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "primary",
+      "scope_note": "sounding_rocket_site"
+    },
+    {
+      "record_id": "launch_site:xichang",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «مرکز پرتاب ماهوارهٔ شی‌چانگ» را در محدوده «name_and_management_role» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Xichang Satellite Launch Center” (name_and_management_role); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «مركز شيتشانغ لإطلاق الأقمار الصناعية» ضمن النطاق name_and_management_role، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10466900/content.html",
+        "title": "CNSA — Xichang operates Wenchang site"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "primary",
+      "scope_note": "name_and_management_role"
+    },
+    {
+      "record_id": "launch_site:xuhai",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «پایگاه پژوهشی پرتاب راکت شُوهای» را در محدوده «sounding_rocket_site» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Xuhai Research Rocket Launch Site” (sounding_rocket_site); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «موقع شُوهاي لإطلاق الصواريخ البحثية» ضمن النطاق sounding_rocket_site، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://english.ey.gov.tw/Page/61BF20C3E89B856/17b39d49-217b-4c17-8ff9-1060c5e55635",
+        "title": "Taiwan Executive Yuan — Xuhai sounding rocket site"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "primary",
+      "scope_note": "sounding_rocket_site"
+    },
+    {
+      "record_id": "launch_site:yasny",
+      "scope": "facility_identity_or_published_role_only",
+      "claim": {
+        "fa": "منبع معرفی‌شده، هویت یا نقش منتشرشده «پایگاه پرتاب یاسنی (دومباروفسکی)» را در محدوده «historic_launch» مستند می‌کند. از آن نمی‌توان صحت مختصات، بهره‌برداری امروز یا همه تجهیزات را نتیجه گرفت.",
+        "en": "The listed source identifies or describes the historical, proposed, or published role of “Yasny Launch Base (Dombarovsky)” (historic_launch); it does not validate index coordinates, live operation, or complete facilities.",
+        "ar": "يوثّق المصدر هوية أو دور «قاعدة ياسني للإطلاق (دومباروفسكي)» ضمن النطاق historic_launch، دون إثبات إحداثيات الفهرس أو التشغيل الحالي أو جميع التجهيزات."
+      },
+      "source": {
+        "url": "https://www.esa.int/ESA_Multimedia/Images/2010/10/Dnepr_lifts_off_with_Prisma_spacecraft",
+        "title": "ESA — Dnepr launch at Yasny"
+      },
+      "reviewed_on": "2026-12-11",
+      "coordinate_validated": false,
+      "live_operational_status_validated": false,
+      "independent_equipment_audit": false,
+      "source_tier": "institutional",
+      "scope_note": "historic_launch"
+    }
+  ],
+  "reviewed_identification_sources_by_tier": {
+    "previous_p3c_official": 32,
+    "institutional": 11,
+    "primary": 16,
+    "expert_secondary": 4,
+    "government_reporting": 1
+  },
+  "pending_review": [
+    {
+      "record_id": "launch_site:chabahar",
+      "name_en": "Chabahar Space Center",
+      "status": "insufficient_evidence_for_facility_identity",
+      "reason_fa": "منبع یافت‌شده در این مرحله به‌طور مستقل تأسیسات مشخص چابهار و وضعیت ساخت آن را تأیید نکرد."
+    },
+    {
+      "record_id": "launch_site:emamshahr",
+      "name_en": "Emamshahr Test Range",
+      "status": "insufficient_evidence_for_facility_identity",
+      "reason_fa": "هویت مستقل و مختصات محدوده آزمایش در منابع رسمی قابل‌اتکا مشخص نشد."
+    },
+    {
+      "record_id": "launch_site:epe-lagoon-test-site",
+      "name_en": "Epe Lagoon Mobile Rocket-Test Area (CSTP)",
+      "status": "insufficient_evidence_for_facility_identity",
+      "reason_fa": "عنوان ناحیه آزمایش فاقد تأیید رسمی مستقل و موقعیت دقیق است."
+    },
+    {
+      "record_id": "launch_site:isiolo-test-range",
+      "name_en": "Isiolo School of Infantry Range (Nakuja field-test site)",
+      "status": "insufficient_evidence_for_facility_identity",
+      "reason_fa": "باید بین محل آزمون موقت و پایگاه پرتاب دائمی تفکیک شود."
+    },
+    {
+      "record_id": "launch_site:jeju",
+      "name_en": "Jeju Hanwha Test Site",
+      "status": "insufficient_evidence_for_facility_identity",
+      "reason_fa": "مرکز رهگیری JAXA/KARI در ججو با «محل آزمون هانوا» لزوماً یکی نیست."
+    },
+    {
+      "record_id": "launch_site:nouadhibou",
+      "name_en": "Nouadhibou Sounding-Rocket Launch Area (historic)",
+      "status": "insufficient_evidence_for_facility_identity",
+      "reason_fa": "شواهد اولیه کافی برای تعیین مکان و نقش تاریخی مستقل یافت نشد."
+    },
+    {
+      "record_id": "launch_site:djibouti-spaceport",
+      "name_en": "Proposed Djibouti Spaceport (Obock)",
+      "status": "insufficient_evidence_for_facility_identity",
+      "reason_fa": "پروژه پیشنهادی است؛ مکان، مجوز و وضعیت اجرا تأیید نشده‌اند."
+    },
+    {
+      "record_id": "launch_site:kipini-spaceport",
+      "name_en": "Proposed Kipini Commercial Spaceport (study area)",
+      "status": "insufficient_evidence_for_facility_identity",
+      "reason_fa": "محدوده پیشنهادی است؛ تأسیسات ساخته‌شده تأیید نشد."
+    },
+    {
+      "record_id": "launch_site:reggane",
+      "name_en": "Reggane Sounding-Rocket Range (historic)",
+      "status": "insufficient_evidence_for_facility_identity",
+      "reason_fa": "وجود منطقه تاریخی به‌تنهایی تأسیسات پرتاب مشخص با مختصات نمایه را تأیید نمی‌کند."
+    },
+    {
+      "record_id": "launch_site:shaba-north",
+      "name_en": "Shaba North / Kapani Tonneo OTRAG Range (historic)",
+      "status": "insufficient_evidence_for_facility_identity",
+      "reason_fa": "مرجع تاریخی دقیق و مستقل برای نقطه نمایه یافت نشد."
+    },
+    {
+      "record_id": "launch_site:somalia-spaceport",
+      "name_en": "Somalia Spaceport Project (Warsheikh area)",
+      "status": "insufficient_evidence_for_facility_identity",
+      "reason_fa": "هویت محل فیزیکی و پیشرفت اجرایی پروژه تأیید نشد."
+    },
+    {
+      "record_id": "launch_site:sonmiani",
+      "name_en": "Sonmiani Rocket Range",
+      "status": "insufficient_evidence_for_facility_identity",
+      "reason_fa": "منبع رسمی متصل به همین نام و نوع تأسیسات برای ممیزی حاضر پیدا نشد."
+    },
+    {
+      "record_id": "launch_site:tawiwa",
+      "name_en": "Tawiwa / Sebha Oasis OTRAG Test Range (historic)",
+      "status": "insufficient_evidence_for_facility_identity",
+      "reason_fa": "نام تاریخی و مرز محدوده آزمون با منبع اولیه مستقل تأیید نشده است."
+    }
+  ]
+}

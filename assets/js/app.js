@@ -3833,6 +3833,7 @@
     h += '<button class="site-tab-btn" onclick="switchSiteTab(\'launches\', this)">' + (isFa ? "تاریخچه و تحلیلی (" + tot + ")" : (isAr ? "سجل الإطلاقات (" + tot + ")" : "Launch History (" + tot + ")")) + '</button>';
     var upcCnt = upcomingCountFor(o.id);
     h += '<button class="site-tab-btn" onclick="switchSiteTab(\'upcoming\', this)">' + stxt("پرتاب‌های پیشِ رو", "Upcoming", "الإطلاقات القادمة") + (upcCnt > 0 ? " (" + upcCnt + ")" : "") + '</button>';
+    h += '<button class="site-tab-btn" onclick="switchSiteTab(\'operations\', this)">' + stxt("مشخصات عملیاتی", "Operations & Facilities", "المرافق والتشغيل") + '</button>';
     h += '<button class="site-tab-btn" onclick="switchSiteTab(\'analysis\', this)">' + stxt("تحلیل جغرافیا و زیرساخت", "Analysis & Infra", "التحليل والبنية التحتية") + '</button>';
     h += '</div>';
 
@@ -3954,6 +3955,15 @@
     // TAB 2.5: upcoming launches.
     h += '<div id="siteTabUpcoming" class="site-tab-content" data-site="' + esc(o.id) + '" data-isfa="' + (isFa ? "1" : "0") + '" data-isar="' + (isAr ? "1" : "0") + '">';
     h += buildUpcomingTabInner(o.id, isFa, isAr);
+    h += '</div>';
+
+    // TAB 3: evidence-scoped operational profile (V2.1.4). Existing data remains canonical.
+    h += '<div id="siteTabOperations" class="site-tab-content">';
+    if (typeof window !== "undefined" && window.RASPEHR_LAUNCH_OPERATIONS && typeof window.RASPEHR_LAUNCH_OPERATIONS.render === "function") {
+      h += window.RASPEHR_LAUNCH_OPERATIONS.render(o, LANG);
+    } else {
+      h += '<p style="padding:12px;color:var(--text)">' + stxt("ماژول مشخصات عملیاتی بارگذاری نشد.", "Operations module was not loaded.", "تعذر تحميل الوحدة التشغيلية.") + '</p>';
+    }
     h += '</div>';
 
     // TAB 3: geography and infrastructure.
@@ -4380,6 +4390,7 @@
         up.classList.add("active");
       }
     }
+    else if (tabId === "operations") $("#siteTabOperations").classList.add("active");
     else if (tabId === "analysis") $("#siteTabAnalysis").classList.add("active");
   };
 

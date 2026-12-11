@@ -1,0 +1,80 @@
+﻿site_id,name_en,name_fa,country,catalogue_status,pilot_v214,added_v215,sourced_fact_count_v215,classification,next_step
+ksc39a,Kennedy Space Center – LC-39A,مرکز فضایی کندی، سکوی ۳۹A,United States,active,1,0,0,pilot_v214,Preserve V214 pilot
+ksc39b,Kennedy Space Center – LC-39B,مرکز فضایی کندی، سکوی ۳۹B,United States,active,1,0,0,pilot_v214,Preserve V214 pilot
+ccsfs,Cape Canaveral Space Force Station,پایگاه نیروی فضایی کیپ کاناورال,United States,active,0,1,2,verified_v215,Review additional source-backed operations
+vandenberg,Vandenberg Space Force Base,پایگاه نیروی فضایی ونندنبرگ,United States,active,1,0,0,pilot_v214,Preserve V214 pilot
+starbase,Starbase (Boca Chica),استاربیس (بوکا چیکا),United States,active,0,1,2,verified_v215,Review additional source-backed operations
+wallops,Wallops Flight Facility / MARS,پایگاه پروازی والوپس,United States,active,1,0,0,pilot_v214,Preserve V214 pilot
+kodiak,Pacific Spaceport Complex – Alaska,مجتمع فضایی پاسیفیک، آلاسکا,United States,active,0,1,2,verified_v215,Review additional source-backed operations
+spaceportamerica,Spaceport America,اسپیس‌پورت آمریکا,United States,active,0,1,2,verified_v215,Review additional source-backed operations
+kwajalein,Omelek Island / Kwajalein Atoll,جزیرهٔ اومِلِک، آتول کواجالین,Marshall Islands,inactive,0,1,1,verified_v215,Review additional source-backed operations
+mahia,Rocket Lab Launch Complex 1 – Māhia,مجتمع پرتاب ۱ راکت‌لب، ماهیا,New Zealand,active,1,0,0,pilot_v214,Preserve V214 pilot
+kourou,Guiana Space Centre (CSG) – Kourou,پایگاه فضایی گویان، کورو,French Guiana,active,1,0,0,pilot_v214,Preserve V214 pilot
+andoya,Andøya Spaceport,پایگاه فضایی آندویا,Norway,active,0,1,2,verified_v215,Review additional source-backed operations
+esrange,Esrange Space Center,مرکز فضایی اسرنج,Sweden,active,0,1,3,verified_v215,Review additional source-backed operations
+saxavord,SaxaVord Spaceport,پایگاه فضایی ساکساورد,United Kingdom,under_construction,0,1,2,verified_v215,Review additional source-backed operations
+sutherland,Sutherland Spaceport,پایگاه فضایی ساترلند,United Kingdom,dormant,0,1,1,verified_v215,Review additional source-backed operations
+elarenosillo,El Arenosillo (CEDEA),ال آرنوسیو (سدآ),Spain,active,0,1,1,verified_v215,Review additional source-backed operations
+malbusca,Malbusca Launch Centre,مرکز پرتاب مالبوسکا,Portugal,active,0,0,0,unreviewed,Find primary operational source and classify site
+plesetsk,Plesetsk Cosmodrome,پایگاه فضایی پلستسک,Russia,active,0,0,0,unreviewed,Find primary operational source and classify site
+baikonur,Baikonur Cosmodrome,پایگاه فضایی بایکونور,Kazakhstan (leased by Russia),active,0,0,0,unreviewed,Find primary operational source and classify site
+vostochny,Vostochny Cosmodrome,پایگاه فضایی واستوچنی,Russia,active,0,0,0,unreviewed,Find primary operational source and classify site
+kapyar,Kapustin Yar,کاپوستین یار,Russia,active,0,0,0,unreviewed,Find primary operational source and classify site
+jiuquan,Jiuquan Satellite Launch Center,مرکز پرتاب ماهوارهٔ جیوچوان,China,active,0,0,0,unreviewed,Find primary operational source and classify site
+taiyuan,Taiyuan Satellite Launch Center,مرکز پرتاب ماهوارهٔ تای‌یوان,China,active,0,0,0,unreviewed,Find primary operational source and classify site
+xichang,Xichang Satellite Launch Center,مرکز پرتاب ماهوارهٔ شی‌چانگ,China,active,0,0,0,unreviewed,Find primary operational source and classify site
+wenchang,Wenchang Space Launch Site,پایگاه پرتاب فضایی ون‌چانگ,China,active,0,0,0,unreviewed,Find primary operational source and classify site
+haiyang,Haiyang / Yellow Sea Sea Launch,پرتاب دریایی های‌یانگ (دریای زرد),China,active,0,0,0,unreviewed,Find primary operational source and classify site
+sriharikota,Satish Dhawan Space Centre (SHAR),مرکز فضایی ساتیش دهاوان (شار),India,active,1,0,0,pilot_v214,Preserve V214 pilot
+kulasekarapattinam,Kulasekarapattinam Spaceport,پایگاه فضایی کولاسکاراپاتینام,India,under_construction,0,1,2,verified_v215,Review additional source-backed operations
+tanegashima,Tanegashima Space Center,مرکز فضایی تانگاشیما,Japan,active,0,1,2,verified_v215,Review additional source-backed operations
+uchinoura,Uchinoura Space Center,مرکز فضایی اوچینورا,Japan,active,0,1,2,verified_v215,Review additional source-backed operations
+kii,Spaceport Kii,پایگاه فضایی کی‌ای,Japan,active,0,1,1,verified_v215,Review additional source-backed operations
+taiki,Hokkaido Spaceport (Taiki),پایگاه فضایی هوکایدو (تایکی),Japan,active,0,1,1,verified_v215,Review additional source-backed operations
+naro,Naro Space Center,مرکز فضایی نارو,South Korea,active,0,1,3,verified_v215,Review additional source-backed operations
+sohae,Sohae Satellite Launching Station,ایستگاه پرتاب ماهوارهٔ سوهه,North Korea,active,0,0,0,unreviewed,Find primary operational source and classify site
+palmachim,Palmachim Airbase,پایگاه هوایی پالماخیم,Israel,active,0,0,0,unreviewed,Find primary operational source and classify site
+imam-khomeini,Imam Khomeini Spaceport (Semnan),پایگاه فضایی امام خمینی (سمنان),Iran,active,0,0,0,unreviewed,Find primary operational source and classify site
+shahroud,Shahroud Space Center,پایگاه فضایی شاهرود,Iran,active,0,0,0,unreviewed,Find primary operational source and classify site
+chabahar,Chabahar Space Center,مرکز فضایی چابهار,Iran,under_construction,0,0,0,unreviewed,Find primary operational source and classify site
+emamshahr,Emamshahr Test Range,محدودهٔ آزمون امام‌شهر,Iran,active,0,0,0,unreviewed,Find primary operational source and classify site
+alcantara,Alcântara Launch Center,مرکز پرتاب آلکانترا,Brazil,active,0,1,1,verified_v215,Review additional source-backed operations
+woomera,Woomera Range Complex,مجتمع محدودهٔ ووومرا,Australia,active,0,1,1,verified_v215,Review additional source-backed operations
+bowen,Bowen Orbital Spaceport,پایگاه مداری بووِن,Australia,active,0,1,2,verified_v215,Review additional source-backed operations
+arnhem,Arnhem Space Centre,مرکز فضایی آرنهم,Australia,active,0,1,1,verified_v215,Review additional source-backed operations
+koonibba,Koonibba Test Range,محدودهٔ آزمون کونیبا,Australia,active,0,1,1,verified_v215,Review additional source-backed operations
+whalersway,Whalers Way Orbital Launch Complex,مجتمع پرتاب مداری ویلرز وی,Australia,under_construction,0,1,1,verified_v215,Review additional source-backed operations
+sanmarco,Broglio Space Centre (San Marco),مرکز فضایی برولیو (سن مارکو),Kenya,inactive,0,0,0,unreviewed,Find primary operational source and classify site
+hammaguir,Hammaguir Launch Site,پایگاه پرتاب حماگیر,Algeria,inactive,0,0,0,unreviewed,Find primary operational source and classify site
+sea-launch,Odyssey Sea Launch Platform,سکوی دریایی اودیسه,International / Pacific Ocean,inactive,0,0,0,unreviewed,Find primary operational source and classify site
+vostochny-angara,Svobodny (historic),سووابودنی (تاریخی),Russia,inactive,0,0,0,unreviewed,Find primary operational source and classify site
+jeju,Jeju Hanwha Test Site,پایگاه آزمون هانوا (ججو),South Korea,active,0,1,1,verified_v215,Review additional source-backed operations
+vandenberg-slc6,Vandenberg SLC-6,سکوی SLC-6 ونندنبرگ,United States,active,0,1,1,verified_v215,Review additional source-backed operations
+lc36,Cape Canaveral LC-36 (Blue Origin),سکوی LC-36 کیپ کاناورال,United States,active,0,1,2,verified_v215,Review additional source-backed operations
+corn-ranch,Corn Ranch – Launch Site One,کورن رنچ (پایگاه شمارهٔ یک),United States,active,0,0,0,unreviewed,Find primary operational source and classify site
+mcgregor,SpaceX McGregor Test Facility,مرکز آزمون مک‌گرگور اسپیس‌ایکس,United States,active,0,0,0,unreviewed,Find primary operational source and classify site
+stennis,NASA Stennis Space Center,مرکز فضایی استنیس ناسا,United States,active,0,1,2,verified_v215,Review additional source-backed operations
+pad0a,MARS Pad 0A – Wallops,سکوی 0A والوپس,United States,active,1,0,0,pilot_v214,Preserve V214 pilot
+overberg,Overberg Test Range,پایگاه آزمون اووربرگ,South Africa,active,0,0,0,unreviewed,Find primary operational source and classify site
+djibouti-spaceport,Proposed Djibouti Spaceport (Obock),طرح پیشنهادی پایگاه فضایی اوبوک (جیبوتی),Djibouti,dormant,0,0,0,unreviewed,Find primary operational source and classify site
+mojave,Mojave Air and Space Port,بندر هوافضایی موهاوی,USA,active,0,0,0,unreviewed,Find primary operational source and classify site
+cornwall,Spaceport Cornwall,بندر فضایی کورنوال,UK,dormant,0,1,2,verified_v215,Review additional source-backed operations
+thumba,Thumba Equatorial Rocket Launching Station (TERLS),پایگاه پرتاب راکت استوایی تومبا,India,active,0,1,1,verified_v215,Review additional source-backed operations
+tonghae,Tonghae Satellite Launching Ground (Musudan-ri),پایگاه پرتاب ماهوارهٔ تونگهه (موسودان-ری),North Korea,inactive,0,0,0,unreviewed,Find primary operational source and classify site
+yasny,Yasny Launch Base (Dombarovsky),پایگاه پرتاب یاسنی (دومباروفسکی),Russia,dormant,0,0,0,unreviewed,Find primary operational source and classify site
+white-sands,White Sands Missile Range,بُرد موشکی وایت سندز,USA,active,0,1,2,verified_v215,Review additional source-backed operations
+etlaq,Etlaq Spaceport,بندر فضایی اتلاق,Oman,active,0,0,0,unreviewed,Find primary operational source and classify site
+somalia-spaceport,Somalia Spaceport Project (Warsheikh area),طرح پایگاه فضایی سومالی (محدوده ورشیخ),Somalia,under_construction,0,0,0,unreviewed,Find primary operational source and classify site
+kipini-spaceport,Proposed Kipini Commercial Spaceport (study area),پایگاه تجاری فضایی پیشنهادی کیپینی (محدوده مطالعه),Kenya,planned,0,0,0,unreviewed,Find primary operational source and classify site
+epe-lagoon-test-site,Epe Lagoon Mobile Rocket-Test Area (CSTP),محدوده آزمون متحرک راکت در تالاب ایپه (CSTP),Nigeria,inactive,0,0,0,unreviewed,Find primary operational source and classify site
+isiolo-test-range,Isiolo School of Infantry Range (Nakuja field-test site),میدان مدرسه پیاده‌نظام ایزیولو (محل آزمون میدانی Nakuja),Kenya,inactive,0,0,0,unreviewed,Find primary operational source and classify site
+reggane,Reggane Sounding-Rocket Range (historic),محدوده تاریخی راکت کاوشی رقان,Algeria,inactive,0,0,0,unreviewed,Find primary operational source and classify site
+shaba-north,Shaba North / Kapani Tonneo OTRAG Range (historic),میدان تاریخی شابا نورث / کاپانی تونئو (OTRAG),Democratic Republic of the Congo,inactive,0,0,0,unreviewed,Find primary operational source and classify site
+tawiwa,Tawiwa / Sebha Oasis OTRAG Test Range (historic),میدان آزمون تاریخی تاویوا / واحه سبها (OTRAG),Libya,inactive,0,0,0,unreviewed,Find primary operational source and classify site
+nouadhibou,Nouadhibou Sounding-Rocket Launch Area (historic),محدوده تاریخی پرتاب راکت کاوشی نواذیبو,Mauritania,inactive,0,0,0,unreviewed,Find primary operational source and classify site
+hainan-commercial,Hainan Commercial Spacecraft Launch Site,پایگاه تجاری پرتاب فضایی هاینان,China,active,0,1,2,verified_v215,Review additional source-backed operations
+xuhai,Xuhai Research Rocket Launch Site,پایگاه پژوهشی پرتاب راکت شُوهای,Taiwan,active,0,0,0,unreviewed,Find primary operational source and classify site
+jiupeng,Jiupeng Rocket Test Range,میدان آزمون راکت جیوپِنگ,Taiwan,active,0,0,0,unreviewed,Find primary operational source and classify site
+sonmiani,Sonmiani Rocket Range,میدان موشکی سونمیانی,Pakistan,unknown,0,0,0,unreviewed,Find primary operational source and classify site
+pameungpeuk,Pameungpeuk Rocket Test Range,میدان آزمون راکت پامئونگ‌پئوک,Indonesia,unknown,0,0,0,unreviewed,Find primary operational source and classify site
+biak,Biak Proposed Spaceport,پایگاه فضایی پیشنهادی بایک,Indonesia,planned,0,0,0,unreviewed,Find primary operational source and classify site

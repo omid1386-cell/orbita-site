@@ -1,0 +1,142 @@
+TAP version 13
+# Subtest: canonical 79-site dataset is available in checkout
+ok 1 - canonical 79-site dataset is available in checkout
+  ---
+  duration_ms: 1.838204
+  type: 'test'
+  ...
+# Subtest: every existing site renders in all three languages, without omitted profiles
+ok 2 - every existing site renders in all three languages, without omitted profiles
+  ---
+  duration_ms: 24.130825
+  type: 'test'
+  ...
+# Subtest: official-source pilot coverage refers to real site identifiers
+ok 3 - official-source pilot coverage refers to real site identifiers
+  ---
+  duration_ms: 0.43891
+  type: 'test'
+  ...
+# Subtest: every verified facility has a secure primary-source link and complete translations
+ok 4 - every verified facility has a secure primary-source link and complete translations
+  ---
+  duration_ms: 0.979753
+  type: 'test'
+  ...
+# Subtest: unreviewed sites never show sourced claim or falsely imply absent facilities
+ok 5 - unreviewed sites never show sourced claim or falsely imply absent facilities
+  ---
+  duration_ms: 0.945442
+  type: 'test'
+  ...
+# Subtest: legacy no/false value not treated as proof of physical nonexistence
+ok 6 - legacy no/false value not treated as proof of physical nonexistence
+  ---
+  duration_ms: 0.35263
+  type: 'test'
+  ...
+# Subtest: HTML content is escaped; malicious catalogue strings cannot insert scripts
+ok 7 - HTML content is escaped; malicious catalogue strings cannot insert scripts
+  ---
+  duration_ms: 0.357368
+  type: 'test'
+  ...
+# Subtest: main application exposes an operational tab and loads module in both contexts
+ok 8 - main application exposes an operational tab and loads module in both contexts
+  ---
+  duration_ms: 15.910003
+  type: 'test'
+  ...
+# Subtest: new operational facts cover 30 additional distinct registered sites, no duplicates
+ok 9 - new operational facts cover 30 additional distinct registered sites, no duplicates
+  ---
+  duration_ms: 1.354477
+  type: 'test'
+  ...
+# Subtest: every new fact has a recognized status, source, complete three-language label
+ok 10 - every new fact has a recognized status, source, complete three-language label
+  ---
+  duration_ms: 1.532664
+  type: 'test'
+  ...
+# Subtest: every one of 79 legacy dossiers still renders and verified facts are appended
+ok 11 - every one of 79 legacy dossiers still renders and verified facts are appended
+  ---
+  duration_ms: 34.707529
+  type: 'test'
+  ...
+# Subtest: planned/development/historical statuses visibly prevent launch-ready inference
+ok 12 - planned/development/historical statuses visibly prevent launch-ready inference
+  ---
+  duration_ms: 1.353715
+  type: 'test'
+  ...
+# Subtest: no new fact for unverified legacy sites and no disappearance of previous pilot
+ok 13 - no new fact for unverified legacy sites and no disappearance of previous pilot
+  ---
+  duration_ms: 0.387032
+  type: 'test'
+  ...
+# Subtest: index loads v215 and v216 source supplements in BOTH contexts after base and before app
+ok 14 - index loads v215 and v216 source supplements in BOTH contexts after base and before app
+  ---
+  duration_ms: 2.043714
+  type: 'test'
+  ...
+# Subtest: new data cannot escape HTML through untrusted strings
+ok 15 - new data cannot escape HTML through untrusted strings
+  ---
+  duration_ms: 0.301443
+  type: 'test'
+  ...
+# Subtest: all 41 v215-unreviewed sites now have sourced, scoped supplementary facts
+ok 16 - all 41 v215-unreviewed sites now have sourced, scoped supplementary facts
+  ---
+  duration_ms: 2.829204
+  type: 'test'
+  ...
+# Subtest: v216 and existing v214/v215 have no site-id duplication
+ok 17 - v216 and existing v214/v215 have no site-id duplication
+  ---
+  duration_ms: 0.644879
+  type: 'test'
+  ...
+# Subtest: new statements have explicit status, source, language, and no duplicates
+ok 18 - new statements have explicit status, source, language, and no duplicates
+  ---
+  duration_ms: 1.541729
+  type: 'test'
+  ...
+# Subtest: all 79 site dossiers render with >=1 sourced fact, in fa/en/ar
+ok 19 - all 79 site dossiers render with >=1 sourced fact, in fa/en/ar
+  ---
+  duration_ms: 40.93943
+  type: 'test'
+  ...
+# Subtest: proposed / historic / test ranges are not called currently orbital ready
+ok 20 - proposed / historic / test ranges are not called currently orbital ready
+  ---
+  duration_ms: 0.701726
+  type: 'test'
+  ...
+# Subtest: source references cannot inject markup or script into dossier
+ok 21 - source references cannot inject markup or script into dossier
+  ---
+  duration_ms: 0.184617
+  type: 'test'
+  ...
+# Subtest: cache-busted v216 script is loaded after v215 and before app in BOTH contexts
+ok 22 - cache-busted v216 script is loaded after v215 and before app in BOTH contexts
+  ---
+  duration_ms: 1.132593
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 153.523582

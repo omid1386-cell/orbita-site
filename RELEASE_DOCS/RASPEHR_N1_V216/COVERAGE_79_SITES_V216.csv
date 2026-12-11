@@ -1,0 +1,80 @@
+﻿site_id,site_en,site_fa,country,base_v214,added_v215,added_v216,v216_count,status_type,coverage_class
+ksc39a,Kennedy Space Center – LC-39A,مرکز فضایی کندی، سکوی ۳۹A,United States,1,0,0,0,,pilot_v214
+ksc39b,Kennedy Space Center – LC-39B,مرکز فضایی کندی، سکوی ۳۹B,United States,1,0,0,0,,pilot_v214
+ccsfs,Cape Canaveral Space Force Station,پایگاه نیروی فضایی کیپ کاناورال,United States,0,1,0,0,,verified_v215
+vandenberg,Vandenberg Space Force Base,پایگاه نیروی فضایی ونندنبرگ,United States,1,0,0,0,,pilot_v214
+starbase,Starbase (Boca Chica),استاربیس (بوکا چیکا),United States,0,1,0,0,,verified_v215
+wallops,Wallops Flight Facility / MARS,پایگاه پروازی والوپس,United States,1,0,0,0,,pilot_v214
+kodiak,Pacific Spaceport Complex – Alaska,مجتمع فضایی پاسیفیک، آلاسکا,United States,0,1,0,0,,verified_v215
+spaceportamerica,Spaceport America,اسپیس‌پورت آمریکا,United States,0,1,0,0,,verified_v215
+kwajalein,Omelek Island / Kwajalein Atoll,جزیرهٔ اومِلِک، آتول کواجالین,Marshall Islands,0,1,0,0,,verified_v215
+mahia,Rocket Lab Launch Complex 1 – Māhia,مجتمع پرتاب ۱ راکت‌لب، ماهیا,New Zealand,1,0,0,0,,pilot_v214
+kourou,Guiana Space Centre (CSG) – Kourou,پایگاه فضایی گویان، کورو,French Guiana,1,0,0,0,,pilot_v214
+andoya,Andøya Spaceport,پایگاه فضایی آندویا,Norway,0,1,0,0,,verified_v215
+esrange,Esrange Space Center,مرکز فضایی اسرنج,Sweden,0,1,0,0,,verified_v215
+saxavord,SaxaVord Spaceport,پایگاه فضایی ساکساورد,United Kingdom,0,1,0,0,,verified_v215
+sutherland,Sutherland Spaceport,پایگاه فضایی ساترلند,United Kingdom,0,1,0,0,,verified_v215
+elarenosillo,El Arenosillo (CEDEA),ال آرنوسیو (سدآ),Spain,0,1,0,0,,verified_v215
+malbusca,Malbusca Launch Centre,مرکز پرتاب مالبوسکا,Portugal,0,0,1,2,planned|testing,new_v216
+plesetsk,Plesetsk Cosmodrome,پایگاه فضایی پلستسک,Russia,0,0,1,1,operational_record,new_v216
+baikonur,Baikonur Cosmodrome,پایگاه فضایی بایکونور,Kazakhstan (leased by Russia),0,0,1,1,operational_record,new_v216
+vostochny,Vostochny Cosmodrome,پایگاه فضایی واستوچنی,Russia,0,0,1,2,operational_record,new_v216
+kapyar,Kapustin Yar,کاپوستین یار,Russia,0,0,1,1,historical,new_v216
+jiuquan,Jiuquan Satellite Launch Center,مرکز پرتاب ماهوارهٔ جیوچوان,China,0,0,1,1,operational_record,new_v216
+taiyuan,Taiyuan Satellite Launch Center,مرکز پرتاب ماهوارهٔ تای‌یوان,China,0,0,1,1,operational_record,new_v216
+xichang,Xichang Satellite Launch Center,مرکز پرتاب ماهوارهٔ شی‌چانگ,China,0,0,1,1,operational_record,new_v216
+wenchang,Wenchang Space Launch Site,پایگاه پرتاب فضایی ون‌چانگ,China,0,0,1,1,operational_record,new_v216
+haiyang,Haiyang / Yellow Sea Sea Launch,پرتاب دریایی های‌یانگ (دریای زرد),China,0,0,1,1,operational_record,new_v216
+sriharikota,Satish Dhawan Space Centre (SHAR),مرکز فضایی ساتیش دهاوان (شار),India,1,0,0,0,,pilot_v214
+kulasekarapattinam,Kulasekarapattinam Spaceport,پایگاه فضایی کولاسکاراپاتینام,India,0,1,0,0,,verified_v215
+tanegashima,Tanegashima Space Center,مرکز فضایی تانگاشیما,Japan,0,1,0,0,,verified_v215
+uchinoura,Uchinoura Space Center,مرکز فضایی اوچینورا,Japan,0,1,0,0,,verified_v215
+kii,Spaceport Kii,پایگاه فضایی کی‌ای,Japan,0,1,0,0,,verified_v215
+taiki,Hokkaido Spaceport (Taiki),پایگاه فضایی هوکایدو (تایکی),Japan,0,1,0,0,,verified_v215
+naro,Naro Space Center,مرکز فضایی نارو,South Korea,0,1,0,0,,verified_v215
+sohae,Sohae Satellite Launching Station,ایستگاه پرتاب ماهوارهٔ سوهه,North Korea,0,0,1,1,historical,new_v216
+palmachim,Palmachim Airbase,پایگاه هوایی پالماخیم,Israel,0,0,1,1,historical,new_v216
+imam-khomeini,Imam Khomeini Spaceport (Semnan),پایگاه فضایی امام خمینی (سمنان),Iran,0,0,1,1,historical,new_v216
+shahroud,Shahroud Space Center,پایگاه فضایی شاهرود,Iran,0,0,1,1,historical,new_v216
+chabahar,Chabahar Space Center,مرکز فضایی چابهار,Iran,0,0,1,1,under_construction,new_v216
+emamshahr,Emamshahr Test Range,محدودهٔ آزمون امام‌شهر,Iran,0,0,1,1,historical,new_v216
+alcantara,Alcântara Launch Center,مرکز پرتاب آلکانترا,Brazil,0,1,0,0,,verified_v215
+woomera,Woomera Range Complex,مجتمع محدودهٔ ووومرا,Australia,0,1,0,0,,verified_v215
+bowen,Bowen Orbital Spaceport,پایگاه مداری بووِن,Australia,0,1,0,0,,verified_v215
+arnhem,Arnhem Space Centre,مرکز فضایی آرنهم,Australia,0,1,0,0,,verified_v215
+koonibba,Koonibba Test Range,محدودهٔ آزمون کونیبا,Australia,0,1,0,0,,verified_v215
+whalersway,Whalers Way Orbital Launch Complex,مجتمع پرتاب مداری ویلرز وی,Australia,0,1,0,0,,verified_v215
+sanmarco,Broglio Space Centre (San Marco),مرکز فضایی برولیو (سن مارکو),Kenya,0,0,1,1,historical,new_v216
+hammaguir,Hammaguir Launch Site,پایگاه پرتاب حماگیر,Algeria,0,0,1,1,historical,new_v216
+sea-launch,Odyssey Sea Launch Platform,سکوی دریایی اودیسه,International / Pacific Ocean,0,0,1,1,historical,new_v216
+vostochny-angara,Svobodny (historic),سووابودنی (تاریخی),Russia,0,0,1,1,historical,new_v216
+jeju,Jeju Hanwha Test Site,پایگاه آزمون هانوا (ججو),South Korea,0,1,0,0,,verified_v215
+vandenberg-slc6,Vandenberg SLC-6,سکوی SLC-6 ونندنبرگ,United States,0,1,0,0,,verified_v215
+lc36,Cape Canaveral LC-36 (Blue Origin),سکوی LC-36 کیپ کاناورال,United States,0,1,0,0,,verified_v215
+corn-ranch,Corn Ranch – Launch Site One,کورن رنچ (پایگاه شمارهٔ یک),United States,0,0,1,1,operational_record,new_v216
+mcgregor,SpaceX McGregor Test Facility,مرکز آزمون مک‌گرگور اسپیس‌ایکس,United States,0,0,1,1,testing,new_v216
+stennis,NASA Stennis Space Center,مرکز فضایی استنیس ناسا,United States,0,1,0,0,,verified_v215
+pad0a,MARS Pad 0A – Wallops,سکوی 0A والوپس,United States,1,0,0,0,,pilot_v214
+overberg,Overberg Test Range,پایگاه آزمون اووربرگ,South Africa,0,0,1,1,testing,new_v216
+djibouti-spaceport,Proposed Djibouti Spaceport (Obock),طرح پیشنهادی پایگاه فضایی اوبوک (جیبوتی),Djibouti,0,0,1,1,planned,new_v216
+mojave,Mojave Air and Space Port,بندر هوافضایی موهاوی,USA,0,0,1,1,operational_record,new_v216
+cornwall,Spaceport Cornwall,بندر فضایی کورنوال,UK,0,1,0,0,,verified_v215
+thumba,Thumba Equatorial Rocket Launching Station (TERLS),پایگاه پرتاب راکت استوایی تومبا,India,0,1,0,0,,verified_v215
+tonghae,Tonghae Satellite Launching Ground (Musudan-ri),پایگاه پرتاب ماهوارهٔ تونگهه (موسودان-ری),North Korea,0,0,1,1,historical,new_v216
+yasny,Yasny Launch Base (Dombarovsky),پایگاه پرتاب یاسنی (دومباروفسکی),Russia,0,0,1,1,historical,new_v216
+white-sands,White Sands Missile Range,بُرد موشکی وایت سندز,USA,0,1,0,0,,verified_v215
+etlaq,Etlaq Spaceport,بندر فضایی اتلاق,Oman,0,0,1,2,testing,new_v216
+somalia-spaceport,Somalia Spaceport Project (Warsheikh area),طرح پایگاه فضایی سومالی (محدوده ورشیخ),Somalia,0,0,1,1,under_construction,new_v216
+kipini-spaceport,Proposed Kipini Commercial Spaceport (study area),پایگاه تجاری فضایی پیشنهادی کیپینی (محدوده مطالعه),Kenya,0,0,1,1,planned,new_v216
+epe-lagoon-test-site,Epe Lagoon Mobile Rocket-Test Area (CSTP),محدوده آزمون متحرک راکت در تالاب ایپه (CSTP),Nigeria,0,0,1,1,testing,new_v216
+isiolo-test-range,Isiolo School of Infantry Range (Nakuja field-test site),میدان مدرسه پیاده‌نظام ایزیولو (محل آزمون میدانی Nakuja),Kenya,0,0,1,1,testing,new_v216
+reggane,Reggane Sounding-Rocket Range (historic),محدوده تاریخی راکت کاوشی رقان,Algeria,0,0,1,1,historical,new_v216
+shaba-north,Shaba North / Kapani Tonneo OTRAG Range (historic),میدان تاریخی شابا نورث / کاپانی تونئو (OTRAG),Democratic Republic of the Congo,0,0,1,1,historical,new_v216
+tawiwa,Tawiwa / Sebha Oasis OTRAG Test Range (historic),میدان آزمون تاریخی تاویوا / واحه سبها (OTRAG),Libya,0,0,1,1,historical,new_v216
+nouadhibou,Nouadhibou Sounding-Rocket Launch Area (historic),محدوده تاریخی پرتاب راکت کاوشی نواذیبو,Mauritania,0,0,1,1,historical,new_v216
+hainan-commercial,Hainan Commercial Spacecraft Launch Site,پایگاه تجاری پرتاب فضایی هاینان,China,0,1,0,0,,verified_v215
+xuhai,Xuhai Research Rocket Launch Site,پایگاه پژوهشی پرتاب راکت شُوهای,Taiwan,0,0,1,1,testing,new_v216
+jiupeng,Jiupeng Rocket Test Range,میدان آزمون راکت جیوپِنگ,Taiwan,0,0,1,1,planned,new_v216
+sonmiani,Sonmiani Rocket Range,میدان موشکی سونمیانی,Pakistan,0,0,1,1,historical,new_v216
+pameungpeuk,Pameungpeuk Rocket Test Range,میدان آزمون راکت پامئونگ‌پئوک,Indonesia,0,0,1,1,testing,new_v216
+biak,Biak Proposed Spaceport,پایگاه فضایی پیشنهادی بایک,Indonesia,0,0,1,1,planned,new_v216

@@ -1,0 +1,26 @@
+{
+  "release": "RASPEHR-N1-V2.1.4",
+  "requires": "V2.1.2 base with new launch-site module installed in both profile contexts",
+  "changes": {
+    "index.html": {
+      "previous_sha256": "6404176738fdcf704c0a5addd57c4a51cd09416dea080d0a2aaac6d6e0926456",
+      "new_sha256": "31631b27446d6ccb69cd0023cc0c6a3ffa3f46f8be0c80d46148d7c027589b2d"
+    },
+    "assets/js/app.js": {
+      "previous_sha256": "ee9bde7330e114d016a4711dca18d28358d35d76536d9a80b269ca2d60775e5a",
+      "new_sha256": "09044201b404bb11cc3ecee4d64aa936a29d24e32a6c51cc8d467b05f78395b9"
+    },
+    "assets/js/raspehr-launch-operations-v214.js": {
+      "previous_sha256": null,
+      "new_sha256": "e3d00e6436ee65a724f528eec1f2b3971d3b9cdd0155a5f9d3749b6796d89db9"
+    },
+    "assets/css/raspehr-launch-operations-v214.css": {
+      "previous_sha256": null,
+      "new_sha256": "11eaddb4abd91556eff967f3c27346a532d33ebecd9c97c49e8df9d0fc095e91"
+    },
+    "tests/launch-operations-v214.test.cjs": {
+      "previous_sha256": null,
+      "new_sha256": "1c76c178e84587683bf452fafedea83b24b9425c77d9b37719d09aa390516581"
+    }
+  }
+}

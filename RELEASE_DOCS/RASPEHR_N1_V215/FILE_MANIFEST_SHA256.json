@@ -1,0 +1,27 @@
+{
+  "version": "2.1.5",
+  "date": "2026-12-11",
+  "parent_version": "2.1.4",
+  "modified": [
+    {
+      "path": "index.html",
+      "sha256_before": "31631b27446d6ccb69cd0023cc0c6a3ffa3f46f8be0c80d46148d7c027589b2d",
+      "sha256_after": "8526d4b51601d61e84fdc0e3b018b3ca95127688c938eb6a2e89eea8dc6a7beb"
+    },
+    {
+      "path": "assets/js/raspehr-launch-operations-v214.js",
+      "sha256_before": "e3d00e6436ee65a724f528eec1f2b3971d3b9cdd0155a5f9d3749b6796d89db9",
+      "sha256_after": "54c6ea4e407932e2276945b4c3118ccbdeac30faef08693fb8f34a51f9277386"
+    },
+    {
+      "path": "assets/css/raspehr-launch-operations-v214.css",
+      "sha256_before": "11eaddb4abd91556eff967f3c27346a532d33ebecd9c97c49e8df9d0fc095e91",
+      "sha256_after": "9b79e90ff10da01fe0f84897b7b4190a4fbdce2e6fd467982f49d1764245bebe"
+    }
+  ],
+  "added": [
+    "assets/js/raspehr-launch-operations-v215-data.js",
+    "tests/launch-operations-v215.test.cjs",
+    "tools/raspehr_n1_preflight_v215.py"
+  ]
+}

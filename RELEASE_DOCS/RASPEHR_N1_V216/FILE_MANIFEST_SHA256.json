@@ -1,0 +1,69 @@
+{
+  "version": "V2.1.6",
+  "baseline": "V2.1.5",
+  "site_count": 79,
+  "additional_sites": 41,
+  "additional_facts": 44,
+  "combined_facts": 110,
+  "files": {
+    "index.html": {
+      "sha256": "5ae11a10060a0037a225854f6a91b13d7c1cebd5c65d2222e33e0c729741d3e2",
+      "size": 82527,
+      "previous": "8526d4b51601d61e84fdc0e3b018b3ca95127688c938eb6a2e89eea8dc6a7beb"
+    },
+    "assets/js/raspehr-launch-operations-v214.js": {
+      "sha256": "c7db693235fcfd6d3b0aab2c84b175591073548ec1f379efd975076c94d08c80",
+      "size": 19582,
+      "previous": "54c6ea4e407932e2276945b4c3118ccbdeac30faef08693fb8f34a51f9277386"
+    },
+    "assets/js/raspehr-launch-operations-v216-data.js": {
+      "sha256": "71785ed6eae49dcb364a20aaf6f71acbd75ce486b5df3a84904c4486651b3549",
+      "size": 41179
+    },
+    "tests/launch-operations-v215.test.cjs": {
+      "sha256": "5518cc5a33946c10ae909d5ed10cad66fdcbd4b5407b4cf5bfa982d9c0043d20",
+      "size": 4708,
+      "previous": "9b0d32abadbe8c2d77f3d9018312fdba534faef960121650688e75f616695462"
+    },
+    "tests/launch-operations-v216.test.cjs": {
+      "sha256": "497a42bda20d3f825f736bad64d9e0c0d9c1c9363da0f763ca5b3cfece16c976",
+      "size": 4219
+    },
+    "tools/raspehr_n1_preflight_v216.py": {
+      "sha256": "3aeb12070d7b2af152cec7dc45932b25102f6246f406debc9fc191706fc4ec82",
+      "size": 1022
+    },
+    "RELEASE_DOCS/RASPEHR_N1_V216/NODE_TEST_LOG.txt": {
+      "sha256": "def3354ce1e1b938c7d98b58a931a421128bb5f759c46daac0895f0839b82362",
+      "size": 4834
+    },
+    "RELEASE_DOCS/RASPEHR_N1_V216/CHAT_HANDOFF_FA.md": {
+      "sha256": "9bdd035cffdf7fbb8ddee5840b37c0158c7ca8b99ae099ae7bb6f7433e752988",
+      "size": 9922
+    },
+    "RELEASE_DOCS/RASPEHR_N1_V216/QA_FA.md": {
+      "sha256": "a840818cd09b8a3d1d651bd5d3ca10d5f5113b559df0486a7a50a65b95d83284",
+      "size": 941
+    },
+    "RELEASE_DOCS/RASPEHR_N1_V216/README_FIRST_FA.md": {
+      "sha256": "b621d567131889509a29e3aa34592d22b8980c69d0850d3f78ac8b632c101f50",
+      "size": 1898
+    },
+    "RELEASE_DOCS/RASPEHR_N1_V216/HANDOFF_FA.md": {
+      "sha256": "39f540be5b0321dae6a219539e9881393bb5e2092554f043c977049406d4a986",
+      "size": 6204
+    },
+    "RELEASE_DOCS/RASPEHR_N1_V216/BROWSER_QA_RESULTS.json": {
+      "sha256": "a97e42d4facb19523eecfd69b458010d546934767baf02c6412744e54d9f0181",
+      "size": 3534
+    },
+    "RELEASE_DOCS/RASPEHR_N1_V216/COVERAGE_79_SITES_V216.csv": {
+      "sha256": "0dcb516e7c1f40e20c2827700fe718e3235d2bdfcd14518bc134f72e43198c0a",
+      "size": 9859
+    },
+    "RELEASE_DOCS/RASPEHR_N1_V216/EVIDENCE_44_SOURCE_REGISTER.csv": {
+      "sha256": "a5ff3699e3d713d993b85c110ee2a149979a9be00e7573e56af2f4f5236bd22e",
+      "size": 29264
+    }
+  }
+}

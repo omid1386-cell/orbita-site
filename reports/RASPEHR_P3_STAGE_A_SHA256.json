@@ -1,0 +1,16 @@
+{
+  "base": "V2.2.0",
+  "target": "V2.3.0",
+  "files": {
+    "index.html": "dcf5778767b17f38be6673524d1940de6c835f3cc6303605674fc4fafbbdd9fd",
+    "assets/css/raspehr-infrastructure-bank-v230.css": "073e12b3599c9e150128e26c95d37a649d7728a88a1a5173844dc7125f824c70",
+    "assets/js/raspehr-infrastructure-bank-v230.js": "671baf630a2424b7571b208efc4121f5246767a7c78f12f9864b3da4e80d648b",
+    "data/infrastructure_bank_v1.json": "26bf7bab4f14249de991e171d7ccfc7fd36c0dbfdbeff14441d9432eb8e3caf2"
+  },
+  "source_index_sha256": {
+    "sites.json": "6233febd8da43c85d60d9c4bdca0fcfd44e4b645c9765e13d9639d49c6b668e3",
+    "companies_ground_station.json": "8bfb846a69fd4d47cd39ef2f2ab75053d240e3900793af010ea869efd2ce8d9a",
+    "companies_mission_control.json": "f418112b61ee8ad60a19a7268b2c49924b165948482f5343d80daff26ca2c15e",
+    "companies_test_facility.json": "02298b8b2f9d6b1b7432b0119aa4f915483923da7d52186b1ded622cb9ecf2d4"
+  }
+}
