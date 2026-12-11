@@ -1,0 +1,24 @@
+﻿entity_key,name_fa,name_en,old_sidecar_images,new_gallery_images,total_sidecar_images,remarks
+company_or_organization:components:orbita-eagle-industry,ایگل اینداستری,"EAGLE INDUSTRY CO., LTD.",0,1,1,needs a stronger facility/product photo
+company_or_organization:ground_services:raspehr-gs-goonhilly-earth-station,ایستگاه زمینی گون‌هیلی,Goonhilly Earth Station Ltd,0,3,3,
+company_or_organization:ground_services:raspehr-gs-ssc-space,شرکت فضایی اس‌اس‌سی,SSC Space AB,0,1,1,
+company_or_organization:ground_services:raspehr-gs-telespazio,تل‌اسپازیو,Telespazio S.p.A.,0,2,2,needs a stronger facility/product photo
+company_or_organization:ground_station:orbita-ksat-trollsat,ایستگاه ترول‌ست کی‌ست,KSAT TrollSat,0,1,1,needs a stronger facility/product photo
+company_or_organization:ground_station:raspehr-gs-esa-kourou,ایستگاه زمینی کورو آژانس فضایی اروپا,ESA Kourou Station,0,3,3,
+company_or_organization:ground_station:raspehr-gs-esa-redu,ایستگاه زمینی ردو آژانس فضایی اروپا,ESA Redu Station,0,2,2,
+company_or_organization:ground_station:raspehr-gs-inpe-cuiaba,ایستگاه زمینی کویابا مؤسسه پژوهش‌های فضایی برزیل,INPE Cuiabá Earth Station (ETC),0,1,1,
+company_or_organization:ground_station:raspehr-gs-jaxa-katsuura,ایستگاه رهگیری و ارتباطات کاتسورا جاکسا,JAXA Katsuura Tracking and Communications Station,0,3,3,
+company_or_organization:ground_station:raspehr-gs-jaxa-okinawa,ایستگاه رهگیری و ارتباطات اوکیناوا جاکسا,JAXA Okinawa Tracking and Communications Station,0,3,3,
+company_or_organization:ground_station:raspehr-gs-jaxa-usuda,مرکز اعماق فضای اوسودا جاکسا,JAXA Usuda Deep Space Center,0,3,3,
+company_or_organization:ground_station:raspehr-gs-nasa-asf-fairbanks,سایت اصلی مرکز ماهواره‌ای آلاسکا در فربنکس,NASA Alaska Satellite Facility — Fairbanks Main Site,0,2,2,
+company_or_organization:ground_station:raspehr-gs-nasa-mcmurdo,ایستگاه زمینی مک‌موردو ناسا,NASA McMurdo Ground Station,0,2,2,
+company_or_organization:ground_station:raspehr-gs-noaa-wcdas,ایستگاه فرمان‌دهی و دریافت داده والاپس NOAA,NOAA Wallops Command and Data Acquisition Station (WCDAS),0,3,3,
+company_or_organization:ground_station:raspehr-gs-sansa-hartebeesthoek,ایستگاه زمینی هارتبستهوک سازمان فضایی آفریقای جنوبی,SANSA Hartebeesthoek Ground Station,0,4,4,
+company_or_organization:ground_station:raspehr-gs-ssc-irbene,ایستگاه زمینی ایربنه اس‌اس‌سی,SSC Irbene Ground Station,0,2,2,
+company_or_organization:mission_control:raspehr-0157-isro-istrac-mission-operations,مرکز عملیات مأموریت ایستراک ایسرو,ISRO ISTRAC Mission Operations,0,1,1,
+company_or_organization:mission_control:raspehr-mc-galileo-control-centre-gcc-i-fucino,مرکز کنترل گالیله GCC-I در فوچینو,"Galileo Control Centre GCC-I, Fucino",0,3,3,needs a stronger facility/product photo
+company_or_organization:mission_control:raspehr-mc-jpl-space-flight-operations-facility-sfof,مرکز عملیات شبکه اعماق فضا جی‌پی‌ال ناسا,JPL Space Flight Operations Facility (SFOF),0,2,2,
+company_or_organization:mission_control:raspehr-mc-nasa-mission-control-center-mcc-h,مرکز کنترل مأموریت کریستوفر کرافت ناسا,NASA Mission Control Center (MCC-H),0,3,3,
+company_or_organization:mission_control:raspehr-mc-noaa-satellite-operations-control-center-socc,مرکز کنترل عملیات ماهواره‌ای نوآ,NOAA Satellite Operations Control Center (SOCC),0,2,2,
+company_or_organization:mission_control:raspehr-mc-roscosmos-mission-control-center-tsup,مرکز کنترل مأموریت روسکاسموس (تسوپ),Roscosmos Mission Control Center (TsUP),0,4,4,
+company_or_organization:satmaker:blue-canyon,بلو کنیون,Blue Canyon Technologies,1,4,5,

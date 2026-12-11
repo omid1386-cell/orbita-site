@@ -1,0 +1,711 @@
+{
+  "patch_version": "V2.5.3-MEDIA23",
+  "images_by_profile_key": {
+    "company_or_organization:components:orbita-eagle-industry": [
+      {
+        "src": "assets/media/raspehr-unified/d8ff2e73712317bb1629e057.webp",
+        "sha256": "d8ff2e73712317bb1629e057e53932413758d8b4480912052b5481a5ad7ef6e4",
+        "caption_fa": "نشان تجاری شرکت ایگل اینداستری (EKK)؛ تصویر محصول یا تأسیسات شرکت نیست.",
+        "caption_en": "EAGLE INDUSTRY (EKK) company logo; not a photograph of a product or facility.",
+        "source": "https://commons.wikimedia.org/wiki/File%3AEKK-LOGO.jpg",
+        "license_claim": "CC BY-SA 3.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "other",
+        "kind": "logo"
+      }
+    ],
+    "company_or_organization:ground_services:raspehr-gs-goonhilly-earth-station": [
+      {
+        "src": "assets/media/raspehr-unified/2d3e9297a1551ca779813f85.webp",
+        "sha256": "2d3e9297a1551ca779813f85e243b671b12fe23ed8876ce46696666b5eee04ec",
+        "caption_fa": "آنتن شمارهٔ ۱ «آرتور» در ایستگاه زمینی گون‌هیلی، کورن‌وال",
+        "caption_en": "Antenna No. 1 \"Arthur\" at Goonhilly Satellite Earth Station",
+        "source": "https://commons.wikimedia.org/wiki/File%3AAntenna_No._1_%E2%80%98Arthur%E2%80%99_at_Goonhilly_Satellite_Earth_Station_1.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/52845de9203d6d75fbeaee06.webp",
+        "sha256": "52845de9203d6d75fbeaee06c405f5c9d21bc8e89acb87889f963d715281fe92",
+        "caption_fa": "آنتن «آرتور» گون‌هیلی در نورپردازی جشنوارهٔ ۲۰۲۲",
+        "caption_en": "\"Arthur\" antenna lit for Goonhilly Festival 2022",
+        "source": "https://commons.wikimedia.org/wiki/File%3AAntenna_No._1_%E2%80%98Arthur%E2%80%99_at_Goonhilly_Satellite_Earth_Station_2.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/080dcdaa66a6115f81c22fb6.webp",
+        "sha256": "080dcdaa66a6115f81c22fb63304eac403dbbf7b97dba1784acf6b3739c68b68",
+        "caption_fa": "آنتن‌های ایستگاه گون‌هیلی در سال ۱۹۸۸",
+        "caption_en": "Dishes at Goonhilly Satellite Earth Station, 1988",
+        "source": "https://commons.wikimedia.org/wiki/File%3ADishes_at_Goonhilly_Satellite_Earth_Station_in_1988_%28geograph_2243298%29.jpg",
+        "license_claim": "CC BY-SA 2.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:ground_services:raspehr-gs-ssc-space": [
+      {
+        "src": "assets/media/raspehr-unified/c85801dd15fbdba8de038df6.webp",
+        "sha256": "c85801dd15fbdba8de038df6f369e1ea0ebb1aa2db1711efe690c7de2ce7ba84",
+        "caption_fa": "ایستگاه ماهواره‌ای ساوت‌پوینت شرکت فضایی سوئد در هاوایی",
+        "caption_en": "SSC South Point Satellite Station, Hawaii",
+        "source": "https://commons.wikimedia.org/wiki/File%3ASwedish_Space_Corporation_-_South_Point_Satellite_Station.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "facility",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:ground_services:raspehr-gs-telespazio": [
+      {
+        "src": "assets/media/raspehr-unified/db66fa468ae026ea64edde23.webp",
+        "sha256": "db66fa468ae026ea64edde231a92ba3f652571030220ca41796aa692c0932aac",
+        "caption_fa": "نمای موزه و آثار تاریخی تل‌اسپازیو در مرکز فضایی فوچینو؛ نه نمای مرکز کنترل عملیاتی.",
+        "caption_en": "Telespazio museum exhibits at Fucino Space Centre; not an operational control room.",
+        "source": "https://commons.wikimedia.org/wiki/File%3AMuseo_tecnologico_di_Telespazio.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "historical",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/3764fd82a37d343c8b37afe7.webp",
+        "sha256": "3764fd82a37d343c8b37afe7558637da6e24d039914ffd4f7500dfc8864c1886",
+        "caption_fa": "بخش تاریخ‌نگاری موزهٔ تل‌اسپازیو در مرکز فضایی فوچینو؛ تصویری زمینه‌ای از تاریخ شرکت.",
+        "caption_en": "Telespazio museum history exhibits at Fucino Space Centre; background company-history image.",
+        "source": "https://commons.wikimedia.org/wiki/File%3AMuseo_tecnologico_di_Telespazio_infografiche.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "historical",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:ground_station:orbita-ksat-trollsat": [
+      {
+        "src": "assets/media/raspehr-unified/2a8b842e08ccb721c6c3ed93.webp",
+        "sha256": "2a8b842e08ccb721c6c3ed93941e441c7be8744b4df3e83107f14974834d5153",
+        "caption_fa": "ساختمان‌های ایستگاه پژوهشی ترول در جنوبگان، نزدیک ایستگاه ماهواره‌ای TrollSat؛ آنتن‌های TrollSat در این تصویر دیده نمی‌شوند.",
+        "caption_en": "Troll Research Station buildings, Antarctica, near TrollSat; the TrollSat antennas are not shown.",
+        "source": "https://commons.wikimedia.org/wiki/File%3ATroll_research_station_Antarctica.JPG",
+        "license_claim": "CC BY-SA 3.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "overview",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:ground_station:raspehr-gs-esa-kourou": [
+      {
+        "src": "assets/media/raspehr-unified/35c9839dd60ebfc9e2cc68cd.webp",
+        "sha256": "35c9839dd60ebfc9e2cc68cdfc150a9c09eef63e5f02b824ac0ef47661682227",
+        "caption_fa": "آنتن ایستگاه کورو در مرکز فضایی گویان",
+        "caption_en": "Kourou Station antenna inside the Guiana Space Centre",
+        "source": "https://commons.wikimedia.org/wiki/File%3AKourou_Station_antenna.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/dde24503e6c97bd0779f2a1a.webp",
+        "sha256": "dde24503e6c97bd0779f2a1ae956a7819ecbb6219079b528a630e0a2cdc4bf0d",
+        "caption_fa": "نمای پشت آنتن ایستگاه کورو",
+        "caption_en": "Back view of the Kourou Station antenna",
+        "source": "https://commons.wikimedia.org/wiki/File%3AKourou_Station_back.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/7c4ddb924b85b24dd38731cd.webp",
+        "sha256": "7c4ddb924b85b24dd38731cded5aa241a00608d9d2ef92aa96a275a900c99314",
+        "caption_fa": "آنتن ایستگاه کورو و مسیر منتهی به آن",
+        "caption_en": "Kourou Station antenna and the access path",
+        "source": "https://commons.wikimedia.org/wiki/File%3AKourou_Station_path.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:ground_station:raspehr-gs-esa-redu": [
+      {
+        "src": "assets/media/raspehr-unified/cd686aadac0cf4adcad0b2d7.webp",
+        "sha256": "cd686aadac0cf4adcad0b2d73597796080a6c56062ec383c5678c7eaf55aac9b",
+        "caption_fa": "آنتن ایستگاه زمینی ردو، بلژیک",
+        "caption_en": "Antenna at ESA Redu station, Belgium",
+        "source": "https://commons.wikimedia.org/wiki/File%3AAntenna_at_Redu_ESA309937.jpg",
+        "license_claim": "CC BY-SA 3.0 igo",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/1c5b936b513f4ed72e1cf41c.webp",
+        "sha256": "1c5b936b513f4ed72e1cf41c138d4012baf4d4ed8af4c07488f1ffdcc9c583d6",
+        "caption_fa": "آنتن باند L گالیله در ایستگاه ردو",
+        "caption_en": "Galileo IOT L-band antenna at Redu",
+        "source": "https://commons.wikimedia.org/wiki/File%3AGalileo_IOT_L-band_antenna_at_Redu_ESA219283.jpg",
+        "license_claim": "CC BY-SA 3.0 igo",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:ground_station:raspehr-gs-inpe-cuiaba": [
+      {
+        "src": "assets/media/raspehr-unified/97dad5cf5fb59070582f51cf.webp",
+        "sha256": "97dad5cf5fb59070582f51cf3c21753de554b3aa78d629406a63ae7b9dc48c37",
+        "caption_fa": "آنتن ایستگاه زمینی INPE در کویابا، برزیل",
+        "caption_en": "INPE Earth-station antenna in Cuiabá, Brazil",
+        "source": "https://commons.wikimedia.org/wiki/File%3AInpe_%28Cuiaba%29.jpg",
+        "license_claim": "CC BY-SA 2.5 br",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:ground_station:raspehr-gs-jaxa-katsuura": [
+      {
+        "src": "assets/media/raspehr-unified/e6cc8678107eb3c7cfbf8c2c.webp",
+        "sha256": "e6cc8678107eb3c7cfbf8c2cf89a2bb9ae7ea0595e7e64cace5a1877a678acbd",
+        "caption_fa": "ساختمان ایستگاه ردیابی و ارتباطات کاتسورا، ژاپن",
+        "caption_en": "Katsuura Tracking and Communications Station building, Japan",
+        "source": "https://commons.wikimedia.org/wiki/File%3AKatsuura_Space_Communications_Building.jpg",
+        "license_claim": "CC BY 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "overview",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/51ff1f5a7e2b00e02123d356.webp",
+        "sha256": "51ff1f5a7e2b00e02123d35676eed40ce3b6f941d53f776dfa5e5cc4c75814d6",
+        "caption_fa": "سالن نمایشگاهی ایستگاه کاتسورا",
+        "caption_en": "Exhibition hall of the Katsuura station",
+        "source": "https://commons.wikimedia.org/wiki/File%3AKatsuura_Space_Communications_Station.jpg",
+        "license_claim": "CC BY 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "overview",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/78bec70363b4361aaf940f7b.webp",
+        "sha256": "78bec70363b4361aaf940f7be5f2472814f31d14bd3197d56319e86f020cb358",
+        "caption_fa": "آنتن ردیابی ایستگاه کاتسورا",
+        "caption_en": "Tracking antenna at the Katsuura station",
+        "source": "https://commons.wikimedia.org/wiki/File%3AKatsuura_Space_Communications_antena.jpg",
+        "license_claim": "CC BY 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:ground_station:raspehr-gs-jaxa-okinawa": [
+      {
+        "src": "assets/media/raspehr-unified/489efb6ae2d1fda6d9b6f2de.webp",
+        "sha256": "489efb6ae2d1fda6d9b6f2de44eadd02c9cb28f8ff5a0640afca02878a1457e9",
+        "caption_fa": "ایستگاه ردیابی و ارتباطات اوکیناوا، اونا، ژاپن",
+        "caption_en": "Okinawa Tracking and Communication Station, Onna, Japan",
+        "source": "https://commons.wikimedia.org/wiki/File%3AOkinawa_Tracking_and_Communication_Station_01_202510.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "overview",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/61e2afc55bf32b6076cbaeb1.webp",
+        "sha256": "61e2afc55bf32b6076cbaeb1e80cf98c59171eecd516a84b25043794d4498241",
+        "caption_fa": "آنتن و محوطهٔ ایستگاه اوکیناوا",
+        "caption_en": "Antenna and grounds of the Okinawa station",
+        "source": "https://commons.wikimedia.org/wiki/File%3AOkinawa_Tracking_and_Communication_Station_02_202510.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/f58ae90d3188fb8b2ad7fb22.webp",
+        "sha256": "f58ae90d3188fb8b2ad7fb229d2ded00f78da90e4af1389774f1b1630d734913",
+        "caption_fa": "ایستگاه اوکیناوا در دورهٔ ناسدا (پیش از جاکسا)",
+        "caption_en": "Okinawa station during the NASDA era",
+        "source": "https://commons.wikimedia.org/wiki/File%3ANASDA_Okinawa_Tracking_and_Communication_Station.jpg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "historical",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:ground_station:raspehr-gs-jaxa-usuda": [
+      {
+        "src": "assets/media/raspehr-unified/2acdb5418d8f3a2528161fe8.webp",
+        "sha256": "2acdb5418d8f3a2528161fe8280b10b7ab44eb636747c52d5824019a190fcecf",
+        "caption_fa": "آنتن ۶۴ متری مرکز فضای عمیق اوسودا، ژاپن",
+        "caption_en": "The 64 m antenna of the Usuda Deep Space Center, Japan",
+        "source": "https://commons.wikimedia.org/wiki/File%3AJAXA_%E8%87%BC%E7%94%B0%E5%AE%87%E5%AE%99%E7%A9%BA%E9%96%93%E8%A6%B3%E6%B8%AC%E6%89%80_20140926-01.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/af22456047c938f6e61dd035.webp",
+        "sha256": "af22456047c938f6e61dd035d5720db98073747e30d63046bfbbfc0758b03911",
+        "caption_fa": "تابلو و نقشهٔ راهنمای محوطهٔ مرکز فضای عمیق اوسودا، ژاپن (این تصویر نمای آنتن نیست).",
+        "caption_en": "Information sign and site map at JAXA Usuda Deep Space Center (not an antenna photo).",
+        "source": "https://commons.wikimedia.org/wiki/File%3AJAXA_%E8%87%BC%E7%94%B0%E5%AE%87%E5%AE%99%E7%A9%BA%E9%96%93%E8%A6%B3%E6%B8%AC%E6%89%80_20140926-02.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "other",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/00d2472b8308551334843f3e.webp",
+        "sha256": "00d2472b8308551334843f3eade09b309a3611992b779607da1274012dbbcac4",
+        "caption_fa": "آنتن اوسودا از نمای نزدیک",
+        "caption_en": "Close view of the Usuda antenna",
+        "source": "https://commons.wikimedia.org/wiki/File%3AJAXA_%E8%87%BC%E7%94%B0%E5%AE%87%E5%AE%99%E7%A9%BA%E9%96%93%E8%A6%B3%E6%B8%AC%E6%89%80_20140926-03.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:ground_station:raspehr-gs-nasa-asf-fairbanks": [
+      {
+        "src": "assets/media/raspehr-unified/e7f8fc2cfd8ef5d992625eb9.webp",
+        "sha256": "e7f8fc2cfd8ef5d992625eb936146e14cef1d0c6d33d39be1e43ccaa34359710",
+        "caption_fa": "تور مدیر ناسا در مرکز دادهٔ ماهواره‌ای آلاسکا (ASF)، فیربنکس",
+        "caption_en": "NASA administrator tour at the Alaska Satellite Facility, Fairbanks",
+        "source": "https://commons.wikimedia.org/wiki/File%3ANASA%E2%80%99s_Inspiration_Tour_at_University_of_Alaska_Fairbanks_%28NHQ202610050044%29.jpg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "overview",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/28757cad06f9015dd15b69eb.webp",
+        "sha256": "28757cad06f9015dd15b69ebcf9352bf97ce4e5771747480d0fbde51decd0f4e",
+        "caption_fa": "مدیر ASF در حال معرفی مرکز به مدیر ناسا",
+        "caption_en": "ASF director briefing the NASA administrator",
+        "source": "https://commons.wikimedia.org/wiki/File%3ANASA%E2%80%99s_Inspiration_Tour_at_University_of_Alaska_Fairbanks_%28NHQ202610050043%29.jpg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "overview",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:ground_station:raspehr-gs-nasa-mcmurdo": [
+      {
+        "src": "assets/media/raspehr-unified/847253c648fe82956272fef1.webp",
+        "sha256": "847253c648fe82956272fef19e7a34363f0a92e3671dc37dadfbafd2190f38cb",
+        "caption_fa": "کارشناسان در کنار تجهیزات ایستگاه زمینی مک‌موردو، جنوبگان",
+        "caption_en": "Engineers with equipment at McMurdo Ground Station, Antarctica",
+        "source": "https://commons.wikimedia.org/wiki/File%3A24Seven-_McMurdo_Ground_Station_13-17_EDT_%2826522106366%29.png",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "overview",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/19f390f9b3112634b9c04352.webp",
+        "sha256": "19f390f9b3112634b9c043521da7076cba4e7c1355eb25da3fdb379658574a2d",
+        "caption_fa": "اتاق کنترل ایستگاه زمینی مک‌موردو",
+        "caption_en": "Control center of the McMurdo Ground Station",
+        "source": "https://commons.wikimedia.org/wiki/File%3A24Seven-_McMurdo_Ground_Station_11-29_EDT_%2826305725080%29.png",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "overview",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:ground_station:raspehr-gs-noaa-wcdas": [
+      {
+        "src": "assets/media/raspehr-unified/9324b8b7b23b385bb5c9fe1d.webp",
+        "sha256": "9324b8b7b23b385bb5c9fe1ddfde0db896d0da4b26ed48e352cf541308945e3c",
+        "caption_fa": "آنتن‌های GOES-R در ایستگاه والاپس (WCDAS)",
+        "caption_en": "GOES-R W-1 and W-2 antennas at WCDAS, Wallops",
+        "source": "https://commons.wikimedia.org/wiki/File%3AGOES-R_W-1_and_W-2_Antennas_at_WCDAS_%2814398217632%29.jpg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/4e4c7250a6128a92d14591ff.webp",
+        "sha256": "4e4c7250a6128a92d14591ff2aa039ed0e18d4e9672d4c9176026dffe7169149",
+        "caption_fa": "ایستگاه دریافت فرمان و دادهٔ والاپس آیلند",
+        "caption_en": "The Command and Data Acquisition station at Wallops Island",
+        "source": "https://commons.wikimedia.org/wiki/File%3AThe_Command_and_Data_Acquisition_%28CDA%29_station_at_Wallops_Island_%282268-125%29.jpg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "overview",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/da6e86f7c29c3ac6786784fe.webp",
+        "sha256": "da6e86f7c29c3ac6786784feb100bf9a92214b559e522f2b5d69f03d36e76b44",
+        "caption_fa": "آنتن سهمی‌شکل در والاپس آیلند",
+        "caption_en": "A parabolic antenna at Wallops Island",
+        "source": "https://commons.wikimedia.org/wiki/File%3AA_parabolic_antenna_at_Wallops_Island_%282268-202%29.jpg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:ground_station:raspehr-gs-sansa-hartebeesthoek": [
+      {
+        "src": "assets/media/raspehr-unified/1651a2a285764eb71d00c5c4.webp",
+        "sha256": "1651a2a285764eb71d00c5c49e1f1b1a4634f265fe098901b9e4e68ba20a5942",
+        "caption_fa": "ایستگاه هارتبیس‌هوک سازمان فضایی آفریقای جنوبی",
+        "caption_en": "SANSA Hartebeesthoek station, South Africa",
+        "source": "https://commons.wikimedia.org/wiki/File%3ASANSA_Hartebeesthoek_station_01.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "overview",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/a35605e535e2107ab1c23a2b.webp",
+        "sha256": "a35605e535e2107ab1c23a2b5d512a70cc089f30aface9bad35bda21d88c7792",
+        "caption_fa": "آنتن گنبدی ایستگاه هارتبیس‌هوک",
+        "caption_en": "Radome antenna at Hartebeesthoek",
+        "source": "https://commons.wikimedia.org/wiki/File%3ASANSA_Hartebeesthoek_station_02.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/f65e8968644afbb78f8fc6e9.webp",
+        "sha256": "f65e8968644afbb78f8fc6e917af749632aace9e149bd1eadc1256213526f64f",
+        "caption_fa": "چشم‌انداز آنتن‌های هارتبیس‌هوک",
+        "caption_en": "Hartebeesthoek antenna skyline",
+        "source": "https://commons.wikimedia.org/wiki/File%3ASANSA_Hartebeesthoek_station_03.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/d353fda1d322c4eda9058faa.webp",
+        "sha256": "d353fda1d322c4eda9058faa505a442ce257a1b94dbfd9ad183ec37baafbc291",
+        "caption_fa": "دکل مخابراتی ایستگاه هارتبیس‌هوک",
+        "caption_en": "Communications tower at Hartebeesthoek",
+        "source": "https://commons.wikimedia.org/wiki/File%3ASANSA_Hartebeesthoek_station_04.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "overview",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:ground_station:raspehr-gs-ssc-irbene": [
+      {
+        "src": "assets/media/raspehr-unified/035237be4d7ab1b1db3aeb1d.webp",
+        "sha256": "035237be4d7ab1b1db3aeb1d57911da1a89c4b435bac846538a0ff46e1c65156",
+        "caption_fa": "رادیوتلسکوپ RT-32 در مرکز اخترشناسی رادیویی ایربنه (VIRAC)، لتونی؛ SSC از شرکای ارائهٔ خدمات این زیرساخت است.",
+        "caption_en": "RT-32 radio telescope at VIRAC, Irbene, Latvia; SSC is a service partner, not the sole owner.",
+        "source": "https://commons.wikimedia.org/wiki/File%3AIrbene_RT32_radiotelescope%2C_Ventspils.jpg",
+        "license_claim": "CC BY-SA 3.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/7ce57afc8046435c004d9232.webp",
+        "sha256": "7ce57afc8046435c004d9232a1c11e0b88c7fb89bf307b5e8d2e9be7fa3a5d55",
+        "caption_fa": "رادیوتلسکوپ RT-32 مرکز VIRAC در ایربنه، لتونی، در سال ۲۰۰۸؛ زیرساختی که با SSC همکاری خدماتی دارد.",
+        "caption_en": "VIRAC RT-32 telescope in Irbene, Latvia (2008); SSC collaborates in providing ground-station services.",
+        "source": "https://commons.wikimedia.org/wiki/File%3AIrbene_RT32_radiotelescope%2C_Ventspils_2008.jpg",
+        "license_claim": "CC BY-SA 3.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:mission_control:raspehr-0157-isro-istrac-mission-operations": [
+      {
+        "src": "assets/media/raspehr-unified/f3a81c5659803ee4a7a9b829.webp",
+        "sha256": "f3a81c5659803ee4a7a9b829c804f959d28d2237cbfbc879df2d35ecffa08297",
+        "caption_fa": "مرکز عملیات مأموریت ۱ (MOX-1) در ایستراک، بنگلور — هنگام مأموریت چاندرایان-۲",
+        "caption_en": "Mission Operations Complex-1 (MOX-1) at ISTRAC, Bengaluru, during Chandrayaan-2",
+        "source": "https://commons.wikimedia.org/wiki/File%3AA_view_of_Mission_Operations_Complex_1_%28MOX-1%29_at_ISTRAC%2C_Peenya_before_commencement_of_fourth_orbit_raising_burn_for_Chandrayaan-2.jpg",
+        "license_claim": "GODL-India",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "operations",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:mission_control:raspehr-mc-galileo-control-centre-gcc-i-fucino": [
+      {
+        "src": "assets/media/raspehr-unified/ae7065e30096f837e571c977.webp",
+        "sha256": "ae7065e30096f837e571c977786058cd99130c6ab04f0f79871115cfb6f31216",
+        "caption_fa": "نمای بیرونی مرکز فضایی فوچینو، محل استقرار مرکز کنترل گالیله GCC-I؛ فضای داخلی اتاق کنترل نمایش داده نشده است.",
+        "caption_en": "Exterior of Fucino Space Centre, where Galileo GCC-I is located; this is not the control room.",
+        "source": "https://commons.wikimedia.org/wiki/File%3ACentro_spaziale_del_Fucino.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "facility",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/ceadc44721a26b2fd33bdb30.webp",
+        "sha256": "ceadc44721a26b2fd33bdb30a7d3f5c84465ffdb4b56a61758025c1f6215fc36",
+        "caption_fa": "ساختمان پیرو فانتی در مرکز فضایی فوچینو؛ نمای مجموعه و نه فضای داخلی مرکز کنترل GCC-I.",
+        "caption_en": "Piero Fanti building at Fucino Space Centre; exterior campus view, not the GCC-I control room.",
+        "source": "https://commons.wikimedia.org/wiki/File%3ACentro_spaziale_del_Fucino_Piero_Fanti.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "facility",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/ac9befaf11947e7d2a1f9da0.webp",
+        "sha256": "ac9befaf11947e7d2a1f9da007d9254814de59180efa6444e72c9c093515e9de",
+        "caption_fa": "آنتن‌های مرکز فضایی فوچینو، محل استقرار GCC-I؛ تصویری از زیرساخت ارتباطی، نه اتاق کنترل گالیله.",
+        "caption_en": "Antennas at Fucino Space Centre, home to GCC-I; communications infrastructure rather than Galileo control room.",
+        "source": "https://commons.wikimedia.org/wiki/File%3AFucino_Space_Centre_antenne.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "equipment",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:mission_control:raspehr-mc-jpl-space-flight-operations-facility-sfof": [
+      {
+        "src": "assets/media/raspehr-unified/3552d39c96c208b37c981940.webp",
+        "sha256": "3552d39c96c208b37c981940530f5cca108978d645e434d27afd9a2907f16b44",
+        "caption_fa": "کارشناس ارشد در اتاق عملیات پرواز فضایی (SFOF) آزمایشگاه جی‌پی‌ال ناسا",
+        "caption_en": "Donald K. Yeomans inside the Space Flight Operations Facility, NASA JPL",
+        "source": "https://commons.wikimedia.org/wiki/File%3ADonald_K._Yeomans_in_the_Space_Flight_Operations_Facility_at_NASA%27s_Jet_Propulsion_Laboratory.jpg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "operations",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/6fb812cfa6579d44c523bb3f.webp",
+        "sha256": "6fb812cfa6579d44c523bb3f55561027198420751cef7de59bb4cbce64ad89be",
+        "caption_fa": "اتاق عملیات پرواز فضایی جی‌پی‌ال در سال ۱۹۶۴",
+        "caption_en": "JPL Space Flight Operations Facility, 1964",
+        "source": "https://commons.wikimedia.org/wiki/File%3AJPL%27s_Space_Flight_Operations_Facility_-_GPN-2003-00064.jpg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "historical",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:mission_control:raspehr-mc-nasa-mission-control-center-mcc-h": [
+      {
+        "src": "assets/media/raspehr-unified/ef295d970f7739f000d0c9ca.webp",
+        "sha256": "ef295d970f7739f000d0c9ca23b2ce07bac66e2aaeea69ecd180f7715e846650",
+        "caption_fa": "ساختمان ۳۰، مرکز کنترل مأموریت کریستوفر کرافت، مرکز فضایی جانسون",
+        "caption_en": "Building 30 — Christopher C. Kraft Jr. Mission Control Center, Johnson Space Center",
+        "source": "https://commons.wikimedia.org/wiki/File%3AChristopher_Kraft_Mission_Control_Center.jpg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "operations",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/970ee99e23a26275b87b5938.webp",
+        "sha256": "970ee99e23a26275b87b5938d93c108076a0545b2252a71ae4d82d1193086f8d",
+        "caption_fa": "نمای نزدیک مرکز کنترل مأموریت کریستوفر کرافت با پرچم برنامهٔ اوریون",
+        "caption_en": "Close view of the Christopher C. Kraft Jr. Mission Control Center",
+        "source": "https://commons.wikimedia.org/wiki/File%3AChristopher_Kraft_Mission_Control_Center_%28closeup%29.jpg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "operations",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/18d64d24f9c725fa39258e0e.webp",
+        "sha256": "18d64d24f9c725fa39258e0ee2773afeec79ca83d6a335f5169b3fb91fa69687",
+        "caption_fa": "کریس کرافت در اتاق کنترل مأموریت در جریان پرواز جمینای ۷ (۱۹۶۵)",
+        "caption_en": "Chris Kraft in the Mission Control Center during Gemini 7 (1965)",
+        "source": "https://commons.wikimedia.org/wiki/File%3AChris_Kraft_in_Mission_Control_Center_during_Gemini_7_spaceflight.jpg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "historical",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:mission_control:raspehr-mc-noaa-satellite-operations-control-center-socc": [
+      {
+        "src": "assets/media/raspehr-unified/21f5f6cdf41753a057b8cef4.webp",
+        "sha256": "21f5f6cdf41753a057b8cef4b7e26bf5c6fb6be78fe0ade84c1508166c4d9273",
+        "caption_fa": "مرکز کنترل عملیات ماهواره‌ای NOAA",
+        "caption_en": "NOAA Satellite Operations Control Center (SOCC)",
+        "source": "https://commons.wikimedia.org/wiki/File%3ANOAA%27s_Satellite_Operations_Control_Center_%28Image_credit-_NOAA-NESDIS%29_%282268-655%29.jpg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "operations",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/9756d1c65973e79301eb059e.webp",
+        "sha256": "9756d1c65973e79301eb059ea050801ef0c39a5b36844614c751eec1096758be",
+        "caption_fa": "اتاق کنترل مرکز عملیات ماهواره‌ای NOAA",
+        "caption_en": "Satellite Operations Control Center (SOCC)",
+        "source": "https://commons.wikimedia.org/wiki/File%3ASatellite_Operations_Control_Center_%28SOCC%29_%282268-468%29.jpg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "operations",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:mission_control:raspehr-mc-roscosmos-mission-control-center-tsup": [
+      {
+        "src": "assets/media/raspehr-unified/608415fe55e5beed87a51075.webp",
+        "sha256": "608415fe55e5beed87a510753cad63b1e4cc1abc08517c0a8724b3cf3e857afd",
+        "caption_fa": "نمای کلی اتاق کنترل مأموریت روسیه در کورولف، نزدیک مسکو",
+        "caption_en": "Overall view of the Russian Mission Control Center, Korolev",
+        "source": "https://commons.wikimedia.org/wiki/File%3ARussian_Mission_Control_Center.jpg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "operations",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/69a4f7990793c59885b46cfa.webp",
+        "sha256": "69a4f7990793c59885b46cfae521fdf96ba7f922dd094140b16e95ae7710e1f6",
+        "caption_fa": "اتاق کنترل پرواز ایستگاه فضایی بین‌المللی در مرکز کنترل مأموریت روسیه",
+        "caption_en": "Russian ISS Flight Control Room, Mission Control Center, Korolev",
+        "source": "https://commons.wikimedia.org/wiki/File%3ARussian_ISS_Flight_Control_Room.jpg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "operations",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/8f367e5ed7fcf5e9b519cfb6.webp",
+        "sha256": "8f367e5ed7fcf5e9b519cfb64868beb837ac93ea883e359b25281b0cbce8e3e5",
+        "caption_fa": "ساختمان مرکز کنترل مأموریت (TsUP) در کورولف",
+        "caption_en": "TsUP Mission Control Center building, Korolev",
+        "source": "https://commons.wikimedia.org/wiki/File%3ATsupkorolev2011.jpg",
+        "license_claim": "CC0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "operations",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/22dd9322fb0e565cd64939db.webp",
+        "sha256": "22dd9322fb0e565cd64939db97301c71b017014e738c831a23c77625316a3447",
+        "caption_fa": "ساختمان مرکز کنترل مأموریت روسکاسموس (ساختمان ۱۰۰ مؤسسه تسنی‌ماش)",
+        "caption_en": "Roscosmos Mission Control Center building (TsNIIMash, bldg 100)",
+        "source": "https://commons.wikimedia.org/wiki/File%3ARoscosmos_Mission_Control_Center.jpg",
+        "license_claim": "CC BY-SA 3.0",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "operations",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:satmaker:blue-canyon": [
+      {
+        "src": "assets/media/raspehr-unified/2986b3dd99c42fae8e1d240b.webp",
+        "sha256": "2986b3dd99c42fae8e1d240be528d9172e6442c383ae0ce7c9a9f97e11d812e4",
+        "caption_fa": "کارشناس ارشد شرکت در حال نصب الکترونیک سامانهٔ توان روی مکعب‌ماهوارهٔ RAVAN",
+        "caption_en": "BCT senior technician installs power-system electronics on the RAVAN CubeSat",
+        "source": "https://commons.wikimedia.org/wiki/File%3A24Seven-_RAVAN_CubeSat_16-36_EDT_%2826442002332%29.png",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "operations",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/e11a06495b951adeb3a22dd3.webp",
+        "sha256": "e11a06495b951adeb3a22dd35eaa16cf4c91b844b138eefa0f580f2645fd3aa0",
+        "caption_fa": "گذرگاه فضاپیمای مأموریت Pandora در اتاق آزمون خلأ حرارتی شرکت در لافایت، کلرادو",
+        "caption_en": "Pandora spacecraft bus in the thermal-vacuum chamber at Blue Canyon Technologies, Lafayette, Colorado",
+        "source": "https://commons.wikimedia.org/wiki/File%3ANASA%E2%80%99s_Pandora_Mission_Closer_To_Probing_Alien_Atmospheres_%28SVS14754%29.jpeg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "product",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/1dcd78df2208cec3f2ee61af.webp",
+        "sha256": "1dcd78df2208cec3f2ee61afe58f1a2782bf85894fc014dd3cb304cfb6351aae",
+        "caption_fa": "آزمون روشن‌شدن گذرگاه فضاپیمای Pandora در شرکت",
+        "caption_en": "Powered testing of the Pandora spacecraft bus at Blue Canyon Technologies",
+        "source": "https://commons.wikimedia.org/wiki/File%3ANASA%E2%80%99s_Pandora_Mission_Closer_To_Probing_Alien_Atmospheres_%28SVS14754_-_Pandora_bus_power_test%29.jpg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "product",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/5e1bb6c2018c7d59a05a4df3.webp",
+        "sha256": "5e1bb6c2018c7d59a05a4df3b2639766623b4da943d3e3b49e924b299cd21433",
+        "caption_fa": "آزمون بازشدن آرایهٔ خورشیدی Pandora در شرکت",
+        "caption_en": "Pandora solar array deployment test at Blue Canyon Technologies",
+        "source": "https://commons.wikimedia.org/wiki/File%3ANASA%E2%80%99s_Pandora_Mission_Closer_To_Probing_Alien_Atmospheres_%28SVS14754_-_Pandora_solar_panel_deployment_test%29.jpg",
+        "license_claim": "Public domain",
+        "origin": "RASPEHR_MEDIA23_2026-12-12",
+        "status": "VERIFIED",
+        "role": "product",
+        "kind": "photo"
+      }
+    ]
+  }
+}
