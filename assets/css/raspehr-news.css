@@ -1,0 +1,17 @@
+/* RASPEHR F — restrained, lazy related-news cards; scoped to dossier and mission panel. */
+.rsnews-section{margin:17px 0 8px;padding:14px;border-radius:15px;border:1px solid rgba(90,160,172,.33);background:color-mix(in srgb,var(--panel-solid,#10253a) 91%,transparent);color:var(--text,#edf5f9);font-family:inherit;min-width:0;box-sizing:border-box;}
+.rsnews-section[hidden]{display:none!important}
+.rsnews-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.rsnews-head h4{margin:0;font-size:15px;line-height:1.5;font-weight:750}
+.rsnews-head small{font-size:12px;color:var(--muted,#a8bdc7);font-variant-numeric:tabular-nums}
+.rsnews-list{display:grid;gap:10px}
+.rsnews-card{padding:10px 12px;border-radius:10px;background:rgba(107,148,169,.09);border:1px solid rgba(130,170,190,.18);min-width:0}
+.rsnews-article{display:block;color:var(--text,#eaf3f5);font-size:13.5px;line-height:1.75;font-weight:650;overflow-wrap:anywhere;text-decoration:none}
+.rsnews-article:hover,.rsnews-article:focus-visible{color:#35c7cf;text-decoration:underline}
+.rsnews-meta{display:flex;flex-wrap:wrap;gap:7px 13px;align-items:center;margin-top:6px;font-size:11px;color:var(--muted,#a6bbca)}
+.rsnews-reviewed{color:#20ac8e}.rsnews-suggested{color:#d4b469}
+.rsnews-note,.rsnews-coverage,.rsnews-stale{margin:10px 0 0;font-size:11px;line-height:1.8;color:var(--muted,#a5bdcc)}
+.rsnews-stale{color:#e6b85d}.rsnews-more{margin-top:10px;cursor:pointer;padding:8px 10px;border-radius:9px;border:1px solid #477987;color:inherit;background:transparent;font:inherit;font-size:12px}
+.rsnews-more:hover,.rsnews-more:focus-visible{background:rgba(70,140,150,.16)}
+@media(max-width:560px){.rsnews-section{padding:11px;margin:14px 0}.rsnews-card{padding:9px 10px}.rsnews-article{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.rsnews-section *{scroll-behavior:auto}}

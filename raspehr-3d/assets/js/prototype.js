@@ -8,7 +8,9 @@
   let engine;
   let markers;
   let stage3;
+  let tourController=null;
   let selectedEntity;
+  let country3DPrevious=null;
   let localFacility = null;
   let mapNoticeTimer = 0;
   function focusSelectedPlace() {
@@ -30,6 +32,9 @@
   }
 
   function showEntity(row) {
+    if(tourController && tourController.active && !tourController.isNavigating && !tourController.transitioning){
+      tourController.onExternalSelection(row);
+    }
     if(!row){
       selectedEntity=null;
       if(localFacility)localFacility.setSelection(null);
@@ -126,6 +131,13 @@
       });
       localFacility.setMarkers(markers);
       stage3 = new window.RaspehrStage3.Controller(engine,markers,catalog,showEntity);
+      if(window.RaspehrGuidedTours){
+        tourController=new window.RaspehrGuidedTours.GuidedTour({
+          engine,stage3,markers,catalog,
+          getSelection:()=>selectedEntity,
+          beforeStart:()=>{if(country3DPrevious)exitCountry3DMapLens();}
+        });
+      }
       if(window.RaspehrPlaceJourney)window.RaspehrPlaceJourney.connect(catalog, row=>{
         if(!stage3.filtered.some(item=>item.key===row.key)){
           // A deliberate history click may require a different filter. Reuse the
@@ -149,6 +161,63 @@
     });
   }
 
+
+  // Package A2: request a *temporary* country/category view from the
+  // same-origin embedded country dossier; reuse the official Stage 3 explorer.
+  function exitCountry3DMapLens(){
+    const prev=country3DPrevious;country3DPrevious=null;
+    const banner=document.getElementById('raspehrCountry3DLens');if(banner)banner.remove();
+    if(!prev||!stage3)return;
+    stage3.query=prev.query;stage3.country=prev.country;stage3.categories=new Set(prev.categories);
+    stage3.countryLensCategory=null;
+    const search=$('entitySearch'),countrySelect=$('entityCountry');
+    if(search)search.value=prev.query;
+    if(countrySelect)countrySelect.value=prev.country;
+    if($('countryProfileBtn'))$('countryProfileBtn').disabled=!prev.country;
+    stage3.syncCheckboxes();stage3.refreshFilters();
+  }
+  window.RaspehrCountryMapFocus3D=function(country,category){
+    if(!stage3||!markers||!country||!category)return false;
+    const picker=$('entityCountry');
+    let actual=String(country);
+    if(picker){
+      const available=Array.from(picker.options).find(opt=>String(opt.value).toLowerCase()===actual.toLowerCase());
+      if(!available)return false;
+      actual=available.value;
+    }
+    const valid=window.RaspehrEntityData&&window.RaspehrEntityData.CATEGORIES;
+    if(!valid||!Object.prototype.hasOwnProperty.call(valid,category))return false;
+    if(!country3DPrevious)country3DPrevious={query:stage3.query,country:stage3.country,categories:Array.from(stage3.categories)};
+    if(picker)picker.value=actual;
+    if($('countryProfileBtn'))$('countryProfileBtn').disabled=false;
+    $('entitySearch').value='';
+    stage3.query='';stage3.country=actual;stage3.categories=new Set([category]);stage3.countryLensCategory=category;
+    stage3.syncCheckboxes();stage3.refreshFilters();
+    const matches=stage3.filtered||[];
+    if(matches.length){
+      const points=matches.filter(row=>Number.isFinite(row.lat)&&Number.isFinite(row.lon));
+      if(points.length)markers.focus(points[0]);
+    }
+    const sheet=window.RaspehrMobileSheet;
+    if(sheet&&sheet.getState&&sheet.getState().enabled)sheet.setSnap('half');
+    let banner=document.getElementById('raspehrCountry3DLens');
+    if(!banner){
+      banner=document.createElement('div');banner.id='raspehrCountry3DLens';banner.className='raspehr-country-3d-lens';
+      banner.setAttribute('role','status');
+      const label=document.createElement('span');banner.appendChild(label);
+      const dossier=document.createElement('button');dossier.type='button';dossier.textContent='شناسنامه کشور';
+      dossier.addEventListener('click',()=>{if(window.RaspehrStage4&&window.RaspehrStage4.openCountry)window.RaspehrStage4.openCountry();});
+      banner.appendChild(dossier);
+      const reset=document.createElement('button');reset.type='button';reset.textContent='بازگشت به فیلترهای قبلی';
+      reset.addEventListener('click',exitCountry3DMapLens);banner.appendChild(reset);
+      const mount=document.querySelector('.globe-panel');if(mount)mount.appendChild(banner);
+    }
+    const label=banner.querySelector('span');
+    if(label)label.textContent='کاوش '+actual+' · '+(valid[category].fa||category)+' · '+matches.length.toLocaleString('fa-IR')+' مکان';
+    // If this exploration has no matching 3D coordinates, keep the explorer
+    // filter visible rather than pretending a location was found.
+    return true;
+  };
 
   function reportFailure(err) {
     console.error('[RASPEHR / 3D]', err);
@@ -302,6 +371,6 @@
       loader.classList.add('is-hidden');
       if (result.errors && result.errors.length) console.warn('[RASPEHR / 3D] optional texture warnings:', result.errors);
     }).catch(reportFailure);
-    window.addEventListener('pagehide', () => { if(mapNoticeTimer)clearTimeout(mapNoticeTimer); if(localFacility)localFacility.dispose(); if(stage3)stage3.dispose(); if(markers)markers.dispose(); if(engine)engine.dispose(); }, {once:true});
+    window.addEventListener('pagehide', () => { if(tourController)tourController.dispose(); if(mapNoticeTimer)clearTimeout(mapNoticeTimer); if(localFacility)localFacility.dispose(); if(stage3)stage3.dispose(); if(markers)markers.dispose(); if(engine)engine.dispose(); }, {once:true});
   } catch (err) { reportFailure(err); }
 })();

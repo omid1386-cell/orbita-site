@@ -21,7 +21,10 @@
     var styles = embedded ? [
       'assets/css/app.css?_t=20261121-global-launch-browser-step3-4',
       'assets/css/media-gallery.css?v=20261121-stage3-v1',
-      'assets/css/raspehr-profile-host.css?v=20261123-stage4'
+      'assets/css/raspehr-profile-host.css?v=20261123-stage4',
+      'assets/css/raspehr-country-dashboard.css?v=20261211-package-a2-v160',
+      'assets/css/raspehr-relations.css?v=20261211-package-d-v190',
+      'assets/css/raspehr-news.css?v=20261211-package-f-v210'
     ] : [
       'assets/vendor/maplibre-gl.css?v=3',
       'assets/css/app.css?_t=20261121-global-launch-browser-step3-4',
@@ -31,7 +34,11 @@
       'assets/css/raspehr-landing-display-v25.css?v=20261128-landing-display-v25',
       'assets/css/media-gallery.css?v=20261121-stage3-v1',
       'assets/css/raspehr-profile-host.css?v=20261123-stage4',
-      'assets/css/raspehr-stage5-switch.css?v=20261127-ux-v21'
+      'assets/css/raspehr-stage5-switch.css?v=20261127-ux-v21',
+      'assets/css/raspehr-country-dashboard.css?v=20261211-package-a2-v160',
+      'assets/css/mission-bank-c-v180.css?v=20261211-final-v211',
+      'assets/css/raspehr-relations.css?v=20261211-package-d-v190',
+      'assets/css/raspehr-news.css?v=20261211-package-f-v210'
     ];
     if (!embedded) {
       document.write('<link rel="preconnect" href="https://basemaps.cartocdn.com" crossorigin>');
@@ -41,23 +48,29 @@
     }
     styles.forEach(function (href) { document.write('<link rel="stylesheet" href="' + href + '">'); });
     var scripts = embedded ? [
-      'assets/js/app.js?_t=20261210-stage2-dossier-perf-v1',
-      'assets/js/media-bank.js?v=20261121-stage2-v1',
+      'assets/js/app.js?_t=20261211-final-v211',
+      'assets/js/raspehr-country-dashboard.js?v=20261211-package-a2-v160',
+      'assets/js/media-bank.js?v=20261211-refresh-current',
       'assets/js/media-gallery.js?v=20261121-stage3-v1',
-      'assets/js/raspehr-profile-bridge.js?v=20261210-stage2-v1'
+      'assets/js/raspehr-profile-bridge.js?v=20261210-stage2-v1',
+      'assets/js/raspehr-news.js?v=20261211-package-f-v210'
     ] : [
       'assets/js/raspehr-splash.js?v=20261210-stage2-splash-v1',
       'assets/vendor/maplibre-gl.js?v=3',
       'assets/js/raspehr-stage5-state.js?v=20261123-stage5',
-      'assets/js/app.js?_t=20261210-stage2-dossier-perf-v1',
+      'assets/js/app.js?_t=20261211-final-v211',
+      'assets/js/raspehr-country-dashboard.js?v=20261211-package-a2-v160',
       'assets/js/raspehr-stage5-switch.js?v=20261127-ux-v22',
-      'assets/js/media-bank.js?v=20261121-stage2-v1',
+      'assets/js/media-bank.js?v=20261211-refresh-current',
       'assets/js/media-gallery.js?v=20261121-stage3-v1',
       'assets/js/raspehr-profile-bridge.js?v=20261210-stage2-v1',
       'assets/js/upcoming-launch-filters.js?v=20261121-step3-4',
       'assets/js/upcoming-event-display.js?v=20261121-step7',
       'assets/js/upcoming-launch-browser.js?v=20261127-ux-v21',
-      'assets/js/upcoming-landing-browser.js?v=20261128-landing-display-v25'
+      'assets/js/upcoming-landing-browser.js?v=20261128-landing-display-v25',
+      'assets/js/mission-bank-c-v180.js?v=20261211-final-v211',
+      'assets/js/raspehr-relations.js?v=20261211-package-d-v190',
+      'assets/js/raspehr-news.js?v=20261211-package-f-v210'
     ];
     scripts.forEach(function (src) { document.write('<script defer src="' + src + '"><\/script>'); });
   })();
@@ -89,7 +102,7 @@
 <script>
   if (window.RASPEHR_PROFILE_EMBEDDED) document.documentElement.classList.add('raspehr-profile-host');
   window.ORBITA_V = "20261128-stage1-data-v1";
-  window.ORBITA_APP_V = "20261128-stage1-relations-v1";
+  window.ORBITA_APP_V = "20261211-package-d-v190";
   window.ORBITA_CSS_V = "20261114-country-profile-light-contrast-v2-final";
   window.ORBITA_COMPANIES_V = "20261128-stage1-companies-v1";
   window.ORBITA_UPCOMING_GLOBAL_V = "20261121-step3-4";
@@ -132,6 +145,14 @@
 
   <nav class="tabs">
     <button class="tab active" data-view="map"><span data-i18n="tab_map">نقشهٔ جهانی</span></button>
+    <button class="tab rsmb-header-tab" id="raspehrMissionBankBtn" type="button"
+      aria-haspopup="dialog" aria-controls="raspehrMissionBankDialog" aria-expanded="false">
+      <span aria-hidden="true">✦</span><span class="rsmb-entry-label">بانک مأموریت‌ها</span>
+    </button>
+    <button class="tab rsrel-header-tab" id="raspehrRelationsBtn" type="button"
+      aria-haspopup="dialog" aria-controls="raspehrRelationsDialog" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 7.3 10.8 16m5.2-8.7L13.2 16M8.4 6h7.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span class="rsrel-entry-label">شبکه ارتباطات</span>
+    </button>
     <button class="tab upcoming-launch-tab" id="upcomingLandingsBtn" type="button"
       aria-haspopup="dialog" aria-controls="globalLandingDialog" aria-expanded="false">
       <span aria-hidden="true">🛬</span><span>فرودهای پیش‌رو</span>
@@ -283,6 +304,93 @@
 </main>
 
 <!-- World Map is the only main view. -->
+
+<!-- ============ PACKAGE C: SPACE MISSION CATALOGUE ============ -->
+<dialog id="raspehrMissionBankDialog" class="rsmb-dialog" aria-labelledby="rsmb-title">
+  <div class="rsmb-shell">
+    <header class="rsmb-head"><div><span class="rsmb-head-label">RASPEHR / SPACE MISSIONS</span>
+      <h2 id="rsmb-title" data-rsmb-label="title">بانک مأموریت‌های فضایی</h2>
+      <p data-rsmb-label="sub">مأموریت‌ها، پرتاب‌های منتخب تاریخی و برنامه‌های پرتاب</p></div>
+      <button id="rsmb-close" class="rsmb-close" type="button" aria-label="بستن">×</button>
+    </header>
+    <div class="rsmb-timestamp" role="status"><span id="rsmb-snapshot"></span><span id="rsmb-stale" class="rsmb-stale" hidden></span><span id="rsmb-checked"></span><button id="rsmb-refresh" class="rsmb-refresh" type="button">بررسی به‌روزرسانی</button></div>
+    <div id="rsmb-upcomingStrip" class="rsmb-upcoming" aria-label="پرتاب‌های برنامه‌ریزی‌شده"></div>
+    <div class="rsmb-layout">
+      <aside class="rsmb-filters" aria-label="فیلترهای بانک">
+        <h3 data-rsmb-label="filters">فیلترهای بانک</h3>
+        <label class="rsmb-control"><span data-rsmb-label="year">سال</span><select id="rsmb-year"><option value="">همه</option></select></label>
+        <label class="rsmb-control"><span data-rsmb-label="country">کشور یا کد کشور</span><input id="rsmb-country" type="search" autocomplete="off" /></label>
+        <label class="rsmb-control"><span data-rsmb-label="rocket">پرتابگر</span><input id="rsmb-rocket" type="search" autocomplete="off" /></label>
+        <label class="rsmb-control"><span data-rsmb-label="operator">اپراتور</span><input id="rsmb-operator" type="search" autocomplete="off" /></label>
+        <label class="rsmb-control"><span data-rsmb-label="site">پایگاه</span><input id="rsmb-site" type="search" autocomplete="off" /></label>
+        <label class="rsmb-control"><span data-rsmb-label="orbitFilter">مدار یا مقصد</span><select id="rsmb-orbit"><option value="">همه مدارها</option></select></label>
+        <label class="rsmb-control"><span data-rsmb-label="typeFilter">نوع مأموریت</span><select id="rsmb-missionType"><option value="">همه نوع مأموریت‌ها</option></select></label>
+        <label class="rsmb-control"><span data-rsmb-label="status">وضعیت</span><select id="rsmb-status"><option value="">همه</option><option value="success">موفق</option><option value="failure">ناموفق</option><option value="unverified">برنامه‌ریزی‌شده یا تأییدنشده</option></select></label>
+        <label class="rsmb-control"><span data-rsmb-label="sort">مرتب‌سازی</span><select id="rsmb-sort"><option value="newest">جدیدترین تاریخ</option><option value="oldest">قدیمی‌ترین تاریخ</option><option value="near">نزدیک‌ترین زمان آتی</option><option value="name">نام مأموریت</option></select></label>
+        <select id="rsmb-type" hidden><option value="all">all</option><option value="mission">mission</option><option value="historical_launch">history</option><option value="scheduled_launch">schedule</option></select>
+        <button id="rsmb-clear" class="rsmb-clear" type="button" data-rsmb-label="clear">پاک‌کردن فیلترها</button>
+      </aside>
+      <section class="rsmb-results" aria-label="فهرست مأموریت‌ها">
+        <div class="rsmb-tabs" id="rsmb-tabs"></div>
+        <label class="rsmb-search"><input id="rsmb-search" type="search" autocomplete="off" aria-label="جستجوی مأموریت" placeholder="جستجو…" /></label>
+        <div class="rsmb-list-head"><span data-rsmb-label="counts">پوشش داده</span><strong id="rsmb-count" class="rsmb-count">—</strong></div>
+        <div class="rsmb-list" id="rsmb-list" aria-live="polite"></div>
+        <button id="rsmb-more" class="rsmb-more" type="button" hidden>موارد بیشتر</button>
+      </section>
+      <section id="rsmb-detail" class="rsmb-detail" aria-label="جزئیات مأموریت"><div id="rsmb-detail-body"></div></section>
+    </div>
+    <footer class="rsmb-footer" id="rsmb-notice"></footer>
+    <div id="rsmb-loading" class="rsmb-loading" role="status" hidden>در حال دریافت…</div>
+  </div>
+</dialog>
+
+<!-- ============ PACKAGE D: DOCUMENTED RELATIONSHIP NETWORK ============ -->
+<dialog id="raspehrRelationsDialog" class="rsrel-dialog" aria-labelledby="rsrel-title">
+  <div class="rsrel-shell">
+    <header class="rsrel-head">
+      <div class="rsrel-head-copy">
+        <span class="rsrel-kicker">RASPEHR / NETWORK INTELLIGENCE</span>
+        <h2 id="rsrel-title">شبکه ارتباطی صنعت فضایی</h2>
+        <p id="rsrel-subtitle">کاوش ارتباطات مستند میان سازمان‌ها، شرکت‌ها، مأموریت‌ها و پایگاه‌ها</p>
+      </div>
+      <button id="rsrel-close" class="rsrel-close" type="button" aria-label="بستن شبکه">×</button>
+    </header>
+    <div class="rsrel-summary" role="status">
+      <div class="rsrel-stat"><strong id="rsrel-node-count">—</strong><span id="rsrel-node-label">موجودیت</span></div>
+      <div class="rsrel-stat"><strong id="rsrel-edge-count">—</strong><span id="rsrel-edge-label">رابطه</span></div>
+      <div class="rsrel-stat"><strong id="rsrel-source-count">—</strong><span id="rsrel-source-label">رابطه دارای منبع بیرونی</span></div>
+      <p id="rsrel-coverage" class="rsrel-coverage"></p>
+    </div>
+    <div class="rsrel-controls">
+      <label class="rsrel-search"><span aria-hidden="true">⌕</span><input id="rsrel-search" type="search" autocomplete="off" placeholder="جستجوی شرکت، سازمان، مأموریت یا پایگاه…" /></label>
+      <label class="rsrel-select-wrap"><span id="rsrel-kind-label">نوع موجودیت</span><select id="rsrel-kind">
+        <option value="">همه انواع</option><option value="map_entity">بازیگران و مراکز</option><option value="mission">مأموریت‌ها</option><option value="launch_site">پایگاه‌های پرتاب</option><option value="product">محصولات</option><option value="facility">تأسیسات</option><option value="service">خدمات</option><option value="vehicle">وسایل فضایی</option>
+      </select></label>
+      <label class="rsrel-select-wrap"><span id="rsrel-relation-label">نوع ارتباط</span><select id="rsrel-relation"><option value="">همه ارتباط‌ها</option></select></label>
+    </div>
+    <div class="rsrel-layout">
+      <aside class="rsrel-list-pane" aria-label="فهرست موجودیت‌های شبکه">
+        <div class="rsrel-list-heading"><strong id="rsrel-list-title">موجودیت‌های شبکه</strong><span id="rsrel-list-count">—</span></div>
+        <div id="rsrel-node-list" class="rsrel-node-list" aria-live="polite"></div>
+      </aside>
+      <main class="rsrel-detail-pane">
+        <div id="rsrel-selected" class="rsrel-selected"><div class="rsrel-empty"><span>⌘</span><strong>یک موجودیت را انتخاب کنید</strong><p>ارتباطات مستقیم و منابع هر رابطه در این بخش نمایش داده می‌شود.</p></div></div>
+        <section class="rsrel-visual-section">
+          <div class="rsrel-section-head"><strong id="rsrel-graph-title">نمای شبکه</strong><span id="rsrel-graph-note">نمایش ارتباطات مستقیم موجودیت انتخاب‌شده</span></div>
+          <div class="rsrel-visual-wrap"><svg id="rsrel-graph-svg" viewBox="0 0 720 430" role="img" aria-label="نمودار ارتباطات"></svg></div>
+          <div class="rsrel-legend"><span><i class="rsrel-legend-line external"></i><b id="rsrel-legend-external">رابطه با منبع بیرونی</b></span><span><i class="rsrel-legend-line catalogue"></i><b id="rsrel-legend-catalogue">پیوند ثبت‌شده در بانک مأموریت‌ها</b></span></div>
+          <p id="rsrel-visual-caption" class="rsrel-visual-caption"></p>
+        </section>
+        <section class="rsrel-edges-section">
+          <div class="rsrel-section-head"><strong id="rsrel-edges-title">جزئیات ارتباط‌ها</strong><span id="rsrel-edge-list-count">—</span></div>
+          <div id="rsrel-edge-list" class="rsrel-edge-list"></div>
+        </section>
+      </main>
+    </div>
+    <footer class="rsrel-footer"><span id="rsrel-footer-note">این شبکه گزیده است و پوشش کامل روابط صنعت فضایی جهان را ادعا نمی‌کند.</span><span id="rsrel-load-state" role="status"></span></footer>
+    <div id="rsrel-loading" class="rsrel-loading" role="status" hidden>در حال بارگذاری شبکه…</div>
+  </div>
+</dialog>
 
 <!-- ============ WORLDWIDE UPCOMING LAUNCHES ============ -->
 <dialog id="globalLaunchDialog" class="global-launch-dialog launch-mission-dialog" aria-labelledby="globalLaunchTitle" aria-describedby="globalLaunchIntro">

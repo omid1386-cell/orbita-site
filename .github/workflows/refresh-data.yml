@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: refresh-data
+  group: raspehr-mission-data-refresh
   cancel-in-progress: false
 
 jobs:
@@ -57,11 +57,24 @@ jobs:
           node tests/site_stats.test.cjs
           node tests/recovery.test.cjs
 
+      - name: Rebuild consolidated mission catalogue from validated local data
+        run: |
+          python tools/build_mission_bank.py --apply
+          python -m unittest discover -s tools -p 'test_mission_bank.py' -v
+          python -m unittest discover -s tools -p 'test_mission_bank_c2.py' -v
+      - name: Record observed LL2 launch time adjustments (no guessed history)
+        run: |
+          python tools/record_launch_changes.py --apply
+          python -m unittest discover -s tools -p 'test_launch_schedule_history.py' -v
+      - name: Rebuild relationship network from reviewed links and refreshed catalogue
+        run: |
+          python tools/build_relations_graph.py --apply
+          python -m unittest discover -s tools -p 'test_relations_graph.py' -v
       - name: Publish validated data only if changed
         run: |
           git config user.name 'orbita-refresh-bot'
           git config user.email 'orbita-refresh-bot@users.noreply.github.com'
-          git add data/upcoming.json data/upcoming_landings.json data/sites.json data/site_history_state.json
+          git add data/upcoming.json data/upcoming_landings.json data/sites.json data/site_history_state.json data/mission_bank_v1.json data/launch_schedule_history_v1.json data/verified_relations.json data/verified_relations_index.json
           if git diff --cached --quiet; then
             echo 'No data changes to commit.'
           else

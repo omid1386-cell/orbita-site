@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "espash",
+      "name": "اسپاش",
+      "feed_url": "https://espash.ir/feed/",
+      "domains": ["espash.ir", "www.espash.ir"],
+      "enabled": true,
+      "note": "WordPress RSS address candidate; reachability must be verified when GitHub Actions first runs. No news items are invented if unreachable."
+    }
+  ]
+}

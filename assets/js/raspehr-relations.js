@@ -1,0 +1,247 @@
+/* RASPEHR Package D — evidence-aware relationship explorer. */
+(function (global) {
+  'use strict';
+  if (global.RASPEHR_PROFILE_EMBEDDED) return;
+  const doc = global.document;
+  const el = id => doc.getElementById(id);
+  const dialog = el('raspehrRelationsDialog');
+  const trigger = el('raspehrRelationsBtn');
+  if (!dialog || !trigger) return;
+  const state = { graph:null, promise:null, selected:'', query:'', kind:'', relation:'', lastFocus:null, nodeById:new Map(), edgesByNode:new Map() };
+  const T = {
+    fa:{title:'شبکه ارتباطی صنعت فضایی',subtitle:'کاوش ارتباطات مستند میان سازمان‌ها، شرکت‌ها، مأموریت‌ها و پایگاه‌ها',search:'جستجوی شرکت، سازمان، مأموریت یا پایگاه…',
+      allKinds:'همه انواع',allRelations:'همه ارتباط‌ها',kind:'نوع موجودیت',relation:'نوع ارتباط',list:'موجودیت‌های شبکه',entities:'موجودیت',links:'رابطه',external:'رابطه دارای منبع بیرونی',
+      map_entity:'بازیگر یا مرکز',mission:'مأموریت',launch_site:'پایگاه پرتاب',product:'محصول',facility:'تأسیسات',service:'خدمت',vehicle:'وسیله فضایی',
+      select:'یک موجودیت را انتخاب کنید',selectHint:'ارتباطات مستقیم و منشأ هر پیوند در این بخش نمایش داده می‌شود.',visual:'نمای شبکه',visualNote:'نمایش ارتباطات مستقیم موجودیت انتخاب‌شده',edges:'جزئیات ارتباط‌ها',externalLine:'رابطه با منبع بیرونی',catalogueLine:'پیوند ثبت‌شده در بانک مأموریت‌ها',
+      externalSource:'منبع رسمی یا سازمانی',catalogueSource:'ثبت‌شده در بانک مأموریت‌های رسپهر',catalogueWarning:'این پیوند از فیلد بانک مأموریت‌ها استخراج شده و به‌تنهایی تأیید مستقل بیرونی، همکاری یا مالکیت را ثابت نمی‌کند.',
+      source:'منبع رابطه',sourceRecord:'بازکردن رکورد مبنا',scope:'دامنه رابطه',checked:'تاریخ بررسی',openDossier:'بازکردن شناسنامه',openMission:'بازکردن رکورد مأموریت',openSite:'بازکردن شناسنامه پایگاه',openNetwork:'کاوش این موجودیت',
+      noResults:'موجودیتی با این معیارها پیدا نشد.',noEdges:'برای این موجودیت هنوز رابطه‌ای ثبت نشده است.',loading:'در حال بارگذاری شبکه ارتباطات…',error:'بارگذاری شبکه ممکن نشد.',retry:'تلاش دوباره',
+      coverage:'این شبکه گزیده است و پوشش کامل روابط صنعت فضایی جهان را ادعا نمی‌کند.',showing:'نمایش',of:'از',inGraph:'در نمودار؛ همه روابط در فهرست زیر آمده‌اند.',
+      relationLabels:{manufactures:'تولید می‌کند',installed_on:'روی آن نصب شده',built_satellite:'سازنده ماهواره',operates_service:'بهره‌بردار خدمت',manufactures_operates:'تولید و بهره‌برداری',gnc_development:'توسعه هدایت، ناوبری و کنترل',spacecraft_bus_supplier:'تأمین‌کننده باس فضاپیما',experiment_contributor:'مشارکت در آزمایش',mission_collaborator:'همکار مأموریت',research_mission:'مأموریت پژوهشی',institutional_facility:'تأسیسات وابسته به سازمان',ground_network_member:'عضو شبکه زمینی',remote_station_control:'کنترل ایستگاه از راه دور',mission_tested:'آزمون مأموریت در تأسیسات',ground_support:'پشتیبانی زمینی',mission_control:'کنترل مأموریت',documented_launch_service:'خدمت پرتاب مستند',operated_by_or_related_to:'مرتبط با بهره‌بردار',hosts_operational_facility:'میزبانی تأسیسات عملیاتی',associated_subfacility:'زیرتأسیسات مرتبط',operator_listed_in_record:'اپراتور درج‌شده در رکورد',site_listed_in_record:'پایگاه درج‌شده در رکورد'},
+      scopeLabels:{documented:'رابطه مستند',flight_documented:'مستند به سابقه پرواز',mission_role:'نقش در مأموریت',historical_project:'پروژه تاریخی',historical_test:'آزمون تاریخی',operational_vehicle:'وسیله عملیاتی',operational_role_public:'نقش عملیاتی اعلام‌شده',documented_association_not_ownership_claim:'ارتباط مستند؛ نه ادعای مالکیت',single_launch_2026:'یک خدمت پرتاب ثبت‌شده در ۲۰۲۶',same_headquarters_campus_no_separate_map_marker:'هم‌مکانی در پردیس؛ بدون نشانگر مستقل',operational_subfacility_not_independent_site:'زیرتأسیسات عملیاتی؛ نه پایگاه مستقل',documented_parent_organization:'سازمان مادر ثبت‌شده',catalogue_operator_field_not_independent_external_verification:'فیلد اپراتور در بانک رسپهر؛ بدون تأیید مستقل بیرونی',catalogue_site_field_not_pad_level_verification:'پایگاه درج‌شده در رکورد؛ نه تأیید سکوی دقیق'}},
+    en:{title:'Space Industry Relationship Network',subtitle:'Explore documented links between organizations, companies, missions and launch sites',search:'Search company, agency, mission or launch site…',
+      allKinds:'All entity types',allRelations:'All relationships',kind:'Entity type',relation:'Relationship type',list:'Network entities',entities:'entities',links:'relationships',external:'externally sourced links',
+      map_entity:'Actor or facility',mission:'Mission',launch_site:'Launch site',product:'Product',facility:'Facility',service:'Service',vehicle:'Space vehicle',
+      select:'Select an entity',selectHint:'Direct connections and the provenance of each link will appear here.',visual:'Network view',visualNote:'Direct connections of the selected entity',edges:'Relationship details',externalLine:'Externally sourced relationship',catalogueLine:'Mission-catalogue association',
+      externalSource:'Official or institutional source',catalogueSource:'Recorded in the RASPEHR mission catalogue',catalogueWarning:'This link is derived from a mission-catalogue field and does not independently prove an external fact, collaboration or ownership.',
+      source:'Relationship source',sourceRecord:'Open source record',scope:'Relationship scope',checked:'Checked',openDossier:'Open dossier',openMission:'Open mission record',openSite:'Open launch-site dossier',openNetwork:'Explore this entity',
+      noResults:'No entity matches these filters.',noEdges:'No relationships are currently recorded for this entity.',loading:'Loading relationship network…',error:'Unable to load the relationship network.',retry:'Retry',
+      coverage:'This is a selected network, not a complete map of global space-industry relationships.',showing:'Showing',of:'of',inGraph:'in the diagram; all links are listed below.',
+      relationLabels:{manufactures:'Manufactures',installed_on:'Installed on',built_satellite:'Built satellite',operates_service:'Operates service',manufactures_operates:'Manufactures and operates',gnc_development:'GNC development',spacecraft_bus_supplier:'Spacecraft bus supplier',experiment_contributor:'Experiment contributor',mission_collaborator:'Mission collaborator',research_mission:'Research mission',institutional_facility:'Institutional facility',ground_network_member:'Ground network member',remote_station_control:'Remote station control',mission_tested:'Mission tested at facility',ground_support:'Ground support',mission_control:'Mission control',documented_launch_service:'Documented launch service',operated_by_or_related_to:'Associated with operator',hosts_operational_facility:'Hosts operational facility',associated_subfacility:'Associated subfacility',operator_listed_in_record:'Operator listed in record',site_listed_in_record:'Site listed in record'},
+      scopeLabels:{documented:'Documented link',flight_documented:'Flight-documented',mission_role:'Mission role',historical_project:'Historical project',historical_test:'Historical test',operational_vehicle:'Operational vehicle',operational_role_public:'Publicly documented operational role',documented_association_not_ownership_claim:'Documented association; not an ownership claim',single_launch_2026:'One recorded launch service in 2026',same_headquarters_campus_no_separate_map_marker:'Same headquarters campus; no separate marker',operational_subfacility_not_independent_site:'Operational subfacility; not an independent site',documented_parent_organization:'Documented parent organization',catalogue_operator_field_not_independent_external_verification:'RASPEHR catalogue operator field; not independently verified externally',catalogue_site_field_not_pad_level_verification:'Site listed in record; not exact-pad verification'}},
+    ar:{title:'شبكة علاقات صناعة الفضاء',subtitle:'استكشاف الروابط الموثقة بين المؤسسات والشركات والمهام ومواقع الإطلاق',search:'ابحث عن شركة أو وكالة أو مهمة أو موقع إطلاق…',
+      allKinds:'جميع أنواع الكيانات',allRelations:'جميع العلاقات',kind:'نوع الكيان',relation:'نوع العلاقة',list:'كيانات الشبكة',entities:'كيان',links:'علاقة',external:'روابط بمصادر خارجية',
+      map_entity:'جهة أو منشأة',mission:'مهمة',launch_site:'موقع إطلاق',product:'منتج',facility:'منشأة',service:'خدمة',vehicle:'مركبة فضائية',
+      select:'اختر كياناً',selectHint:'ستظهر هنا الروابط المباشرة ومصدر كل ارتباط.',visual:'عرض الشبكة',visualNote:'الروابط المباشرة للكيان المحدد',edges:'تفاصيل العلاقات',externalLine:'علاقة بمصدر خارجي',catalogueLine:'ارتباط مسجل في فهرس المهام',
+      externalSource:'مصدر رسمي أو مؤسسي',catalogueSource:'مسجل في فهرس رسپهر للمهام',catalogueWarning:'هذا الرابط مستمد من حقل في فهرس المهام ولا يثبت وحده حقيقة خارجية أو تعاوناً أو ملكية بشكل مستقل.',
+      source:'مصدر العلاقة',sourceRecord:'فتح سجل المصدر',scope:'نطاق العلاقة',checked:'تاريخ المراجعة',openDossier:'فتح الملف',openMission:'فتح سجل المهمة',openSite:'فتح ملف موقع الإطلاق',openNetwork:'استكشاف هذا الكيان',
+      noResults:'لا توجد كيانات تطابق هذه المرشحات.',noEdges:'لا توجد علاقات مسجلة لهذا الكيان حالياً.',loading:'جار تحميل شبكة العلاقات…',error:'تعذر تحميل شبكة العلاقات.',retry:'إعادة المحاولة',
+      coverage:'هذه شبكة مختارة وليست خريطة كاملة لعلاقات صناعة الفضاء العالمية.',showing:'عرض',of:'من',inGraph:'في الرسم؛ وتظهر جميع الروابط في القائمة أدناه.',
+      relationLabels:{manufactures:'يصنّع',installed_on:'مثبّت على',built_satellite:'صنع القمر الصناعي',operates_service:'يشغّل الخدمة',manufactures_operates:'يصنّع ويشغّل',gnc_development:'تطوير التوجيه والملاحة والتحكم',spacecraft_bus_supplier:'مورّد هيكل المركبة',experiment_contributor:'مساهم في التجربة',mission_collaborator:'متعاون في المهمة',research_mission:'مهمة بحثية',institutional_facility:'منشأة مؤسسية',ground_network_member:'عضو في الشبكة الأرضية',remote_station_control:'التحكم بالمحطة عن بُعد',mission_tested:'اختبار المهمة في المنشأة',ground_support:'دعم أرضي',mission_control:'مركز التحكم بالمهمة',documented_launch_service:'خدمة إطلاق موثقة',operated_by_or_related_to:'مرتبط بالمشغّل',hosts_operational_facility:'يستضيف منشأة تشغيلية',associated_subfacility:'منشأة فرعية مرتبطة',operator_listed_in_record:'المشغّل المذكور في السجل',site_listed_in_record:'الموقع المذكور في السجل'},
+      scopeLabels:{documented:'رابط موثق',flight_documented:'موثق بسجل رحلة',mission_role:'دور في المهمة',historical_project:'مشروع تاريخي',historical_test:'اختبار تاريخي',operational_vehicle:'مركبة تشغيلية',operational_role_public:'دور تشغيلي معلن',documented_association_not_ownership_claim:'ارتباط موثق وليس ادعاء ملكية',single_launch_2026:'خدمة إطلاق مسجلة واحدة في 2026',same_headquarters_campus_no_separate_map_marker:'في الحرم نفسه دون علامة مستقلة',operational_subfacility_not_independent_site:'منشأة فرعية تشغيلية وليست موقعاً مستقلاً',documented_parent_organization:'جهة أم موثقة',catalogue_operator_field_not_independent_external_verification:'حقل المشغّل في فهرس رسپهر دون تحقق خارجي مستقل',catalogue_site_field_not_pad_level_verification:'الموقع المذكور في السجل وليس تحققاً من المنصة الدقيقة'}}
+  };
+  function lang(){const v=(doc.documentElement.lang||'fa').toLowerCase();return T[v]?v:'fa';}
+  function t(key){return T[lang()][key]||T.en[key]||key;}
+  function clean(v){return v==null?'':String(v).trim();}
+  function norm(v){return clean(v).toLowerCase().replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/[\u064b-\u065f\u0670]/g,'').replace(/[۰-۹]/g,c=>String('۰۱۲۳۴۵۶۷۸۹'.indexOf(c))).replace(/[٠-٩]/g,c=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(c))).replace(/[\s\u200c_-]+/g,' ').trim();}
+  function nodeName(n){return clean(n?.[lang()]||n?.en||n?.fa||n?.id);}
+  function nodeKind(n){return t(n?.kind||'');}
+  function categoryName(category){
+    const names={fa:{launch:'شرکت پرتاب',propulsion:'پیشرانش',agency:'سازمان فضایی',satmaker:'سازنده ماهواره',components:'قطعات و زیرسامانه‌ها',payloads:'محموله‌ها',ground_services:'خدمات زمینی',inspace_services:'خدمات مداری',university_space:'دانشگاه و آزمایشگاه',test_facility:'تأسیسات آزمون',ground_station:'ایستگاه زمینی',mission_control:'کنترل مأموریت'},
+      en:{launch:'Launch provider',propulsion:'Propulsion',agency:'Space agency',satmaker:'Satellite manufacturer',components:'Components',payloads:'Payloads',ground_services:'Ground services',inspace_services:'In-space services',university_space:'University / lab',test_facility:'Test facility',ground_station:'Ground station',mission_control:'Mission control'},
+      ar:{launch:'مزود إطلاق',propulsion:'الدفع',agency:'وكالة فضاء',satmaker:'مصنّع أقمار صناعية',components:'المكونات',payloads:'الحمولات',ground_services:'الخدمات الأرضية',inspace_services:'الخدمات المدارية',university_space:'جامعة / مختبر',test_facility:'منشأة اختبار',ground_station:'محطة أرضية',mission_control:'مركز تحكم المهمة'}};
+    return (names[lang()]||names.en)[category]||category||'';
+  }
+  function relationName(type){return T[lang()].relationLabels?.[type]||T.en.relationLabels[type]||type;}
+  function scopeName(scope){return T[lang()].scopeLabels?.[scope]||T.en.scopeLabels[scope]||scope||'';}
+  function sourceLabel(edge){return edge.source_kind==='catalogue_record'?t('catalogueSource'):t('externalSource');}
+  function nodeDegree(id){return (state.edgesByNode.get(id)||[]).length;}
+  function validateGraph(graph){
+    if(!graph||(graph.schema_version!==2)||!Array.isArray(graph.nodes)||!Array.isArray(graph.edges))throw new Error('Invalid relation graph schema');
+    const ids=new Set(), edgeIds=new Set();
+    graph.nodes.forEach(n=>{if(!n?.id||ids.has(n.id))throw new Error('Duplicate node ID');ids.add(n.id);});
+    graph.edges.forEach(e=>{if(!e?.id||edgeIds.has(e.id)||!ids.has(e.from_id)||!ids.has(e.to_id))throw new Error('Invalid edge endpoints');edgeIds.add(e.id);
+      if(e.source_kind==='catalogue_record'){if(!e.source_ref||!e.source_mission_id)throw new Error('Catalogue source missing');}
+      else if(!/^https:\/\//.test(e.source_url||''))throw new Error('External source missing');});
+    return graph;
+  }
+  async function loadGraph(){
+    if(state.graph)return state.graph;
+    if(state.promise)return state.promise;
+    if(global.RASPEHR_RELATIONS_GRAPH){try{state.graph=validateGraph(global.RASPEHR_RELATIONS_GRAPH);indexGraph();return state.graph;}catch(e){console.warn('[RASPEHR D] shared graph invalid',e);}}
+    state.promise=global.fetch('data/verified_relations.json?v='+encodeURIComponent(global.ORBITA_APP_V||'d-v190'),{cache:'no-store'})
+      .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
+      .then(g=>{state.graph=validateGraph(g);global.RASPEHR_RELATIONS_GRAPH=state.graph;indexGraph();return state.graph;})
+      .finally(()=>{state.promise=null;});
+    return state.promise;
+  }
+  function indexGraph(){
+    state.nodeById=new Map();state.edgesByNode=new Map();
+    state.graph.nodes.forEach(n=>state.nodeById.set(n.id,n));
+    state.graph.edges.forEach(e=>{[e.from_id,e.to_id].forEach(id=>{if(!state.edgesByNode.has(id))state.edgesByNode.set(id,[]);state.edgesByNode.get(id).push(e);});});
+  }
+  function setText(id,value){const e=el(id);if(e)e.textContent=value==null?'':String(value);}
+  function make(tag,cls,text){const e=doc.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+  function clear(node){while(node.firstChild)node.removeChild(node.firstChild);}
+  function currentEdges(nodeId){let edges=(state.edgesByNode.get(nodeId)||[]).slice();if(state.relation)edges=edges.filter(e=>e.relation_type===state.relation);return edges;}
+  function filteredNodes(){
+    const q=norm(state.query), out=[];
+    state.graph.nodes.forEach(n=>{
+      if(state.kind&&n.kind!==state.kind)return;
+      const edges=state.edgesByNode.get(n.id)||[];
+      if(state.relation&&!edges.some(e=>e.relation_type===state.relation))return;
+      if(q&&!norm([n.id,n.fa,n.en,n.ar,n.category,n.country,n.catalogue_operator,n.catalogue_rocket].join(' ')).includes(q))return;
+      out.push(n);
+    });
+    out.sort((a,b)=>nodeDegree(b.id)-nodeDegree(a.id)||nodeName(a).localeCompare(nodeName(b),lang()));
+    return out;
+  }
+  function renderSummary(){
+    const g=state.graph, external=g.edges.filter(e=>e.source_kind!=='catalogue_record').length;
+    setText('rsrel-node-count',g.nodes.length.toLocaleString(lang()));setText('rsrel-edge-count',g.edges.length.toLocaleString(lang()));setText('rsrel-source-count',external.toLocaleString(lang()));
+    setText('rsrel-node-label',t('entities'));setText('rsrel-edge-label',t('links'));setText('rsrel-source-label',t('external'));
+    const notice=g.coverage_notice?.[lang()]||g.coverage_notice?.fa||t('coverage');setText('rsrel-coverage',notice);setText('rsrel-footer-note',notice);
+  }
+  function renderKindOptions(){
+    const select=el('rsrel-kind'), selected=state.kind;clear(select);
+    const opts=[['',t('allKinds')],['map_entity',t('map_entity')],['mission',t('mission')],['launch_site',t('launch_site')],['product',t('product')],['facility',t('facility')],['service',t('service')],['vehicle',t('vehicle')]];
+    opts.forEach(([v,label])=>{const o=make('option','',label);o.value=v;select.appendChild(o);});select.value=selected;
+    setText('rsrel-kind-label',t('kind'));
+  }
+  function renderRelationOptions(){
+    const select=el('rsrel-relation'), selected=state.relation;clear(select);
+    const first=make('option','',t('allRelations'));first.value='';select.appendChild(first);
+    const types=[...new Set(state.graph.edges.map(e=>e.relation_type))].sort((a,b)=>relationName(a).localeCompare(relationName(b),lang()));
+    types.forEach(type=>{const o=make('option','',relationName(type));o.value=type;select.appendChild(o);});select.value=selected;
+    setText('rsrel-relation-label',t('relation'));
+  }
+  function renderNodeList(){
+    const list=el('rsrel-node-list');clear(list);const rows=filteredNodes();
+    setText('rsrel-list-title',t('list'));setText('rsrel-list-count',rows.length.toLocaleString(lang()));
+    if(!rows.length){list.appendChild(make('p','rsrel-error',t('noResults')));return;}
+    rows.forEach(n=>{
+      const b=make('button','rsrel-node');b.type='button';b.dataset.nodeId=n.id;b.setAttribute('aria-pressed',String(n.id===state.selected));
+      const name=make('strong','',nodeName(n));const count=make('span','rsrel-node-count',nodeDegree(n.id).toLocaleString(lang()));
+      const meta=make('small','',nodeKind(n)+(n.category?' · '+categoryName(n.category):''));b.append(name,count,meta);b.addEventListener('click',()=>selectNode(n.id));list.appendChild(b);
+    });
+  }
+  function addAction(container,label,cls,handler){const b=make('button','rsrel-action'+(cls?' '+cls:''),label);b.type='button';b.addEventListener('click',handler);container.appendChild(b);return b;}
+  function openDossier(n){
+    close();
+    if(n.kind==='map_entity'&&typeof global.openDetailById==='function')global.openDetailById(n.id,n.category);
+    else if(n.kind==='launch_site'&&typeof global.openDetailById==='function')global.openDetailById(n.site_id||n.id.replace(/^site:/,''),'site');
+  }
+  function openMission(id){
+    close();
+    global.setTimeout(()=>global.postMessage({channel:'RASPEHR_MISSION_BANK_C',action:'open',id:id},global.location.origin),30);
+  }
+  function renderSelected(){
+    const box=el('rsrel-selected');clear(box);const n=state.nodeById.get(state.selected);
+    if(!n){const empty=make('div','rsrel-empty');empty.append(make('span','','⌘'),make('strong','',t('select')),make('p','',t('selectHint')));box.appendChild(empty);return;}
+    const head=make('div','rsrel-selected-head');const copy=make('div','');copy.appendChild(make('h3','',nodeName(n)));
+    if(n.en&&n.en!==nodeName(n))copy.appendChild(make('p','rsrel-selected-en',n.en));head.appendChild(copy);box.appendChild(head);
+    const badges=make('div','rsrel-badges');badges.appendChild(make('span','rsrel-badge',nodeKind(n)));
+    if(n.category)badges.appendChild(make('span','rsrel-badge',n.category));
+    if(n.catalogue_record)badges.appendChild(make('span','rsrel-badge catalogue',t('catalogueSource')));
+    badges.appendChild(make('span','rsrel-badge',nodeDegree(n.id).toLocaleString(lang())+' '+t('links')));box.appendChild(badges);
+    const actions=make('div','rsrel-actions');
+    if(n.kind==='map_entity'||n.kind==='launch_site')addAction(actions,n.kind==='launch_site'?t('openSite'):t('openDossier'),'primary',()=>openDossier(n));
+    if(n.kind==='mission'&&n.catalogue_id)addAction(actions,t('openMission'),'primary',()=>openMission(n.catalogue_id));
+    if(n.kind==='mission')addAction(actions,t('openNetwork'),'',()=>selectNode(n.id));
+    box.appendChild(actions);
+    const recordedOperators=currentEdges(n.id).filter(e=>e.relation_type==='operator_listed_in_record').map(e=>state.nodeById.get(e.from_id===n.id?e.to_id:e.from_id)).filter(Boolean);
+    if(recordedOperators.length)box.appendChild(make('p','rsrel-visual-caption',(lang()==='fa'?'اپراتورهای درج‌شده: ':lang()==='ar'?'المشغّلون المذكورون: ':'Operators listed: ')+recordedOperators.map(nodeName).join('، ')));
+    if(n.catalogue_site_id){const siteNode=state.nodeById.get('site:'+n.catalogue_site_id);if(siteNode)box.appendChild(make('p','rsrel-visual-caption',(lang()==='fa'?'پایگاه درج‌شده: ':lang()==='ar'?'موقع الإطلاق المذكور: ':'Site listed: ')+nodeName(siteNode)));}
+
+  }
+  function svgEl(tag,attrs,text){const e=doc.createElementNS('http://www.w3.org/2000/svg',tag);Object.keys(attrs||{}).forEach(k=>e.setAttribute(k,attrs[k]));if(text!=null)e.textContent=text;return e;}
+  function colorFor(n){if(n.kind==='map_entity')return '#28a7b7';if(n.kind==='mission')return '#d9a94f';if(n.kind==='launch_site')return '#57a889';if(n.kind==='product')return '#8d83c8';if(n.kind==='facility')return '#c48b56';if(n.kind==='vehicle')return '#8798a5';return '#4c9cc0';}
+  function shortLabel(s,max){s=clean(s);return s.length>max?s.slice(0,max-1)+'…':s;}
+  function renderGraph(){
+    const svg=el('rsrel-graph-svg');clear(svg);const n=state.nodeById.get(state.selected);if(!n)return;
+    const edges=currentEdges(n.id), neighbors=edges.map(e=>({edge:e,id:e.from_id===n.id?e.to_id:e.from_id,node:state.nodeById.get(e.from_id===n.id?e.to_id:e.from_id)})).filter(x=>x.node);
+    const shown=neighbors.slice(0,8), cx=360,cy=205,rx=240,ry=132;
+    function nodeAngle(i,count){return count===2?Math.PI*i:(-Math.PI/2)+(Math.PI*2*i/Math.max(count,1));}
+    shown.forEach((item,i)=>{
+      const a=nodeAngle(i,shown.length);const x=cx+Math.cos(a)*rx,y=cy+Math.sin(a)*ry;
+      svg.appendChild(svgEl('line',{x1:cx,y1:cy,x2:x,y2:y,class:'rsrel-svg-edge'+(item.edge.source_kind==='catalogue_record'?' catalogue':'')}));
+    });
+    const center=svgEl('g',{class:'rsrel-svg-node rsrel-svg-center'});center.appendChild(svgEl('circle',{cx,cy,r:52}));center.appendChild(svgEl('text',{x:cx,y:cy+4},shortLabel(nodeName(n),18)));center.appendChild(svgEl('title',{},nodeName(n)));svg.appendChild(center);
+    shown.forEach((item,i)=>{
+      const a=nodeAngle(i,shown.length);const x=cx+Math.cos(a)*rx,y=cy+Math.sin(a)*ry;
+      const g=svgEl('g',{class:'rsrel-svg-node',tabindex:'0',role:'button','aria-label':nodeName(item.node)});
+      g.appendChild(svgEl('circle',{cx:x,cy:y,r:29,fill:colorFor(item.node)}));
+      g.appendChild(svgEl('text',{x,y:y+45},shortLabel(nodeName(item.node),19)));
+      g.appendChild(svgEl('title',{},nodeName(item.node)+' — '+relationName(item.edge.relation_type)));
+      g.addEventListener('click',()=>selectNode(item.id));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selectNode(item.id);}});svg.appendChild(g);
+    });
+    setText('rsrel-graph-title',t('visual'));setText('rsrel-graph-note',t('visualNote'));setText('rsrel-legend-external',t('externalLine'));setText('rsrel-legend-catalogue',t('catalogueLine'));
+    setText('rsrel-visual-caption',t('showing')+' '+shown.length+' '+t('of')+' '+neighbors.length+' '+t('inGraph'));
+  }
+  function renderEdges(){
+    const list=el('rsrel-edge-list');clear(list);const n=state.nodeById.get(state.selected);if(!n){setText('rsrel-edge-list-count','—');return;}
+    const edges=currentEdges(n.id);setText('rsrel-edge-list-count',edges.length.toLocaleString(lang()));
+    if(!edges.length){list.appendChild(make('p','rsrel-error',t('noEdges')));return;}
+    edges.forEach(edge=>{
+      const otherId=edge.from_id===n.id?edge.to_id:edge.from_id,other=state.nodeById.get(otherId);if(!other)return;
+      const card=make('article','rsrel-edge-card');card.appendChild(make('h4','',relationName(edge.relation_type)));
+      card.appendChild(make('p','',edge[lang()]||edge.fa||edge.en||''));
+      const meta=make('div','rsrel-edge-meta');meta.appendChild(make('span','rsrel-edge-source'+(edge.source_kind==='catalogue_record'?' catalogue':''),sourceLabel(edge)));
+      if(edge.checked_on)meta.appendChild(make('span','',t('checked')+': '+edge.checked_on));
+      meta.appendChild(make('span','',scopeName(edge.scope)));card.appendChild(meta);
+      const actions=make('div','rsrel-edge-actions');
+      if(edge.source_kind==='catalogue_record'&&edge.source_mission_id){const b=make('button','',t('sourceRecord'));b.type='button';b.addEventListener('click',()=>openMission(edge.source_mission_id));actions.appendChild(b);}
+      else if(edge.source_url){const a=make('a','',t('source')+' ↗');a.href=edge.source_url;a.target='_blank';a.rel='noopener noreferrer';actions.appendChild(a);}
+      const open=make('button','',nodeName(other));open.type='button';open.addEventListener('click',()=>selectNode(otherId));actions.appendChild(open);
+      if(other.kind==='map_entity'||other.kind==='launch_site')addAction(actions,t('openDossier'),'',()=>openDossier(other));
+      if(other.kind==='mission'&&other.catalogue_id)addAction(actions,t('openMission'),'',()=>openMission(other.catalogue_id));
+      card.appendChild(actions);list.appendChild(card);
+    });
+  }
+  function selectNode(id){if(!state.nodeById.has(id))return;state.selected=id;renderNodeList();renderSelected();renderGraph();renderEdges();}
+  function renderFilteredState(){renderNodeList();renderSelected();renderGraph();renderEdges();}
+  function applyNavLabel(){
+    const label=trigger.querySelector('.rsrel-entry-label');
+    if(label)label.textContent=lang()==='fa'?'شبکه ارتباطات':lang()==='ar'?'شبكة العلاقات':'Relationship network';
+    trigger.setAttribute('aria-label',label?label.textContent:'Relationship network');
+    trigger.setAttribute('title',label?label.textContent:'Relationship network');
+  }
+  function render(){
+    applyNavLabel();
+    if(!state.graph)return;
+    setText('rsrel-title',t('title'));setText('rsrel-subtitle',t('subtitle'));setText('rsrel-search-placeholder',t('search'));
+    const search=el('rsrel-search');if(search)search.placeholder=t('search');
+    setText('rsrel-footer-note',t('coverage'));renderSummary();renderKindOptions();renderRelationOptions();renderNodeList();renderSelected();renderGraph();renderEdges();
+  }
+  async function open(id){
+    state.lastFocus=doc.activeElement;
+    if(!dialog.open){if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');}
+    trigger.setAttribute('aria-expanded','true');el('rsrel-loading').hidden=false;setText('rsrel-loading',t('loading'));
+    try{await loadGraph();el('rsrel-loading').hidden=true;
+      state.query='';state.kind='';state.relation='';el('rsrel-search').value='';
+      if(id&&state.nodeById.has(id))state.selected=id;
+      else if(!state.selected||!state.nodeById.has(state.selected)){
+        const top=state.graph.nodes.slice().sort((a,b)=>nodeDegree(b.id)-nodeDegree(a.id))[0];state.selected=top?top.id:'';
+      }
+      render();
+    }catch(e){console.warn('[RASPEHR D] load graph failed',e);el('rsrel-loading').hidden=true;const box=el('rsrel-selected');clear(box);const error=make('div','rsrel-error',t('error'));const retry=make('button','',t('retry'));retry.type='button';retry.addEventListener('click',()=>{state.promise=null;state.graph=null;open(id);});error.appendChild(retry);box.appendChild(error);}
+  }
+  function close(){if(dialog.open)dialog.close();else dialog.removeAttribute('open');}
+  applyNavLabel();
+  trigger.addEventListener('click',()=>open(''));
+  el('rsrel-close').addEventListener('click',close);
+  dialog.addEventListener('click',e=>{if(e.target===dialog)close();});
+  dialog.addEventListener('close',()=>{trigger.setAttribute('aria-expanded','false');if(state.lastFocus&&state.lastFocus.isConnected)state.lastFocus.focus();});
+  let searchTimer=0;
+  el('rsrel-search').addEventListener('input',e=>{clearTimeout(searchTimer);searchTimer=setTimeout(()=>{state.query=e.target.value;renderFilteredState();},100);});
+  el('rsrel-kind').addEventListener('change',e=>{state.kind=e.target.value;renderFilteredState();});
+  el('rsrel-relation').addEventListener('change',e=>{state.relation=e.target.value;renderFilteredState();});
+  el('langBtn')?.addEventListener('click',()=>global.setTimeout(()=>{applyNavLabel();render();},0));
+  doc.addEventListener('click',e=>{
+    const b=e.target.closest('[data-rsrel-open-node]');if(!b)return;
+    const id=b.getAttribute('data-rsrel-open-node');if(id)open(id);
+  });
+  global.RASPEHR_RELATIONS_OPEN_NODE=function(id){return open(clean(id));};
+  global.RASPEHR_RELATIONS_OPEN_MISSION=function(id){return open(String(id).indexOf('mission:')===0?id:'mission:'+id);};
+  global.RASPEHR_RELATIONS_GRAPH_API={openNode:global.RASPEHR_RELATIONS_OPEN_NODE,openMission:global.RASPEHR_RELATIONS_OPEN_MISSION};
+})(window);

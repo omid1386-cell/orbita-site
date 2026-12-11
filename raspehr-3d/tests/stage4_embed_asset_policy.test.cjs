@@ -17,7 +17,7 @@ function collect(search,parentIsSelf){
 }
 const profile=collect('?raspehr_profile_embedded=1',false);
 assert.equal(profile.embedded,true);
-for(const needed of ['assets/css/app.css','assets/css/media-gallery.css','assets/css/raspehr-profile-host.css','assets/js/app.js?_t=20261210-stage2-dossier-perf-v1','assets/js/media-bank.js','assets/js/media-gallery.js','assets/js/raspehr-profile-bridge.js?v=20261210-stage2-v1'])assert.ok(profile.writes.includes(needed),needed);
+for(const needed of ['assets/css/app.css','assets/css/media-gallery.css','assets/css/raspehr-profile-host.css','assets/js/app.js?_t=20261211-final-v211','assets/js/media-bank.js','assets/js/media-gallery.js','assets/js/raspehr-profile-bridge.js?v=20261210-stage2-v1'])assert.ok(profile.writes.includes(needed),needed);
 for(const excluded of ['maplibre-gl.js','maplibre-gl.css','raspehr-splash.js','raspehr-stage5-state.js','raspehr-stage5-switch.js','upcoming-launch-filters.js','upcoming-event-display.js','upcoming-launch-browser.js','upcoming-landing-browser.js','launch-mission-ui.css','raspehr-landing-display-v25.css'])assert.ok(!profile.writes.includes(excluded),'embedded iframe must not load '+excluded);
 const normal=collect('',true);
 assert.equal(normal.embedded,false);
@@ -29,7 +29,7 @@ assert.match(splash,/data-raspehr-src/,'normal 2D splash restores the preloaded 
 const globeHtml=fs.readFileSync(path.join(root,'raspehr-3d/index.html'),'utf8');
 assert.match(globeHtml,/assets\/css\/prototype\.css\?v=20261210-stage2-v1/,'updated prewarm CSS must bypass old cache');
 assert.match(globeHtml,/id="dossierFrame"[^>]*loading="eager"/,'the profile iframe must be eager once its source is assigned');
-assert.match(globeHtml,/entity-stage4-dossier\.js\?v=20261210-stage2-v1/,'Stage 2 dossier preloader cache key is versioned');
+assert.match(globeHtml,/entity-stage4-dossier\.js\?v=20261211-a2-v160/,'Stage 2 dossier preloader cache key is versioned');
 const globeCss=fs.readFileSync(path.join(root,'raspehr-3d/assets/css/prototype.css'),'utf8');
 assert.match(globeCss,/stage4-dossier-prewarm/,'the prewarm iframe stays off-screen and inert');
 const app=fs.readFileSync(path.join(root,'assets/js/app.js'),'utf8');

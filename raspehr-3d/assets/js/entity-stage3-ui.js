@@ -118,7 +118,8 @@
      const results=$('entityResults');results.replaceChildren();
      // Search independently across all 420 mapped records, even when its
      // category is currently hidden on the globe by the Layers tab.
-     this.searchMatches=this.explore.filter(this.catalog.markers,{query:this.query,country:this.country});
+     this.searchMatches=this.explore.filter(this.catalog.markers,{query:this.query,country:this.country,
+       categories:this.countryLensCategory?[this.countryLensCategory]:undefined});
      const shouldShow=this.query.trim().length>0 || !!this.country;
      results.hidden=!shouldShow;
      if(!shouldShow)return;

@@ -177,7 +177,18 @@
  });
  global.addEventListener('message',event=>{
    if(!activeOrigin(event))return;
-   const data=event.data;if(!data||data.channel!=='RASPEHR_STAGE4')return;
+   const data=event.data;if(!data || (data.channel!=='RASPEHR_STAGE4'&&data.channel!=='RASPEHR_COUNTRY_A2'))return;
+   if(data.channel==='RASPEHR_COUNTRY_A2' && data.type==='focus'){
+     const allowed=['launch','propulsion','agency','satmaker','components','payloads','ground_services','inspace_services','university_space','test_facility','ground_station','mission_control','site','recovery'];
+     if(!pending || pending.kind!=='country' || typeof data.country!=='string' || data.country.length>110 || !allowed.includes(data.category))return;
+     // Prevent the embedded page from navigating to a different country's data.
+     if(String(pending.id).toLowerCase()!==data.country.toLowerCase())return;
+     const ok=typeof global.RaspehrCountryMapFocus3D==='function' && global.RaspehrCountryMapFocus3D(data.country,data.category);
+     try{frame.contentWindow.postMessage({channel:'RASPEHR_COUNTRY_A2',type:'focus-result',ok:!!ok},origin);}catch(_){/* iframe may be closing */}
+     if(ok)hide();
+     return;
+   }
+   if(data.channel!=='RASPEHR_STAGE4')return;
    if(data.type==='ready'){
      ready=true;frameReadyAt=now();maybeSendPending();
    }else if(data.type==='close')hide();

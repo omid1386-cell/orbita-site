@@ -1,0 +1,5 @@
+#rsMissionBankEntry3D{width:100%;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:start;border:1px solid #327b87;border-radius:13px;background:linear-gradient(120deg,#153c50,#0c2c3b);color:#f0f6f7;padding:12px 14px;cursor:pointer;margin:12px 0;min-height:50px}
+#rsMissionBankEntry3D strong{font-size:13px}
+#rsMissionBankEntry3D small{font-size:10px;display:block;color:#b4d1d5;line-height:1.6}
+#rsMissionBankEntry3D .rsmb-arrow{color:#e5bb76;font-size:22px}
+#rsMissionBankEntry3D:hover,#rsMissionBankEntry3D:focus-visible{border-color:#d6ad70;outline:2px solid transparent;box-shadow:0 0 0 2px #cfaa7740}

@@ -1,0 +1,628 @@
+{
+  "schema_version": 1,
+  "note": "Image asset paths from supplied ORBITA_PROJECTS_FULL_fa.md; no licensing attribution is assumed.",
+  "entries": {
+    "adityal1": {
+      "path": "assets/img/missions/adityal1.png",
+      "original": "adityal1.jpg",
+      "type": "PNG",
+      "sha256": "677072767788fed508c32ccf5fff0364abbbdedf3308549a02a744c22649b281",
+      "display": true
+    },
+    "angara": {
+      "path": "assets/img/missions/angara.jpg",
+      "original": "angara.jpg",
+      "type": "JPEG",
+      "sha256": "41e7975d4139b72a40d50febc490437c8e2e25cb1e42479fe42128735a410329",
+      "display": true
+    },
+    "ariane6": {
+      "path": "assets/img/missions/ariane6.png",
+      "original": "ariane6.jpg",
+      "type": "PNG",
+      "sha256": "3138c7f4eef156852d84e8964f5746bde3287882081f1e315cb5fe0c90ed1ff2",
+      "display": true
+    },
+    "artemis1": {
+      "path": "assets/img/missions/artemis1.jpg",
+      "original": "artemis1.jpg",
+      "type": "JPEG",
+      "sha256": "ba554ca891066d732199739fd13a48d94f61468a67394985e42d39e6f31cba56",
+      "display": true
+    },
+    "artemis2": {
+      "path": "assets/img/missions/artemis2.jpg",
+      "original": "artemis2.jpg",
+      "type": "JPEG",
+      "sha256": "c857a073b96aa3ca0d443ce29d2a070fbfef2b5e3c8718449eb0800c33fb148b",
+      "display": true
+    },
+    "artemis3": {
+      "path": "assets/img/missions/artemis3.jpg",
+      "original": "artemis3.jpg",
+      "type": "JPEG",
+      "sha256": "b7efdd4e43b322f00349e24cc2dea05f86240e1af941749f93972bfe3ba0831e",
+      "display": true
+    },
+    "axiom": {
+      "path": "assets/img/missions/axiom.jpg",
+      "original": "axiom.jpg",
+      "type": "JPEG",
+      "sha256": "4c8a0095562526fe32b661505a36bf80ed5729b9a1236d983da8330b52b47486",
+      "display": true
+    },
+    "beidou": {
+      "path": "assets/img/missions/beidou.png",
+      "original": "beidou.jpg",
+      "type": "PNG",
+      "sha256": "6fa8a18c7c7c8b31ddc4a5345b33ecdfacf4039f38f19c92072205bb58d857c0",
+      "display": true
+    },
+    "bepicolombo": {
+      "path": "assets/img/missions/bepicolombo.jpg",
+      "original": "bepicolombo.jpg",
+      "type": "JPEG",
+      "sha256": "1d1506d67c0b21d0cfd004664daa06a27728b1500df315b0024388866fedf7fe",
+      "display": true
+    },
+    "blueghost1": {
+      "path": "assets/img/missions/blueghost1.png",
+      "original": "blueghost1.jpg",
+      "type": "PNG",
+      "sha256": "76583c4cb3c36c2d0a556e7da1844616f80d0999098f0528f5aea2202f51ea4f",
+      "display": true
+    },
+    "chamran1": {
+      "path": "assets/img/missions/chamran1.jpg",
+      "original": "chamran1.jpg",
+      "type": "JPEG",
+      "sha256": "039fc55c2b2953b1e84fac9e47897dceaf10e3c15918e2bebe929420c3d655c7",
+      "display": true
+    },
+    "chandrayaan3": {
+      "path": "assets/img/missions/chandrayaan3.webp",
+      "original": "chandrayaan3.jpg",
+      "type": "WEBP",
+      "sha256": "92eaae42b40b2da8a817390d6f5e5647722475b41cfb4048aa83c03b6d4fec1c",
+      "display": true
+    },
+    "chandrayaan4": {
+      "path": "assets/img/missions/chandrayaan4.jpg",
+      "original": "chandrayaan4.jpg",
+      "type": "JPEG",
+      "sha256": "2c70056f27f7348520ce04d8ebcd8ace0b61ed958b0b6d0b916c73aa54973d72",
+      "display": true
+    },
+    "chang-e-6": {
+      "path": "assets/img/missions/chang-e-6.jpg",
+      "original": "chang-e-6.jpg",
+      "type": "JPEG",
+      "sha256": "c5ef4b03735415b48775298315160e71671cd3967b2fa8f4ce796345b41c3f39",
+      "display": true
+    },
+    "chang-e-7": {
+      "path": "assets/img/missions/chang-e-7.png",
+      "original": "chang-e-7.jpg",
+      "type": "PNG",
+      "sha256": "c9b7ccd0d2dcc204f7e7eaf443ccbb92d883e5221daccce81bcefadb25293c9d",
+      "display": true
+    },
+    "copernicus": {
+      "path": "assets/img/missions/copernicus.jpg",
+      "original": "copernicus.jpg",
+      "type": "JPEG",
+      "sha256": "b76b7cd249d19ecd4312ef956465bd531bbe00b948f625c22d2c160df20925a1",
+      "display": true
+    },
+    "crewdragon": {
+      "path": "assets/img/missions/crewdragon.jpg",
+      "original": "crewdragon.jpg",
+      "type": "JPEG",
+      "sha256": "7646cafc2717f937c0c7e66501e4094b7f73b21eb72c34fbd18f724c92aaaca5",
+      "display": true
+    },
+    "curiosity": {
+      "path": "assets/img/missions/curiosity.jpg",
+      "original": "curiosity.jpg",
+      "type": "JPEG",
+      "sha256": "30b9d9ac911f17fdc77d0bfa0aeb080280e9560439593f0523af03fc1f0f5247",
+      "display": true
+    },
+    "danuri": {
+      "path": "assets/img/missions/danuri.png",
+      "original": "danuri.jpg",
+      "type": "PNG",
+      "sha256": "a722b156da29a8b47a3807c2e585fc6780054e7496a1dc0f4fe79a4646d7d32a",
+      "display": true
+    },
+    "dart": {
+      "path": "assets/img/missions/dart.jpg",
+      "original": "dart.jpg",
+      "type": "JPEG",
+      "sha256": "d5bd0c2bb2229911f5fe17f2becbc487257c6fd3bd0abe9e79f8c7ad32ea8574",
+      "display": true
+    },
+    "dragonfly": {
+      "path": "assets/img/missions/dragonfly.png",
+      "original": "dragonfly.jpg",
+      "type": "PNG",
+      "sha256": "f50790cf085e6a37f4345e9c3fc45fcd89b85ef82a93604da851e330c95576c8",
+      "display": true
+    },
+    "dreamchaser": {
+      "path": "assets/img/missions/dreamchaser.jpg",
+      "original": "dreamchaser.jpg",
+      "type": "JPEG",
+      "sha256": "55a7ec4ad7f2fad457ee91dd456a82337b6c713ac4c5c5be0c607d3118e65c57",
+      "display": true
+    },
+    "electron": {
+      "path": "assets/img/missions/electron.jpg",
+      "original": "electron.jpg",
+      "type": "JPEG",
+      "sha256": "ca8e90c38fd2dfd50ca3f96f3ea19b100c9b9639ce5ab39fa16fcbd17f51e422",
+      "display": true
+    },
+    "eris": {
+      "path": "assets/img/missions/eris.png",
+      "original": "eris.jpg",
+      "type": "PNG",
+      "sha256": "3a61090ffb480fff0aa5b17d8a87074c7de5537e90881ff6443d3186181d9594",
+      "display": true
+    },
+    "euclid": {
+      "path": "assets/img/missions/euclid.jpg",
+      "original": "euclid.jpg",
+      "type": "JPEG",
+      "sha256": "a63829c7f16f62b10bc3817579aa52e0a9cba3beca2597277e1da8e3e79ee47e",
+      "display": true
+    },
+    "europaclipper": {
+      "path": "assets/img/missions/europaclipper.png",
+      "original": "europaclipper.jpg",
+      "type": "PNG",
+      "sha256": "595f37b4740fe29868a98774ff1c1e3871fd045933a7673ccd8007d3c9885bc3",
+      "display": true
+    },
+    "exomars": {
+      "path": "assets/img/missions/exomars.jpg",
+      "original": "exomars.jpg",
+      "type": "JPEG",
+      "sha256": "c1ecf786dfcf12881a84ead30245e2c74488f5c151ee108cb10d0d96ffb8a899",
+      "display": true
+    },
+    "gaganyaan": {
+      "path": "assets/img/missions/gaganyaan.webp",
+      "original": "gaganyaan.jpg",
+      "type": "WEBP",
+      "sha256": "695b9572c107103abb42a2f8b925bb2db244d53aaa2b0375bc263ecaacb62463",
+      "display": true
+    },
+    "galileo": {
+      "path": "assets/img/missions/galileo.png",
+      "original": "galileo.jpg",
+      "type": "PNG",
+      "sha256": "f5d80922bfcc73b4fa344e61b5a3b61ab7bc6b45c6d8590623756c5a928ec7b5",
+      "display": true
+    },
+    "gateway": {
+      "path": "assets/img/missions/gateway.webp",
+      "original": "gateway.jpg",
+      "type": "WEBP",
+      "sha256": "5671bb28437bbd5d69a8eb84c358226ee069c30ab2ca7d59810de4b17c18c0b3",
+      "display": true
+    },
+    "gpsiii": {
+      "path": "assets/img/missions/gpsiii.jpg",
+      "original": "gpsiii.jpg",
+      "type": "JPEG",
+      "sha256": "e66669ac31fc30f1c83a66cf624f011e806694b155ded5d3a66913e49f71d8b5",
+      "display": true
+    },
+    "h3": {
+      "path": "assets/img/missions/h3.png",
+      "original": "h3.jpg",
+      "type": "PNG",
+      "sha256": "cb375beab2409b02087e86a69aee5a9b41f9151a04a21e29ea6c437e0e313bfd",
+      "display": true
+    },
+    "hayabusa2": {
+      "path": "assets/img/missions/hayabusa2.jpg",
+      "original": "hayabusa2.jpg",
+      "type": "JPEG",
+      "sha256": "5b415c879669cab91a72e908e6f67a3a12a5de470e8e855bc185207e110b7b0a",
+      "display": true
+    },
+    "hera": {
+      "path": "assets/img/missions/hera.jpg",
+      "original": "hera.jpg",
+      "type": "JPEG",
+      "sha256": "802d4308ac932d7e743e729ff13747fe38f1fd720a83ae31488fab073ba97102",
+      "display": true
+    },
+    "hope": {
+      "path": "assets/img/missions/hope.png",
+      "original": "hope.jpg",
+      "type": "PNG",
+      "sha256": "500e4fa90191a89546f6b36813d774ce7d108c113e93d2bee0bc499a787e1fa1",
+      "display": true
+    },
+    "hubble": {
+      "path": "assets/img/missions/hubble.jpg",
+      "original": "hubble.jpg",
+      "type": "JPEG",
+      "sha256": "a4da4919ce348e4aa76600760e07bfffd8ec583aa529d237be8999268ccb6ec4",
+      "display": true
+    },
+    "ilrs": {
+      "path": "assets/img/missions/ilrs.png",
+      "original": "ilrs.jpg",
+      "type": "PNG",
+      "sha256": "a99a0e5d564d959a34884be47fae25afc2f309854b24cb1de7a1128372443a86",
+      "display": true
+    },
+    "im1": {
+      "path": "assets/img/missions/im1.jpg",
+      "original": "im1.jpg",
+      "type": "JPEG",
+      "sha256": "9f7305fff479d60fcef8061a81413878ebee90113a773d079681db3fd4d82365",
+      "display": true
+    },
+    "iss": {
+      "path": "assets/img/missions/iss.jpg",
+      "original": "iss.jpg",
+      "type": "JPEG",
+      "sha256": "172b0615b460000975e75deaeb676dd5c8e628ac85a061a5e5faed5913d9e56f",
+      "display": true
+    },
+    "juice": {
+      "path": "assets/img/missions/juice.png",
+      "original": "juice.jpg",
+      "type": "PNG",
+      "sha256": "43c4ca133b5224daf0b55599f0f3c702664cd8d74011a2f791c72b0f885fb299",
+      "display": true
+    },
+    "juno": {
+      "path": "assets/img/missions/juno.png",
+      "original": "juno.jpg",
+      "type": "PNG",
+      "sha256": "910d5d3cc6a5a07a9f442efb14e8d5668c3ce86b11b9f44948cdf99e691d3b1e",
+      "display": true
+    },
+    "jwst": {
+      "path": "assets/img/missions/jwst.png",
+      "original": "jwst.jpg",
+      "type": "PNG",
+      "sha256": "ef4cc5f35bdb56c75edca97c23985ed2115e6a6022616bcedfd5b72913f9f164",
+      "display": true
+    },
+    "khayyam": {
+      "path": "assets/img/missions/khayyam.jpg",
+      "original": "khayyam.jpg",
+      "type": "JPEG",
+      "sha256": "9101be7487f0b22073a80a419d9beece2a0ec37760906d7b655d4dd541b5ed18",
+      "display": true
+    },
+    "kuiper": {
+      "path": "assets/img/missions/kuiper.png",
+      "original": "kuiper.jpg",
+      "type": "PNG",
+      "sha256": "6616f3186cdd69986bbc3c55fa4218e9d5e57bdcdcd60d8aaa574b48334acbf3",
+      "display": true
+    },
+    "lisa": {
+      "path": "assets/img/missions/lisa.jpg",
+      "original": "lisa.jpg",
+      "type": "JPEG",
+      "sha256": "bf722e5fa75acf471bcec32f894d19b1bf1fce01a71c93447196ca752e1f8c2a",
+      "display": true
+    },
+    "lm10": {
+      "path": "assets/img/missions/lm10.jpg",
+      "original": "lm10.jpg",
+      "type": "JPEG",
+      "sha256": "1db587f2a1f353145e1bf3e456255753ed9c23ef75321101cb1f69b1f73a785d",
+      "display": true
+    },
+    "lucy": {
+      "path": "assets/img/missions/lucy.png",
+      "original": "lucy.jpg",
+      "type": "PNG",
+      "sha256": "5561fb197642487fd3a8cfa2945b6170bb776466c420c6bcda409fa29a9da2f3",
+      "display": true
+    },
+    "luna26": {
+      "path": "assets/img/missions/luna26.jpg",
+      "original": "luna26.jpg",
+      "type": "JPEG",
+      "sha256": "60c439c99ea54b45f219783357dd873b9342170a4c5fd71686bfbd414350c83b",
+      "display": true
+    },
+    "mbrexplorer": {
+      "path": "assets/img/missions/mbrexplorer.png",
+      "original": "mbrexplorer.jpg",
+      "type": "PNG",
+      "sha256": "5561fb197642487fd3a8cfa2945b6170bb776466c420c6bcda409fa29a9da2f3",
+      "display": false
+    },
+    "mmx": {
+      "path": "assets/img/missions/mmx.jpg",
+      "original": "mmx.jpg",
+      "type": "JPEG",
+      "sha256": "014337234e3eff5830ac805bf10dccdb9a88e489093f52a39f7b0a4e045380d8",
+      "display": true
+    },
+    "msr": {
+      "path": "assets/img/missions/msr.jpg",
+      "original": "msr.jpg",
+      "type": "JPEG",
+      "sha256": "4caf8ec0b99fa5ccebe95fbee3c23dfcef5dd30823ab5d2846b1ec01dc204941",
+      "display": true
+    },
+    "nahid2": {
+      "path": "assets/img/missions/nahid2.jpg",
+      "original": "nahid2.jpg",
+      "type": "JPEG",
+      "sha256": "f7dc5713d0010c1c455064ff79697a1dc82b614bdbe61803a6ff6bd280b4c8a5",
+      "display": true
+    },
+    "navic": {
+      "path": "assets/img/missions/navic.png",
+      "original": "navic.jpg",
+      "type": "PNG",
+      "sha256": "6fa8a18c7c7c8b31ddc4a5345b33ecdfacf4039f38f19c92072205bb58d857c0",
+      "display": false
+    },
+    "newglenn": {
+      "path": "assets/img/missions/newglenn.jpg",
+      "original": "newglenn.jpg",
+      "type": "JPEG",
+      "sha256": "f5bc3a71aea309b338af7c053399fdfc660d330340531b4771b1fd57eed02d78",
+      "display": true
+    },
+    "newhorizons": {
+      "path": "assets/img/missions/newhorizons.png",
+      "original": "newhorizons.jpg",
+      "type": "PNG",
+      "sha256": "faa491979a6afb4015d0562e9e112c7a4b9d4e76e79b4138d6955289ee747449",
+      "display": true
+    },
+    "nisar": {
+      "path": "assets/img/missions/nisar.jpg",
+      "original": "nisar.jpg",
+      "type": "JPEG",
+      "sha256": "d7de3d0d6228338ad1ab89a5d6eb488f1a7f843947882b800389dc785dc6be00",
+      "display": true
+    },
+    "noor3": {
+      "path": "assets/img/missions/noor3.jpg",
+      "original": "noor3.jpg",
+      "type": "JPEG",
+      "sha256": "ae605b7aba1d1bf9c914aeb54092a5dd529d06515fc30572cce6645fc37dafb5",
+      "display": true
+    },
+    "nuri": {
+      "path": "assets/img/missions/nuri.jpg",
+      "original": "nuri.jpg",
+      "type": "JPEG",
+      "sha256": "8fd49b396c77931340cd15c64e7583b9e57e8647783d41b97dfac10af5eb33d8",
+      "display": true
+    },
+    "oneweb": {
+      "path": "assets/img/missions/oneweb.jpg",
+      "original": "oneweb.jpg",
+      "type": "JPEG",
+      "sha256": "4a6cd43a57bd6c85ce30c5a6c4832dd691ffd2065dd7ae0cc23d22519756c963",
+      "display": true
+    },
+    "orbitalreef": {
+      "path": "assets/img/missions/orbitalreef.jpg",
+      "original": "orbitalreef.jpg",
+      "type": "JPEG",
+      "sha256": "ce0b628041304893d7320887d8670e85e7c79e99bd0e0426f6a0c030b4d9bd0f",
+      "display": true
+    },
+    "osirisapex": {
+      "path": "assets/img/missions/osirisapex.png",
+      "original": "osirisapex.jpg",
+      "type": "PNG",
+      "sha256": "926107721bc6378d50010b9cdfa55d79b906bd59843b04045b95a157e12cddb6",
+      "display": true
+    },
+    "pace": {
+      "path": "assets/img/missions/pace.jpg",
+      "original": "pace.jpg",
+      "type": "JPEG",
+      "sha256": "82d8fe99b32e43c168ee5f2965f77d488bdcba4416aee8e3c88f1e6a64e971fa",
+      "display": true
+    },
+    "parker": {
+      "path": "assets/img/missions/parker.png",
+      "original": "parker.jpg",
+      "type": "PNG",
+      "sha256": "b108643aee71ce4801d3fd33c3d01985e79b2816a5bdb5cf876e42e448a6b3d6",
+      "display": true
+    },
+    "pars1": {
+      "path": "assets/img/missions/pars1.jpg",
+      "original": "pars1.jpg",
+      "type": "JPEG",
+      "sha256": "a87515b3af4e521e5223c7c64a80afaab82745315e49b5a844260f99dd472a18",
+      "display": true
+    },
+    "perseverance": {
+      "path": "assets/img/missions/perseverance.gif",
+      "original": "perseverance.jpg",
+      "type": "GIF",
+      "sha256": "cd5faa4d25ac7d36e0d0dce5243fe199e95043c87339e8c602f98a6048540594",
+      "display": true
+    },
+    "plato": {
+      "path": "assets/img/missions/plato.jpg",
+      "original": "plato.jpg",
+      "type": "JPEG",
+      "sha256": "d0b961fa36bc5208f69e852fda80661c3449e0c0af3a10edfcc23bea7b5e84c8",
+      "display": true
+    },
+    "polarisdawn": {
+      "path": "assets/img/missions/polarisdawn.jpg",
+      "original": "polarisdawn.jpg",
+      "type": "JPEG",
+      "sha256": "81d111e2afd6f752682613e66a8a0a3e00e63383a7994f3289d088f1edfc3ef7",
+      "display": true
+    },
+    "psyche": {
+      "path": "assets/img/missions/psyche.jpg",
+      "original": "psyche.jpg",
+      "type": "JPEG",
+      "sha256": "9cb86e22af345a72d980a14a8f0b2bc7cc1591d76d82bebba30fd9fb7ef19ec1",
+      "display": true
+    },
+    "roman": {
+      "path": "assets/img/missions/roman.png",
+      "original": "roman.jpg",
+      "type": "PNG",
+      "sha256": "c01604060061d3bbfa5d78db9bf5938f12cf4de548836f0d509063801e2602ee",
+      "display": true
+    },
+    "shenzhou": {
+      "path": "assets/img/missions/shenzhou.png",
+      "original": "shenzhou.jpg",
+      "type": "PNG",
+      "sha256": "94a0610dd176b60d6b28f6fed128491ea5bb9639f70bd3b52368a0f5ef0b1ecf",
+      "display": true
+    },
+    "simorgh-saman": {
+      "path": "assets/img/missions/simorgh-saman.jpg",
+      "original": "simorgh-saman.jpg",
+      "type": "JPEG",
+      "sha256": "02d3e3903ca7e77a6493ce5e5dac7f83741c9e6291cc268102e52cbd9a00a2d9",
+      "display": true
+    },
+    "slim": {
+      "path": "assets/img/missions/slim.png",
+      "original": "slim.jpg",
+      "type": "PNG",
+      "sha256": "7056920504893de52479d2bd8be0f783c10a7bf30071848df5ce13b8e3be910d",
+      "display": true
+    },
+    "solarorbiter": {
+      "path": "assets/img/missions/solarorbiter.jpg",
+      "original": "solarorbiter.jpg",
+      "type": "JPEG",
+      "sha256": "a6a97a215cf4cff3d9af7cba915ae4c4fa83808597b37b37ccbd281a8578f6e6",
+      "display": true
+    },
+    "soraya": {
+      "path": "assets/img/missions/soraya.jpg",
+      "original": "soraya.jpg",
+      "type": "JPEG",
+      "sha256": "44733fbf100064e07a22a81958c473eec342897222abd6de34a8a6514bc19076",
+      "display": true
+    },
+    "spectrum": {
+      "path": "assets/img/missions/spectrum.png",
+      "original": "spectrum.jpg",
+      "type": "PNG",
+      "sha256": "027bbc5757b77b7dd3d422a4d6517e2c77bc0b237a5c87fac5f70079e3c7149b",
+      "display": true
+    },
+    "spherex": {
+      "path": "assets/img/missions/spherex.jpg",
+      "original": "spherex.jpg",
+      "type": "JPEG",
+      "sha256": "98a37c312e681fcc329a392925e3762ac254889b8f4e1c7d056d9f4ab15132bb",
+      "display": true
+    },
+    "starliner": {
+      "path": "assets/img/missions/starliner.jpg",
+      "original": "starliner.jpg",
+      "type": "JPEG",
+      "sha256": "cf59abd962038bff00957b746577cf83359e288be4b1823df07288db8470badd",
+      "display": true
+    },
+    "starlink": {
+      "path": "assets/img/missions/starlink.png",
+      "original": "starlink.jpg",
+      "type": "PNG",
+      "sha256": "dc7c3da67417a0cc9906e6b0d602f8fb3c5bd1e9f343bd631e13f73bb358222a",
+      "display": false
+    },
+    "starship": {
+      "path": "assets/img/missions/starship.jpg",
+      "original": "starship.jpg",
+      "type": "JPEG",
+      "sha256": "a8646f0c1ccbf8dfc95b5babf367f52c62e9bbf688f1e68a056fda7cd1f8d045",
+      "display": true
+    },
+    "tiangong": {
+      "path": "assets/img/missions/tiangong.jpg",
+      "original": "tiangong.jpg",
+      "type": "JPEG",
+      "sha256": "b5ad66781c5625960994e95c8ec3f37335138230998bbd4978fa0af50946ea19",
+      "display": true
+    },
+    "tianwen1": {
+      "path": "assets/img/missions/tianwen1.png",
+      "original": "tianwen1.jpg",
+      "type": "PNG",
+      "sha256": "001bf49cf98f03d869b8eec049e23d8094252a4f9233dfec88f5e424738bb3be",
+      "display": true
+    },
+    "tianwen2": {
+      "path": "assets/img/missions/tianwen2.png",
+      "original": "tianwen2.jpg",
+      "type": "PNG",
+      "sha256": "d04e89d131446ed3b00d98835a02055e9fcdda3dd2828c24378b454b8c0073ac",
+      "display": true
+    },
+    "vasthaven": {
+      "path": "assets/img/missions/vasthaven.jpg",
+      "original": "vasthaven.jpg",
+      "type": "JPEG",
+      "sha256": "706a9e483694701aed277202be6c15f5189e81b8f12c7ed4e1f519eb005b463b",
+      "display": true
+    },
+    "vegac": {
+      "path": "assets/img/missions/vegac.jpg",
+      "original": "vegac.jpg",
+      "type": "JPEG",
+      "sha256": "c419a93019268eb047060cc8179524f64bfd74bcd5b006fcf24c674a4daf0fd3",
+      "display": true
+    },
+    "voyager": {
+      "path": "assets/img/missions/voyager.jpg",
+      "original": "voyager.jpg",
+      "type": "JPEG",
+      "sha256": "d303e55e5018ca9ffce2a11b1c1065f76b919ac3672896c0c1a704d658ebd55b",
+      "display": true
+    },
+    "vulcan": {
+      "path": "assets/img/missions/vulcan.png",
+      "original": "vulcan.jpg",
+      "type": "PNG",
+      "sha256": "69abef47eb377833f0a9e4d7fe623e14aec50c5f9b1c2e52fec6940136714e54",
+      "display": true
+    },
+    "zafar": {
+      "path": "assets/img/missions/zafar.png",
+      "original": "zafar.jpg",
+      "type": "PNG",
+      "sha256": "dc7c3da67417a0cc9906e6b0d602f8fb3c5bd1e9f343bd631e13f73bb358222a",
+      "display": false
+    },
+    "zhuque2": {
+      "path": "assets/img/missions/zhuque2.png",
+      "original": "zhuque2.jpg",
+      "type": "PNG",
+      "sha256": "af78d802b76b4fd4cee88bcb192670584d06d6792fe86a9ec0ee2b5865919004",
+      "display": true
+    }
+  },
+  "suppressed_review": [
+    "mbrexplorer",
+    "navic",
+    "starlink",
+    "zafar"
+  ]
+}

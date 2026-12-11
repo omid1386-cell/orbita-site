@@ -1,0 +1,110 @@
+/* RASPEHR Package C — mission catalogue. Scoped to avoid map/UI regressions. */
+.rsmb-header-tab{white-space:nowrap;display:inline-flex;gap:6px;align-items:center;justify-content:center}
+.rsmb-dialog{border:0;margin:auto;padding:0;max-width:none;max-height:none;width:min(1160px,calc(100vw - 28px));height:min(790px,calc(100dvh - 32px));color:#e9f2f6;background:#081a29;border-radius:19px;overflow:hidden;box-shadow:0 30px 90px #000a;font-family:"Dana","Vazirmatn",Tahoma,system-ui,sans-serif}
+.rsmb-dialog:not([open]){display:none}
+.rsmb-dialog::backdrop{background:rgba(0,10,20,.78);backdrop-filter:blur(5px)}
+.rsmb-shell{height:100%;display:flex;flex-direction:column;min-height:0}
+.rsmb-head{display:flex;align-items:center;justify-content:space-between;padding:15px 20px;gap:16px;border-bottom:1px solid #294457;background:linear-gradient(120deg,#122e42,#081b2c)}
+.rsmb-head h2{font-size:clamp(17px,2.2vw,23px);line-height:1.45;color:#f4f6f7;margin:2px 0 3px;font-weight:800}
+.rsmb-head p{margin:0;font-size:11px;line-height:1.7;color:#abc3d1}
+.rsmb-head-label{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:#d6b36c}
+.rsmb-close{flex:none;width:39px;height:39px;border:1px solid #456274;background:#153146;color:#eaf3f5;border-radius:10px;cursor:pointer;font-size:21px;line-height:1}
+.rsmb-close:hover,.rsmb-close:focus-visible{border-color:#5ad5d7;color:#fff}
+.rsmb-timestamp{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:8px 18px;background:#0d2435;border-bottom:1px solid #263e50;font-size:11px;line-height:1.5;color:#9db7c5}
+.rsmb-stale{color:#f5cf8d;font-weight:650}
+.rsmb-layout{display:grid;grid-template-columns:minmax(190px,225px) minmax(245px,1fr) minmax(295px,1.04fr);flex:1;min-height:0}
+.rsmb-filters{padding:15px;border-inline-end:1px solid #284051;overflow-y:auto;scrollbar-width:thin;background:#0c2232}
+.rsmb-filters h3{font-size:13px;margin:0 0 12px;color:#d5edf1}
+.rsmb-control{display:flex;flex-direction:column;gap:5px;margin:0 0 12px;font-size:11px;font-weight:650;color:#b7c9d0}
+.rsmb-control input,.rsmb-control select{width:100%;min-width:0;min-height:35px;box-sizing:border-box;padding:7px 9px;border:1px solid #33546b;border-radius:9px;background:#112e41;color:#e7f4f4;outline:none;font-size:12px}
+.rsmb-control input:focus,.rsmb-control select:focus{border-color:#48c1ce;box-shadow:0 0 0 2px #48c1ce25}
+.rsmb-control select option{background:#0d2738}
+.rsmb-search{margin:0 0 8px;padding:0 14px}
+.rsmb-search input{width:100%;min-height:44px;padding:10px 13px;background:#112b3e;border:1px solid #385469;border-radius:10px;color:#e5f3f7;box-sizing:border-box;outline:none}
+.rsmb-search input:focus{border-color:#54b9c8}
+.rsmb-results{overflow:hidden;min-height:0;display:flex;flex-direction:column;border-inline-end:1px solid #284051}
+.rsmb-tabs{display:flex;gap:6px;flex-wrap:wrap;padding:12px 14px 8px}
+.rsmb-tab{border:1px solid #35546a;border-radius:9px;padding:7px 9px;background:#142d3f;font-size:11px;color:#b7cdd3;cursor:pointer;transition:background .16s}
+.rsmb-tab.is-active{background:#0f5866;border-color:#55bfc3;color:#fff}
+.rsmb-list-head{display:flex;justify-content:space-between;align-items:center;padding:4px 14px 9px;color:#aec5cf;font-size:12px}
+.rsmb-count{font-size:17px;color:#e8d3a5;font-weight:800}
+.rsmb-list{overflow-y:auto;min-height:0;flex:1;scrollbar-width:thin;padding:0 10px 12px}
+.rsmb-record{display:block;text-align:start;width:100%;padding:11px 12px;margin:0 0 7px;background:#102a3c;border:1px solid #29485b;border-radius:11px;color:#edf3f7;cursor:pointer}
+.rsmb-record:hover,.rsmb-record:focus-visible{border-color:#55bdc4}
+.rsmb-record.is-selected{background:#174457;border-color:#dfb975}
+.rsmb-record-head{display:flex;justify-content:space-between;gap:9px;align-items:start}
+.rsmb-record-name{font-size:12.5px;line-height:1.7;min-width:0;overflow-wrap:anywhere}
+.rsmb-kind{flex:none;font-size:9px;color:#dcbd82;border:1px solid #98733c55;padding:3px 6px;border-radius:6px}
+.rsmb-record-meta{display:flex;flex-wrap:wrap;gap:8px;font-size:10.5px;color:#b1c3cd;margin-top:6px}
+.rsmb-more{margin:10px;border:1px solid #31546a;color:#e9f4f6;background:#1a3a50;border-radius:9px;min-height:37px;cursor:pointer}
+.rsmb-more[hidden],.rsmb-stale[hidden],.rsmb-loading[hidden]{display:none!important}
+.rsmb-clear{width:100%;min-height:36px;padding:7px 12px;background:#1c3e51;border:1px solid #537185;border-radius:9px;color:#d5eef2;cursor:pointer}
+.rsmb-detail{min-width:0;overflow-y:auto;scrollbar-width:thin;padding:17px;background:#0b1e2e}
+.rsmb-detail h3{font-size:20px;line-height:1.6;margin:3px 0 5px;color:#f5f8fa;overflow-wrap:anywhere}
+.rsmb-detail-en{margin:0 0 10px;color:#bacdd4;direction:ltr;text-align:start;unicode-bidi:plaintext}
+.rsmb-detail-type{font-size:10px;font-weight:700;color:#dcbb81;letter-spacing:.01em}
+.rsmb-detail-status{background:#123d4c;border:1px solid #366879;border-radius:8px;padding:8px 10px;font-size:11px;font-weight:700;line-height:1.7;color:#daedef}
+.rsmb-caution{font-size:11px;color:#e9c28c;border-inline-start:3px solid #d4a55a;padding:7px 10px;background:#38302455}
+.rsmb-detail-img{display:block;width:100%;height:170px;object-fit:cover;border-radius:11px;margin:12px 0;background:#17374a}
+.rsmb-metadata{display:grid;grid-template-columns:minmax(86px,.7fr) minmax(0,1.3fr);gap:0;margin:16px 0;border:1px solid #2c4a5d;border-radius:9px;overflow:hidden;font-size:11px}
+.rsmb-metadata dt,.rsmb-metadata dd{margin:0;padding:9px 11px;line-height:1.7;border-bottom:1px solid #234455;overflow-wrap:anywhere}
+.rsmb-metadata dt{color:#a7c0c9;background:#102f40}
+.rsmb-metadata dd{color:#f0f4f5}
+.rsmb-metadata dt:nth-last-of-type(1),.rsmb-metadata dd:nth-last-of-type(1){border-bottom:0}
+.rsmb-section-title{font-size:13px;color:#e6c888;margin:16px 0 5px}
+.rsmb-summary{font-size:12px;line-height:2;color:#d6e6ec;white-space:pre-line}
+.rsmb-source,.rsmb-id{font-size:10px;line-height:1.8;color:#89a9b8;overflow-wrap:anywhere}
+.rsmb-id{direction:ltr;text-align:start;unicode-bidi:plaintext}
+.rsmb-site-link{width:100%;min-height:42px;border:1px solid #299eab;background:#0d6c77;color:#fff;border-radius:10px;cursor:pointer;margin:12px 0 4px;font-weight:750}
+.rsmb-loading,.rsmb-empty{padding:22px;font-size:12px;line-height:2;color:#b3cbd2;text-align:center}
+.rsmb-loading{position:absolute;inset:80px 0 0;background:#081a29eb;z-index:2;display:grid;place-content:center;gap:12px}
+.rsmb-retry{padding:9px 15px;background:#0c7580;border:1px solid #43c6c7;border-radius:10px;cursor:pointer}
+.rsmb-footer{padding:8px 16px;font-size:10px;line-height:1.5;color:#94b0bd;border-top:1px solid #264559;background:#091d2b}
+@media(max-width:920px){.rsmb-layout{grid-template-columns:minmax(160px,190px) minmax(225px,1fr)}.rsmb-detail{grid-column:1/-1;max-height:270px;border-top:1px solid #315166}.rsmb-filters{grid-row:1}.rsmb-results{grid-row:1;border-inline-end:0}.rsmb-dialog{height:min(855px,calc(100dvh - 24px))}}
+@media(max-width:720px){.rsmb-dialog{width:100vw;height:100dvh;max-height:100dvh;border-radius:0}.rsmb-head{padding:10px 13px}.rsmb-head h2{font-size:17px}.rsmb-timestamp{padding:7px 12px}.rsmb-layout{display:flex;flex-direction:column;overflow-y:auto}.rsmb-filters{padding:8px 12px;overflow:visible;flex:none;border:0;border-bottom:1px solid #355468;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px}.rsmb-filters h3{grid-column:1/-1;margin:0 0 3px}.rsmb-control{margin:0 0 5px}.rsmb-clear{grid-column:1/-1}.rsmb-results{flex:none;overflow:visible;min-height:240px}.rsmb-tabs{padding:8px 12px;gap:5px}.rsmb-tab{font-size:10px;padding:6px 8px}.rsmb-list{overflow:visible;min-height:0;max-height:40dvh}.rsmb-detail{flex:none;max-height:none;padding:13px;overflow:visible}.rsmb-footer{flex:none}.rsmb-detail-img{height:180px}.rsmb-record-name{font-size:12px}}
+@media(max-width:385px){.rsmb-head p{font-size:10px}.rsmb-tabs{gap:4px}.rsmb-tab{font-size:9.5px}.rsmb-detail h3{font-size:17px}.rsmb-metadata{grid-template-columns:78px minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.rsmb-dialog *, .rsmb-header-tab{scroll-behavior:auto!important;transition:none!important}}
+
+/* Package C2 — refinement: compact, deliberate information hierarchy. */
+.rsmb-timestamp{gap:9px}.rsmb-refresh{margin-inline-start:auto;background:#16485a;color:#ecfafb;border:1px solid #377f8d;border-radius:8px;padding:6px 10px;cursor:pointer;font-size:11px;min-height:32px}
+.rsmb-refresh:hover,.rsmb-refresh:focus-visible{border-color:#69cad1;background:#1b6070}
+.rsmb-upcoming{padding:10px 16px;background:#081e2e;border-bottom:1px solid #284958;flex:none}
+.rsmb-upcoming-header{display:flex;align-items:baseline;gap:10px;justify-content:space-between;flex-wrap:wrap;color:#e8f4f5;font-size:11px;margin:0 0 7px}
+.rsmb-upcoming-header small{color:#a8c4c9;font-size:10px;font-weight:400}
+.rsmb-upcoming-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.rsmb-upcoming-card{min-width:0;text-align:start;display:flex;flex-direction:column;gap:3px;background:#102c3c;border:1px solid #355e70;border-radius:9px;color:#eef7f8;padding:9px 11px;cursor:pointer}
+.rsmb-upcoming-card strong{font-size:11px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.rsmb-upcoming-card span{font-size:10px;color:#d4b678;direction:ltr;text-align:start}
+.rsmb-upcoming-card:hover,.rsmb-upcoming-card:focus-visible{border-color:#52b9c1}
+.rsmb-upcoming-empty{font-size:11px;color:#b6c5cd;line-height:1.6}
+.rsmb-mega{border:1px solid #33596d;border-radius:10px;background:#0c2738;margin:0 0 7px;overflow:hidden}
+.rsmb-mega-summary{padding:11px 13px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;cursor:pointer;list-style-position:inside;color:#e6f3f3;font-size:12px}
+.rsmb-mega-summary span{color:#e0bf81;font-size:10px}
+.rsmb-mega-rows{padding:0 8px 4px}
+.rsmb-image-placeholder{background:radial-gradient(circle at 68% 31%,#22546c,#0a2535 64%);border:1px solid #345368;border-radius:12px;min-height:115px;margin:12px 0;display:flex;gap:7px;align-items:center;justify-content:center;flex-direction:column;color:#bdd8e4}
+.rsmb-image-placeholder span{font-size:34px;opacity:.75}.rsmb-image-placeholder small{font-size:10px;text-align:center;max-width:80%;line-height:1.6}
+.rsmb-actions{display:flex;margin:12px 0 6px}.rsmb-share{cursor:pointer;background:#18394c;color:#e5f7f8;border:1px solid #446477;border-radius:9px;min-height:36px;padding:7px 13px;font-size:11px}
+.rsmb-share:hover,.rsmb-share:focus-visible{border-color:#51b9bf}
+.rsmb-control select{max-width:100%}
+@media(max-width:720px){.rsmb-upcoming{padding:9px 12px}.rsmb-upcoming-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.rsmb-upcoming-card:nth-child(n+3){display:none}.rsmb-upcoming-header small{font-size:9px}.rsmb-timestamp{font-size:10px;gap:6px}.rsmb-refresh{padding:5px 7px;font-size:10px}}
+@media(max-width:350px){.rsmb-upcoming-cards{grid-template-columns:1fr}.rsmb-upcoming-card:nth-child(n+2){display:none}}
+
+/* Package E — launch schedule change log. Visually separate audited observations
+   from mission status; never imply that a reported delay cause is known. */
+.rsmb-history{margin:16px 0;border:1px solid #397588;border-radius:13px;background:#112b3b;overflow:hidden;color:#eaf5f6}
+.rsmb-history-summary{cursor:pointer;list-style-position:inside;padding:13px 15px;font-size:13px;font-weight:750;line-height:1.6;color:#f4d295}
+.rsmb-history-summary:focus-visible{outline:2px solid #6acbd3;outline-offset:-3px}
+.rsmb-history[open] .rsmb-history-summary{border-bottom:1px solid #355464}
+.rsmb-history-body{padding:11px 16px 13px}
+.rsmb-history-note,.rsmb-history-empty,.rsmb-history-warning{font-size:11px;line-height:1.8;margin:3px 0 10px;color:#a6c4cf}
+.rsmb-history-warning{color:#eccc91}
+.rsmb-history-timeline{margin:10px 0 0;padding:0 15px 0 0;list-style:none;border-inline-start:2px solid #3d7784}
+.rsmb-history-event{position:relative;list-style:none;margin:0 0 17px;padding-inline-start:15px}
+.rsmb-history-event::before{content:"";position:absolute;inset-inline-start:-21px;top:5px;width:9px;height:9px;border:2px solid #cfaf73;border-radius:50%;background:#14394a}
+.rsmb-history-event-title{display:block;color:#f6e5c4;font-size:12px;margin-bottom:8px}
+.rsmb-history-dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.rsmb-history-date{min-width:0;display:flex;flex-direction:column;gap:5px;background:#082334;border:1px solid #355264;padding:9px;border-radius:9px}
+.rsmb-history-date small{font-size:10px;color:#a7c1cb}
+.rsmb-history-date bdi{font-family:inherit;font-size:11px;color:#e9f1f5;direction:ltr;text-align:start;overflow-wrap:anywhere}
+.rsmb-history-detected,.rsmb-history-source,.rsmb-history-cause{font-size:10px;color:#97b8c7;line-height:1.7;margin:7px 0 0;overflow-wrap:anywhere}
+@media(max-width:385px){.rsmb-history-dates{grid-template-columns:1fr}.rsmb-history-summary{font-size:12px}}

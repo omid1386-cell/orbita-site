@@ -1,0 +1,7 @@
+/* A2 country-specific temporary lens, 3D. A visible, reversible scoped UI. */
+.globe-panel .raspehr-country-3d-lens{position:absolute;z-index:42;inset-inline-start:50%;transform:translateX(50%);top:205px;max-width:min(94vw,490px);box-sizing:border-box;background:rgba(8,35,50,.97);color:#eef7fa;border:1px solid rgba(52,187,199,.64);border-radius:13px;box-shadow:0 14px 34px #020b1c99;padding:10px 13px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;direction:rtl;font-weight:600;font-size:12px;line-height:1.6;font-family:inherit;}
+.globe-panel .raspehr-country-3d-lens[hidden]{display:none}
+.globe-panel .raspehr-country-3d-lens span{min-width:0;overflow-wrap:anywhere}
+.globe-panel .raspehr-country-3d-lens button{background:#14465b;border:1px solid rgba(235,180,15,.45);color:#f7f7ec;border-radius:9px;min-height:39px;white-space:nowrap;font:inherit;cursor:pointer;padding:8px 10px}
+.globe-panel .raspehr-country-3d-lens button:focus-visible{outline:2px solid #ebb40f;outline-offset:3px}
+@media(max-width:700px){.globe-panel .raspehr-country-3d-lens{top:157px;max-width:calc(100vw - 28px);font-size:11px;padding:9px}}

@@ -1,0 +1,835 @@
+{
+  "release": "V2.1.1 audited release candidate",
+  "created_utc": "2026-12-11",
+  "scope": "changed files only, not a full repository",
+  "base": "User supplied four-part orbita-site archive, prior to staged V1.0-V2.1 updates",
+  "records": [
+    {
+      "path": ".github/workflows/refresh-data.yml",
+      "action": "replace",
+      "sha256": "03d594d9b9bff2d96a4fe98731386317c7e6c3963a683e18ce0abec150ba21bc",
+      "baseline_sha256": "82a6378445e86e8f74a138150bc6f73aa0c396183388dfcaeec9f11c596f25be",
+      "size": 4224
+    },
+    {
+      "path": ".github/workflows/refresh-global-launches.yml",
+      "action": "replace",
+      "sha256": "3b00be20fc6efd2672b8c1acab5aaf633495be278a90c7b04581a1182b3fe485",
+      "baseline_sha256": "74ec21ea978aad09ce89a03a7501179163630c5276af7a2446ffa5c09a17d408",
+      "size": 3272
+    },
+    {
+      "path": ".github/workflows/refresh-related-news.yml",
+      "action": "add",
+      "sha256": "38db618717337f1dad6bb5117dbf01b15f25cdde33acf6a9b69c7394e2c14a7c",
+      "baseline_sha256": null,
+      "size": 1508
+    },
+    {
+      "path": "RELEASE_DOCS/RASPEHR_B_V170/HANDOFF_FA.md",
+      "action": "add",
+      "sha256": "2f567c261448705ca9e49b679b2fd8550e68eb9a5398ba9fd4a4bcd3856f7c75",
+      "baseline_sha256": null,
+      "size": 7975
+    },
+    {
+      "path": "RELEASE_DOCS/RASPEHR_B_V170/QA_REPORT_FA.md",
+      "action": "add",
+      "sha256": "c1e39130ed087c805f665ce19d02d4b463c363c2b9a1beda9e84a3c95fdf2229",
+      "baseline_sha256": null,
+      "size": 1433
+    },
+    {
+      "path": "RELEASE_DOCS/RASPEHR_E_V200/FILES_SHA256.csv",
+      "action": "add",
+      "sha256": "5fef85285dcb4b97fd4ed5907f369b1a01e70769a7e45c80129b903cc9b10bf3",
+      "baseline_sha256": null,
+      "size": 1108
+    },
+    {
+      "path": "RELEASE_DOCS/RASPEHR_E_V200/HANDOFF_FA.md",
+      "action": "add",
+      "sha256": "a39e05caea259057128d14f93e22ea21470f9b78ce930c2a738281c1a793531c",
+      "baseline_sha256": null,
+      "size": 6944
+    },
+    {
+      "path": "RELEASE_DOCS/RASPEHR_E_V200/QA_REPORT_FA.md",
+      "action": "add",
+      "sha256": "468178a65eb641af4d9eb7e9ad6bda7cf88d015be161a021d02d31f2651713d4",
+      "baseline_sha256": null,
+      "size": 1426
+    },
+    {
+      "path": "RELEASE_DOCS/RASPEHR_F_V210/HANDOFF_FA.md",
+      "action": "add",
+      "sha256": "8c9434427b82b0971d898ec45bd20a50506f2748641123e9048f833207340ca7",
+      "baseline_sha256": null,
+      "size": 7655
+    },
+    {
+      "path": "RELEASE_DOCS/RASPEHR_F_V210/MANIFEST_SHA256.txt",
+      "action": "add",
+      "sha256": "4d85fd59c8b7824ebe0d39bd7705080325a83e0ae51e1e822fdc64a0ebbd3d24",
+      "baseline_sha256": null,
+      "size": 1424
+    },
+    {
+      "path": "RELEASE_DOCS/RASPEHR_F_V210/QA_FA.md",
+      "action": "add",
+      "sha256": "179a2c4a3d0be554b585ba743617c635901c0e86b943586ef41e556e3291ddcc",
+      "baseline_sha256": null,
+      "size": 2068
+    },
+    {
+      "path": "assets/css/mission-bank-c-v180.css",
+      "action": "add",
+      "sha256": "a622811f9e64d10cae3b61f67ed531cf7115e02c23aa492d57b1c0d3844e9e3a",
+      "baseline_sha256": null,
+      "size": 12930
+    },
+    {
+      "path": "assets/css/raspehr-country-dashboard.css",
+      "action": "add",
+      "sha256": "32dad061c2f1b26b5e9932a8e8c29149556a2bd9f310adfaed4967cc3e10b7f2",
+      "baseline_sha256": null,
+      "size": 13490
+    },
+    {
+      "path": "assets/css/raspehr-news.css",
+      "action": "add",
+      "sha256": "5db7078fd0750686471b291068a4f21c5e24fadc20e595243b02ae62fd6f50ed",
+      "baseline_sha256": null,
+      "size": 1889
+    },
+    {
+      "path": "assets/css/raspehr-relations.css",
+      "action": "add",
+      "sha256": "c0615c7e82e0466788e2664cd2b34bd983be8112c3233cefdbd9f8aea1033183",
+      "baseline_sha256": null,
+      "size": 12558
+    },
+    {
+      "path": "assets/img/missions/adityal1.png",
+      "action": "add",
+      "sha256": "677072767788fed508c32ccf5fff0364abbbdedf3308549a02a744c22649b281",
+      "baseline_sha256": null,
+      "size": 79365
+    },
+    {
+      "path": "assets/img/missions/ariane6.png",
+      "action": "add",
+      "sha256": "3138c7f4eef156852d84e8964f5746bde3287882081f1e315cb5fe0c90ed1ff2",
+      "baseline_sha256": null,
+      "size": 21800
+    },
+    {
+      "path": "assets/img/missions/beidou.png",
+      "action": "add",
+      "sha256": "6fa8a18c7c7c8b31ddc4a5345b33ecdfacf4039f38f19c92072205bb58d857c0",
+      "baseline_sha256": null,
+      "size": 173316
+    },
+    {
+      "path": "assets/img/missions/blueghost1.png",
+      "action": "add",
+      "sha256": "76583c4cb3c36c2d0a556e7da1844616f80d0999098f0528f5aea2202f51ea4f",
+      "baseline_sha256": null,
+      "size": 143776
+    },
+    {
+      "path": "assets/img/missions/chandrayaan3.webp",
+      "action": "add",
+      "sha256": "92eaae42b40b2da8a817390d6f5e5647722475b41cfb4048aa83c03b6d4fec1c",
+      "baseline_sha256": null,
+      "size": 59426
+    },
+    {
+      "path": "assets/img/missions/chang-e-7.png",
+      "action": "add",
+      "sha256": "c9b7ccd0d2dcc204f7e7eaf443ccbb92d883e5221daccce81bcefadb25293c9d",
+      "baseline_sha256": null,
+      "size": 239362
+    },
+    {
+      "path": "assets/img/missions/danuri.png",
+      "action": "add",
+      "sha256": "a722b156da29a8b47a3807c2e585fc6780054e7496a1dc0f4fe79a4646d7d32a",
+      "baseline_sha256": null,
+      "size": 50492
+    },
+    {
+      "path": "assets/img/missions/dragonfly.png",
+      "action": "add",
+      "sha256": "f50790cf085e6a37f4345e9c3fc45fcd89b85ef82a93604da851e330c95576c8",
+      "baseline_sha256": null,
+      "size": 241845
+    },
+    {
+      "path": "assets/img/missions/eris.png",
+      "action": "add",
+      "sha256": "3a61090ffb480fff0aa5b17d8a87074c7de5537e90881ff6443d3186181d9594",
+      "baseline_sha256": null,
+      "size": 35093
+    },
+    {
+      "path": "assets/img/missions/europaclipper.png",
+      "action": "add",
+      "sha256": "595f37b4740fe29868a98774ff1c1e3871fd045933a7673ccd8007d3c9885bc3",
+      "baseline_sha256": null,
+      "size": 86927
+    },
+    {
+      "path": "assets/img/missions/gaganyaan.webp",
+      "action": "add",
+      "sha256": "695b9572c107103abb42a2f8b925bb2db244d53aaa2b0375bc263ecaacb62463",
+      "baseline_sha256": null,
+      "size": 68672
+    },
+    {
+      "path": "assets/img/missions/galileo.png",
+      "action": "add",
+      "sha256": "f5d80922bfcc73b4fa344e61b5a3b61ab7bc6b45c6d8590623756c5a928ec7b5",
+      "baseline_sha256": null,
+      "size": 27243
+    },
+    {
+      "path": "assets/img/missions/gateway.webp",
+      "action": "add",
+      "sha256": "5671bb28437bbd5d69a8eb84c358226ee069c30ab2ca7d59810de4b17c18c0b3",
+      "baseline_sha256": null,
+      "size": 13936
+    },
+    {
+      "path": "assets/img/missions/h3.png",
+      "action": "add",
+      "sha256": "cb375beab2409b02087e86a69aee5a9b41f9151a04a21e29ea6c437e0e313bfd",
+      "baseline_sha256": null,
+      "size": 49962
+    },
+    {
+      "path": "assets/img/missions/hope.png",
+      "action": "add",
+      "sha256": "500e4fa90191a89546f6b36813d774ce7d108c113e93d2bee0bc499a787e1fa1",
+      "baseline_sha256": null,
+      "size": 49301
+    },
+    {
+      "path": "assets/img/missions/ilrs.png",
+      "action": "add",
+      "sha256": "a99a0e5d564d959a34884be47fae25afc2f309854b24cb1de7a1128372443a86",
+      "baseline_sha256": null,
+      "size": 52911
+    },
+    {
+      "path": "assets/img/missions/juice.png",
+      "action": "add",
+      "sha256": "43c4ca133b5224daf0b55599f0f3c702664cd8d74011a2f791c72b0f885fb299",
+      "baseline_sha256": null,
+      "size": 120228
+    },
+    {
+      "path": "assets/img/missions/juno.png",
+      "action": "add",
+      "sha256": "910d5d3cc6a5a07a9f442efb14e8d5668c3ce86b11b9f44948cdf99e691d3b1e",
+      "baseline_sha256": null,
+      "size": 138425
+    },
+    {
+      "path": "assets/img/missions/jwst.png",
+      "action": "add",
+      "sha256": "ef4cc5f35bdb56c75edca97c23985ed2115e6a6022616bcedfd5b72913f9f164",
+      "baseline_sha256": null,
+      "size": 173968
+    },
+    {
+      "path": "assets/img/missions/kuiper.png",
+      "action": "add",
+      "sha256": "6616f3186cdd69986bbc3c55fa4218e9d5e57bdcdcd60d8aaa574b48334acbf3",
+      "baseline_sha256": null,
+      "size": 382954
+    },
+    {
+      "path": "assets/img/missions/lucy.png",
+      "action": "add",
+      "sha256": "5561fb197642487fd3a8cfa2945b6170bb776466c420c6bcda409fa29a9da2f3",
+      "baseline_sha256": null,
+      "size": 192317
+    },
+    {
+      "path": "assets/img/missions/mbrexplorer.png",
+      "action": "add",
+      "sha256": "5561fb197642487fd3a8cfa2945b6170bb776466c420c6bcda409fa29a9da2f3",
+      "baseline_sha256": null,
+      "size": 192317
+    },
+    {
+      "path": "assets/img/missions/navic.png",
+      "action": "add",
+      "sha256": "6fa8a18c7c7c8b31ddc4a5345b33ecdfacf4039f38f19c92072205bb58d857c0",
+      "baseline_sha256": null,
+      "size": 173316
+    },
+    {
+      "path": "assets/img/missions/newhorizons.png",
+      "action": "add",
+      "sha256": "faa491979a6afb4015d0562e9e112c7a4b9d4e76e79b4138d6955289ee747449",
+      "baseline_sha256": null,
+      "size": 265391
+    },
+    {
+      "path": "assets/img/missions/osirisapex.png",
+      "action": "add",
+      "sha256": "926107721bc6378d50010b9cdfa55d79b906bd59843b04045b95a157e12cddb6",
+      "baseline_sha256": null,
+      "size": 169915
+    },
+    {
+      "path": "assets/img/missions/parker.png",
+      "action": "add",
+      "sha256": "b108643aee71ce4801d3fd33c3d01985e79b2816a5bdb5cf876e42e448a6b3d6",
+      "baseline_sha256": null,
+      "size": 93131
+    },
+    {
+      "path": "assets/img/missions/perseverance.gif",
+      "action": "add",
+      "sha256": "cd5faa4d25ac7d36e0d0dce5243fe199e95043c87339e8c602f98a6048540594",
+      "baseline_sha256": null,
+      "size": 87118
+    },
+    {
+      "path": "assets/img/missions/roman.png",
+      "action": "add",
+      "sha256": "c01604060061d3bbfa5d78db9bf5938f12cf4de548836f0d509063801e2602ee",
+      "baseline_sha256": null,
+      "size": 120724
+    },
+    {
+      "path": "assets/img/missions/shenzhou.png",
+      "action": "add",
+      "sha256": "94a0610dd176b60d6b28f6fed128491ea5bb9639f70bd3b52368a0f5ef0b1ecf",
+      "baseline_sha256": null,
+      "size": 582930
+    },
+    {
+      "path": "assets/img/missions/slim.png",
+      "action": "add",
+      "sha256": "7056920504893de52479d2bd8be0f783c10a7bf30071848df5ce13b8e3be910d",
+      "baseline_sha256": null,
+      "size": 280909
+    },
+    {
+      "path": "assets/img/missions/spectrum.png",
+      "action": "add",
+      "sha256": "027bbc5757b77b7dd3d422a4d6517e2c77bc0b237a5c87fac5f70079e3c7149b",
+      "baseline_sha256": null,
+      "size": 13272
+    },
+    {
+      "path": "assets/img/missions/starlink.png",
+      "action": "add",
+      "sha256": "dc7c3da67417a0cc9906e6b0d602f8fb3c5bd1e9f343bd631e13f73bb358222a",
+      "baseline_sha256": null,
+      "size": 24115
+    },
+    {
+      "path": "assets/img/missions/tianwen1.png",
+      "action": "add",
+      "sha256": "001bf49cf98f03d869b8eec049e23d8094252a4f9233dfec88f5e424738bb3be",
+      "baseline_sha256": null,
+      "size": 191819
+    },
+    {
+      "path": "assets/img/missions/tianwen2.png",
+      "action": "add",
+      "sha256": "d04e89d131446ed3b00d98835a02055e9fcdda3dd2828c24378b454b8c0073ac",
+      "baseline_sha256": null,
+      "size": 94802
+    },
+    {
+      "path": "assets/img/missions/vulcan.png",
+      "action": "add",
+      "sha256": "69abef47eb377833f0a9e4d7fe623e14aec50c5f9b1c2e52fec6940136714e54",
+      "baseline_sha256": null,
+      "size": 20383
+    },
+    {
+      "path": "assets/img/missions/zafar.png",
+      "action": "add",
+      "sha256": "dc7c3da67417a0cc9906e6b0d602f8fb3c5bd1e9f343bd631e13f73bb358222a",
+      "baseline_sha256": null,
+      "size": 24115
+    },
+    {
+      "path": "assets/img/missions/zhuque2.png",
+      "action": "add",
+      "sha256": "af78d802b76b4fd4cee88bcb192670584d06d6792fe86a9ec0ee2b5865919004",
+      "baseline_sha256": null,
+      "size": 154436
+    },
+    {
+      "path": "assets/js/app.js",
+      "action": "replace",
+      "sha256": "ee9bde7330e114d016a4711dca18d28358d35d76536d9a80b269ca2d60775e5a",
+      "baseline_sha256": "dd1ac14ffe2f3a9e426635f26f03780d6782a24184865eb8f289a7d243a1b983",
+      "size": 906343
+    },
+    {
+      "path": "assets/js/mission-bank-c-v180.js",
+      "action": "add",
+      "sha256": "310808c8b0eae94adb8dc484d0353b5482d32787530ee9266d8cebab02a1db1d",
+      "baseline_sha256": null,
+      "size": 41795
+    },
+    {
+      "path": "assets/js/raspehr-country-dashboard.js",
+      "action": "add",
+      "sha256": "29ebe815ae2f0d80d88684f5c807a3b5e4c999c3df7d38179bba51bafb1bc8c9",
+      "baseline_sha256": null,
+      "size": 23346
+    },
+    {
+      "path": "assets/js/raspehr-news.js",
+      "action": "add",
+      "sha256": "05020b6c4c83b52e9d1e41670d25c72c69b73f25ef947b920c033fc7b2aa52d4",
+      "baseline_sha256": null,
+      "size": 8534
+    },
+    {
+      "path": "assets/js/raspehr-profile-bridge.js",
+      "action": "replace",
+      "sha256": "cd169ef7db9be9aad77488998ee58829b143c91dc8000262f3cd304d84f2bf3e",
+      "baseline_sha256": "718d56222513248ae650cc22eb816b35960eae079528d54ad24b682c8edfb2ad",
+      "size": 4578
+    },
+    {
+      "path": "assets/js/raspehr-relations.js",
+      "action": "add",
+      "sha256": "5a7f574a6017fa8d2b6f3b23e2ea650c8932debd355515b18583abec75e41069",
+      "baseline_sha256": null,
+      "size": 32687
+    },
+    {
+      "path": "assets/js/raspehr-splash.js",
+      "action": "replace",
+      "sha256": "430d0153e4ef973f591c9c52b3fa46ad9207cf0d43b7609a6cb766bc9797ceda",
+      "baseline_sha256": "aa1b69b07e84616e45df05aef66493d27afdb31f93b66e4f4a9e2aec783796dc",
+      "size": 1376
+    },
+    {
+      "path": "data/launch_schedule_history_v1.json",
+      "action": "add",
+      "sha256": "5aa130ebfae0d61e80373a9ed0438c505f32c6ffbec1245700d8b0a99613fcf8",
+      "baseline_sha256": null,
+      "size": 37530
+    },
+    {
+      "path": "data/mission_bank_v1.json",
+      "action": "add",
+      "sha256": "159390f4eea48c29b7de19c0564f461e979c432aa775fb6d9880069ddb460e8c",
+      "baseline_sha256": null,
+      "size": 713426
+    },
+    {
+      "path": "data/mission_image_manifest.json",
+      "action": "add",
+      "sha256": "65db9eae12b4718555c069f456b721dd063a3ce4cac3e472b95c8379514d61a5",
+      "baseline_sha256": null,
+      "size": 20822
+    },
+    {
+      "path": "data/news_link_reviews_v1.json",
+      "action": "add",
+      "sha256": "c211aa20269a7c24e1a8575fbe47068b5433a1f888b6430cd7be1caccb827ca0",
+      "baseline_sha256": null,
+      "size": 217
+    },
+    {
+      "path": "data/news_links_v1.json",
+      "action": "add",
+      "sha256": "6fd297598a7d5077d9f8abcaa6ef95608cc30ea2a14629fc5b9b65de0772119d",
+      "baseline_sha256": null,
+      "size": 192
+    },
+    {
+      "path": "data/news_review_queue_v1.csv",
+      "action": "add",
+      "sha256": "c51e78942cc4083931cdd24adf59fab4496f1d66267fb917c5dd2484af30730e",
+      "baseline_sha256": null,
+      "size": 86
+    },
+    {
+      "path": "data/news_sources_v1.json",
+      "action": "add",
+      "sha256": "f7eeb3065eb4a17b70e60a0fc9468eb377c82412bb77db2cc702500f2ea5e982",
+      "baseline_sha256": null,
+      "size": 379
+    },
+    {
+      "path": "data/verified_relations.json",
+      "action": "replace",
+      "sha256": "ce04e042d2b286aaba919c43c47c3ca5a7746d4f60bc1f1a7264341dda95af03",
+      "baseline_sha256": "81c7d6d32e62023d0bafc90945ae6458db7e0c6e430482b3e320742410baa450",
+      "size": 303550
+    },
+    {
+      "path": "data/verified_relations_index.json",
+      "action": "add",
+      "sha256": "b0ee9ac1dc2eea64e4501103e10bcec5458e60858d857af11afe6583b325c1d2",
+      "baseline_sha256": null,
+      "size": 3255
+    },
+    {
+      "path": "index.html",
+      "action": "replace",
+      "sha256": "0112620e2dd7830851c1b2d9d33a54fc4476e93ab8d17ae4280d65520b1ef85a",
+      "baseline_sha256": "9424529a14464d70ea31c6ff3610a3bfca312df32799bc4f6caefd8e5ca0567d",
+      "size": 79976
+    },
+    {
+      "path": "raspehr-3d/assets/css/atlas-controls-20261210.css",
+      "action": "add",
+      "sha256": "4299bd9bd43f4c5d3e807c4a4a76c13783308169fb4fd004b5fbef3227332b55",
+      "baseline_sha256": null,
+      "size": 9922
+    },
+    {
+      "path": "raspehr-3d/assets/css/atlas-refinements-v140.css",
+      "action": "add",
+      "sha256": "397b83834b36a3844e15fdb0c67fc53067120df475e53e96f6526b61439ff81a",
+      "baseline_sha256": null,
+      "size": 3715
+    },
+    {
+      "path": "raspehr-3d/assets/css/atlas-sheet-p3-v120.css",
+      "action": "add",
+      "sha256": "1ea24a1eef81f0209aa865564bed5df6e6ab76a6e2848acb0f5724030fa04f8e",
+      "baseline_sha256": null,
+      "size": 10013
+    },
+    {
+      "path": "raspehr-3d/assets/css/atlas-visual-p4-v130.css",
+      "action": "add",
+      "sha256": "6bb483d3848b1f7f7371cbba7becf555af4cd7f37c0e7dadd9c043b5a0f2d3ee",
+      "baseline_sha256": null,
+      "size": 14300
+    },
+    {
+      "path": "raspehr-3d/assets/css/guided-tours-b-v170.css",
+      "action": "add",
+      "sha256": "66ac32e36e32fcfbdecd13b4866e9ee3ae30fd984261733823f3e8c945880a5f",
+      "baseline_sha256": null,
+      "size": 5961
+    },
+    {
+      "path": "raspehr-3d/assets/css/mission-bank-entry-c-v180.css",
+      "action": "add",
+      "sha256": "77376789699da7c4e160f0abafca8d46419fa040ca4731103d35dce5960aa1f2",
+      "baseline_sha256": null,
+      "size": 660
+    },
+    {
+      "path": "raspehr-3d/assets/css/prototype.css",
+      "action": "replace",
+      "sha256": "e1920a1dc68ac5ebecbd607f8a81326e20cf592720cba2310602dd4351c23285",
+      "baseline_sha256": "7d37fb47d7c96a4f1ef3265395708fd64509771a4ec98198aebd6433e6bab486",
+      "size": 26952
+    },
+    {
+      "path": "raspehr-3d/assets/css/raspehr-country-lens-a2.css",
+      "action": "add",
+      "sha256": "139301981f7652c47e056c78f2e96c49228cf6384d1aa3bf5757b7fbed1261d5",
+      "baseline_sha256": null,
+      "size": 1161
+    },
+    {
+      "path": "raspehr-3d/assets/js/entity-stage3-ui.js",
+      "action": "replace",
+      "sha256": "1d892a170da33c7734f6cd4f530cf57653ca70b34fa00f0586e3ba9a7376e35c",
+      "baseline_sha256": "4e23538437c0967e7f31814b948caaed30455da5006f3688bd070a5dcdb06dc2",
+      "size": 20533
+    },
+    {
+      "path": "raspehr-3d/assets/js/entity-stage4-dossier.js",
+      "action": "replace",
+      "sha256": "654a709af2697b0d1ecefbefd40a7bb562fef0de757ac0b99411ea9c60713949",
+      "baseline_sha256": "9cc02f366d345b97c41ccc8eb74fd2fe02a9538251ecbdccdf677ecef7b86409",
+      "size": 12965
+    },
+    {
+      "path": "raspehr-3d/assets/js/globe-engine.js",
+      "action": "replace",
+      "sha256": "dcf167b200258dc9bb656f3487f49d95f8879ab4aa28398df53fd42de67301ef",
+      "baseline_sha256": "0a90ce8594b6fc0d0c926d2ace7d75cd939f71d44ad9d641d46b4c17f228f075",
+      "size": 64235
+    },
+    {
+      "path": "raspehr-3d/assets/js/guided-tours-b-v170.js",
+      "action": "add",
+      "sha256": "2ac242f366f3a2f733fc5e1d86103c6f15df5ff6093b710bbbb4b43e7f211f58",
+      "baseline_sha256": null,
+      "size": 15534
+    },
+    {
+      "path": "raspehr-3d/assets/js/mission-bank-entry-c-v180.js",
+      "action": "add",
+      "sha256": "54d6959e157a20e85573f6f07ba28aa28fa6176be4d0431201c11d37ea3f14b0",
+      "baseline_sha256": null,
+      "size": 469
+    },
+    {
+      "path": "raspehr-3d/assets/js/mobile-bottom-sheet.js",
+      "action": "replace",
+      "sha256": "0edc2052b067fd41479dcb82a1bba2d197c7fe236d61246b2d8c832188c145b2",
+      "baseline_sha256": "72d188e2c53238222376944a45035d6bd768cb0a9fc84917a400da3aaa13fc31",
+      "size": 14839
+    },
+    {
+      "path": "raspehr-3d/assets/js/place-journey-v4.js",
+      "action": "replace",
+      "sha256": "c52cf75e449408d5f1d0658bb52d0dda78d784fa06529a287cc1acdc2861f4ad",
+      "baseline_sha256": "c617a7f03e23e3a76dc0618fb800b412deccb0296fe63ae2bd571b1393f023f9",
+      "size": 8773
+    },
+    {
+      "path": "raspehr-3d/assets/js/prototype.js",
+      "action": "replace",
+      "sha256": "a95984e3d0a326cda1673b673869a226a73b73d456dde76b9991484b302ae933",
+      "baseline_sha256": "4ae744ba785e71ad5757004230f7a78fbc3ee01af373274ce7066e5edd02deb8",
+      "size": 23751
+    },
+    {
+      "path": "raspehr-3d/index.html",
+      "action": "replace",
+      "sha256": "be823e3b591f85d8baba6796560f778ef718aef093209861b2ba43c61a084493",
+      "baseline_sha256": "e136076969e38f62351cbfd1beb988b435f996bead772d5f6362caedf441de0a",
+      "size": 39437
+    },
+    {
+      "path": "raspehr-3d/tests/atlas_controls_p0p1.test.cjs",
+      "action": "add",
+      "sha256": "016f9e5940c22338ad0f247d868b5f17277a75a7befe55c74d8ebf0becb81cc0",
+      "baseline_sha256": null,
+      "size": 2048
+    },
+    {
+      "path": "raspehr-3d/tests/guided_tours_b.test.cjs",
+      "action": "add",
+      "sha256": "d95c708c999f629f3d9713631729d3ecbb08ca04a0441db12011a14cabbd4fef",
+      "baseline_sha256": null,
+      "size": 3051
+    },
+    {
+      "path": "raspehr-3d/tests/lighting_actions_v140.test.cjs",
+      "action": "add",
+      "sha256": "102339c8c9faf05a7c4f8fb6af08e84c95640d09213307854d813c239b2e1703",
+      "baseline_sha256": null,
+      "size": 5223
+    },
+    {
+      "path": "raspehr-3d/tests/p3_sheet_logic.test.cjs",
+      "action": "add",
+      "sha256": "974e4a67a39b53b937a93ceedd51b01515ded7131a6ed6dba8d6cd0b66dee839",
+      "baseline_sha256": null,
+      "size": 7972
+    },
+    {
+      "path": "raspehr-3d/tests/stage4_bridge.test.cjs",
+      "action": "replace",
+      "sha256": "c3325ea48e05bc5a6324f0decae5219cb1327fd0af3faa12cc67ea3c1b605add",
+      "baseline_sha256": "bf12a453d439368269e6595e8d66d2aa0fb9e1cb4a9e7f0e499733ebcd966af4",
+      "size": 3619
+    },
+    {
+      "path": "raspehr-3d/tests/stage4_dossier_dom.py",
+      "action": "replace",
+      "sha256": "70266f5e0e544c9651c72d55959762ccb3c3ea5f23d3ef4dd45153feae7f1bec",
+      "baseline_sha256": "55388cdad1b86800db49e55f7f4da4c6c87486ae70e43909c3b443da4018fcfe",
+      "size": 5104
+    },
+    {
+      "path": "raspehr-3d/tests/stage4_embed_asset_policy.test.cjs",
+      "action": "add",
+      "sha256": "4125d723e6e840006c0d27811d45a61221559aa9eb6b8c1fbcafea6311c1527e",
+      "baseline_sha256": null,
+      "size": 3543
+    },
+    {
+      "path": "raspehr-3d/tests/stage4_preload.test.cjs",
+      "action": "add",
+      "sha256": "8533084eb0465931358b4c2af89853a960261385aa2698133b4f49cf180edea4",
+      "baseline_sha256": null,
+      "size": 4881
+    },
+    {
+      "path": "raspehr-3d/tests/test_guided_tours_b_browser.py",
+      "action": "add",
+      "sha256": "77166706ee0a8a8f425ad19adf95431c30b908a5c9b48b276ed540fc305e1a0a",
+      "baseline_sha256": null,
+      "size": 9859
+    },
+    {
+      "path": "tests/relations_integration_contract.test.cjs",
+      "action": "add",
+      "sha256": "2d21ae95c1464d8da77a4fb983992487e1d03b1cd07efecbc6ead17d0cba5f45",
+      "baseline_sha256": null,
+      "size": 1733
+    },
+    {
+      "path": "tests/test_launch_schedule_history_browser.py",
+      "action": "add",
+      "sha256": "1829f8bc1cb12156e8a2bf0d19391992023bd47da9e17d29e987599e8d8dcd23",
+      "baseline_sha256": null,
+      "size": 5012
+    },
+    {
+      "path": "tests/test_mission_bank_browser.py",
+      "action": "add",
+      "sha256": "63ee69d4b47e4e9268116e256afbf47b255cc9c4610ee5fc9f476cd07a670e2f",
+      "baseline_sha256": null,
+      "size": 5034
+    },
+    {
+      "path": "tests/test_mission_c2_browser.py",
+      "action": "add",
+      "sha256": "c67c0ae4f17ecfe1b9145b5ce9ea2c7a042101a617f72f004ba93bf8da5e18f4",
+      "baseline_sha256": null,
+      "size": 3116
+    },
+    {
+      "path": "tests/test_related_news_browser.py",
+      "action": "add",
+      "sha256": "2feb283570209b3d831d098e783e72ab7a7ac8d048077110fd00ab684e27fd14",
+      "baseline_sha256": null,
+      "size": 4198
+    },
+    {
+      "path": "tests/test_relations_browser.py",
+      "action": "add",
+      "sha256": "a890b28e6a68c2c3de0ad8809e3fbb9b2fcba31aee4ee7b7562cb65e6ce16e49",
+      "baseline_sha256": null,
+      "size": 6175
+    },
+    {
+      "path": "tools/build_mission_bank.py",
+      "action": "add",
+      "sha256": "316d0de9f2b8aaffb6d342a7f1001f1f46d89ec7222b2b7609ffe8fc3a67f12c",
+      "baseline_sha256": null,
+      "size": 15520
+    },
+    {
+      "path": "tools/build_news_links.py",
+      "action": "add",
+      "sha256": "f0a8080f1225d13e4ea406932d5318b7422422980e43a2a24f3d1b7d197486e1",
+      "baseline_sha256": null,
+      "size": 12424
+    },
+    {
+      "path": "tools/build_relations_graph.py",
+      "action": "add",
+      "sha256": "95db141c239e72cb47f3328538c28605d6caaedf044dc15331c54388644cca77",
+      "baseline_sha256": null,
+      "size": 13385
+    },
+    {
+      "path": "tools/record_launch_changes.py",
+      "action": "add",
+      "sha256": "044f81f0c2969e9dd5a23ca51479df8bfd254e59a6a0230b8f106fa57d4db592",
+      "baseline_sha256": null,
+      "size": 9364
+    },
+    {
+      "path": "tools/test_launch_schedule_history.py",
+      "action": "add",
+      "sha256": "a151d6a7744ea56319cd5522c17830c8d22342964981d18fd35b50f53c1b2c72",
+      "baseline_sha256": null,
+      "size": 6462
+    },
+    {
+      "path": "tools/test_mission_bank.py",
+      "action": "add",
+      "sha256": "3da721420c7d732bc43366c903344f9cfe43aa4dd9e30c39c206dd61eee2d1d5",
+      "baseline_sha256": null,
+      "size": 3892
+    },
+    {
+      "path": "tools/test_mission_bank_c2.py",
+      "action": "add",
+      "sha256": "33f412a849d58020517ccc749eb4db59c5f984a2e3abcaf5ee3856558f2c9305",
+      "baseline_sha256": null,
+      "size": 2463
+    },
+    {
+      "path": "tools/test_news_links.py",
+      "action": "add",
+      "sha256": "f9352787b3d3492623c3200d57caa59616816380763c30c018166d7fc5f3c255",
+      "baseline_sha256": null,
+      "size": 3437
+    },
+    {
+      "path": "tools/test_relations_graph.py",
+      "action": "add",
+      "sha256": "57a50431d8e958ac8e164f1dfc6cb0d062cae5d69b139fa0f41a0ce50c56df8e",
+      "baseline_sha256": null,
+      "size": 7210
+    }
+  ],
+  "omitted_unchanged_base_files": [
+    "assets/img/missions/angara.jpg",
+    "assets/img/missions/artemis1.jpg",
+    "assets/img/missions/artemis2.jpg",
+    "assets/img/missions/artemis3.jpg",
+    "assets/img/missions/axiom.jpg",
+    "assets/img/missions/bepicolombo.jpg",
+    "assets/img/missions/chamran1.jpg",
+    "assets/img/missions/chandrayaan4.jpg",
+    "assets/img/missions/chang-e-6.jpg",
+    "assets/img/missions/copernicus.jpg",
+    "assets/img/missions/crewdragon.jpg",
+    "assets/img/missions/curiosity.jpg",
+    "assets/img/missions/dart.jpg",
+    "assets/img/missions/dreamchaser.jpg",
+    "assets/img/missions/electron.jpg",
+    "assets/img/missions/euclid.jpg",
+    "assets/img/missions/exomars.jpg",
+    "assets/img/missions/gpsiii.jpg",
+    "assets/img/missions/hayabusa2.jpg",
+    "assets/img/missions/hera.jpg",
+    "assets/img/missions/hubble.jpg",
+    "assets/img/missions/im1.jpg",
+    "assets/img/missions/iss.jpg",
+    "assets/img/missions/khayyam.jpg",
+    "assets/img/missions/lisa.jpg",
+    "assets/img/missions/lm10.jpg",
+    "assets/img/missions/luna26.jpg",
+    "assets/img/missions/mmx.jpg",
+    "assets/img/missions/msr.jpg",
+    "assets/img/missions/nahid2.jpg",
+    "assets/img/missions/newglenn.jpg",
+    "assets/img/missions/nisar.jpg",
+    "assets/img/missions/noor3.jpg",
+    "assets/img/missions/nuri.jpg",
+    "assets/img/missions/oneweb.jpg",
+    "assets/img/missions/orbitalreef.jpg",
+    "assets/img/missions/pace.jpg",
+    "assets/img/missions/pars1.jpg",
+    "assets/img/missions/plato.jpg",
+    "assets/img/missions/polarisdawn.jpg",
+    "assets/img/missions/psyche.jpg",
+    "assets/img/missions/simorgh-saman.jpg",
+    "assets/img/missions/solarorbiter.jpg",
+    "assets/img/missions/soraya.jpg",
+    "assets/img/missions/spherex.jpg",
+    "assets/img/missions/starliner.jpg",
+    "assets/img/missions/starship.jpg",
+    "assets/img/missions/tiangong.jpg",
+    "assets/img/missions/vasthaven.jpg",
+    "assets/img/missions/vegac.jpg",
+    "assets/img/missions/voyager.jpg",
+    "data/missions.json",
+    "data/sites.json",
+    "data/upcoming.json",
+    "data/upcoming_global.json"
+  ]
+}

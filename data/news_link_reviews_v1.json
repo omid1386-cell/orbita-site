@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "approved": [],
+  "rejected": [],
+  "instructions": "Use {article_id: news:<sha256-url-prefix>, entity_key: mission:<ID> | site:<ID> | map_entity:<ID>} to approve/reject suggested links."
+}

@@ -553,6 +553,8 @@
     return result;
   }
   var filters = readMapFilters();
+  // A2 temporary country lens. This never overwrites saved user layer settings.
+  var countryMapLens = null, countryMapLensSeq = 0, countryMapPriorSearch = null;
   function saveMapFilters() {
     try {
       localStorage.setItem(MAP_FILTERS_V2_STORAGE_KEY, JSON.stringify(filters));
@@ -2535,6 +2537,16 @@
     return p;
   }
   function filteredPoints() {
+    // Map-only country exploration temporarily supersedes the saved layer
+    // switches and the unrelated search query. Its removal restores both.
+    if (countryMapLens) {
+      return allPoints().filter(function (p) {
+        var o=p.o, lens=countryMapLens;
+        if (!o || o.lat == null || o.lon == null || !Number.isFinite(Number(o.lat)) || !Number.isFinite(Number(o.lon))) return false;
+        if (!isEntityInCountry(o,lens.country,lens.countryFa)) return false;
+        return p.kind === 'company' ? companyBelongsToCategory(o,lens.category) : p.cat === lens.category;
+      }).map(function(p){return p.kind==='company'?{kind:p.kind,cat:countryMapLens.category,o:p.o}:p;});
+    }
     var q = (($("#mapSearch")||{}).value || "").trim().toLowerCase();
     var visible = allPoints().map(function (point) {
       if (point.kind !== "company") return filters[point.cat] ? point : null;
@@ -2653,6 +2665,9 @@
     });
   }
   function setLayerFilters(patch, focusKey) {
+    // A manual layer change exits the temporary A2 lens; only this function
+    // persists the user's actual preferences.
+    if (countryMapLens) clearCountryMapLens(false);
     var activated = [], changed = false;
     Object.keys(patch).forEach(function (key) {
       if (!Object.prototype.hasOwnProperty.call(DEFAULT_MAP_FILTERS, key) || typeof patch[key] !== "boolean") return;
@@ -6865,8 +6880,27 @@
       '<div class="d-kicker">' + tr("شناسنامه جامع فضایی کشور", "National Space Dossier", "ملف الدولة الفضائي") + '</div>' +
       '<h2 class="d-title">' + esc(isFa ? cFa : (isAr ? cAr : cEnDisplay)) + '</h2>' +
       (countryEnglishSubtitle ? '<div class="d-sub">' + esc(countryEnglishSubtitle) + '</div>' : '') + '</div>' +
-      '<span class="badge-gov country-profile-total">' + (isFa ? (totalRecords + " رکورد ثبت‌شده") : (isAr ? (totalRecords + " سجل مسجل") : (totalRecords + " Registered Records"))) + '</span></div>';
+      '<span class="badge-gov country-profile-total">' + ((!!fast || countryProfileFallbackResolved) ? (isFa ? (totalRecords + (countryProfileFallbackResolved && !countryProfileFallbackReady && !fast ? " رکورد قابل نمایش (ناقص)" : " رکورد ثبت‌شده")) : (isAr ? (totalRecords + (countryProfileFallbackResolved && !countryProfileFallbackReady && !fast ? " سجل متاح (غير مكتمل)" : " سجل مسجل")) : (totalRecords + (countryProfileFallbackResolved && !countryProfileFallbackReady && !fast ? " Available Records (partial)" : " Registered Records")))) : tr("در حال محاسبه…", "Calculating…", "جارٍ الحساب…")) + '</span></div>';
 
+    // Package A: reuse the already-counted, canonical country entries. No new
+    // country dataset or eager full-dossier fetch is required by the dashboard.
+    if (window.RASPEHR_COUNTRY_DASHBOARD && typeof window.RASPEHR_COUNTRY_DASHBOARD.render === "function") {
+      h += window.RASPEHR_COUNTRY_DASHBOARD.render({
+        lang: LANG,
+        country: {en:cEn,fa:cFaMatch,display:isFa?cFa:(isAr?cAr:cEnDisplay)},
+        ready: !!fast || countryProfileFallbackResolved,
+        partial: !fast && countryProfileFallbackResolved && !countryProfileFallbackReady,
+        unique: totalRecords,
+        companies: Object.keys(uniqueCompanyIds).length,
+        sites: siteItems.length,
+        recoveries: recoveryItems.length,
+        categories: categoryDefs.map(function (def) { return {
+          key: def.key, label: layerName(def.key, false), icon: def.icon,
+          color: def.color, count: itemsFor(def).length
+        }; })
+      });
+    } else {
+      // Safe fallback if the lightweight dashboard asset is not yet available.
     h += '<section class="country-profile-summary" aria-label="' + tr("خلاصه دسته‌های فضایی کشور", "Country space-category summary", "ملخص فئات الفضاء في الدولة") + '">';
     h += '<div class="country-profile-summary-title">📊 ' + tr("توزیع رکوردهای ثبت‌شده در ۱۴ دسته", "Registered records across 14 categories", "توزيع السجلات المسجلة عبر 14 فئة") + '</div>';
     h += '<div class="country-profile-summary-grid">';
@@ -6877,6 +6911,7 @@
         '<strong>' + esc(count) + '</strong><span>' + esc(layerName(def.key, false)) + '</span></div>';
     });
     h += '</div></section>';
+    }
 
     h += '<nav class="site-tabs country-profile-tabs" role="tablist" aria-label="' + tr("دسته‌های شناسنامه کشور", "Country dossier categories", "فئات ملف الدولة") + '">';
     categoryDefs.forEach(function (def, index) {
@@ -10944,21 +10979,54 @@
       });
     });
   }
-  // Phase 4: one evidence-backed graph for map entities, products and missions.
-  // External nodes are NOT geolocated and never become map markers or new categories.
+  // Phase D: a combined graph of externally sourced relationships and clearly
+  // labelled associations recorded in the RASPEHR mission catalogue.
+  // External nodes are NOT geolocated unless they are an existing map entity/site.
   var verifiedRelationGraph = null, verifiedRelationLoadPromise = null;
+  var verifiedRelationIndex = null, verifiedRelationIndexPromise = null;
+  function loadVerifiedRelationIndex() {
+    if (verifiedRelationIndex) return Promise.resolve(verifiedRelationIndex);
+    if (window.RASPEHR_RELATIONS_INDEX) { verifiedRelationIndex = window.RASPEHR_RELATIONS_INDEX; return Promise.resolve(verifiedRelationIndex); }
+    if (verifiedRelationIndexPromise) return verifiedRelationIndexPromise;
+    verifiedRelationIndexPromise = fetch('data/verified_relations_index.json?v=' + (window.ORBITA_APP_V || window.ORBITA_V || '1'), { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('Relation index HTTP ' + r.status); return r.json(); })
+      .then(function (index) {
+        if (!index || index.schema_version !== 1 || !Array.isArray(index.node_ids)) throw new Error('Malformed relation index');
+        verifiedRelationIndex = index; window.RASPEHR_RELATIONS_INDEX = index; return index;
+      }).catch(function (err) { console.warn('Relation index unavailable:', err); return null; })
+      .finally(function () { verifiedRelationIndexPromise = null; });
+    return verifiedRelationIndexPromise;
+  }
+  function validateVerifiedRelationGraph(graph) {
+    if (!graph || (graph.schema_version !== 1 && graph.schema_version !== 2) ||
+        !Array.isArray(graph.nodes) || !Array.isArray(graph.edges)) throw new Error('Malformed verified graph');
+    var ids = Object.create(null), edgeIds = Object.create(null);
+    graph.nodes.forEach(function (n) {
+      if (!n || !n.id || ids[n.id]) throw new Error('Duplicate graph node');
+      ids[n.id] = n;
+    });
+    graph.edges.forEach(function (e) {
+      if (!e || !e.id || edgeIds[e.id] || !ids[e.from_id] || !ids[e.to_id]) throw new Error('Unreferenced graph edge');
+      edgeIds[e.id] = true;
+      if (e.source_kind === 'catalogue_record') {
+        if (!e.source_ref || !e.source_mission_id) throw new Error('Catalogue relation without source record');
+      } else if (!/^https:\/\//.test(e.source_url || '')) throw new Error('External relation without HTTPS source');
+    });
+    return graph;
+  }
   function loadVerifiedRelationGraph() {
     if (verifiedRelationGraph) return Promise.resolve(verifiedRelationGraph);
+    if (window.RASPEHR_RELATIONS_GRAPH) {
+      try { verifiedRelationGraph = validateVerifiedRelationGraph(window.RASPEHR_RELATIONS_GRAPH); return Promise.resolve(verifiedRelationGraph); }
+      catch (e) { console.warn('Shared relation graph invalid:', e); }
+    }
     if (verifiedRelationLoadPromise) return verifiedRelationLoadPromise;
-    verifiedRelationLoadPromise = fetch('data/verified_relations.json?v=' + (window.ORBITA_APP_V || window.ORBITA_V || '1'))
+    verifiedRelationLoadPromise = fetch('data/verified_relations.json?v=' + (window.ORBITA_APP_V || window.ORBITA_V || '1'), { cache: 'no-store' })
       .then(function (r) { if (!r.ok) throw new Error('Verified graph HTTP ' + r.status); return r.json(); })
       .then(function (graph) {
-        if (!graph || graph.schema_version !== 1 || !Array.isArray(graph.nodes) || !Array.isArray(graph.edges)) throw new Error('Malformed verified graph');
-        var ids = Object.create(null);
-        graph.nodes.forEach(function (n) { if (!n || !n.id || ids[n.id]) throw new Error('Duplicate graph node'); ids[n.id] = n; });
-        graph.edges.forEach(function (e) { if (!e || !e.id || !ids[e.from_id] || !ids[e.to_id] || !/^https:\/\//.test(e.source_url || '')) throw new Error('Unreferenced graph edge'); });
-        verifiedRelationGraph = graph;
-        return graph;
+        verifiedRelationGraph = validateVerifiedRelationGraph(graph);
+        window.RASPEHR_RELATIONS_GRAPH = verifiedRelationGraph;
+        return verifiedRelationGraph;
       }).catch(function (err) {
         // The map and existing dossier must remain usable when the separate graph is missing.
         console.warn('Verified relations unavailable:', err);
@@ -10968,25 +11036,66 @@
   }
   function graphCopy(key) {
     var words = {
-      fa: { title: 'روابط مستند و شبکه', roles: 'نقش‌های تخصصی این موجودیت', source: 'منبع رابطه', connected: 'پرونده‌های مرتبط با همین محصول یا مأموریت', status: 'رابطه مستند؛ نه لزوماً همکاری مستقیم', explore: 'بازکردن پرونده', evidence: 'منشأ سند' },
-      en: { title: 'Documented relationships', roles: 'Specialist roles of this record', source: 'Relationship source', connected: 'Other records linked to the same product or mission', status: 'Documented link; not necessarily direct collaboration', explore: 'Open dossier', evidence: 'Evidence authority' },
-      ar: { title: 'العلاقات الموثّقة والشبكة', roles: 'الأدوار التخصصية لهذا السجل', source: 'مصدر العلاقة', connected: 'سجلات أخرى مرتبطة بالمنتج أو المهمة نفسها', status: 'رابط موثّق، ولا يعني بالضرورة تعاوناً مباشراً', explore: 'فتح الملف', evidence: 'جهة الدليل' }
+      fa: { title: 'شبکه ارتباطات', roles: 'نقش‌های تخصصی این موجودیت', source: 'منبع رابطه', connected: 'پرونده‌های مرتبط', status: 'روابط مستند و پیوندهای ثبت‌شده؛ هر دو لزوماً به معنی همکاری مستقیم یا مالکیت نیستند', explore: 'بازکردن شناسنامه', evidence: 'منشأ داده', openNetwork: 'مشاهده در شبکه کامل', openMission: 'بازکردن رکورد مأموریت', openSite: 'بازکردن شناسنامه پایگاه', catalogueSource: 'ثبت‌شده در بانک مأموریت‌های رسپهر', externalSource: 'منبع رسمی/سازمانی' },
+      en: { title: 'Relationship network', roles: 'Specialist roles of this entity', source: 'Relationship source', connected: 'Related records', status: 'Documented links and catalogue associations; neither automatically implies direct collaboration or ownership', explore: 'Open dossier', evidence: 'Data provenance', openNetwork: 'Explore full network', openMission: 'Open mission record', openSite: 'Open launch-site dossier', catalogueSource: 'Recorded in the RASPEHR mission catalogue', externalSource: 'Official / institutional source' },
+      ar: { title: 'شبكة العلاقات', roles: 'الأدوار المتخصصة لهذا الكيان', source: 'مصدر العلاقة', connected: 'السجلات المرتبطة', status: 'روابط موثقة وارتباطات مسجلة في الفهرس؛ ولا تعني تلقائياً تعاوناً مباشراً أو ملكية', explore: 'فتح الملف', evidence: 'مصدر البيانات', openNetwork: 'استكشاف الشبكة الكاملة', openMission: 'فتح سجل المهمة', openSite: 'فتح ملف موقع الإطلاق', catalogueSource: 'مسجل في فهرس رسپهر للمهام', externalSource: 'مصدر رسمي / مؤسسي' }
     };
     return (words[LANG] || words.en)[key] || key;
   }
-  function graphNodeName(node) { return node ? (node[LANG] || node.en || node.fa || node.id) : ''; }
+  function graphScopeLabel(scope) {
+    var fa = {
+      documented:'رابط مستند', flight_documented:'مستند به سابقه پرواز', mission_role:'نقش در مأموریت', historical_project:'پروژه تاریخی', historical_test:'آزمون تاریخی',
+      operational_vehicle:'وسیله عملیاتی', operational_role_public:'نقش عملیاتی اعلام‌شده',
+      documented_association_not_ownership_claim:'ارتباط مستند؛ نه ادعای مالکیت', single_launch_2026:'یک خدمت پرتاب ثبت‌شده در ۲۰۲۶',
+      same_headquarters_campus_no_separate_map_marker:'هم‌مکانی در پردیس؛ نشانگر مستقل ندارد', operational_subfacility_not_independent_site:'زیرتأسیسات عملیاتی؛ نه پایگاه مستقل', documented_parent_organization:'سازمان مادر ثبت‌شده',
+      catalogue_operator_field_not_independent_external_verification:'فیلد اپراتور در بانک رسپهر؛ بدون تأیید مستقل بیرونی',
+      catalogue_site_field_not_pad_level_verification:'پایگاه درج‌شده در رکورد؛ نه تأیید سکوی دقیق'
+    };
+    var en = {
+      documented:'Documented link', flight_documented:'Flight-documented', mission_role:'Mission role', historical_project:'Historical project', historical_test:'Historical test',
+      operational_vehicle:'Operational vehicle', operational_role_public:'Publicly documented operational role',
+      documented_association_not_ownership_claim:'Documented association; not an ownership claim', single_launch_2026:'One recorded launch service in 2026',
+      same_headquarters_campus_no_separate_map_marker:'Same headquarters campus; no separate map marker', operational_subfacility_not_independent_site:'Operational subfacility; not an independent site', documented_parent_organization:'Documented parent organization',
+      catalogue_operator_field_not_independent_external_verification:'RASPEHR catalogue operator field; not independently verified externally',
+      catalogue_site_field_not_pad_level_verification:'Site listed in record; not exact-pad verification'
+    };
+    var ar = {
+      documented:'رابط موثق', flight_documented:'موثق بسجل رحلة', mission_role:'دور في المهمة', historical_project:'مشروع تاريخي', historical_test:'اختبار تاريخي',
+      operational_vehicle:'مركبة تشغيلية', operational_role_public:'دور تشغيلي معلن',
+      documented_association_not_ownership_claim:'ارتباط موثق؛ وليس ادعاء ملكية', single_launch_2026:'خدمة إطلاق مسجلة واحدة في 2026',
+      same_headquarters_campus_no_separate_map_marker:'في الحرم نفسه؛ دون علامة مستقلة', operational_subfacility_not_independent_site:'منشأة فرعية تشغيلية وليست موقعاً مستقلاً', documented_parent_organization:'جهة أم موثقة',
+      catalogue_operator_field_not_independent_external_verification:'حقل المشغل في فهرس رسپهر؛ دون تحقق خارجي مستقل',
+      catalogue_site_field_not_pad_level_verification:'الموقع المذكور في السجل؛ وليس تحققاً من المنصة الدقيقة'
+    };
+    return (LANG === 'fa' ? fa : LANG === 'ar' ? ar : en)[scope] || scope || '';
+  }
+  function graphKindLabel(node) {
+    if (!node) return '';
+    if (node.kind === 'map_entity') return layerName(node.category, false);
+    var words = {
+      fa:{mission:'مأموریت',launch_site:'پایگاه پرتاب',product:'محصول',vehicle:'وسیله فضایی',facility:'تأسیسات',service:'خدمت'},
+      en:{mission:'Mission',launch_site:'Launch site',product:'Product',vehicle:'Space vehicle',facility:'Facility',service:'Service'},
+      ar:{mission:'مهمة',launch_site:'موقع إطلاق',product:'منتج',vehicle:'مركبة فضائية',facility:'منشأة',service:'خدمة'}
+    };
+    return ((words[LANG] || words.en)[node.kind]) || node.kind;
+  }
   function renderVerifiedConnections(p, graph) {
     if (!p || !p.o || !p.o.id || !graph) return '';
-    var id = String(p.o.id), nodes = Object.create(null);
+    var isSite = p.kind === 'site' || p.cat === 'site';
+    var id = isSite ? 'site:' + String(p.o.id) : String(p.o.id), nodes = Object.create(null);
     graph.nodes.forEach(function (node) { nodes[node.id] = node; });
-    if (!nodes[id] || nodes[id].kind !== 'map_entity') return '';
+    if (!nodes[id] || (nodes[id].kind !== 'map_entity' && nodes[id].kind !== 'launch_site')) return '';
     var edges = graph.edges.filter(function (edge) { return edge.from_id === id || edge.to_id === id; });
-    var roles = (p.o.orbita_verified_profile && Array.isArray(p.o.secondary_categories)) ?
+    var roles = (!isSite && p.o.orbita_verified_profile && Array.isArray(p.o.secondary_categories)) ?
       [p.o.cat].concat(p.o.secondary_categories).filter(function (value, index, array) {
         return array.indexOf(value) === index && (value === p.o.cat || value === p.o.orbita_verified_profile.profile_type);
       }) : [];
     if (!edges.length && roles.length < 2) return '';
-    var h = '<section class="verified-profile" data-orbita-graph="' + esc(id) + '" style="margin-top:14px">';
+    var h = '<section class="verified-profile raspehr-verified-network" data-orbita-graph="' + esc(id) + '" style="margin-top:14px">';
+    h += '<div class="verified-profile-footer"><strong>' + esc(graphCopy('title')) + '</strong>' +
+      '<p class="verified-profile-editorial">' + esc(graphCopy('status')) + '</p>';
+    if (!window.RASPEHR_PROFILE_EMBEDDED) h += '<button type="button" class="verified-tab raspehr-network-open" data-orbita-open-network="' + esc(id) + '">' + esc(graphCopy('openNetwork')) + '</button>';
+    h += '</div>';
     if (roles.length > 1) {
       h += '<div class="verified-claim"><strong>' + esc(graphCopy('roles')) + '</strong><div class="verified-tabs" style="padding-top:8px">';
       roles.forEach(function (cat) {
@@ -10995,48 +11104,40 @@
       h += '</div></div>';
     }
     if (edges.length) {
-      h += '<div class="verified-profile-footer"><strong>' + esc(graphCopy('title')) + '</strong>' +
-        '<p class="verified-profile-editorial">' + esc(graphCopy('status')) + '</p>';
       edges.forEach(function (edge) {
         var otherId = edge.from_id === id ? edge.to_id : edge.from_id;
         var other = nodes[otherId];
         if (!other) return;
-        h += '<article class="verified-claim"><div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px">' +
+        var sourceMarkup = edge.source_kind === 'catalogue_record' ?
+          '<span class="raspehr-relation-source-kind catalogue">' + esc(graphCopy('catalogueSource')) + '</span>' +
+          (edge.source_mission_id ? ' <button type="button" class="raspehr-relation-source-button" data-orbita-graph-mission="' + esc(edge.source_mission_id) + '">' + esc(graphCopy('openMission')) + '</button>' : '') :
+          '<a href="' + esc(edge.source_url) + '" target="_blank" rel="noopener noreferrer">' + esc(graphCopy('source')) + ' ↗</a>';
+        h += '<article class="verified-claim raspehr-relation-claim"><div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px">' +
           '<strong>' + esc(graphNodeName(other)) + '</strong>' +
-          '<span class="verified-profile-editorial">' + esc(other.kind === 'map_entity' ? layerName(other.category, false) : (other.kind === 'mission' ? (LANG === 'fa' ? 'مأموریت' : LANG === 'ar' ? 'مهمة' : 'Mission') : other.kind === 'product' ? (LANG === 'fa' ? 'محصول' : LANG === 'ar' ? 'منتج' : 'Product') : other.kind === 'vehicle' ? (LANG === 'fa' ? 'فضاپیما' : LANG === 'ar' ? 'مركبة' : 'Vehicle') : other.kind === 'facility' ? (LANG === 'fa' ? 'تأسیسات' : LANG === 'ar' ? 'منشأة' : 'Facility') : (LANG === 'fa' ? 'خدمت' : LANG === 'ar' ? 'خدمة' : 'Service'))) + '</span></div>' +
+          '<span class="verified-profile-editorial">' + esc(graphKindLabel(other)) + '</span></div>' +
           '<p>' + esc(verifiedText(edge)) + '</p>' +
-          '<div class="verified-claim-sources"><a href="' + esc(edge.source_url) + '" target="_blank" rel="noopener noreferrer">' + esc(graphCopy('source')) + ' ↗</a> · ' + esc(edge.scope) + '</div>';
+          '<div class="verified-claim-sources">' + sourceMarkup + ' · ' + esc(graphScopeLabel(edge.scope)) + (edge.checked_on ? ' · ' + esc(edge.checked_on) : '') + '</div>';
         if (other.kind === 'map_entity') {
           h += '<button type="button" class="verified-tab" style="margin-top:8px" data-orbita-graph-entity="' + esc(otherId) + '">' + esc(graphCopy('explore')) + '</button>';
-        } else {
-          var siblings = [];
-          graph.edges.forEach(function (e) {
-            if (e.id === edge.id || (e.from_id !== otherId && e.to_id !== otherId)) return;
-            var candidate = e.from_id === otherId ? e.to_id : e.from_id;
-            if (candidate === id || !nodes[candidate] || nodes[candidate].kind !== 'map_entity' || siblings.indexOf(candidate) >= 0) return;
-            siblings.push(candidate);
-          });
-          if (siblings.length) {
-            h += '<div class="verified-profile-editorial" style="margin-top:7px">' + esc(graphCopy('connected')) + ':</div><div class="verified-tabs">';
-            siblings.slice(0, 6).forEach(function (candidate) {
-              h += '<button class="verified-tab" type="button" data-orbita-graph-entity="' + esc(candidate) + '">' + esc(graphNodeName(nodes[candidate])) + '</button>';
-            });
-            h += '</div>';
-          }
+        } else if (other.kind === 'launch_site') {
+          h += '<button type="button" class="verified-tab" style="margin-top:8px" data-orbita-graph-site="' + esc(other.site_id || otherId.replace(/^site:/,'')) + '">' + esc(graphCopy('openSite')) + '</button>';
+        } else if (other.kind === 'mission' && other.catalogue_id && !window.RASPEHR_PROFILE_EMBEDDED) {
+          h += '<button type="button" class="verified-tab" style="margin-top:8px" data-orbita-graph-mission="' + esc(other.catalogue_id) + '">' + esc(graphCopy('openMission')) + '</button>';
         }
         h += '</article>';
       });
-      h += '</div>';
     }
     return h + '</section>';
   }
   function mountVerifiedConnections(p, token) {
     if (!p || !p.o || !p.o.id) return;
-    var id = String(p.o.id);
-    // Only load relations for indexed pilots and two existing directly related dossiers.
-    var allowed = !!p.o.orbita_verified_profile || id === 'esa' || id === 'sstl' || id === 'spacex' || id === 'eumetsat' || id === 'csa-canada';
-    if (!allowed) return;
-    loadVerifiedRelationGraph().then(function (graph) {
+    var id = (p.kind === 'site' || p.cat === 'site') ? 'site:' + String(p.o.id) : String(p.o.id);
+    // A tiny profile index avoids downloading the full relationship graph for
+    // dossiers that have no network node; the graph itself is fetched on demand.
+    loadVerifiedRelationIndex().then(function (index) {
+      if (!index || index.node_ids.indexOf(id) < 0) return null;
+      return loadVerifiedRelationGraph();
+    }).then(function (graph) {
       if (!graph || token !== openDetail._renderToken) return;
       var panel = document.getElementById('detail'), body = document.getElementById('detailBody');
       if (!panel || !body || !panel.classList.contains('open')) return;
@@ -11049,8 +11150,14 @@
     });
   }
   on('#detailBody', 'click', function (event) {
-    var element = event.target.closest('button[data-orbita-graph-entity],button[data-orbita-role]');
+    var element = event.target.closest('button[data-orbita-graph-entity],button[data-orbita-role],button[data-orbita-graph-site],button[data-orbita-graph-mission],button[data-orbita-open-network]');
     if (!element) return;
+    var networkId = element.getAttribute('data-orbita-open-network');
+    if (networkId) { if (typeof window.RASPEHR_RELATIONS_OPEN_NODE === 'function') window.RASPEHR_RELATIONS_OPEN_NODE(networkId); return; }
+    var missionId = element.getAttribute('data-orbita-graph-mission');
+    if (missionId) { if (typeof window.RASPEHR_RELATIONS_OPEN_MISSION === 'function') window.RASPEHR_RELATIONS_OPEN_MISSION(missionId); return; }
+    var siteId = element.getAttribute('data-orbita-graph-site');
+    if (siteId) { if (typeof window.openDetailById === 'function') window.openDetailById(siteId, 'site'); return; }
     var role = element.getAttribute('data-orbita-role');
     if (role) {
       var scope = document.querySelector('#detailBody [data-orbita-graph]');
@@ -11089,6 +11196,7 @@
     }
     openDetail._renderToken = (openDetail._renderToken || 0) + 1;
     var detailToken = openDetail._renderToken;
+    if (window.RaspehrNews) Promise.resolve().then(function () { window.RaspehrNews.mountProfile(p, detailToken); });
     if (p.o && p.o.__orbita_fast_summary) {
       var summaryId = String(p.o.id), summaryCategory = p.cat || p.o.cat;
       var panel = $("#detail"), body = $("#detailBody");
@@ -11264,7 +11372,7 @@
     var d = $("#detail"); if (d) d.classList.remove("open");
     raspehrStage5LastDetail = null;
   });
-  on("#mapSearch", "input", function () { clusterMode = null; renderMarkers(); renderList(); });
+  on("#mapSearch", "input", function () { if (countryMapLens) clearCountryMapLens(false,false); clusterMode = null; renderMarkers(); renderList(); });
 
   function openSide(focus) {
     var sb = $("#sidebar"), fab = $("#sideOpen");
@@ -11818,6 +11926,8 @@
   }
   var countryProfileFastData = null;
   var countryProfileFastPromise = null;
+  var countryProfileFallbackReady = false;
+  var countryProfileFallbackResolved = false;
   function loadCountryProfileFastData() {
     if (countryProfileFastData) return Promise.resolve(true);
     if (countryProfileFastPromise) return countryProfileFastPromise;
@@ -11843,8 +11953,143 @@
     return Promise.all([
       BOOT_LOADERS.sites(),
       BOOT_LOADERS.recoveries()
-    ].concat(COMPANY_CATEGORY_KEYS.map(loadCompanyCategory)));
+    ].concat(COMPANY_CATEGORY_KEYS.map(loadCompanyCategory))).then(function (results) {
+      countryProfileFallbackReady = results.every(Boolean);
+      countryProfileFallbackResolved = true;
+      return results;
+    }).catch(function (error) {
+      console.warn('[RASPEHR country] partial fallback data', error);
+      countryProfileFallbackResolved = true;
+      countryProfileFallbackReady = false;
+      return [false];
+    });
   }
+  // Package A2: Country analytics adapter. All source records are reused from
+  // the canonical fast country dossier (fallback: already supported loaders).
+  // No new data API, analytics tracker or country rankings are introduced.
+  function insightRows() {
+    return countryProfileFastData ? countryProfileFastData : {
+      companies:canonicalCompanyRecords(),sites:DATA.sites || [],recoveries:DATA.recoveries || []
+    };
+  }
+  function insightCompanyRows(rows) {
+    var seen=Object.create(null);
+    return rows.filter(function(row){
+      if(!row||!row.id||row.alias_of_id||seen[String(row.id)])return false;
+      seen[String(row.id)]=true;return true;
+    });
+  }
+  function insightForCountry(country,countryFa) {
+    var data=insightRows(), companies=insightCompanyRows(data.companies || [])
+      .filter(function(row){return isEntityInCountry(row,country,countryFa);});
+    var sites=(data.sites||[]).filter(function(row){return isEntityInCountry(row,country,countryFa);});
+    var recoveries=(data.recoveries||[]).filter(function(row){return isEntityInCountry(row,country,countryFa);});
+    var counts=Object.create(null);
+    COMPANY_CATEGORY_KEYS.forEach(function(k){counts[k]=companies.filter(function(row){return companyBelongsToCategory(row,k);}).length;});
+    counts.site=sites.length; counts.recovery=recoveries.length;
+    return {total:companies.length+sites.length+recoveries.length,companies:companies.length,
+      sites:sites.length,recoveries:recoveries.length,counts:counts,records:{companies:companies,site:sites,recovery:recoveries}};
+  }
+  function insightCandidates() {
+    var data=insightRows(), byCode=Object.create(null);
+    var canonical={us:'United States',cn:'China',ru:'Russia',gb:'United Kingdom',ae:'United Arab Emirates',kr:'South Korea',tr:'Turkey',kz:'Kazakhstan',ir:'Iran',il:'Israel'};
+    [].concat(data.companies||[],data.sites||[],data.recoveries||[]).forEach(function(row){
+      var raw=String(row&&row.country||'').trim();if(!raw)return;
+      var enParts=raw.split(/\s*\/\s*/),faParts=String(row.country_fa||'').split(/\s*\/\s*/);
+      enParts.forEach(function(part,index){
+        var value=part.trim(),lower=value.toLowerCase(),code=FLAG_TABLE_LC[lower]||'';
+        if(!value || /^(international|international waters|pacific ocean|african union|europe|other|unknown)$/i.test(value))return;
+        if(code==='globe'||code==='eu'||code==='african-union'||code.indexOf('+')>=0)return;
+        var id=code||lower,displayName=canonical[code]||value;
+        var fa=(faParts.length===enParts.length?faParts[index]:'')||'';
+        if(code==='il')fa='فلسطین اشغالی';
+        if(!byCode[id])byCode[id]={en:displayName,displayEn:code==='il'?'Occupied Palestine':displayName,fa:fa,code:code};
+        if(canonical[code]){byCode[id].en=canonical[code];byCode[id].displayEn=code==='il'?'Occupied Palestine':canonical[code];}
+        if(fa && !byCode[id].fa)byCode[id].fa=fa;
+      });
+    });
+    return Object.keys(byCode).map(function(key){return byCode[key];})
+      .sort(function(a,b){return a.en.localeCompare(b.en,'en');});
+  }
+  function clearCountryMapLens(render,restoreSearch) {
+    ++countryMapLensSeq;
+    countryMapLens=null;
+    if (countryMapPriorSearch!==null) {
+      var input=document.getElementById('mapSearch');
+      if(input && restoreSearch!==false)input.value=countryMapPriorSearch;
+      countryMapPriorSearch=null;
+    }
+    var banner=document.getElementById('raspehrCountryLens');if(banner)banner.remove();
+    if(render!==false){clusterMode=null;renderMarkers(true);renderList();}
+  }
+  function showCountryMapLensBanner(lens, count) {
+    var old=document.getElementById('raspehrCountryLens');if(old)old.remove();
+    var el=document.createElement('div');el.id='raspehrCountryLens';el.className='rcd-lens-banner';
+    el.setAttribute('role','status');
+    var text=document.createElement('span');text.textContent=(LANG==='en'?'Country map exploration':LANG==='ar'?'استكشاف الدولة على الخريطة':'کاوش کشور روی نقشه')+
+      ' · '+lens.display+' · '+layerName(lens.category,false)+' · '+count;
+    var back=document.createElement('button');back.type='button';back.textContent=LANG==='en'?'Back to dossier':LANG==='ar'?'العودة إلى الملف':'بازگشت به شناسنامه';
+    back.addEventListener('click',function(){var saved=countryMapLens;clearCountryMapLens();if(saved)openDetail({kind:'country',cat:'country',country_en:saved.country,country_fa:saved.countryFa});});
+    var close=document.createElement('button');close.type='button';close.className='rcd-lens-close';close.setAttribute('aria-label',LANG==='en'?'Exit exploration':'خروج از کاوش');close.textContent='×';
+    close.addEventListener('click',function(){clearCountryMapLens();});
+    el.appendChild(text);el.appendChild(back);el.appendChild(close);document.body.appendChild(el);
+  }
+  function activateCountryMapLens(country,countryFa,display,category) {
+    if(!COMPANY_CATEGORY_FILES[category]&&category!=='site'&&category!=='recovery')return Promise.resolve(false);
+    if(!country||typeof country!=='string')return Promise.resolve(false);
+    if(window.RASPEHR_PROFILE_EMBEDDED){
+      try{window.parent.postMessage({channel:'RASPEHR_COUNTRY_A2',type:'focus',country:country,countryFa:countryFa||'',display:display||country,category:category},window.location.origin);return Promise.resolve(true);}
+      catch(e){return Promise.resolve(false);}
+    }
+    var seq=++countryMapLensSeq;
+    return Promise.resolve(ensureMapCategoryLoaded(category)).then(function(loaded){
+      if(seq!==countryMapLensSeq||loaded===false)return false;
+      var input=document.getElementById('mapSearch');
+      if(countryMapPriorSearch===null)countryMapPriorSearch=input?input.value:'';
+      if(input)input.value='';
+      countryMapLens={country:country,countryFa:countryFa||'',display:display||country,category:category};
+      clusterMode=null;
+      var current=filteredPoints();
+      renderMarkers(true);renderList();
+      showCountryMapLensBanner(countryMapLens,current.length);
+      if(map&&current.length){
+        var coords=current.map(function(p){return [Number(p.o.lon),Number(p.o.lat)];});
+        if(coords.length===1) map.flyTo({center:coords[0],zoom:Math.max(map.getZoom(),5),duration:800});
+        else if(window.maplibregl&&window.maplibregl.LngLatBounds){
+          var bounds=new window.maplibregl.LngLatBounds();coords.forEach(function(c){bounds.extend(c);});
+          map.fitBounds(bounds,{padding:80,maxZoom:6,duration:850});
+        }
+      }
+      // The original dossier remains accessible via the banner, and existing
+      // user filters are untouched. Show the existing result list immediately.
+      if(window.ORBITA_MEDIA_GALLERY)window.ORBITA_MEDIA_GALLERY.onPanelClose();
+      var detail=document.getElementById('detail');if(detail)detail.classList.remove('open');
+      openSide(false);
+      return true;
+    }).catch(function(error){console.warn('[RASPEHR A2] map focus:',error);return false;});
+  }
+  window.RaspehrCountryInsightsAdapter={
+    load:function(){return loadCountryProfileFastData().then(function(ok){
+      if(ok)return true;
+      return ensureCountryProfileData().then(function(){return countryProfileFallbackReady;});
+    });},
+    countries:function(){return insightCandidates();},
+    stats:function(country,countryFa){return insightForCountry(country,countryFa);},
+    records:function(country,countryFa,category){
+      var d=insightForCountry(country,countryFa),rows=category==='site'||category==='recovery'?d.records[category]:
+        d.records.companies.filter(function(row){return companyBelongsToCategory(row,category);});
+      return (rows||[]).map(function(row){return {
+        id:String(row.id||''),kind:category==='site'||category==='recovery'?category:'company',category:category,
+        name:LANG==='fa'?(row.fa||row.en||row.id):LANG==='ar'?(row.ar||row.en||row.fa||row.id):(row.en||row.fa||row.id),
+        city:LANG==='fa'?(row.city_fa||row.city||''):(row.city||row.city_fa||''),
+        hasCoords:row.lat!=null&&row.lon!=null&&Number.isFinite(Number(row.lat))&&Number.isFinite(Number(row.lon))
+      };});
+    },
+    openEntity:function(id,kind){if(typeof window.openDetailById==='function')window.openDetailById(id,kind);},
+    focus:activateCountryMapLens,
+    clearFocus:clearCountryMapLens,
+    hasFocus:function(){return !!countryMapLens;}
+  };
   var BOOT_LOADERS = {
     sites: function () {
       return loadLayer("sites", "data/sites.json?v=" + (window.ORBITA_V || "1"), function (j) { DATA.sites = j; });

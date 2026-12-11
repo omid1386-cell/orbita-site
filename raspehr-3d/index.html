@@ -18,6 +18,9 @@
   <link rel="stylesheet" href="assets/css/atlas-sheet-p3-v120.css?v=20261210-p3-v120">
   <link rel="stylesheet" href="assets/css/atlas-visual-p4-v130.css?v=20261210-p4-v130">
   <link rel="stylesheet" href="assets/css/atlas-refinements-v140.css?v=20261211-v140">
+  <link rel="stylesheet" href="assets/css/raspehr-country-lens-a2.css?v=20261211-a2-v160">
+  <link rel="stylesheet" href="assets/css/guided-tours-b-v170.css?v=20261211-b-v170">
+  <link rel="stylesheet" href="assets/css/mission-bank-entry-c-v180.css?v=20261211-c-v180">
 </head>
 <body>
   <main class="app-shell">
@@ -79,6 +82,19 @@
               <div id="clusterMembers" class="entity-results cluster-members"></div>
               <p id="clusterMore" class="entity-note"></p>
             </article>
+          <section id="raspehrGuidedTours" aria-labelledby="rsTourSectionTitle">
+            <div class="rs-tour-intro"><div><small class="rs-tour-eyebrow">سفرهای کوتاه روی کره</small><h3 id="rsTourSectionTitle">تورهای هدایت‌شده</h3></div></div>
+            <p class="rs-tour-help">از میان مکان‌های واقعی ثبت‌شده در رسپهر حرکت کنید. سرعت و ترتیب در دست شماست؛ پخش خودکار اختیاری است.</p>
+            <div id="raspehrTourChoices" class="rs-tour-choices" aria-label="مسیرهای تور"></div>
+            <div id="raspehrTourStops" hidden>
+              <div class="rs-tour-step-heading">ایستگاه‌های تور جاری</div>
+              <div id="raspehrTourSteps" class="rs-tour-steps" aria-label="فهرست توقف‌های تور"></div>
+            </div>
+          </section>
+          <button id="rsMissionBankEntry3D" type="button" aria-label="باز کردن بانک مأموریت‌های فضایی">
+            <span><strong>بانک مأموریت‌های فضایی</strong><small>جستجو در مأموریت‌ها، تاریخچه پرتاب‌ها و برنامه‌های آینده</small></span>
+            <span class="rsmb-arrow" aria-hidden="true">←</span>
+          </button>
           <div class="atlas-discover-visible" id="atlasDiscoverVisible">
             <div class="atlas-discover-heading"><strong>در نمای فعلی کره</strong><small id="atlasDiscoverCount" role="status" aria-live="polite">در حال یافتن مکان‌ها…</small></div>
             <div class="atlas-discover-list" id="atlasDiscoverList" aria-label="مکان‌های در سمت قابل مشاهده نقشه"></div>
@@ -233,6 +249,7 @@
       </nav>
       <div class="stage6-scene-meta" aria-hidden="true"><span>EARTH / GEO ATLAS</span><span class="stage6-live-dot">نمای تعاملی</span></div>
       <div id="globeMount"></div>
+
       <p id="atlasMapNotice" class="atlas-map-notice" role="status" aria-live="polite" hidden></p>
       <aside id="selectedLocationCard" class="selected-location-card" aria-live="polite" aria-label="اطلاعات مکان انتخاب‌شده" hidden>
         <header class="selected-location-head">
@@ -317,6 +334,19 @@
           <div id="atlasNearbyList" class="atlas-nearby-list"></div>
         </details>
       </aside>
+      <aside id="raspehrTourHud" class="rs-tour-hud" aria-label="راهنمای تور سه‌بعدی" hidden>
+        <div class="rs-tour-hud-header"><span class="rs-tour-hud-kicker" id="rsTourHudHeading"></span><span id="rsTourHudProgress" class="rs-tour-hud-progress" aria-live="polite"></span></div>
+        <h3 id="rsTourHudTitle"></h3>
+        <p id="rsTourHudMeta" class="rs-tour-hud-meta"></p>
+        <p id="rsTourHudDescription" class="rs-tour-hud-description"></p>
+        <div class="rs-tour-hud-actions" role="group" aria-label="کنترل تور">
+          <button id="rsTourPrevious" type="button" data-tour-action="previous">قبلی</button>
+          <button id="rsTourNext" type="button" data-tour-action="next">بعدی</button>
+          <button id="rsTourAutoplay" type="button" data-tour-action="autoplay" aria-pressed="false">پخش خودکار</button>
+          <button type="button" data-tour-action="exit">پایان تور</button>
+          <button type="button" data-tour-action="dossier">شناسنامه و گالری</button>
+        </div>
+      </aside>
       <div id="errorBox" hidden role="alert"><p id="errorMessage"></p><button id="retryBtn" hidden type="button">تلاش دوباره</button></div>
       <div id="sceneIntro">نمونه مستقل برای توسعه نقشه سه‌بعدی رسپهر</div>
       <div id="loading"><div>در حال بارگذاری</div><div id="loadingDetail">در حال آماده‌سازی</div></div>
@@ -369,16 +399,18 @@
   <script src="assets/js/entity-data.js?v=20261125-p6"></script>
   <script src="assets/js/entity-markers.js?v=20261125-atlas-v6"></script>
   <script src="assets/js/entity-explore.js?v=20261125-p6"></script>
-  <script src="assets/js/entity-stage3-ui.js?v=20261127-v24"></script>
-  <script src="assets/js/entity-stage4-dossier.js?v=20261210-stage2-v1"></script>
+  <script src="assets/js/entity-stage3-ui.js?v=20261211-a2-v160"></script>
+  <script src="assets/js/entity-stage4-dossier.js?v=20261211-a2-v160"></script>
   <script src="assets/js/local-facility-view.js?v=20261125-imagery-fix1"></script>
   <script src="../assets/js/raspehr-stage5-state.js?v=20261125-p6"></script>
   <script src="assets/js/stage5-integration.js?v=20261125-atlas-v7"></script>
   <script src="assets/js/site-views.js?v=20261125-atlas-panel-v3"></script>
   <script src="assets/js/place-journey-v4.js?v=20261211-v140"></script>
   <script src="assets/js/external-map-links-v1.js?v=20261126-v16-final-release"></script>
-  <script src="assets/js/prototype.js?v=20261211-v140"></script>
+  <script src="assets/js/guided-tours-b-v170.js?v=20261211-b-v170"></script>
+  <script src="assets/js/prototype.js?v=20261211-b-v170"></script>
   <script src="assets/js/mobile-bottom-sheet.js?v=20261210-p3-v120"></script>
   <script src="assets/js/atlas-ux-step4-v20.js?v=20261127-v20"></script>
+  <script src="assets/js/mission-bank-entry-c-v180.js?v=20261211-c-v180"></script>
 </body>
 </html>
