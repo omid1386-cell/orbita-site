@@ -36,11 +36,11 @@
       all:'الكل',mission:'المهمات والبرامج',historical_launch:'الإطلاقات التاريخية المختارة',scheduled_launch:'جداول الإطلاق',year:'السنة',country:'الدولة/رمزها',rocket:'الصاروخ',operator:'المشغّل',site:'موقع الإطلاق',missionType:'نوع المهمة',countryName:'بلد الإطلاق',countryOfOperator:'بلد المشغّل',cost:'التكلفة المسجلة',launchTime:'ساعة الإطلاق',analysis:'ملاحظات الحدث',status:'الحالة',any:'الكل',result:'سجل',loading:'جار تحميل الفهرس…',error:'تعذر تحميل فهرس المهام.',retry:'أعد المحاولة',empty:'لا توجد نتائج.',clear:'مسح المرشحات',detail:'تفاصيل السجل',select:'اختر سجلاً لعرض التفاصيل.',next:'التالي',prev:'السابق',close:'إغلاق',more:'عرض المزيد',source:'مصدر البيانات',date:'التاريخ المسجل',precision:'دقة التاريخ',snapshot:'تحديث جدول الإطلاق',stale:'جدول الإطلاق قديم، تحقّق من المواعيد والنتائج.',coverage:'البيانات مختارة وليست سجلاً عالمياً شاملاً.',caution:'مضى موعد الإطلاق لكن النتيجة لم تؤكَّد.',scheduled:'مجدول وليس نتيجة',absent:'غير موجود في أحدث لقطة؛ النتيجة غير معروفة',success:'نجاح',failure:'فشل',unknown:'غير معروف',operational:'تشغيلي',development:'قيد التطوير',cruise:'في الرحلة',deployment:'نشر',upcoming:'مخطط',partial:'نجاح جزئي',summary:'الملخص',orbit:'المدار / الوجهة',noValue:'غير مسجل',siteDossier:'ملف موقع الإطلاق',exact:'الساعة/الدقيقة',day:'يوم',month:'شهر',yearOnly:'سنة',notExact:'تقريبي/غير معلوم',newTab:'فتح رابط المهمة',filters:'مرشحات الفهرس',recordKind:'نوع السجل',timeNote:'الموعد المعلن لا يؤكد حدوث الإطلاق.',counts:'التغطية',records:'سجل',allTypes:'كل الأنواع',dateOrder:'الأحدث أولاً',nameOrder:'اسم المهمة',sort:'الترتيب'}
   };
   const extraT={
-    fa:{orbitFilter:'مدار یا مقصد',typeFilter:'نوع مأموریت',allOrbits:'همه مدارها',allCategories:'همه نوع مأموریت‌ها',oldest:'قدیمی‌ترین تاریخ',nearDate:'نزدیک‌ترین زمان آتی',recent:'پرتاب‌های پیش‌رو از داده ثبت‌شده',update:'بررسی به‌روزرسانی',offline:'اتصال تازه‌سازی در دسترس نیست؛ آخرین اطلاعات ذخیره‌شده نمایش داده می‌شود.',checked:'آخرین بررسی در مرورگر',imageReview:'تصویر این پروژه در حال بازبینی است.',share:'پیوند مستقیم',copied:'پیوند کپی شد',copyFailed:'پیوند را از نوار نشانی کپی کنید',mega:'پرتاب‌های منظومه',megaExpand:'نمایش پرتاب‌ها',noLaunch:'پرتاب آینده با زمان دقیق در داده موجود یافت نشد.',precisionCaution:'زمان‌های تقریبی برای شمارش معکوس دقیق استفاده نمی‌شوند.',unknownSite:'پیوند پایگاه برای این پرونده هنوز مشخص نیست.',currentSnapshot:'این اطلاعات از آخرین فایل منتشرشده دریافت شده است؛ لزوماً لحظه‌ای نیست.',updated:'به‌روزرسانی انجام شد'},
-    en:{orbitFilter:'Orbit / destination',typeFilter:'Mission category',allOrbits:'All orbits',allCategories:'All mission categories',oldest:'Oldest dated first',nearDate:'Nearest upcoming date',recent:'Upcoming launches in the published snapshot',update:'Check for updates',offline:'Refresh unavailable; showing previously stored data.',checked:'Last checked in browser',imageReview:'This project image is under review.',share:'Share record',copied:'Link copied',copyFailed:'Copy the link from the address bar',mega:'Constellation launches',megaExpand:'Show launches',noLaunch:'No upcoming precisely dated launch in the available data.',precisionCaution:'Approximate dates are not used for exact countdowns.',unknownSite:'No verified launch-site link for this record.',currentSnapshot:'From the latest published snapshot; not necessarily real-time.',updated:'Catalogue updated'},
-    ar:{orbitFilter:'المدار أو الوجهة',typeFilter:'نوع المهمة',allOrbits:'جميع المدارات',allCategories:'جميع أنواع المهمات',oldest:'الأقدم أولاً',nearDate:'أقرب موعد قادم',recent:'الإطلاقات القادمة في أحدث ملف منشور',update:'التحقق من التحديثات',offline:'تعذر التحديث؛ تُعرض آخر بيانات محفوظة.',checked:'آخر فحص في المتصفح',imageReview:'صورة المشروع قيد المراجعة.',share:'مشاركة السجل',copied:'تم نسخ الرابط',copyFailed:'انسخ الرابط من شريط العنوان',mega:'إطلاقات المنظومة',megaExpand:'عرض الإطلاقات',noLaunch:'لا يوجد إطلاق قادم بتوقيت دقيق في البيانات.',precisionCaution:'لا تُستخدم التواريخ التقريبية لعدّ تنازلي دقيق.',unknownSite:'رابط موقع الإطلاق غير محدد.',currentSnapshot:'من آخر ملف منشور، وليس بالضرورة مباشراً.',updated:'تم تحديث الفهرس'}
+    fa:{upcomingToggle:'پرتاب‌های پیش‌رو',upcomingHint:'۳ مورد نزدیک · جزئیات',filterHint:'تصفیه سریع نتایج',advanced:'فیلترهای تخصصی بیشتر',resultsLabel:'نتایج مطابق فیلترها',coverageToggle:'پوشش داده و محدودیت‌ها',backToList:'بازگشت به فهرست',activeFilters:'فیلترهای فعال',orbitFilter:'مدار یا مقصد',typeFilter:'نوع مأموریت',allOrbits:'همه مدارها',allCategories:'همه نوع مأموریت‌ها',oldest:'قدیمی‌ترین تاریخ',nearDate:'نزدیک‌ترین زمان آتی',recent:'پرتاب‌های پیش‌رو از داده ثبت‌شده',update:'بررسی به‌روزرسانی',offline:'اتصال تازه‌سازی در دسترس نیست؛ آخرین اطلاعات ذخیره‌شده نمایش داده می‌شود.',checked:'آخرین بررسی در مرورگر',imageReview:'تصویر این پروژه در حال بازبینی است.',share:'پیوند مستقیم',copied:'پیوند کپی شد',copyFailed:'پیوند را از نوار نشانی کپی کنید',mega:'پرتاب‌های منظومه',megaExpand:'نمایش پرتاب‌ها',noLaunch:'پرتاب آینده با زمان دقیق در داده موجود یافت نشد.',precisionCaution:'زمان‌های تقریبی برای شمارش معکوس دقیق استفاده نمی‌شوند.',unknownSite:'پیوند پایگاه برای این پرونده هنوز مشخص نیست.',currentSnapshot:'این اطلاعات از آخرین فایل منتشرشده دریافت شده است؛ لزوماً لحظه‌ای نیست.',updated:'به‌روزرسانی انجام شد'},
+    en:{upcomingToggle:'Upcoming launches',upcomingHint:'Next 3 · expand to view',filterHint:'Refine results',advanced:'Advanced filters',resultsLabel:'Matching results',coverageToggle:'Data coverage and limitations',backToList:'Back to results',activeFilters:'Active filters',orbitFilter:'Orbit / destination',typeFilter:'Mission category',allOrbits:'All orbits',allCategories:'All mission categories',oldest:'Oldest dated first',nearDate:'Nearest upcoming date',recent:'Upcoming launches in the published snapshot',update:'Check for updates',offline:'Refresh unavailable; showing previously stored data.',checked:'Last checked in browser',imageReview:'This project image is under review.',share:'Share record',copied:'Link copied',copyFailed:'Copy the link from the address bar',mega:'Constellation launches',megaExpand:'Show launches',noLaunch:'No upcoming precisely dated launch in the available data.',precisionCaution:'Approximate dates are not used for exact countdowns.',unknownSite:'No verified launch-site link for this record.',currentSnapshot:'From the latest published snapshot; not necessarily real-time.',updated:'Catalogue updated'},
+    ar:{upcomingToggle:'الإطلاقات القادمة',upcomingHint:'أقرب ٣ مواعيد · عرض التفاصيل',filterHint:'تصفية النتائج',advanced:'مرشحات متقدمة',resultsLabel:'النتائج المطابقة',coverageToggle:'تغطية البيانات وحدودها',backToList:'العودة إلى القائمة',activeFilters:'المرشحات النشطة',orbitFilter:'المدار أو الوجهة',typeFilter:'نوع المهمة',allOrbits:'جميع المدارات',allCategories:'جميع أنواع المهمات',oldest:'الأقدم أولاً',nearDate:'أقرب موعد قادم',recent:'الإطلاقات القادمة في أحدث ملف منشور',update:'التحقق من التحديثات',offline:'تعذر التحديث؛ تُعرض آخر بيانات محفوظة.',checked:'آخر فحص في المتصفح',imageReview:'صورة المشروع قيد المراجعة.',share:'مشاركة السجل',copied:'تم نسخ الرابط',copyFailed:'انسخ الرابط من شريط العنوان',mega:'إطلاقات المنظومة',megaExpand:'عرض الإطلاقات',noLaunch:'لا يوجد إطلاق قادم بتوقيت دقيق في البيانات.',precisionCaution:'لا تُستخدم التواريخ التقريبية لعدّ تنازلي دقيق.',unknownSite:'رابط موقع الإطلاق غير محدد.',currentSnapshot:'من آخر ملف منشور، وليس بالضرورة مباشراً.',updated:'تم تحديث الفهرس'}
   };
-  const state = {data:null, promise:null, tab:'all',query:'', year:'', country:'', status:'', rocket:'',operator:'',site:'',orbit:'',missionType:'',sort:'newest', shown:24, selected:'',lastFocus:null, fetchedAt:0, expandedGroups:new Set(), refreshTimer:0};
+  const state = {data:null, promise:null, tab:'all',query:'', year:'', country:'', status:'', rocket:'',operator:'',site:'',orbit:'',missionType:'',sort:'newest', shown:24, selected:'',detailOpen:false,lastFocus:null, fetchedAt:0, expandedGroups:new Set(), refreshTimer:0};
   function lang() { let value=doc.documentElement.lang||'fa';try{value=global.localStorage?.getItem('orbita_lang')||value;}catch(e){}return t[value]?value:'fa'; }
   function word(key) {return extraT[lang()]?.[key]||t[lang()][key]||t.fa[key]||key;}
   function q(id){return el('rsmb-'+id);}
@@ -140,6 +140,23 @@
   function renderFilters(){q('type').value=state.tab;q('country').value=state.country;q('rocket').value=state.rocket;q('operator').value=state.operator;q('site').value=state.site;q('status').value=state.status;q('sort').value=state.sort;q('search').value=state.query;
     if(q('orbit'))q('orbit').value=state.orbit;if(q('missionType'))q('missionType').value=state.missionType;
   }
+  function renderActiveFilters(){
+    const box=q('active-filters');if(!box)return;box.replaceChildren();
+    const fields=[['year','year'],['country','country'],['rocket','rocket'],['operator','operator'],['site','site'],['orbit','orbitFilter'],['missionType','typeFilter'],['status','status']];
+    let count=0;for(const [key,label] of fields){if(!state[key])continue;count++;
+      const chip=make('button','rsmb-filter-chip',word(label)+': '+state[key]+' ×');chip.type='button';chip.dataset.clearField=key;
+      chip.setAttribute('aria-label',word('clear')+' '+word(label));box.appendChild(chip);
+    }
+    box.hidden=!count;
+  }
+  function setDetailOpen(open,focus=false){
+    state.detailOpen=!!open;
+    dialog.classList.toggle('rsmb-detail-open',state.detailOpen);
+    const pane=q('detail'),scrim=q('detail-scrim');
+    pane.setAttribute('aria-hidden',String(!state.detailOpen));scrim.hidden=!state.detailOpen;
+    if(state.detailOpen){pane.scrollTop=0;if(focus)q('detail-close')?.focus();}
+    else if(focus)q('search')?.focus();
+  }
   function recordButton(row){
     const btn=make('button','rsmb-record'+(state.selected===row.id?' is-selected':''));btn.type='button';btn.dataset.recordId=row.id;
     btn.setAttribute('aria-pressed',String(state.selected===row.id));
@@ -148,7 +165,7 @@
     return btn;
   }
   function renderList(){if(!state.data)return;const results=filterRows();q('count').textContent=results.length.toLocaleString(lang());const list=q('list');list.replaceChildren();
-    if(!results.length){state.selected='';appendText(list,'p','rsmb-empty',word('empty'));q('more').hidden=true;renderDetail();return;}
+    if(!results.length){state.selected='';setDetailOpen(false);appendText(list,'p','rsmb-empty',word('empty'));q('more').hidden=true;renderDetail();return;}
     if(!results.some(x=>x.id===state.selected))state.selected=results[0].id;
     // Group only in presentation; every mission/launch keeps its unique ID.
     const groups=new Map();for(const r of results){const k=constellation(r);if(k){if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r);}}
@@ -168,7 +185,7 @@
       list.appendChild(details);
     }
     q('more').hidden=display.length<=state.shown;q('more').textContent=word('more')+' ('+Math.min(Math.max(display.length-state.shown,0),24).toLocaleString(lang())+')';
-    renderDetail();
+    renderDetail();renderActiveFilters();
   }
   // Package E: on-demand, persisted *observations* of LL2 schedule changes.
   // A snapshot on its own is not evidence of a historical postponement.
@@ -300,7 +317,7 @@
     const ts=make('bdi','',str(d.global_utc).replace('T',' ').replace('Z',' UTC')||word('noValue'));ts.dir='ltr';q('snapshot').appendChild(ts);
     q('stale').hidden=!sourceFreshness();q('stale').textContent=word('stale');
   }
-  function reset(){Object.assign(state,{tab:'all',query:'',year:'',country:'',status:'',rocket:'',operator:'',site:'',orbit:'',missionType:'',sort:'newest',shown:24});render();}
+  function reset(){setDetailOpen(false);Object.assign(state,{tab:'all',query:'',year:'',country:'',status:'',rocket:'',operator:'',site:'',orbit:'',missionType:'',sort:'newest',shown:24});render();}
   function renderNextLaunches(){
     const area=q('upcomingStrip');if(!area||!state.data)return;area.replaceChildren();
     const head=make('div','rsmb-upcoming-header');appendText(head,'strong','',word('recent'));appendText(head,'small','',word('currentSnapshot'));area.appendChild(head);
@@ -337,7 +354,7 @@
       }).finally(()=>{state.promise=null;});
     return state.promise;
   }
-  function openById(id){state.selected=str(id);Object.assign(state,{tab:'all',query:'',year:'',country:'',status:'',rocket:'',operator:'',site:'',shown:24});return open();}
+  function openById(id){state.selected=str(id);setDetailOpen(true);Object.assign(state,{tab:'all',query:'',year:'',country:'',status:'',rocket:'',operator:'',site:'',shown:24});return open();}
   async function open(){state.lastFocus=doc.activeElement;
     if(!dialog.open){if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');}
     trigger.setAttribute('aria-expanded','true');const loaded=await load();if(loaded&&state.selected){
@@ -345,7 +362,7 @@
     }
     return loaded;
   }
-  function close(){if(dialog.open)dialog.close();else dialog.removeAttribute('open');}
+  function close(){setDetailOpen(false);if(dialog.open)dialog.close();else dialog.removeAttribute('open');}
   trigger.addEventListener('click',open);
   bindLabels();
   el('langBtn')?.addEventListener('click',()=>global.setTimeout(bindLabels,0));
@@ -359,17 +376,20 @@
   doc.addEventListener('visibilitychange',()=>{if(!doc.hidden&&dialog.open&&Date.now()-state.fetchedAt>=REFRESH_MS)load(true);});
   dialog.addEventListener('close',()=>{trigger.setAttribute('aria-expanded','false');if(state.lastFocus&&state.lastFocus.isConnected)state.lastFocus.focus();});
   dialog.addEventListener('click',event=>{if(event.target===dialog)close();});
-  q('tabs').addEventListener('click',event=>{const b=event.target.closest('[data-kind]');if(!b)return;state.tab=b.dataset.kind;state.shown=24;render();});
-  q('list').addEventListener('click',event=>{const b=event.target.closest('[data-record-id]');if(!b)return;state.selected=b.dataset.recordId;renderList();q('detail').scrollTop=0;
-    if(global.matchMedia('(max-width:720px)').matches)q('detail').scrollIntoView({block:'nearest',behavior:'smooth'});
+  dialog.addEventListener('keydown',event=>{if(event.key==='Escape'&&state.detailOpen){event.preventDefault();event.stopPropagation();setDetailOpen(false,true);}});
+  q('tabs').addEventListener('click',event=>{const b=event.target.closest('[data-kind]');if(!b)return;state.tab=b.dataset.kind;state.shown=24;setDetailOpen(false);render();});
+  q('list').addEventListener('click',event=>{const b=event.target.closest('[data-record-id]');if(!b)return;state.selected=b.dataset.recordId;renderList();setDetailOpen(true,true);
   });
+  q('detail-close').addEventListener('click',()=>setDetailOpen(false,true));
+  q('detail-scrim').addEventListener('click',()=>setDetailOpen(false));
+  q('active-filters').addEventListener('click',event=>{const b=event.target.closest('[data-clear-field]');if(!b)return;state[b.dataset.clearField]='';render();});
   q('more').addEventListener('click',()=>{state.shown+=24;renderList();});
   q('clear').addEventListener('click',reset);
   let searchHandle=0;
-  q('search').addEventListener('input',e=>{clearTimeout(searchHandle);searchHandle=setTimeout(()=>{state.query=e.target.value;state.shown=24;renderList();},120);});
+  q('search').addEventListener('input',e=>{clearTimeout(searchHandle);searchHandle=setTimeout(()=>{state.query=e.target.value;state.shown=24;setDetailOpen(false);renderList();},120);});
   for(const key of ['year','country','rocket','operator','site','status','sort','type','orbit','missionType']){
     const node=q(key);node.addEventListener(key==='rocket'||key==='country'||key==='operator'||key==='site'?'input':'change',()=>{
-      const action=()=>{const k=key==='type'?'tab':key;state[k]=node.value;state.shown=24;renderList();if(k==='tab')renderTabs();};
+      const action=()=>{const k=key==='type'?'tab':key;state[k]=node.value;state.shown=24;setDetailOpen(false);renderList();if(k==='tab')renderTabs();};
       if(['rocket','country','operator','site'].includes(key)){clearTimeout(searchHandle);searchHandle=setTimeout(action,120);}else action();
     });
   }

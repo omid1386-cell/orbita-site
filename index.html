@@ -38,7 +38,8 @@
       'assets/css/raspehr-country-dashboard.css?v=20261211-package-a2-v160',
       'assets/css/mission-bank-c-v180.css?v=20261211-final-v211',
       'assets/css/raspehr-relations.css?v=20261211-package-d-v190',
-      'assets/css/raspehr-news.css?v=20261211-package-f-v210'
+      'assets/css/raspehr-news.css?v=20261211-package-f-v210',
+      'assets/css/raspehr-usability-v212.css?v=20261211-v212'
     ];
     if (!embedded) {
       document.write('<link rel="preconnect" href="https://basemaps.cartocdn.com" crossorigin>');
@@ -68,8 +69,8 @@
       'assets/js/upcoming-event-display.js?v=20261121-step7',
       'assets/js/upcoming-launch-browser.js?v=20261127-ux-v21',
       'assets/js/upcoming-landing-browser.js?v=20261128-landing-display-v25',
-      'assets/js/mission-bank-c-v180.js?v=20261211-final-v211',
-      'assets/js/raspehr-relations.js?v=20261211-package-d-v190',
+      'assets/js/mission-bank-c-v180.js?v=20261211-ui-v212',
+      'assets/js/raspehr-relations.js?v=20261211-ui-v212',
       'assets/js/raspehr-news.js?v=20261211-package-f-v210'
     ];
     scripts.forEach(function (src) { document.write('<script defer src="' + src + '"><\/script>'); });
@@ -314,32 +315,42 @@
       <button id="rsmb-close" class="rsmb-close" type="button" aria-label="بستن">×</button>
     </header>
     <div class="rsmb-timestamp" role="status"><span id="rsmb-snapshot"></span><span id="rsmb-stale" class="rsmb-stale" hidden></span><span id="rsmb-checked"></span><button id="rsmb-refresh" class="rsmb-refresh" type="button">بررسی به‌روزرسانی</button></div>
-    <div id="rsmb-upcomingStrip" class="rsmb-upcoming" aria-label="پرتاب‌های برنامه‌ریزی‌شده"></div>
+    <details class="rsmb-upcoming-panel" id="rsmb-upcomingPanel">
+      <summary class="rsmb-upcoming-toggle"><span data-rsmb-label="upcomingToggle">پرتاب‌های پیش‌رو</span><span class="rsmb-hint" data-rsmb-label="upcomingHint">۳ مورد نزدیک · مشاهده جزئیات</span></summary>
+      <div id="rsmb-upcomingStrip" class="rsmb-upcoming" aria-label="پرتاب‌های برنامه‌ریزی‌شده"></div>
+    </details>
     <div class="rsmb-layout">
       <aside class="rsmb-filters" aria-label="فیلترهای بانک">
-        <h3 data-rsmb-label="filters">فیلترهای بانک</h3>
+        <div class="rsmb-filters-title"><h3 data-rsmb-label="filters">فیلترهای بانک</h3><span class="rsmb-filter-sub" data-rsmb-label="filterHint">تصفیه سریع نتایج</span></div>
         <label class="rsmb-control"><span data-rsmb-label="year">سال</span><select id="rsmb-year"><option value="">همه</option></select></label>
-        <label class="rsmb-control"><span data-rsmb-label="country">کشور یا کد کشور</span><input id="rsmb-country" type="search" autocomplete="off" /></label>
-        <label class="rsmb-control"><span data-rsmb-label="rocket">پرتابگر</span><input id="rsmb-rocket" type="search" autocomplete="off" /></label>
-        <label class="rsmb-control"><span data-rsmb-label="operator">اپراتور</span><input id="rsmb-operator" type="search" autocomplete="off" /></label>
-        <label class="rsmb-control"><span data-rsmb-label="site">پایگاه</span><input id="rsmb-site" type="search" autocomplete="off" /></label>
-        <label class="rsmb-control"><span data-rsmb-label="orbitFilter">مدار یا مقصد</span><select id="rsmb-orbit"><option value="">همه مدارها</option></select></label>
-        <label class="rsmb-control"><span data-rsmb-label="typeFilter">نوع مأموریت</span><select id="rsmb-missionType"><option value="">همه نوع مأموریت‌ها</option></select></label>
         <label class="rsmb-control"><span data-rsmb-label="status">وضعیت</span><select id="rsmb-status"><option value="">همه</option><option value="success">موفق</option><option value="failure">ناموفق</option><option value="unverified">برنامه‌ریزی‌شده یا تأییدنشده</option></select></label>
         <label class="rsmb-control"><span data-rsmb-label="sort">مرتب‌سازی</span><select id="rsmb-sort"><option value="newest">جدیدترین تاریخ</option><option value="oldest">قدیمی‌ترین تاریخ</option><option value="near">نزدیک‌ترین زمان آتی</option><option value="name">نام مأموریت</option></select></label>
+        <details class="rsmb-advanced" id="rsmb-advancedFilters"><summary data-rsmb-label="advanced">فیلترهای تخصصی بیشتر</summary><div class="rsmb-advanced-fields">
+          <label class="rsmb-control"><span data-rsmb-label="country">کشور یا کد کشور</span><input id="rsmb-country" type="search" autocomplete="off" /></label>
+          <label class="rsmb-control"><span data-rsmb-label="rocket">پرتابگر</span><input id="rsmb-rocket" type="search" autocomplete="off" /></label>
+          <label class="rsmb-control"><span data-rsmb-label="operator">اپراتور</span><input id="rsmb-operator" type="search" autocomplete="off" /></label>
+          <label class="rsmb-control"><span data-rsmb-label="site">پایگاه</span><input id="rsmb-site" type="search" autocomplete="off" /></label>
+          <label class="rsmb-control"><span data-rsmb-label="orbitFilter">مدار یا مقصد</span><select id="rsmb-orbit"><option value="">همه مدارها</option></select></label>
+          <label class="rsmb-control"><span data-rsmb-label="typeFilter">نوع مأموریت</span><select id="rsmb-missionType"><option value="">همه نوع مأموریت‌ها</option></select></label>
+        </div></details>
         <select id="rsmb-type" hidden><option value="all">all</option><option value="mission">mission</option><option value="historical_launch">history</option><option value="scheduled_launch">schedule</option></select>
         <button id="rsmb-clear" class="rsmb-clear" type="button" data-rsmb-label="clear">پاک‌کردن فیلترها</button>
       </aside>
       <section class="rsmb-results" aria-label="فهرست مأموریت‌ها">
         <div class="rsmb-tabs" id="rsmb-tabs"></div>
         <label class="rsmb-search"><input id="rsmb-search" type="search" autocomplete="off" aria-label="جستجوی مأموریت" placeholder="جستجو…" /></label>
-        <div class="rsmb-list-head"><span data-rsmb-label="counts">پوشش داده</span><strong id="rsmb-count" class="rsmb-count">—</strong></div>
+        <div class="rsmb-list-head"><span data-rsmb-label="resultsLabel">نتایج مطابق فیلترها</span><strong id="rsmb-count" class="rsmb-count">—</strong></div>
+        <div id="rsmb-active-filters" class="rsmb-active-filters" aria-live="polite" hidden></div>
         <div class="rsmb-list" id="rsmb-list" aria-live="polite"></div>
         <button id="rsmb-more" class="rsmb-more" type="button" hidden>موارد بیشتر</button>
       </section>
-      <section id="rsmb-detail" class="rsmb-detail" aria-label="جزئیات مأموریت"><div id="rsmb-detail-body"></div></section>
+      <div id="rsmb-detail-scrim" class="rsmb-detail-scrim" hidden></div>
+      <section id="rsmb-detail" class="rsmb-detail" aria-label="جزئیات مأموریت" aria-hidden="true">
+        <div class="rsmb-detail-bar"><strong data-rsmb-label="detail">اطلاعات رکورد</strong><button id="rsmb-detail-close" class="rsmb-detail-close" type="button" aria-label="بازگشت به فهرست">×</button></div>
+        <div id="rsmb-detail-body"></div>
+      </section>
     </div>
-    <footer class="rsmb-footer" id="rsmb-notice"></footer>
+    <details id="rsmb-coverage-panel" class="rsmb-coverage-panel"><summary data-rsmb-label="coverageToggle">پوشش داده و محدودیت‌ها</summary><footer class="rsmb-footer" id="rsmb-notice"></footer></details>
     <div id="rsmb-loading" class="rsmb-loading" role="status" hidden>در حال دریافت…</div>
   </div>
 </dialog>
@@ -359,7 +370,7 @@
       <div class="rsrel-stat"><strong id="rsrel-node-count">—</strong><span id="rsrel-node-label">موجودیت</span></div>
       <div class="rsrel-stat"><strong id="rsrel-edge-count">—</strong><span id="rsrel-edge-label">رابطه</span></div>
       <div class="rsrel-stat"><strong id="rsrel-source-count">—</strong><span id="rsrel-source-label">رابطه دارای منبع بیرونی</span></div>
-      <p id="rsrel-coverage" class="rsrel-coverage"></p>
+      <details class="rsrel-coverage-panel"><summary>درباره پوشش داده‌ها</summary><p id="rsrel-coverage" class="rsrel-coverage"></p></details>
     </div>
     <div class="rsrel-controls">
       <label class="rsrel-search"><span aria-hidden="true">⌕</span><input id="rsrel-search" type="search" autocomplete="off" placeholder="جستجوی شرکت، سازمان، مأموریت یا پایگاه…" /></label>
@@ -376,8 +387,10 @@
       <main class="rsrel-detail-pane">
         <div id="rsrel-selected" class="rsrel-selected"><div class="rsrel-empty"><span>⌘</span><strong>یک موجودیت را انتخاب کنید</strong><p>ارتباطات مستقیم و منابع هر رابطه در این بخش نمایش داده می‌شود.</p></div></div>
         <section class="rsrel-visual-section">
-          <div class="rsrel-section-head"><strong id="rsrel-graph-title">نمای شبکه</strong><span id="rsrel-graph-note">نمایش ارتباطات مستقیم موجودیت انتخاب‌شده</span></div>
-          <div class="rsrel-visual-wrap"><svg id="rsrel-graph-svg" viewBox="0 0 720 430" role="img" aria-label="نمودار ارتباطات"></svg></div>
+          <div class="rsrel-section-head rsrel-graph-heading"><strong id="rsrel-graph-title">نمای شبکه</strong><span id="rsrel-graph-note">نمایش ارتباطات مستقیم موجودیت انتخاب‌شده</span>
+            <div class="rsrel-graph-tools"><button type="button" id="rsrel-back" disabled aria-label="بازگشت به موجودیت قبلی">↶</button><button type="button" id="rsrel-zoom-in" aria-label="بزرگ‌نمایی شبکه">+</button><button type="button" id="rsrel-zoom-out" aria-label="کوچک‌نمایی شبکه">−</button><button type="button" id="rsrel-zoom-reset" aria-label="بازنشانی بزرگ‌نمایی">⤢</button></div>
+          </div>
+          <div class="rsrel-visual-wrap"><svg id="rsrel-graph-svg" viewBox="0 0 960 520" role="group" aria-label="نمودار تعاملی ارتباطات"></svg></div>
           <div class="rsrel-legend"><span><i class="rsrel-legend-line external"></i><b id="rsrel-legend-external">رابطه با منبع بیرونی</b></span><span><i class="rsrel-legend-line catalogue"></i><b id="rsrel-legend-catalogue">پیوند ثبت‌شده در بانک مأموریت‌ها</b></span></div>
           <p id="rsrel-visual-caption" class="rsrel-visual-caption"></p>
         </section>

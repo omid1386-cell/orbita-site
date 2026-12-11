@@ -1,0 +1,32 @@
+{
+  "version": "2.1.2",
+  "baseline": "2.1.1 audited release candidate",
+  "generated_utc": "2026-12-11T12:22:09.806868+00:00",
+  "changes": [
+    {
+      "path": "index.html",
+      "sha256": "6404176738fdcf704c0a5addd57c4a51cd09416dea080d0a2aaac6d6e0926456",
+      "bytes": 81963,
+      "baseline_sha256": "0112620e2dd7830851c1b2d9d33a54fc4476e93ab8d17ae4280d65520b1ef85a"
+    },
+    {
+      "path": "assets/js/mission-bank-c-v180.js",
+      "sha256": "447e0c67945b20d1990b091fd9fbf50e917beb7c4375421387fa1a0b2e586f74",
+      "bytes": 44445,
+      "baseline_sha256": "310808c8b0eae94adb8dc484d0353b5482d32787530ee9266d8cebab02a1db1d"
+    },
+    {
+      "path": "assets/js/raspehr-relations.js",
+      "sha256": "ac216134514eff05a6673fe64f9141b126f66a4a8abff8d1c3940a0003b22619",
+      "bytes": 35230,
+      "baseline_sha256": "5a7f574a6017fa8d2b6f3b23e2ea650c8932debd355515b18583abec75e41069"
+    },
+    {
+      "path": "assets/css/raspehr-usability-v212.css",
+      "sha256": "93eeb181a5d84344a6b1a718e9ace536c8decdfcba6dcf63a431c75f5b112533",
+      "bytes": 10340,
+      "baseline_sha256": null
+    }
+  ],
+  "retained_dom_ids": true
+}

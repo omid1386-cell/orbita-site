@@ -1,0 +1,144 @@
+/* RASPEHR V2.1.2 — Mission catalogue and knowledge graph usability layer.
+   Additive CSS: intentionally does not modify map, gallery or dossier styles. */
+.rsmb-dialog,.rsrel-dialog{box-sizing:border-box}
+.rsmb-dialog button,.rsrel-dialog button{font-family:inherit}
+.rsmb-shell{position:relative;overflow:hidden}
+/* The catalogue starts as two purposeful regions, not three competing scroll panes. */
+.rsmb-dialog{width:min(1220px,calc(100vw - 24px));height:min(845px,calc(100dvh - 24px))}
+.rsmb-head{padding:10px 19px;min-height:64px;box-sizing:border-box}
+.rsmb-head h2{font-size:19px;margin:0}
+.rsmb-head p{font-size:10px}
+.rsmb-timestamp{min-height:40px;box-sizing:border-box;padding:5px 17px;gap:6px 14px;font-size:10px}
+.rsmb-timestamp>span{min-width:0;overflow-wrap:anywhere}
+.rsmb-refresh{margin-inline-start:auto}
+.rsmb-upcoming-panel{flex:none;min-height:0;max-height:180px;background:#091f2f;border-bottom:1px solid #284958;overflow:auto}
+.rsmb-upcoming-toggle{display:flex;justify-content:space-between;gap:12px;padding:9px 16px;font-size:11px;line-height:1.6;color:#d9e9ee;cursor:pointer;font-weight:700}
+.rsmb-upcoming-toggle::marker{color:#56bdc8}
+.rsmb-upcoming-panel[open] .rsmb-upcoming-toggle{border-bottom:1px solid #263e50}
+.rsmb-upcoming-panel .rsmb-upcoming{border:0;padding:9px 16px 12px}
+.rsmb-hint{font-weight:400;font-size:10px;color:#97b1bf}
+.rsmb-layout{position:relative;display:grid;grid-template-columns:minmax(204px,248px) minmax(0,1fr);flex:1;min-height:0;overflow:hidden}
+.rsmb-filters{min-height:0;padding:14px 13px;background:#0c2232;overflow:auto;scrollbar-width:thin;border-inline-end:1px solid #27495a}
+.rsmb-filters-title{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px;margin-bottom:12px}
+.rsmb-filters-title h3{margin:0;font-size:13px}
+.rsmb-filter-sub{font-size:9px;color:#a1bdc9}
+.rsmb-control{margin-bottom:10px;gap:4px}
+.rsmb-control input,.rsmb-control select{min-height:38px;font-size:11px}
+.rsmb-advanced{border:1px solid #315568;border-radius:10px;background:#102e40;margin:4px 0 12px;overflow:hidden}
+.rsmb-advanced summary{cursor:pointer;font-size:11px;line-height:1.7;padding:10px;color:#bfe5e9;font-weight:700}
+.rsmb-advanced summary:focus-visible,.rsmb-upcoming-toggle:focus-visible,.rsmb-coverage-panel summary:focus-visible{outline:2px solid #61bac8;outline-offset:-3px}
+.rsmb-advanced-fields{padding:4px 10px 8px}
+.rsmb-results{min-width:0;border:0;overflow:hidden}
+.rsmb-tabs{padding:12px 14px 8px;gap:7px}
+.rsmb-tab{font-size:11px;border-radius:999px;min-height:32px;padding:6px 12px}
+.rsmb-search{padding:0 14px;margin:0 0 8px}
+.rsmb-search input{min-height:43px;font-size:12px}
+.rsmb-list-head{padding:0 14px 8px;font-size:11px}
+.rsmb-list{padding:0 13px 14px;min-height:0;overscroll-behavior:contain}
+.rsmb-record{padding:12px 14px;margin-bottom:7px;border-radius:11px}
+.rsmb-record-name{font-size:13px}
+.rsmb-record-meta{font-size:11px;gap:12px}
+.rsmb-active-filters{display:flex;flex-wrap:wrap;gap:5px;padding:0 14px 8px}
+.rsmb-active-filters[hidden]{display:none}
+.rsmb-filter-chip{min-width:0;padding:4px 9px;border:1px solid #468b93;border-radius:999px;background:#123e4c;color:#d8eef2;cursor:pointer;font-size:10px}
+.rsmb-filter-chip:hover{border-color:#e0ba6e}
+.rsmb-coverage-panel{flex:none;border-top:1px solid #294657;background:#092032}
+.rsmb-coverage-panel summary{cursor:pointer;padding:7px 17px;color:#acc6cf;font-size:10px}
+.rsmb-coverage-panel .rsmb-footer{padding:10px 18px;font-size:11px;border-top:1px solid #294657;background:#0b273a}
+/* Detail drawer is hidden until a specific mission is requested. */
+.rsmb-detail{display:none;position:absolute;z-index:6;inset-block:0;inset-inline-end:0;box-sizing:border-box;width:min(520px,100%);max-height:none;overflow-y:auto;overscroll-behavior:contain;padding:0 17px 22px;background:#0c2231;border-inline-start:1px solid #496778;box-shadow:0 0 32px #0007}
+.rsmb-dialog.rsmb-detail-open .rsmb-detail{display:block}
+.rsmb-detail-scrim{position:absolute;inset:0;background:#00121d91;z-index:5;cursor:pointer}
+.rsmb-detail-scrim[hidden]{display:none}
+.rsmb-detail-bar{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;background:#0c2231;border-bottom:1px solid #355568}
+.rsmb-detail-bar strong{font-size:12px;color:#d7e7ee}
+.rsmb-detail-close{display:grid;place-items:center;width:35px;height:35px;border-radius:9px;border:1px solid #496778;background:#17394c;color:#f5f8fa;font-size:22px;cursor:pointer}
+.rsmb-detail-close:hover,.rsmb-detail-close:focus-visible{border-color:#e0b56a}
+.rsmb-detail-img{max-height:210px}
+.rsmb-detail-body{min-width:0}
+.rsmb-metadata{font-size:11px}
+.rsmb-site-link,.rsmb-share{font-family:inherit}
+/* Network: connect every visible relationship card with a meaningful next step. */
+.rsrel-dialog{width:min(1250px,calc(100vw - 24px));height:min(850px,calc(100dvh - 24px))}
+.rsrel-head{padding:12px 20px 10px}
+.rsrel-head h2{margin:2px 0;font-size:19px}
+.rsrel-head p{font-size:11px}
+.rsrel-summary{padding:8px 17px;gap:8px}
+.rsrel-coverage-panel{margin-inline-start:auto;position:relative;max-width:250px}
+.rsrel-coverage-panel summary{font-size:10px;color:var(--rsrel-muted);cursor:pointer}
+.rsrel-coverage-panel[open]{max-width:420px}
+.rsrel-coverage-panel p{font-size:10px;line-height:1.7;margin:5px 0}
+.rsrel-controls{padding:9px 17px;grid-template-columns:minmax(180px,1fr) 180px 200px}
+.rsrel-layout{grid-template-columns:minmax(215px,265px) minmax(0,1fr)}
+.rsrel-detail-pane{padding:12px 17px 24px}
+.rsrel-selected{padding:12px 15px}
+.rsrel-visual-section,.rsrel-edges-section{margin-top:13px}
+.rsrel-graph-heading{flex-wrap:wrap;align-items:center}
+.rsrel-graph-heading #rsrel-graph-note{margin-inline-end:auto}
+.rsrel-graph-tools{display:flex;align-items:center;gap:5px}
+.rsrel-graph-tools button{min-width:32px;height:30px;padding:3px 8px;border:1px solid var(--rsrel-line);border-radius:8px;background:var(--rsrel-panel2);color:var(--rsrel-text);font-weight:750;font-size:15px;cursor:pointer}
+.rsrel-graph-tools button:hover:not(:disabled){border-color:var(--rsrel-teal)}
+.rsrel-graph-tools button:disabled{opacity:.4;cursor:not-allowed}
+.rsrel-visual-wrap{min-height:320px}
+#rsrel-graph-svg{height:330px;max-width:100%;overflow:hidden}
+.rsrel-svg-node .rsrel-node-label{font-size:15px;paint-order:stroke;stroke:var(--rsrel-panel);stroke-width:4px;stroke-linejoin:round;fill:var(--rsrel-text)}
+.rsrel-svg-center .rsrel-center-label{font-size:17px;stroke-width:5px;fill:var(--rsrel-text)}
+.rsrel-center-symbol{font-size:26px;fill:#142332;stroke:none}
+.rsrel-edge-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rsrel-edge-card{padding:13px;border-radius:13px}
+.rsrel-edge-card h4{font-size:13px;color:var(--rsrel-text);margin-bottom:4px}
+.rsrel-edge-card .rsrel-edge-relation{color:var(--rsrel-accent);font-size:11px;font-weight:700}
+.rsrel-edge-card .rsrel-edge-description{color:var(--rsrel-muted);margin-top:6px;font-size:10px}
+.rsrel-edge-actions{margin-top:10px}
+.rsrel-edge-actions button,.rsrel-edge-actions a{min-height:31px;font-size:10px;border-radius:8px;padding:7px 10px;text-decoration:none}
+.rsrel-edge-actions .rsrel-action.primary{background:var(--rsrel-teal);color:#05202a;border-color:var(--rsrel-teal)}
+.rsrel-edge-explore{border:1px solid var(--rsrel-line);background:var(--rsrel-panel2)}
+.rsrel-no-dossier{color:var(--rsrel-muted);font-size:10px;align-self:center}
+.rsrel-node{padding:10px 11px}
+.rsrel-node strong{font-size:12px}
+.rsrel-node small{font-size:10px}
+/* Keep the two major panes navigable on narrow laptops. */
+@media(max-width:900px){
+  .rsmb-dialog{width:calc(100vw - 14px);height:calc(100dvh - 14px)}
+  .rsmb-layout{grid-template-columns:minmax(175px,220px) minmax(0,1fr)}
+  .rsrel-layout{grid-template-columns:205px minmax(0,1fr)}
+  .rsrel-edge-list{grid-template-columns:1fr}
+}
+@media(max-width:720px){
+  .rsmb-dialog,.rsrel-dialog{width:100vw;height:100dvh;max-height:100dvh;border-radius:0}
+  .rsmb-head{padding:9px 12px;min-height:58px}.rsmb-head h2{font-size:16px}
+  .rsmb-head p{font-size:10px}
+  .rsmb-upcoming-panel{max-height:190px}.rsmb-upcoming-toggle{padding:8px 12px}
+  .rsmb-layout{display:flex;flex-direction:column;overflow:hidden}
+  .rsmb-filters{flex:none;display:flex;flex-wrap:wrap;gap:5px 7px;align-items:end;min-height:0;max-height:158px;padding:8px 10px;overflow:auto;border-inline-end:0;border-bottom:1px solid #325064}
+  .rsmb-filters-title{width:100%;margin:0}.rsmb-filters-title h3{font-size:11px}
+  .rsmb-filters>.rsmb-control{flex:1 1 25%;min-width:82px;margin:0}
+  .rsmb-filters>.rsmb-control span{font-size:10px}
+  .rsmb-filters>.rsmb-control input,.rsmb-filters>.rsmb-control select{min-height:33px;font-size:10px}
+  .rsmb-advanced{flex:1 1 auto;min-width:55%;margin:0;overflow:visible}
+  .rsmb-advanced summary{padding:7px 9px;font-size:10px}
+  .rsmb-advanced-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px;padding:8px}
+  .rsmb-advanced-fields .rsmb-control{margin:0}
+  .rsmb-clear{flex:0 0 auto;width:auto;min-height:32px;padding:5px 9px;font-size:10px}
+  .rsmb-results{flex:1;min-height:0;overflow:hidden}
+  .rsmb-tabs{padding:7px 10px}.rsmb-tab{font-size:10px;padding:5px 8px}
+  .rsmb-search{padding:0 10px}.rsmb-search input{min-height:39px}
+  .rsmb-list{flex:1;overflow:auto;max-height:none;padding:0 9px 12px}
+  .rsmb-detail{inset:0;width:100%;border:0;padding:0 13px 26px}
+  .rsmb-detail-img{height:190px}
+  .rsmb-coverage-panel summary{padding:5px 12px}
+  .rsrel-head{padding:10px 12px}
+  .rsrel-summary{padding:7px 10px}
+  .rsrel-coverage-panel{display:none}
+  .rsrel-controls{grid-template-columns:1fr 1fr;gap:6px;padding:8px 10px}
+  .rsrel-search{grid-column:1/-1}
+  .rsrel-list-pane{max-height:123px}
+  .rsrel-visual-wrap{min-height:220px}
+  #rsrel-graph-svg{height:220px}
+  .rsrel-detail-pane{padding:9px}
+  .rsrel-graph-heading{gap:6px}
+  .rsrel-graph-heading #rsrel-graph-note{display:none}
+  .rsrel-edge-list{grid-template-columns:1fr}
+}
+@media(max-width:390px){.rsmb-filters{max-height:162px}.rsmb-head-label{font-size:9px}.rsmb-hint{font-size:9px}.rsrel-graph-tools button{min-width:29px;padding:2px 6px}}
+@media(prefers-reduced-motion:reduce){.rsmb-dialog *,.rsrel-dialog *{transition:none!important;animation:none!important}}
