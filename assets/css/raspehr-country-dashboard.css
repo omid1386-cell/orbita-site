@@ -91,3 +91,54 @@
 .rcd-lens-banner span{min-width:0;overflow-wrap:anywhere;line-height:1.5}.rcd-lens-banner button{font:inherit;color:#f9f7ec;border:1px solid #3e7384;border-radius:8px;padding:8px;cursor:pointer;background:#164153;flex-shrink:0;min-height:36px}.rcd-lens-banner .rcd-lens-close{font-size:18px;padding:4px 10px}
 @media(max-width:640px){.raspehr-country-dashboard .rcd-bar-wrap{grid-template-columns:1fr;gap:0}.raspehr-country-dashboard .rcd-bar-actions{justify-content:flex-start;padding:0 7px 6px}.raspehr-country-dashboard .rcd-bar-actions button{flex:1;min-height:36px}.raspehr-country-dashboard .rcd-compare-row{grid-template-columns:minmax(0,1fr) minmax(105px,1.15fr)}.rcd-lens-banner{top:72px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){.raspehr-country-dashboard .rcd-compare-track>i{transition:none}}
+
+
+/* V2.1.3 light-theme readability patch */
+html[data-theme="light"] .raspehr-country-dashboard{
+  --rcd-ink:#173447;
+  --rcd-dim:#5d7482;
+  --rcd-line:#d7e2e8;
+  background:linear-gradient(135deg,rgba(0,125,145,.08),transparent 45%),#ffffff;
+  box-shadow:0 14px 34px rgba(16,43,58,.08);
+}
+html[data-theme="light"] .raspehr-country-dashboard .rcd-kpi{
+  background:rgba(236,243,247,.92);
+}
+html[data-theme="light"] .raspehr-country-dashboard .rcd-composition,
+html[data-theme="light"] .raspehr-country-dashboard .rcd-explorer,
+html[data-theme="light"] .raspehr-country-dashboard .rcd-comparison,
+html[data-theme="light"] .raspehr-country-dashboard .rcd-compare-totals{
+  background:rgba(239,245,248,.95);
+}
+html[data-theme="light"] .raspehr-country-dashboard .rcd-donut-center,
+html[data-theme="light"] .raspehr-country-dashboard .rcd-explorer-search input,
+html[data-theme="light"] .raspehr-country-dashboard .rcd-compare-select select{
+  background:#ffffff;
+  color:#173447;
+  box-shadow:none;
+}
+html[data-theme="light"] .raspehr-country-dashboard .rcd-bar-track{
+  background:rgba(116,142,166,.18);
+}
+html[data-theme="light"] .raspehr-country-dashboard .rcd-record,
+html[data-theme="light"] .raspehr-country-dashboard .rcd-more,
+html[data-theme="light"] .raspehr-country-dashboard .rcd-bar-wrap{
+  background:rgba(255,255,255,.72);
+}
+html[data-theme="light"] .raspehr-country-dashboard .rcd-bar-actions button,
+html[data-theme="light"] .raspehr-country-dashboard .rcd-tools button,
+html[data-theme="light"] .raspehr-country-dashboard .rcd-record button,
+html[data-theme="light"] .raspehr-country-dashboard .rcd-module-head>button{
+  background:rgba(0,125,145,.08);
+  color:#173447;
+  border-color:rgba(0,125,145,.22);
+}
+html[data-theme="light"] .raspehr-country-dashboard .rcd-compare-track>b{
+  color:#173447;
+  text-shadow:0 1px 0 rgba(255,255,255,.9);
+}
+html[data-theme="light"] .raspehr-country-dashboard .rcd-disclaimer,
+html[data-theme="light"] .raspehr-country-dashboard .rcd-partial{
+  background:rgba(235,180,15,.10);
+  color:#173447;
+}
