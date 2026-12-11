@@ -200,9 +200,30 @@
     engine = new window.RaspehrGlobe.GlobeEngine($('globeMount'), metrics => {
       $('fps').textContent = metrics.fps.toLocaleString('fa-IR') + ' FPS';
       $('altitude').textContent = metrics.altitudeKm.toLocaleString('fa-IR') + ' km';
-      $('sunPoint').textContent = metrics.sunLat.toFixed(1) + '° / ' + metrics.sunLon.toFixed(1) + '°';
+      $('sunPoint').textContent = metrics.lightMode==='realtime' ? (metrics.sunLat.toFixed(1) + '° / ' + metrics.sunLon.toFixed(1) + '°') : 'نمای انتخابی (غیرواقعی)';
     }, statusChanged);
 
+    // Persist only the explicit display preference. No telemetry or remote calls.
+    const lightModeKey='raspehr:3d:lighting-mode:v1';
+    const lightModes={balanced:'حالت روز و شب متعادل فعال است.',day:'نمای روز کامل فعال است.',night:'نمای شب کامل فعال است.',realtime:'نورپردازی زمان واقعی خورشید فعال است.'};
+    let savedLightMode='balanced';
+    try{
+      const remembered=window.localStorage.getItem(lightModeKey);
+      if(Object.prototype.hasOwnProperty.call(lightModes,remembered))savedLightMode=remembered;
+    }catch(_){/* storage may be disabled; balanced remains default */}
+    function selectLightMode(mode,persist){
+      const valid=Object.prototype.hasOwnProperty.call(lightModes,mode)?mode:'balanced';
+      engine.setOption('lightMode',valid);
+      const input=document.querySelector('input[name="earthLightingMode"][value="'+valid+'"]');
+      if(input)input.checked=true;
+      const status=$('atlasLightModeStatus');
+      if(status)status.textContent=lightModes[valid];
+      if(persist){try{window.localStorage.setItem(lightModeKey,valid);}catch(_){/* non-fatal */}}
+    }
+    selectLightMode(savedLightMode,false);
+    document.querySelectorAll('input[name="earthLightingMode"]').forEach(input=>{
+      input.addEventListener('change',()=>{if(input.checked)selectLightMode(input.value,true);});
+    });
     $('quality').value = engine.options.quality;
     const policy = engine.perfPolicy;
     $('performanceStatus').textContent = 'حالت خودکار: '+(policy.mode==='economy'?'کم‌مصرف':policy.mode==='balanced'?'متعادل':'جزئیات بالا')+' · '+policy.fps+' فریم هدف';

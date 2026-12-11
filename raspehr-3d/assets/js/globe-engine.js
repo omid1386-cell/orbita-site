@@ -163,7 +163,7 @@
       this.frameInterval = 1000 / this.perfPolicy.fps;
       this.lastRenderAt = 0;
       this.active = true;
-      this.options = {lighting:true, clouds:true, rotation:false, stars:true, grid:false, relief:true, terrain:true, terrainExaggeration:1, quality:this.perfPolicy.quality};
+      this.options = {lighting:true, lightMode:'balanced', clouds:true, rotation:false, stars:true, grid:false, relief:true, terrain:true, terrainExaggeration:1, quality:this.perfPolicy.quality};
       this.target = {rx:0, ry:0, distance:HOME_DISTANCE};
       this.minDistance = MIN_DISTANCE;
       this.controls = new Map();
@@ -237,7 +237,7 @@
       this.uniforms = {
         uDay:{value:dayFallback}, uNight:{value:nightFallback},
         uRelief:{value:blackFallback}, uSpecular:{value:blackFallback},
-        uSun:{value:getSunDirection(new Date())}, uLighting:{value:1},
+        uSun:{value:new T.Vector3(1,0,0)}, uLighting:{value:1}, uLightMode:{value:1},
         uReliefStrength:{value:QUALITY.balanced.relief}, uSpecularStrength:{value:0.22},
         uTwilightStrength:{value:0.65},
         uReliefTexel:{value:new T.Vector2(1 / 2048, 1 / 1024)}
@@ -301,7 +301,7 @@
           }`,
         fragmentShader:`precision mediump float;
           uniform sampler2D uDay; uniform sampler2D uNight; uniform sampler2D uRelief; uniform sampler2D uSpecular;
-          uniform vec3 uSun; uniform float uLighting; uniform float uReliefStrength; uniform float uSpecularStrength; uniform vec2 uReliefTexel; uniform float uTwilightStrength;
+          uniform vec3 uSun; uniform float uLighting; uniform float uLightMode; uniform float uReliefStrength; uniform float uSpecularStrength; uniform vec2 uReliefTexel; uniform float uTwilightStrength;
           varying vec2 vUvPoint; varying vec3 vWorldNormal; varying vec3 vWorldPosition; varying vec3 vWorldTangent; varying vec3 vWorldBitangent;
           void main(){
             float h0=texture2D(uRelief,vUvPoint).r;
@@ -316,15 +316,17 @@
             vec3 dayColor=day*(0.56+0.52*max(ndl,0.0));
             vec3 nightColor=night*0.82+day*0.035;
             vec3 color=mix(nightColor,dayColor,dayMix);
+            if(uLightMode < 0.5) color=day; // stable full daylight
+            else if(uLightMode > 1.5 && uLightMode < 2.5) color=night*0.94+day*0.02; // full night
             color=mix(day,color,uLighting);
             float ocean=texture2D(uSpecular,vUvPoint).r;
             vec3 viewDirection=normalize(cameraPosition-vWorldPosition);
             vec3 halfVector=normalize(viewDirection+sun);
-            float highlight=pow(max(dot(normal,halfVector),0.0),52.0)*ocean*uSpecularStrength*max(ndl,0.0);
+            float highlight=pow(max(dot(normal,halfVector),0.0),52.0)*ocean*uSpecularStrength*max(ndl,0.0)*step(0.5,uLightMode)*(1.0-step(1.5,uLightMode)*(1.0-step(2.5,uLightMode)));
             color+=vec3(0.16,0.25,0.37)*highlight;
             // Subtle dawn/dusk warmth is applied equally to tiled and fallback terrain.
             float dusk=smoothstep(-0.19,-0.02,ndl)*(1.0-smoothstep(0.07,0.31,ndl));
-            color+=vec3(0.075,0.034,0.012)*dusk*uTwilightStrength*uLighting;
+            color+=vec3(0.075,0.034,0.012)*dusk*uTwilightStrength*uLighting*step(0.5,uLightMode)*(1.0-step(1.5,uLightMode)*(1.0-step(2.5,uLightMode)));
             gl_FragColor=vec4(color,1.0);
           }`
       });
@@ -339,6 +341,7 @@
           uSpecular:this.uniforms.uSpecular,
           uSun:this.uniforms.uSun,
           uLighting:this.uniforms.uLighting,
+          uLightMode:this.uniforms.uLightMode,
           uReliefStrength:this.uniforms.uReliefStrength,
           uSpecularStrength:this.uniforms.uSpecularStrength,
           uReliefTexel:this.uniforms.uReliefTexel,
@@ -364,7 +367,7 @@
           }`,
         fragmentShader:`precision mediump float;
           uniform sampler2D uDayTile; uniform sampler2D uNightTile; uniform sampler2D uRelief; uniform sampler2D uSpecular;
-          uniform vec3 uSun; uniform float uLighting; uniform float uReliefStrength; uniform float uSpecularStrength; uniform vec2 uReliefTexel; uniform float uTwilightStrength;
+          uniform vec3 uSun; uniform float uLighting; uniform float uLightMode; uniform float uReliefStrength; uniform float uSpecularStrength; uniform vec2 uReliefTexel; uniform float uTwilightStrength;
           varying vec2 vTileUv; varying vec2 vGlobalUv; varying vec3 vWorldNormal; varying vec3 vWorldPosition; varying vec3 vWorldTangent; varying vec3 vWorldBitangent;
           void main(){
             float h0=texture2D(uRelief,vGlobalUv).r;
@@ -379,15 +382,17 @@
             vec3 dayColor=day*(0.56+0.52*max(ndl,0.0));
             vec3 nightColor=night*0.82+day*0.035;
             vec3 color=mix(nightColor,dayColor,dayMix);
+            if(uLightMode < 0.5) color=day; // stable full daylight
+            else if(uLightMode > 1.5 && uLightMode < 2.5) color=night*0.94+day*0.02; // full night
             color=mix(day,color,uLighting);
             float ocean=texture2D(uSpecular,vGlobalUv).r;
             vec3 viewDirection=normalize(cameraPosition-vWorldPosition);
             vec3 halfVector=normalize(viewDirection+sun);
-            float highlight=pow(max(dot(normal,halfVector),0.0),52.0)*ocean*uSpecularStrength*max(ndl,0.0);
+            float highlight=pow(max(dot(normal,halfVector),0.0),52.0)*ocean*uSpecularStrength*max(ndl,0.0)*step(0.5,uLightMode)*(1.0-step(1.5,uLightMode)*(1.0-step(2.5,uLightMode)));
             color+=vec3(0.16,0.25,0.37)*highlight;
             // Subtle dawn/dusk warmth is applied equally to tiled and fallback terrain.
             float dusk=smoothstep(-0.19,-0.02,ndl)*(1.0-smoothstep(0.07,0.31,ndl));
-            color+=vec3(0.075,0.034,0.012)*dusk*uTwilightStrength*uLighting;
+            color+=vec3(0.075,0.034,0.012)*dusk*uTwilightStrength*uLighting*step(0.5,uLightMode)*(1.0-step(1.5,uLightMode)*(1.0-step(2.5,uLightMode)));
             gl_FragColor=vec4(color,1.0);
           }`
       });
@@ -416,11 +421,11 @@
 
     createCloudLayer() {
       this.cloudMaterial = new T.ShaderMaterial({
-        uniforms:{uCloudMap:{value:null},uSun:this.uniforms.uSun,uCloudOpacity:{value:0.34}},
+        uniforms:{uCloudMap:{value:null},uSun:this.uniforms.uSun,uLightMode:this.uniforms.uLightMode,uCloudOpacity:{value:0.34}},
         vertexShader:`varying vec2 vUvPoint;varying vec3 vWorldNormal;
           void main(){vUvPoint=uv;vWorldNormal=normalize(mat3(modelMatrix)*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}`,
-        fragmentShader:`precision mediump float;uniform sampler2D uCloudMap;uniform vec3 uSun;uniform float uCloudOpacity;varying vec2 vUvPoint;varying vec3 vWorldNormal;
-          void main(){float cloud=texture2D(uCloudMap,vUvPoint).r;float coverage=smoothstep(0.14,0.65,cloud);float sun=dot(normalize(vWorldNormal),normalize(uSun));float daylight=smoothstep(-0.19,0.21,sun);float alpha=coverage*uCloudOpacity*mix(0.26,1.0,daylight);vec3 tint=mix(vec3(0.70,0.80,0.93),vec3(0.93,0.96,1.0),daylight);gl_FragColor=vec4(tint,alpha);}`,
+        fragmentShader:`precision mediump float;uniform sampler2D uCloudMap;uniform vec3 uSun;uniform float uLightMode;uniform float uCloudOpacity;varying vec2 vUvPoint;varying vec3 vWorldNormal;
+          void main(){float cloud=texture2D(uCloudMap,vUvPoint).r;float coverage=smoothstep(0.14,0.65,cloud);float sun=dot(normalize(vWorldNormal),normalize(uSun));float daylight=smoothstep(-0.19,0.21,sun);if(uLightMode<0.5)daylight=1.0;else if(uLightMode>1.5&&uLightMode<2.5)daylight=0.0;float alpha=coverage*uCloudOpacity*mix(0.26,1.0,daylight);vec3 tint=mix(vec3(0.70,0.80,0.93),vec3(0.93,0.96,1.0),daylight);gl_FragColor=vec4(tint,alpha);}`,
         transparent:true, depthWrite:false, side:T.FrontSide
       });
       this.clouds = new T.Mesh(new T.SphereGeometry(RADIUS * 1.012, 160, 112), this.cloudMaterial);
@@ -430,11 +435,11 @@
 
     createAtmosphere() {
       this.atmosphereMaterial = new T.ShaderMaterial({
-        uniforms:{uSun:this.uniforms.uSun,uAtmosphereIntensity:{value:0.82}},
+        uniforms:{uSun:this.uniforms.uSun,uLightMode:this.uniforms.uLightMode,uAtmosphereIntensity:{value:0.82}},
         vertexShader:`varying vec3 vWorldNormal;varying vec3 vWorldPosition;
           void main(){vec4 wp=modelMatrix*vec4(position,1.0);vWorldPosition=wp.xyz;vWorldNormal=normalize(mat3(modelMatrix)*normal);gl_Position=projectionMatrix*viewMatrix*wp;}`,
-        fragmentShader:`precision mediump float;uniform vec3 uSun;uniform float uAtmosphereIntensity;varying vec3 vWorldNormal;varying vec3 vWorldPosition;
-          void main(){vec3 n=normalize(vWorldNormal);vec3 viewDirection=normalize(cameraPosition-vWorldPosition);float rim=pow(1.0-max(dot(n,viewDirection),0.0),3.10);float ndl=dot(n,normalize(uSun));float daylight=smoothstep(-0.24,0.48,ndl);float dusk=smoothstep(-0.35,-0.02,ndl)*(1.0-smoothstep(0.10,0.38,ndl));vec3 blue=mix(vec3(0.027,0.085,0.23),vec3(0.105,0.39,0.83),daylight);vec3 color=mix(blue,vec3(0.42,0.19,0.10),dusk*0.26);float opacity=rim*(0.12+0.88*daylight)*uAtmosphereIntensity*0.46;gl_FragColor=vec4(color,opacity);}`,
+        fragmentShader:`precision mediump float;uniform vec3 uSun;uniform float uLightMode;uniform float uAtmosphereIntensity;varying vec3 vWorldNormal;varying vec3 vWorldPosition;
+          void main(){vec3 n=normalize(vWorldNormal);vec3 viewDirection=normalize(cameraPosition-vWorldPosition);float rim=pow(1.0-max(dot(n,viewDirection),0.0),3.10);float ndl=dot(n,normalize(uSun));float daylight=smoothstep(-0.24,0.48,ndl);if(uLightMode<0.5)daylight=1.0;else if(uLightMode>1.5&&uLightMode<2.5)daylight=0.0;float dusk=smoothstep(-0.35,-0.02,ndl)*(1.0-smoothstep(0.10,0.38,ndl));vec3 blue=mix(vec3(0.027,0.085,0.23),vec3(0.105,0.39,0.83),daylight);vec3 color=mix(blue,vec3(0.42,0.19,0.10),dusk*0.26);float opacity=rim*(0.12+0.88*daylight)*uAtmosphereIntensity*0.46;gl_FragColor=vec4(color,opacity);}`,
         transparent:true, depthWrite:false, blending:T.AdditiveBlending, side:T.FrontSide
       });
       this.atmosphere = new T.Mesh(new T.SphereGeometry(RADIUS * 1.047, 128, 96), this.atmosphereMaterial);
@@ -922,9 +927,31 @@
         this.starField.material.opacity = visual.stars;
     }
 
+    applyLightingMode(mode){
+      const names={day:0, balanced:1, night:2, realtime:3};
+      const normalized=Object.prototype.hasOwnProperty.call(names,mode)?mode:'balanced';
+      this.options.lightMode=normalized;
+      this.uniforms.uLightMode.value=names[normalized];
+      if(normalized==='realtime'){
+        const date=new Date();
+        this.uniforms.uSun.value.copy(getSunDirection(date));
+        this.sunCoordinates=getSunCoordinates(date);
+        this.lastSunUpdate=performance.now();
+      }else{
+        // View-facing perpendicular sun: the visible disk is always half-lit.
+        // Camera in this atlas looks along -Z, so world +X divides the disk.
+        this.uniforms.uSun.value.set(1,0,0);
+      }
+      return normalized;
+    }
+
     setOption(key, value) {
       if (!(key in this.options)) return;
       this.options[key] = value;
+      if (key === 'lightMode') {
+        this.applyLightingMode(value);
+        return;
+      }
       if (key === 'lighting') {
         this.uniforms.uLighting.value = value ? 1 : 0;
         this.updateVisualLayers(0, true);
@@ -1106,7 +1133,9 @@
       }
       if (this.options.clouds && !this.visualMotionReduced) this.clouds.rotation.y += dt * 0.00145;
       this.updateVisualLayers(dt, false);
-      if (now - this.lastSunUpdate > 15000) {
+      // Real-time sun movement applies only to the explicit real-time mode.
+      // Balanced/day/night stay visually deterministic across page visits.
+      if (this.options.lightMode === 'realtime' && now - this.lastSunUpdate > 15000) {
         const date = new Date();
         this.uniforms.uSun.value.copy(getSunDirection(date));
         this.lastSunUpdate = now;
@@ -1144,7 +1173,7 @@
         this.renderTiming={total:0,max:0,count:0};
         this.onMetrics({fps, altitudeKm:Math.round(altitude), distance:this.camera.position.z,
           quality:this.options.quality, textureQuality:this.textureQuality, surfaceMode:this.surfaceMode,
-          imageryLevel:this.activeLevel, sunLat:sun.lat, sunLon:sun.lon, textureCount,
+          imageryLevel:this.activeLevel, sunLat:sun.lat, sunLon:sun.lon, lightMode:this.options.lightMode, textureCount,
           drawMsAvg,drawMsMax});
       }
     }

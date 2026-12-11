@@ -1,0 +1,267 @@
+[
+  {
+    "size": "320x568",
+    "mobile": true,
+    "mode": "half",
+    "sheet": {
+      "x": 0,
+      "y": 45.703125,
+      "width": 320,
+      "height": 522.296875,
+      "bottom": 568
+    },
+    "body": {
+      "x": 1,
+      "y": 192.84375,
+      "width": 318,
+      "height": 375.15625,
+      "bottom": 568
+    },
+    "head": {
+      "x": 183.421875,
+      "y": 235.84375,
+      "width": 109.578125,
+      "height": 22.5,
+      "bottom": 258.34375
+    },
+    "btn1": {
+      "x": 27,
+      "y": 271.34375,
+      "width": 266,
+      "height": 44,
+      "bottom": 315.34375
+    },
+    "btn2": {
+      "x": 27,
+      "y": 323.34375,
+      "width": 266,
+      "height": 44,
+      "bottom": 367.34375
+    },
+    "near": {
+      "x": 27,
+      "y": 582.84375,
+      "width": 266,
+      "height": 50,
+      "bottom": 632.84375
+    },
+    "visibleActions": true,
+    "ordered": true,
+    "primaryWithinBody": true,
+    "focusWithinBody": true,
+    "noHorizontalOverflow": true
+  },
+  {
+    "size": "390x844",
+    "mobile": true,
+    "mode": "half",
+    "sheet": {
+      "x": 0,
+      "y": 219.109375,
+      "width": 390,
+      "height": 624.890625,
+      "bottom": 844
+    },
+    "body": {
+      "x": 1,
+      "y": 368.609375,
+      "width": 388,
+      "height": 475.390625,
+      "bottom": 844
+    },
+    "head": {
+      "x": 253.421875,
+      "y": 411.609375,
+      "width": 109.578125,
+      "height": 22.5,
+      "bottom": 434.109375
+    },
+    "btn1": {
+      "x": 27,
+      "y": 447.109375,
+      "width": 336,
+      "height": 44,
+      "bottom": 491.109375
+    },
+    "btn2": {
+      "x": 27,
+      "y": 499.109375,
+      "width": 336,
+      "height": 44,
+      "bottom": 543.109375
+    },
+    "near": {
+      "x": 27,
+      "y": 758.609375,
+      "width": 336,
+      "height": 50,
+      "bottom": 808.609375
+    },
+    "visibleActions": true,
+    "ordered": true,
+    "primaryWithinBody": true,
+    "focusWithinBody": true,
+    "noHorizontalOverflow": true
+  },
+  {
+    "size": "412x915",
+    "mobile": true,
+    "mode": "full",
+    "sheet": {
+      "x": 0,
+      "y": 7.421875,
+      "width": 412,
+      "height": 907.578125,
+      "bottom": 915
+    },
+    "body": {
+      "x": 1,
+      "y": 156.921875,
+      "width": 410,
+      "height": 758.078125,
+      "bottom": 915
+    },
+    "head": {
+      "x": 275.421875,
+      "y": 199.921875,
+      "width": 109.578125,
+      "height": 22.5,
+      "bottom": 222.421875
+    },
+    "btn1": {
+      "x": 27,
+      "y": 235.421875,
+      "width": 358,
+      "height": 44,
+      "bottom": 279.421875
+    },
+    "btn2": {
+      "x": 27,
+      "y": 287.421875,
+      "width": 358,
+      "height": 44,
+      "bottom": 331.421875
+    },
+    "near": {
+      "x": 27,
+      "y": 546.921875,
+      "width": 358,
+      "height": 50,
+      "bottom": 596.921875
+    },
+    "visibleActions": true,
+    "ordered": true,
+    "primaryWithinBody": true,
+    "focusWithinBody": true,
+    "noHorizontalOverflow": true
+  },
+  {
+    "size": "667x375",
+    "mobile": true,
+    "mode": "full",
+    "sheet": {
+      "x": 0,
+      "y": 5.5625,
+      "width": 667,
+      "height": 369.4375,
+      "bottom": 375
+    },
+    "body": {
+      "x": 1,
+      "y": 142.5625,
+      "width": 665,
+      "height": 232.4375,
+      "bottom": 375
+    },
+    "head": {
+      "x": 530.421875,
+      "y": 185.5625,
+      "width": 109.578125,
+      "height": 22.5,
+      "bottom": 208.0625
+    },
+    "btn1": {
+      "x": 27,
+      "y": 221.0625,
+      "width": 613,
+      "height": 44,
+      "bottom": 265.0625
+    },
+    "btn2": {
+      "x": 27,
+      "y": 273.0625,
+      "width": 613,
+      "height": 44,
+      "bottom": 317.0625
+    },
+    "near": {
+      "x": 27,
+      "y": 532.5625,
+      "width": 613,
+      "height": 50,
+      "bottom": 582.5625
+    },
+    "visibleActions": true,
+    "ordered": true,
+    "primaryWithinBody": true,
+    "focusWithinBody": true,
+    "noHorizontalOverflow": true
+  },
+  {
+    "size": "1440x900",
+    "mobile": false,
+    "mode": "desktop",
+    "sheet": {
+      "x": 1092,
+      "y": 0,
+      "width": 348,
+      "height": 900,
+      "bottom": 900
+    },
+    "body": {
+      "x": 1093,
+      "y": 151,
+      "width": 347,
+      "height": 749,
+      "bottom": 900
+    },
+    "head": {
+      "x": 944.125,
+      "y": 505.90625,
+      "width": 116.875,
+      "height": 25.59375,
+      "bottom": 531.5
+    },
+    "btn1": {
+      "x": 865,
+      "y": 544.5,
+      "width": 196,
+      "height": 46,
+      "bottom": 590.5
+    },
+    "btn2": {
+      "x": 661,
+      "y": 544.5,
+      "width": 196,
+      "height": 46,
+      "bottom": 590.5
+    },
+    "near": {
+      "x": 661,
+      "y": 808,
+      "width": 400,
+      "height": 50,
+      "bottom": 858
+    },
+    "visibleActions": true,
+    "ordered": true,
+    "primaryWithinBody": true,
+    "focusWithinBody": true,
+    "noHorizontalOverflow": true
+  },
+  {
+    "lightingRadioCount": 4,
+    "manualRadioSelection": "night",
+    "nearbyToggleOpens": true
+  }
+]

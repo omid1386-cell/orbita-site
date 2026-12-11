@@ -43,6 +43,8 @@
    const section=$('atlasNearbyLocations'),list=$('atlasNearbyList');
    if(!section||!list)return;
    list.replaceChildren();section.hidden=true;
+   // A new selection should never expose the nearby list ahead of the primary actions.
+   if(section.tagName === 'DETAILS')section.open=false;
    if(!current||!catalog||!catalog.markers)return;
    const nearby=nearbyRecords(current,catalog.markers);
    if(!nearby.length)return;

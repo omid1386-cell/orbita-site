@@ -1,0 +1,11 @@
+{
+  "version": "1.4.0",
+  "new_or_modified": {
+    "raspehr-3d/index.html": "070c4a5235f3001dec755b90275ff8163eff04e521e3debdda54084b426928ae",
+    "raspehr-3d/assets/css/atlas-refinements-v140.css": "397b83834b36a3844e15fdb0c67fc53067120df475e53e96f6526b61439ff81a",
+    "raspehr-3d/assets/js/globe-engine.js": "dcf167b200258dc9bb656f3487f49d95f8879ab4aa28398df53fd42de67301ef",
+    "raspehr-3d/assets/js/prototype.js": "96ecabf0aaf96e0cb88d27ddfede0703e9a3acc3658000afed9ffc9eaef054c7",
+    "raspehr-3d/assets/js/place-journey-v4.js": "c52cf75e449408d5f1d0658bb52d0dda78d784fa06529a287cc1acdc2861f4ad",
+    "raspehr-3d/tests/lighting_actions_v140.test.cjs": "102339c8c9faf05a7c4f8fb6af08e84c95640d09213307854d813c239b2e1703"
+  }
+}

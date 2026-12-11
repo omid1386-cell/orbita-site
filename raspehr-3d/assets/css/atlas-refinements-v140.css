@@ -1,0 +1,32 @@
+/* RASPEHR 3D v1.4.0 — priority actions + explicit lighting selector.
+   Added after P4; does not modify map hit-testing or bottom-sheet mechanics. */
+.atlas-lighting-modes{min-width:0;margin:0 0 16px;padding:13px;border:1px solid rgba(109,182,201,.35);border-radius:14px;background:rgba(6,26,40,.62);}
+.atlas-lighting-modes legend{padding:0 7px;color:#f5d58c;font-size:13px;font-weight:700;}
+.atlas-lighting-modes>p{margin:0 0 12px;color:#b3cad6;font-size:11px;line-height:1.7;}
+.atlas-lighting-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
+.atlas-lighting-options label{display:flex;align-items:center;gap:9px;min-width:0;min-height:64px;padding:10px;border:1px solid rgba(150,193,210,.27);border-radius:11px;background:#102c3e;cursor:pointer;transition:background-color .14s,border-color .14s;}
+.atlas-lighting-options label:has(input:checked){background:rgba(0,125,145,.2);border-color:#53bdcb;box-shadow:inset 0 0 0 1px rgba(83,189,203,.12);}
+.atlas-lighting-options label:focus-within{outline:2px solid #ffd77f;outline-offset:2px;}
+.atlas-lighting-options input{width:16px;height:16px;flex:none;accent-color:#53bdcb;}
+.atlas-lighting-icon{width:26px;flex:none;text-align:center;font-size:23px;color:#f5d58c;line-height:1;}
+.atlas-lighting-options label>span:last-child{display:flex;flex-direction:column;gap:4px;min-width:0;}
+.atlas-lighting-options strong{font-size:12px;color:#f5f8fa;line-height:1.35;}
+.atlas-lighting-options small{font-size:10px;color:#b3cad6;line-height:1.5;}
+#atlasLightModeStatus{margin:11px 0 0;color:#a1e3e9;font-size:11px;}
+/* Primary actions are always ahead of geography and nearby records. */
+.selected-location-card .atlas-place-main-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin:10px 0 12px;padding:0;position:relative;z-index:1;}
+.selected-location-card .atlas-place-main-actions button{width:100%;min-height:46px;font-size:13px;font-weight:750;white-space:normal;line-height:1.45;}
+.selected-location-card #selectedLocationProfile{background:#087e91;border-color:#74d8e0;color:#fff;box-shadow:0 4px 15px rgba(0,125,145,.23);}
+.selected-location-card #selectedLocationFocus{background:rgba(20,53,72,.9);border:1px solid rgba(162,198,215,.45);}
+.selected-location-card .atlas-nearby-disclosure{margin-top:12px;border:1px solid rgba(108,181,195,.37);border-radius:12px;padding:0;background:rgba(7,32,47,.6);}
+.selected-location-card .atlas-nearby-disclosure[hidden]{display:none!important;}
+.selected-location-card .atlas-nearby-disclosure>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;list-style:none;min-height:46px;padding:11px 12px;cursor:pointer;}
+.selected-location-card .atlas-nearby-disclosure>summary::-webkit-details-marker{display:none;}
+.selected-location-card .atlas-nearby-disclosure>summary::after{content:'⌄';color:#f5d58c;font-size:19px;margin-inline-start:auto;transition:transform .14s;}
+.selected-location-card .atlas-nearby-disclosure[open]>summary::after{transform:rotate(180deg);}
+.selected-location-card .atlas-nearby-disclosure>summary small{color:#b3cad6;font-size:10px;}
+.selected-location-card .atlas-nearby-disclosure>.atlas-nearby-hint{padding:0 12px;}
+.selected-location-card .atlas-nearby-disclosure>.atlas-nearby-list{padding:0 12px 12px;}
+@media(min-width:701px){.selected-location-card .atlas-place-main-actions{grid-template-columns:minmax(0,1fr) minmax(0,1fr);}}
+@media(max-width:380px){.atlas-lighting-options{grid-template-columns:minmax(0,1fr);}.atlas-lighting-options label{min-height:50px;}}
+@media(prefers-reduced-motion:reduce){.atlas-lighting-options label,.selected-location-card .atlas-nearby-disclosure>summary::after{transition:none;}}

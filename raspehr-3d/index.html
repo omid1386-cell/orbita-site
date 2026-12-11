@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="assets/css/atlas-controls-20261210.css?v=20261210-p0p1-v1">
   <link rel="stylesheet" href="assets/css/atlas-sheet-p3-v120.css?v=20261210-p3-v120">
   <link rel="stylesheet" href="assets/css/atlas-visual-p4-v130.css?v=20261210-p4-v130">
+  <link rel="stylesheet" href="assets/css/atlas-refinements-v140.css?v=20261211-v140">
 </head>
 <body>
   <main class="app-shell">
@@ -146,8 +147,20 @@
         <section class="atlas-section" id="atlasSettings" data-atlas-view="settings" aria-label="تنظیمات نمایش و جزئیات فنی">
           <div class="atlas-section-title"><div><small>تنظیم تجربه</small><h2>زمین را به سلیقه خود ببینید</h2></div><span class="atlas-section-glyph" aria-hidden="true">⚙</span></div>
           <div class="atlas-group-heading"><strong>ظاهر کره</strong><small>تغییرات بلافاصله اعمال می‌شوند</small></div>
+          <fieldset class="atlas-lighting-modes" id="atlasLightingModes" aria-describedby="atlasLightModeHelp">
+            <legend>حالت روشنایی زمین</legend>
+            <p id="atlasLightModeHelp">نورپردازی نمای زمین را انتخاب کنید. حالت ترکیبی پیش‌فرض، تقریباً نیمی از قرص زمین را روشن نشان می‌دهد.</p>
+            <div class="atlas-lighting-options">
+              <label><input type="radio" name="earthLightingMode" value="balanced" checked><span class="atlas-lighting-icon" aria-hidden="true">◐</span><span><strong>روز و شب</strong><small>نمای متعادل · پیش‌فرض</small></span></label>
+              <label><input type="radio" name="earthLightingMode" value="day"><span class="atlas-lighting-icon" aria-hidden="true">☀</span><span><strong>روز کامل</strong><small>نمای تمام‌روشن سطح زمین</small></span></label>
+              <label><input type="radio" name="earthLightingMode" value="night"><span class="atlas-lighting-icon" aria-hidden="true">☾</span><span><strong>شب کامل</strong><small>نمای چراغ‌های شهرها</small></span></label>
+              <label><input type="radio" name="earthLightingMode" value="realtime"><span class="atlas-lighting-icon" aria-hidden="true">◎</span><span><strong>زمان واقعی</strong><small>روشنایی مطابق خورشید</small></span></label>
+            </div>
+            <p id="atlasLightModeStatus" role="status" aria-live="polite">حالت روز و شب متعادل فعال است.</p>
+          </fieldset>
           <div class="option-grid">
-            <label><input id="lighting" type="checkbox" checked> نورپردازی</label>
+            <!-- Legacy lighting checkbox retained for existing handlers; lighting modes are the visible control. -->
+            <input id="lighting" type="checkbox" checked hidden aria-hidden="true" tabindex="-1">
             <label><input id="clouds" type="checkbox" checked> ابرها</label>
             <label><input id="rotation" type="checkbox"> چرخش خودکار</label>
             <label><input id="stars" type="checkbox" checked> ستارگان</label>
@@ -230,11 +243,10 @@
           </div>
           <button id="selectedLocationClose" type="button" aria-label="بستن اطلاعات مکان">×</button>
         </header>
-        <section id="atlasNearbyLocations" class="atlas-nearby" hidden aria-label="مکان‌های هم‌موقعیت و نزدیک">
-          <div class="atlas-nearby-heading"><strong id="atlasNearbyHeading">مکان‌های نزدیک</strong><small id="atlasNearbyCount"></small></div>
-          <p id="atlasNearbyHint" class="atlas-nearby-hint"></p>
-          <div id="atlasNearbyList" class="atlas-nearby-list"></div>
-        </section>
+        <div class="selected-location-actions atlas-place-main-actions" role="group" aria-label="اقدامات اصلی مکان">
+          <button id="selectedLocationProfile" type="button" class="selected-location-primary">شناسنامه و گالری کامل</button>
+          <button id="selectedLocationFocus" type="button">تمرکز روی نقشه</button>
+        </div>
         <div class="atlas-place-essentials">
           <p id="selectedLocationCategory" class="selected-location-category"></p>
           <p id="selectedLocationPlace" class="selected-location-place"></p>
@@ -242,10 +254,6 @@
             <span id="atlasLocationPosition" class="atlas-position-label">در حال بررسی مختصات</span>
             <span id="atlasLocationPositionNote" class="atlas-position-note"></span>
           </div>
-        </div>
-        <div class="selected-location-actions atlas-place-main-actions">
-          <button id="selectedLocationProfile" type="button" class="selected-location-primary">شناسنامه و گالری کامل</button>
-          <button id="selectedLocationFocus" type="button">تمرکز روی نقشه</button>
         </div>
         <div class="site-view-preview" id="siteViewPreview" hidden>
           <button class="site-view-preview-button" id="siteViewPreviewOpen" type="button" aria-haspopup="dialog" aria-controls="siteViewDialog">
@@ -303,6 +311,11 @@
             <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors · ODbL</a>
           </div>
         </details>
+        <details id="atlasNearbyLocations" class="atlas-nearby atlas-nearby-disclosure" hidden aria-label="مکان‌های هم‌موقعیت و نزدیک">
+          <summary class="atlas-nearby-heading"><strong id="atlasNearbyHeading">مکان‌های نزدیک</strong><small id="atlasNearbyCount"></small></summary>
+          <p id="atlasNearbyHint" class="atlas-nearby-hint"></p>
+          <div id="atlasNearbyList" class="atlas-nearby-list"></div>
+        </details>
       </aside>
       <div id="errorBox" hidden role="alert"><p id="errorMessage"></p><button id="retryBtn" hidden type="button">تلاش دوباره</button></div>
       <div id="sceneIntro">نمونه مستقل برای توسعه نقشه سه‌بعدی رسپهر</div>
@@ -352,7 +365,7 @@
   <script src="assets/js/terrain-source.js?v=20261125-p6"></script>
   <script src="assets/js/terrain-dem.js?v=20261125-p6"></script>
   <script src="assets/js/stage6-performance.js?v=20261125-p6"></script>
-  <script src="assets/js/globe-engine.js?v=20261127-v22"></script>
+  <script src="assets/js/globe-engine.js?v=20261211-v140"></script>
   <script src="assets/js/entity-data.js?v=20261125-p6"></script>
   <script src="assets/js/entity-markers.js?v=20261125-atlas-v6"></script>
   <script src="assets/js/entity-explore.js?v=20261125-p6"></script>
@@ -362,9 +375,9 @@
   <script src="../assets/js/raspehr-stage5-state.js?v=20261125-p6"></script>
   <script src="assets/js/stage5-integration.js?v=20261125-atlas-v7"></script>
   <script src="assets/js/site-views.js?v=20261125-atlas-panel-v3"></script>
-  <script src="assets/js/place-journey-v4.js?v=20261127-v24"></script>
+  <script src="assets/js/place-journey-v4.js?v=20261211-v140"></script>
   <script src="assets/js/external-map-links-v1.js?v=20261126-v16-final-release"></script>
-  <script src="assets/js/prototype.js?v=20261125-imagery-fix1"></script>
+  <script src="assets/js/prototype.js?v=20261211-v140"></script>
   <script src="assets/js/mobile-bottom-sheet.js?v=20261210-p3-v120"></script>
   <script src="assets/js/atlas-ux-step4-v20.js?v=20261127-v20"></script>
 </body>
