@@ -18,27 +18,13 @@
   var openButton = $("#upcomingLaunchesBtn");
   if (!dialog || !openButton) return;
 
-  // Step 2 (V18): the dedicated 2D-map dock is hidden by the 3D overlay.
-  // The landing launcher lives in the persistent topbar and remains usable.
-  // Install an equivalent desktop-only launch entry there, linked to this
-  // SAME dialog and SAME data/filter pipeline; do not duplicate the dialog.
-  // Creating it at runtime leaves protected index.html byte-identical.
+  // UX hotfix (V2.5.4 HF1): do not inject a standalone desktop topbar
+  // entry. In the redesigned layout, upcoming launches are opened either
+  // from the dedicated mission dock or from the Missions dropdown menu.
   function ensureDesktopLaunchButton() {
-    var tabs = document.querySelector('.topbar .tabs');
-    if (!tabs) return null;
     var current = $("#upcomingLaunchesDesktopBtn");
-    if (current) return current;
-    var button = document.createElement('button');
-    button.id = 'upcomingLaunchesDesktopBtn';
-    button.className = 'tab upcoming-launch-desktop-tab';
-    button.type = 'button';
-    button.setAttribute('aria-haspopup', 'dialog');
-    button.setAttribute('aria-controls', 'globalLaunchDialog');
-    button.setAttribute('aria-expanded', 'false');
-    button.innerHTML = '<span aria-hidden="true">🚀</span><span id="upcomingLaunchesDesktopText">پرتاب‌های پیش‌رو</span>';
-    var landing = $("#upcomingLandingsBtn");
-    tabs.insertBefore(button, landing && landing.parentElement === tabs ? landing : null);
-    return button;
+    if (current) current.remove();
+    return null;
   }
   var desktopButton = ensureDesktopLaunchButton();
   var launchButtons = [openButton];

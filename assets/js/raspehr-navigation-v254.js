@@ -75,6 +75,12 @@
     var original = doc.getElementById('upcomingLaunchesBtn');
     if (original) original.click();
   });
+  // UX hotfix: the legacy upcoming-launch module used to inject an extra
+  // desktop button into the top tabs. In the redesigned navigation this
+  // action must live only inside the Missions menu, while the existing
+  // mission dock stays untouched. Remove any runtime-inserted duplicate.
+  var legacyDesktopLaunchButton = doc.getElementById('upcomingLaunchesDesktopBtn');
+  if (legacyDesktopLaunchButton) legacyDesktopLaunchButton.remove();
   function search() {
     closeMenus();
     if (window.RASPEHR_GLOBAL_SEARCH && typeof window.RASPEHR_GLOBAL_SEARCH.open === 'function') {
