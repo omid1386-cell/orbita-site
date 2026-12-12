@@ -1,0 +1,94 @@
+{
+  ".github/workflows/refresh-global-landings.yml": {
+    "sha256": "d928253d5348a8b6b9e62c3cb1323dc0328b4c1f6a5c077eabcb3da519e705a5",
+    "size": 3071
+  },
+  ".github/workflows/refresh-global-launches.yml": {
+    "sha256": "db9181d71c90306ab94f431af61d4435f01d479faa5e347c922b4597bd7dca9a",
+    "size": 3832
+  },
+  "assets/css/raspehr-navigation-v254.css": {
+    "sha256": "e22ca3dd0b960a70a41e8705f2b21bbb06f7f233cccb9f08b41250ea905f5f5c",
+    "size": 9395
+  },
+  "assets/js/app.js": {
+    "sha256": "846778dd4976385a9e8e5eb32fc2764cb4cb57329d1d6015621ef983e840c88e",
+    "size": 909788
+  },
+  "assets/js/media-bank.js": {
+    "sha256": "a9a5a32987fb7f916a46470422251170a320079016faded9d51f4e0a15023536",
+    "size": 11090
+  },
+  "assets/js/media-gallery.js": {
+    "sha256": "feb9142fe64b2d72b65fc503fb62c4d68ee08f10c5987f9becd699278bdbaaf2",
+    "size": 16652
+  },
+  "assets/js/raspehr-navigation-v254.js": {
+    "sha256": "8f3c3d4ffdd62ee12ca865241b0628f9a2d1c10728f6076d009c62e0fb9f0451",
+    "size": 6405
+  },
+  "assets/js/raspehr-stage5-switch.js": {
+    "sha256": "046eaacd2a6fa266e288846533c70770eb21d21609c8bf2b683fea0ee9dc8f08",
+    "size": 4466
+  },
+  "assets/js/upcoming-launch-browser.js": {
+    "sha256": "2ab2ffa532e044331dd971f709ea875be2f14a2589bbfce55d16d1ccc7972427",
+    "size": 36062
+  },
+  "assets/media/raspehr-unified/2d1f27a673281c46ea384446.webp": {
+    "sha256": "2d1f27a673281c46ea384446b0d87e096d91ed190a830e2a560d7fff2566319e",
+    "size": 242556
+  },
+  "assets/media/raspehr-unified/306f8d97ea67a8618daa536a.webp": {
+    "sha256": "306f8d97ea67a8618daa536a9002a17c1872faf37c9953c541944d92168fb3f3",
+    "size": 310896
+  },
+  "assets/media/raspehr-unified/3a055e297e1c5e47f15074f3.webp": {
+    "sha256": "3a055e297e1c5e47f15074f37ae7ca97b1a88cd55f0cef418cca9e69b5cceb54",
+    "size": 28118
+  },
+  "assets/media/raspehr-unified/5b6f44c725d68277a5636249.webp": {
+    "sha256": "5b6f44c725d68277a5636249fc7cfecae848e0c106dc3c754d6d333fb643d11e",
+    "size": 773506
+  },
+  "assets/media/raspehr-unified/6317460b231e3206eea2965b.webp": {
+    "sha256": "6317460b231e3206eea2965b5b383889f662a2782fa4d3a03ca6b138dd054936",
+    "size": 306890
+  },
+  "assets/media/raspehr-unified/9a1134d3dab0efc4e60fa0a1.webp": {
+    "sha256": "9a1134d3dab0efc4e60fa0a19b2a2d87c451df9bc20ee17a853e3b8a1be0867f",
+    "size": 45374
+  },
+  "assets/media/raspehr-unified/db77dd16701e5fff18e4423e.webp": {
+    "sha256": "db77dd16701e5fff18e4423e2ce0871cf93b3ff91ef4fa638effe8eefb69ce79",
+    "size": 457386
+  },
+  "assets/media/raspehr-unified/ea51c21179b11f9028a34b94.webp": {
+    "sha256": "ea51c21179b11f9028a34b942aaa22b45bef2de69c4879b8cbdaea0f94631369",
+    "size": 125088
+  },
+  "data/media/catalog.v1.json": {
+    "sha256": "f6cf8095d0aeac84ddc39a9207bd234d53c457f0bb1b6b9784644cb33bcb32ef",
+    "size": 1112748
+  },
+  "data/media/raspehr-unified-images-by-profile-v3.json": {
+    "sha256": "2a0dc98d5781198c5f1c8b9ee28a8a378904051c866ae4d7f9e8fb9a7878931f",
+    "size": 256975
+  },
+  "data/upcoming_landings.json": {
+    "sha256": "a1bde1a2623b266c94017dffb55ef6c69b815ba2dc13528b99419f426a9951ec",
+    "size": 11894
+  },
+  "index.html": {
+    "sha256": "a02703bf2cd62291a0d994b1fe2cb8059eba05fe61b69a85fba7bad4687bf2a8",
+    "size": 98917
+  },
+  "tests/upcoming-landing-ui.test.cjs": {
+    "sha256": "1289a56a1056ccfb841f74a9280039e594b7d28fb1005c04be1c45b00815e3b0",
+    "size": 1620
+  },
+  "tools/refresh_landings.py": {
+    "sha256": "9e039eef782bff4cd800ea8729f2cf652e163b49a49a565cbee7e90832b86422",
+    "size": 15970
+  }
+}

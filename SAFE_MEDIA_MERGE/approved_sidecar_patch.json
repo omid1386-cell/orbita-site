@@ -1,0 +1,114 @@
+{
+  "images_by_profile_key": {
+    "company_or_organization:launch:agnikul": [
+      {
+        "src": "assets/media/raspehr-unified/db77dd16701e5fff18e4423e.webp",
+        "sha256": "db77dd16701e5fff18e4423e2ce0871cf93b3ff91ef4fa638effe8eefb69ce79",
+        "caption_fa": "غرفه و نمونهٔ نمایشی Agnikul Cosmos در نمایشگاه فضایی بنگلور ۲۰۲۶.",
+        "caption_en": "Agnikul Cosmos booth and display model at Bengaluru Space Expo 2026.",
+        "source": "https://commons.wikimedia.org/wiki/File:9th_Bengaluru_Space_Expo_2026,_Bangalore_International_Exhibition_Centre_24.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "Gpkp",
+        "status": "VERIFIED_CC_SOURCE",
+        "role": "facility",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:launch:glavkosmos": [
+      {
+        "src": "assets/media/raspehr-unified/6317460b231e3206eea2965b.webp",
+        "sha256": "6317460b231e3206eea2965b5b383889f662a2782fa4d3a03ca6b138dd054936",
+        "caption_fa": "غرفهٔ صنعت فضایی روسیه با نشان Glavkosmos در نمایشگاه فضایی بنگلور ۲۰۲۶؛ عکسِ غرفه، نه پرتابگر.",
+        "caption_en": "Russian space-industry booth bearing the Glavkosmos sign at Bengaluru Space Expo 2026; booth photo, not a launcher.",
+        "source": "https://commons.wikimedia.org/wiki/File:9th_Bengaluru_Space_Expo_2026,_Bangalore_International_Exhibition_Centre_08.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "Gpkp",
+        "status": "VERIFIED_CC_SOURCE",
+        "role": "facility",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:launch:maiaspace": [
+      {
+        "src": "assets/media/raspehr-unified/3a055e297e1c5e47f15074f3.webp",
+        "sha256": "3a055e297e1c5e47f15074f37ae7ca97b1a88cd55f0cef418cca9e69b5cceb54",
+        "caption_fa": "طرح تصویری پرتابگر Maia در پیکربندی پرتاب و فرود؛ رندرِ جامعهٔ ویکی‌مدیا، نه عکسِ سخت‌افزار پروازی.",
+        "caption_en": "Community-made depiction of the Maia launcher in launch and landing configurations; an illustration, not a flight-hardware photograph.",
+        "source": "https://commons.wikimedia.org/wiki/File:Maia_rocket_by_MaiaSpace.png",
+        "license_claim": "CC BY 4.0",
+        "origin": "Animalculum",
+        "status": "VERIFIED_CC_SOURCE",
+        "role": "product",
+        "kind": "illustration"
+      }
+    ],
+    "company_or_organization:launch:pldspace": [
+      {
+        "src": "assets/media/raspehr-unified/306f8d97ea67a8618daa536a.webp",
+        "sha256": "306f8d97ea67a8618daa536a9002a17c1872faf37c9953c541944d92168fb3f3",
+        "caption_fa": "رندرِ پرتابگر Miura 1 از PLD Space؛ تصویرسازی است، نه عکسِ پرواز.",
+        "caption_en": "Rendering of PLD Space’s Miura 1 launcher; an illustration, not a flight photograph.",
+        "source": "https://commons.wikimedia.org/wiki/File%3AMiura_1%2C_PLD_Space%2C_Espa%C3%B1a%2C_2017.jpg",
+        "license_claim": "CC BY-SA 2.0",
+        "origin": "PLD Space",
+        "status": "VERIFIED_CC_SOURCE",
+        "role": "product",
+        "kind": "illustration"
+      }
+    ],
+    "company_or_organization:launch:rfa": [
+      {
+        "src": "assets/media/raspehr-unified/ea51c21179b11f9028a34b94.webp",
+        "sha256": "ea51c21179b11f9028a34b942aaa22b45bef2de69c4879b8cbdaea0f94631369",
+        "caption_fa": "نمونهٔ آزمایشی مرحلهٔ دوم موشک RFA ONE؛ سخت‌افزار توسعه‌ای، نه مدرکِ پرواز.",
+        "caption_en": "Test article of the RFA ONE second stage; development hardware, not evidence of flight.",
+        "source": "https://commons.wikimedia.org/wiki/File:RFA1_second_stage.jpg",
+        "license_claim": "CC BY 3.0",
+        "origin": "Senkrechtstarter/Moritz Vieth",
+        "status": "VERIFIED_CC_SOURCE",
+        "role": "product",
+        "kind": "photo"
+      }
+    ],
+    "company_or_organization:propulsion:bellatrix": [
+      {
+        "src": "assets/media/raspehr-unified/9a1134d3dab0efc4e60fa0a1.webp",
+        "sha256": "9a1134d3dab0efc4e60fa0a19b2a2d87c451df9bc20ee17a853e3b8a1be0867f",
+        "caption_fa": "تصویرسازیِ پیشران الکتروحرارتی مایکروویوی MET از Bellatrix Aerospace؛ رندرِ تجهیز، نه عکسِ محصول پروازی.",
+        "caption_en": "Illustration of Bellatrix Aerospace’s microwave electrothermal MET thruster; a render, not a flight-hardware photograph.",
+        "source": "https://commons.wikimedia.org/wiki/File:Microwave_Electrothermal_Thruster_(MET)_of_Bellatrix_Aerospace_613149-5fbcf416533fbdcab924846c42f1b1267f3dc9a7.jpg",
+        "license_claim": "CC BY-SA 4.0",
+        "origin": "Amongdastarz",
+        "status": "VERIFIED_CC_SOURCE",
+        "role": "product",
+        "kind": "illustration"
+      }
+    ],
+    "company_or_organization:propulsion:lpsc-test": [
+      {
+        "src": "assets/media/raspehr-unified/2d1f27a673281c46ea384446.webp",
+        "sha256": "2d1f27a673281c46ea384446b0d87e096d91ed190a830e2a560d7fff2566319e",
+        "caption_fa": "آزمون صلاحیت ۱۹۵ثانیه‌ای موتور Vikas در مجتمع پیشرانش ISRO در ماهندراگیری، ۱۵ ژوئیهٔ ۲۰۱۸؛ تصویرِ آزمون تأسیسات، نه نسبت‌دادن سازندگی موتور به IPRC.",
+        "caption_en": "A 195-second Vikas-engine qualification test at ISRO Propulsion Complex, Mahendragiri, on 15 July 2018; test-facility context, not an attribution of engine manufacture to IPRC.",
+        "source": "https://commons.wikimedia.org/wiki/File%3AHigh_Thrust_Vikas_Engine_Qualification.jpg",
+        "license_claim": "GODL-India",
+        "origin": "Indian Space Research Organisation",
+        "status": "VERIFIED_OPEN_LICENSE",
+        "role": "facility",
+        "kind": "photo"
+      },
+      {
+        "src": "assets/media/raspehr-unified/5b6f44c725d68277a5636249.webp",
+        "sha256": "5b6f44c725d68277a5636249fc7cfecae848e0c106dc3c754d6d333fb643d11e",
+        "caption_fa": "آزمون داغ ۲۴۰ثانیه‌ای موتور Vikas نوع L110-G برای برنامهٔ Gaganyaan، در سکوی اصلی آزمون IPRC، ۶ آوریل ۲۰۲۳.",
+        "caption_en": "A 240-second hot test of the human-rated L110-G Vikas engine for Gaganyaan at IPRC’s Principal Test Stand, 6 April 2023.",
+        "source": "https://commons.wikimedia.org/wiki/File%3AHot_test_of_human_rated_L110-G_Vikas_Engine_with_duration_of_240_seconds_was_conducted_on_6_April_2023_at_Principal_Test_Stand_of_ISRO_Propulsion_Complex_%28IPRC%29%2C_Mahendragiri_02.webp",
+        "license_claim": "GODL-India",
+        "origin": "Indian Space Research Organisation",
+        "status": "VERIFIED_OPEN_LICENSE",
+        "role": "facility",
+        "kind": "photo"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+﻿index,entity_key,decision,reason,file_path
+0,company_or_organization:launch:maiaspace,APPROVED,Source page/license and pictured subject independently reviewed; original attribution retained,assets/media/raspehr-unified/3a055e297e1c5e47f15074f3.webp
+1,company_or_organization:launch:agnikul,APPROVED,Source page/license and pictured subject independently reviewed; original attribution retained,assets/media/raspehr-unified/db77dd16701e5fff18e4423e.webp
+2,company_or_organization:launch:glavkosmos,APPROVED,Source page/license and pictured subject independently reviewed; original attribution retained,assets/media/raspehr-unified/6317460b231e3206eea2965b.webp
+3,company_or_organization:propulsion:bellatrix,APPROVED,Source page/license and pictured subject independently reviewed; original attribution retained,assets/media/raspehr-unified/9a1134d3dab0efc4e60fa0a1.webp
+4,company_or_organization:propulsion:dawn-aerospace,HOLD,Needs independent source/copyright/content verification; kept out of release,assets/media/raspehr-unified/67f8e8126122b784e1bbf78b.webp
+5,company_or_organization:satmaker:reshetnev,HOLD,Needs independent source/copyright/content verification; kept out of release,assets/media/raspehr-unified/76a854664613931518bfcf0f.webp
+6,company_or_organization:satmaker:aac-clyde,HOLD,Needs independent source/copyright/content verification; kept out of release,assets/media/raspehr-unified/17f669a438763bfca42ede83.webp
+7,company_or_organization:satmaker:aac-clyde,HOLD,Needs independent source/copyright/content verification; kept out of release,assets/media/raspehr-unified/87cd5fbcd1a6e54d076694a2.webp
+8,company_or_organization:launch:rfa,APPROVED,Source page/license and pictured subject independently reviewed; original attribution retained,assets/media/raspehr-unified/ea51c21179b11f9028a34b94.webp
+9,company_or_organization:launch:interstellar-jp,HOLD,Needs independent source/copyright/content verification; kept out of release,assets/media/raspehr-unified/d7e2b937d26ac4a3f82052d6.webp
+10,company_or_organization:propulsion:nasa-stennis,HOLD,Needs independent source/copyright/content verification; kept out of release,assets/media/raspehr-unified/abb7b44fd61b7e679350f159.webp
+11,company_or_organization:launch:pldspace,APPROVED,Source page/license and pictured subject independently reviewed; original attribution retained,assets/media/raspehr-unified/306f8d97ea67a8618daa536a.webp
+12,company_or_organization:satmaker:sstl,HOLD,Needs independent source/copyright/content verification; kept out of release,assets/media/raspehr-unified/fd89305a5b4f1e5bcdd32cc4.webp
+13,company_or_organization:propulsion:lpsc-test,APPROVED,Source page/license and pictured subject independently reviewed; original attribution retained,assets/media/raspehr-unified/2d1f27a673281c46ea384446.webp
+14,company_or_organization:propulsion:lpsc-test,APPROVED,Source page/license and pictured subject independently reviewed; original attribution retained,assets/media/raspehr-unified/5b6f44c725d68277a5636249.webp
+15,company_or_organization:propulsion:sitael,HOLD,Needs independent source/copyright/content verification; kept out of release,assets/media/raspehr-unified/60bf24d07b775ba5d09c417e.webp

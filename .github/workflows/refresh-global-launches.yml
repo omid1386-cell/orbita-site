@@ -71,3 +71,15 @@ jobs:
             echo '- Horizon: 120 days / separate from curated site-specific data'
             echo '- Failure guard: previous successful snapshot preserved on any incomplete API response'
           } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Explain last successful snapshot and next action on failure
+        if: failure()
+        run: |
+          echo '::error title=RASPEHR stale launch feed::Refresh failed. Old validated data preserved; inspect failed step logs. Retry workflow_dispatch only after correcting the error.'
+          python - <<'PYLAND'
+          import json
+          from pathlib import Path
+          p=Path('data/upcoming_global.json')
+          d=json.loads(p.read_text())
+          print('Last validated launch snapshot:', d.get('updated_utc'))
+          PYLAND

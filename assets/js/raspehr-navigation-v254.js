@@ -4,6 +4,7 @@
   if (window.RASPEHR_PROFILE_EMBEDDED) return;
   var doc = document;
   var groups = {
+    map: { button: doc.getElementById('rsnavMapToggle'), menu: doc.getElementById('rsnavMapMenu') },
     missions: { button: doc.getElementById('rsnavMissionsToggle'), menu: doc.getElementById('rsnavMissionsMenu') },
     research: { button: doc.getElementById('rsnavResearchToggle'), menu: doc.getElementById('rsnavResearchMenu') },
     more: { button: null, menu: doc.getElementById('rsnavMoreMenu') }
@@ -61,13 +62,23 @@
     var first = g.menu.querySelector('button:not([disabled])');
     if (first) first.focus({ preventScroll: true });
   }
-  ['missions','research'].forEach(function (name) {
+  ['map','missions','research'].forEach(function (name) {
     var g = groups[name];
     if (g.button) g.button.addEventListener('click', function (e) { e.stopPropagation(); toggleMenu(name); });
     if (g.menu) g.menu.addEventListener('click', function (e) {
       if (e.target.closest('button')) closeMenus(false);
     });
   });
+  // The map dropdown calls the original synchronized 2D/3D switch.
+  var map2d=doc.getElementById('rsnavMap2d'), map3d=doc.getElementById('rsnavMap3d');
+  function switchMap(to3d){
+    var engine=window.RaspehrStage5Switch;
+    if (!engine) return;
+    if (to3d && !engine.isActive()) engine.activate();
+    if (!to3d && engine.isActive()) engine.deactivate();
+  }
+  if(map2d) map2d.addEventListener('click',function(){switchMap(false);});
+  if(map3d) map3d.addEventListener('click',function(){switchMap(true);});
   // The legacy launch console remains in the DOM with its original ID and listener.
   // Forward to that existing action rather than creating a second launcher.
   var launchProxy = doc.getElementById('rsnavUpcomingLaunches');
@@ -94,12 +105,6 @@
   if (bottom) bottom.querySelectorAll('[data-rsnav-action]').forEach(function (button) {
     button.addEventListener('click', function () {
       var action = button.getAttribute('data-rsnav-action');
-      if (action === 'map') {
-        closeMenus();
-        var mapTab = doc.querySelector('.rsnav-map-entry');
-        if (mapTab) mapTab.click();
-        return;
-      }
       toggleMenu(action);
     });
   });

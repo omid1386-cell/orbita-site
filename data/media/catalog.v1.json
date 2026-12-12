@@ -3120,6 +3120,48 @@
           },
           "added_on": "2026-11-21",
           "sort_order": 2
+        },
+        {
+          "entity_key": "company_or_organization:launch:rfa",
+          "kind": "image",
+          "file_path": "assets/media/raspehr-unified/ea51c21179b11f9028a34b94.webp",
+          "thumbnail_path": "assets/media/raspehr-unified/ea51c21179b11f9028a34b94.webp",
+          "caption": {
+            "fa": "نمونهٔ آزمایشی مرحلهٔ دوم موشک RFA ONE؛ سخت‌افزار توسعه‌ای، نه مدرکِ پرواز.",
+            "en": "Test article of the RFA ONE second stage; development hardware, not evidence of flight."
+          },
+          "alt": {
+            "fa": "نمونهٔ آزمایشی مرحلهٔ دوم موشک RFA ONE؛ سخت‌افزار توسعه‌ای، نه مدرکِ پرواز.",
+            "en": "Test article of the RFA ONE second stage; development hardware, not evidence of flight."
+          },
+          "source": {
+            "url": "https://commons.wikimedia.org/wiki/File:RFA1_second_stage.jpg",
+            "publisher": "Wikimedia Commons"
+          },
+          "rights": {
+            "usage": "attribution_required",
+            "credit": "Senkrechtstarter/Moritz Vieth",
+            "license": "CC BY 3.0",
+            "proof_url": "https://commons.wikimedia.org/wiki/File:RFA1_second_stage.jpg",
+            "checked_on": "2026-12-11",
+            "license_url": "https://creativecommons.org/licenses/by/3.0"
+          },
+          "verification": {
+            "status": "verified",
+            "identity_match": "confirmed",
+            "source_verified": true,
+            "reviewed_on": "2026-12-12",
+            "reviewer": "RASPEHR v2.5.5 independent Wikimedia Commons attribution, description & visual cross-check",
+            "notes": "Manual identity basis: Commons description identifies this as the RFA ONE second-stage test article; the product is listed on the Rocket Factory Augsburg profile. Visual review confirms the stage article. License CC BY 3.0 checked; image reviewed visually. Original title: File:RFA1 second stage.jpg. Original description: Test article of the second stage of the RFA One rocket."
+          },
+          "sort_order": 9,
+          "raspehr_local_image": {
+            "sha256": "ea51c21179b11f9028a34b942aaa22b45bef2de69c4879b8cbdaea0f94631369",
+            "width": 1325,
+            "height": 1080,
+            "bytes": 125088
+          },
+          "media_id": "raspehr-v255-ea51c21179b11f9028a3"
         }
       ]
     },
@@ -3400,6 +3442,48 @@
           },
           "added_on": "2026-11-21",
           "sort_order": 3
+        },
+        {
+          "entity_key": "company_or_organization:launch:pldspace",
+          "kind": "image",
+          "file_path": "assets/media/raspehr-unified/306f8d97ea67a8618daa536a.webp",
+          "thumbnail_path": "assets/media/raspehr-unified/306f8d97ea67a8618daa536a.webp",
+          "caption": {
+            "fa": "رندرِ پرتابگر Miura 1 از PLD Space؛ تصویرسازی است، نه عکسِ پرواز.",
+            "en": "Rendering of PLD Space’s Miura 1 launcher; an illustration, not a flight photograph."
+          },
+          "alt": {
+            "fa": "رندرِ پرتابگر Miura 1 از PLD Space؛ تصویرسازی است، نه عکسِ پرواز.",
+            "en": "Rendering of PLD Space’s Miura 1 launcher; an illustration, not a flight photograph."
+          },
+          "source": {
+            "url": "https://commons.wikimedia.org/wiki/File%3AMiura_1%2C_PLD_Space%2C_Espa%C3%B1a%2C_2017.jpg",
+            "publisher": "Wikimedia Commons"
+          },
+          "rights": {
+            "usage": "attribution_required",
+            "credit": "PLD Space",
+            "license": "CC BY-SA 2.0",
+            "proof_url": "https://commons.wikimedia.org/wiki/File%3AMiura_1%2C_PLD_Space%2C_Espa%C3%B1a%2C_2017.jpg",
+            "checked_on": "2026-12-11",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+          },
+          "verification": {
+            "status": "verified",
+            "identity_match": "confirmed",
+            "source_verified": true,
+            "reviewed_on": "2026-12-12",
+            "reviewer": "RASPEHR v2.5.5 independent Wikimedia Commons attribution, description & visual cross-check",
+            "notes": "Manual identity basis: Commons title/description identify PLD Space and Miura 1; visual review confirms a rendering, not a flight photograph. License CC BY-SA 2.0 checked; image reviewed visually. Original title: File:Miura 1, PLD Space, España, 2017.jpg. Original description: Miura 1, PLD Space. Illustration/render only; not presented as a photograph of flown hardware."
+          },
+          "sort_order": 12,
+          "raspehr_local_image": {
+            "sha256": "306f8d97ea67a8618daa536a9002a17c1872faf37c9953c541944d92168fb3f3",
+            "width": 1920,
+            "height": 994,
+            "bytes": 310896
+          },
+          "media_id": "raspehr-v255-306f8d97ea67a8618daa"
         }
       ]
     },
@@ -3476,7 +3560,50 @@
         "logo_exists": false,
         "event_video_link_count": 0
       },
-      "media": []
+      "media": [
+        {
+          "entity_key": "company_or_organization:launch:maiaspace",
+          "kind": "image",
+          "file_path": "assets/media/raspehr-unified/3a055e297e1c5e47f15074f3.webp",
+          "thumbnail_path": "assets/media/raspehr-unified/3a055e297e1c5e47f15074f3.webp",
+          "caption": {
+            "fa": "طرح تصویری پرتابگر Maia در پیکربندی پرتاب و فرود؛ رندرِ جامعهٔ ویکی‌مدیا، نه عکسِ سخت‌افزار پروازی.",
+            "en": "Community-made depiction of the Maia launcher in launch and landing configurations; an illustration, not a flight-hardware photograph."
+          },
+          "alt": {
+            "fa": "طرح تصویری پرتابگر Maia در پیکربندی پرتاب و فرود؛ رندرِ جامعهٔ ویکی‌مدیا، نه عکسِ سخت‌افزار پروازی.",
+            "en": "Community-made depiction of the Maia launcher in launch and landing configurations; an illustration, not a flight-hardware photograph."
+          },
+          "source": {
+            "url": "https://commons.wikimedia.org/wiki/File:Maia_rocket_by_MaiaSpace.png",
+            "publisher": "Wikimedia Commons"
+          },
+          "rights": {
+            "usage": "attribution_required",
+            "credit": "Animalculum",
+            "license": "CC BY 4.0",
+            "proof_url": "https://commons.wikimedia.org/wiki/File:Maia_rocket_by_MaiaSpace.png",
+            "checked_on": "2026-12-11",
+            "license_url": "https://creativecommons.org/licenses/by/4.0"
+          },
+          "verification": {
+            "status": "verified",
+            "identity_match": "confirmed",
+            "source_verified": true,
+            "reviewed_on": "2026-12-12",
+            "reviewer": "RASPEHR v2.5.5 independent Wikimedia Commons attribution, description & visual cross-check",
+            "notes": "Wikimedia Commons file page explicitly identifies MaiaSpace in its title/description; CC BY 4.0 checked; image reviewed visually. Original title: File:Maia rocket by MaiaSpace.png. Original description: Design of the Maia rocket in launch and landing configuration Illustration/render only; not presented as a photograph of flown hardware."
+          },
+          "sort_order": 1,
+          "raspehr_local_image": {
+            "sha256": "3a055e297e1c5e47f15074f37ae7ca97b1a88cd55f0cef418cca9e69b5cceb54",
+            "width": 1123,
+            "height": 1587,
+            "bytes": 28118
+          },
+          "media_id": "raspehr-v255-3a055e297e1c5e47f150"
+        }
+      ]
     },
     {
       "entity_type": "company_or_organization",
@@ -4230,6 +4357,48 @@
           },
           "added_on": "2026-11-21",
           "sort_order": 1
+        },
+        {
+          "entity_key": "company_or_organization:launch:agnikul",
+          "kind": "image",
+          "file_path": "assets/media/raspehr-unified/db77dd16701e5fff18e4423e.webp",
+          "thumbnail_path": "assets/media/raspehr-unified/db77dd16701e5fff18e4423e.webp",
+          "caption": {
+            "fa": "غرفه و نمونهٔ نمایشی Agnikul Cosmos در نمایشگاه فضایی بنگلور ۲۰۲۶.",
+            "en": "Agnikul Cosmos booth and display model at Bengaluru Space Expo 2026."
+          },
+          "alt": {
+            "fa": "غرفه و نمونهٔ نمایشی Agnikul Cosmos در نمایشگاه فضایی بنگلور ۲۰۲۶.",
+            "en": "Agnikul Cosmos booth and display model at Bengaluru Space Expo 2026."
+          },
+          "source": {
+            "url": "https://commons.wikimedia.org/wiki/File:9th_Bengaluru_Space_Expo_2026,_Bangalore_International_Exhibition_Centre_24.jpg",
+            "publisher": "Wikimedia Commons"
+          },
+          "rights": {
+            "usage": "attribution_required",
+            "credit": "Gpkp",
+            "license": "CC BY-SA 4.0",
+            "proof_url": "https://commons.wikimedia.org/wiki/File:9th_Bengaluru_Space_Expo_2026,_Bangalore_International_Exhibition_Centre_24.jpg",
+            "checked_on": "2026-12-11",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "verification": {
+            "status": "verified",
+            "identity_match": "confirmed",
+            "source_verified": true,
+            "reviewed_on": "2026-12-12",
+            "reviewer": "RASPEHR v2.5.5 independent Wikimedia Commons attribution, description & visual cross-check",
+            "notes": "Wikimedia Commons file page explicitly identifies Agnikul Cosmos in its title/description; CC BY-SA 4.0 checked; image reviewed visually. Original title: File:9th Bengaluru Space Expo 2026, Bangalore International Exhibition Centre 24.jpg. Original description: Agnikul Cosmos Pvt. Ltd. 9th Bengaluru Space Expo 2026, (7 to 9 September) Bangalore International Exhibition Centre Visual content is an exhibition booth/display model."
+          },
+          "sort_order": 2,
+          "raspehr_local_image": {
+            "sha256": "db77dd16701e5fff18e4423e2ce0871cf93b3ff91ef4fa638effe8eefb69ce79",
+            "width": 1920,
+            "height": 1440,
+            "bytes": 457386
+          },
+          "media_id": "raspehr-v255-db77dd16701e5fff18e4"
         }
       ]
     },
@@ -5842,6 +6011,48 @@
           },
           "added_on": "2026-11-21",
           "sort_order": 1
+        },
+        {
+          "entity_key": "company_or_organization:propulsion:bellatrix",
+          "kind": "image",
+          "file_path": "assets/media/raspehr-unified/9a1134d3dab0efc4e60fa0a1.webp",
+          "thumbnail_path": "assets/media/raspehr-unified/9a1134d3dab0efc4e60fa0a1.webp",
+          "caption": {
+            "fa": "تصویرسازیِ پیشران الکتروحرارتی مایکروویوی MET از Bellatrix Aerospace؛ رندرِ تجهیز، نه عکسِ محصول پروازی.",
+            "en": "Illustration of Bellatrix Aerospace’s microwave electrothermal MET thruster; a render, not a flight-hardware photograph."
+          },
+          "alt": {
+            "fa": "تصویرسازیِ پیشران الکتروحرارتی مایکروویوی MET از Bellatrix Aerospace؛ رندرِ تجهیز، نه عکسِ محصول پروازی.",
+            "en": "Illustration of Bellatrix Aerospace’s microwave electrothermal MET thruster; a render, not a flight-hardware photograph."
+          },
+          "source": {
+            "url": "https://commons.wikimedia.org/wiki/File:Microwave_Electrothermal_Thruster_(MET)_of_Bellatrix_Aerospace_613149-5fbcf416533fbdcab924846c42f1b1267f3dc9a7.jpg",
+            "publisher": "Wikimedia Commons"
+          },
+          "rights": {
+            "usage": "attribution_required",
+            "credit": "Amongdastarz",
+            "license": "CC BY-SA 4.0",
+            "proof_url": "https://commons.wikimedia.org/wiki/File:Microwave_Electrothermal_Thruster_(MET)_of_Bellatrix_Aerospace_613149-5fbcf416533fbdcab924846c42f1b1267f3dc9a7.jpg",
+            "checked_on": "2026-12-11",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "verification": {
+            "status": "verified",
+            "identity_match": "confirmed",
+            "source_verified": true,
+            "reviewed_on": "2026-12-12",
+            "reviewer": "RASPEHR v2.5.5 independent Wikimedia Commons attribution, description & visual cross-check",
+            "notes": "Wikimedia Commons file page explicitly identifies Bellatrix Aerospace in its title/description; CC BY-SA 4.0 checked; image reviewed visually. Original title: File:Microwave Electrothermal Thruster (MET) of Bellatrix Aerospace 613149-5fbcf416533fbdcab924846c42f1b1267f3dc9a7.jpg. Original description: w:Microwave electrothermal thruster Illustration/render only; not presented as a photograph of flown hardware."
+          },
+          "sort_order": 4,
+          "raspehr_local_image": {
+            "sha256": "9a1134d3dab0efc4e60fa0a19b2a2d87c451df9bc20ee17a853e3b8a1be0867f",
+            "width": 620,
+            "height": 584,
+            "bytes": 45374
+          },
+          "media_id": "raspehr-v255-9a1134d3dab0efc4e60f"
         }
       ]
     },
@@ -7684,6 +7895,102 @@
           },
           "added_on": "2026-11-21",
           "sort_order": 1
+        },
+        {
+          "entity_key": "company_or_organization:propulsion:lpsc-test",
+          "kind": "image",
+          "file_path": "assets/media/raspehr-unified/2d1f27a673281c46ea384446.webp",
+          "thumbnail_path": "assets/media/raspehr-unified/2d1f27a673281c46ea384446.webp",
+          "caption": {
+            "fa": "آزمون صلاحیت ۱۹۵ثانیه‌ای موتور Vikas در مجتمع پیشرانش ISRO در ماهندراگیری، ۱۵ ژوئیهٔ ۲۰۱۸؛ تصویرِ آزمون تأسیسات، نه نسبت‌دادن سازندگی موتور به IPRC.",
+            "en": "A 195-second Vikas-engine qualification test at ISRO Propulsion Complex, Mahendragiri, on 15 July 2018; test-facility context, not an attribution of engine manufacture to IPRC."
+          },
+          "alt": {
+            "fa": "آزمون صلاحیت ۱۹۵ثانیه‌ای موتور Vikas در مجتمع پیشرانش ISRO در ماهندراگیری، ۱۵ ژوئیهٔ ۲۰۱۸؛ تصویرِ آزمون تأسیسات، نه نسبت‌دادن سازندگی موتور به IPRC.",
+            "en": "A 195-second Vikas-engine qualification test at ISRO Propulsion Complex, Mahendragiri, on 15 July 2018; test-facility context, not an attribution of engine manufacture to IPRC."
+          },
+          "source": {
+            "url": "https://commons.wikimedia.org/wiki/File%3AHigh_Thrust_Vikas_Engine_Qualification.jpg",
+            "publisher": "Wikimedia Commons",
+            "original_source_url": "https://www.isro.gov.in/update/15-jul-2018/successful-qualification-of-high-thrust-vikas-engine",
+            "original_source_note": "Legacy ISRO announcement URL recorded as the source on the reviewed Commons file page; it did not load during this audit, so the Commons page remains the accessible license/identity proof."
+          },
+          "rights": {
+            "usage": "attribution_required",
+            "credit": "Indian Space Research Organisation (ISRO)",
+            "license": "GODL-India",
+            "proof_url": "https://commons.wikimedia.org/wiki/File%3AHigh_Thrust_Vikas_Engine_Qualification.jpg",
+            "checked_on": "2026-12-12",
+            "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+            "original_source_url": "https://www.isro.gov.in/update/15-jul-2018/successful-qualification-of-high-thrust-vikas-engine",
+            "original_source_note": "Legacy ISRO announcement URL recorded as the source on the reviewed Commons file page; it did not load during this audit, so the Commons page remains the accessible license/identity proof.",
+            "modifications": "Converted to WebP; dimensions preserved up to 2200 px on the long edge."
+          },
+          "verification": {
+            "status": "verified",
+            "identity_match": "confirmed",
+            "source_verified": true,
+            "license_verified": true,
+            "reviewed_on": "2026-12-12",
+            "reviewer": "RASPEHR v2.5.5 independent Wikimedia Commons attribution, description & visual cross-check",
+            "notes": "The Commons description explicitly names the High Thrust Vikas Engine qualification test and ISRO Propulsion Complex (IPRC), Mahendragiri; Commons records ISRO as author and GODL-India as the license. The legacy ISRO source URL is preserved as listed on the Commons file page. Visual review: a test stand and active engine plume are visible; accepted for the IPRC test-facility profile only. Image file was visually reviewed and converted to WebP; no crop or compositing was applied."
+          },
+          "sort_order": 14,
+          "raspehr_local_image": {
+            "sha256": "2d1f27a673281c46ea384446b0d87e096d91ed190a830e2a560d7fff2566319e",
+            "width": 1555,
+            "height": 2200,
+            "bytes": 242556
+          },
+          "media_id": "raspehr-v255-2d1f27a673281c46ea38"
+        },
+        {
+          "entity_key": "company_or_organization:propulsion:lpsc-test",
+          "kind": "image",
+          "file_path": "assets/media/raspehr-unified/5b6f44c725d68277a5636249.webp",
+          "thumbnail_path": "assets/media/raspehr-unified/5b6f44c725d68277a5636249.webp",
+          "caption": {
+            "fa": "آزمون داغ ۲۴۰ثانیه‌ای موتور Vikas نوع L110-G برای برنامهٔ Gaganyaan، در سکوی اصلی آزمون IPRC، ۶ آوریل ۲۰۲۳.",
+            "en": "A 240-second hot test of the human-rated L110-G Vikas engine for Gaganyaan at IPRC’s Principal Test Stand, 6 April 2023."
+          },
+          "alt": {
+            "fa": "آزمون داغ ۲۴۰ثانیه‌ای موتور Vikas نوع L110-G برای برنامهٔ Gaganyaan، در سکوی اصلی آزمون IPRC، ۶ آوریل ۲۰۲۳.",
+            "en": "A 240-second hot test of the human-rated L110-G Vikas engine for Gaganyaan at IPRC’s Principal Test Stand, 6 April 2023."
+          },
+          "source": {
+            "url": "https://commons.wikimedia.org/wiki/File%3AHot_test_of_human_rated_L110-G_Vikas_Engine_with_duration_of_240_seconds_was_conducted_on_6_April_2023_at_Principal_Test_Stand_of_ISRO_Propulsion_Complex_%28IPRC%29%2C_Mahendragiri_02.webp",
+            "publisher": "Wikimedia Commons",
+            "original_source_url": "https://www.isro.gov.in/Vikas_engine_test_campaign.html",
+            "original_source_note": "Official ISRO test-campaign page corroborates the event; the Commons file page supplies the image-specific author and GODL-India license record."
+          },
+          "rights": {
+            "usage": "attribution_required",
+            "credit": "Indian Space Research Organisation (ISRO)",
+            "license": "GODL-India",
+            "proof_url": "https://commons.wikimedia.org/wiki/File%3AHot_test_of_human_rated_L110-G_Vikas_Engine_with_duration_of_240_seconds_was_conducted_on_6_April_2023_at_Principal_Test_Stand_of_ISRO_Propulsion_Complex_%28IPRC%29%2C_Mahendragiri_02.webp",
+            "checked_on": "2026-12-12",
+            "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+            "original_source_url": "https://www.isro.gov.in/Vikas_engine_test_campaign.html",
+            "original_source_note": "Official ISRO test-campaign page corroborates the event; the Commons file page supplies the image-specific author and GODL-India license record.",
+            "modifications": "Converted to WebP; dimensions preserved up to 2200 px on the long edge."
+          },
+          "verification": {
+            "status": "verified",
+            "identity_match": "confirmed",
+            "source_verified": true,
+            "license_verified": true,
+            "reviewed_on": "2026-12-12",
+            "reviewer": "RASPEHR v2.5.5 independent Wikimedia Commons attribution, description & visual cross-check",
+            "notes": "The Commons description and the fetched official ISRO article identify the 240-second human-rated L110-G Vikas hot test at IPRC, Mahendragiri. ISRO is named as author; the Commons file page records GODL-India. Visual review: the named test stand and engine test plume are visible; caption is limited to the event and facility. Image file was visually reviewed and converted to WebP; no crop or compositing was applied."
+          },
+          "sort_order": 15,
+          "raspehr_local_image": {
+            "sha256": "5b6f44c725d68277a5636249fc7cfecae848e0c106dc3c754d6d333fb643d11e",
+            "width": 1795,
+            "height": 2200,
+            "bytes": 773506
+          },
+          "media_id": "raspehr-v255-5b6f44c725d68277a563"
         }
       ]
     },
@@ -12631,7 +12938,50 @@
         "logo_exists": false,
         "event_video_link_count": 0
       },
-      "media": []
+      "media": [
+        {
+          "entity_key": "company_or_organization:launch:glavkosmos",
+          "kind": "image",
+          "file_path": "assets/media/raspehr-unified/6317460b231e3206eea2965b.webp",
+          "thumbnail_path": "assets/media/raspehr-unified/6317460b231e3206eea2965b.webp",
+          "caption": {
+            "fa": "غرفهٔ صنعت فضایی روسیه با نشان Glavkosmos در نمایشگاه فضایی بنگلور ۲۰۲۶؛ عکسِ غرفه، نه پرتابگر.",
+            "en": "Russian space-industry booth bearing the Glavkosmos sign at Bengaluru Space Expo 2026; booth photo, not a launcher."
+          },
+          "alt": {
+            "fa": "غرفهٔ صنعت فضایی روسیه با نشان Glavkosmos در نمایشگاه فضایی بنگلور ۲۰۲۶؛ عکسِ غرفه، نه پرتابگر.",
+            "en": "Russian space-industry booth bearing the Glavkosmos sign at Bengaluru Space Expo 2026; booth photo, not a launcher."
+          },
+          "source": {
+            "url": "https://commons.wikimedia.org/wiki/File:9th_Bengaluru_Space_Expo_2026,_Bangalore_International_Exhibition_Centre_08.jpg",
+            "publisher": "Wikimedia Commons"
+          },
+          "rights": {
+            "usage": "attribution_required",
+            "credit": "Gpkp",
+            "license": "CC BY-SA 4.0",
+            "proof_url": "https://commons.wikimedia.org/wiki/File:9th_Bengaluru_Space_Expo_2026,_Bangalore_International_Exhibition_Centre_08.jpg",
+            "checked_on": "2026-12-11",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "verification": {
+            "status": "verified",
+            "identity_match": "confirmed",
+            "source_verified": true,
+            "reviewed_on": "2026-12-12",
+            "reviewer": "RASPEHR v2.5.5 independent Wikimedia Commons attribution, description & visual cross-check",
+            "notes": "Wikimedia Commons file page explicitly identifies Glavkosmos in its title/description; CC BY-SA 4.0 checked; image reviewed visually. Original title: File:9th Bengaluru Space Expo 2026, Bangalore International Exhibition Centre 08.jpg. Original description: Russian Space Industry (Roscosmos, Glavkosmos) 9th Bengaluru Space Expo 2026, (7 to 9 September) Bangalore International Exhibition Centre Visual content is a trade-show booth/sign, not a launcher."
+          },
+          "sort_order": 3,
+          "raspehr_local_image": {
+            "sha256": "6317460b231e3206eea2965b5b383889f662a2782fa4d3a03ca6b138dd054936",
+            "width": 1920,
+            "height": 1174,
+            "bytes": 306890
+          },
+          "media_id": "raspehr-v255-6317460b231e3206eea2"
+        }
+      ]
     },
     {
       "entity_type": "company_or_organization",

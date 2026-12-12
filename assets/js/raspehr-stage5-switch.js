@@ -21,7 +21,7 @@
   // The parent button only enters 3D. The globe toolbar owns the sole return
   // control, so there are never two competing return buttons.
   button.setAttribute('aria-pressed',String(on));
-  button.textContent='🌐 نمای سه‌بعدی';
+  // Keep the improved SVG button markup intact on state changes.
   button.tabIndex=on?-1:0;
  }
  function send(type,state,requestId){if(frame.contentWindow)frame.contentWindow.postMessage({channel:'RASPEHR_STAGE5',type,state,requestId},origin);}

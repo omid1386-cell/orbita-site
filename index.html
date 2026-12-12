@@ -45,7 +45,7 @@
       'assets/css/raspehr-news.css?v=20261211-package-f-v210',
       'assets/css/raspehr-launch-operations-v214.css?v=20261211-v215',
       'assets/css/raspehr-usability-v212.css?v=20261211-v212',
-      'assets/css/raspehr-navigation-v254.css?v=20261212-ux-v254'
+      'assets/css/raspehr-navigation-v254.css?v=20261212-v255-ui'
     ];
     if (!embedded) {
       document.write('<link rel="preconnect" href="https://basemaps.cartocdn.com" crossorigin>');
@@ -58,10 +58,10 @@
       'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
       'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',
       'assets/js/raspehr-launch-operations-v216-data.js?v=20261211-v216',
-      'assets/js/app.js?_t=20261211-v214',
+      'assets/js/app.js?_t=20261212-v255-ui',
       'assets/js/raspehr-country-dashboard.js?v=20261211-package-a2-v160',
-      'assets/js/media-bank.js?v=20261211-refresh-current',
-      'assets/js/media-gallery.js?v=20261121-stage3-v1',
+      'assets/js/media-bank.js?v=20261212-v255-media',
+      'assets/js/media-gallery.js?v=20261212-v255-media',
       'assets/js/raspehr-profile-bridge.js?v=20261210-stage2-v1',
       'assets/js/raspehr-news.js?v=20261211-package-f-v210'
     ] : [
@@ -71,11 +71,11 @@
       'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
       'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',
       'assets/js/raspehr-launch-operations-v216-data.js?v=20261211-v216',
-      'assets/js/app.js?_t=20261211-v214',
+      'assets/js/app.js?_t=20261212-v255-ui',
       'assets/js/raspehr-country-dashboard.js?v=20261211-package-a2-v160',
-      'assets/js/raspehr-stage5-switch.js?v=20261127-ux-v22',
-      'assets/js/media-bank.js?v=20261211-refresh-current',
-      'assets/js/media-gallery.js?v=20261121-stage3-v1',
+      'assets/js/raspehr-stage5-switch.js?v=20261212-v255-ui',
+      'assets/js/media-bank.js?v=20261212-v255-media',
+      'assets/js/media-gallery.js?v=20261212-v255-media',
       'assets/js/raspehr-profile-bridge.js?v=20261210-stage2-v1',
       'assets/js/upcoming-launch-filters.js?v=20261121-step3-4',
       'assets/js/upcoming-event-display.js?v=20261121-step7',
@@ -87,7 +87,7 @@
       'assets/js/raspehr-industrial-search-v240.js?v=20261211-p4b-v241-p4c-v242-p4d-v243-p5b-v251',
       'assets/js/raspehr-comparison-v250.js?v=20261211-p5c-v252',
       'assets/js/raspehr-news.js?v=20261211-package-f-v210',
-      'assets/js/raspehr-navigation-v254.js?v=20261212-ux-v254-hf1'
+      'assets/js/raspehr-navigation-v254.js?v=20261212-v255-ui'
     ];
     scripts.forEach(function (src) { document.write('<script defer src="' + src + '"><\/script>'); });
   })();
@@ -162,7 +162,16 @@
 
   <!-- UX V2.5.4: original dialog triggers retain their IDs and handlers. -->
   <nav class="tabs rsnav-desktop" id="rsnavDesktop" aria-label="بخش‌های اصلی رسپهر">
-    <button class="tab active rsnav-map-entry" data-view="map" type="button"><span data-i18n="tab_map">کاوش نقشه</span></button>
+    <div class="rsnav-group rsnav-map-group" data-rsnav-group="map">
+      <button id="rsnavMapToggle" class="tab active rsnav-group-trigger rsnav-map-trigger" type="button" aria-haspopup="true" aria-controls="rsnavMapMenu" aria-expanded="false">
+        <svg class="rsnav-map-icon" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 12h18M12 3c-3 4.8-3 13.2 0 18M12 3c3 4.8 3 13.2 0 18" stroke="currentColor" stroke-width="1.3" fill="none"/></svg>
+        <span data-rsnav-fa="نقشه جهانی" data-rsnav-en="World map" data-rsnav-ar="الخريطة العالمية">نقشه جهانی</span><span aria-hidden="true" class="rsnav-caret">⌄</span>
+      </button>
+      <div id="rsnavMapMenu" class="rsnav-dropdown" hidden>
+        <button class="tab rsnav-map-entry rsnav-item" id="rsnavMap2d" data-view="map" type="button"><span aria-hidden="true" class="rsnav-choice-icon">▧</span><span data-rsnav-fa="نقشه دوبعدی" data-rsnav-en="2D world map" data-rsnav-ar="خريطة ثنائية الأبعاد">نقشه دوبعدی</span></button>
+        <button class="tab rsnav-item" id="rsnavMap3d" type="button" aria-controls="raspehr3dOverlay"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="12" cy="12" rx="4" ry="9" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M3.5 12h17M5.5 7h13M5.5 17h13" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><span data-rsnav-fa="نمای سه‌بعدی زمین" data-rsnav-en="3D Earth view" data-rsnav-ar="العرض ثلاثي الأبعاد">نمای سه‌بعدی زمین</span></button>
+      </div>
+    </div>
     <div class="rsnav-group" data-rsnav-group="missions">
       <button id="rsnavMissionsToggle" class="tab rsnav-group-trigger" type="button" aria-haspopup="true" aria-controls="rsnavMissionsMenu" aria-expanded="false">🚀 <span data-rsnav-fa="مأموریت‌ها" data-rsnav-en="Missions" data-rsnav-ar="المهمات">مأموریت‌ها</span><span aria-hidden="true" class="rsnav-caret">⌄</span></button>
       <div id="rsnavMissionsMenu" class="rsnav-dropdown" hidden>
@@ -257,7 +266,7 @@
 <main id="view-map" class="view active">
   <div id="map"></div>
   <div class="raspehr-stage5-dock" id="raspehrStage5Dock">
-    <button id="raspehrStage5Toggle" type="button" aria-pressed="false" aria-controls="raspehr3dOverlay">🌐 نمای سه‌بعدی</button>
+    <button id="raspehrStage5Toggle" type="button" aria-pressed="false" aria-controls="raspehr3dOverlay" aria-label="نمای سه‌بعدی زمین" title="بازکردن نمای سه‌بعدی رسپهر"><svg viewBox="0 0 32 32" width="24" height="24" aria-hidden="true" focusable="false"><defs><linearGradient id="rs3dOrb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8f8ff"/><stop offset="1" stop-color="#55d1e7"/></linearGradient></defs><circle cx="16" cy="16" r="12.5" stroke="url(#rs3dOrb)" stroke-width="1.9" fill="none"/><ellipse cx="16" cy="16" rx="5.6" ry="12.5" stroke="url(#rs3dOrb)" stroke-width="1.45" fill="none"/><path d="M4 16h24M6.6 10h18.8M6.6 22h18.8" stroke="url(#rs3dOrb)" stroke-width="1.3" fill="none"/></svg><span class="rs3d-dock-label" data-rsnav-fa="نمای سه‌بعدی" data-rsnav-en="3D Earth" data-rsnav-ar="عرض ثلاثي الأبعاد">نمای سه‌بعدی</span><span class="rs3d-dock-chevron" aria-hidden="true">↗</span></button>
     <span id="raspehrStage5Status" role="status" aria-live="polite" hidden></span>
   </div>
   <section id="raspehr3dOverlay" class="raspehr-stage5-overlay" aria-label="نمای سه‌بعدی تعاملی رسپهر" hidden>

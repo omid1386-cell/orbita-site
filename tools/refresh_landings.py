@@ -189,12 +189,15 @@ def main():
             out_rows.append(r)
 
     # ——— نامزدهای تازه (با نگهبان کامل)
-    known = {norm(str(r.get('mission', '')).split(' Landing')[0]) for r in rows}
+    # Identity must be LL2 ID, never only a mutable mission name.
+    # Duplicate aliases can otherwise break the other independent workflows.
+    existing_ll2_ids = {str(r.get('ll2_id')) for r in out_rows if r.get('ll2_id')}
+    known = {norm(str(r.get('mission', '')).split(' Landing')[0]) for r in out_rows}
     new_rows, need_human = [], []
     for f in up:
         if f.get('lsp_name') not in RECOVERY_LSPS or f['net'][:10] > horizon:
             continue
-        if any(k and k in norm(f.get('name')) for k in known):
+        if str(f.get('id')) in existing_ll2_ids or any(k and k in norm(f.get('name')) for k in known):
             continue
         dd = detail_of(f['id'])
         if dd is None:
@@ -257,6 +260,8 @@ def main():
             row['booster_fa'] = 'بوستر %s (پرواز %sم)' % (serial, flights or '؟')
             row['booster_en'] = 'Booster %s (flight %s)' % (serial, flights or '?')
         new_rows.append(row)
+        existing_ll2_ids.add(str(f['id']))
+        known.add(norm(str(row.get('mission') or '')))
 
     # ——— گزارش
     print('============ گزارش تفاوت فرودها (نسخهٔ ۲) — %s ============' % today)
@@ -281,6 +286,10 @@ def main():
 
     os.system('cp "%s" /tmp/landings.pre_refresh.json' % DATA)
     out_rows.extend(new_rows)
+    ids = [str(r.get('ll2_id')) for r in out_rows if r.get('ll2_id')]
+    ids_public = [str(r.get('id')) for r in out_rows if r.get('id')]
+    if len(ids) != len(set(ids)) or len(ids_public) != len(set(ids_public)):
+        raise RuntimeError('Duplicate landing LL2 or row IDs: refusing to publish')
     out_rows.sort(key=lambda r: (r.get('date') is None, r.get('date') or '9999'))
     doc[key] = out_rows
     doc['updated'] = today

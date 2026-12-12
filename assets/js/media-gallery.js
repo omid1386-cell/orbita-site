@@ -13,7 +13,7 @@
   };
   var state = {key:null, name:'', lang:'fa', request:0, filter:'all', items:[], status:'idle', selected:0, lastFocus:null, catalog:null};
   var observer = null, dialog = null, rootPanel = null, scheduled = false;
-  var dataUrl = 'data/media/catalog.v1.json';
+  var dataUrl = 'data/media/catalog.v1.json?v=20261212-v255';
 
   function tr(k) {return (translations[state.lang] || translations.fa)[k] || k;}
   function langValid(lang) {return lang === 'en' || lang === 'ar' ? lang : 'fa';}

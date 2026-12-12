@@ -1,0 +1,29 @@
+{
+  "desktop": {
+    "menu_open": true,
+    "3d_action_fired": true,
+    "menu_closed_after_3d": true,
+    "2d_return_action_fired": true,
+    "svg_dock": true,
+    "moon_button": true,
+    "errors": []
+  },
+  "mobile": {
+    "menu_open": true,
+    "3d_action_fired": true,
+    "menu_closed_after_3d": true,
+    "2d_return_action_fired": true,
+    "svg_dock": true,
+    "moon_button": true,
+    "errors": []
+  },
+  "tiny": {
+    "menu_open": true,
+    "3d_action_fired": true,
+    "menu_closed_after_3d": true,
+    "2d_return_action_fired": true,
+    "svg_dock": true,
+    "moon_button": true,
+    "errors": []
+  }
+}

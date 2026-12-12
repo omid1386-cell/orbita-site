@@ -8,7 +8,7 @@ const js=fs.readFileSync(path.join(root,'assets/js/upcoming-landing-browser.js')
 const snapshot=JSON.parse(fs.readFileSync(path.join(root,'data/upcoming_global_landings.json'),'utf8'));
 assert(html.includes('id="upcomingLandingsBtn"'));
 assert(html.includes('id="globalLandingDialog"'));
-assert(html.includes('src="assets/js/upcoming-landing-browser.js'));
+assert(/'assets\/js\/upcoming-landing-browser\.js\?v=/.test(html), 'script must be registered in dynamic defer loader');
 assert(html.indexOf('upcoming-launch-filters.js')<html.indexOf('upcoming-landing-browser.js'));
 for(const id of ['globalLandingPeriods','globalLandingCountryBasis','globalLandingCountryOptions','globalLandingResults','globalLandingAllCountries']) {
  assert(html.includes('id="'+id+'"'), 'missing '+id);

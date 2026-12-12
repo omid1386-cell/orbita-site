@@ -15,7 +15,7 @@
   ];
   var memo = null;
   var inFlight = null;
-  var unifiedImagesUrl = 'data/media/raspehr-unified-images-by-profile-v3.json?v=3.3';
+  var unifiedImagesUrl = 'data/media/raspehr-unified-images-by-profile-v3.json?v=3.3-20261212-v255';
   var imagePathRE = /^assets\/media\/raspehr-unified\/[a-f0-9]{24}\.webp$/i;
 
   function keyFor(cat, id) {
@@ -189,7 +189,7 @@
   function load(url, fetcher) {
     if (memo) return Promise.resolve(memo);
     if (inFlight) return inFlight;
-    var resource = url || 'data/media/catalog.v1.json';
+    var resource = url || 'data/media/catalog.v1.json?v=20261212-v255';
     var runFetch = fetcher || (typeof fetch === 'function' ? fetch : null);
     if (!runFetch) return Promise.reject(new Error('No fetch function available'));
     function fetchJSON(path) {

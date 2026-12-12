@@ -2710,14 +2710,12 @@
       ' aria-controls="layerPanel" aria-expanded="' + String(layerPanelMode !== "closed") + '">' +
       '<span class="layer-toggle-icon" aria-hidden="true">☷</span><span class="lb">' + esc(layerCopy("title")) + '</span>' +
       '<span class="n">' + fmtNum(total) + '/' + fmtNum(LAYER_CATEGORIES.length) + '</span></button>' +
-      '<span class="chip-sep" aria-hidden="true"></span>' +
-      '<button type="button" class="lchip style-chip" id="mapStyleChip" title="' + esc(t("toggle_theme")) + '">' +
-      '<span class="lb" style="color:var(--text)">' + esc(t("style_" + MAP_STYLE)) + '</span></button>';
+      '';
     $("#layerbar").innerHTML = html;
     var toggle = $("#layerPanelToggle");
     toggle.setAttribute("aria-label", layerCopy("title") + " " + fmtNum(total));
     toggle.onclick = function () { setLayerPanelMode(layerPanelMode === "closed" ? "peek" : "closed", false); };
-    $("#mapStyleChip").onclick = function (e) { if (e) { e.preventDefault(); e.stopPropagation(); } cycleMapStyle(); };
+    // Theme change stays accessible through the unchanged moon button in the topbar.
     if (layerPanelMode !== "closed") renderLayerPanel();
   }
   function initLayerPanelControls() {
