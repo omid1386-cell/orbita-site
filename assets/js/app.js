@@ -4382,21 +4382,28 @@
     drawer.style.display = (current === "none" || !current) ? "flex" : "none";
   };
 
+  // Stage F: restore the selected launch-site panel after the media tab.
+  // The media gallery hides other panels with an inline display:none; simply
+  // restoring .active is not enough because an inline style outranks CSS.
   window.switchSiteTab = function(tabId, el) {
-    $$(".site-tab-btn").forEach(function(b) { b.classList.remove("active"); });
-    $$(".site-tab-content").forEach(function(c) { c.classList.remove("active"); });
-    el.classList.add("active");
-    if (tabId === "overview") $("#siteTabOverview").classList.add("active");
-    else if (tabId === "launches") $("#siteTabLaunches").classList.add("active");
-    else if (tabId === "upcoming") {
-      var up = $("#siteTabUpcoming");
-      if (up) {
-        up.innerHTML = buildUpcomingTabInner(up.getAttribute("data-site"), up.getAttribute("data-isfa") === "1", up.getAttribute("data-isar") === "1");
-        up.classList.add("active");
-      }
+    var body = document.getElementById('detailBody');
+    if (!body || !el) return;
+    body.querySelectorAll('.site-tab-btn').forEach(function(b) {
+      var active = b === el;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-selected', String(active));
+    });
+    body.querySelectorAll('.site-tab-content').forEach(function(c) { c.classList.remove('active'); });
+    var ids = {overview:'siteTabOverview',launches:'siteTabLaunches',upcoming:'siteTabUpcoming',
+      operations:'siteTabOperations',analysis:'siteTabAnalysis'};
+    var target = document.getElementById(ids[tabId] || '');
+    if (!target || !body.contains(target)) return;
+    if (tabId === 'upcoming') {
+      target.innerHTML = buildUpcomingTabInner(target.getAttribute('data-site'), target.getAttribute('data-isfa') === '1', target.getAttribute('data-isar') === '1');
     }
-    else if (tabId === "operations") $("#siteTabOperations").classList.add("active");
-    else if (tabId === "analysis") $("#siteTabAnalysis").classList.add("active");
+    target.hidden = false;
+    target.style.removeProperty('display');
+    target.classList.add('active');
   };
 
   window.flyToLaunchSite = function(siteId) {

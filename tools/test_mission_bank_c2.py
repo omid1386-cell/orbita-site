@@ -30,8 +30,9 @@ class C2Tests(unittest.TestCase):
   for x in ['mbrexplorer','navic','starlink','zafar']:
    self.assertTrue(names[x]['image_needs_review']);self.assertEqual(names[x]['image'],'')
  def test_retained_unique_and_no_fake_results(self):
-  self.assertEqual(self.b['counts']['total'],591)
-  self.assertEqual(len(set(r['id'] for r in self.b['records'])),591)
+  # No fixed total: successful live refreshes add/remove scheduled launches.
+  self.assertEqual(self.b['counts']['total'],len(self.b['records']))
+  self.assertEqual(len(set(r['id'] for r in self.b['records'])),len(self.b['records']))
   self.assertTrue(all(r['status'] not in ('success','failure') for r in self.b['records'] if r['kind']=='scheduled_launch'))
  def test_workflows_refresh_catalogue_from_local_snapshots(self):
   for name in ['refresh-global-launches.yml','refresh-data.yml']:

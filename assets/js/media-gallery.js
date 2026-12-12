@@ -307,6 +307,16 @@
     if(!selected.length){p.append(text('div','orbita-media-msg',tr('none')));updateTabLabel();return;}
     var grid=text('div','orbita-media-grid');selected.forEach(function(asset){grid.append(renderCard(asset,state.items.indexOf(asset)));});p.append(grid);updateTabLabel();
   }
+  // Keep the selected tab in view in compact dossiers without scrolling
+  // the entire detail panel or changing the page's position.
+  function revealSelectedTab(button) {
+    var nav = state.tabNav;
+    if (!button || !nav || !nav.isConnected || typeof nav.scrollBy !== 'function') return;
+    var box = nav.getBoundingClientRect(), item = button.getBoundingClientRect();
+    var left = item.left < box.left + 7 ? item.left - box.left - 11 :
+      item.right > box.right - 7 ? item.right - box.right + 11 : 0;
+    if (left) nav.scrollBy({left:left, behavior:'instant'});
+  }
   function deactivateGalleryTab() {
     if(!state.tabButton || !state.tabButton.isConnected || !rootPanel)return;
     state.tabButton.classList.remove('active');state.tabButton.setAttribute('aria-selected','false');state.tabButton.tabIndex=-1;
@@ -330,6 +340,7 @@
       state.tabButton.classList.add('active');state.tabButton.setAttribute('aria-selected','true');
       rootPanel.classList.add('active');rootPanel.hidden=false;rootPanel.style.display='flex';
     }
+    revealSelectedTab(state.tabButton);
     renderPanel();
   }
   function createTabContext(body) {
@@ -370,7 +381,11 @@
     rootPanel=panel;
     tab.addEventListener('click',function(){activateGalleryTab();});
     ctx.nav.addEventListener('click',function(e){
-      var other=e.target.closest('button');if(other&&other!==tab)deactivateGalleryTab();
+      var other=e.target.closest('button');
+      if(other&&other!==tab){
+        deactivateGalleryTab();
+        Promise.resolve().then(function(){revealSelectedTab(other);});
+      }
     },true);
     ctx.nav.addEventListener('keydown',function(e){
       if(['ArrowLeft','ArrowRight','Home','End'].indexOf(e.key)<0)return;

@@ -1,0 +1,54 @@
+/* RASPEHR Stage F — profile tab navigation / desktop dossier width only. */
+@media (min-width: 900px) {
+  .detail-panel {
+    width: clamp(430px, 40vw, 560px);
+    max-width: calc(100vw - 36px);
+  }
+}
+/* All profile navigation rows must expose their end tabs regardless of language.
+   Existing country tabs retain their own established category navigation. */
+.detail-panel .site-tabs:not(.country-profile-tabs),
+.detail-panel .recovery-tabs {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-x: auto;
+  overflow-y: hidden;
+  flex-wrap: nowrap;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+  overscroll-behavior-x: contain;
+  scroll-padding-inline: 12px;
+  -webkit-overflow-scrolling: touch;
+}
+.detail-panel .site-tabs:not(.country-profile-tabs) > .site-tab-btn,
+.detail-panel .recovery-tabs > button[data-recovery-tab] {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+/* Keep Media visible as the last tab even when earlier dossier tabs scroll.
+   "inline-end" is left in RTL and right in LTR. */
+.detail-panel .site-tabs:not(.country-profile-tabs) > .orbita-media-tab,
+.detail-panel .recovery-tabs > .orbita-media-tab {
+  position: sticky;
+  inset-inline-end: 0;
+  z-index: 2;
+  background: var(--panel-solid, var(--panel));
+  box-shadow: -2px 0 10px rgba(8,32,51,.09);
+  border: 1px solid color-mix(in srgb, var(--accent) 25%, var(--line));
+  border-bottom: 2px solid transparent;
+  border-radius: 8px 8px 0 0;
+  padding-inline: 11px;
+  min-height: 36px;
+}
+.detail-panel .site-tabs:not(.country-profile-tabs) > .orbita-media-tab.active,
+.detail-panel .recovery-tabs > .orbita-media-tab[aria-selected="true"] {
+  border-bottom-color: var(--accent);
+  color: var(--accent);
+}
+@media (max-width: 899px) {
+  .detail-panel .site-tabs:not(.country-profile-tabs) > .orbita-media-tab,
+  .detail-panel .recovery-tabs > .orbita-media-tab {
+    min-height: 40px;
+  }
+}

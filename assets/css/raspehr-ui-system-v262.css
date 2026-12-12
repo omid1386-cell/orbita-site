@@ -1,0 +1,152 @@
+/* RASPEHR Stage H (V2.6.2): visual consistency only.
+ * Scoped to modal/tool surfaces; does not change map, data, filters or layers.
+ * The pre-existing app theme (html[data-theme]) is the single source of truth.
+ */
+:root[data-theme="light"] {
+  --rsui-canvas:#f3f7fa; --rsui-paper:#fff; --rsui-soft:#eef5f7;
+  --rsui-ink:#173345; --rsui-muted:#536c7c; --rsui-line:#d5e2e8;
+  --rsui-primary:#007d91; --rsui-primary-ink:#fff; --rsui-gold:#906600;
+  --rsui-green:#087b5c; --rsui-warn:#a66a00; --rsui-error:#a83b4d;
+  --rsui-overlay:rgba(7,22,34,.43);
+}
+:root[data-theme="navy"] {
+  --rsui-canvas:#0a1828; --rsui-paper:#112639; --rsui-soft:#193345;
+  --rsui-ink:#edf5f8; --rsui-muted:#bed1dc; --rsui-line:#355166;
+  --rsui-primary:#5fc4d0; --rsui-primary-ink:#071f2c; --rsui-gold:#f0c979;
+  --rsui-green:#80ddbb; --rsui-warn:#f3cc8c; --rsui-error:#ffacb6;
+  --rsui-overlay:rgba(3,10,19,.76);
+}
+/* Shared shape, spacing, focus and input defaults. No global button selectors. */
+html[data-theme] :is(.rsmb-dialog,.launch-mission-dialog,.rsc-dialog,.rsis-dialog,.rsif-dialog,.rsrel-dialog){
+  font-family:"Dana","Vazirmatn",Tahoma,sans-serif;
+  background:var(--rsui-canvas); color:var(--rsui-ink);
+  border:1px solid var(--rsui-line); border-radius:18px;
+  box-shadow:0 24px 75px rgba(4,19,33,.25);
+  color-scheme:light;
+}
+html[data-theme="navy"] :is(.rsmb-dialog,.launch-mission-dialog,.rsc-dialog,.rsis-dialog,.rsif-dialog,.rsrel-dialog){color-scheme:dark}
+html[data-theme] :is(.rsmb-dialog,.launch-mission-dialog,.rsc-dialog,.rsis-dialog,.rsif-dialog,.rsrel-dialog)::backdrop{background:var(--rsui-overlay);backdrop-filter:blur(4px)}
+html[data-theme] :is(.rsmb-dialog,.launch-mission-dialog,.rsc-dialog,.rsis-dialog,.rsif-dialog,.rsrel-dialog) :is(button,input,select,textarea,a):focus-visible{outline:2px solid var(--rsui-primary);outline-offset:2px}
+html[data-theme] :is(.rsc-dialog,.rsis-dialog,.rsif-dialog) :is(input,select,textarea){accent-color:var(--rsui-primary)}
+html[data-theme] :is(.rsc-dialog,.rsis-dialog,.rsif-dialog) :is(.rsc-head,.rsis-head,.rsif-head){background:var(--rsui-paper);border-bottom-color:var(--rsui-line)}
+html[data-theme] :is(.rsc-dialog,.rsis-dialog,.rsif-dialog) :is(.rsc-option,.rsis-result,.rsif-result):hover{border-color:var(--rsui-primary)}
+html[data-theme] .rsc-dialog :is(#rsc-compare),
+html[data-theme] .rsis-dialog :is(.rsis-open-dossier,.rsis-to-compare),
+html[data-theme] .rsif-dialog .rsif-action.primary{background:var(--rsui-primary);border-color:var(--rsui-primary);color:var(--rsui-primary-ink)}
+html[data-theme] .rsc-dialog #rsc-compare:disabled{opacity:.45}
+/* Relations previously had its own navy and light palette. Use the shared tokens. */
+html[data-theme] .rsrel-dialog{
+ --rsrel-bg:var(--rsui-canvas);--rsrel-panel:var(--rsui-paper);--rsrel-panel2:var(--rsui-soft);
+ --rsrel-text:var(--rsui-ink);--rsrel-muted:var(--rsui-muted);--rsrel-line:var(--rsui-line);
+ --rsrel-accent:var(--rsui-gold);--rsrel-teal:var(--rsui-primary);
+}
+html[data-theme] .rsrel-dialog .rsrel-action.primary{color:var(--rsui-primary-ink)}
+/* Guide and report dialogs already read app variables; harmonize their frame only. */
+html[data-theme] :is(.site-guide-dialog,.report-dialog){
+ background:var(--rsui-canvas);color:var(--rsui-ink);
+ border-color:var(--rsui-line);border-radius:18px;
+ box-shadow:0 24px 75px rgba(4,19,33,.25);
+ color-scheme:light;
+}
+html[data-theme="navy"] :is(.site-guide-dialog,.report-dialog){color-scheme:dark}
+html[data-theme] :is(.site-guide-dialog,.report-dialog)::backdrop{background:var(--rsui-overlay)}
+html[data-theme] :is(.site-guide-dialog,.report-dialog) :is(.site-guide-head,.report-head){background:var(--rsui-paper);border-bottom-color:var(--rsui-line)}
+html[data-theme] :is(.site-guide-dialog,.report-dialog) :is(.site-guide-section,.report-type-option,.report-field input,.report-field textarea){background:var(--rsui-paper);border-color:var(--rsui-line);color:var(--rsui-ink)}
+
+/* Mission bank: previously hardcoded dark regardless of theme. */
+html[data-theme] .rsmb-dialog{background:var(--rsui-canvas);color:var(--rsui-ink)}
+html[data-theme] .rsmb-dialog :is(.rsmb-head,.rsmb-timestamp,.rsmb-filters,.rsmb-footer,.rsmb-upcoming,.rsmb-mega,.rsmb-detail){background:var(--rsui-paper);color:var(--rsui-ink);border-color:var(--rsui-line)}
+html[data-theme] .rsmb-dialog .rsmb-head{background:linear-gradient(110deg,var(--rsui-paper),var(--rsui-soft))}
+html[data-theme] .rsmb-dialog :is(.rsmb-head h2,.rsmb-filters h3,.rsmb-detail h3,.rsmb-upcoming-header,.rsmb-mega-summary,.rsmb-history-event-title){color:var(--rsui-ink)}
+html[data-theme] .rsmb-dialog :is(.rsmb-head p,.rsmb-timestamp,.rsmb-control,.rsmb-list-head,.rsmb-record-meta,.rsmb-detail-en,.rsmb-metadata dt,.rsmb-summary,.rsmb-source,.rsmb-id,.rsmb-footer,.rsmb-upcoming-empty,.rsmb-loading,.rsmb-empty,.rsmb-history-note,.rsmb-history-empty,.rsmb-history-detected,.rsmb-history-source,.rsmb-history-cause){color:var(--rsui-muted)}
+html[data-theme] .rsmb-dialog :is(.rsmb-head-label,.rsmb-count,.rsmb-section-title,.rsmb-detail-type,.rsmb-kind,.rsmb-upcoming-card span,.rsmb-mega-summary span,.rsmb-history-summary){color:var(--rsui-gold)}
+html[data-theme] .rsmb-dialog :is(.rsmb-close,.rsmb-control input,.rsmb-control select,.rsmb-control select option,.rsmb-search input,.rsmb-tab,.rsmb-record,.rsmb-more,.rsmb-clear,.rsmb-metadata dt,.rsmb-upcoming-card,.rsmb-share,.rsmb-refresh,.rsmb-upcoming,.rsmb-history-date){background:var(--rsui-soft);color:var(--rsui-ink);border-color:var(--rsui-line)}
+html[data-theme] .rsmb-dialog :is(.rsmb-metadata dd,.rsmb-record-name,.rsmb-upcoming-card,.rsmb-detail-status,.rsmb-history-date bdi){color:var(--rsui-ink)}
+html[data-theme] .rsmb-dialog :is(.rsmb-metadata,.rsmb-results,.rsmb-filters,.rsmb-detail-status,.rsmb-record,.rsmb-history-event){border-color:var(--rsui-line)}
+html[data-theme] .rsmb-dialog .rsmb-record.is-selected{background:color-mix(in srgb,var(--rsui-primary) 14%,var(--rsui-paper));border-color:var(--rsui-primary)}
+html[data-theme] .rsmb-dialog .rsmb-tab.is-active{background:var(--rsui-primary);color:var(--rsui-primary-ink);border-color:var(--rsui-primary)}
+html[data-theme] .rsmb-dialog .rsmb-detail-status{background:var(--rsui-soft)}
+html[data-theme] .rsmb-dialog :is(.rsmb-site-link,.rsmb-retry){background:var(--rsui-primary);color:var(--rsui-primary-ink);border-color:var(--rsui-primary)}
+html[data-theme] .rsmb-dialog .rsmb-caution{color:var(--rsui-warn);background:color-mix(in srgb,var(--rsui-warn) 10%,var(--rsui-paper))}
+html[data-theme] .rsmb-dialog .rsmb-stale{color:var(--rsui-warn)}
+html[data-theme] .rsmb-dialog .rsmb-loading{background:color-mix(in srgb,var(--rsui-canvas) 96%,transparent)}
+html[data-theme] .rsmb-dialog .rsmb-image-placeholder{background:var(--rsui-soft);color:var(--rsui-muted)}
+html[data-theme] .rsmb-dialog .rsmb-history-summary{color:var(--rsui-gold)}
+html[data-theme] .rsmb-dialog .rsmb-history-warning{color:var(--rsui-warn)}
+html[data-theme] .rsmb-dialog :is(.rsmb-history-event,.rsmb-history-date){background:var(--rsui-soft)}
+/* Upcoming launch and landing: do not force a navy panel in light mode. */
+html[data-theme] :is(#globalLaunchDialog,#globalLandingDialog){
+ --bg:var(--rsui-canvas);--bg2:var(--rsui-paper);--panel-solid:var(--rsui-paper);
+ --text:var(--rsui-ink);--muted:var(--rsui-muted);--line:var(--rsui-line);
+ --accent:var(--rsui-primary);--accent-tx:var(--rsui-primary);--green:var(--rsui-green);
+ --amber:var(--rsui-warn);--rose:var(--rsui-error);
+ --lm-bg:var(--rsui-canvas);--lm-panel:var(--rsui-paper);--lm-panel-2:var(--rsui-soft);
+ --lm-line:var(--rsui-line);--lm-text:var(--rsui-ink);--lm-muted:var(--rsui-muted);
+ --lm-gold:var(--rsui-gold);--lm-cyan:var(--rsui-primary);--lm-green:var(--rsui-green);
+ background:var(--rsui-canvas);color:var(--rsui-ink);border-color:var(--rsui-line);
+}
+html[data-theme] .launch-mission-dialog .global-launch-head{background:linear-gradient(112deg,var(--rsui-paper),var(--rsui-soft));border-color:var(--rsui-line)}
+html[data-theme] .launch-mission-dialog .global-launch-content{background:var(--rsui-canvas)}
+html[data-theme] .launch-mission-dialog :is(.global-launch-filter-panel,.global-launch-results-panel){background:var(--rsui-paper);border-color:var(--rsui-line);box-shadow:none}
+html[data-theme] .launch-mission-dialog :is(.global-launch-head h2,.global-launch-results-head h3,.launch-mission-panel-label,.global-launch-filter-block h3,.global-launch-country-head h3,.launch-mission-period-index,.global-launch-card-title strong,.global-launch-card-fields>span,.global-launch-card-meta>span,.global-launch-card-countries bdi){color:var(--rsui-ink)}
+html[data-theme] .launch-mission-dialog :is(.global-launch-head p,.global-launch-feed-state,.global-launch-basis-note,.global-launch-country-count,.global-launch-country-help,.global-launch-country-empty,.global-launch-card-fields small,.global-launch-card-meta small,.global-launch-card-date small,.global-launch-card-countries,.launch-mission-period-label,.launch-mission-quick-label,.global-launch-results-head small,.global-launch-country-option small,.event-display-coverage-note,.launch-mission-feed-code,.launch-mission-overline-code){color:var(--rsui-muted)}
+html[data-theme] .launch-mission-dialog :is(.global-launch-eyebrow,.launch-mission-panel-number,.launch-mission-feed-label,.global-launch-card-date,.launch-mission-card-index,.global-launch-result-count){color:var(--rsui-gold)}
+html[data-theme] .launch-mission-dialog :is(.global-launch-close,.global-launch-select,.global-launch-all-btn,.global-launch-period,.launch-mission-quick-countries button,.global-launch-country-search,.global-launch-country-option,.global-launch-selected-chip,.global-launch-reload,.launch-mission-country-toggle,.event-display-reset){background:var(--rsui-soft);color:var(--rsui-ink);border-color:var(--rsui-line)}
+html[data-theme] .launch-mission-dialog :is(.global-launch-country-options,.global-launch-results-head,.launch-mission-filter-summary,.event-display-info-strip,.global-launch-card,.global-launch-card:hover){background:var(--rsui-soft);color:var(--rsui-ink);border-color:var(--rsui-line)}
+html[data-theme] .launch-mission-dialog .global-launch-country-options{background:var(--rsui-paper)}
+html[data-theme] .launch-mission-dialog .global-launch-card:hover{border-color:var(--rsui-primary)}
+html[data-theme] .launch-mission-dialog .global-launch-period.is-active{background:color-mix(in srgb,var(--rsui-primary) 12%,var(--rsui-paper));color:var(--rsui-ink);border-color:var(--rsui-primary);box-shadow:none}
+html[data-theme] .launch-mission-dialog .launch-mission-period-index small{color:var(--rsui-gold)}
+html[data-theme] .launch-mission-dialog .global-launch-period.is-active .launch-mission-period-label{color:var(--rsui-primary)}
+html[data-theme] .launch-mission-dialog :is(.global-launch-all-btn.is-active,.launch-mission-quick-countries button.is-selected,.global-launch-country-option.is-selected){background:color-mix(in srgb,var(--rsui-primary) 13%,var(--rsui-paper));color:var(--rsui-primary);border-color:var(--rsui-primary)}
+html[data-theme] .launch-mission-dialog .global-launch-results-head{background:var(--rsui-paper)}
+html[data-theme] .launch-mission-dialog .global-launch-result-count{background:color-mix(in srgb,var(--rsui-gold) 10%,var(--rsui-paper))}
+html[data-theme] .launch-mission-dialog .global-launch-status.is-confirmed{color:var(--rsui-green);border-color:var(--rsui-green)}
+html[data-theme] .launch-mission-dialog .global-launch-status.is-tentative{color:var(--rsui-warn);border-color:var(--rsui-warn)}
+html[data-theme] .launch-mission-dialog :is(.global-launch-status.is-hold,.global-launch-status.is-cancelled){color:var(--rsui-error);border-color:var(--rsui-error)}
+html[data-theme] .launch-mission-dialog .global-launch-feed-state.is-ready{color:var(--rsui-green)}
+html[data-theme] .launch-mission-dialog :is(.global-launch-feed-state.is-stale,.global-launch-feed-state.is-error){color:var(--rsui-warn)}
+html[data-theme] .launch-mission-dialog .global-launch-feed-state.is-loading{color:var(--rsui-primary)}
+html[data-theme] .launch-mission-dialog .global-launch-country-option.is-selected .global-launch-country-check{background:var(--rsui-primary);border-color:var(--rsui-primary);color:var(--rsui-primary-ink)}
+html[data-theme] .launch-mission-dialog .global-launch-card-date{color:var(--rsui-gold)}
+html[data-theme] .launch-mission-dialog .global-launch-card-title strong{color:var(--rsui-ink)}
+html[data-theme] .launch-mission-dialog .event-display-info-strip{color:var(--rsui-ink);border-color:var(--rsui-line)}
+html[data-theme] .launch-mission-dialog .event-display-clock-note{color:var(--rsui-ink);border-color:var(--rsui-primary)}
+html[data-theme] .launch-mission-dialog .event-display-freshness{background:var(--rsui-paper);border-color:var(--rsui-line);color:var(--rsui-muted)}
+html[data-theme] .launch-mission-dialog .event-display-freshness.is-fresh{color:var(--rsui-green)}
+html[data-theme] .launch-mission-dialog :is(.event-display-freshness.is-stale,.event-display-freshness.is-invalid){color:var(--rsui-warn)}
+html[data-theme] .launch-mission-dialog .global-launch-head .launch-mission-head-tags span{background:var(--rsui-soft);color:var(--rsui-muted);border-color:var(--rsui-line)}
+html[data-theme] .launch-mission-dialog .global-launch-country-check{border-color:var(--rsui-line);color:var(--rsui-primary)}
+html[data-theme] .launch-mission-dialog .launch-mission-mobile-results{background:var(--rsui-primary);color:var(--rsui-primary-ink)}
+html[data-theme] .launch-mission-dialog .global-launch-close:hover{background:var(--rsui-soft);color:var(--rsui-ink);border-color:var(--rsui-primary)}
+html[data-theme] .launch-mission-dialog .global-launch-reload:hover{background:var(--rsui-soft);color:var(--rsui-primary);border-color:var(--rsui-primary)}
+/* landing-specific V21 overrides were stronger than generic launch selectors */
+html[data-theme] #globalLandingDialog.raspehr-landing-parity{background:var(--rsui-canvas);color:var(--rsui-ink)}
+html[data-theme] #globalLandingDialog.raspehr-landing-parity .global-launch-head{background:linear-gradient(112deg,var(--rsui-paper),var(--rsui-soft))}
+html[data-theme] #globalLandingDialog.raspehr-landing-parity .global-launch-country-search{background:var(--rsui-soft);color:var(--rsui-ink);border-color:var(--rsui-line)}
+html[data-theme] #globalLandingDialog.raspehr-landing-parity .global-launch-country-search::placeholder{color:var(--rsui-muted)}
+html[data-theme] #globalLandingDialog.raspehr-landing-parity .global-launch-period{color:var(--rsui-ink)}
+html[data-theme] #globalLandingDialog.raspehr-landing-parity .global-launch-period::before{color:var(--rsui-primary)}
+html[data-theme] #globalLandingDialog.raspehr-landing-parity .global-launch-period.is-active{color:var(--rsui-primary)}
+html[data-theme] #globalLandingDialog.raspehr-landing-parity .global-launch-result-count{color:var(--rsui-primary)}
+html[data-theme] #globalLandingDialog :is(.global-landing-card-details>summary,.global-landing-details-chevron){color:var(--rsui-primary)}
+html[data-theme] #globalLandingDialog .global-landing-detail-item small{color:var(--rsui-muted)}
+html[data-theme] #globalLandingDialog :is(.global-landing-detail-item p,.global-landing-detail-item bdi){color:var(--rsui-ink)}
+/* Preserve current panel geometry; only harmonize corner treatments in compact layouts. */
+@media(max-width:760px){
+  html[data-theme] :is(.rsmb-dialog,.launch-mission-dialog,.rsc-dialog,.rsis-dialog,.rsif-dialog,.rsrel-dialog){border-radius:12px}
+  html[data-theme] .launch-mission-dialog .global-launch-head{background:var(--rsui-paper)}
+}
+@media(prefers-reduced-motion:reduce){
+ html[data-theme] :is(.rsmb-dialog,.launch-mission-dialog,.rsc-dialog,.rsis-dialog,.rsif-dialog,.rsrel-dialog) *{scroll-behavior:auto;transition-duration:.01ms}
+}
+
+html[data-theme] .launch-mission-dialog .global-launch-country-search::placeholder{color:var(--rsui-muted)}
+html[data-theme] .rsmb-dialog .rsmb-history-event::before{background:var(--rsui-soft)}
+
+/* Light-on-light exceptions in the historical event-room stylesheet. */
+html[data-theme] .launch-mission-dialog :is(.global-launch-filter-block label,.global-launch-country-basis-label,.global-launch-results-head .launch-mission-panel-label){color:var(--rsui-ink)}
+html[data-theme] .launch-mission-dialog :is(.global-launch-country-options,.launch-mission-search-wrap){color:var(--rsui-muted)}
+/* The older event-parity sheet set color-scheme:dark with ID specificity. */
+html[data-theme="light"] :is(#globalLaunchDialog,#globalLandingDialog){color-scheme:light}
+html[data-theme="navy"] :is(#globalLaunchDialog,#globalLandingDialog){color-scheme:dark}

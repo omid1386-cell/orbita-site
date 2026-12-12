@@ -58,7 +58,10 @@ test('main application exposes an operational tab and loads module in both conte
  const index=fs.readFileSync(path.join(root,'index.html'),'utf8');
  assert.ok(app.includes("switchSiteTab(\\'operations\\', this)"));
  assert.ok(app.includes('id="siteTabOperations"'));
- assert.ok(app.includes('$("#siteTabOperations").classList.add("active")'));
+ // Stage F unifies the site tabs, including operations, through one selection map.
+ assert.ok(app.includes("operations:'siteTabOperations'"));
+ assert.ok(app.includes("target.classList.add('active')"));
+ assert.ok(app.includes("target.style.removeProperty('display')"));
  assert.equal((index.match(/raspehr-launch-operations-v214\.js/g)||[]).length,2);
  assert.equal((index.match(/raspehr-launch-operations-v214\.css/g)||[]).length,2);
 });

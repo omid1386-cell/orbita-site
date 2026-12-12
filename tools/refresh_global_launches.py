@@ -21,6 +21,7 @@ from pathlib import Path
 import tempfile
 import urllib.parse
 import urllib.request
+from ll2_http import fetch_json
 
 from ll2_compat import API_ROOT
 from ll2_country import country_code
@@ -41,9 +42,7 @@ def utcnow():
 
 
 def fetch(url):
-    req = urllib.request.Request(url, headers={'Accept': 'application/json', 'User-Agent': UA})
-    with urllib.request.urlopen(req, timeout=35) as response:
-        return json.load(response)
+    return fetch_json(url, user_agent=UA, timeout=35)
 
 
 def _obj(value):

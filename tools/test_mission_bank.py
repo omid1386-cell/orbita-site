@@ -18,8 +18,13 @@ class MissionBankTests(unittest.TestCase):
         self.assertEqual(counts['missions'],88)
         self.assertEqual(counts['historical_launches'],363)
         self.assertEqual(counts['historical_source_rows'],364)
-        self.assertEqual(counts['scheduled_unique'],140)
-        self.assertEqual(counts['total'],591)
+        # The global 120-day snapshot is refreshed regularly: its number of
+        # distinct scheduled launches cannot be a frozen fixture count.
+        scheduled = [r for r in self.rows if r['kind'] == 'scheduled_launch']
+        self.assertGreater(len(scheduled), 0)
+        self.assertEqual(counts['scheduled_unique'], len(scheduled))
+        self.assertEqual(counts['total'], len(self.rows))
+        self.assertEqual(counts['total'], counts['missions'] + counts['historical_launches'] + counts['scheduled_unique'])
 
     def test_stable_unique_ids(self):
         ids = [r['id'] for r in self.rows]

@@ -14,24 +14,29 @@ jobs:
   refresh-global:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      PYTHONUNBUFFERED: "1"
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           persist-credentials: true
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Offline regression and LL2 pagination tests
         run: |
           python -m unittest discover -s tools -p 'test_global_launches.py' -v
           python -m unittest discover -s tools -p 'test_live_source_contract.py' -v
+          python -m unittest discover -s tools -p 'test_refresh_stage_g.py' -v
           node tests/upcoming_global.test.cjs
           node tests/upcoming-launch-filters.test.cjs
           node tests/upcoming-launch-ui.test.cjs
       - name: Fetch and validate all upcoming launches within 120 days
         run: python tools/refresh_global_launches.py --apply
+      - name: Confirm validated snapshot timestamp and schema
+        run: python tools/refresh_health.py --kind launches --max-age-hours 2 --strict
       - name: Validate published global snapshot
         run: |
           node tests/upcoming_global.test.cjs
@@ -72,14 +77,10 @@ jobs:
             echo '- Failure guard: previous successful snapshot preserved on any incomplete API response'
           } >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Explain last successful snapshot and next action on failure
+      - name: Report current snapshot age even if refresh failed
+        if: always()
+        run: python tools/refresh_health.py --kind launches --max-age-hours 24
+      - name: Fail with explicit stale-feed instruction
         if: failure()
         run: |
-          echo '::error title=RASPEHR stale launch feed::Refresh failed. Old validated data preserved; inspect failed step logs. Retry workflow_dispatch only after correcting the error.'
-          python - <<'PYLAND'
-          import json
-          from pathlib import Path
-          p=Path('data/upcoming_global.json')
-          d=json.loads(p.read_text())
-          print('Last validated launch snapshot:', d.get('updated_utc'))
-          PYLAND
+          echo '::error title=RASPEHR launches refresh failed::Inspect the FIRST failed step. A stale JSON snapshot is retained until new source data passes every gate; HTTP 429 means the shared free LL2 quota is exhausted.'

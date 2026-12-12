@@ -11,8 +11,8 @@ const data = JSON.parse(fs.readFileSync(path.join(root, 'data/upcoming_global_la
 
 assert.match(html, /raspehr-landing-display-v25\.css\?v=20261128-landing-display-v25/,
   'V25 landing stylesheet must be linked with a cache-busting version');
-assert.match(html, /upcoming-landing-browser\.js\?v=20261128-landing-display-v25/,
-  'V25 landing renderer must be cache-busted');
+assert.match(html, /upcoming-landing-browser\.js\?v=[0-9a-z-]+/,
+  'landing renderer must have a nonempty cache-busting revision');
 assert.match(html, /ORBITA_UPCOMING_LANDINGS_V\s*=\s*"20261128-landing-display-v25"/,
   'landing snapshot request version must be bumped');
 

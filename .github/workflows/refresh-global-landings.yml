@@ -9,23 +9,26 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: orbita-global-landings
+  group: raspehr-mission-data-refresh
   cancel-in-progress: false
 jobs:
   refresh-global-landings:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      PYTHONUNBUFFERED: "1"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: true
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Offline logic, UI and regression tests
         run: |
           python -m unittest discover -s tools -p 'test_global_landings.py' -v
           python -m unittest discover -s tools -p 'test_live_source_contract.py' -v
+          python -m unittest discover -s tools -p 'test_refresh_stage_g.py' -v
           node tests/upcoming-landing-filters.test.cjs
           node tests/upcoming-landing-ui.test.cjs
           node tests/upcoming-launch-filters.test.cjs
@@ -33,6 +36,8 @@ jobs:
           node tests/upcoming_landings.test.cjs
       - name: Fetch LL2 landing index and upcoming landing attempts
         run: python tools/refresh_global_landings.py --apply
+      - name: Confirm validated snapshot timestamp and schema
+        run: python tools/refresh_health.py --kind landings --max-age-hours 2 --strict
       - name: Validate saved landing snapshot schema and current filters
         run: |
           node tests/upcoming-landing-ui.test.cjs
@@ -59,14 +64,10 @@ jobs:
             echo '- Previous successful JSON snapshot remains intact on failure.'
           } >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Explain last successful snapshot and next action on failure
+      - name: Report current snapshot age even if refresh failed
+        if: always()
+        run: python tools/refresh_health.py --kind landings --max-age-hours 24
+      - name: Fail with explicit stale-feed instruction
         if: failure()
         run: |
-          echo '::error title=RASPEHR stale landing feed::Refresh failed. Old validated data preserved; inspect failed step logs. Retry workflow_dispatch after correcting the error.'
-          python - <<'PYLAND'
-          import json
-          from pathlib import Path
-          p=Path('data/upcoming_global_landings.json')
-          d=json.loads(p.read_text())
-          print('Last validated landing snapshot:', d.get('updated_utc'))
-          PYLAND
+          echo '::error title=RASPEHR landings refresh failed::Inspect the FIRST failed step. A stale JSON snapshot is retained until new source data passes every gate; HTTP 429 means the shared free LL2 quota is exhausted.'

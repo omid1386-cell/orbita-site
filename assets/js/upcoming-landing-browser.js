@@ -24,6 +24,7 @@
     aliases: {},
     countryByCode: {},
     dataPromise: null,
+    lastClientFetchAt: 0,
     countriesPromise: null,
     loading: false,
     error: "",
@@ -162,8 +163,10 @@
     return state.countriesPromise;
   }
 
+  // Recheck local published JSON when reopening a long-lived tab. This is
+  // NOT a direct LL2 live request and does not substitute for CI refresh.
   function loadLandingData(force) {
-    if (state.data && !force) return Promise.resolve(state.data);
+    if (state.data && !force && Date.now() - state.lastClientFetchAt < 30 * 60 * 1000) return Promise.resolve(state.data);
     if (state.dataPromise) return state.dataPromise;
     state.loading = true;
     state.error = "";
@@ -176,6 +179,7 @@
           throw new Error("Invalid global landing snapshot");
         }
         state.data = doc;
+        state.lastClientFetchAt = Date.now();
         state.loading = false;
         state.error = "";
         state.refreshError = "";
@@ -402,7 +406,7 @@
     if (!dialog.open) dialog.showModal();
     renderChrome();
     if (!state.countriesPromise) loadCountries().then(renderChrome);
-    if (!state.data && !state.dataPromise) loadLandingData(!!state.error);
+    if (!state.dataPromise) loadLandingData(!!state.error);
   }
 
   openButton.addEventListener("click", openDialog);
