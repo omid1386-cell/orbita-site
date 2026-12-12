@@ -13,7 +13,7 @@
  const COMPANY_CATEGORIES=new Set(['launch','propulsion','agency','satmaker','components','payloads','ground_services','inspace_services','university_space','test_facility','ground_station','mission_control']);
  const DATA_VERSION='20261128-stage1-data-v1';
  const COMPANY_VERSION='20261128-stage1-companies-v1';
- const COUNTRY_FAST_URL='../data/country_profile_fast_v1.json?v=20261128-stage1';
+ const COUNTRY_FAST_URL='../data/country_profile_fast_v1.json?v=20261212-v259-country-logo';
  let selected=null,catalog=null,ready=false,loading=false,pending=null,sequence=0,previousFocus=null;
  let warmTimer=0,warmIdle=false,warmToken=0,frameStartedAt=0,frameReadyAt=0,lastOpenAt=0,lastOpenedAt=0,lastOpenMs=null;
  const recordPromises=new Map(),recordCache=new Map(),datasetPromises=new Map(),datasetCache=new Map(),urlPromises=new Map();

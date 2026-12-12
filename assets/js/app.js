@@ -3876,6 +3876,9 @@
     h += '</div>';
     var statsScopeText = isFa ? (o.stats_scope_fa || "") : (isAr ? (safeArabic(o.stats_scope_ar, "") || safeEnglish(o.stats_scope_en, "")) : (o.stats_scope_en || ""));
     if (statsScopeText) h += '<div class="site-stats-scope" style="margin-top:6px; padding:7px 9px; border-inline-start:3px solid var(--accent); color:var(--muted); font-size:10px; line-height:1.5;">' + esc(statsScopeText) + '</div>';
+    var countSources = Array.isArray(o.stats_count_query_sources) ? o.stats_count_query_sources : [];
+    h += '<div class="raspehr-stats-provenance"><b>'+stxt('تاریخ مبنای آمار','Statistics as of','تاريخ البيانات')+':</b> '+esc(o.stats_asof || stxt('ثبت نشده','Not recorded','غير مسجل'))+
+      ' · <b>'+stxt('منبع شمارش','Count source','مصدر الإحصاء')+':</b> '+ (countSources.length ? countSources.map(function(ref,i){return '<a href="'+esc(ref.total_query_url)+'" target="_blank" rel="noopener noreferrer">'+stxt('پرس‌وجوی منبع','Source query','استعلام المصدر')+' '+(i+1)+'</a>';}).join('، ') : stxt('ثبت نشده','Not recorded','غير مسجل'))+'</div>';
 
     var years = Object.keys(yearCounts).sort();
     var maxVal = 1;
@@ -5886,6 +5889,8 @@
     h += '</div></div>';
     var statsScopeArabic = arabicText(stats.scope_ar) || safeEnglish(stats.scope_en, "");
     if (statsScopeArabic) h += '<div style="margin-top:6px; padding:7px 9px; border-inline-start:3px solid var(--accent); color:var(--muted); font-size:10px; line-height:1.5;">' + esc(statsScopeArabic) + '</div>';
+    h += '<div class="raspehr-stats-provenance"><b>مصدر الإحصاءات:</b> ' + (stats.source_url && /^https:\/\//.test(stats.source_url) ? '<a href="'+esc(stats.source_url)+'" target="_blank" rel="noopener noreferrer">المصدر الأصلي ↗</a>' : 'غير مسجل') +
+      ' · <b>تاريخ البيانات:</b> ' + esc(stats.as_of || 'غير مسجل') + '</div>';
 
     if (Array.isArray(o.launch_sources) && o.launch_sources.length) {
       h += '<div style="background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-top:8px;font-size:10px;">';
@@ -6278,6 +6283,9 @@
       h += '</div></div>';
       var statsScopeText = isFa ? (stats.scope_fa || stats.scope_en || "") : (stats.scope_en || stats.scope_fa || "");
       if (statsScopeText) h += '<div style="margin-top:6px; padding:7px 9px; border-inline-start:3px solid var(--accent); color:var(--muted); font-size:10px; line-height:1.5;">' + esc(statsScopeText) + '</div>';
+      h += '<div class="raspehr-stats-provenance">' + (isFa ? '<b>منبع آمار:</b> ' : '<b>Statistics source:</b> ') +
+        (stats.source_url && /^https:\/\//.test(stats.source_url) ? '<a href="'+esc(stats.source_url)+'" target="_blank" rel="noopener noreferrer">'+(isFa?'مشاهده منبع':'Open source')+' ↗</a>' : (isFa?'ثبت نشده':'Not recorded')) +
+        ' · <b>'+(isFa?'تاریخ مبنای آمار:':'Data as of:')+'</b> '+esc(stats.as_of || (isFa?'ثبت نشده':'Not recorded')) + '</div>';
 
       if (Array.isArray(o.launch_sources) && o.launch_sources.length) {
         h += '<div style="background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-top:8px;font-size:10px;">';
@@ -10899,7 +10907,7 @@
     var isFourteen = o.orbita_release_note && o.orbita_release_note.batch === 'RASPEHR_14_STEP5';
     var brandIdentifier = String(o.brand_text_identifier || '').slice(0, 8);
     var logoFallbackSvg = fallbackLogoDataUri("🧩", "#38bdf8");
-    var logoBg = o.logo_bg === "light" ? "#fff" : "var(--panel-solid)";
+    var logoBg = o.logo_bg === "light" ? "#fff" : (o.logo_bg === "dark" ? "#102637" : "var(--panel-solid)");
     var headerLogo = o.logo ? '<img class="verified-profile-logo" style="background:' + logoBg + ';" src="'+esc(o.logo)+'" alt="'+esc(name(o))+'"'+logoZoomAttrs(name(o))+fallbackImageErrorAttribute(logoFallbackSvg)+' loading="eager" />' :
       (isFourteen && brandIdentifier ? '<span class="verified-brand-identifier" aria-label="'+esc(o.en)+'">'+esc(brandIdentifier)+'</span>' : '<span class="verified-profile-logo-placeholder">◈</span>');
     html += '<header class="verified-profile-head"><div class="verified-profile-logo-wrap" style="background:' + logoBg + ';">' +
@@ -11998,7 +12006,7 @@
   function loadCountryProfileFastData() {
     if (countryProfileFastData) return Promise.resolve(true);
     if (countryProfileFastPromise) return countryProfileFastPromise;
-    countryProfileFastPromise = fetch('data/country_profile_fast_v1.json?v=20261128-stage1')
+    countryProfileFastPromise = fetch('data/country_profile_fast_v1.json?v=20261212-v259-country-logo')
       .then(function(r) { if (!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
       .then(function(data) {
         if (!data || data.schema_version !== 1 ||
@@ -12142,6 +12150,7 @@
     });},
     countries:function(){return insightCandidates();},
     stats:function(country,countryFa){return insightForCountry(country,countryFa);},
+    source:function(){return countryProfileFastData ? 'data/country_profile_fast_v1.json' : 'فایل‌های داده دسته‌بندی‌شده رسپهر (fallback)';},
     records:function(country,countryFa,category){
       var d=insightForCountry(country,countryFa),rows=category==='site'||category==='recovery'?d.records[category]:
         d.records.companies.filter(function(row){return companyBelongsToCategory(row,category);});
@@ -12149,6 +12158,7 @@
         id:String(row.id||''),kind:category==='site'||category==='recovery'?category:'company',category:category,
         name:LANG==='fa'?(row.fa||row.en||row.id):LANG==='ar'?(row.ar||row.en||row.fa||row.id):(row.en||row.fa||row.id),
         city:LANG==='fa'?(row.city_fa||row.city||''):(row.city||row.city_fa||''),
+        website:(typeof row.site==='string' && /^https?:\/\//i.test(row.site))?row.site:'',
         hasCoords:row.lat!=null&&row.lon!=null&&Number.isFinite(Number(row.lat))&&Number.isFinite(Number(row.lon))
       };});
     },
@@ -12159,7 +12169,7 @@
   };
   var BOOT_LOADERS = {
     sites: function () {
-      return loadLayer("sites", "data/sites.json?v=" + (window.ORBITA_V || "1"), function (j) { DATA.sites = j; });
+      return loadLayer("sites", "data/sites.json?v=" + (window.ORBITA_V || "1") + "-v259-stats", function (j) { DATA.sites = j; });
     },
     recoveries: function () {
       return loadLayer("recoveries", "data/recovery_sites.json", function (j) {

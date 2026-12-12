@@ -44,10 +44,24 @@ def main():
         except Exception as e:
             print('  ⛔ %s: %s — این نوبت رد شد' % (s['id'], e))
             break
+        # Preserve query provenance for future incremental updates. These
+        # are reproducible lookup URLs, not independent proof of the count.
+        sources = []
+        for qp in queries:
+            endpoint = 'https://ll.thespacedevs.com/2.3.0/launches/previous/?%s' % qp
+            sources.append({
+                'total_query_url': endpoint + '&limit=1&format=json',
+                'successful_query_url': endpoint + '&status__ids=3&limit=1&format=json'
+            })
         s['stats_total'] = total
         s['stats_success'] = succ
         s['stats_fail'] = total - succ
         s['stats_asof'] = today
+        s['stats_count_query_sources'] = sources
+        s['stats_count_source_note_fa'] = (
+            'پیوندهای پرس‌وجوی شمارش ثبت شده‌اند؛ شمارِ ذخیره‌شده '
+            'ممکن است با پاسخ کنونی منبع تفاوت داشته باشد.'
+        )
         done.append((s['id'], total, succ))
         print('  ✓ %-16s کل=%d موفق=%d' % (s['id'], total, succ))
     if not done:

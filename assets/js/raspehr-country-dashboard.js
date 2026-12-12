@@ -10,7 +10,7 @@
   'use strict';
   var dict = {
     fa: {
-      eyebrow:'تصویر آماری صنعت فضایی', title:'داشبورد کشور', unique:'موجودیت یکتا', companies:'شرکت و سازمان', sites:'پایگاه پرتاب', recoveries:'محل فرود و بازیابی',
+      eyebrow:'تصویر آماری صنعت فضایی', title:'داشبورد کشور', unique:'مجموع موارد ثبت‌شده', companies:'شرکت و سازمان', sites:'پایگاه پرتاب', recoveries:'محل فرود و بازیابی',
       groups:'ترکیب رکوردهای یکتا', companyLegend:'شرکت‌ها و سازمان‌ها', siteLegend:'پایگاه‌ها', recoveryLegend:'مکان‌های بازیابی',
       distribution:'توزیع رکوردها در ۱۴ حوزه', note:'آمار فقط بر اساس رکوردهای ثبت‌شده در رسپهر محاسبه شده است؛ نشان‌دهنده کل صنعت فضایی این کشور نیست.',
       overlap:'یک بازیگر می‌تواند در چند حوزه فعالیت کند؛ مجموع ستون‌های حوزه‌ها لزوماً با شمار موجودیت‌های یکتا برابر نیست.',
@@ -18,7 +18,7 @@
       more:'مشاهده همه حوزه‌ها', less:'حوزه‌های دیگر', open:'مشاهده فهرست', loading:'در حال محاسبه آمار کشور از بانک اطلاعاتی رسپهر…', none:'هیچ رکورد ثبت‌شده‌ای برای این بخش وجود ندارد.', partial:'برخی فایل‌های داده بارگذاری نشده‌اند. آمار این کشور موقتاً ناقص است.'
     },
     en: {
-      eyebrow:'National space sector overview', title:'Country dashboard', unique:'Unique records', companies:'Companies & agencies', sites:'Launch sites', recoveries:'Landing & recovery',
+      eyebrow:'National space sector overview', title:'Country dashboard', unique:'Registered records', companies:'Companies & agencies', sites:'Launch sites', recoveries:'Landing & recovery',
       groups:'Unique-record composition', companyLegend:'Companies & agencies', siteLegend:'Launch sites', recoveryLegend:'Recovery locations',
       distribution:'Records across 14 areas', note:'Counts reflect records in the RASPEHR dataset, not a complete census of this country’s space sector.',
       overlap:'A single entity may appear in several areas. Summing category counts can exceed the unique-record total.',
@@ -26,7 +26,7 @@
       more:'Show all areas', less:'Other areas', open:'Open records', loading:'Calculating national counts from the RASPEHR database…', none:'No registered records in this area.', partial:'Some datasets could not be loaded. This country summary is partial.'
     },
     ar: {
-      eyebrow:'ملخص قطاع الفضاء الوطني', title:'لوحة بيانات الدولة', unique:'سجلات فريدة', companies:'شركات وهيئات', sites:'مواقع الإطلاق', recoveries:'مواقع الهبوط والاستعادة',
+      eyebrow:'ملخص قطاع الفضاء الوطني', title:'لوحة بيانات الدولة', unique:'إجمالي السجلات المسجلة', companies:'شركات وهيئات', sites:'مواقع الإطلاق', recoveries:'مواقع الهبوط والاستعادة',
       groups:'توزيع السجلات الفريدة', companyLegend:'الشركات والهيئات', siteLegend:'مواقع الإطلاق', recoveryLegend:'مواقع الاستعادة',
       distribution:'السجلات في ١٤ مجالاً', note:'تستند الأعداد إلى سجلات رسپهر فقط، وليست إحصاءً شاملاً لقطاع الفضاء في الدولة.',
       overlap:'قد يظهر الكيان الواحد في أكثر من مجال؛ لذا قد يتجاوز مجموع المجالات عدد السجلات الفريدة.',
@@ -56,12 +56,16 @@
     var cEnd=Math.min(100,cp), sEnd=Math.min(100,cp+sp);
     var ring=total?('conic-gradient(#27b9c7 0 '+cEnd+'%, #ebb40f '+cEnd+'% '+sEnd+'%, #8d9bbd '+sEnd+'% 100%)'):'conic-gradient(#304456 0 100%)';
     var country=input.country||{}, countryEn=String(country.en||''),countryFa=String(country.fa||''),countryDisplay=String(country.display||countryEn);
-    var h='<section class="raspehr-country-dashboard" aria-label="'+esc(t.title)+'" data-ready="'+(ready?'true':'false')+'" data-country-en="'+esc(countryEn)+'" data-country-fa="'+esc(countryFa)+'" data-country-display="'+esc(countryDisplay)+'" data-lang="'+lang+'">';
+    var h='<section class="raspehr-country-dashboard" aria-label="'+esc(t.title)+'" data-ready="'+(ready?'true':'false')+'" data-country-en="'+esc(countryEn)+'" data-country-fa="'+esc(countryFa)+'" data-country-display="'+esc(countryDisplay)+'" data-lang="'+lang+'" data-partial="'+(input.partial?'true':'false')+'">';
     h+='<div class="rcd-heading"><div><div class="rcd-eyebrow">'+esc(t.eyebrow)+'</div><h3>'+esc(t.title)+'</h3></div><span class="rcd-heading-icon" aria-hidden="true">▦</span></div>';
     if (!ready) {
       h+='<p class="rcd-loading" role="status" aria-live="polite">'+esc(t.loading)+'</p></section>';
       return h;
     }
+    h+='<div class="rcd-export-actions" role="group" aria-label="'+esc(lang==='fa'?'گزارش و اشتراک‌گذاری کشور':lang==='ar'?'تقرير ومشاركة الدولة':'Country report and sharing')+'">'+
+      '<button type="button" data-rcd-export-pdf><span aria-hidden="true">▤</span> '+esc(lang==='fa'?'خروجی PDF':lang==='ar'?'تصدير PDF':'Export PDF')+'</button>'+
+      '<button type="button" data-rcd-share><span aria-hidden="true">↗</span> '+esc(lang==='fa'?'اشتراک‌گذاری شناسنامه':lang==='ar'?'مشاركة الملف':'Share country dossier')+'</button></div>'+
+      '<p class="rcd-share-status" role="status" aria-live="polite" hidden></p>';
     h+='<div class="rcd-kpis">';
     [
       {key:'unique',label:t.unique,value:unique,color:'#ebb40f'},

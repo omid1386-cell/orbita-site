@@ -383,7 +383,14 @@
   "stats_fail": 2,
   "stats_asof": "2026-10-21",
   "country_ar": "الولايات المتحدة",
-  "photo_caption_ar": "منظر جوي للمنصة 39A مع صاروخ ساتورن 5 (حقبة أبولو)"
+  "photo_caption_ar": "منظر جوي للمنصة 39A مع صاروخ ساتورن 5 (حقبة أبولو)",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=87&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=87&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "ksc39b",
@@ -737,7 +744,14 @@
   "stats_fail": 1,
   "stats_asof": "2026-10-21",
   "country_ar": "الولايات المتحدة",
-  "photo_caption_ar": "صاروخ مهمة أرتميس 1 على المنصة 39B عند شروق الشمس"
+  "photo_caption_ar": "صاروخ مهمة أرتميس 1 على المنصة 39B عند شروق الشمس",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=4&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=4&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "ccsfs",
@@ -1117,7 +1131,14 @@
   "stats_fail": 81,
   "stats_asof": "2026-10-21",
   "country_ar": "الولايات المتحدة",
-  "photo_caption_ar": "منظر جوي لمجمع الإطلاق 40 في كيب كانافيرال"
+  "photo_caption_ar": "منظر جوي لمجمع الإطلاق 40 في كيب كانافيرال",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=12&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=12&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "vandenberg",
@@ -1472,7 +1493,14 @@
   "stats_fail": 71,
   "stats_asof": "2026-10-24",
   "country_ar": "الولايات المتحدة",
-  "photo_caption_ar": "منظر لمنشآت مجمع الإطلاق 4 ومنطقة الهبوط في فاندنبرغ"
+  "photo_caption_ar": "منظر لمنشآت مجمع الإطلاق 4 ومنطقة الهبوط في فاندنبرغ",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=11&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=11&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "starbase",
@@ -1849,7 +1877,14 @@
   "stats_fail": 8,
   "stats_asof": "2026-10-21",
   "country_ar": "الولايات المتحدة",
-  "photo_caption_ar": "منشآت الإطلاق في ستاربيس ببوكا تشيكا، تكساس"
+  "photo_caption_ar": "منشآت الإطلاق في ستاربيس ببوكا تشيكا، تكساس",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=143&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=143&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "wallops",
@@ -2078,7 +2113,14 @@
   "stats_fail": 10,
   "stats_asof": "2026-10-21",
   "country_ar": "الولايات المتحدة",
-  "photo_caption_ar": "صاروخ أنتاريس على منصة الإطلاق في والوبس"
+  "photo_caption_ar": "صاروخ أنتاريس على منصة الإطلاق في والوبس",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=21&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=21&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "kodiak",
@@ -2332,7 +2374,14 @@
   "stats_fail": 4,
   "stats_asof": "2026-10-21",
   "country_ar": "الولايات المتحدة",
-  "photo_caption_ar": "مبنى المعالجة والتجميع في مجمع المحيط الهادئ الفضائي، جزيرة كودياك"
+  "photo_caption_ar": "مبنى المعالجة والتجميع في مجمع المحيط الهادئ الفضائي، جزيرة كودياك",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=25&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=25&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "spaceportamerica",
@@ -2560,7 +2609,14 @@
   "stats_fail": 4,
   "stats_asof": "2026-10-21",
   "country_ar": "الولايات المتحدة",
-  "photo_caption_ar": "المحطة الرئيسية لميناء سبيسبورت أمريكا الفضائي ليلاً"
+  "photo_caption_ar": "المحطة الرئيسية لميناء سبيسبورت أمريكا الفضائي ليلاً",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=31&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=31&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "kwajalein",
@@ -2812,7 +2868,14 @@
   "stats_fail": 3,
   "stats_asof": "2026-10-21",
   "country_ar": "جزر مارشال",
-  "photo_caption_ar": "إطلاق فالكون 1 من جزيرة أومليك (2009)"
+  "photo_caption_ar": "إطلاق فالكون 1 من جزيرة أومليك (2009)",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=142&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=142&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "mahia",
@@ -3092,7 +3155,14 @@
   "stats_fail": 4,
   "stats_asof": "2026-10-24",
   "country_ar": "نيوزيلندا",
-  "photo_caption_ar": "منظر جوي لمجمع الإطلاق 1 التابع لروكيت لاب في شبه جزيرة ماهيا"
+  "photo_caption_ar": "منظر جوي لمجمع الإطلاق 1 التابع لروكيت لاب في شبه جزيرة ماهيا",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=10&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=10&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "kourou",
@@ -3496,7 +3566,14 @@
   "stats_fail": 19,
   "stats_asof": "2026-10-22",
   "country_ar": "غويانا الفرنسية",
-  "photo_caption_ar": "نقل صاروخ أريان 5 إلى منصة الإطلاق ELA-3 في كورو"
+  "photo_caption_ar": "نقل صاروخ أريان 5 إلى منصة الإطلاق ELA-3 في كورو",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=13&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=13&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "andoya",
@@ -3724,7 +3801,14 @@
   "stats_fail": 1,
   "stats_asof": "2026-10-22",
   "country_ar": "النرويج",
-  "photo_caption_ar": "منظر جوي لمنشآت ميناء أندويا الفضائي"
+  "photo_caption_ar": "منظر جوي لمنشآت ميناء أندويا الفضائي",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=161&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=161&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "esrange",
@@ -3952,7 +4036,14 @@
   "stats_fail": 0,
   "stats_asof": "2026-10-22",
   "country_ar": "السويد",
-  "photo_caption_ar": "صاروخ سبر على برج الإطلاق في إسرانج"
+  "photo_caption_ar": "صاروخ سبر على برج الإطلاق في إسرانج",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=178&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=178&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "saxavord",
@@ -4106,7 +4197,14 @@
   "stats_fail": 0,
   "stats_asof": "2026-10-22",
   "country_ar": "المملكة المتحدة",
-  "photo_caption_ar": "مدخل موقع ميناء ساكسافورد الفضائي قيد الإنشاء في جزيرة أونست"
+  "photo_caption_ar": "مدخل موقع ميناء ساكسافورد الفضائي قيد الإنشاء في جزيرة أونست",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=157&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=157&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "sutherland",
@@ -4265,7 +4363,14 @@
   ],
   "country_ar": "المملكة المتحدة",
   "photo_caption_ar": "موقع منصة الإطلاق في ساذرلاند في سهل آ مهوان (قبل الإنشاء)",
-  "coordinate_note_ar": "استُخرجت الإحداثيات من دليل الموانئ الفضائية الرسمي الصادر عن حكومة المملكة المتحدة (نسخة 2023)؛ ويمثل المؤشر الموقع العام للمشروع لا منصة إطلاق تشغيلية مؤكدة."
+  "coordinate_note_ar": "استُخرجت الإحداثيات من دليل الموانئ الفضائية الرسمي الصادر عن حكومة المملكة المتحدة (نسخة 2023)؛ ويمثل المؤشر الموقع العام للمشروع لا منصة إطلاق تشغيلية مؤكدة.",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=159&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=159&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "elarenosillo",
@@ -4443,7 +4548,14 @@
   "stats_fail": 0,
   "stats_asof": "2026-10-22",
   "country_ar": "إسبانيا",
-  "photo_caption_ar": "إطلاق ليلي لصاروخ ميورا 1 من إل أرينوسيو"
+  "photo_caption_ar": "إطلاق ليلي لصاروخ ميورا 1 من إل أرينوسيو",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=163&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=163&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "malbusca",
@@ -4927,7 +5039,14 @@
   "stats_fail": 70,
   "stats_asof": "2026-10-22",
   "country_ar": "روسيا",
-  "photo_caption_ar": "صاروخ أنغارا-1.2 على منصة الإطلاق في بليسيتسك"
+  "photo_caption_ar": "صاروخ أنغارا-1.2 على منصة الإطلاق في بليسيتسك",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=6&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=6&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "baikonur",
@@ -5331,7 +5450,14 @@
   "stats_fail": 127,
   "stats_asof": "2026-10-22",
   "country_ar": "كازاخستان (مستأجر من روسيا)",
-  "photo_caption_ar": "نصب صاروخ سويوز على منصة الإطلاق في بايكونور"
+  "photo_caption_ar": "نصب صاروخ سويوز على منصة الإطلاق في بايكونور",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=15&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=15&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "vostochny",
@@ -5559,7 +5685,14 @@
   "stats_fail": 1,
   "stats_asof": "2026-10-23",
   "country_ar": "روسيا",
-  "photo_caption_ar": "إطلاق سويوز-2.1A من فوستوتشني (1395 هـ.ش / 2016 م)"
+  "photo_caption_ar": "إطلاق سويوز-2.1A من فوستوتشني (1395 هـ.ش / 2016 م)",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=18&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=18&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "kapyar",
@@ -5787,7 +5920,14 @@
   "stats_fail": 16,
   "stats_asof": "2026-10-23",
   "country_ar": "روسيا",
-  "photo_caption_ar": "إطلاق تجريبي من ميدان كابوستين يار كما شوهد من محطة الفضاء الدولية"
+  "photo_caption_ar": "إطلاق تجريبي من ميدان كابوستين يار كما شوهد من محطة الفضاء الدولية",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=30&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=30&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "jiuquan",
@@ -6166,7 +6306,14 @@
   "stats_fail": 23,
   "stats_asof": "2026-10-24",
   "country_ar": "الصين",
-  "photo_caption_ar": "مبنى التجميع العمودي في مركز جيوتشيوان للإطلاق"
+  "photo_caption_ar": "مبنى التجميع العمودي في مركز جيوتشيوان للإطلاق",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=17&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=17&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "taiyuan",
@@ -6422,7 +6569,14 @@
   "stats_fail": 7,
   "stats_asof": "2026-10-24",
   "country_ar": "الصين",
-  "photo_caption_ar": "صورة رادارية ساتلية لمنشآت مركز تاييوان للإطلاق"
+  "photo_caption_ar": "صورة رادارية ساتلية لمنشآت مركز تاييوان للإطلاق",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=19&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=19&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "xichang",
@@ -6675,7 +6829,14 @@
   "stats_fail": 11,
   "stats_asof": "2026-10-23",
   "country_ar": "الصين",
-  "photo_caption_ar": "إطلاق ليلي لصاروخ لونغ مارش 3B من شيتشانغ"
+  "photo_caption_ar": "إطلاق ليلي لصاروخ لونغ مارش 3B من شيتشانغ",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=16&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=16&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "wenchang",
@@ -7059,7 +7220,18 @@
   "stats_scope_fa": "فقط پدهای دولتی ۱۰۱ و ۲۰۱ (پدهای ۱۷۵ و ۱۷۶ در LL2)؛ پایگاه تجاری LC-1/LC-2 جداست. برش: ۶ نوامبر ۲۰۲۶.",
   "stats_scope_ar": "المنصتان الحكوميتان 101 و201 فقط (وسادتا LL2 رقم 175 و176)؛ ويُستبعد موقع LC-1/LC-2 التجاري المنفصل. حتى 6 نوفمبر 2026.",
   "country_ar": "الصين",
-  "photo_caption_ar": "نقل صاروخ لونغ مارش 5 إلى منصة الإطلاق في ونتشانغ"
+  "photo_caption_ar": "نقل صاروخ لونغ مارش 5 إلى منصة الإطلاق في ونتشانغ",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=175&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=175&status__ids=3&limit=1&format=json"
+   },
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=176&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=176&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "haiyang",
@@ -7239,7 +7411,14 @@
   "stats_fail": 0,
   "stats_asof": "2026-10-23",
   "country_ar": "الصين",
-  "photo_caption_ar": "إطلاق بحري لصاروخ جييلونغ-3 من منصة عائمة في البحر الأصفر"
+  "photo_caption_ar": "إطلاق بحري لصاروخ جييلونغ-3 من منصة عائمة في البحر الأصفر",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=185&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=185&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "sriharikota",
@@ -7624,7 +7803,14 @@
   "stats_fail": 15,
   "stats_asof": "2026-10-23",
   "country_ar": "الهند",
-  "photo_caption_ar": "منصة الإطلاق الثانية في سريهاريكوتا مع صاروخ GSLV Mk III"
+  "photo_caption_ar": "منصة الإطلاق الثانية في سريهاريكوتا مع صاروخ GSLV Mk III",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=14&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=14&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "kulasekarapattinam",
@@ -7752,7 +7938,14 @@
   "stats_fail": 0,
   "stats_asof": "2026-10-23",
   "country_ar": "الهند",
-  "photo_caption_ar": "ساحل تيروتشيندور قرب موقع إنشاء ميناء كولاسيكاراباتينام الفضائي"
+  "photo_caption_ar": "ساحل تيروتشيندور قرب موقع إنشاء ميناء كولاسيكاراباتينام الفضائي",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=187&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=187&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "tanegashima",
@@ -8131,7 +8324,14 @@
   "stats_fail": 5,
   "stats_asof": "2026-10-24",
   "country_ar": "اليابان",
-  "photo_caption_ar": "منصات الإطلاق في تانيغاشيما على ساحل المحيط الهادئ"
+  "photo_caption_ar": "منصات الإطلاق في تانيغاشيما على ساحل المحيط الهادئ",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=26&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=26&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "uchinoura",
@@ -8359,7 +8559,14 @@
   "stats_fail": 10,
   "stats_asof": "2026-10-24",
   "country_ar": "اليابان",
-  "photo_caption_ar": "منظر لمنشآت مركز أوتشينورا الفضائي فوق التلال الساحلية"
+  "photo_caption_ar": "منظر لمنشآت مركز أوتشينورا الفضائي فوق التلال الساحلية",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=24&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=24&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "kii",
@@ -8511,7 +8718,14 @@
   "stats_fail": 3,
   "stats_asof": "2026-10-24",
   "country_ar": "اليابان",
-  "photo_caption_ar": "منظر جوي مشروح لميناء كي الفضائي قيد الإنشاء؛ موضع الإطلاق محدّد"
+  "photo_caption_ar": "منظر جوي مشروح لميناء كي الفضائي قيد الإنشاء؛ موضع الإطلاق محدّد",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=166&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=166&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "taiki",
@@ -8743,7 +8957,14 @@
   "stats_scope_fa": "فقط تلاش‌های پرواز زیرمداری MOMO؛ پرتاب مداری نیستند.",
   "stats_scope_ar": "محاولات طيران MOMO شبه المدارية فقط؛ وليست إطلاقات مدارية.",
   "country_ar": "اليابان",
-  "photo_caption_ar": "منظر جوي للمدرج ومنشآت ميناء تايكي الفضائي في هوكايدو"
+  "photo_caption_ar": "منظر جوي للمدرج ومنشآت ميناء تايكي الفضائي في هوكايدو",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=32&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=32&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "naro",
@@ -9301,7 +9522,14 @@
   "stats_fail": 4,
   "stats_asof": "2026-10-24",
   "country_ar": "كوريا الشمالية",
-  "photo_caption_ar": "صاروخ أونها-3 على برج الإطلاق في سوهاي"
+  "photo_caption_ar": "صاروخ أونها-3 على برج الإطلاق في سوهاي",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=7&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=7&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "palmachim",
@@ -9553,7 +9781,14 @@
   "stats_fail": 2,
   "stats_asof": "2026-10-24",
   "country_ar": "إسرائيل",
-  "photo_caption_ar": "إطلاق ليلي لصاروخ شافيت (مهمة أوفيك 7) من بلماحيم"
+  "photo_caption_ar": "إطلاق ليلي لصاروخ شافيت (مهمة أوفيك 7) من بلماحيم",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=4&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=4&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "imam-khomeini",
@@ -9957,7 +10192,14 @@
   "stats_fail": 9,
   "stats_asof": "2026-10-24",
   "country_ar": "إيران",
-  "photo_caption_ar": "صاروخ سيمرغ في ميناء الإمام الخميني الفضائي الوطني، سمنان"
+  "photo_caption_ar": "صاروخ سيمرغ في ميناء الإمام الخميني الفضائي الوطني، سمنان",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=2&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=2&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "shahroud",
@@ -10236,7 +10478,14 @@
   "stats_fail": 1,
   "stats_asof": "2026-10-24",
   "country_ar": "إيران",
-  "photo_caption_ar": "الإطلاق الأول لصاروخ قاصد من ميناء شاهرود الفضائي"
+  "photo_caption_ar": "الإطلاق الأول لصاروخ قاصد من ميناء شاهرود الفضائي",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=145&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=145&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "chabahar",
@@ -10861,7 +11110,14 @@
   "stats_total": 4,
   "stats_success": 1,
   "stats_fail": 3,
-  "stats_asof": "2026-11-14"
+  "stats_asof": "2026-11-14",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=150&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=150&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "woomera",
@@ -11090,7 +11346,14 @@
   "stats_total": 6,
   "stats_success": 2,
   "stats_fail": 4,
-  "stats_asof": "2026-11-15"
+  "stats_asof": "2026-11-15",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=152&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=152&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "bowen",
@@ -11242,7 +11505,14 @@
   "stats_total": 1,
   "stats_success": 0,
   "stats_fail": 1,
-  "stats_asof": "2026-11-15"
+  "stats_asof": "2026-11-15",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=181&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=181&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "arnhem",
@@ -11419,7 +11689,14 @@
   "stats_total": 3,
   "stats_success": 3,
   "stats_fail": 0,
-  "stats_asof": "2026-11-16"
+  "stats_asof": "2026-11-16",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=160&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=160&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "koonibba",
@@ -11571,7 +11848,14 @@
   "stats_total": 1,
   "stats_success": 1,
   "stats_fail": 0,
-  "stats_asof": "2026-11-16"
+  "stats_asof": "2026-11-16",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=164&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=164&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "whalersway",
@@ -11723,7 +12007,14 @@
   "stats_total": 1,
   "stats_success": 0,
   "stats_fail": 1,
-  "stats_asof": "2026-11-17"
+  "stats_asof": "2026-11-17",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=156&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=156&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "sanmarco",
@@ -11958,7 +12249,14 @@
   "stats_total": 9,
   "stats_success": 9,
   "stats_fail": 0,
-  "stats_asof": "2026-11-17"
+  "stats_asof": "2026-11-17",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=151&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=151&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "hammaguir",
@@ -12167,7 +12465,14 @@
   "stats_total": 4,
   "stats_success": 4,
   "stats_fail": 0,
-  "stats_asof": "2026-11-18"
+  "stats_asof": "2026-11-18",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=147&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=147&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "sea-launch",
@@ -12419,7 +12724,14 @@
   "stats_total": 40,
   "stats_success": 36,
   "stats_fail": 4,
-  "stats_asof": "2026-11-18"
+  "stats_asof": "2026-11-18",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=3&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=3&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "vostochny-angara",
@@ -12571,7 +12883,14 @@
   "stats_total": 5,
   "stats_success": 5,
   "stats_fail": 0,
-  "stats_asof": "2026-11-19"
+  "stats_asof": "2026-11-19",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=146&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=146&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "jeju",
@@ -13443,7 +13762,14 @@
   "stats_total": 38,
   "stats_success": 37,
   "stats_fail": 1,
-  "stats_asof": "2026-11-20"
+  "stats_asof": "2026-11-20",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=29&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=29&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "mcgregor",
@@ -14843,7 +15169,14 @@
   "stats_total": 2,
   "stats_success": 0,
   "stats_fail": 2,
-  "stats_asof": "2026-11-20"
+  "stats_asof": "2026-11-20",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=153&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=153&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "yasny",
@@ -14980,7 +15313,14 @@
   "stats_total": 10,
   "stats_success": 10,
   "stats_fail": 0,
-  "stats_asof": "2026-11-21"
+  "stats_asof": "2026-11-21",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=5&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=5&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "white-sands",
@@ -15119,7 +15459,14 @@
   "stats_total": 5,
   "stats_success": 4,
   "stats_fail": 1,
-  "stats_asof": "2026-11-21"
+  "stats_asof": "2026-11-21",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=155&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=155&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "etlaq",
@@ -15237,7 +15584,14 @@
   "stats_total": 0,
   "stats_success": 0,
   "stats_fail": 0,
-  "stats_asof": "2026-11-25"
+  "stats_asof": "2026-11-25",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=186&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=186&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "somalia-spaceport",
@@ -16035,7 +16389,18 @@
   "stats_kind": "orbital",
   "stats_scope_en": "LL2 Commercial LC-1 (pad 218: 15) plus LC-2 (pad 219: 10); 25/25/0 through 2026-11-06.",
   "stats_scope_fa": "جمع دو پد LL2: LC-1 (پد ۲۱۸: ۱۵) و LC-2 (پد ۲۱۹: ۱۰)؛ تا ۶ نوامبر ۲۰۲۶، ۲۵/۲۵/۰.",
-  "stats_scope_ar": "مجموع منصتي LL2: ‏LC-1 (الوسادة 218: 15) وLC-2 (الوسادة 219: 10)؛ حتى 6 نوفمبر 2026: ‏25/25/0."
+  "stats_scope_ar": "مجموع منصتي LL2: ‏LC-1 (الوسادة 218: 15) وLC-2 (الوسادة 219: 10)؛ حتى 6 نوفمبر 2026: ‏25/25/0.",
+  "stats_count_query_sources": [
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=218&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=218&status__ids=3&limit=1&format=json"
+   },
+   {
+    "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=219&limit=1&format=json",
+    "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=219&status__ids=3&limit=1&format=json"
+   }
+  ],
+  "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
  },
  {
   "id": "xuhai",
