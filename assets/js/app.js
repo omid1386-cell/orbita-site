@@ -2548,9 +2548,13 @@
       }).map(function(p){return p.kind==='company'?{kind:p.kind,cat:countryMapLens.category,o:p.o}:p;});
     }
     var q = (($("#mapSearch")||{}).value || "").trim().toLowerCase();
+    // Global search must not silently omit entities behind disabled layers.
+    // An active search is a temporary result view; it NEVER changes saved layer settings.
+    var searching = !!q;
     var visible = allPoints().map(function (point) {
-      if (point.kind !== "company") return filters[point.cat] ? point : null;
+      if (point.kind !== "company") return (searching || filters[point.cat]) ? point : null;
       var category = activeCompanyCategory(point.o);
+      if (!category && searching) category = companyCategoryForDisplay(point.o);
       return category ? { kind: point.kind, cat: category, o: point.o } : null;
     }).filter(Boolean);
     return visible.filter(function (p) {
@@ -11383,7 +11387,61 @@
     var d = $("#detail"); if (d) d.classList.remove("open");
     raspehrStage5LastDetail = null;
   });
-  on("#mapSearch", "input", function () { if (countryMapLens) clearCountryMapLens(false,false); clusterMode = null; renderMarkers(); renderList(); });
+  // V2.5.4: one shared global-search entry for desktop, mobile and Ctrl+K.
+  // On demand, load categories missing from the map (including disabled layers).
+  // Only search paths load full category records; default map boot remains fast.
+  var rsnavSearchIndexPromise = null;
+  var rsnavSearchIndexReady = false;
+  function rsnavSearchStatus(message) {
+    var el = $("#rsnavSearchStatus");
+    if (!el) return;
+    el.hidden = !message;
+    el.textContent = message || "";
+  }
+  function rsnavAllSearchData() {
+    if (rsnavSearchIndexReady) return Promise.resolve(true);
+    if (rsnavSearchIndexPromise) return rsnavSearchIndexPromise;
+    rsnavSearchStatus(LANG === 'fa' ? 'در حال جست‌وجو در همه دسته‌ها…' : LANG === 'ar' ? 'جارٍ تحميل جميع الفئات…' : 'Loading all map categories…');
+    var tasks = [BOOT_LOADERS.sites(), BOOT_LOADERS.recoveries()].concat(COMPANY_CATEGORY_KEYS.map(loadCompanyCategory));
+    rsnavSearchIndexPromise = Promise.allSettled(tasks).then(function (results) {
+      var complete = results.every(function (item) { return item.status === 'fulfilled' && item.value === true; });
+      rsnavSearchIndexReady = complete;
+      rsnavSearchIndexPromise = null;
+      rsnavSearchStatus(complete ? '' : (LANG === 'fa' ? 'برخی منابع بارگذاری نشدند؛ نتایج ممکن است کامل نباشند.' : LANG === 'ar' ? 'بعض المصادر غير متاحة؛ النتائج قد تكون ناقصة.' : 'Some sources failed; search results may be incomplete.'));
+      clusterMode = null;
+      renderMarkers(true);
+      renderList();
+      return complete;
+    }).catch(function (error) {
+      rsnavSearchIndexPromise = null;
+      rsnavSearchStatus(LANG === 'fa' ? 'خطا در بارگذاری برخی منابع جست‌وجو.' : 'Some search sources could not load.');
+      console.warn('[RASPEHR v254] search index',error);
+      renderList();
+      return false;
+    });
+    return rsnavSearchIndexPromise;
+  }
+  window.RASPEHR_GLOBAL_SEARCH = {
+    open: function (query) {
+      if (countryMapLens) clearCountryMapLens(false,false);
+      clusterMode = null;
+      openSide(true);
+      var input = $("#mapSearch");
+      if (input && typeof query === 'string') {
+        input.value = query;
+        renderMarkers(true);
+        renderList();
+      }
+      return rsnavAllSearchData();
+    },
+    load: rsnavAllSearchData
+  };
+  on("#mapSearch", "input", function () {
+    if (countryMapLens) clearCountryMapLens(false,false);
+    clusterMode = null;
+    renderMarkers(); renderList();
+    if (this.value.trim().length >= 2) rsnavAllSearchData();
+  });
 
   function openSide(focus) {
     var sb = $("#sidebar"), fab = $("#sideOpen");
@@ -11405,7 +11463,7 @@
   });
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") closeSide();
-    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); openSide(true); }
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); window.RASPEHR_GLOBAL_SEARCH.open(); }
   });
 
   /* jump to a launch pad on the world map; falls back to the nearest known site */

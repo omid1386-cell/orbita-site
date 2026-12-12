@@ -44,7 +44,8 @@
       'assets/css/raspehr-comparison-v250.css?v=20261211-p5c-v252',
       'assets/css/raspehr-news.css?v=20261211-package-f-v210',
       'assets/css/raspehr-launch-operations-v214.css?v=20261211-v215',
-      'assets/css/raspehr-usability-v212.css?v=20261211-v212'
+      'assets/css/raspehr-usability-v212.css?v=20261211-v212',
+      'assets/css/raspehr-navigation-v254.css?v=20261212-ux-v254'
     ];
     if (!embedded) {
       document.write('<link rel="preconnect" href="https://basemaps.cartocdn.com" crossorigin>');
@@ -85,7 +86,8 @@
       'assets/js/raspehr-infrastructure-bank-v230.js?v=20261211-p3d-v233',
       'assets/js/raspehr-industrial-search-v240.js?v=20261211-p4b-v241-p4c-v242-p4d-v243-p5b-v251',
       'assets/js/raspehr-comparison-v250.js?v=20261211-p5c-v252',
-      'assets/js/raspehr-news.js?v=20261211-package-f-v210'
+      'assets/js/raspehr-news.js?v=20261211-package-f-v210',
+      'assets/js/raspehr-navigation-v254.js?v=20261212-ux-v254'
     ];
     scripts.forEach(function (src) { document.write('<script defer src="' + src + '"><\/script>'); });
   })();
@@ -158,34 +160,28 @@
     <div><b>RASPEHR</b><small data-i18n="tagline">سامانهٔ اطلاعات هوافضا</small></div>
   </div>
 
-  <nav class="tabs">
-    <button class="tab active" data-view="map"><span data-i18n="tab_map">نقشهٔ جهانی</span></button>
-    <button class="tab rsmb-header-tab" id="raspehrMissionBankBtn" type="button"
-      aria-haspopup="dialog" aria-controls="raspehrMissionBankDialog" aria-expanded="false">
-      <span aria-hidden="true">✦</span><span class="rsmb-entry-label">بانک مأموریت‌ها</span>
-    </button>
-    <button class="tab rsrel-header-tab" id="raspehrRelationsBtn" type="button"
-      aria-haspopup="dialog" aria-controls="raspehrRelationsDialog" aria-expanded="false">
-      <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 7.3 10.8 16m5.2-8.7L13.2 16M8.4 6h7.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span class="rsrel-entry-label">شبکه ارتباطات</span>
-    </button>
-    <button class="tab rsif-header-tab" id="rsif-open" type="button"
-      aria-haspopup="dialog" aria-controls="rsif-dialog" aria-expanded="false"
-      title="بانک محدودات و زیرساخت‌های فضایی">
-      <span aria-hidden="true">▦</span><span class="rsif-entry-label">بانک زیرساخت‌ها</span>
-    </button>
-    <button class="tab rsis-header-tab" id="rsis-open" type="button"
-      aria-haspopup="dialog" aria-controls="rsis-dialog" aria-expanded="false" title="جست‌وجوی ترکیبی صنعتی" aria-label="جست‌وجوی ترکیبی صنعتی">
-      <span aria-hidden="true">⌕</span><span class="rsis-entry-label">جست‌وجوی صنعتی</span>
-    </button>
-    <button class="tab rsc-header-tab" id="rsc-open" type="button"
-      aria-haspopup="dialog" aria-controls="rsc-dialog" aria-expanded="false" title="مقایسه شرکت‌ها و پایگاه‌ها">
-      <span aria-hidden="true">⇄</span><span class="rsc-entry-label">مقایسه</span>
-    </button>
-    <button class="tab upcoming-launch-tab" id="upcomingLandingsBtn" type="button"
-      aria-haspopup="dialog" aria-controls="globalLandingDialog" aria-expanded="false">
-      <span aria-hidden="true">🛬</span><span>فرودهای پیش‌رو</span>
-    </button>
+  <!-- UX V2.5.4: original dialog triggers retain their IDs and handlers. -->
+  <nav class="tabs rsnav-desktop" id="rsnavDesktop" aria-label="بخش‌های اصلی رسپهر">
+    <button class="tab active rsnav-map-entry" data-view="map" type="button"><span data-i18n="tab_map">کاوش نقشه</span></button>
+    <div class="rsnav-group" data-rsnav-group="missions">
+      <button id="rsnavMissionsToggle" class="tab rsnav-group-trigger" type="button" aria-haspopup="true" aria-controls="rsnavMissionsMenu" aria-expanded="false">🚀 <span data-rsnav-fa="مأموریت‌ها" data-rsnav-en="Missions" data-rsnav-ar="المهمات">مأموریت‌ها</span><span aria-hidden="true" class="rsnav-caret">⌄</span></button>
+      <div id="rsnavMissionsMenu" class="rsnav-dropdown" hidden>
+        <button class="tab rsmb-header-tab rsnav-item" id="raspehrMissionBankBtn" type="button" aria-haspopup="dialog" aria-controls="raspehrMissionBankDialog" aria-expanded="false"><span aria-hidden="true">✦</span><span class="rsmb-entry-label">بانک مأموریت‌ها</span></button>
+        <button class="tab rsnav-item" id="rsnavUpcomingLaunches" type="button"><span aria-hidden="true">🚀</span><span data-rsnav-fa="پرتاب‌های پیش‌رو" data-rsnav-en="Upcoming launches" data-rsnav-ar="الإطلاقات القادمة">پرتاب‌های پیش‌رو</span></button>
+        <button class="tab upcoming-launch-tab rsnav-item" id="upcomingLandingsBtn" type="button" aria-haspopup="dialog" aria-controls="globalLandingDialog" aria-expanded="false"><span aria-hidden="true">🛬</span><span>فرودهای پیش‌رو</span></button>
+      </div>
+    </div>
+    <div class="rsnav-group" data-rsnav-group="research">
+      <button id="rsnavResearchToggle" class="tab rsnav-group-trigger" type="button" aria-haspopup="true" aria-controls="rsnavResearchMenu" aria-expanded="false">▦ <span data-rsnav-fa="ابزارهای پژوهشی" data-rsnav-en="Research tools" data-rsnav-ar="أدوات البحث">ابزارهای پژوهشی</span><span aria-hidden="true" class="rsnav-caret">⌄</span></button>
+      <div id="rsnavResearchMenu" class="rsnav-dropdown" hidden>
+        <button class="tab rsis-header-tab rsnav-item" id="rsis-open" type="button" aria-haspopup="dialog" aria-controls="rsis-dialog" aria-expanded="false" title="جست‌وجوی ترکیبی صنعتی"><span aria-hidden="true">⌕</span><span class="rsis-entry-label">جست‌وجوی صنعتی</span></button>
+        <button class="tab rsif-header-tab rsnav-item" id="rsif-open" type="button" aria-haspopup="dialog" aria-controls="rsif-dialog" aria-expanded="false" title="بانک زیرساخت‌های فضایی"><span aria-hidden="true">▦</span><span class="rsif-entry-label">بانک زیرساخت‌ها</span></button>
+        <button class="tab rsrel-header-tab rsnav-item" id="raspehrRelationsBtn" type="button" aria-haspopup="dialog" aria-controls="raspehrRelationsDialog" aria-expanded="false"><span aria-hidden="true">◎</span><span class="rsrel-entry-label">شبکه ارتباطات</span></button>
+        <button class="tab rsc-header-tab rsnav-item" id="rsc-open" type="button" aria-haspopup="dialog" aria-controls="rsc-dialog" aria-expanded="false" title="مقایسه شرکت‌ها و پایگاه‌ها"><span aria-hidden="true">⇄</span><span class="rsc-entry-label">مقایسه</span></button>
+      </div>
+    </div>
   </nav>
+  <button id="rsnavGlobalSearch" type="button" class="rsnav-search" aria-controls="sidebar" aria-label="جست‌وجوی سراسری در رسپهر" title="جست‌وجوی سراسری (Ctrl+K)"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>جست‌وجو در اطلس...</span><kbd>Ctrl K</kbd></button>
 
   <div class="topbar-actions">
     <button id="langBtn" class="ghost-btn" title="Language" data-i18n-title="change_language" aria-label="Change language">EN</button>
@@ -213,6 +209,18 @@
     </button>
   </div>
 </header>
+
+<!-- UX V2.5.4: native compact mobile navigation, independent of 14-layer control. -->
+<nav class="rsnav-mobile" id="rsnavMobile" aria-label="ناوبری تلفن همراه">
+  <button class="rsnav-mobile-item rsnav-mobile-active" type="button" data-rsnav-action="map" aria-current="page"><span aria-hidden="true">◈</span><small data-rsnav-fa="نقشه" data-rsnav-en="Map" data-rsnav-ar="الخريطة">نقشه</small></button>
+  <button class="rsnav-mobile-item" type="button" data-rsnav-action="missions" aria-controls="rsnavMissionsMenu" aria-expanded="false"><span aria-hidden="true">🚀</span><small data-rsnav-fa="مأموریت‌ها" data-rsnav-en="Missions" data-rsnav-ar="المهمات">مأموریت‌ها</small></button>
+  <button class="rsnav-mobile-item" type="button" data-rsnav-action="research" aria-controls="rsnavResearchMenu" aria-expanded="false"><span aria-hidden="true">▦</span><small data-rsnav-fa="پژوهش" data-rsnav-en="Research" data-rsnav-ar="بحث">پژوهش</small></button>
+  <button class="rsnav-mobile-item" type="button" data-rsnav-action="more" aria-controls="rsnavMoreMenu" aria-expanded="false"><span aria-hidden="true">☷</span><small data-rsnav-fa="بیشتر" data-rsnav-en="More" data-rsnav-ar="المزيد">بیشتر</small></button>
+</nav>
+<div class="rsnav-more-menu" id="rsnavMoreMenu" hidden aria-label="ابزارهای بیشتر">
+  <button type="button" data-rsnav-forward="siteGuideBtn"><span aria-hidden="true">❔</span> <span data-rsnav-fa="راهنمای استفاده" data-rsnav-en="Help and guide" data-rsnav-ar="دليل الاستخدام">راهنمای استفاده</span></button>
+  <button type="button" data-rsnav-forward="reportBtn"><span aria-hidden="true">⚑</span> <span data-rsnav-fa="گزارش ایراد" data-rsnav-en="Report an issue" data-rsnav-ar="إبلاغ عن مشكلة">گزارش ایراد</span></button>
+</div>
 
 <!-- ============ NEXT LAUNCH TICKER ============ -->
 <div id="lnchBar" class="lnch-bar" hidden>
@@ -296,6 +304,7 @@
       </div>
       <button id="sideClose" class="mini-btn" title="بستن" data-i18n-title="close">✕</button>
     </div>
+    <p id="rsnavSearchStatus" class="rsnav-search-status" role="status" aria-live="polite" hidden></p>
     <div class="list-head"><span data-i18n="results">نتایج</span> <b id="resCount">0</b></div>
     <div id="resultList" class="result-list"></div>
   </aside>
