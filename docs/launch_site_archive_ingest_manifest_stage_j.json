@@ -1,0 +1,312 @@
+{
+  "zip": "/mnt/data/پایگاه های پرتاب.zip",
+  "generated_on": "2026-12-12",
+  "origin_tag": "STAGE_J_USER_UPLOAD_2026-12-13",
+  "matched_profiles": {
+    "launch_site:launch_site:starbase": {
+      "site_fa": "استاربیس (بوکا چیکا)",
+      "site_id": "starbase",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 4
+    },
+    "launch_site:launch_site:spaceportamerica": {
+      "site_fa": "اسپیس‌پورت آمریکا",
+      "site_id": "spaceportamerica",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 4
+    },
+    "launch_site:launch_site:elarenosillo": {
+      "site_fa": "ال آرنوسیو (سدآ)",
+      "site_id": "elarenosillo",
+      "input_files": 2,
+      "new_rows_added": 2,
+      "total_rows_after": 3
+    },
+    "launch_site:launch_site:cornwall": {
+      "site_fa": "بندر فضایی کورنوال",
+      "site_id": "cornwall",
+      "input_files": 2,
+      "new_rows_added": 2,
+      "total_rows_after": 3
+    },
+    "launch_site:launch_site:pad0a": {
+      "site_fa": "سکوی 0A والوپس",
+      "site_id": "pad0a",
+      "input_files": 2,
+      "new_rows_added": 2,
+      "total_rows_after": 3
+    },
+    "launch_site:launch_site:lc36": {
+      "site_fa": "سکوی LC-36 کیپ کاناورال",
+      "site_id": "lc36",
+      "input_files": 4,
+      "new_rows_added": 4,
+      "total_rows_after": 5
+    },
+    "launch_site:launch_site:vandenberg-slc6": {
+      "site_fa": "سکوی SLC-6 ونندنبرگ",
+      "site_id": "vandenberg-slc6",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 4
+    },
+    "launch_site:launch_site:somalia-spaceport": {
+      "site_fa": "طرح پایگاه فضایی سومالی (محدوده ورشیخ)",
+      "site_id": "somalia-spaceport",
+      "input_files": 2,
+      "new_rows_added": 2,
+      "total_rows_after": 2
+    },
+    "launch_site:launch_site:kodiak": {
+      "site_fa": "مجتمع فضایی پاسیفیک، آلاسکا",
+      "site_id": "kodiak",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 4
+    },
+    "launch_site:launch_site:woomera": {
+      "site_fa": "مجتمع محدودهٔ ووومرا",
+      "site_id": "woomera",
+      "input_files": 2,
+      "new_rows_added": 2,
+      "total_rows_after": 3
+    },
+    "launch_site:launch_site:mahia": {
+      "site_fa": "مجتمع پرتاب ۱ راکت‌لب، ماهیا",
+      "site_id": "mahia",
+      "input_files": 4,
+      "new_rows_added": 4,
+      "total_rows_after": 5
+    },
+    "launch_site:launch_site:arnhem": {
+      "site_fa": "مرکز فضایی آرنهم",
+      "site_id": "arnhem",
+      "input_files": 2,
+      "new_rows_added": 2,
+      "total_rows_after": 3
+    },
+    "launch_site:launch_site:stennis": {
+      "site_fa": "مرکز فضایی استنیس ناسا",
+      "site_id": "stennis",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 4
+    },
+    "launch_site:launch_site:uchinoura": {
+      "site_fa": "مرکز فضایی اوچینورا",
+      "site_id": "uchinoura",
+      "input_files": 4,
+      "new_rows_added": 4,
+      "total_rows_after": 5
+    },
+    "launch_site:launch_site:sanmarco": {
+      "site_fa": "مرکز فضایی برولیو (سن مارکو)",
+      "site_id": "sanmarco",
+      "input_files": 2,
+      "new_rows_added": 2,
+      "total_rows_after": 3
+    },
+    "launch_site:launch_site:tanegashima": {
+      "site_fa": "مرکز فضایی تانگاشیما",
+      "site_id": "tanegashima",
+      "input_files": 4,
+      "new_rows_added": 4,
+      "total_rows_after": 5
+    },
+    "launch_site:launch_site:sriharikota": {
+      "site_fa": "مرکز فضایی ساتیش دهاوان (شار)",
+      "site_id": "sriharikota",
+      "input_files": 4,
+      "new_rows_added": 4,
+      "total_rows_after": 5
+    },
+    "launch_site:launch_site:naro": {
+      "site_fa": "مرکز فضایی نارو",
+      "site_id": "naro",
+      "input_files": 4,
+      "new_rows_added": 4,
+      "total_rows_after": 5
+    },
+    "launch_site:launch_site:ksc39a": {
+      "site_fa": "مرکز فضایی کندی، سکوی ۳۹A",
+      "site_id": "ksc39a",
+      "input_files": 2,
+      "new_rows_added": 2,
+      "total_rows_after": 3
+    },
+    "launch_site:launch_site:ksc39b": {
+      "site_fa": "مرکز فضایی کندی، سکوی ۳۹B",
+      "site_id": "ksc39b",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 4
+    },
+    "launch_site:launch_site:alcantara": {
+      "site_fa": "مرکز پرتاب آلکانترا",
+      "site_id": "alcantara",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 4
+    },
+    "launch_site:launch_site:malbusca": {
+      "site_fa": "مرکز پرتاب مالبوسکا",
+      "site_id": "malbusca",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 3
+    },
+    "launch_site:launch_site:taiyuan": {
+      "site_fa": "مرکز پرتاب ماهوارهٔ تای‌یوان",
+      "site_id": "taiyuan",
+      "input_files": 4,
+      "new_rows_added": 4,
+      "total_rows_after": 5
+    },
+    "launch_site:launch_site:jiuquan": {
+      "site_fa": "مرکز پرتاب ماهوارهٔ جیوچوان",
+      "site_id": "jiuquan",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 4
+    },
+    "launch_site:launch_site:xichang": {
+      "site_fa": "مرکز پرتاب ماهوارهٔ شی‌چانگ",
+      "site_id": "xichang",
+      "input_files": 4,
+      "new_rows_added": 4,
+      "total_rows_after": 5
+    },
+    "launch_site:launch_site:hainan-commercial": {
+      "site_fa": "پایگاه تجاری پرتاب فضایی هاینان",
+      "site_id": "hainan-commercial",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 3
+    },
+    "launch_site:launch_site:imam-khomeini": {
+      "site_fa": "پایگاه فضایی امام خمینی",
+      "site_id": "imam-khomeini",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 4
+    },
+    "launch_site:launch_site:baikonur": {
+      "site_fa": "پایگاه فضایی بایکونور",
+      "site_id": "baikonur",
+      "input_files": 5,
+      "new_rows_added": 5,
+      "total_rows_after": 6
+    },
+    "launch_site:launch_site:shahroud": {
+      "site_fa": "پایگاه فضایی شاهرود",
+      "site_id": "shahroud",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 4
+    },
+    "launch_site:launch_site:vostochny": {
+      "site_fa": "پایگاه فضایی واستوچنی",
+      "site_id": "vostochny",
+      "input_files": 4,
+      "new_rows_added": 4,
+      "total_rows_after": 5
+    },
+    "launch_site:launch_site:chabahar": {
+      "site_fa": "پایگاه فضایی چابهار",
+      "site_id": "chabahar",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 3
+    },
+    "launch_site:launch_site:kii": {
+      "site_fa": "پایگاه فضایی کی‌ای",
+      "site_id": "kii",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 4
+    },
+    "launch_site:launch_site:kourou": {
+      "site_fa": "پایگاه فضایی گویان، کورو",
+      "site_id": "kourou",
+      "input_files": 5,
+      "new_rows_added": 5,
+      "total_rows_after": 6
+    },
+    "launch_site:launch_site:bowen": {
+      "site_fa": "پایگاه مداری بووِن",
+      "site_id": "bowen",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 4
+    },
+    "launch_site:launch_site:vandenberg": {
+      "site_fa": "پایگاه نیروی فضایی ونندنبرگ",
+      "site_id": "vandenberg",
+      "input_files": 4,
+      "new_rows_added": 4,
+      "total_rows_after": 5
+    },
+    "launch_site:launch_site:ccsfs": {
+      "site_fa": "پایگاه نیروی فضایی کیپ کاناورال",
+      "site_id": "ccsfs",
+      "input_files": 4,
+      "new_rows_added": 4,
+      "total_rows_after": 5
+    },
+    "launch_site:launch_site:palmachim": {
+      "site_fa": "پایگاه هوایی پالماخیم",
+      "site_id": "palmachim",
+      "input_files": 2,
+      "new_rows_added": 2,
+      "total_rows_after": 3
+    },
+    "launch_site:launch_site:hammaguir": {
+      "site_fa": "پایگاه پرتاب حماگیر",
+      "site_id": "hammaguir",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 4
+    },
+    "launch_site:launch_site:wenchang": {
+      "site_fa": "پایگاه پرتاب فضایی ون‌چانگ",
+      "site_id": "wenchang",
+      "input_files": 4,
+      "new_rows_added": 4,
+      "total_rows_after": 5
+    },
+    "launch_site:launch_site:wallops": {
+      "site_fa": "پایگاه پروازی والوپس",
+      "site_id": "wallops",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 4
+    },
+    "launch_site:launch_site:haiyang": {
+      "site_fa": "پرتاب دریایی های‌یانگ (دریای زرد)",
+      "site_id": "haiyang",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 4
+    },
+    "launch_site:launch_site:kapyar": {
+      "site_fa": "کاپوستین یار",
+      "site_id": "kapyar",
+      "input_files": 2,
+      "new_rows_added": 2,
+      "total_rows_after": 3
+    },
+    "launch_site:launch_site:corn-ranch": {
+      "site_fa": "کورن رنچ (پایگاه شمارهٔ یک)",
+      "site_id": "corn-ranch",
+      "input_files": 3,
+      "new_rows_added": 3,
+      "total_rows_after": 4
+    }
+  },
+  "unmatched_folders": [],
+  "skipped_files": [],
+  "new_assets_written": 135,
+  "rows_added": 135
+}

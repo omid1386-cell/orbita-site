@@ -2609,6 +2609,32 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/b5c750350446a8c2cedc25aa.webp",
+        "sha256": "b5c750350446a8c2cedc25aa6b6a101a3ffcfd9f515c3f5803d851c3521c9fbd",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی کندی، سکوی ۳۹A — تصویر 2",
+        "caption_en": "مرکز فضایی کندی، سکوی ۳۹A — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "7e3f1a1f4b58980c"
+      },
+      {
+        "src": "assets/media/raspehr-unified/ad71228d7aa3e27358dab9e3.webp",
+        "sha256": "ad71228d7aa3e27358dab9e3328ddf43f0b4dfa6f1088d3af92cbb28ab0c615a",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی کندی، سکوی ۳۹A — تصویر 3",
+        "caption_en": "مرکز فضایی کندی، سکوی ۳۹A — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "1b19e49e2f4e1b37"
       }
     ],
     "launch_site:launch_site:ksc39b": [
@@ -2623,6 +2649,45 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/3c7f6dccc3e98e5550697055.webp",
+        "sha256": "3c7f6dccc3e98e5550697055d195c3bf00b41fbf965dbd1182915e6641cb6758",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی کندی، سکوی ۳۹B — تصویر 2",
+        "caption_en": "مرکز فضایی کندی، سکوی ۳۹B — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "030f171707213c1e"
+      },
+      {
+        "src": "assets/media/raspehr-unified/aaa2d1a95c392ee3c3765900.webp",
+        "sha256": "aaa2d1a95c392ee3c376590081d62def398f5e3bedca783efbb4be3354e06690",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی کندی، سکوی ۳۹B — تصویر 3",
+        "caption_en": "مرکز فضایی کندی، سکوی ۳۹B — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "03031717171b176f"
+      },
+      {
+        "src": "assets/media/raspehr-unified/7f00d8a4d9843e9c58ea3c89.webp",
+        "sha256": "7f00d8a4d9843e9c58ea3c894435427b3dc17a8f2cc0d90ad9339bcf075662d5",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی کندی، سکوی ۳۹B — تصویر 4",
+        "caption_en": "مرکز فضایی کندی، سکوی ۳۹B — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "36a5a7a762c6a463"
       }
     ],
     "launch_site:launch_site:ccsfs": [
@@ -2637,6 +2702,58 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/01dc09277ffe45d458f9e254.webp",
+        "sha256": "01dc09277ffe45d458f9e25464c736fb49114d259760307d2c3bf37ddc230b31",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه نیروی فضایی کیپ کاناورال — تصویر 2",
+        "caption_en": "پایگاه نیروی فضایی کیپ کاناورال — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "f2e8c8e2e6cc091b"
+      },
+      {
+        "src": "assets/media/raspehr-unified/19f1ff945efecc9e8b9acae0.webp",
+        "sha256": "19f1ff945efecc9e8b9acae0d1169ab2d118e6d208541931770264b391f7437a",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه نیروی فضایی کیپ کاناورال — تصویر 3",
+        "caption_en": "پایگاه نیروی فضایی کیپ کاناورال — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "6dcdc5ccd4dcdc14"
+      },
+      {
+        "src": "assets/media/raspehr-unified/230ba01cdcce96cef2687743.webp",
+        "sha256": "230ba01cdcce96cef2687743486434beb86739f967b4d6dbaa6c467a07b74570",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه نیروی فضایی کیپ کاناورال — تصویر 4",
+        "caption_en": "پایگاه نیروی فضایی کیپ کاناورال — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "01091309486c0607"
+      },
+      {
+        "src": "assets/media/raspehr-unified/43d240a8110ed2ee963c822a.webp",
+        "sha256": "43d240a8110ed2ee963c822a76bcafdba5810cc0e28c1669990541fda1c542c3",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه نیروی فضایی کیپ کاناورال — تصویر 5",
+        "caption_en": "پایگاه نیروی فضایی کیپ کاناورال — view 5",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "078737372f16172f"
       }
     ],
     "launch_site:launch_site:vandenberg": [
@@ -2651,6 +2768,58 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/39f93171596d6f05edb59eca.webp",
+        "sha256": "39f93171596d6f05edb59eca5179cd78195c9be9c886b5b006b27d5f3bf01ff7",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه نیروی فضایی ونندنبرگ — تصویر 2",
+        "caption_en": "پایگاه نیروی فضایی ونندنبرگ — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "00001814da1ffbf4"
+      },
+      {
+        "src": "assets/media/raspehr-unified/bb6d37471a4116f27af00c15.webp",
+        "sha256": "bb6d37471a4116f27af00c155e10bb50426ef2210efaf7081f55f75b9af6172b",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه نیروی فضایی ونندنبرگ — تصویر 3",
+        "caption_en": "پایگاه نیروی فضایی ونندنبرگ — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "7f6fef6fbf5f5f1b"
+      },
+      {
+        "src": "assets/media/raspehr-unified/796c18cbd0d068a0cfddb4fb.webp",
+        "sha256": "796c18cbd0d068a0cfddb4fbbdee9515c4584686c78ba0a29af5dee2e91fd561",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه نیروی فضایی ونندنبرگ — تصویر 4",
+        "caption_en": "پایگاه نیروی فضایی ونندنبرگ — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "ece9cf4f4fcfcb9c"
+      },
+      {
+        "src": "assets/media/raspehr-unified/28e7ad1fb09a791ac6fcedca.webp",
+        "sha256": "28e7ad1fb09a791ac6fcedca86cde2cefae9945c264e7dce7931ca1e0b904fba",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه نیروی فضایی ونندنبرگ — تصویر 5",
+        "caption_en": "پایگاه نیروی فضایی ونندنبرگ — view 5",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "8e96b232b3a71711"
       }
     ],
     "launch_site:launch_site:starbase": [
@@ -2665,6 +2834,45 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/ffdba56fae631316650c7498.webp",
+        "sha256": "ffdba56fae631316650c7498a05ac91489241af8211dd7add29d6544c2853983",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از استاربیس (بوکا چیکا) — تصویر 2",
+        "caption_en": "استاربیس (بوکا چیکا) — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "3b2d4145050f6703"
+      },
+      {
+        "src": "assets/media/raspehr-unified/d03e83fa203fa2e3eb5f41f0.webp",
+        "sha256": "d03e83fa203fa2e3eb5f41f0d1b06785b6c5e784dcf89ddd6a33b42ac6782986",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از استاربیس (بوکا چیکا) — تصویر 3",
+        "caption_en": "استاربیس (بوکا چیکا) — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "4e9369268bcb6fb1"
+      },
+      {
+        "src": "assets/media/raspehr-unified/0c4b84e91bde79c3be69fbe3.webp",
+        "sha256": "0c4b84e91bde79c3be69fbe34f6d27be7f841a0f6dc4453be822fef8efe1adbf",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از استاربیس (بوکا چیکا) — تصویر 4",
+        "caption_en": "استاربیس (بوکا چیکا) — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "928b8686858db529"
       }
     ],
     "launch_site:launch_site:wallops": [
@@ -2679,6 +2887,45 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/7a018230c0f647e14075c79f.webp",
+        "sha256": "7a018230c0f647e14075c79f1f10970099517a121a4d347f5e34d3037454d11e",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه پروازی والوپس — تصویر 2",
+        "caption_en": "پایگاه پروازی والوپس — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "000c623d0ecb408c"
+      },
+      {
+        "src": "assets/media/raspehr-unified/a14b3691f5acd9301a482f62.webp",
+        "sha256": "a14b3691f5acd9301a482f629108abe01b74d5591f356d5d737cb87cb544fb4c",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه پروازی والوپس — تصویر 3",
+        "caption_en": "پایگاه پروازی والوپس — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "3fd18507664343f3"
+      },
+      {
+        "src": "assets/media/raspehr-unified/41a3afd2a3db155fb93964d6.webp",
+        "sha256": "41a3afd2a3db155fb93964d6640eecdc526984c6ce12019951dbe60f3c885dfa",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه پروازی والوپس — تصویر 4",
+        "caption_en": "پایگاه پروازی والوپس — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "1f3b2f1737571b03"
       }
     ],
     "launch_site:launch_site:kodiak": [
@@ -2693,6 +2940,45 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/0ae3a05ff28be02d2bae12d1.webp",
+        "sha256": "0ae3a05ff28be02d2bae12d17b3344c75f9dd42364bd0731f403e193772fa427",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مجتمع فضایی پاسیفیک، آلاسکا — تصویر 2",
+        "caption_en": "مجتمع فضایی پاسیفیک، آلاسکا — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "4f4b4b4bcb0e0c8f"
+      },
+      {
+        "src": "assets/media/raspehr-unified/be38027c33e3694e2f254dc0.webp",
+        "sha256": "be38027c33e3694e2f254dc07eec8cbdc44cbe9214ba2e4775399953a4d7a6f6",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مجتمع فضایی پاسیفیک، آلاسکا — تصویر 3",
+        "caption_en": "مجتمع فضایی پاسیفیک، آلاسکا — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "c0a8041809699650"
+      },
+      {
+        "src": "assets/media/raspehr-unified/30a020f906ca7446135af10a.webp",
+        "sha256": "30a020f906ca7446135af10ac18f675e16f8db53c9c6b284294923580d716df1",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مجتمع فضایی پاسیفیک، آلاسکا — تصویر 4",
+        "caption_en": "مجتمع فضایی پاسیفیک، آلاسکا — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "3c1ccc8fc7c3e378"
       }
     ],
     "launch_site:launch_site:spaceportamerica": [
@@ -2707,6 +2993,45 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/91b3cf963965aa7ca6e5c820.webp",
+        "sha256": "91b3cf963965aa7ca6e5c820f1ed3f80fee9d8c38cad9278370a790c24b7d27a",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از اسپیس‌پورت آمریکا — تصویر 2",
+        "caption_en": "اسپیس‌پورت آمریکا — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "0f0f0f1f33468787"
+      },
+      {
+        "src": "assets/media/raspehr-unified/ee84d0db69688191cfc28b02.webp",
+        "sha256": "ee84d0db69688191cfc28b02f7d2953eff2c86c688880898c42c7293537134be",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از اسپیس‌پورت آمریکا — تصویر 3",
+        "caption_en": "اسپیس‌پورت آمریکا — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "6a5879e67c190707"
+      },
+      {
+        "src": "assets/media/raspehr-unified/bc7e3f770c3d910ca8ee2ef5.webp",
+        "sha256": "bc7e3f770c3d910ca8ee2ef5323ea36cdfb1205cf6db0d2213872273e1476586",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از اسپیس‌پورت آمریکا — تصویر 4",
+        "caption_en": "اسپیس‌پورت آمریکا — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "0f0f0f0f0f2bcc8e"
       }
     ],
     "launch_site:launch_site:kwajalein": [
@@ -2735,6 +3060,58 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/f5db18fadaba271c9334833d.webp",
+        "sha256": "f5db18fadaba271c9334833db82b48526b92bd0381b2af4068c57e6a1d491c30",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مجتمع پرتاب ۱ راکت‌لب، ماهیا — تصویر 2",
+        "caption_en": "مجتمع پرتاب ۱ راکت‌لب، ماهیا — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "5929c9c979c9c41f"
+      },
+      {
+        "src": "assets/media/raspehr-unified/aa9679c5896a6c8445c26a26.webp",
+        "sha256": "aa9679c5896a6c8445c26a266f6c6d90e8920a802d8db505af57b40c615b288c",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مجتمع پرتاب ۱ راکت‌لب، ماهیا — تصویر 3",
+        "caption_en": "مجتمع پرتاب ۱ راکت‌لب، ماهیا — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "8c30ca115befd54c"
+      },
+      {
+        "src": "assets/media/raspehr-unified/2fcc8c5fc07a6f1dcbd08cc9.webp",
+        "sha256": "2fcc8c5fc07a6f1dcbd08cc99495a6f507c732fa5a3083ae5a54d3006abc565c",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مجتمع پرتاب ۱ راکت‌لب، ماهیا — تصویر 4",
+        "caption_en": "مجتمع پرتاب ۱ راکت‌لب، ماهیا — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "00200004008456b6"
+      },
+      {
+        "src": "assets/media/raspehr-unified/45ac866ff8e869fe9bc90d62.webp",
+        "sha256": "45ac866ff8e869fe9bc90d62d52f8af791ca363dddd756c9062cc819f3d773ce",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مجتمع پرتاب ۱ راکت‌لب، ماهیا — تصویر 5",
+        "caption_en": "مجتمع پرتاب ۱ راکت‌لب، ماهیا — view 5",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "0004d6843e320696"
       }
     ],
     "launch_site:launch_site:kourou": [
@@ -2749,6 +3126,71 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/a66a08e4757b69403bd24d8f.webp",
+        "sha256": "a66a08e4757b69403bd24d8f9fa2306c6ec2e7c95f1469c34c52888bb42f1d0d",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی گویان، کورو — تصویر 2",
+        "caption_en": "پایگاه فضایی گویان، کورو — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "fefebebeb2333332"
+      },
+      {
+        "src": "assets/media/raspehr-unified/1bbd21b85cf06b3c5eb0a851.webp",
+        "sha256": "1bbd21b85cf06b3c5eb0a8511e4ad1d1b4116a6066640a4e1b33a29eb2607bc7",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی گویان، کورو — تصویر 3",
+        "caption_en": "پایگاه فضایی گویان، کورو — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "7feda40f4ecf1e76"
+      },
+      {
+        "src": "assets/media/raspehr-unified/326ed979f97fb5f201947878.webp",
+        "sha256": "326ed979f97fb5f201947878ada37f817ea6d2aa676917ad1e3eb211a3b53ab9",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی گویان، کورو — تصویر 4",
+        "caption_en": "پایگاه فضایی گویان، کورو — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "e9e4241c8d533b3e"
+      },
+      {
+        "src": "assets/media/raspehr-unified/0e924131d06e0f5347c20d8b.webp",
+        "sha256": "0e924131d06e0f5347c20d8bddc07fb1f3c4b1bd94b5fd8c28e7b9e83aaba683",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی گویان، کورو — تصویر 5",
+        "caption_en": "پایگاه فضایی گویان، کورو — view 5",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "92d8e40b9303e268"
+      },
+      {
+        "src": "assets/media/raspehr-unified/30fe6478a2456c270b3029ab.webp",
+        "sha256": "30fe6478a2456c270b3029ab9ed2036ff65f2239d7467de031f197623890d66d",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی گویان، کورو — تصویر 6",
+        "caption_en": "پایگاه فضایی گویان، کورو — view 6",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "b44a5a9716327359"
       }
     ],
     "launch_site:launch_site:andoya": [
@@ -2819,9 +3261,75 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/ad98fec2c5b8a7891c238c52.webp",
+        "sha256": "ad98fec2c5b8a7891c238c5233bca65776fa090d9c04d9845ec2ffc15d5da15c",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از ال آرنوسیو (سدآ) — تصویر 2",
+        "caption_en": "ال آرنوسیو (سدآ) — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "f3e3fbaf2f273160"
+      },
+      {
+        "src": "assets/media/raspehr-unified/29017b6ca17cce05450a338b.webp",
+        "sha256": "29017b6ca17cce05450a338b43b1ec69a55e1f715dde778793060ddd0973e12d",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از ال آرنوسیو (سدآ) — تصویر 3",
+        "caption_en": "ال آرنوسیو (سدآ) — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "5c2d14793c0da404"
       }
     ],
-    "launch_site:launch_site:malbusca": [],
+    "launch_site:launch_site:malbusca": [
+      {
+        "src": "assets/media/raspehr-unified/b0be89aaeec07515e8fbc674.webp",
+        "sha256": "b0be89aaeec07515e8fbc6748d0a8a9a326ebd3e729d71fb89b47c158cd73328",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز پرتاب مالبوسکا",
+        "caption_en": "مرکز پرتاب مالبوسکا — view",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "1f1f0703890f070f"
+      },
+      {
+        "src": "assets/media/raspehr-unified/f452e1a0485068d6dcb8b466.webp",
+        "sha256": "f452e1a0485068d6dcb8b466b959ed133f62f4d98070a25a613f6e5f2c6cbbdc",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز پرتاب مالبوسکا — تصویر 2",
+        "caption_en": "مرکز پرتاب مالبوسکا — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "87860683090b8102"
+      },
+      {
+        "src": "assets/media/raspehr-unified/26be16b3b92c083c82a98eb2.webp",
+        "sha256": "26be16b3b92c083c82a98eb23a4d564e182e99462bceaef4e90d860f151d0393",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز پرتاب مالبوسکا — تصویر 3",
+        "caption_en": "مرکز پرتاب مالبوسکا — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "031b036225cd4665"
+      }
+    ],
     "launch_site:launch_site:plesetsk": [
       {
         "src": "assets/media/raspehr-unified/6adea6a9b39f6cbd9e487d78.webp",
@@ -2848,6 +3356,71 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/7d662f4202839d22ed43aa21.webp",
+        "sha256": "7d662f4202839d22ed43aa21143d0d8e3eca468d1bc69959158796169d36ca43",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی بایکونور — تصویر 2",
+        "caption_en": "پایگاه فضایی بایکونور — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "030b0b0f8ee9e3a6"
+      },
+      {
+        "src": "assets/media/raspehr-unified/0b5fc63921d9498160468dae.webp",
+        "sha256": "0b5fc63921d9498160468dae83b69366abec5c555ff1c52191fa6fd900192383",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی بایکونور — تصویر 3",
+        "caption_en": "پایگاه فضایی بایکونور — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "bf5f7636eee8f007"
+      },
+      {
+        "src": "assets/media/raspehr-unified/9356ab34e9bec53d5d825685.webp",
+        "sha256": "9356ab34e9bec53d5d8256850c9faa0186932610ae4d9b4ff27205df643531f6",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی بایکونور — تصویر 4",
+        "caption_en": "پایگاه فضایی بایکونور — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "575b1bb3931c78f5"
+      },
+      {
+        "src": "assets/media/raspehr-unified/9b66b4de0bbdf21166519c51.webp",
+        "sha256": "9b66b4de0bbdf21166519c515beeec8b9cb1b555b45ce143839e1a8099bdd3b6",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی بایکونور — تصویر 5",
+        "caption_en": "پایگاه فضایی بایکونور — view 5",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "070f0f0f0f0f0f8a"
+      },
+      {
+        "src": "assets/media/raspehr-unified/35b55ee0766d94e76591e597.webp",
+        "sha256": "35b55ee0766d94e76591e597302f2d307560f6191db04503edf61bf14ed58da9",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی بایکونور — تصویر 6",
+        "caption_en": "پایگاه فضایی بایکونور — view 6",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "b4346ccc8c5f26d3"
       }
     ],
     "launch_site:launch_site:vostochny": [
@@ -2862,6 +3435,58 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/58a837c0f82251ef0f77e0df.webp",
+        "sha256": "58a837c0f82251ef0f77e0df4c6da44e63bacc525765de835ff7f6626bc3a31c",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی واستوچنی — تصویر 2",
+        "caption_en": "پایگاه فضایی واستوچنی — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "ff9f13315949ebd1"
+      },
+      {
+        "src": "assets/media/raspehr-unified/23f8e32849f26110ed571e4f.webp",
+        "sha256": "23f8e32849f26110ed571e4fe1cf2fadb6b90666b98bff50d71af4e450dacbb5",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی واستوچنی — تصویر 3",
+        "caption_en": "پایگاه فضایی واستوچنی — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "bf7f76b6eee8f007"
+      },
+      {
+        "src": "assets/media/raspehr-unified/4b562961dc007e242112bf39.webp",
+        "sha256": "4b562961dc007e242112bf397c902ff2546ff98563cbd3a822be5a2ab68dc7aa",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی واستوچنی — تصویر 4",
+        "caption_en": "پایگاه فضایی واستوچنی — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "6c2cca0ce5d99cd8"
+      },
+      {
+        "src": "assets/media/raspehr-unified/a78487b73ca2319cba73ed8d.webp",
+        "sha256": "a78487b73ca2319cba73ed8d420d784176fd6fb039321a94f34b80acb99d4f6d",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی واستوچنی — تصویر 5",
+        "caption_en": "پایگاه فضایی واستوچنی — view 5",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "081cf04e1fb67927"
       }
     ],
     "launch_site:launch_site:kapyar": [
@@ -2876,6 +3501,32 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/2acdaba5b67fdfa35a48662c.webp",
+        "sha256": "2acdaba5b67fdfa35a48662c16b77054a77b6d740506ef28061210fe172dba47",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از کاپوستین یار — تصویر 2",
+        "caption_en": "کاپوستین یار — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "b070f0e8f8f8e8c8"
+      },
+      {
+        "src": "assets/media/raspehr-unified/1152436cd084b8c87661318e.webp",
+        "sha256": "1152436cd084b8c87661318e8ee37e4a92fe931fa5383f6f8814d7d71d666048",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از کاپوستین یار — تصویر 3",
+        "caption_en": "کاپوستین یار — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "f8f8d4d4e4d42cc8"
       }
     ],
     "launch_site:launch_site:jiuquan": [
@@ -2890,6 +3541,45 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/213bd6235549aab6c1a5886b.webp",
+        "sha256": "213bd6235549aab6c1a5886b9f794736f24db80ccd18c418f1fb42bb4ce19212",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز پرتاب ماهوارهٔ جیوچوان — تصویر 2",
+        "caption_en": "مرکز پرتاب ماهوارهٔ جیوچوان — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "bababcbc3cbe3c4d"
+      },
+      {
+        "src": "assets/media/raspehr-unified/ca3198900231157c2309e19c.webp",
+        "sha256": "ca3198900231157c2309e19c4a83b4ae437a21d04629daf5c99334445a29892d",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز پرتاب ماهوارهٔ جیوچوان — تصویر 3",
+        "caption_en": "مرکز پرتاب ماهوارهٔ جیوچوان — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "215c595a0d9f16e3"
+      },
+      {
+        "src": "assets/media/raspehr-unified/a5df0a497eead3bbe77b9253.webp",
+        "sha256": "a5df0a497eead3bbe77b9253fd0ed2e097da4f3fe33665651dada740b2137810",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز پرتاب ماهوارهٔ جیوچوان — تصویر 4",
+        "caption_en": "مرکز پرتاب ماهوارهٔ جیوچوان — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "205a5953535682b0"
       }
     ],
     "launch_site:launch_site:taiyuan": [
@@ -2904,6 +3594,58 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/b8305060ab573f5d8ec95d66.webp",
+        "sha256": "b8305060ab573f5d8ec95d6648c7e899a8b3a6c15a014daa1c268ea272db2f5b",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز پرتاب ماهوارهٔ تای‌یوان — تصویر 2",
+        "caption_en": "مرکز پرتاب ماهوارهٔ تای‌یوان — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "8999919999991032"
+      },
+      {
+        "src": "assets/media/raspehr-unified/fa15d65b8d2577c7002de076.webp",
+        "sha256": "fa15d65b8d2577c7002de0764a9146bd32e3b36c235928a9a9bdf988bb5915c7",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز پرتاب ماهوارهٔ تای‌یوان — تصویر 3",
+        "caption_en": "مرکز پرتاب ماهوارهٔ تای‌یوان — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "070f0f1b0f0f8f1e"
+      },
+      {
+        "src": "assets/media/raspehr-unified/23064ee3561a27472d5093ab.webp",
+        "sha256": "23064ee3561a27472d5093ab6adf35155f1beabebdb783214a77086f883dbe24",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز پرتاب ماهوارهٔ تای‌یوان — تصویر 4",
+        "caption_en": "مرکز پرتاب ماهوارهٔ تای‌یوان — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "0d49d3878fccdebc"
+      },
+      {
+        "src": "assets/media/raspehr-unified/76fcd947bea53baa6f5aa206.webp",
+        "sha256": "76fcd947bea53baa6f5aa206549f9a9fb353b7a17269d28e0c24c3d0ca47575d",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز پرتاب ماهوارهٔ تای‌یوان — تصویر 5",
+        "caption_en": "مرکز پرتاب ماهوارهٔ تای‌یوان — view 5",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "090913230f0f4c33"
       }
     ],
     "launch_site:launch_site:xichang": [
@@ -2918,6 +3660,58 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/b0e5d68e438afad5ada83d3b.webp",
+        "sha256": "b0e5d68e438afad5ada83d3b1071db1edbb74352a2f4a4bc45fad5c3ca57e980",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز پرتاب ماهوارهٔ شی‌چانگ — تصویر 2",
+        "caption_en": "مرکز پرتاب ماهوارهٔ شی‌چانگ — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "c888a46c676f2f2f"
+      },
+      {
+        "src": "assets/media/raspehr-unified/11e88d782355bf3c42598a9d.webp",
+        "sha256": "11e88d782355bf3c42598a9d3ba97874f6a7c018f695f3b575c7fbf23b43a4ab",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز پرتاب ماهوارهٔ شی‌چانگ — تصویر 3",
+        "caption_en": "مرکز پرتاب ماهوارهٔ شی‌چانگ — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "616fdf06a767130e"
+      },
+      {
+        "src": "assets/media/raspehr-unified/7e5b9226a8cb1f87026a11a1.webp",
+        "sha256": "7e5b9226a8cb1f87026a11a122a25067256fd734bf8ebc0ad49d38fb09c7ad14",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز پرتاب ماهوارهٔ شی‌چانگ — تصویر 4",
+        "caption_en": "مرکز پرتاب ماهوارهٔ شی‌چانگ — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "3032e0ccec696bea"
+      },
+      {
+        "src": "assets/media/raspehr-unified/f9ca637bbd2bc6122a7cde18.webp",
+        "sha256": "f9ca637bbd2bc6122a7cde18aa6351fb6641cfbd6d9b5b780c6ea4e555cc21bb",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز پرتاب ماهوارهٔ شی‌چانگ — تصویر 5",
+        "caption_en": "مرکز پرتاب ماهوارهٔ شی‌چانگ — view 5",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "a4d5511b1bb59133"
       }
     ],
     "launch_site:launch_site:wenchang": [
@@ -2932,6 +3726,58 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/a5b57357bde3f95949e47402.webp",
+        "sha256": "a5b57357bde3f95949e47402b87b693adc12c1aa0e24ba639666767db63e43e1",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه پرتاب فضایی ون‌چانگ — تصویر 2",
+        "caption_en": "پایگاه پرتاب فضایی ون‌چانگ — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "0010b2323232339d"
+      },
+      {
+        "src": "assets/media/raspehr-unified/2dc36e6104e04a403d554987.webp",
+        "sha256": "2dc36e6104e04a403d5549873a70af0c2464664630477b66ea20535a48f6d606",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه پرتاب فضایی ون‌چانگ — تصویر 3",
+        "caption_en": "پایگاه پرتاب فضایی ون‌چانگ — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "010f3333a2616909"
+      },
+      {
+        "src": "assets/media/raspehr-unified/09cfe654d39e5d61fb417923.webp",
+        "sha256": "09cfe654d39e5d61fb417923873eb348933d1718d1571585f054ee05327e585e",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه پرتاب فضایی ون‌چانگ — تصویر 4",
+        "caption_en": "پایگاه پرتاب فضایی ون‌چانگ — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "686820ded6670520"
+      },
+      {
+        "src": "assets/media/raspehr-unified/74f5911ccbcdea76cefab1d5.webp",
+        "sha256": "74f5911ccbcdea76cefab1d5c288fbb0c82cf7a0adf3a32dc53edb929a83281b",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه پرتاب فضایی ون‌چانگ — تصویر 5",
+        "caption_en": "پایگاه پرتاب فضایی ون‌چانگ — view 5",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "b0ccb4b4b56b0e9c"
       }
     ],
     "launch_site:launch_site:haiyang": [
@@ -2946,6 +3792,45 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/8796ce0dbf7b7c3e1ecb57a7.webp",
+        "sha256": "8796ce0dbf7b7c3e1ecb57a7e3c87d94a9cff9523411a8d745e051b938ee0b02",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پرتاب دریایی های‌یانگ (دریای زرد) — تصویر 2",
+        "caption_en": "پرتاب دریایی های‌یانگ (دریای زرد) — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "0f0f4dcc4d4d2f07"
+      },
+      {
+        "src": "assets/media/raspehr-unified/a1b496f8cd7c03285f07cb87.webp",
+        "sha256": "a1b496f8cd7c03285f07cb8744c2d4ec6259d1a89229e599d22c2c3d87a9dad4",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پرتاب دریایی های‌یانگ (دریای زرد) — تصویر 3",
+        "caption_en": "پرتاب دریایی های‌یانگ (دریای زرد) — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "1f1745cd4c0d0f67"
+      },
+      {
+        "src": "assets/media/raspehr-unified/0de5c6bf8e0dce528c3720b7.webp",
+        "sha256": "0de5c6bf8e0dce528c3720b7ca9fd4101f3ff7322b8b7d99ae053f87b917a94d",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پرتاب دریایی های‌یانگ (دریای زرد) — تصویر 4",
+        "caption_en": "پرتاب دریایی های‌یانگ (دریای زرد) — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "010d4e4e0dc6d252"
       }
     ],
     "launch_site:launch_site:sriharikota": [
@@ -2960,6 +3845,58 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/7582f3442f7357f411d779dd.webp",
+        "sha256": "7582f3442f7357f411d779ddf325ec7c7df81d57d6b8d4f1905e9cd59775583a",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی ساتیش دهاوان (شار) — تصویر 2",
+        "caption_en": "مرکز فضایی ساتیش دهاوان (شار) — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "18b831b33b3b17a7"
+      },
+      {
+        "src": "assets/media/raspehr-unified/592c311f570d2a74d7dd7dad.webp",
+        "sha256": "592c311f570d2a74d7dd7dadb5433a0e25b7a5ba751b8005d64a4a0e465162eb",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی ساتیش دهاوان (شار) — تصویر 3",
+        "caption_en": "مرکز فضایی ساتیش دهاوان (شار) — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "5870323232f23236"
+      },
+      {
+        "src": "assets/media/raspehr-unified/1f863c2a82e05a1a057bdd43.webp",
+        "sha256": "1f863c2a82e05a1a057bdd43f70ee90230bbe6339817cdd0f4dc3de0a7c23dcc",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی ساتیش دهاوان (شار) — تصویر 4",
+        "caption_en": "مرکز فضایی ساتیش دهاوان (شار) — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "72f328e8e9693387"
+      },
+      {
+        "src": "assets/media/raspehr-unified/d8f6434bd20345aa7fd7c55e.webp",
+        "sha256": "d8f6434bd20345aa7fd7c55e406612cacbc68a2dda1102b8a1ab622eff3c3a4f",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی ساتیش دهاوان (شار) — تصویر 5",
+        "caption_en": "مرکز فضایی ساتیش دهاوان (شار) — view 5",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "49da1a8b8cc4939b"
       }
     ],
     "launch_site:launch_site:kulasekarapattinam": [
@@ -2988,6 +3925,58 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/87dc7c11eaa7860d479ba139.webp",
+        "sha256": "87dc7c11eaa7860d479ba139e4b46e404feaed7649b7fe5e67d15803fac71569",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی تانگاشیما — تصویر 2",
+        "caption_en": "مرکز فضایی تانگاشیما — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "020315044e4e07c7"
+      },
+      {
+        "src": "assets/media/raspehr-unified/21a53698c0fbb7845231ae3f.webp",
+        "sha256": "21a53698c0fbb7845231ae3ffa517c96c15257b12fe8fe369a80b66bff2e3545",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی تانگاشیما — تصویر 3",
+        "caption_en": "مرکز فضایی تانگاشیما — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "4313131313931373"
+      },
+      {
+        "src": "assets/media/raspehr-unified/a263d17fc3ea2c793f2ace19.webp",
+        "sha256": "a263d17fc3ea2c793f2ace1967f8020b1540ec73c5f2370ed736e3ec52449681",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی تانگاشیما — تصویر 4",
+        "caption_en": "مرکز فضایی تانگاشیما — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "38121b1f0d5e1683"
+      },
+      {
+        "src": "assets/media/raspehr-unified/a9cc3368f48bed5f08a5eb05.webp",
+        "sha256": "a9cc3368f48bed5f08a5eb0538174c90402130d828f48ea969b7a33781871ec0",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی تانگاشیما — تصویر 5",
+        "caption_en": "مرکز فضایی تانگاشیما — view 5",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "1f08b2552e131f1f"
       }
     ],
     "launch_site:launch_site:uchinoura": [
@@ -3002,6 +3991,58 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/f8a13327b8cefb0b4508f732.webp",
+        "sha256": "f8a13327b8cefb0b4508f7325505edccf8bf9b9a671aa8eab642e29d98383bd9",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی اوچینورا — تصویر 2",
+        "caption_en": "مرکز فضایی اوچینورا — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "011a393233323381"
+      },
+      {
+        "src": "assets/media/raspehr-unified/521909397272d95aa4feef72.webp",
+        "sha256": "521909397272d95aa4feef727f2e13c0fc93f7da64b08ff0c3620dc54d2667bd",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی اوچینورا — تصویر 3",
+        "caption_en": "مرکز فضایی اوچینورا — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "0e1f0f371f1f1f8e"
+      },
+      {
+        "src": "assets/media/raspehr-unified/e76b4489be06691356ecaeef.webp",
+        "sha256": "e76b4489be06691356ecaeefea97195e8a8c45026aeacd5583d7138d64a1f042",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی اوچینورا — تصویر 4",
+        "caption_en": "مرکز فضایی اوچینورا — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "fc9717a6e44c8713"
+      },
+      {
+        "src": "assets/media/raspehr-unified/e84000f144ec0b3ab6f3a545.webp",
+        "sha256": "e84000f144ec0b3ab6f3a5452c214de7b0368bdc62a3ab0de0d79e6b1b6f1bfe",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی اوچینورا — تصویر 5",
+        "caption_en": "مرکز فضایی اوچینورا — view 5",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "96b230343200681e"
       }
     ],
     "launch_site:launch_site:kii": [
@@ -3016,6 +4057,45 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/2f7c09a6c5e3ec4ed42c52c3.webp",
+        "sha256": "2f7c09a6c5e3ec4ed42c52c31c71f07886a1ccbac0e9b1e072ed0a921914798a",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی کی‌ای — تصویر 2",
+        "caption_en": "پایگاه فضایی کی‌ای — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "b0f1787c318c0b07"
+      },
+      {
+        "src": "assets/media/raspehr-unified/bc59cd5883da052ce67d6c45.webp",
+        "sha256": "bc59cd5883da052ce67d6c45da25437d685a07e441e09eec12799d760ce56d33",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی کی‌ای — تصویر 3",
+        "caption_en": "پایگاه فضایی کی‌ای — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "fbdb5e5842e7e766"
+      },
+      {
+        "src": "assets/media/raspehr-unified/482084433701cf83830b4886.webp",
+        "sha256": "482084433701cf83830b4886c1da9985dcb7cc149d01e855fce57c9d706ca72f",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی کی‌ای — تصویر 4",
+        "caption_en": "پایگاه فضایی کی‌ای — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "f2ff65e4efe66321"
       }
     ],
     "launch_site:launch_site:taiki": [
@@ -3044,6 +4124,58 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/36f941bea6bfac0a68211a45.webp",
+        "sha256": "36f941bea6bfac0a68211a45944b1075b2c87e826629941b48d30098223cf162",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی نارو — تصویر 2",
+        "caption_en": "مرکز فضایی نارو — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "0347d2f0f070f2f2"
+      },
+      {
+        "src": "assets/media/raspehr-unified/fde339c9d43a647c9f1b9d9e.webp",
+        "sha256": "fde339c9d43a647c9f1b9d9ea3041e4f949534e1788b0ec76e95bad9650d91c7",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی نارو — تصویر 3",
+        "caption_en": "مرکز فضایی نارو — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "0303131353b3be9e"
+      },
+      {
+        "src": "assets/media/raspehr-unified/a12e65e6ffd52aac83aee346.webp",
+        "sha256": "a12e65e6ffd52aac83aee346b1083a6563b9d3ee1377b6fab91fe67fa3be9e6d",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی نارو — تصویر 4",
+        "caption_en": "مرکز فضایی نارو — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "3262212199808889"
+      },
+      {
+        "src": "assets/media/raspehr-unified/376eafebcea109bb302db4e4.webp",
+        "sha256": "376eafebcea109bb302db4e4f70cca91a2ae0c42f2b885d487dfd36c815e357c",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی نارو — تصویر 5",
+        "caption_en": "مرکز فضایی نارو — view 5",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "d9797939392cbdd5"
       }
     ],
     "launch_site:launch_site:sohae": [
@@ -3072,6 +4204,32 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/bdda2544aed9bf0f2115fdc6.webp",
+        "sha256": "bdda2544aed9bf0f2115fdc6064f246a533705adb437b055f1cbe0510204da0d",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه هوایی پالماخیم — تصویر 2",
+        "caption_en": "پایگاه هوایی پالماخیم — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "fc7c705bec3993cc"
+      },
+      {
+        "src": "assets/media/raspehr-unified/2f86b6b062b4994e4e701288.webp",
+        "sha256": "2f86b6b062b4994e4e7012888e8b15f066e7fdf9f3175047448b37ee6ed8191a",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه هوایی پالماخیم — تصویر 3",
+        "caption_en": "پایگاه هوایی پالماخیم — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "e8ccc4ccc444cde8"
       }
     ],
     "launch_site:launch_site:imam-khomeini": [
@@ -3086,6 +4244,45 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/256ceb44d06e6e048398ccdc.webp",
+        "sha256": "256ceb44d06e6e048398ccdc1ca5e921db4f5d06a1e4472caa48015b5a10dd91",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی امام خمینی — تصویر 2",
+        "caption_en": "پایگاه فضایی امام خمینی — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "98d864a4a263c3c0"
+      },
+      {
+        "src": "assets/media/raspehr-unified/200fd2cdf627f6a936512ebd.webp",
+        "sha256": "200fd2cdf627f6a936512ebd1f17266087d00d0ab97b4197c6e1bae6bc69185b",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی امام خمینی — تصویر 3",
+        "caption_en": "پایگاه فضایی امام خمینی — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "3333b3b3b2b6b333"
+      },
+      {
+        "src": "assets/media/raspehr-unified/421b8a38db9db1c920b8e682.webp",
+        "sha256": "421b8a38db9db1c920b8e682729ab332ac9239518d278f14da2e9641a1b52dba",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی امام خمینی — تصویر 4",
+        "caption_en": "پایگاه فضایی امام خمینی — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "3f3f572bae26e63c"
       }
     ],
     "launch_site:launch_site:shahroud": [
@@ -3100,9 +4297,88 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/52d8d0be656c136b2f60b4b8.webp",
+        "sha256": "52d8d0be656c136b2f60b4b84e7a9c773d78d3e199a9f73c923448892723f779",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی شاهرود — تصویر 2",
+        "caption_en": "پایگاه فضایی شاهرود — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "fffffffefdd5dd4c"
+      },
+      {
+        "src": "assets/media/raspehr-unified/1debbed462c1028ec1d4cd65.webp",
+        "sha256": "1debbed462c1028ec1d4cd655981314aa2c5352eb5758a4bd1ab0018a03933ad",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی شاهرود — تصویر 3",
+        "caption_en": "پایگاه فضایی شاهرود — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "5611d67e939f0f8f"
+      },
+      {
+        "src": "assets/media/raspehr-unified/63766039a63e800b7bff5ba4.webp",
+        "sha256": "63766039a63e800b7bff5ba459cfca1684d4bf2875ca937b631ee54552c821b0",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی شاهرود — تصویر 4",
+        "caption_en": "پایگاه فضایی شاهرود — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "c6e2021633790ec6"
       }
     ],
-    "launch_site:launch_site:chabahar": [],
+    "launch_site:launch_site:chabahar": [
+      {
+        "src": "assets/media/raspehr-unified/65aba650721fa5488553491f.webp",
+        "sha256": "65aba650721fa5488553491f9958448b0a3ed70c41b23cddf5f3b355e366f8f6",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی چابهار",
+        "caption_en": "پایگاه فضایی چابهار — view",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "a4e5e2e4ecc9c8c4"
+      },
+      {
+        "src": "assets/media/raspehr-unified/72e43e6143d3cbc4992724fe.webp",
+        "sha256": "72e43e6143d3cbc4992724fece46b5dc14d1fb11c3a3eee71781f9f8381048cb",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی چابهار — تصویر 2",
+        "caption_en": "پایگاه فضایی چابهار — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "cc671df0c9ccf6fc"
+      },
+      {
+        "src": "assets/media/raspehr-unified/45a99784bca5534268b02a0a.webp",
+        "sha256": "45a99784bca5534268b02a0acc0c4cdedb393885fe6658a2ea21b9c42eb04637",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه فضایی چابهار — تصویر 3",
+        "caption_en": "پایگاه فضایی چابهار — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "383c3c3c3c3e1e5e"
+      }
+    ],
     "launch_site:launch_site:emamshahr": [
       {
         "src": "assets/media/raspehr-unified/30a63f78cdf498a7796359c9.webp",
@@ -3129,6 +4405,45 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/4dd7483c95912ce52a37fdb4.webp",
+        "sha256": "4dd7483c95912ce52a37fdb4149605c2202b4a44608b43fa386ab8d135a4efb1",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز پرتاب آلکانترا — تصویر 2",
+        "caption_en": "مرکز پرتاب آلکانترا — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "5ffd97adad672713"
+      },
+      {
+        "src": "assets/media/raspehr-unified/fb7842b93bad6b90f9761813.webp",
+        "sha256": "fb7842b93bad6b90f976181373d1d8f3a17047313d62a2daa5028dd35c3f619e",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز پرتاب آلکانترا — تصویر 3",
+        "caption_en": "مرکز پرتاب آلکانترا — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "d88c0d05a1e12181"
+      },
+      {
+        "src": "assets/media/raspehr-unified/3677674b4c71e19b57511d51.webp",
+        "sha256": "3677674b4c71e19b57511d51e7f15c02781af66fce424fce5e674209d7e5accc",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز پرتاب آلکانترا — تصویر 4",
+        "caption_en": "مرکز پرتاب آلکانترا — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "5632535253db536b"
       }
     ],
     "launch_site:launch_site:woomera": [
@@ -3143,6 +4458,32 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/435199c4bf57f7f6c1c3d0e2.webp",
+        "sha256": "435199c4bf57f7f6c1c3d0e216afa47c440fe9d626be6bc6609d7e1015b786c9",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مجتمع محدودهٔ ووومرا — تصویر 2",
+        "caption_en": "مجتمع محدودهٔ ووومرا — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "0fd1a93e2dafe574"
+      },
+      {
+        "src": "assets/media/raspehr-unified/432bda5eeda100d145f8b0f3.webp",
+        "sha256": "432bda5eeda100d145f8b0f32d9e3eb3cf2c19f0ba0487711476f030aa08cf06",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مجتمع محدودهٔ ووومرا — تصویر 3",
+        "caption_en": "مجتمع محدودهٔ ووومرا — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "c927b5f0f03133f3"
       }
     ],
     "launch_site:launch_site:bowen": [
@@ -3157,6 +4498,45 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/d3edb87fcf5e6185cb57a572.webp",
+        "sha256": "d3edb87fcf5e6185cb57a5720ad8335f7d61ff49af27f0727eb88efd7643b4ce",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه مداری بووِن — تصویر 2",
+        "caption_en": "پایگاه مداری بووِن — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "cc2595cc67072793"
+      },
+      {
+        "src": "assets/media/raspehr-unified/eabe64a707d028affd5bf30d.webp",
+        "sha256": "eabe64a707d028affd5bf30d26b6e6593829d2d6ea7c40cd49196b1f694ecc9b",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه مداری بووِن — تصویر 3",
+        "caption_en": "پایگاه مداری بووِن — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "1858501318181a2c"
+      },
+      {
+        "src": "assets/media/raspehr-unified/68315602604e8a8d106908d9.webp",
+        "sha256": "68315602604e8a8d106908d9ecf0799a0dd57a3e1dcda4f2ec81ecd300741e43",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه مداری بووِن — تصویر 4",
+        "caption_en": "پایگاه مداری بووِن — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "e90c23b1061c7966"
       }
     ],
     "launch_site:launch_site:arnhem": [
@@ -3171,6 +4551,32 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/60e54d117950c784645aed6d.webp",
+        "sha256": "60e54d117950c784645aed6de3f8dd1773eb984e8d920f0baebb3ed4e86199ae",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی آرنهم — تصویر 2",
+        "caption_en": "مرکز فضایی آرنهم — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "6b8383870b030342"
+      },
+      {
+        "src": "assets/media/raspehr-unified/adfc66d834b2e9b785865c6e.webp",
+        "sha256": "adfc66d834b2e9b785865c6ef70ee29c31276f7f3f8cd0f35ff9c2e96921ff77",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی آرنهم — تصویر 3",
+        "caption_en": "مرکز فضایی آرنهم — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "32139212ddd37660"
       }
     ],
     "launch_site:launch_site:koonibba": [
@@ -3213,6 +4619,32 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/dc4a57f697f7d638a11ee694.webp",
+        "sha256": "dc4a57f697f7d638a11ee694f84c422cb9846d1c19c227bee5d633aabe728bab",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی برولیو (سن مارکو) — تصویر 2",
+        "caption_en": "مرکز فضایی برولیو (سن مارکو) — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "0f0f0f0f4f1e370f"
+      },
+      {
+        "src": "assets/media/raspehr-unified/931ab9b94df6bebf730ec5ff.webp",
+        "sha256": "931ab9b94df6bebf730ec5ff5a67e360ea20a9fc643b581394e24e2119c05585",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی برولیو (سن مارکو) — تصویر 3",
+        "caption_en": "مرکز فضایی برولیو (سن مارکو) — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "1b76b6b50fb33707"
       }
     ],
     "launch_site:launch_site:hammaguir": [
@@ -3227,6 +4659,45 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/45beba4f21a8fc55fa7edc81.webp",
+        "sha256": "45beba4f21a8fc55fa7edc81966f7e672421b8f9403806cf76db60a8fa0663ae",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه پرتاب حماگیر — تصویر 2",
+        "caption_en": "پایگاه پرتاب حماگیر — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "8797331313abaaac"
+      },
+      {
+        "src": "assets/media/raspehr-unified/79e106e82777633ecc082b18.webp",
+        "sha256": "79e106e82777633ecc082b1874e08af9e21a1ca05fcb5d0a8febd233dafb2ba4",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه پرتاب حماگیر — تصویر 3",
+        "caption_en": "پایگاه پرتاب حماگیر — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "3331839f9f2f7737"
+      },
+      {
+        "src": "assets/media/raspehr-unified/836433e23595ad99fa8aba32.webp",
+        "sha256": "836433e23595ad99fa8aba322a270592c15b13f874acd0522e7590b347cb9866",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه پرتاب حماگیر — تصویر 4",
+        "caption_en": "پایگاه پرتاب حماگیر — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "1f2faca937372222"
       }
     ],
     "launch_site:launch_site:sea-launch": [
@@ -3283,6 +4754,45 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/ab381ef501f05810dd5350ab.webp",
+        "sha256": "ab381ef501f05810dd5350ab393a40555084259413f35dc9d0adf97b1e648e49",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از سکوی SLC-6 ونندنبرگ — تصویر 2",
+        "caption_en": "سکوی SLC-6 ونندنبرگ — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "8c730347e7c911f8"
+      },
+      {
+        "src": "assets/media/raspehr-unified/addb340af30a6a7d2f92e202.webp",
+        "sha256": "addb340af30a6a7d2f92e202d55c00e2c9ce353fc9a1ea93934079d64ce1d3f0",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از سکوی SLC-6 ونندنبرگ — تصویر 3",
+        "caption_en": "سکوی SLC-6 ونندنبرگ — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "2463596a6eceda4d"
+      },
+      {
+        "src": "assets/media/raspehr-unified/791519880cd9503d8867d6a2.webp",
+        "sha256": "791519880cd9503d8867d6a2bab3438a9c2e37452b33e18120de99d1dbe65c63",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از سکوی SLC-6 ونندنبرگ — تصویر 4",
+        "caption_en": "سکوی SLC-6 ونندنبرگ — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "0d0c1c1c1c5cdca2"
       }
     ],
     "launch_site:launch_site:lc36": [
@@ -3297,6 +4807,58 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/58c6eb99d1ac149b39da5f96.webp",
+        "sha256": "58c6eb99d1ac149b39da5f96b6d8461fc1300a867ab24dd1f6a24aa29dbd920e",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از سکوی LC-36 کیپ کاناورال — تصویر 2",
+        "caption_en": "سکوی LC-36 کیپ کاناورال — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "90908799939393c3"
+      },
+      {
+        "src": "assets/media/raspehr-unified/aeb888df38093b802de32438.webp",
+        "sha256": "aeb888df38093b802de32438e8b85d950c634f70015ac802b16a09a84a9dbb02",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از سکوی LC-36 کیپ کاناورال — تصویر 3",
+        "caption_en": "سکوی LC-36 کیپ کاناورال — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "1311131d515a460c"
+      },
+      {
+        "src": "assets/media/raspehr-unified/c4f7efebe0f4e284644e6d68.webp",
+        "sha256": "c4f7efebe0f4e284644e6d6887ea5a18e8a94f7b0893d1ec490e6916c9b7fe44",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از سکوی LC-36 کیپ کاناورال — تصویر 4",
+        "caption_en": "سکوی LC-36 کیپ کاناورال — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "0212020203230d2d"
+      },
+      {
+        "src": "assets/media/raspehr-unified/0cb65fda4b3eea604f5e4c04.webp",
+        "sha256": "0cb65fda4b3eea604f5e4c040ce1069f7a1a6f485f1c45151a84e127564518fe",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از سکوی LC-36 کیپ کاناورال — تصویر 5",
+        "caption_en": "سکوی LC-36 کیپ کاناورال — view 5",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "cecd65624a4a6a2d"
       }
     ],
     "launch_site:launch_site:corn-ranch": [
@@ -3311,6 +4873,45 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/b5dfd9cba1e7aff9220320b8.webp",
+        "sha256": "b5dfd9cba1e7aff9220320b8488c578271e321d6be1dc746cd214d253c2e1ea3",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از کورن رنچ (پایگاه شمارهٔ یک) — تصویر 2",
+        "caption_en": "کورن رنچ (پایگاه شمارهٔ یک) — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "360949494b0b0f1c"
+      },
+      {
+        "src": "assets/media/raspehr-unified/328fb66f7d75929a1915791e.webp",
+        "sha256": "328fb66f7d75929a1915791ec4f60d5128c202239655ab8563823d1d8f6bc426",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از کورن رنچ (پایگاه شمارهٔ یک) — تصویر 3",
+        "caption_en": "کورن رنچ (پایگاه شمارهٔ یک) — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "4b494c4c4cccec3c"
+      },
+      {
+        "src": "assets/media/raspehr-unified/10455a2afcbb689fe4e88fda.webp",
+        "sha256": "10455a2afcbb689fe4e88fda937adc78a10bbd832d9ac591ad4b50ffa6d37b60",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از کورن رنچ (پایگاه شمارهٔ یک) — تصویر 4",
+        "caption_en": "کورن رنچ (پایگاه شمارهٔ یک) — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "03b89e207c1eb3f0"
       }
     ],
     "launch_site:launch_site:mcgregor": [
@@ -3339,6 +4940,45 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/97252527db70f39c2d72da1b.webp",
+        "sha256": "97252527db70f39c2d72da1b7bd30fb3c3ffc70a269930729714cbae119c9eff",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی استنیس ناسا — تصویر 2",
+        "caption_en": "مرکز فضایی استنیس ناسا — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "20904474f08030f2"
+      },
+      {
+        "src": "assets/media/raspehr-unified/7676c60dc6e5879acbfe9d99.webp",
+        "sha256": "7676c60dc6e5879acbfe9d9943706c0797ccb67e78c493fc5cc9a3a16ce23092",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی استنیس ناسا — تصویر 3",
+        "caption_en": "مرکز فضایی استنیس ناسا — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "072c1424c78f0f07"
+      },
+      {
+        "src": "assets/media/raspehr-unified/bce7574e7afa252cbb170dd8.webp",
+        "sha256": "bce7574e7afa252cbb170dd88af246ad8c4da2400a4a57914c54bdd6a8d30d38",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از مرکز فضایی استنیس ناسا — تصویر 4",
+        "caption_en": "مرکز فضایی استنیس ناسا — view 4",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "dff3a2e3f0e48c98"
       }
     ],
     "launch_site:launch_site:pad0a": [
@@ -3353,6 +4993,32 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/f89664c765a1f08c974c02da.webp",
+        "sha256": "f89664c765a1f08c974c02da2f05bec11b55ae7815c7705cf17ca3c71c47ee7d",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از سکوی 0A والوپس — تصویر 2",
+        "caption_en": "سکوی 0A والوپس — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "0f23732b6b333303"
+      },
+      {
+        "src": "assets/media/raspehr-unified/500c4a4bb4cc95bc0fb63f47.webp",
+        "sha256": "500c4a4bb4cc95bc0fb63f476c5dab09979559b29dc26cd6ae3d706ffe740a2c",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از سکوی 0A والوپس — تصویر 3",
+        "caption_en": "سکوی 0A والوپس — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "092c323230347273"
       }
     ],
     "launch_site:launch_site:overberg": [
@@ -3409,6 +5075,32 @@
         "license_claim": "INHERITED_LEGACY_SOURCE",
         "status": "INHERITED_LOCAL",
         "origin": "ORIGINAL_81"
+      },
+      {
+        "src": "assets/media/raspehr-unified/d8a35b3c95d1850dbdcefe87.webp",
+        "sha256": "d8a35b3c95d1850dbdcefe8779405e2fc41c8857e0603996eb201aee938baeb0",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از بندر فضایی کورنوال — تصویر 2",
+        "caption_en": "بندر فضایی کورنوال — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "72361131fbc38606"
+      },
+      {
+        "src": "assets/media/raspehr-unified/9387c5970c0dd73cda029f07.webp",
+        "sha256": "9387c5970c0dd73cda029f07dfa0522c9b74a0cb00ea96ed27ca9aa0926fcd30",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از بندر فضایی کورنوال — تصویر 3",
+        "caption_en": "بندر فضایی کورنوال — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "2f160b258fcf0ddf"
       }
     ],
     "launch_site:launch_site:thumba": [
@@ -3481,7 +5173,34 @@
         "origin": "ORIGINAL_81"
       }
     ],
-    "launch_site:launch_site:somalia-spaceport": [],
+    "launch_site:launch_site:somalia-spaceport": [
+      {
+        "src": "assets/media/raspehr-unified/56cc4bf05f1616a64dd44ca0.webp",
+        "sha256": "56cc4bf05f1616a64dd44ca04310f7a28648434f4e6105ac377b9df6d056e14b",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از طرح پایگاه فضایی سومالی (محدوده ورشیخ)",
+        "caption_en": "طرح پایگاه فضایی سومالی (محدوده ورشیخ) — view",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "774d4d931b162527"
+      },
+      {
+        "src": "assets/media/raspehr-unified/1bbab8f918ae4006e761f56f.webp",
+        "sha256": "1bbab8f918ae4006e761f56f7817c71cdc94b651e7d42965f6fe7e4044b2d4cb",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از طرح پایگاه فضایی سومالی (محدوده ورشیخ) — تصویر 2",
+        "caption_en": "طرح پایگاه فضایی سومالی (محدوده ورشیخ) — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "f7fff9d9c6870d74"
+      }
+    ],
     "launch_site:launch_site:kipini-spaceport": [],
     "launch_site:launch_site:epe-lagoon-test-site": [],
     "launch_site:launch_site:isiolo-test-range": [],
@@ -3489,7 +5208,47 @@
     "launch_site:launch_site:shaba-north": [],
     "launch_site:launch_site:tawiwa": [],
     "launch_site:launch_site:nouadhibou": [],
-    "launch_site:launch_site:hainan-commercial": [],
+    "launch_site:launch_site:hainan-commercial": [
+      {
+        "src": "assets/media/raspehr-unified/82fa2b2cb711594f60c124b0.webp",
+        "sha256": "82fa2b2cb711594f60c124b00f4d8ff4357191dc5284579b16b3ad539e8344b7",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه تجاری پرتاب فضایی هاینان",
+        "caption_en": "پایگاه تجاری پرتاب فضایی هاینان — view",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "1f1f1b1b8b4f070f"
+      },
+      {
+        "src": "assets/media/raspehr-unified/e40463cfe846b5b2b4cf83bc.webp",
+        "sha256": "e40463cfe846b5b2b4cf83bc2c017e9df924bb17a6c9076210bdb1cd313212fd",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه تجاری پرتاب فضایی هاینان — تصویر 2",
+        "caption_en": "پایگاه تجاری پرتاب فضایی هاینان — view 2",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "923636b2d2b2b299"
+      },
+      {
+        "src": "assets/media/raspehr-unified/29dbd4a3742038a87321f997.webp",
+        "sha256": "29dbd4a3742038a87321f997de136bb38c50e2593b00c33e0088c6113e96abdb",
+        "role": "facility",
+        "kind": "photo",
+        "caption_fa": "نمایی از پایگاه تجاری پرتاب فضایی هاینان — تصویر 3",
+        "caption_en": "پایگاه تجاری پرتاب فضایی هاینان — view 3",
+        "source": "",
+        "license_claim": "User-supplied local archive for RASPEHR launch-site media enrichment",
+        "status": "USER_ARCHIVE_SELECTED",
+        "origin": "STAGE_J_USER_UPLOAD_2026-12-13",
+        "dhash": "15313169aae8e9cc"
+      }
+    ],
     "launch_site:launch_site:xuhai": [
       {
         "src": "assets/media/raspehr-unified/1aad8896ceb03d44fd9941e3.webp",
