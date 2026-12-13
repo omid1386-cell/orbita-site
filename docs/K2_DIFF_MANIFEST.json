@@ -1,0 +1,42 @@
+{
+  "stage": "K2",
+  "version": "2.6.6",
+  "baseline": "V2.6.5-K1",
+  "changed_files": [
+    {
+      "path": "index.html",
+      "status": "modified",
+      "sha256": "9b26e62116eebbb35f6f2a30b3613a3ee38918c870de3505169b6f2634731f05",
+      "baseline_sha256": "f61d74e0eb509ecb8d2a331a6c78b2be07a89787e0262d0e617bfcc2a649e4c7",
+      "size": 99758
+    },
+    {
+      "path": "assets/js/raspehr-comparison-v250.js",
+      "status": "modified",
+      "sha256": "0c9eddf82f6a7e89483a109e82e883b9911a2ea21d392c7e0cb2f3d8f65f5e3d",
+      "baseline_sha256": "6e587f2934b062c4d93eaa57eee0cb15c1411d2e62b3a7aa39a6d4e20a7d06d7",
+      "size": 31394
+    },
+    {
+      "path": "assets/js/raspehr-comparison-insights-v266.js",
+      "status": "new",
+      "sha256": "35a1313cffe4540ec21bcdbcb99d6d0c69c57e4d0c510955f69e87322540539d",
+      "baseline_sha256": null,
+      "size": 18904
+    },
+    {
+      "path": "assets/css/raspehr-comparison-insights-v266.css",
+      "status": "new",
+      "sha256": "e2f1057ce5818c74ef1745c0fee785d184c8554f3b7b885807a0a2485cfa26fd",
+      "baseline_sha256": null,
+      "size": 2431
+    },
+    {
+      "path": "tests/raspehr-comparison-insights-k2.test.cjs",
+      "status": "new",
+      "sha256": "1731c3a780065bda7c77a36bfd8570068d42f4fda78dedbed50de3c846de16f0",
+      "baseline_sha256": null,
+      "size": 5901
+    }
+  ]
+}

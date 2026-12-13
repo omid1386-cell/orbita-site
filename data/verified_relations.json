@@ -24,7 +24,7 @@
       "id": "dhv-technology",
       "kind": "map_entity",
       "category": "components",
-      "fa": "دی‌اچ‌وی تکنولوژی",
+      "fa": "DHV Technology",
       "en": "DHV Technology",
       "ar": "دي إتش في تكنولوجي"
     },
@@ -40,7 +40,7 @@
       "id": "stanford-space-rendezvous-lab",
       "kind": "map_entity",
       "category": "university_space",
-      "fa": "آزمایشگاه ملاقات فضایی دانشگاه استنفورد",
+      "fa": "آزمایشگاه ملاقات فضایی دانشگاه استنفورد (SLAB)",
       "en": "Stanford Space Rendezvous Laboratory (SLAB)",
       "ar": "مختبر الالتقاء الفضائي بجامعة ستانفورد"
     },
@@ -56,7 +56,7 @@
       "id": "ksat-ground-services",
       "kind": "map_entity",
       "category": "ground_services",
-      "fa": "کُنگسبرگ ستلایت سرویسز (کی‌ست)",
+      "fa": "کُنگسبرگ ستلایت سرویسز (KSAT)",
       "en": "Kongsberg Satellite Services (KSAT)",
       "ar": "خدمات كونغسبيرغ للأقمار الصناعية (KSAT)"
     },
@@ -72,7 +72,7 @@
       "id": "esa-estec-test-centre",
       "kind": "map_entity",
       "category": "test_facility",
-      "fa": "مرکز آزمون استک آژانس فضایی اروپا",
+      "fa": "مرکز آزمون ESTEC، آژانس فضایی اروپا (ESA)",
       "en": "ESA ESTEC Test Centre",
       "ar": "مركز اختبارات ESTEC التابع لوكالة الفضاء الأوروبية"
     },
@@ -80,7 +80,7 @@
       "id": "esa-cebreros-dsa2",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه فضای دور سبروس (DSA 2)",
+      "fa": "آنتن اعماق فضا سبروس (DSA 2)، آژانس فضایی اروپا (ESA)",
       "en": "ESA Cebreros Deep Space Antenna (DSA 2)",
       "ar": "محطة ثيبريروس للفضاء العميق (DSA 2)"
     },
@@ -88,7 +88,7 @@
       "id": "esa-esoc",
       "kind": "map_entity",
       "category": "mission_control",
-      "fa": "مرکز عملیات فضایی اروپا (اسوک)",
+      "fa": "مرکز عملیات فضایی اروپا (ESOC، ESA)",
       "en": "ESA European Space Operations Centre (ESOC)",
       "ar": "المركز الأوروبي للعمليات الفضائية (ESOC)"
     },
@@ -96,7 +96,7 @@
       "id": "esa",
       "kind": "map_entity",
       "category": "agency",
-      "fa": "آژانس فضایی اروپا",
+      "fa": "آژانس فضایی اروپا (ESA)",
       "en": "European Space Agency (ESA)",
       "ar": "وكالة الفضاء الأوروبية (ESA)"
     },
@@ -104,7 +104,7 @@
       "id": "sstl",
       "kind": "map_entity",
       "category": "satmaker",
-      "fa": "اس‌اس‌تی‌ال (سوری)",
+      "fa": "سوری ستلایت تکنولوژی (SSTL)",
       "en": "Surrey Satellite Technology (SSTL)",
       "ar": "ساري لتقنيات الأقمار الصناعية (SSTL)"
     },
@@ -219,7 +219,7 @@
       "id": "orbita-ksat-svalbard",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه سوالبارد کی‌ست",
+      "fa": "ایستگاه سوالبارد KSAT",
       "en": "KSAT Svalbard",
       "ar": "محطة سفالبارد KSAT"
     },
@@ -227,7 +227,7 @@
       "id": "orbita-ksat-trollsat",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه ترول‌ست کی‌ست",
+      "fa": "ایستگاه TrollSat شرکت KSAT",
       "en": "KSAT TrollSat",
       "ar": "محطة ترول سات KSAT"
     },
@@ -235,7 +235,7 @@
       "id": "orbita-ssc-kiruna",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه زمینی اسرنگ (کی‌رونا)",
+      "fa": "ایستگاه زمینی اسرنگ (SSC)، کیرونا",
       "en": "SSC Esrange Ground Station (Kiruna)",
       "ar": "محطة إسرانج الأرضية (كيرونا)"
     },
@@ -243,7 +243,7 @@
       "id": "orbita-ssc-santiago",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه سانتیاگوی اس‌اس‌سی",
+      "fa": "ایستگاه سانتیاگو (SSC)",
       "en": "SSC Santiago",
       "ar": "محطة سانتياغو SSC"
     },
@@ -251,7 +251,7 @@
       "id": "orbita-ssc-dongara",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "مرکز فضایی استرالیای غربی اس‌اس‌سی (WASC)",
+      "fa": "مرکز فضایی استرالیای غربی (SSC، WASC)",
       "en": "SSC Western Australia Space Centre (WASC)",
       "ar": "مركز غرب أستراليا الفضائي التابع لـSSC (WASC)"
     },
@@ -259,7 +259,7 @@
       "id": "orbita-ssc-south-point",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه ساوث پوینت اس‌اس‌سی",
+      "fa": "ایستگاه ساوث پوینت (SSC)، هاوایی",
       "en": "SSC South Point (Hawaii)",
       "ar": "محطة ساوث بوينت SSC"
     },
@@ -267,7 +267,7 @@
       "id": "orbita-nasa-wallops-ground",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه زمینی والوپس ناسا",
+      "fa": "ایستگاه زمینی والوپس (NASA)",
       "en": "NASA Wallops Ground Station",
       "ar": "محطة والوبس الأرضية التابعة لناسا"
     },
@@ -275,7 +275,7 @@
       "id": "orbita-esa-new-norcia",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه فضای دور نیو نورسیا",
+      "fa": "ایستگاه اعماق فضا نیو نورسیا (ESA)",
       "en": "ESA New Norcia Deep Space Station",
       "ar": "محطة نيو نورسيا للفضاء العميق"
     },
@@ -283,7 +283,7 @@
       "id": "orbita-esa-malargue",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه فضای دور مالارگوئه",
+      "fa": "ایستگاه اعماق فضا مالارگوئه (ESA)",
       "en": "ESA Malargüe Deep Space Station",
       "ar": "محطة مالارغويه للفضاء العميق"
     },
@@ -291,7 +291,7 @@
       "id": "orbita-esa-kiruna",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه کیرونای آژانس فضایی اروپا",
+      "fa": "ایستگاه زمینی کیرونا (ESA)",
       "en": "ESA Kiruna Ground Station",
       "ar": "محطة كيرونا التابعة لوكالة الفضاء الأوروبية"
     },
@@ -299,7 +299,7 @@
       "id": "orbita-esa-santa-maria",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه سانتا ماریای آژانس فضایی اروپا",
+      "fa": "ایستگاه زمینی سانتا ماریا (ESA)",
       "en": "ESA Santa Maria Ground Station",
       "ar": "محطة سانتا ماريا التابعة لوكالة الفضاء الأوروبية"
     },
@@ -307,7 +307,7 @@
       "id": "orbita-nasa-goldstone",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "مجموعه ارتباطات اعماق فضای گلدستون",
+      "fa": "مجموعه ارتباطات اعماق فضا گلدستون (NASA)",
       "en": "NASA Goldstone Deep Space Communications Complex",
       "ar": "مجمع غولدستون لاتصالات الفضاء العميق"
     },
@@ -315,7 +315,7 @@
       "id": "orbita-nasa-madrid",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "مجموعه ارتباطات اعماق فضای مادرید",
+      "fa": "مجموعه ارتباطات اعماق فضا مادرید (NASA)",
       "en": "NASA Madrid Deep Space Communications Complex",
       "ar": "مجمع مدريد لاتصالات الفضاء العميق"
     },
@@ -323,7 +323,7 @@
       "id": "orbita-nasa-canberra",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "مجموعه ارتباطات اعماق فضای کانبرا",
+      "fa": "مجموعه ارتباطات اعماق فضا کانبرا (NASA)",
       "en": "NASA Canberra Deep Space Communication Complex",
       "ar": "مجمع كانبيرا لاتصالات الفضاء العميق"
     },
@@ -331,7 +331,7 @@
       "id": "raspehr-0131-noaa-fairbanks-command-and-data-acq",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه دریافت و فرمان فربنکس نوآ",
+      "fa": "ایستگاه دریافت و فرمان فربنکس (NOAA)",
       "en": "NOAA Fairbanks Command and Data Acquisition Station",
       "ar": "محطة فيربانكس لاستقبال البيانات والأوامر التابعة لـ NOAA"
     },
@@ -339,7 +339,7 @@
       "id": "raspehr-gs-esa-kourou",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه زمینی کورو آژانس فضایی اروپا",
+      "fa": "ایستگاه زمینی کورو (ESA)",
       "en": "ESA Kourou Station",
       "ar": "محطة كورو الأرضية التابعة لوكالة الفضاء الأوروبية"
     },
@@ -347,7 +347,7 @@
       "id": "raspehr-gs-esa-redu",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه زمینی ردو آژانس فضایی اروپا",
+      "fa": "ایستگاه زمینی ردو (ESA)",
       "en": "ESA Redu Station",
       "ar": "محطة ريدو الأرضية التابعة لوكالة الفضاء الأوروبية"
     },
@@ -355,7 +355,7 @@
       "id": "raspehr-gs-jaxa-katsuura",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه رهگیری و ارتباطات کاتسورا جاکسا",
+      "fa": "ایستگاه رهگیری و ارتباطات کاتسورا (JAXA)",
       "en": "JAXA Katsuura Tracking and Communications Station",
       "ar": "محطة كاتسورا للتتبع والاتصالات التابعة لـJAXA"
     },
@@ -363,7 +363,7 @@
       "id": "raspehr-gs-jaxa-usuda",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "مرکز اعماق فضای اوسودا جاکسا",
+      "fa": "مرکز اعماق فضا اوسودا (JAXA)",
       "en": "JAXA Usuda Deep Space Center",
       "ar": "مركز أوسودا للفضاء العميق التابع لـJAXA"
     },
@@ -371,7 +371,7 @@
       "id": "raspehr-gs-jaxa-misasa",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه اعماق فضای میساسا جاکسا",
+      "fa": "ایستگاه اعماق فضا میساسا (JAXA)",
       "en": "JAXA Misasa Deep Space Station",
       "ar": "محطة ميساسا للفضاء العميق التابعة لـJAXA"
     },
@@ -379,7 +379,7 @@
       "id": "raspehr-gs-jaxa-okinawa",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه رهگیری و ارتباطات اوکیناوا جاکسا",
+      "fa": "ایستگاه رهگیری و ارتباطات اوکیناوا (JAXA)",
       "en": "JAXA Okinawa Tracking and Communications Station",
       "ar": "محطة أوكيناوا للتتبع والاتصالات التابعة لـJAXA"
     },
@@ -387,7 +387,7 @@
       "id": "raspehr-gs-inpe-cuiaba",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه زمینی کویابا مؤسسه پژوهش‌های فضایی برزیل",
+      "fa": "ایستگاه زمینی کویابا (INPE، ETC)",
       "en": "INPE Cuiabá Earth Station (ETC)",
       "ar": "محطة كويابا الأرضية التابعة لمعهد أبحاث الفضاء البرازيلي"
     },
@@ -395,7 +395,7 @@
       "id": "raspehr-gs-inpe-alcantara",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه زمینی آلکانتارا مؤسسه پژوهش‌های فضایی برزیل",
+      "fa": "ایستگاه زمینی آلکانتارا (INPE، ETA)",
       "en": "INPE Alcântara Earth Station (ETA)",
       "ar": "محطة ألكانتارا الأرضية التابعة لمعهد أبحاث الفضاء البرازيلي"
     },
@@ -403,7 +403,7 @@
       "id": "raspehr-gs-sansa-hartebeesthoek",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه زمینی هارتبستهوک سازمان فضایی آفریقای جنوبی",
+      "fa": "ایستگاه زمینی هارتبستهوک (SANSA)",
       "en": "SANSA Hartebeesthoek Ground Station",
       "ar": "محطة هارتبيستهوك الأرضية التابعة لوكالة الفضاء الوطنية لجنوب أفريقيا"
     },
@@ -411,7 +411,7 @@
       "id": "raspehr-gs-ssc-clewiston",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه زمینی کلیویستون اس‌اس‌سی",
+      "fa": "ایستگاه زمینی کلیویستون (SSC)",
       "en": "SSC Clewiston Ground Station",
       "ar": "محطة كليويستون الأرضية التابعة لـSSC"
     },
@@ -419,7 +419,7 @@
       "id": "raspehr-gs-ssc-irbene",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه زمینی ایربنه اس‌اس‌سی",
+      "fa": "ایستگاه زمینی ایربنه (SSC)",
       "en": "SSC Irbene Ground Station",
       "ar": "محطة إيربيني الأرضية التابعة لـSSC"
     },
@@ -427,7 +427,7 @@
       "id": "raspehr-gs-ssc-north-pole",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه زمینی نورث‌پل اس‌اس‌سی",
+      "fa": "ایستگاه زمینی نورث‌پل (SSC)",
       "en": "SSC North Pole Ground Station",
       "ar": "محطة نورث بول الأرضية التابعة لـSSC"
     },
@@ -435,7 +435,7 @@
       "id": "raspehr-gs-ssc-siracha",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه زمینی سیراچا اس‌اس‌سی",
+      "fa": "ایستگاه زمینی سیراچا (SSC)",
       "en": "SSC Siracha Ground Station",
       "ar": "محطة سيراتشا الأرضية التابعة لـSSC"
     },
@@ -443,7 +443,7 @@
       "id": "raspehr-gs-kari-yeoju",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "آنتن ۳۵متری اعماق فضای یوجو مؤسسه پژوهش هوافضای کره",
+      "fa": "آنتن ۳۵متری اعماق فضا یوجو (KARI)",
       "en": "KARI Yeoju 35 m Deep Space Ground Antenna",
       "ar": "هوائي يوجو للفضاء العميق بقطر 35 متراً التابع لمعهد أبحاث الفضاء الكوري"
     },
@@ -451,7 +451,7 @@
       "id": "raspehr-gs-nasa-asf-fairbanks",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "سایت اصلی مرکز ماهواره‌ای آلاسکا در فربنکس",
+      "fa": "سایت اصلی مرکز ماهواره‌ای آلاسکا، فربنکس (NASA)",
       "en": "NASA Alaska Satellite Facility — Fairbanks Main Site",
       "ar": "الموقع الرئيسي لمرفق ألاسكا للأقمار الصناعية في فيربانكس"
     },
@@ -459,7 +459,7 @@
       "id": "raspehr-gs-nasa-asf-richardson-as4",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "سایت ریچاردسون آنتن AS4 مرکز ماهواره‌ای آلاسکا",
+      "fa": "سایت ریچاردسون، آنتن AS4 مرکز ماهواره‌ای آلاسکا (NASA)",
       "en": "NASA Alaska Satellite Facility — Richardson AS4 Site",
       "ar": "موقع ريتشاردسون للهوائي AS4 التابع لمرفق ألاسكا للأقمار الصناعية"
     },
@@ -467,7 +467,7 @@
       "id": "raspehr-gs-nasa-kennedy-uplink",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه ارسال فرمان کندی ناسا",
+      "fa": "ایستگاه ارسال فرمان کندی (NASA)",
       "en": "NASA Kennedy Uplink Station",
       "ar": "محطة الإرسال الصاعد في كينيدي التابعة لناسا"
     },
@@ -475,7 +475,7 @@
       "id": "raspehr-gs-nasa-ponce-de-leon",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه پونس د لئون ناسا",
+      "fa": "ایستگاه پونس د لئون (NASA)",
       "en": "NASA Ponce de Leon Station",
       "ar": "محطة بونس دي ليون التابعة لناسا"
     },
@@ -483,7 +483,7 @@
       "id": "raspehr-gs-nasa-white-sands-complex",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "مجموعه وایت سندز ناسا",
+      "fa": "مجموعه وایت سندز (NASA)",
       "en": "NASA White Sands Complex",
       "ar": "مجمع وايت ساندز التابع لناسا"
     },
@@ -491,7 +491,7 @@
       "id": "raspehr-gs-nasa-mcmurdo",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه زمینی مک‌موردو ناسا",
+      "fa": "ایستگاه زمینی مک‌موردو (NASA)",
       "en": "NASA McMurdo Ground Station",
       "ar": "محطة ماكموردو الأرضية التابعة لناسا"
     },
@@ -499,7 +499,7 @@
       "id": "raspehr-gs-ksat-singapore",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه زمینی ماهواره‌ای کی‌ست در سنگاپور",
+      "fa": "ایستگاه زمینی ماهواره‌ای سنگاپور (KSAT)",
       "en": "KSAT Singapore Satellite Ground Station",
       "ar": "محطة KSAT الأرضية للأقمار الصناعية في سنغافورة"
     },
@@ -507,7 +507,7 @@
       "id": "raspehr-gs-noaa-wcdas",
       "kind": "map_entity",
       "category": "ground_station",
-      "fa": "ایستگاه فرمان‌دهی و دریافت داده والاپس NOAA",
+      "fa": "ایستگاه فرمان‌دهی و دریافت داده والاپس (NOAA، WCDAS)",
       "en": "NOAA Wallops Command and Data Acquisition Station (WCDAS)",
       "ar": "محطة والوبس للقيادة واستقبال البيانات التابعة لـNOAA"
     },
@@ -539,7 +539,7 @@
       "id": "orbita-dlr-gsoc",
       "kind": "map_entity",
       "category": "mission_control",
-      "fa": "مرکز عملیات فضایی آلمان (GSOC)",
+      "fa": "مرکز عملیات فضایی آلمان (DLR، GSOC)",
       "en": "DLR German Space Operations Center (GSOC)",
       "ar": "المركز الألماني للعمليات الفضائية"
     },
@@ -547,7 +547,7 @@
       "id": "orbita-dlr-columbus-control",
       "kind": "map_entity",
       "category": "mission_control",
-      "fa": "مرکز کنترل کلمبوس",
+      "fa": "مرکز کنترل کلمبوس (DLR)",
       "en": "DLR Columbus Control Center (Col-CC)",
       "ar": "مركز التحكم بكولومبوس"
     },
@@ -555,7 +555,7 @@
       "id": "raspehr-0157-isro-istrac-mission-operations",
       "kind": "map_entity",
       "category": "mission_control",
-      "fa": "مرکز عملیات مأموریت ایستراک ایسرو",
+      "fa": "مرکز عملیات مأموریت ISTRAC (ISRO)",
       "en": "ISRO ISTRAC Mission Operations",
       "ar": "مركز عمليات المهمات ISTRAC التابع لإيسرو"
     },
@@ -563,7 +563,7 @@
       "id": "raspehr-mc-nasa-mission-control-center-mcc-h",
       "kind": "map_entity",
       "category": "mission_control",
-      "fa": "مرکز کنترل مأموریت کریستوفر کرافت ناسا",
+      "fa": "مرکز کنترل مأموریت کریستوفر کرافت (NASA، MCC-H)",
       "en": "NASA Mission Control Center (MCC-H)",
       "ar": "مركز كريستوفر كرافت للتحكم بالمهمات في ناسا"
     },
@@ -579,7 +579,7 @@
       "id": "raspehr-mc-jaxa-tsukuba-space-center-mission-control",
       "kind": "map_entity",
       "category": "mission_control",
-      "fa": "مرکز کنترل مأموریت تسوکوبا جاکسا و آزمایشگاه کیبو",
+      "fa": "مرکز فضایی تسوکوبا (JAXA)",
       "en": "JAXA Tsukuba Space Center Mission Control",
       "ar": "مركز تسوكوبا للتحكم بالمهمات ومختبر كيبو التابع لـJAXA"
     },
@@ -587,7 +587,7 @@
       "id": "raspehr-mc-beijing-aerospace-flight-control-center-bacc",
       "kind": "map_entity",
       "category": "mission_control",
-      "fa": "مرکز کنترل پرواز فضایی پکن",
+      "fa": "مرکز کنترل پرواز فضایی پکن (BACC)",
       "en": "Beijing Aerospace Flight Control Center (BACC)",
       "ar": "مركز بكين للتحكم في الرحلات الفضائية"
     },
@@ -595,7 +595,7 @@
       "id": "raspehr-mc-inpe-satellite-control-center-ccs",
       "kind": "map_entity",
       "category": "mission_control",
-      "fa": "مرکز کنترل ماهواره‌های اینپه",
+      "fa": "مرکز کنترل ماهواره‌های INPE (CCS)",
       "en": "INPE Satellite Control Center (CCS)",
       "ar": "مركز التحكم بالأقمار التابع لـINPE"
     },
@@ -603,7 +603,7 @@
       "id": "raspehr-mc-mbrsc-mission-control-and-satellite-operations",
       "kind": "map_entity",
       "category": "mission_control",
-      "fa": "مرکز کنترل مأموریت مرکز فضایی محمد بن راشد",
+      "fa": "مرکز کنترل مأموریت و عملیات ماهواره‌ای MBRSC",
       "en": "MBRSC Mission Control and Satellite Operations",
       "ar": "مركز التحكم بالمهمات في مركز محمد بن راشد للفضاء"
     },
@@ -611,7 +611,7 @@
       "id": "raspehr-mc-jpl-space-flight-operations-facility-sfof",
       "kind": "map_entity",
       "category": "mission_control",
-      "fa": "مرکز عملیات شبکه اعماق فضا جی‌پی‌ال ناسا",
+      "fa": "مرکز عملیات پرواز فضایی JPL (SFOF)",
       "en": "JPL Space Flight Operations Facility (SFOF)",
       "ar": "مركز عمليات شبكة الفضاء العميق في JPL التابعة لناسا"
     },
@@ -619,7 +619,7 @@
       "id": "raspehr-mc-noaa-satellite-operations-control-center-socc",
       "kind": "map_entity",
       "category": "mission_control",
-      "fa": "مرکز کنترل عملیات ماهواره‌ای نوآ",
+      "fa": "مرکز کنترل عملیات ماهواره‌ای NOAA (SOCC)",
       "en": "NOAA Satellite Operations Control Center (SOCC)",
       "ar": "مركز NOAA للتحكم بعمليات الأقمار"
     },
@@ -627,7 +627,7 @@
       "id": "raspehr-mc-isro-master-control-facility-mcf-hassan",
       "kind": "map_entity",
       "category": "mission_control",
-      "fa": "مرکز کنترل اصلی ماهواره‌های هند در حسن",
+      "fa": "مرکز کنترل اصلی ماهواره‌های ISRO (MCF)، حسن",
       "en": "ISRO Master Control Facility (MCF), Hassan",
       "ar": "منشأة التحكم الرئيسية للأقمار الهندية — حسن"
     },
@@ -643,7 +643,7 @@
       "id": "nasa",
       "kind": "map_entity",
       "category": "agency",
-      "fa": "ناسا",
+      "fa": "NASA",
       "en": "NASA",
       "ar": "ناسا"
     },
@@ -659,7 +659,7 @@
       "id": "isro",
       "kind": "map_entity",
       "category": "agency",
-      "fa": "سازمان تحقیقات فضایی هند",
+      "fa": "سازمان تحقیقات فضایی هند (ISRO)",
       "en": "ISRO",
       "ar": "منظمة أبحاث الفضاء الهندية (ISRO)"
     },
@@ -667,7 +667,7 @@
       "id": "jaxa",
       "kind": "map_entity",
       "category": "agency",
-      "fa": "جاکسا - آژانس اکتشافات هوافضای ژاپن",
+      "fa": "آژانس اکتشافات هوافضای ژاپن (JAXA)",
       "en": "JAXA",
       "ar": "وكالة استكشاف الفضاء اليابانية (JAXA)"
     },
@@ -715,7 +715,7 @@
       "id": "raspehr-gs-atlas-space-operations",
       "kind": "map_entity",
       "category": "ground_services",
-      "fa": "اطلس اسپیس آپریشنز",
+      "fa": "ATLAS Space Operations",
       "en": "ATLAS Space Operations",
       "ar": "أطلس لعمليات الفضاء"
     },
@@ -723,7 +723,7 @@
       "id": "raspehr-gs-rbc-signals",
       "kind": "map_entity",
       "category": "ground_services",
-      "fa": "آر‌بی‌سی سیگنالز",
+      "fa": "RBC Signals",
       "en": "RBC Signals",
       "ar": "آر بي سي سيغنلز"
     },
@@ -747,7 +747,7 @@
       "id": "raspehr-gs-ssc-space",
       "kind": "map_entity",
       "category": "ground_services",
-      "fa": "شرکت فضایی اس‌اس‌سی",
+      "fa": "SSC Space AB",
       "en": "SSC Space AB",
       "ar": "شركة SSC Space"
     },
@@ -808,7 +808,7 @@
       "id": "raspehr-mc-isro-mcf-bhopal",
       "kind": "map_entity",
       "category": "mission_control",
-      "fa": "مرکز کنترل اصلی ماهواره‌های هند در بوپال",
+      "fa": "مرکز کنترل اصلی ماهواره‌های ISRO، بوپال",
       "en": "ISRO Master Control Facility — Bhopal",
       "ar": "منشأة التحكم الرئيسية للأقمار الهندية — بوبال"
     },

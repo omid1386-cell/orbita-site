@@ -1,0 +1,26 @@
+/* RASPEHR K3 — analysis tab uses the existing light/dark design tokens.
+ * It is fully hidden for insufficient data and never reserves empty tab space. */
+#detailBody .rsda-tab{white-space:nowrap;flex:0 0 auto}
+#detailBody .rsda-panel[hidden]{display:none!important}
+#detailBody .rsda-panel{box-sizing:border-box;max-width:100%;min-width:0;margin:10px 0 12px;overflow-wrap:anywhere}
+#detailBody .rsda-wrap{color:var(--text,var(--fg,#233949));line-height:1.75;font-size:12px;min-width:0}
+#detailBody .rsda-heading{margin:4px 0 6px;font-size:15px;font-weight:800;color:var(--text,var(--fg,#233949))}
+#detailBody .rsda-intro{margin:0 0 13px;font-size:11px;color:var(--muted,#6c7f91)}
+#detailBody .rsda-card{padding:13px 14px;margin:10px 0;background:var(--bg2,var(--surface,#fff));border:1px solid var(--line,#cbd5e1);border-radius:12px;box-shadow:0 2px 7px rgba(0,0,0,.045)}
+#detailBody .rsda-index{display:inline-flex;min-width:22px;height:22px;align-items:center;justify-content:center;border-radius:7px;background:color-mix(in srgb,var(--accent,#007d91) 11%,transparent);color:var(--accent,#007d91);font-weight:750;font-size:11px;margin-bottom:7px}
+#detailBody .rsda-card-title{font-size:13px;line-height:1.65;margin:0 0 5px;font-weight:750;color:var(--text,var(--fg,#233949))}
+#detailBody .rsda-card-desc{font-size:11.5px;line-height:1.9;margin:0;color:var(--text,var(--fg,#233949))}
+#detailBody .rsda-evidence{margin-top:10px;border-top:1px solid var(--line,#cbd5e1);padding-top:9px}
+#detailBody .rsda-evidence summary{font-weight:680;color:var(--accent,#007d91);font-size:11px;cursor:pointer;outline-offset:3px}
+#detailBody .rsda-evidence-list{padding-inline-start:20px;margin:8px 0 0;max-width:100%}
+#detailBody .rsda-evidence-list li{margin:4px 0;color:var(--muted,#6c7f91);font-size:10px;overflow-wrap:anywhere}
+#detailBody .rsda-evidence code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:9.5px;white-space:normal;overflow-wrap:anywhere;color:inherit}
+#detailBody .rsda-date,#detailBody .rsda-internal{font-size:10px}
+#detailBody .rsda-evidence-link{color:var(--accent,#007d91);font-size:10.5px;font-weight:700;margin-inline-start:7px}
+#detailBody .rsda-limit{border-inline-start:3px solid #ebb40f;padding:11px 12px;margin:12px 0 0;border-radius:7px;background:color-mix(in srgb,var(--accent,#007d91) 6%,var(--bg2,#fff))}
+#detailBody .rsda-limit strong{font-size:11px;color:var(--text,var(--fg,#233949))}
+#detailBody .rsda-limit p{margin:4px 0 0;color:var(--muted,#6c7f91);font-size:11px;line-height:1.85}
+#detailBody .verified-profile .rsda-panel{padding:8px 10px}
+#detailBody .recovery-tabs .rsda-tab{background:transparent;border:0;border-bottom:2px solid transparent;color:inherit;padding:8px 12px;font:inherit;cursor:pointer}
+#detailBody .recovery-tabs .rsda-tab.active{border-bottom-color:var(--accent,#007d91);color:var(--accent,#007d91)}
+@media(max-width:540px){#detailBody .rsda-panel{margin:8px 0}#detailBody .rsda-card{padding:10px 11px}#detailBody .rsda-card-desc{font-size:11px}}

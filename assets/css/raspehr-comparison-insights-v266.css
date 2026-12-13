@@ -1,0 +1,19 @@
+/* RASPEHR K2: comparison insights only; shared light/dark design variables. */
+#rsc-dialog .rsc-insights{margin-block:17px 4px;padding:clamp(11px,2vw,18px);border:1px solid var(--line,#50616f);border-radius:14px;background:var(--panel,#142433);color:var(--text,#f2f6f8);min-width:0}
+#rsc-dialog .rsc-insights-title{font-size:clamp(15px,1.6vw,19px);font-weight:750;margin:0 0 9px;padding:0}
+#rsc-dialog .rsc-insights-scope{font-size:11px;line-height:1.9;color:var(--muted,#aab7c5);margin:0 0 11px}
+#rsc-dialog .rsc-insights-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:10px;align-items:stretch}
+#rsc-dialog .rsc-insight-card{border:1px solid var(--line,#50616f);border-radius:10px;padding:12px;background:var(--bg2,#1a2b3a);min-width:0}
+#rsc-dialog .rsc-insight-card h4{font-size:12px;color:var(--accent,#34b4bf);font-weight:730;margin:0 0 6px;line-height:1.8}
+#rsc-dialog .rsc-insight-card p{font-size:11px;line-height:2;overflow-wrap:anywhere;margin:0 0 8px}
+#rsc-dialog .rsc-insight-evidence,#rsc-dialog .rsc-insights-sources{margin-top:8px;border-top:1px solid var(--line,#50616f);padding-top:8px}
+#rsc-dialog .rsc-insight-evidence summary,#rsc-dialog .rsc-insights-sources summary{cursor:pointer;min-height:28px;font-size:11px;color:var(--accent,#34b4bf)}
+#rsc-dialog .rsc-insight-evidence ul,#rsc-dialog .rsc-insights-sources ul{padding-inline-start:20px;margin:7px 0;font-size:10px;line-height:1.8}
+#rsc-dialog .rsc-insight-evidence li,#rsc-dialog .rsc-insights-sources li{margin-block:5px;overflow-wrap:anywhere}
+#rsc-dialog .rsc-insights code{font-family:ui-monospace,Consolas,monospace;direction:ltr;unicode-bidi:plaintext;white-space:normal;overflow-wrap:anywhere;color:var(--text,#eef3f5)}
+#rsc-dialog .rsc-insights-limit{margin-top:10px;border-inline-start:3px solid var(--accent,#34b4bf);padding-inline-start:10px;font-size:10px;line-height:1.85;color:var(--muted,#aab7c5)}
+#rsc-dialog .rsc-insights-limit p{margin:3px 0}
+#rsc-dialog .rsc-insights-empty{font-size:11px;line-height:1.85;overflow-wrap:anywhere}
+#rsc-dialog .rsc-insights summary:focus-visible{outline:2px solid var(--accent,#34b4bf);outline-offset:3px;border-radius:3px}
+@media(max-width:750px){#rsc-dialog .rsc-insights{margin-top:12px;padding:11px}#rsc-dialog .rsc-insights-list{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){#rsc-dialog .rsc-insights *{scroll-behavior:auto!important}}

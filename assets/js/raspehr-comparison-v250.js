@@ -192,8 +192,52 @@ function renderTable(){
  }
  if(!body.children.length)root.append(el('p','rsc-muted',LANG()==='fa'?'برای فیلدهای انتخاب‌شده تفاوتی ثبت نشده است.':LANG()==='ar'?'لم تُسجّل اختلافات بين الحقول المحددة.':'No differences recorded for the selected fields.'));
  table.append(body);scroll.append(table);root.append(scroll);
+ renderEvidenceAnalysis(root,records);
  const source=el('p','rsc-footnote',t('source')+': '+[...new Set(records.map(r=>r.source))].join('، '));root.append(source);
 }
+
+function renderEvidenceAnalysis(root,records){
+ const engine=global.RASPEHR_COMPARISON_INSIGHTS;
+ if(!engine||typeof engine.analyze!=='function')return; // core comparison remains usable
+ const lang=LANG();
+ const D={
+  fa:{title:'تحلیل مقایسه‌ای',scope:'دامنه و محدودیت',evidence:'شواهد هر یافته',sources:'منشأ رکوردها',insufficient:'داده کافی برای تحلیل معتبر ثبت نشده است'},
+  en:{title:'Comparative analysis',scope:'Scope and limits',evidence:'Evidence for this observation',sources:'Record provenance',insufficient:'Insufficient evidence for a grounded analysis'},
+  ar:{title:'التحليل المقارن',scope:'النطاق والقيود',evidence:'أدلة كل ملاحظة',sources:'مصادر السجلات',insufficient:'البيانات غير كافية لتحليل موثق'}
+ }[lang];
+ const categoryLabels=names[lang]||names.en;
+ const result=engine.analyze(records,{lang:lang,facets:state.facets,extended:state.extended,categoryLabels:categoryLabels});
+ const section=el('section','rsc-insights');section.setAttribute('aria-label',D.title);
+ const heading=el('h3','rsc-insights-title',D.title);section.append(heading);
+ section.append(el('p','rsc-insights-scope',result.scope||D.scope));
+ if(result.insufficient)section.append(el('p','rsc-insights-empty',result.message||D.insufficient));
+ else {
+   const findings=el('div','rsc-insights-list');
+   result.insights.forEach(function(finding){
+     const article=el('article','rsc-insight-card');
+     article.append(el('h4','',finding.title),el('p','',finding.text));
+     const disclosure=el('details','rsc-insight-evidence');
+     disclosure.append(el('summary','',D.evidence));
+     const evidence=el('ul','');
+     (finding.evidence||[]).forEach(function(ref){
+       const li=el('li','');li.append(el('strong','',ref.name+': '));
+       li.append(el('span','',ref.field+' · '));
+       li.append(el('code','',ref.source||'—'));
+       evidence.append(li);
+     });
+     disclosure.append(evidence);article.append(disclosure);findings.append(article);
+   });
+   section.append(findings);
+ }
+ const note=el('div','rsc-insights-limit');note.append(el('strong','',D.scope+': '));
+ (result.limitations||[]).forEach(function(item){note.append(el('p','',item));});section.append(note);
+ const provenance=el('details','rsc-insights-sources');provenance.append(el('summary','',D.sources));
+ const recordsList=el('ul','');(result.sources||[]).forEach(function(src){
+   const li=el('li','');li.append(el('span','',src.name+': '),el('code','',src.path||'—'));recordsList.append(li);
+ });provenance.append(recordsList);section.append(provenance);
+ root.append(section);
+}
+
 function render(){renderOptions();selection();renderTable();}
 async function open(){
  if(dialog.open){language();return;}

@@ -1510,6 +1510,9 @@
   // Keep the primary online basemaps enabled in previews; failed online loads fall back to the local map.
   var BASEMODE = "online";
   var activeMapStyleMode = "", activeOfflineTheme = "", mapStyleRequestId = 0;
+  // Published read-only integration state for the optional K4 basemap control.
+  // Counting arbitrary sources is unsafe: the offline map also receives marker GeoJSON sources.
+  window.RASPEHR_BASEMAP_STATE = { mode: "", transitioning: true };
   // A generation represents the style currently installed in MapLibre, not a
   // still-pending style JSON fetch. Async image/layer jobs must match it.
   var mapStyleGeneration = 0, mapStyleTransitionPending = false;
@@ -1944,6 +1947,7 @@
     resetCountryInteractionStyleState();
     activeMapStyleMode = mode;
     activeOfflineTheme = mode === "offline" ? THEME : "";
+    window.RASPEHR_BASEMAP_STATE = { mode: mode, transitioning: true };
     if (mapOverlayRepairTimer) { clearTimeout(mapOverlayRepairTimer); mapOverlayRepairTimer = 0; }
     // The previous diff could retain partial app-owned overlays across basemap swaps.
     // A full style replacement provides a clean source/layer registry; overlays are then
@@ -2330,6 +2334,7 @@
   function createMap(style, styleMode) {
     activeMapStyleMode = styleMode || "";
     activeOfflineTheme = activeMapStyleMode === "offline" ? THEME : "";
+    window.RASPEHR_BASEMAP_STATE = { mode: activeMapStyleMode, transitioning: true };
     map = new maplibregl.Map({
       container: "map",
       style: style,
@@ -2374,6 +2379,7 @@
     map.addControl(new maplibregl.ScaleControl({ unit: "metric" }), "bottom-left");
 
     map.on("load", function () {
+      window.RASPEHR_BASEMAP_STATE = { mode: activeMapStyleMode, transitioning: false };
       try { map.resize(); maintainWorldCoverage(); } catch (e) {}
       // Release the branded overlay after the first usable map, not after a timer.
       if (window.RASPEHR_READY) requestAnimationFrame(function () { window.RASPEHR_READY(); });
@@ -2391,6 +2397,7 @@
     map.on("style.load", function () {
       var generation = mapStyleGeneration;
       mapStyleTransitionPending = false;
+      window.RASPEHR_BASEMAP_STATE = { mode: activeMapStyleMode, transitioning: false };
       if (mapStyleWatchdogTimer) { clearTimeout(mapStyleWatchdogTimer); mapStyleWatchdogTimer = 0; }
       countryFeatureStateNeedsSync = true;
       ensureCountryInteractionLayers(true);
@@ -6816,6 +6823,20 @@
       (categoryItems[key] || []).forEach(function (item) { uniqueCompanyIds[String(item.id)] = true; });
     });
     var totalRecords = Object.keys(uniqueCompanyIds).length + siteItems.length + recoveryItems.length;
+    // K3: the fast country projection is a *partial sector index*, not a
+    // national census. Do not show the tab until there are enough indexed
+    // entities in multiple categories and the projection has loaded.
+    if (window.RASPEHR_DOSSIER_ANALYSIS && typeof window.RASPEHR_DOSSIER_ANALYSIS.setCountryContext === 'function') {
+      window.RASPEHR_DOSSIER_ANALYSIS.setCountryContext({
+        ready:!!fast, partial:!fast || (countryProfileFallbackResolved && !countryProfileFallbackReady),
+        unique:totalRecords, sites:siteItems.length, recoveries:recoveryItems.length,
+        categories:categoryDefs.map(function(def){return {
+          key:def.key,count:categoryItems[def.key] ? categoryItems[def.key].length :
+            (def.kind==='site'?siteItems.length:def.kind==='recovery'?recoveryItems.length:0),
+          fa:layerName(def.key,false),en:def.key,ar:def.key
+        };})
+      });
+    }
 
     function itemsFor(def) {
       if (def.kind === "site") return siteItems;
@@ -11224,6 +11245,10 @@
     }
     openDetail._renderToken = (openDetail._renderToken || 0) + 1;
     var detailToken = openDetail._renderToken;
+    // K3: attach source-scoped analysis only to dossiers that pass evidence gates.
+    // The module re-attaches after the asynchronous country/launch re-render.
+    if (window.RASPEHR_DOSSIER_ANALYSIS && typeof window.RASPEHR_DOSSIER_ANALYSIS.onProfileOpen === 'function')
+      window.RASPEHR_DOSSIER_ANALYSIS.onProfileOpen(p, LANG, detailToken);
     if (window.RaspehrNews) Promise.resolve().then(function () { window.RaspehrNews.mountProfile(p, detailToken); });
     if (p.o && p.o.__orbita_fast_summary) {
       var summaryId = String(p.o.id), summaryCategory = p.cat || p.o.cat;

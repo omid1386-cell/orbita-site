@@ -29,10 +29,12 @@
       'assets/css/raspehr-news.css?v=20261211-package-f-v210',
       'assets/css/raspehr-launch-operations-v214.css?v=20261211-v215',
       'assets/css/raspehr-detail-tabs-v260.css?v=20261212-stageF-v260',
+      'assets/css/raspehr-dossier-analysis-v267.css?v=20261213-k3-v267',
       'assets/css/raspehr-ui-system-v262.css?v=20261212-stageH-v262'
     ] : [
       'assets/vendor/maplibre-gl.css?v=3',
       'assets/css/app.css?_t=20261121-global-launch-browser-step3-4',
+      'assets/css/raspehr-satellite-map-v268.css?v=20261213-k4-v268',
       'assets/css/launch-mission-ui.css?v=20261127-ux-v23-launch-card-fix',
       'assets/css/upcoming-event-display.css?v=20261121-step7',
       'assets/css/raspehr-event-parity-v21.css?v=20261127-ux-v21',
@@ -48,9 +50,11 @@
       'assets/css/raspehr-infrastructure-bank-v230.css?v=20261211-p3d-v233',
       'assets/css/raspehr-industrial-search-v240.css?v=20261211-p4b-v241-p4c-v242-p4d-v243-p5b-v251',
       'assets/css/raspehr-comparison-v250.css?v=20261211-p5c-v252',
+      'assets/css/raspehr-comparison-insights-v266.css?v=20261213-k2-v266',
       'assets/css/raspehr-news.css?v=20261211-package-f-v210',
       'assets/css/raspehr-launch-operations-v214.css?v=20261211-v215',
       'assets/css/raspehr-detail-tabs-v260.css?v=20261212-stageF-v260',
+      'assets/css/raspehr-dossier-analysis-v267.css?v=20261213-k3-v267',
       'assets/css/raspehr-usability-v212.css?v=20261211-v212',
       'assets/css/raspehr-navigation-v254.css?v=20261212-v255-ui',
       'assets/css/raspehr-ui-system-v262.css?v=20261212-stageH-v262'
@@ -66,7 +70,8 @@
       'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
       'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',
       'assets/js/raspehr-launch-operations-v216-data.js?v=20261211-v216',
-      'assets/js/app.js?_t=20261212-stageF-v260',
+      'assets/js/app.js?_t=20261213-k5-v269',
+      'assets/js/raspehr-dossier-analysis-v267.js?v=20261213-k3-v267',
       'assets/js/raspehr-country-dashboard.js?v=20261212-stageD-v258',
       'assets/js/raspehr-country-report-v258.js?v=20261212-stageD-v258',
       'assets/js/media-bank.js?v=20261212-v255-media',
@@ -80,7 +85,10 @@
       'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
       'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',
       'assets/js/raspehr-launch-operations-v216-data.js?v=20261211-v216',
-      'assets/js/app.js?_t=20261212-stageF-v260',
+      'assets/js/app.js?_t=20261213-k5-v269',
+      'assets/js/raspehr-satellite-config.js?v=20261213-k4-v268',
+      'assets/js/raspehr-satellite-map-v268.js?v=20261213-k5-v269',
+      'assets/js/raspehr-dossier-analysis-v267.js?v=20261213-k3-v267',
       'assets/js/raspehr-country-dashboard.js?v=20261212-stageD-v258',
       'assets/js/raspehr-country-report-v258.js?v=20261212-stageD-v258',
       'assets/js/raspehr-stage5-switch.js?v=20261212-v255-ui',
@@ -95,6 +103,7 @@
       'assets/js/raspehr-relations.js?v=20261211-ui-v212',
       'assets/js/raspehr-infrastructure-bank-v230.js?v=20261211-p3d-v233',
       'assets/js/raspehr-industrial-search-v240.js?v=20261212-reconciled-C',
+      'assets/js/raspehr-comparison-insights-v266.js?v=20261213-k2-v266',
       'assets/js/raspehr-comparison-v250.js?v=20261211-p5c-v252',
       'assets/js/raspehr-news.js?v=20261211-package-f-v210',
       'assets/js/raspehr-navigation-v254.js?v=20261212-v255-ui'
@@ -327,6 +336,18 @@
     <div class="list-head"><span data-i18n="results">نتایج</span> <b id="resCount">0</b></div>
     <div id="resultList" class="result-list"></div>
   </aside>
+
+  <section id="raspehrSatelliteControl" class="raspehr-satellite-switch" aria-label="Map view" hidden>
+    <div class="raspehr-satellite-head">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.8 9h16.4M3.8 15h16.4M12 3.5c2.3 2.3 3.4 5.1 3.4 8.5s-1.1 6.2-3.4 8.5c-2.3-2.3-3.4-5.1-3.4-8.5S9.7 5.8 12 3.5z"/></svg>
+      <span data-sat-title>نمای نقشه</span>
+    </div>
+    <div class="raspehr-satellite-options" role="group" aria-label="Basemap mode">
+      <button type="button" class="raspehr-satellite-option active" data-sat-mode="normal" aria-pressed="true">نقشه عادی</button>
+      <button type="button" class="raspehr-satellite-option" data-sat-mode="satellite" aria-pressed="false" disabled>ماهواره‌ای</button>
+    </div>
+    <p class="raspehr-satellite-status" data-sat-status role="status" aria-live="polite" hidden></p>
+  </section>
 
   <div class="coords" id="coords">0.0, 0.0 · z0</div>
 

@@ -1,0 +1,692 @@
+﻿file,json_path,record_id_or_profile,old_fa,new_fa
+data/sites.json,$[5].fa,wallops,پایگاه پروازی والوپس,پایگاه پروازی والوپس (MARS)
+data/sites.json,$[10].fa,kourou,پایگاه فضایی گویان، کورو,مرکز فضایی گویان (CSG)، کورو
+data/sites.json,$[15].fa,elarenosillo,ال آرنوسیو (سدآ),ال آرنوسیو (CEDEA)
+data/sites.json,$[26].fa,sriharikota,مرکز فضایی ساتیش دهاوان (شار),مرکز فضایی ساتیش دهاوان (SHAR)
+data/sites.json,$[54].fa,stennis,مرکز فضایی استنیس ناسا,مرکز فضایی استنیس (NASA)
+data/sites.json,$[55].fa,pad0a,سکوی 0A والوپس,سکوی 0A والوپس (MARS)
+data/sites.json,$[60].fa,thumba,پایگاه پرتاب راکت استوایی تومبا,پایگاه پرتاب راکت استوایی تومبا (TERLS)
+data/companies_agency_map.json,$[0].fa,nasa,ناسا,NASA
+data/companies_agency_map.json,$[1].fa,esa,آژانس فضایی اروپا,آژانس فضایی اروپا (ESA)
+data/companies_agency_map.json,$[3].fa,casc,کاسک - شرکت علوم و فناوری هوافضای چین,شرکت علوم و فناوری هوافضای چین (CASC)
+data/companies_agency_map.json,$[4].fa,isro,سازمان تحقیقات فضایی هند,سازمان تحقیقات فضایی هند (ISRO)
+data/companies_agency_map.json,$[5].fa,jaxa,جاکسا - آژانس اکتشافات هوافضای ژاپن,آژانس اکتشافات هوافضای ژاپن (JAXA)
+data/companies_agency_map.json,$[7].fa,isa-iran,سازمان فضایی ایران,سازمان فضایی ایران (ISA)
+data/companies_agency_map.json,$[8].fa,isrc-iran,پژوهشگاه فضایی ایران,پژوهشگاه فضایی ایران (ISRC)
+data/companies_agency_map.json,$[10].fa,aeb,آژانس فضایی برزیل,آژانس فضایی برزیل (AEB)
+data/companies_agency_map.json,$[25].fa,suparco,کمیسیون تحقیقات فضا و جو فراز پاکستان (سوپارکو),کمیسیون تحقیقات فضا و جو فراز پاکستان (SUPARCO)
+data/companies_agency_map.json,$[65].fa,uae-space-agency,آژانس فضایی امارات متحده عربی,آژانس فضایی امارات متحده عربی (UAE)
+data/country_profile_fast_v1.json,$.sites[5].fa,wallops,پایگاه پروازی والوپس,پایگاه پروازی والوپس (MARS)
+data/country_profile_fast_v1.json,$.sites[10].fa,kourou,پایگاه فضایی گویان، کورو,مرکز فضایی گویان (CSG)، کورو
+data/country_profile_fast_v1.json,$.sites[15].fa,elarenosillo,ال آرنوسیو (سدآ),ال آرنوسیو (CEDEA)
+data/country_profile_fast_v1.json,$.sites[26].fa,sriharikota,مرکز فضایی ساتیش دهاوان (شار),مرکز فضایی ساتیش دهاوان (SHAR)
+data/country_profile_fast_v1.json,$.sites[54].fa,stennis,مرکز فضایی استنیس ناسا,مرکز فضایی استنیس (NASA)
+data/country_profile_fast_v1.json,$.sites[55].fa,pad0a,سکوی 0A والوپس,سکوی 0A والوپس (MARS)
+data/country_profile_fast_v1.json,$.sites[60].fa,thumba,پایگاه پرتاب راکت استوایی تومبا,پایگاه پرتاب راکت استوایی تومبا (TERLS)
+data/country_profile_fast_v1.json,$.companies[1].fa,ula,یونایتد لانچ الاینس,یونایتد لانچ الاینس (ULA)
+data/country_profile_fast_v1.json,$.companies[18].fa,rfa,راکت فکتوری آگسبورگ,راکت فکتوری آگسبورگ (RFA)
+data/country_profile_fast_v1.json,$.companies[22].fa,pldspace,پی‌ال‌دی اسپیس,PLD Space
+data/country_profile_fast_v1.json,$.companies[27].fa,energia,انرژیا,RSC Energia
+data/country_profile_fast_v1.json,$.companies[28].fa,calt,آکادمی فناوری پرتابگر چین,آکادمی فناوری پرتابگر چین (CALT)
+data/country_profile_fast_v1.json,$.companies[29].fa,sast,آکادمی فناوری فضایی شانگهای,آکادمی فناوری فضایی شانگهای (SAST)
+data/country_profile_fast_v1.json,$.companies[37].fa,casspace,سی‌ای‌اس اسپیس,CAS Space
+data/country_profile_fast_v1.json,$.companies[46].fa,aio-iran,سازمان صنایع هوافضا,سازمان صنایع هوافضا (AIO)
+data/country_profile_fast_v1.json,$.companies[47].fa,irgc-space,بخش فضایی نیروی هوافضای سپاه,بخش فضایی نیروی هوافضای سپاه (IRGC)
+data/country_profile_fast_v1.json,$.companies[68].fa,ihi,آی‌اچ‌آی ایروسپیس,IHI Aerospace
+data/country_profile_fast_v1.json,$.companies[82].fa,energomash,ان‌پی‌او انرگومash,NPO Energomash
+data/country_profile_fast_v1.json,$.companies[83].fa,kbkha,کا‌بی خیم‌آوتوماتیکا,KB Khimavtomatika (KBKhA)
+data/country_profile_fast_v1.json,$.companies[91].fa,sitael,سیتائل,SITAEL
+data/country_profile_fast_v1.json,$.companies[92].fa,okb-fakel,اوکی‌بی فاکل,OKB Fakel
+data/country_profile_fast_v1.json,$.companies[95].fa,aio-propulsion,صنایع سوخت و پیشرانه هوافضا,بخش پیشرانش سازمان صنایع هوافضا (AIO)
+data/country_profile_fast_v1.json,$.companies[102].fa,dlr-lampoldshausen,مرکز تست پیشرانه لامپولدس‌هاوزن آلمان,مرکز آزمون لامپولدس‌هاوزن (DLR)
+data/country_profile_fast_v1.json,$.companies[103].fa,nasa-stennis,مجتمع تست پیشرانه استنیس ناسا,مرکز فضایی استنیس (NASA)
+data/country_profile_fast_v1.json,$.companies[105].fa,nasa-wstf,پایگاه تست وایت سندز ناسا,مرکز آزمون وایت سندز (NASA)
+data/country_profile_fast_v1.json,$.companies[106].fa,lpsc-test,مجتمع پیشرانه‌های ایسرو (IPRC)، مرکز آزمون ماهندراگیری,مجتمع پیشرانه ISRO (IPRC)
+data/country_profile_fast_v1.json,$.companies[118].fa,ion-x,آیون-ایکس,ION-X
+data/country_profile_fast_v1.json,$.companies[123].fa,miprons,میپرونز,MIPRONS
+data/country_profile_fast_v1.json,$.companies[124].fa,ienai-space,ایِنای اسپیس,IENAI Space
+data/country_profile_fast_v1.json,$.companies[125].fa,uec-kuznetsov,او‌ای‌سی-کوزنتسوف,UEC-Kuznetsov
+data/country_profile_fast_v1.json,$.companies[130].fa,atd-aerospace-rs,ای‌تی‌دی ایروسپیس آر‌اس,ATD Aerospace RS
+data/country_profile_fast_v1.json,$.companies[132].fa,nasa,ناسا,NASA
+data/country_profile_fast_v1.json,$.companies[133].fa,esa,آژانس فضایی اروپا,آژانس فضایی اروپا (ESA)
+data/country_profile_fast_v1.json,$.companies[135].fa,casc,کاسک - شرکت علوم و فناوری هوافضای چین,شرکت علوم و فناوری هوافضای چین (CASC)
+data/country_profile_fast_v1.json,$.companies[136].fa,isro,سازمان تحقیقات فضایی هند,سازمان تحقیقات فضایی هند (ISRO)
+data/country_profile_fast_v1.json,$.companies[137].fa,jaxa,جاکسا - آژانس اکتشافات هوافضای ژاپن,آژانس اکتشافات هوافضای ژاپن (JAXA)
+data/country_profile_fast_v1.json,$.companies[139].fa,isa-iran,سازمان فضایی ایران,سازمان فضایی ایران (ISA)
+data/country_profile_fast_v1.json,$.companies[140].fa,isrc-iran,پژوهشگاه فضایی ایران,پژوهشگاه فضایی ایران (ISRC)
+data/country_profile_fast_v1.json,$.companies[142].fa,aeb,آژانس فضایی برزیل,آژانس فضایی برزیل (AEB)
+data/country_profile_fast_v1.json,$.companies[157].fa,suparco,کمیسیون تحقیقات فضا و جو فراز پاکستان (سوپارکو),کمیسیون تحقیقات فضا و جو فراز پاکستان (SUPARCO)
+data/country_profile_fast_v1.json,$.companies[197].fa,uae-space-agency,آژانس فضایی امارات متحده عربی,آژانس فضایی امارات متحده عربی (UAE)
+data/country_profile_fast_v1.json,$.companies[235].fa,mt-aerospace,ام‌تی ایروسپیس,MT Aerospace
+data/country_profile_fast_v1.json,$.companies[236].fa,coaes,سی‌ای‌ای‌اس (الکترونیک فضایی),CAES Advanced Electronics
+data/country_profile_fast_v1.json,$.companies[237].fa,apco-technologies,آپکو تکنولوژیز,APCO Technologies
+data/country_profile_fast_v1.json,$.companies[240].fa,ohb,او‌اچ‌بی,OHB
+data/country_profile_fast_v1.json,$.companies[242].fa,sstl,اس‌اس‌تی‌ال (سوری),سوری ستلایت تکنولوژی (SSTL)
+data/country_profile_fast_v1.json,$.companies[243].fa,reshetnev,رشتنف,ISS Reshetnev
+data/country_profile_fast_v1.json,$.companies[247].fa,iceye,آیس‌آی,ICEYE
+data/country_profile_fast_v1.json,$.companies[249].fa,cast,پژوهشکدهٔ فناوری فضایی چین (کست),آکادمی فناوری فضایی چین (CAST)
+data/country_profile_fast_v1.json,$.companies[254].fa,aac-clyde,ای‌ای‌سی کلاید اسپیس,AAC Clyde Space
+data/country_profile_fast_v1.json,$.companies[256].fa,avs-uk,ای‌وی‌اس بریتانیا,AVS Added Value Solutions UK
+data/country_profile_fast_v1.json,$.companies[262].fa,all-space,آل‌اسپیس,ALL.SPACE Networks Limited
+data/country_profile_fast_v1.json,$.companies[265].fa,dhv-technology,دی‌اچ‌وی تکنولوژی,DHV Technology
+data/country_profile_fast_v1.json,$.companies[266].fa,orbita-addnics,آدنیکس,ADDNICS
+data/country_profile_fast_v1.json,$.companies[273].fa,orbita-eagle-industry,ایگل اینداستری,EAGLE INDUSTRY
+data/country_profile_fast_v1.json,$.companies[274].fa,orbita-genesia,جنزیا,GENESIA
+data/country_profile_fast_v1.json,$.companies[276].fa,orbita-nec-space-technologies,ان‌ای‌سی اسپیس تکنولوژیز,فناوری‌های فضایی NEC
+data/country_profile_fast_v1.json,$.companies[279].fa,raspehr-0019-meisei-electric-co-ltd,میسه الکتریک,MEISEI ELECTRIC
+data/country_profile_fast_v1.json,$.companies[281].fa,raspehr-0041-3d-plus,تری‌دی پلاس,3D PLUS
+data/country_profile_fast_v1.json,$.companies[282].fa,raspehr-0043-satlantis,ستلنتیس,SATLANTIS
+data/country_profile_fast_v1.json,$.companies[284].fa,ksat-ground-services,کُنگسبرگ ستلایت سرویسز (کی‌ست),کُنگسبرگ ستلایت سرویسز (KSAT)
+data/country_profile_fast_v1.json,$.companies[287].fa,raspehr-gs-atlas-space-operations,اطلس اسپیس آپریشنز,ATLAS Space Operations
+data/country_profile_fast_v1.json,$.companies[288].fa,raspehr-gs-rbc-signals,آر‌بی‌سی سیگنالز,RBC Signals
+data/country_profile_fast_v1.json,$.companies[291].fa,raspehr-gs-ssc-space,شرکت فضایی اس‌اس‌سی,SSC Space AB
+data/country_profile_fast_v1.json,$.companies[301].fa,stanford-space-rendezvous-lab,آزمایشگاه ملاقات فضایی دانشگاه استنفورد,آزمایشگاه ملاقات فضایی دانشگاه استنفورد (SLAB)
+data/country_profile_fast_v1.json,$.companies[305].fa,esa-estec-test-centre,مرکز آزمون استک آژانس فضایی اروپا,مرکز آزمون ESTEC، آژانس فضایی اروپا (ESA)
+data/country_profile_fast_v1.json,$.companies[306].fa,orbita-inpe-lit,آزمایشگاه یکپارچه‌سازی و آزمون اینپه,آزمایشگاه یکپارچه‌سازی و آزمون INPE (LIT)
+data/country_profile_fast_v1.json,$.companies[307].fa,raspehr-0106-isro-isite-satellite-integration-an,مرکز یکپارچه‌سازی و آزمون ماهواره ایسرو (ISITE),مرکز یکپارچه‌سازی و آزمون ماهواره ISRO (ISITE)
+data/country_profile_fast_v1.json,$.companies[308].fa,raspehr-0113-nasa-in-space-propulsion-facility,تأسیسات آزمون پیشرانش در فضا ناسا,تأسیسات آزمون پیشرانش در فضا (NASA)
+data/country_profile_fast_v1.json,$.companies[309].fa,esa-cebreros-dsa2,ایستگاه فضای دور سبروس (DSA 2),آنتن اعماق فضا سبروس (DSA 2)، آژانس فضایی اروپا (ESA)
+data/country_profile_fast_v1.json,$.companies[310].fa,orbita-ksat-svalbard,ایستگاه سوالبارد کی‌ست,ایستگاه سوالبارد KSAT
+data/country_profile_fast_v1.json,$.companies[311].fa,orbita-ksat-trollsat,ایستگاه ترول‌ست کی‌ست,ایستگاه TrollSat شرکت KSAT
+data/country_profile_fast_v1.json,$.companies[312].fa,orbita-ssc-kiruna,ایستگاه زمینی اسرنگ (کی‌رونا),ایستگاه زمینی اسرنگ (SSC)، کیرونا
+data/country_profile_fast_v1.json,$.companies[313].fa,orbita-ssc-santiago,ایستگاه سانتیاگوی اس‌اس‌سی,ایستگاه سانتیاگو (SSC)
+data/country_profile_fast_v1.json,$.companies[314].fa,orbita-ssc-dongara,مرکز فضایی استرالیای غربی اس‌اس‌سی (WASC),مرکز فضایی استرالیای غربی (SSC، WASC)
+data/country_profile_fast_v1.json,$.companies[315].fa,orbita-ssc-south-point,ایستگاه ساوث پوینت اس‌اس‌سی,ایستگاه ساوث پوینت (SSC)، هاوایی
+data/country_profile_fast_v1.json,$.companies[316].fa,orbita-nasa-wallops-ground,ایستگاه زمینی والوپس ناسا,ایستگاه زمینی والوپس (NASA)
+data/country_profile_fast_v1.json,$.companies[317].fa,orbita-esa-new-norcia,ایستگاه فضای دور نیو نورسیا,ایستگاه اعماق فضا نیو نورسیا (ESA)
+data/country_profile_fast_v1.json,$.companies[318].fa,orbita-esa-malargue,ایستگاه فضای دور مالارگوئه,ایستگاه اعماق فضا مالارگوئه (ESA)
+data/country_profile_fast_v1.json,$.companies[319].fa,orbita-esa-kiruna,ایستگاه کیرونای آژانس فضایی اروپا,ایستگاه زمینی کیرونا (ESA)
+data/country_profile_fast_v1.json,$.companies[320].fa,orbita-esa-santa-maria,ایستگاه سانتا ماریای آژانس فضایی اروپا,ایستگاه زمینی سانتا ماریا (ESA)
+data/country_profile_fast_v1.json,$.companies[321].fa,orbita-nasa-goldstone,مجموعه ارتباطات اعماق فضای گلدستون,مجموعه ارتباطات اعماق فضا گلدستون (NASA)
+data/country_profile_fast_v1.json,$.companies[322].fa,orbita-nasa-madrid,مجموعه ارتباطات اعماق فضای مادرید,مجموعه ارتباطات اعماق فضا مادرید (NASA)
+data/country_profile_fast_v1.json,$.companies[323].fa,orbita-nasa-canberra,مجموعه ارتباطات اعماق فضای کانبرا,مجموعه ارتباطات اعماق فضا کانبرا (NASA)
+data/country_profile_fast_v1.json,$.companies[324].fa,raspehr-0131-noaa-fairbanks-command-and-data-acq,ایستگاه دریافت و فرمان فربنکس نوآ,ایستگاه دریافت و فرمان فربنکس (NOAA)
+data/country_profile_fast_v1.json,$.companies[325].fa,raspehr-gs-esa-kourou,ایستگاه زمینی کورو آژانس فضایی اروپا,ایستگاه زمینی کورو (ESA)
+data/country_profile_fast_v1.json,$.companies[326].fa,raspehr-gs-esa-redu,ایستگاه زمینی ردو آژانس فضایی اروپا,ایستگاه زمینی ردو (ESA)
+data/country_profile_fast_v1.json,$.companies[327].fa,raspehr-gs-jaxa-katsuura,ایستگاه رهگیری و ارتباطات کاتسورا جاکسا,ایستگاه رهگیری و ارتباطات کاتسورا (JAXA)
+data/country_profile_fast_v1.json,$.companies[328].fa,raspehr-gs-jaxa-usuda,مرکز اعماق فضای اوسودا جاکسا,مرکز اعماق فضا اوسودا (JAXA)
+data/country_profile_fast_v1.json,$.companies[329].fa,raspehr-gs-jaxa-misasa,ایستگاه اعماق فضای میساسا جاکسا,ایستگاه اعماق فضا میساسا (JAXA)
+data/country_profile_fast_v1.json,$.companies[330].fa,raspehr-gs-jaxa-okinawa,ایستگاه رهگیری و ارتباطات اوکیناوا جاکسا,ایستگاه رهگیری و ارتباطات اوکیناوا (JAXA)
+data/country_profile_fast_v1.json,$.companies[331].fa,raspehr-gs-inpe-cuiaba,ایستگاه زمینی کویابا مؤسسه پژوهش‌های فضایی برزیل,ایستگاه زمینی کویابا (INPE، ETC)
+data/country_profile_fast_v1.json,$.companies[332].fa,raspehr-gs-inpe-alcantara,ایستگاه زمینی آلکانتارا مؤسسه پژوهش‌های فضایی برزیل,ایستگاه زمینی آلکانتارا (INPE، ETA)
+data/country_profile_fast_v1.json,$.companies[333].fa,raspehr-gs-sansa-hartebeesthoek,ایستگاه زمینی هارتبستهوک سازمان فضایی آفریقای جنوبی,ایستگاه زمینی هارتبستهوک (SANSA)
+data/country_profile_fast_v1.json,$.companies[334].fa,raspehr-gs-ssc-clewiston,ایستگاه زمینی کلیویستون اس‌اس‌سی,ایستگاه زمینی کلیویستون (SSC)
+data/country_profile_fast_v1.json,$.companies[335].fa,raspehr-gs-ssc-irbene,ایستگاه زمینی ایربنه اس‌اس‌سی,ایستگاه زمینی ایربنه (SSC)
+data/country_profile_fast_v1.json,$.companies[336].fa,raspehr-gs-ssc-north-pole,ایستگاه زمینی نورث‌پل اس‌اس‌سی,ایستگاه زمینی نورث‌پل (SSC)
+data/country_profile_fast_v1.json,$.companies[337].fa,raspehr-gs-ssc-siracha,ایستگاه زمینی سیراچا اس‌اس‌سی,ایستگاه زمینی سیراچا (SSC)
+data/country_profile_fast_v1.json,$.companies[338].fa,raspehr-gs-kari-yeoju,آنتن ۳۵متری اعماق فضای یوجو مؤسسه پژوهش هوافضای کره,آنتن ۳۵متری اعماق فضا یوجو (KARI)
+data/country_profile_fast_v1.json,$.companies[339].fa,raspehr-gs-nasa-asf-fairbanks,سایت اصلی مرکز ماهواره‌ای آلاسکا در فربنکس,سایت اصلی مرکز ماهواره‌ای آلاسکا، فربنکس (NASA)
+data/country_profile_fast_v1.json,$.companies[340].fa,raspehr-gs-nasa-asf-richardson-as4,سایت ریچاردسون آنتن AS4 مرکز ماهواره‌ای آلاسکا,سایت ریچاردسون، آنتن AS4 مرکز ماهواره‌ای آلاسکا (NASA)
+data/country_profile_fast_v1.json,$.companies[341].fa,raspehr-gs-nasa-kennedy-uplink,ایستگاه ارسال فرمان کندی ناسا,ایستگاه ارسال فرمان کندی (NASA)
+data/country_profile_fast_v1.json,$.companies[342].fa,raspehr-gs-nasa-ponce-de-leon,ایستگاه پونس د لئون ناسا,ایستگاه پونس د لئون (NASA)
+data/country_profile_fast_v1.json,$.companies[343].fa,raspehr-gs-nasa-white-sands-complex,مجموعه وایت سندز ناسا,مجموعه وایت سندز (NASA)
+data/country_profile_fast_v1.json,$.companies[344].fa,raspehr-gs-nasa-mcmurdo,ایستگاه زمینی مک‌موردو ناسا,ایستگاه زمینی مک‌موردو (NASA)
+data/country_profile_fast_v1.json,$.companies[345].fa,raspehr-gs-ksat-singapore,ایستگاه زمینی ماهواره‌ای کی‌ست در سنگاپور,ایستگاه زمینی ماهواره‌ای سنگاپور (KSAT)
+data/country_profile_fast_v1.json,$.companies[346].fa,raspehr-gs-noaa-wcdas,ایستگاه فرمان‌دهی و دریافت داده والاپس NOAA,ایستگاه فرمان‌دهی و دریافت داده والاپس (NOAA، WCDAS)
+data/country_profile_fast_v1.json,$.companies[348].fa,esa-esoc,مرکز عملیات فضایی اروپا (اسوک),مرکز عملیات فضایی اروپا (ESOC، ESA)
+data/country_profile_fast_v1.json,$.companies[349].fa,orbita-dlr-gsoc,مرکز عملیات فضایی آلمان (GSOC),مرکز عملیات فضایی آلمان (DLR، GSOC)
+data/country_profile_fast_v1.json,$.companies[350].fa,orbita-dlr-columbus-control,مرکز کنترل کلمبوس,مرکز کنترل کلمبوس (DLR)
+data/country_profile_fast_v1.json,$.companies[351].fa,raspehr-0157-isro-istrac-mission-operations,مرکز عملیات مأموریت ایستراک ایسرو,مرکز عملیات مأموریت ISTRAC (ISRO)
+data/country_profile_fast_v1.json,$.companies[352].fa,raspehr-mc-nasa-mission-control-center-mcc-h,مرکز کنترل مأموریت کریستوفر کرافت ناسا,مرکز کنترل مأموریت کریستوفر کرافت (NASA، MCC-H)
+data/country_profile_fast_v1.json,$.companies[354].fa,raspehr-mc-jaxa-tsukuba-space-center-mission-control,مرکز کنترل مأموریت تسوکوبا جاکسا و آزمایشگاه کیبو,مرکز فضایی تسوکوبا (JAXA)
+data/country_profile_fast_v1.json,$.companies[355].fa,raspehr-mc-beijing-aerospace-flight-control-center-bacc,مرکز کنترل پرواز فضایی پکن,مرکز کنترل پرواز فضایی پکن (BACC)
+data/country_profile_fast_v1.json,$.companies[356].fa,raspehr-mc-inpe-satellite-control-center-ccs,مرکز کنترل ماهواره‌های اینپه,مرکز کنترل ماهواره‌های INPE (CCS)
+data/country_profile_fast_v1.json,$.companies[357].fa,raspehr-mc-mbrsc-mission-control-and-satellite-operations,مرکز کنترل مأموریت مرکز فضایی محمد بن راشد,مرکز کنترل مأموریت و عملیات ماهواره‌ای MBRSC
+data/country_profile_fast_v1.json,$.companies[358].fa,raspehr-mc-jpl-space-flight-operations-facility-sfof,مرکز عملیات شبکه اعماق فضا جی‌پی‌ال ناسا,مرکز عملیات پرواز فضایی JPL (SFOF)
+data/country_profile_fast_v1.json,$.companies[359].fa,raspehr-mc-noaa-satellite-operations-control-center-socc,مرکز کنترل عملیات ماهواره‌ای نوآ,مرکز کنترل عملیات ماهواره‌ای NOAA (SOCC)
+data/country_profile_fast_v1.json,$.companies[360].fa,raspehr-mc-isro-master-control-facility-mcf-hassan,مرکز کنترل اصلی ماهواره‌های هند در حسن,مرکز کنترل اصلی ماهواره‌های ISRO (MCF)، حسن
+data/country_profile_fast_v1.json,$.companies[362].fa,raspehr-mc-isro-mcf-bhopal,مرکز کنترل اصلی ماهواره‌های هند در بوپال,مرکز کنترل اصلی ماهواره‌های ISRO، بوپال
+data/companies_launch_map.json,$[1].fa,ula,یونایتد لانچ الاینس,یونایتد لانچ الاینس (ULA)
+data/companies_launch_map.json,$[18].fa,rfa,راکت فکتوری آگسبورگ,راکت فکتوری آگسبورگ (RFA)
+data/companies_launch_map.json,$[22].fa,pldspace,پی‌ال‌دی اسپیس,PLD Space
+data/companies_launch_map.json,$[27].fa,energia,انرژیا,RSC Energia
+data/companies_launch_map.json,$[28].fa,calt,آکادمی فناوری پرتابگر چین,آکادمی فناوری پرتابگر چین (CALT)
+data/companies_launch_map.json,$[29].fa,sast,آکادمی فناوری فضایی شانگهای,آکادمی فناوری فضایی شانگهای (SAST)
+data/companies_launch_map.json,$[37].fa,casspace,سی‌ای‌اس اسپیس,CAS Space
+data/companies_launch_map.json,$[46].fa,aio-iran,سازمان صنایع هوافضا,سازمان صنایع هوافضا (AIO)
+data/companies_launch_map.json,$[47].fa,irgc-space,بخش فضایی نیروی هوافضای سپاه,بخش فضایی نیروی هوافضای سپاه (IRGC)
+data/companies_mission_control.json,$[0].fa,esa-esoc,مرکز عملیات فضایی اروپا (اسوک),مرکز عملیات فضایی اروپا (ESOC، ESA)
+data/companies_mission_control.json,$[1].fa,orbita-dlr-gsoc,مرکز عملیات فضایی آلمان (GSOC),مرکز عملیات فضایی آلمان (DLR، GSOC)
+data/companies_mission_control.json,$[2].fa,orbita-dlr-columbus-control,مرکز کنترل کلمبوس,مرکز کنترل کلمبوس (DLR)
+data/companies_mission_control.json,$[3].fa,raspehr-0157-isro-istrac-mission-operations,مرکز عملیات مأموریت ایستراک ایسرو,مرکز عملیات مأموریت ISTRAC (ISRO)
+data/companies_mission_control.json,$[4].fa,raspehr-mc-nasa-mission-control-center-mcc-h,مرکز کنترل مأموریت کریستوفر کرافت ناسا,مرکز کنترل مأموریت کریستوفر کرافت (NASA، MCC-H)
+data/companies_mission_control.json,$[6].fa,raspehr-mc-jaxa-tsukuba-space-center-mission-control,مرکز کنترل مأموریت تسوکوبا جاکسا و آزمایشگاه کیبو,مرکز فضایی تسوکوبا (JAXA)
+data/companies_mission_control.json,$[7].fa,raspehr-mc-beijing-aerospace-flight-control-center-bacc,مرکز کنترل پرواز فضایی پکن,مرکز کنترل پرواز فضایی پکن (BACC)
+data/companies_mission_control.json,$[8].fa,raspehr-mc-inpe-satellite-control-center-ccs,مرکز کنترل ماهواره‌های اینپه,مرکز کنترل ماهواره‌های INPE (CCS)
+data/companies_mission_control.json,$[9].fa,raspehr-mc-mbrsc-mission-control-and-satellite-operations,مرکز کنترل مأموریت مرکز فضایی محمد بن راشد,مرکز کنترل مأموریت و عملیات ماهواره‌ای MBRSC
+data/companies_mission_control.json,$[10].fa,raspehr-mc-jpl-space-flight-operations-facility-sfof,مرکز عملیات شبکه اعماق فضا جی‌پی‌ال ناسا,مرکز عملیات پرواز فضایی JPL (SFOF)
+data/companies_mission_control.json,$[11].fa,raspehr-mc-noaa-satellite-operations-control-center-socc,مرکز کنترل عملیات ماهواره‌ای نوآ,مرکز کنترل عملیات ماهواره‌ای NOAA (SOCC)
+data/companies_mission_control.json,$[12].fa,raspehr-mc-isro-master-control-facility-mcf-hassan,مرکز کنترل اصلی ماهواره‌های هند در حسن,مرکز کنترل اصلی ماهواره‌های ISRO (MCF)، حسن
+data/companies_mission_control.json,$[14].fa,raspehr-mc-isro-mcf-bhopal,مرکز کنترل اصلی ماهواره‌های هند در بوپال,مرکز کنترل اصلی ماهواره‌های ISRO، بوپال
+data/companies_test_facility.json,$[0].fa,esa-estec-test-centre,مرکز آزمون استک آژانس فضایی اروپا,مرکز آزمون ESTEC، آژانس فضایی اروپا (ESA)
+data/companies_test_facility.json,$[1].fa,orbita-inpe-lit,آزمایشگاه یکپارچه‌سازی و آزمون اینپه,آزمایشگاه یکپارچه‌سازی و آزمون INPE (LIT)
+data/companies_test_facility.json,$[2].fa,raspehr-0106-isro-isite-satellite-integration-an,مرکز یکپارچه‌سازی و آزمون ماهواره ایسرو (ISITE),مرکز یکپارچه‌سازی و آزمون ماهواره ISRO (ISITE)
+data/companies_test_facility.json,$[3].fa,raspehr-0113-nasa-in-space-propulsion-facility,تأسیسات آزمون پیشرانش در فضا ناسا,تأسیسات آزمون پیشرانش در فضا (NASA)
+data/companies_launch.json,$[1].fa,ula,یونایتد لانچ الاینس,یونایتد لانچ الاینس (ULA)
+data/companies_launch.json,$[18].fa,rfa,راکت فکتوری آگسبورگ,راکت فکتوری آگسبورگ (RFA)
+data/companies_launch.json,$[22].fa,pldspace,پی‌ال‌دی اسپیس,PLD Space
+data/companies_launch.json,$[27].fa,energia,انرژیا,RSC Energia
+data/companies_launch.json,$[28].fa,calt,آکادمی فناوری پرتابگر چین,آکادمی فناوری پرتابگر چین (CALT)
+data/companies_launch.json,$[29].fa,sast,آکادمی فناوری فضایی شانگهای,آکادمی فناوری فضایی شانگهای (SAST)
+data/companies_launch.json,$[37].fa,casspace,سی‌ای‌اس اسپیس,CAS Space
+data/companies_launch.json,$[46].fa,aio-iran,سازمان صنایع هوافضا,سازمان صنایع هوافضا (AIO)
+data/companies_launch.json,$[47].fa,irgc-space,بخش فضایی نیروی هوافضای سپاه,بخش فضایی نیروی هوافضای سپاه (IRGC)
+data/companies_ground_station.json,$[0].fa,esa-cebreros-dsa2,ایستگاه فضای دور سبروس (DSA 2),آنتن اعماق فضا سبروس (DSA 2)، آژانس فضایی اروپا (ESA)
+data/companies_ground_station.json,$[1].fa,orbita-ksat-svalbard,ایستگاه سوالبارد کی‌ست,ایستگاه سوالبارد KSAT
+data/companies_ground_station.json,$[2].fa,orbita-ksat-trollsat,ایستگاه ترول‌ست کی‌ست,ایستگاه TrollSat شرکت KSAT
+data/companies_ground_station.json,$[3].fa,orbita-ssc-kiruna,ایستگاه زمینی اسرنگ (کی‌رونا),ایستگاه زمینی اسرنگ (SSC)، کیرونا
+data/companies_ground_station.json,$[4].fa,orbita-ssc-santiago,ایستگاه سانتیاگوی اس‌اس‌سی,ایستگاه سانتیاگو (SSC)
+data/companies_ground_station.json,$[5].fa,orbita-ssc-dongara,مرکز فضایی استرالیای غربی اس‌اس‌سی (WASC),مرکز فضایی استرالیای غربی (SSC، WASC)
+data/companies_ground_station.json,$[6].fa,orbita-ssc-south-point,ایستگاه ساوث پوینت اس‌اس‌سی,ایستگاه ساوث پوینت (SSC)، هاوایی
+data/companies_ground_station.json,$[7].fa,orbita-nasa-wallops-ground,ایستگاه زمینی والوپس ناسا,ایستگاه زمینی والوپس (NASA)
+data/companies_ground_station.json,$[8].fa,orbita-esa-new-norcia,ایستگاه فضای دور نیو نورسیا,ایستگاه اعماق فضا نیو نورسیا (ESA)
+data/companies_ground_station.json,$[9].fa,orbita-esa-malargue,ایستگاه فضای دور مالارگوئه,ایستگاه اعماق فضا مالارگوئه (ESA)
+data/companies_ground_station.json,$[10].fa,orbita-esa-kiruna,ایستگاه کیرونای آژانس فضایی اروپا,ایستگاه زمینی کیرونا (ESA)
+data/companies_ground_station.json,$[11].fa,orbita-esa-santa-maria,ایستگاه سانتا ماریای آژانس فضایی اروپا,ایستگاه زمینی سانتا ماریا (ESA)
+data/companies_ground_station.json,$[12].fa,orbita-nasa-goldstone,مجموعه ارتباطات اعماق فضای گلدستون,مجموعه ارتباطات اعماق فضا گلدستون (NASA)
+data/companies_ground_station.json,$[13].fa,orbita-nasa-madrid,مجموعه ارتباطات اعماق فضای مادرید,مجموعه ارتباطات اعماق فضا مادرید (NASA)
+data/companies_ground_station.json,$[14].fa,orbita-nasa-canberra,مجموعه ارتباطات اعماق فضای کانبرا,مجموعه ارتباطات اعماق فضا کانبرا (NASA)
+data/companies_ground_station.json,$[15].fa,raspehr-0131-noaa-fairbanks-command-and-data-acq,ایستگاه دریافت و فرمان فربنکس نوآ,ایستگاه دریافت و فرمان فربنکس (NOAA)
+data/companies_ground_station.json,$[16].fa,raspehr-gs-esa-kourou,ایستگاه زمینی کورو آژانس فضایی اروپا,ایستگاه زمینی کورو (ESA)
+data/companies_ground_station.json,$[17].fa,raspehr-gs-esa-redu,ایستگاه زمینی ردو آژانس فضایی اروپا,ایستگاه زمینی ردو (ESA)
+data/companies_ground_station.json,$[18].fa,raspehr-gs-jaxa-katsuura,ایستگاه رهگیری و ارتباطات کاتسورا جاکسا,ایستگاه رهگیری و ارتباطات کاتسورا (JAXA)
+data/companies_ground_station.json,$[19].fa,raspehr-gs-jaxa-usuda,مرکز اعماق فضای اوسودا جاکسا,مرکز اعماق فضا اوسودا (JAXA)
+data/companies_ground_station.json,$[20].fa,raspehr-gs-jaxa-misasa,ایستگاه اعماق فضای میساسا جاکسا,ایستگاه اعماق فضا میساسا (JAXA)
+data/companies_ground_station.json,$[21].fa,raspehr-gs-jaxa-okinawa,ایستگاه رهگیری و ارتباطات اوکیناوا جاکسا,ایستگاه رهگیری و ارتباطات اوکیناوا (JAXA)
+data/companies_ground_station.json,$[22].fa,raspehr-gs-inpe-cuiaba,ایستگاه زمینی کویابا مؤسسه پژوهش‌های فضایی برزیل,ایستگاه زمینی کویابا (INPE، ETC)
+data/companies_ground_station.json,$[23].fa,raspehr-gs-inpe-alcantara,ایستگاه زمینی آلکانتارا مؤسسه پژوهش‌های فضایی برزیل,ایستگاه زمینی آلکانتارا (INPE، ETA)
+data/companies_ground_station.json,$[24].fa,raspehr-gs-sansa-hartebeesthoek,ایستگاه زمینی هارتبستهوک سازمان فضایی آفریقای جنوبی,ایستگاه زمینی هارتبستهوک (SANSA)
+data/companies_ground_station.json,$[25].fa,raspehr-gs-ssc-clewiston,ایستگاه زمینی کلیویستون اس‌اس‌سی,ایستگاه زمینی کلیویستون (SSC)
+data/companies_ground_station.json,$[26].fa,raspehr-gs-ssc-irbene,ایستگاه زمینی ایربنه اس‌اس‌سی,ایستگاه زمینی ایربنه (SSC)
+data/companies_ground_station.json,$[27].fa,raspehr-gs-ssc-north-pole,ایستگاه زمینی نورث‌پل اس‌اس‌سی,ایستگاه زمینی نورث‌پل (SSC)
+data/companies_ground_station.json,$[28].fa,raspehr-gs-ssc-siracha,ایستگاه زمینی سیراچا اس‌اس‌سی,ایستگاه زمینی سیراچا (SSC)
+data/companies_ground_station.json,$[29].fa,raspehr-gs-kari-yeoju,آنتن ۳۵متری اعماق فضای یوجو مؤسسه پژوهش هوافضای کره,آنتن ۳۵متری اعماق فضا یوجو (KARI)
+data/companies_ground_station.json,$[30].fa,raspehr-gs-nasa-asf-fairbanks,سایت اصلی مرکز ماهواره‌ای آلاسکا در فربنکس,سایت اصلی مرکز ماهواره‌ای آلاسکا، فربنکس (NASA)
+data/companies_ground_station.json,$[31].fa,raspehr-gs-nasa-asf-richardson-as4,سایت ریچاردسون آنتن AS4 مرکز ماهواره‌ای آلاسکا,سایت ریچاردسون، آنتن AS4 مرکز ماهواره‌ای آلاسکا (NASA)
+data/companies_ground_station.json,$[32].fa,raspehr-gs-nasa-kennedy-uplink,ایستگاه ارسال فرمان کندی ناسا,ایستگاه ارسال فرمان کندی (NASA)
+data/companies_ground_station.json,$[33].fa,raspehr-gs-nasa-ponce-de-leon,ایستگاه پونس د لئون ناسا,ایستگاه پونس د لئون (NASA)
+data/companies_ground_station.json,$[34].fa,raspehr-gs-nasa-white-sands-complex,مجموعه وایت سندز ناسا,مجموعه وایت سندز (NASA)
+data/companies_ground_station.json,$[35].fa,raspehr-gs-nasa-mcmurdo,ایستگاه زمینی مک‌موردو ناسا,ایستگاه زمینی مک‌موردو (NASA)
+data/companies_ground_station.json,$[36].fa,raspehr-gs-ksat-singapore,ایستگاه زمینی ماهواره‌ای کی‌ست در سنگاپور,ایستگاه زمینی ماهواره‌ای سنگاپور (KSAT)
+data/companies_ground_station.json,$[37].fa,raspehr-gs-noaa-wcdas,ایستگاه فرمان‌دهی و دریافت داده والاپس NOAA,ایستگاه فرمان‌دهی و دریافت داده والاپس (NOAA، WCDAS)
+data/companies_ground_services.json,$[0].fa,ksat-ground-services,کُنگسبرگ ستلایت سرویسز (کی‌ست),کُنگسبرگ ستلایت سرویسز (KSAT)
+data/companies_ground_services.json,$[3].fa,raspehr-gs-atlas-space-operations,اطلس اسپیس آپریشنز,ATLAS Space Operations
+data/companies_ground_services.json,$[4].fa,raspehr-gs-rbc-signals,آر‌بی‌سی سیگنالز,RBC Signals
+data/companies_ground_services.json,$[7].fa,raspehr-gs-ssc-space,شرکت فضایی اس‌اس‌سی,SSC Space AB
+data/companies_propulsion.json,$[0].fa,ihi,آی‌اچ‌آی ایروسپیس,IHI Aerospace
+data/companies_propulsion.json,$[14].fa,energomash,ان‌پی‌او انرگومash,NPO Energomash
+data/companies_propulsion.json,$[15].fa,kbkha,کا‌بی خیم‌آوتوماتیکا,KB Khimavtomatika (KBKhA)
+data/companies_propulsion.json,$[23].fa,sitael,سیتائل,SITAEL
+data/companies_propulsion.json,$[24].fa,okb-fakel,اوکی‌بی فاکل,OKB Fakel
+data/companies_propulsion.json,$[27].fa,aio-propulsion,صنایع سوخت و پیشرانه هوافضا,بخش پیشرانش سازمان صنایع هوافضا (AIO)
+data/companies_propulsion.json,$[35].fa,dlr-lampoldshausen,مرکز تست پیشرانه لامپولدس‌هاوزن آلمان,مرکز آزمون لامپولدس‌هاوزن (DLR)
+data/companies_propulsion.json,$[36].fa,nasa-stennis,مجتمع تست پیشرانه استنیس ناسا,مرکز فضایی استنیس (NASA)
+data/companies_propulsion.json,$[38].fa,nasa-wstf,پایگاه تست وایت سندز ناسا,مرکز آزمون وایت سندز (NASA)
+data/companies_propulsion.json,$[39].fa,lpsc-test,مجتمع پیشرانه‌های ایسرو (IPRC)، مرکز آزمون ماهندراگیری,مجتمع پیشرانه ISRO (IPRC)
+data/companies_propulsion.json,$[54].fa,ion-x,آیون-ایکس,ION-X
+data/companies_propulsion.json,$[59].fa,miprons,میپرونز,MIPRONS
+data/companies_propulsion.json,$[60].fa,ienai-space,ایِنای اسپیس,IENAI Space
+data/companies_propulsion.json,$[61].fa,uec-kuznetsov,او‌ای‌سی-کوزنتسوف,UEC-Kuznetsov
+data/companies_propulsion.json,$[66].fa,atd-aerospace-rs,ای‌تی‌دی ایروسپیس آر‌اس,ATD Aerospace RS
+data/companies_payloads.json,$[1].fa,raspehr-0043-satlantis,ستلنتیس,SATLANTIS
+data/verified_relations.json,$.nodes[2].fa,dhv-technology,دی‌اچ‌وی تکنولوژی,DHV Technology
+data/verified_relations.json,$.nodes[4].fa,stanford-space-rendezvous-lab,آزمایشگاه ملاقات فضایی دانشگاه استنفورد,آزمایشگاه ملاقات فضایی دانشگاه استنفورد (SLAB)
+data/verified_relations.json,$.nodes[6].fa,ksat-ground-services,کُنگسبرگ ستلایت سرویسز (کی‌ست),کُنگسبرگ ستلایت سرویسز (KSAT)
+data/verified_relations.json,$.nodes[8].fa,esa-estec-test-centre,مرکز آزمون استک آژانس فضایی اروپا,مرکز آزمون ESTEC، آژانس فضایی اروپا (ESA)
+data/verified_relations.json,$.nodes[9].fa,esa-cebreros-dsa2,ایستگاه فضای دور سبروس (DSA 2),آنتن اعماق فضا سبروس (DSA 2)، آژانس فضایی اروپا (ESA)
+data/verified_relations.json,$.nodes[10].fa,esa-esoc,مرکز عملیات فضایی اروپا (اسوک),مرکز عملیات فضایی اروپا (ESOC، ESA)
+data/verified_relations.json,$.nodes[11].fa,esa,آژانس فضایی اروپا,آژانس فضایی اروپا (ESA)
+data/verified_relations.json,$.nodes[12].fa,sstl,اس‌اس‌تی‌ال (سوری),سوری ستلایت تکنولوژی (SSTL)
+data/verified_relations.json,$.nodes[27].fa,orbita-ksat-svalbard,ایستگاه سوالبارد کی‌ست,ایستگاه سوالبارد KSAT
+data/verified_relations.json,$.nodes[28].fa,orbita-ksat-trollsat,ایستگاه ترول‌ست کی‌ست,ایستگاه TrollSat شرکت KSAT
+data/verified_relations.json,$.nodes[29].fa,orbita-ssc-kiruna,ایستگاه زمینی اسرنگ (کی‌رونا),ایستگاه زمینی اسرنگ (SSC)، کیرونا
+data/verified_relations.json,$.nodes[30].fa,orbita-ssc-santiago,ایستگاه سانتیاگوی اس‌اس‌سی,ایستگاه سانتیاگو (SSC)
+data/verified_relations.json,$.nodes[31].fa,orbita-ssc-dongara,مرکز فضایی استرالیای غربی اس‌اس‌سی (WASC),مرکز فضایی استرالیای غربی (SSC، WASC)
+data/verified_relations.json,$.nodes[32].fa,orbita-ssc-south-point,ایستگاه ساوث پوینت اس‌اس‌سی,ایستگاه ساوث پوینت (SSC)، هاوایی
+data/verified_relations.json,$.nodes[33].fa,orbita-nasa-wallops-ground,ایستگاه زمینی والوپس ناسا,ایستگاه زمینی والوپس (NASA)
+data/verified_relations.json,$.nodes[34].fa,orbita-esa-new-norcia,ایستگاه فضای دور نیو نورسیا,ایستگاه اعماق فضا نیو نورسیا (ESA)
+data/verified_relations.json,$.nodes[35].fa,orbita-esa-malargue,ایستگاه فضای دور مالارگوئه,ایستگاه اعماق فضا مالارگوئه (ESA)
+data/verified_relations.json,$.nodes[36].fa,orbita-esa-kiruna,ایستگاه کیرونای آژانس فضایی اروپا,ایستگاه زمینی کیرونا (ESA)
+data/verified_relations.json,$.nodes[37].fa,orbita-esa-santa-maria,ایستگاه سانتا ماریای آژانس فضایی اروپا,ایستگاه زمینی سانتا ماریا (ESA)
+data/verified_relations.json,$.nodes[38].fa,orbita-nasa-goldstone,مجموعه ارتباطات اعماق فضای گلدستون,مجموعه ارتباطات اعماق فضا گلدستون (NASA)
+data/verified_relations.json,$.nodes[39].fa,orbita-nasa-madrid,مجموعه ارتباطات اعماق فضای مادرید,مجموعه ارتباطات اعماق فضا مادرید (NASA)
+data/verified_relations.json,$.nodes[40].fa,orbita-nasa-canberra,مجموعه ارتباطات اعماق فضای کانبرا,مجموعه ارتباطات اعماق فضا کانبرا (NASA)
+data/verified_relations.json,$.nodes[41].fa,raspehr-0131-noaa-fairbanks-command-and-data-acq,ایستگاه دریافت و فرمان فربنکس نوآ,ایستگاه دریافت و فرمان فربنکس (NOAA)
+data/verified_relations.json,$.nodes[42].fa,raspehr-gs-esa-kourou,ایستگاه زمینی کورو آژانس فضایی اروپا,ایستگاه زمینی کورو (ESA)
+data/verified_relations.json,$.nodes[43].fa,raspehr-gs-esa-redu,ایستگاه زمینی ردو آژانس فضایی اروپا,ایستگاه زمینی ردو (ESA)
+data/verified_relations.json,$.nodes[44].fa,raspehr-gs-jaxa-katsuura,ایستگاه رهگیری و ارتباطات کاتسورا جاکسا,ایستگاه رهگیری و ارتباطات کاتسورا (JAXA)
+data/verified_relations.json,$.nodes[45].fa,raspehr-gs-jaxa-usuda,مرکز اعماق فضای اوسودا جاکسا,مرکز اعماق فضا اوسودا (JAXA)
+data/verified_relations.json,$.nodes[46].fa,raspehr-gs-jaxa-misasa,ایستگاه اعماق فضای میساسا جاکسا,ایستگاه اعماق فضا میساسا (JAXA)
+data/verified_relations.json,$.nodes[47].fa,raspehr-gs-jaxa-okinawa,ایستگاه رهگیری و ارتباطات اوکیناوا جاکسا,ایستگاه رهگیری و ارتباطات اوکیناوا (JAXA)
+data/verified_relations.json,$.nodes[48].fa,raspehr-gs-inpe-cuiaba,ایستگاه زمینی کویابا مؤسسه پژوهش‌های فضایی برزیل,ایستگاه زمینی کویابا (INPE، ETC)
+data/verified_relations.json,$.nodes[49].fa,raspehr-gs-inpe-alcantara,ایستگاه زمینی آلکانتارا مؤسسه پژوهش‌های فضایی برزیل,ایستگاه زمینی آلکانتارا (INPE، ETA)
+data/verified_relations.json,$.nodes[50].fa,raspehr-gs-sansa-hartebeesthoek,ایستگاه زمینی هارتبستهوک سازمان فضایی آفریقای جنوبی,ایستگاه زمینی هارتبستهوک (SANSA)
+data/verified_relations.json,$.nodes[51].fa,raspehr-gs-ssc-clewiston,ایستگاه زمینی کلیویستون اس‌اس‌سی,ایستگاه زمینی کلیویستون (SSC)
+data/verified_relations.json,$.nodes[52].fa,raspehr-gs-ssc-irbene,ایستگاه زمینی ایربنه اس‌اس‌سی,ایستگاه زمینی ایربنه (SSC)
+data/verified_relations.json,$.nodes[53].fa,raspehr-gs-ssc-north-pole,ایستگاه زمینی نورث‌پل اس‌اس‌سی,ایستگاه زمینی نورث‌پل (SSC)
+data/verified_relations.json,$.nodes[54].fa,raspehr-gs-ssc-siracha,ایستگاه زمینی سیراچا اس‌اس‌سی,ایستگاه زمینی سیراچا (SSC)
+data/verified_relations.json,$.nodes[55].fa,raspehr-gs-kari-yeoju,آنتن ۳۵متری اعماق فضای یوجو مؤسسه پژوهش هوافضای کره,آنتن ۳۵متری اعماق فضا یوجو (KARI)
+data/verified_relations.json,$.nodes[56].fa,raspehr-gs-nasa-asf-fairbanks,سایت اصلی مرکز ماهواره‌ای آلاسکا در فربنکس,سایت اصلی مرکز ماهواره‌ای آلاسکا، فربنکس (NASA)
+data/verified_relations.json,$.nodes[57].fa,raspehr-gs-nasa-asf-richardson-as4,سایت ریچاردسون آنتن AS4 مرکز ماهواره‌ای آلاسکا,سایت ریچاردسون، آنتن AS4 مرکز ماهواره‌ای آلاسکا (NASA)
+data/verified_relations.json,$.nodes[58].fa,raspehr-gs-nasa-kennedy-uplink,ایستگاه ارسال فرمان کندی ناسا,ایستگاه ارسال فرمان کندی (NASA)
+data/verified_relations.json,$.nodes[59].fa,raspehr-gs-nasa-ponce-de-leon,ایستگاه پونس د لئون ناسا,ایستگاه پونس د لئون (NASA)
+data/verified_relations.json,$.nodes[60].fa,raspehr-gs-nasa-white-sands-complex,مجموعه وایت سندز ناسا,مجموعه وایت سندز (NASA)
+data/verified_relations.json,$.nodes[61].fa,raspehr-gs-nasa-mcmurdo,ایستگاه زمینی مک‌موردو ناسا,ایستگاه زمینی مک‌موردو (NASA)
+data/verified_relations.json,$.nodes[62].fa,raspehr-gs-ksat-singapore,ایستگاه زمینی ماهواره‌ای کی‌ست در سنگاپور,ایستگاه زمینی ماهواره‌ای سنگاپور (KSAT)
+data/verified_relations.json,$.nodes[63].fa,raspehr-gs-noaa-wcdas,ایستگاه فرمان‌دهی و دریافت داده والاپس NOAA,ایستگاه فرمان‌دهی و دریافت داده والاپس (NOAA، WCDAS)
+data/verified_relations.json,$.nodes[67].fa,orbita-dlr-gsoc,مرکز عملیات فضایی آلمان (GSOC),مرکز عملیات فضایی آلمان (DLR، GSOC)
+data/verified_relations.json,$.nodes[68].fa,orbita-dlr-columbus-control,مرکز کنترل کلمبوس,مرکز کنترل کلمبوس (DLR)
+data/verified_relations.json,$.nodes[69].fa,raspehr-0157-isro-istrac-mission-operations,مرکز عملیات مأموریت ایستراک ایسرو,مرکز عملیات مأموریت ISTRAC (ISRO)
+data/verified_relations.json,$.nodes[70].fa,raspehr-mc-nasa-mission-control-center-mcc-h,مرکز کنترل مأموریت کریستوفر کرافت ناسا,مرکز کنترل مأموریت کریستوفر کرافت (NASA، MCC-H)
+data/verified_relations.json,$.nodes[72].fa,raspehr-mc-jaxa-tsukuba-space-center-mission-control,مرکز کنترل مأموریت تسوکوبا جاکسا و آزمایشگاه کیبو,مرکز فضایی تسوکوبا (JAXA)
+data/verified_relations.json,$.nodes[73].fa,raspehr-mc-beijing-aerospace-flight-control-center-bacc,مرکز کنترل پرواز فضایی پکن,مرکز کنترل پرواز فضایی پکن (BACC)
+data/verified_relations.json,$.nodes[74].fa,raspehr-mc-inpe-satellite-control-center-ccs,مرکز کنترل ماهواره‌های اینپه,مرکز کنترل ماهواره‌های INPE (CCS)
+data/verified_relations.json,$.nodes[75].fa,raspehr-mc-mbrsc-mission-control-and-satellite-operations,مرکز کنترل مأموریت مرکز فضایی محمد بن راشد,مرکز کنترل مأموریت و عملیات ماهواره‌ای MBRSC
+data/verified_relations.json,$.nodes[76].fa,raspehr-mc-jpl-space-flight-operations-facility-sfof,مرکز عملیات شبکه اعماق فضا جی‌پی‌ال ناسا,مرکز عملیات پرواز فضایی JPL (SFOF)
+data/verified_relations.json,$.nodes[77].fa,raspehr-mc-noaa-satellite-operations-control-center-socc,مرکز کنترل عملیات ماهواره‌ای نوآ,مرکز کنترل عملیات ماهواره‌ای NOAA (SOCC)
+data/verified_relations.json,$.nodes[78].fa,raspehr-mc-isro-master-control-facility-mcf-hassan,مرکز کنترل اصلی ماهواره‌های هند در حسن,مرکز کنترل اصلی ماهواره‌های ISRO (MCF)، حسن
+data/verified_relations.json,$.nodes[80].fa,nasa,ناسا,NASA
+data/verified_relations.json,$.nodes[82].fa,isro,سازمان تحقیقات فضایی هند,سازمان تحقیقات فضایی هند (ISRO)
+data/verified_relations.json,$.nodes[83].fa,jaxa,جاکسا - آژانس اکتشافات هوافضای ژاپن,آژانس اکتشافات هوافضای ژاپن (JAXA)
+data/verified_relations.json,$.nodes[89].fa,raspehr-gs-atlas-space-operations,اطلس اسپیس آپریشنز,ATLAS Space Operations
+data/verified_relations.json,$.nodes[90].fa,raspehr-gs-rbc-signals,آر‌بی‌سی سیگنالز,RBC Signals
+data/verified_relations.json,$.nodes[93].fa,raspehr-gs-ssc-space,شرکت فضایی اس‌اس‌سی,SSC Space AB
+data/verified_relations.json,$.nodes[101].fa,raspehr-mc-isro-mcf-bhopal,مرکز کنترل اصلی ماهواره‌های هند در بوپال,مرکز کنترل اصلی ماهواره‌های ISRO، بوپال
+data/industrial_search_v1.json,$.records[0].name.fa,raspehr-0041-3d-plus,تری‌دی پلاس,3D PLUS
+data/industrial_search_v1.json,$.records[1].name.fa,aac-clyde,ای‌ای‌سی کلاید اسپیس,AAC Clyde Space
+data/industrial_search_v1.json,$.records[4].name.fa,orbita-addnics,آدنیکس,ADDNICS
+data/industrial_search_v1.json,$.records[5].name.fa,aeb,آژانس فضایی برزیل,آژانس فضایی برزیل (AEB)
+data/industrial_search_v1.json,$.records[8].name.fa,aio-iran,سازمان صنایع هوافضا,سازمان صنایع هوافضا (AIO)
+data/industrial_search_v1.json,$.records[13].name.fa,aio-propulsion,صنایع سوخت و پیشرانه هوافضا,بخش پیشرانش سازمان صنایع هوافضا (AIO)
+data/industrial_search_v1.json,$.records[17].name.fa,all-space,آل‌اسپیس,ALL.SPACE Networks Limited
+data/industrial_search_v1.json,$.records[21].name.fa,apco-technologies,آپکو تکنولوژیز,APCO Technologies
+data/industrial_search_v1.json,$.records[34].name.fa,atd-aerospace-rs,ای‌تی‌دی ایروسپیس آر‌اس,ATD Aerospace RS
+data/industrial_search_v1.json,$.records[35].name.fa,raspehr-gs-atlas-space-operations,اطلس اسپیس آپریشنز,ATLAS Space Operations
+data/industrial_search_v1.json,$.records[38].name.fa,avs-uk,ای‌وی‌اس بریتانیا,AVS Added Value Solutions UK
+data/industrial_search_v1.json,$.records[41].name.fa,raspehr-mc-beijing-aerospace-flight-control-center-bacc,مرکز کنترل پرواز فضایی پکن,مرکز کنترل پرواز فضایی پکن (BACC)
+data/industrial_search_v1.json,$.records[53].name.fa,coaes,سی‌ای‌ای‌اس (الکترونیک فضایی),CAES Advanced Electronics
+data/industrial_search_v1.json,$.records[54].name.fa,calt,آکادمی فناوری پرتابگر چین,آکادمی فناوری پرتابگر چین (CALT)
+data/industrial_search_v1.json,$.records[56].name.fa,casspace,سی‌ای‌اس اسپیس,CAS Space
+data/industrial_search_v1.json,$.records[57].name.fa,casc,کاسک - شرکت علوم و فناوری هوافضای چین,شرکت علوم و فناوری هوافضای چین (CASC)
+data/industrial_search_v1.json,$.records[60].name.fa,cast,پژوهشکدهٔ فناوری فضایی چین (کست),آکادمی فناوری فضایی چین (CAST)
+data/industrial_search_v1.json,$.records[76].name.fa,dhv-technology,دی‌اچ‌وی تکنولوژی,DHV Technology
+data/industrial_search_v1.json,$.records[78].name.fa,orbita-dlr-columbus-control,مرکز کنترل کلمبوس,مرکز کنترل کلمبوس (DLR)
+data/industrial_search_v1.json,$.records[79].name.fa,orbita-dlr-gsoc,مرکز عملیات فضایی آلمان (GSOC),مرکز عملیات فضایی آلمان (DLR، GSOC)
+data/industrial_search_v1.json,$.records[80].name.fa,dlr-lampoldshausen,مرکز تست پیشرانه لامپولدس‌هاوزن آلمان,مرکز آزمون لامپولدس‌هاوزن (DLR)
+data/industrial_search_v1.json,$.records[83].name.fa,orbita-eagle-industry,ایگل اینداستری,EAGLE INDUSTRY
+data/industrial_search_v1.json,$.records[87].name.fa,esa-cebreros-dsa2,ایستگاه فضای دور سبروس (DSA 2),آنتن اعماق فضا سبروس (DSA 2)، آژانس فضایی اروپا (ESA)
+data/industrial_search_v1.json,$.records[88].name.fa,esa-estec-test-centre,مرکز آزمون استک آژانس فضایی اروپا,مرکز آزمون ESTEC، آژانس فضایی اروپا (ESA)
+data/industrial_search_v1.json,$.records[89].name.fa,esa-esoc,مرکز عملیات فضایی اروپا (اسوک),مرکز عملیات فضایی اروپا (ESOC، ESA)
+data/industrial_search_v1.json,$.records[90].name.fa,orbita-esa-kiruna,ایستگاه کیرونای آژانس فضایی اروپا,ایستگاه زمینی کیرونا (ESA)
+data/industrial_search_v1.json,$.records[91].name.fa,raspehr-gs-esa-kourou,ایستگاه زمینی کورو آژانس فضایی اروپا,ایستگاه زمینی کورو (ESA)
+data/industrial_search_v1.json,$.records[92].name.fa,orbita-esa-malargue,ایستگاه فضای دور مالارگوئه,ایستگاه اعماق فضا مالارگوئه (ESA)
+data/industrial_search_v1.json,$.records[93].name.fa,orbita-esa-new-norcia,ایستگاه فضای دور نیو نورسیا,ایستگاه اعماق فضا نیو نورسیا (ESA)
+data/industrial_search_v1.json,$.records[94].name.fa,raspehr-gs-esa-redu,ایستگاه زمینی ردو آژانس فضایی اروپا,ایستگاه زمینی ردو (ESA)
+data/industrial_search_v1.json,$.records[95].name.fa,orbita-esa-santa-maria,ایستگاه سانتا ماریای آژانس فضایی اروپا,ایستگاه زمینی سانتا ماریا (ESA)
+data/industrial_search_v1.json,$.records[99].name.fa,esa,آژانس فضایی اروپا,آژانس فضایی اروپا (ESA)
+data/industrial_search_v1.json,$.records[110].name.fa,orbita-genesia,جنزیا,GENESIA
+data/industrial_search_v1.json,$.records[126].name.fa,iceye,آیس‌آی,ICEYE
+data/industrial_search_v1.json,$.records[128].name.fa,ienai-space,ایِنای اسپیس,IENAI Space
+data/industrial_search_v1.json,$.records[129].name.fa,ihi,آی‌اچ‌آی ایروسپیس,IHI Aerospace
+data/industrial_search_v1.json,$.records[135].name.fa,raspehr-gs-inpe-alcantara,ایستگاه زمینی آلکانتارا مؤسسه پژوهش‌های فضایی برزیل,ایستگاه زمینی آلکانتارا (INPE، ETA)
+data/industrial_search_v1.json,$.records[136].name.fa,raspehr-gs-inpe-cuiaba,ایستگاه زمینی کویابا مؤسسه پژوهش‌های فضایی برزیل,ایستگاه زمینی کویابا (INPE، ETC)
+data/industrial_search_v1.json,$.records[137].name.fa,orbita-inpe-lit,آزمایشگاه یکپارچه‌سازی و آزمون اینپه,آزمایشگاه یکپارچه‌سازی و آزمون INPE (LIT)
+data/industrial_search_v1.json,$.records[138].name.fa,raspehr-mc-inpe-satellite-control-center-ccs,مرکز کنترل ماهواره‌های اینپه,مرکز کنترل ماهواره‌های INPE (CCS)
+data/industrial_search_v1.json,$.records[142].name.fa,ion-x,آیون-ایکس,ION-X
+data/industrial_search_v1.json,$.records[143].name.fa,isa-iran,سازمان فضایی ایران,سازمان فضایی ایران (ISA)
+data/industrial_search_v1.json,$.records[144].name.fa,isrc-iran,پژوهشگاه فضایی ایران,پژوهشگاه فضایی ایران (ISRC)
+data/industrial_search_v1.json,$.records[145].name.fa,irgc-space,بخش فضایی نیروی هوافضای سپاه,بخش فضایی نیروی هوافضای سپاه (IRGC)
+data/industrial_search_v1.json,$.records[150].name.fa,isro,سازمان تحقیقات فضایی هند,سازمان تحقیقات فضایی هند (ISRO)
+data/industrial_search_v1.json,$.records[151].name.fa,raspehr-0106-isro-isite-satellite-integration-an,مرکز یکپارچه‌سازی و آزمون ماهواره ایسرو (ISITE),مرکز یکپارچه‌سازی و آزمون ماهواره ISRO (ISITE)
+data/industrial_search_v1.json,$.records[152].name.fa,raspehr-0157-isro-istrac-mission-operations,مرکز عملیات مأموریت ایستراک ایسرو,مرکز عملیات مأموریت ISTRAC (ISRO)
+data/industrial_search_v1.json,$.records[153].name.fa,raspehr-mc-isro-master-control-facility-mcf-hassan,مرکز کنترل اصلی ماهواره‌های هند در حسن,مرکز کنترل اصلی ماهواره‌های ISRO (MCF)، حسن
+data/industrial_search_v1.json,$.records[154].name.fa,raspehr-mc-isro-mcf-bhopal,مرکز کنترل اصلی ماهواره‌های هند در بوپال,مرکز کنترل اصلی ماهواره‌های ISRO، بوپال
+data/industrial_search_v1.json,$.records[155].name.fa,lpsc-test,مجتمع پیشرانه‌های ایسرو (IPRC)، مرکز آزمون ماهندراگیری,مجتمع پیشرانه ISRO (IPRC)
+data/industrial_search_v1.json,$.records[156].name.fa,reshetnev,رشتنف,ISS Reshetnev
+data/industrial_search_v1.json,$.records[157].name.fa,jaxa,جاکسا - آژانس اکتشافات هوافضای ژاپن,آژانس اکتشافات هوافضای ژاپن (JAXA)
+data/industrial_search_v1.json,$.records[158].name.fa,raspehr-gs-jaxa-katsuura,ایستگاه رهگیری و ارتباطات کاتسورا جاکسا,ایستگاه رهگیری و ارتباطات کاتسورا (JAXA)
+data/industrial_search_v1.json,$.records[159].name.fa,raspehr-gs-jaxa-misasa,ایستگاه اعماق فضای میساسا جاکسا,ایستگاه اعماق فضا میساسا (JAXA)
+data/industrial_search_v1.json,$.records[160].name.fa,raspehr-gs-jaxa-okinawa,ایستگاه رهگیری و ارتباطات اوکیناوا جاکسا,ایستگاه رهگیری و ارتباطات اوکیناوا (JAXA)
+data/industrial_search_v1.json,$.records[161].name.fa,raspehr-mc-jaxa-tsukuba-space-center-mission-control,مرکز کنترل مأموریت تسوکوبا جاکسا و آزمایشگاه کیبو,مرکز فضایی تسوکوبا (JAXA)
+data/industrial_search_v1.json,$.records[162].name.fa,raspehr-gs-jaxa-usuda,مرکز اعماق فضای اوسودا جاکسا,مرکز اعماق فضا اوسودا (JAXA)
+data/industrial_search_v1.json,$.records[163].name.fa,raspehr-mc-jpl-space-flight-operations-facility-sfof,مرکز عملیات شبکه اعماق فضا جی‌پی‌ال ناسا,مرکز عملیات پرواز فضایی JPL (SFOF)
+data/industrial_search_v1.json,$.records[164].name.fa,raspehr-gs-kari-yeoju,آنتن ۳۵متری اعماق فضای یوجو مؤسسه پژوهش هوافضای کره,آنتن ۳۵متری اعماق فضا یوجو (KARI)
+data/industrial_search_v1.json,$.records[166].name.fa,kbkha,کا‌بی خیم‌آوتوماتیکا,KB Khimavtomatika (KBKhA)
+data/industrial_search_v1.json,$.records[170].name.fa,ksat-ground-services,کُنگسبرگ ستلایت سرویسز (کی‌ست),کُنگسبرگ ستلایت سرویسز (KSAT)
+data/industrial_search_v1.json,$.records[174].name.fa,raspehr-gs-ksat-singapore,ایستگاه زمینی ماهواره‌ای کی‌ست در سنگاپور,ایستگاه زمینی ماهواره‌ای سنگاپور (KSAT)
+data/industrial_search_v1.json,$.records[175].name.fa,orbita-ksat-svalbard,ایستگاه سوالبارد کی‌ست,ایستگاه سوالبارد KSAT
+data/industrial_search_v1.json,$.records[176].name.fa,orbita-ksat-trollsat,ایستگاه ترول‌ست کی‌ست,ایستگاه TrollSat شرکت KSAT
+data/industrial_search_v1.json,$.records[195].name.fa,raspehr-mc-mbrsc-mission-control-and-satellite-operations,مرکز کنترل مأموریت مرکز فضایی محمد بن راشد,مرکز کنترل مأموریت و عملیات ماهواره‌ای MBRSC
+data/industrial_search_v1.json,$.records[196].name.fa,raspehr-0019-meisei-electric-co-ltd,میسه الکتریک,MEISEI ELECTRIC
+data/industrial_search_v1.json,$.records[197].name.fa,miprons,میپرونز,MIPRONS
+data/industrial_search_v1.json,$.records[205].name.fa,mt-aerospace,ام‌تی ایروسپیس,MT Aerospace
+data/industrial_search_v1.json,$.records[212].name.fa,nasa,ناسا,NASA
+data/industrial_search_v1.json,$.records[213].name.fa,raspehr-gs-nasa-asf-fairbanks,سایت اصلی مرکز ماهواره‌ای آلاسکا در فربنکس,سایت اصلی مرکز ماهواره‌ای آلاسکا، فربنکس (NASA)
+data/industrial_search_v1.json,$.records[214].name.fa,raspehr-gs-nasa-asf-richardson-as4,سایت ریچاردسون آنتن AS4 مرکز ماهواره‌ای آلاسکا,سایت ریچاردسون، آنتن AS4 مرکز ماهواره‌ای آلاسکا (NASA)
+data/industrial_search_v1.json,$.records[215].name.fa,orbita-nasa-canberra,مجموعه ارتباطات اعماق فضای کانبرا,مجموعه ارتباطات اعماق فضا کانبرا (NASA)
+data/industrial_search_v1.json,$.records[216].name.fa,orbita-nasa-goldstone,مجموعه ارتباطات اعماق فضای گلدستون,مجموعه ارتباطات اعماق فضا گلدستون (NASA)
+data/industrial_search_v1.json,$.records[217].name.fa,raspehr-0113-nasa-in-space-propulsion-facility,تأسیسات آزمون پیشرانش در فضا ناسا,تأسیسات آزمون پیشرانش در فضا (NASA)
+data/industrial_search_v1.json,$.records[218].name.fa,raspehr-gs-nasa-kennedy-uplink,ایستگاه ارسال فرمان کندی ناسا,ایستگاه ارسال فرمان کندی (NASA)
+data/industrial_search_v1.json,$.records[219].name.fa,orbita-nasa-madrid,مجموعه ارتباطات اعماق فضای مادرید,مجموعه ارتباطات اعماق فضا مادرید (NASA)
+data/industrial_search_v1.json,$.records[220].name.fa,raspehr-gs-nasa-mcmurdo,ایستگاه زمینی مک‌موردو ناسا,ایستگاه زمینی مک‌موردو (NASA)
+data/industrial_search_v1.json,$.records[221].name.fa,raspehr-mc-nasa-mission-control-center-mcc-h,مرکز کنترل مأموریت کریستوفر کرافت ناسا,مرکز کنترل مأموریت کریستوفر کرافت (NASA، MCC-H)
+data/industrial_search_v1.json,$.records[222].name.fa,raspehr-gs-nasa-ponce-de-leon,ایستگاه پونس د لئون ناسا,ایستگاه پونس د لئون (NASA)
+data/industrial_search_v1.json,$.records[223].name.fa,nasa-stennis,مجتمع تست پیشرانه استنیس ناسا,مرکز فضایی استنیس (NASA)
+data/industrial_search_v1.json,$.records[224].name.fa,orbita-nasa-wallops-ground,ایستگاه زمینی والوپس ناسا,ایستگاه زمینی والوپس (NASA)
+data/industrial_search_v1.json,$.records[225].name.fa,raspehr-gs-nasa-white-sands-complex,مجموعه وایت سندز ناسا,مجموعه وایت سندز (NASA)
+data/industrial_search_v1.json,$.records[226].name.fa,nasa-wstf,پایگاه تست وایت سندز ناسا,مرکز آزمون وایت سندز (NASA)
+data/industrial_search_v1.json,$.records[235].name.fa,orbita-nec-space-technologies,ان‌ای‌سی اسپیس تکنولوژیز,فناوری‌های فضایی NEC
+data/industrial_search_v1.json,$.records[239].name.fa,raspehr-0131-noaa-fairbanks-command-and-data-acq,ایستگاه دریافت و فرمان فربنکس نوآ,ایستگاه دریافت و فرمان فربنکس (NOAA)
+data/industrial_search_v1.json,$.records[240].name.fa,raspehr-mc-noaa-satellite-operations-control-center-socc,مرکز کنترل عملیات ماهواره‌ای نوآ,مرکز کنترل عملیات ماهواره‌ای NOAA (SOCC)
+data/industrial_search_v1.json,$.records[242].name.fa,raspehr-gs-noaa-wcdas,ایستگاه فرمان‌دهی و دریافت داده والاپس NOAA,ایستگاه فرمان‌دهی و دریافت داده والاپس (NOAA، WCDAS)
+data/industrial_search_v1.json,$.records[247].name.fa,energomash,ان‌پی‌او انرگومash,NPO Energomash
+data/industrial_search_v1.json,$.records[248].name.fa,ohb,او‌اچ‌بی,OHB
+data/industrial_search_v1.json,$.records[249].name.fa,okb-fakel,اوکی‌بی فاکل,OKB Fakel
+data/industrial_search_v1.json,$.records[254].name.fa,suparco,کمیسیون تحقیقات فضا و جو فراز پاکستان (سوپارکو),کمیسیون تحقیقات فضا و جو فراز پاکستان (SUPARCO)
+data/industrial_search_v1.json,$.records[264].name.fa,pldspace,پی‌ال‌دی اسپیس,PLD Space
+data/industrial_search_v1.json,$.records[271].name.fa,raspehr-gs-rbc-signals,آر‌بی‌سی سیگنالز,RBC Signals
+data/industrial_search_v1.json,$.records[278].name.fa,rfa,راکت فکتوری آگسبورگ,راکت فکتوری آگسبورگ (RFA)
+data/industrial_search_v1.json,$.records[286].name.fa,energia,انرژیا,RSC Energia
+data/industrial_search_v1.json,$.records[289].name.fa,raspehr-gs-sansa-hartebeesthoek,ایستگاه زمینی هارتبستهوک سازمان فضایی آفریقای جنوبی,ایستگاه زمینی هارتبستهوک (SANSA)
+data/industrial_search_v1.json,$.records[290].name.fa,sast,آکادمی فناوری فضایی شانگهای,آکادمی فناوری فضایی شانگهای (SAST)
+data/industrial_search_v1.json,$.records[293].name.fa,raspehr-0043-satlantis,ستلنتیس,SATLANTIS
+data/industrial_search_v1.json,$.records[301].name.fa,sitael,سیتائل,SITAEL
+data/industrial_search_v1.json,$.records[325].name.fa,raspehr-gs-ssc-clewiston,ایستگاه زمینی کلیویستون اس‌اس‌سی,ایستگاه زمینی کلیویستون (SSC)
+data/industrial_search_v1.json,$.records[326].name.fa,orbita-ssc-kiruna,ایستگاه زمینی اسرنگ (کی‌رونا),ایستگاه زمینی اسرنگ (SSC)، کیرونا
+data/industrial_search_v1.json,$.records[327].name.fa,raspehr-gs-ssc-irbene,ایستگاه زمینی ایربنه اس‌اس‌سی,ایستگاه زمینی ایربنه (SSC)
+data/industrial_search_v1.json,$.records[328].name.fa,raspehr-gs-ssc-north-pole,ایستگاه زمینی نورث‌پل اس‌اس‌سی,ایستگاه زمینی نورث‌پل (SSC)
+data/industrial_search_v1.json,$.records[329].name.fa,orbita-ssc-santiago,ایستگاه سانتیاگوی اس‌اس‌سی,ایستگاه سانتیاگو (SSC)
+data/industrial_search_v1.json,$.records[330].name.fa,raspehr-gs-ssc-siracha,ایستگاه زمینی سیراچا اس‌اس‌سی,ایستگاه زمینی سیراچا (SSC)
+data/industrial_search_v1.json,$.records[331].name.fa,orbita-ssc-south-point,ایستگاه ساوث پوینت اس‌اس‌سی,ایستگاه ساوث پوینت (SSC)، هاوایی
+data/industrial_search_v1.json,$.records[332].name.fa,raspehr-gs-ssc-space,شرکت فضایی اس‌اس‌سی,SSC Space AB
+data/industrial_search_v1.json,$.records[333].name.fa,orbita-ssc-dongara,مرکز فضایی استرالیای غربی اس‌اس‌سی (WASC),مرکز فضایی استرالیای غربی (SSC، WASC)
+data/industrial_search_v1.json,$.records[334].name.fa,stanford-space-rendezvous-lab,آزمایشگاه ملاقات فضایی دانشگاه استنفورد,آزمایشگاه ملاقات فضایی دانشگاه استنفورد (SLAB)
+data/industrial_search_v1.json,$.records[338].name.fa,sstl,اس‌اس‌تی‌ال (سوری),سوری ستلایت تکنولوژی (SSTL)
+data/industrial_search_v1.json,$.records[351].name.fa,uae-space-agency,آژانس فضایی امارات متحده عربی,آژانس فضایی امارات متحده عربی (UAE)
+data/industrial_search_v1.json,$.records[352].name.fa,uec-kuznetsov,او‌ای‌سی-کوزنتسوف,UEC-Kuznetsov
+data/industrial_search_v1.json,$.records[354].name.fa,ula,یونایتد لانچ الاینس,یونایتد لانچ الاینس (ULA)
+data/industrial_search_v1.json,$.records[383].name.fa,site:elarenosillo,ال آرنوسیو (سدآ),ال آرنوسیو (CEDEA)
+data/industrial_search_v1.json,$.records[388].name.fa,site:kourou,پایگاه فضایی گویان، کورو,مرکز فضایی گویان (CSG)، کورو
+data/industrial_search_v1.json,$.records[410].name.fa,site:pad0a,سکوی 0A والوپس,سکوی 0A والوپس (MARS)
+data/industrial_search_v1.json,$.records[413].name.fa,site:stennis,مرکز فضایی استنیس ناسا,مرکز فضایی استنیس (NASA)
+data/industrial_search_v1.json,$.records[426].name.fa,site:sriharikota,مرکز فضایی ساتیش دهاوان (شار),مرکز فضایی ساتیش دهاوان (SHAR)
+data/industrial_search_v1.json,$.records[446].name.fa,site:thumba,پایگاه پرتاب راکت استوایی تومبا,پایگاه پرتاب راکت استوایی تومبا (TERLS)
+data/industrial_search_v1.json,$.records[453].name.fa,site:wallops,پایگاه پروازی والوپس,پایگاه پروازی والوپس (MARS)
+data/companies.json,$[0].fa,nasa,ناسا,NASA
+data/companies.json,$[1].fa,esa,آژانس فضایی اروپا,آژانس فضایی اروپا (ESA)
+data/companies.json,$[3].fa,casc,کاسک - شرکت علوم و فناوری هوافضای چین,شرکت علوم و فناوری هوافضای چین (CASC)
+data/companies.json,$[4].fa,isro,سازمان تحقیقات فضایی هند,سازمان تحقیقات فضایی هند (ISRO)
+data/companies.json,$[5].fa,jaxa,جاکسا - آژانس اکتشافات هوافضای ژاپن,آژانس اکتشافات هوافضای ژاپن (JAXA)
+data/companies.json,$[7].fa,isa-iran,سازمان فضایی ایران,سازمان فضایی ایران (ISA)
+data/companies.json,$[8].fa,isrc-iran,پژوهشگاه فضایی ایران,پژوهشگاه فضایی ایران (ISRC)
+data/companies.json,$[10].fa,aeb,آژانس فضایی برزیل,آژانس فضایی برزیل (AEB)
+data/companies.json,$[25].fa,ula,یونایتد لانچ الاینس,یونایتد لانچ الاینس (ULA)
+data/companies.json,$[42].fa,rfa,راکت فکتوری آگسبورگ,راکت فکتوری آگسبورگ (RFA)
+data/companies.json,$[46].fa,pldspace,پی‌ال‌دی اسپیس,PLD Space
+data/companies.json,$[51].fa,energia,انرژیا,RSC Energia
+data/companies.json,$[52].fa,calt,آکادمی فناوری پرتابگر چین,آکادمی فناوری پرتابگر چین (CALT)
+data/companies.json,$[53].fa,sast,آکادمی فناوری فضایی شانگهای,آکادمی فناوری فضایی شانگهای (SAST)
+data/companies.json,$[61].fa,casspace,سی‌ای‌اس اسپیس,CAS Space
+data/companies.json,$[65].fa,ihi,آی‌اچ‌آی ایروسپیس,IHI Aerospace
+data/companies.json,$[71].fa,aio-iran,سازمان صنایع هوافضا,سازمان صنایع هوافضا (AIO)
+data/companies.json,$[72].fa,irgc-space,بخش فضایی نیروی هوافضای سپاه,بخش فضایی نیروی هوافضای سپاه (IRGC)
+data/companies.json,$[89].fa,energomash,ان‌پی‌او انرگومash,NPO Energomash
+data/companies.json,$[90].fa,kbkha,کا‌بی خیم‌آوتوماتیکا,KB Khimavtomatika (KBKhA)
+data/companies.json,$[102].fa,sitael,سیتائل,SITAEL
+data/companies.json,$[104].fa,okb-fakel,اوکی‌بی فاکل,OKB Fakel
+data/companies.json,$[108].fa,aio-propulsion,صنایع سوخت و پیشرانه هوافضا,بخش پیشرانش سازمان صنایع هوافضا (AIO)
+data/companies.json,$[117].fa,mt-aerospace,ام‌تی ایروسپیس,MT Aerospace
+data/companies.json,$[118].fa,coaes,سی‌ای‌ای‌اس (الکترونیک فضایی),CAES Advanced Electronics
+data/companies.json,$[119].fa,apco-technologies,آپکو تکنولوژیز,APCO Technologies
+data/companies.json,$[120].fa,dlr-lampoldshausen,مرکز تست پیشرانه لامپولدس‌هاوزن آلمان,مرکز آزمون لامپولدس‌هاوزن (DLR)
+data/companies.json,$[121].fa,nasa-stennis,مجتمع تست پیشرانه استنیس ناسا,مرکز فضایی استنیس (NASA)
+data/companies.json,$[123].fa,nasa-wstf,پایگاه تست وایت سندز ناسا,مرکز آزمون وایت سندز (NASA)
+data/companies.json,$[124].fa,lpsc-test,مجتمع پیشرانه‌های ایسرو (IPRC)، مرکز آزمون ماهندراگیری,مجتمع پیشرانه ISRO (IPRC)
+data/companies.json,$[134].fa,suparco,کمیسیون تحقیقات فضا و جو فراز پاکستان (سوپارکو),کمیسیون تحقیقات فضا و جو فراز پاکستان (SUPARCO)
+data/companies.json,$[170].fa,ohb,او‌اچ‌بی,OHB
+data/companies.json,$[172].fa,sstl,اس‌اس‌تی‌ال (سوری),سوری ستلایت تکنولوژی (SSTL)
+data/companies.json,$[173].fa,reshetnev,رشتنف,ISS Reshetnev
+data/companies.json,$[177].fa,iceye,آیس‌آی,ICEYE
+data/companies.json,$[179].fa,cast,پژوهشکدهٔ فناوری فضایی چین (کست),آکادمی فناوری فضایی چین (CAST)
+data/companies.json,$[184].fa,aac-clyde,ای‌ای‌سی کلاید اسپیس,AAC Clyde Space
+data/companies.json,$[201].fa,uae-space-agency,آژانس فضایی امارات متحده عربی,آژانس فضایی امارات متحده عربی (UAE)
+data/companies.json,$[243].fa,ion-x,آیون-ایکس,ION-X
+data/companies.json,$[248].fa,miprons,میپرونز,MIPRONS
+data/companies.json,$[249].fa,ienai-space,ایِنای اسپیس,IENAI Space
+data/companies.json,$[250].fa,uec-kuznetsov,او‌ای‌سی-کوزنتسوف,UEC-Kuznetsov
+data/companies.json,$[255].fa,atd-aerospace-rs,ای‌تی‌دی ایروسپیس آر‌اس,ATD Aerospace RS
+data/companies.json,$[257].fa,avs-uk,ای‌وی‌اس بریتانیا,AVS Added Value Solutions UK
+data/companies.json,$[263].fa,all-space,آل‌اسپیس,ALL.SPACE Networks Limited
+data/companies.json,$[266].fa,dhv-technology,دی‌اچ‌وی تکنولوژی,DHV Technology
+data/companies.json,$[268].fa,stanford-space-rendezvous-lab,آزمایشگاه ملاقات فضایی دانشگاه استنفورد,آزمایشگاه ملاقات فضایی دانشگاه استنفورد (SLAB)
+data/companies.json,$[269].fa,ksat-ground-services,کُنگسبرگ ستلایت سرویسز (کی‌ست),کُنگسبرگ ستلایت سرویسز (KSAT)
+data/companies.json,$[271].fa,esa-estec-test-centre,مرکز آزمون استک آژانس فضایی اروپا,مرکز آزمون ESTEC، آژانس فضایی اروپا (ESA)
+data/companies.json,$[272].fa,esa-cebreros-dsa2,ایستگاه فضای دور سبروس (DSA 2),آنتن اعماق فضا سبروس (DSA 2)، آژانس فضایی اروپا (ESA)
+data/companies.json,$[273].fa,esa-esoc,مرکز عملیات فضایی اروپا (اسوک),مرکز عملیات فضایی اروپا (ESOC، ESA)
+data/companies.json,$[274].fa,orbita-addnics,آدنیکس,ADDNICS
+data/companies.json,$[281].fa,orbita-eagle-industry,ایگل اینداستری,EAGLE INDUSTRY
+data/companies.json,$[282].fa,orbita-genesia,جنزیا,GENESIA
+data/companies.json,$[284].fa,orbita-nec-space-technologies,ان‌ای‌سی اسپیس تکنولوژیز,فناوری‌های فضایی NEC
+data/companies.json,$[288].fa,orbita-inpe-lit,آزمایشگاه یکپارچه‌سازی و آزمون اینپه,آزمایشگاه یکپارچه‌سازی و آزمون INPE (LIT)
+data/companies.json,$[289].fa,orbita-ksat-svalbard,ایستگاه سوالبارد کی‌ست,ایستگاه سوالبارد KSAT
+data/companies.json,$[290].fa,orbita-ksat-trollsat,ایستگاه ترول‌ست کی‌ست,ایستگاه TrollSat شرکت KSAT
+data/companies.json,$[291].fa,orbita-ssc-kiruna,ایستگاه زمینی اسرنگ (کی‌رونا),ایستگاه زمینی اسرنگ (SSC)، کیرونا
+data/companies.json,$[292].fa,orbita-ssc-santiago,ایستگاه سانتیاگوی اس‌اس‌سی,ایستگاه سانتیاگو (SSC)
+data/companies.json,$[293].fa,orbita-ssc-dongara,مرکز فضایی استرالیای غربی اس‌اس‌سی (WASC),مرکز فضایی استرالیای غربی (SSC، WASC)
+data/companies.json,$[294].fa,orbita-ssc-south-point,ایستگاه ساوث پوینت اس‌اس‌سی,ایستگاه ساوث پوینت (SSC)، هاوایی
+data/companies.json,$[295].fa,orbita-nasa-wallops-ground,ایستگاه زمینی والوپس ناسا,ایستگاه زمینی والوپس (NASA)
+data/companies.json,$[296].fa,orbita-esa-new-norcia,ایستگاه فضای دور نیو نورسیا,ایستگاه اعماق فضا نیو نورسیا (ESA)
+data/companies.json,$[297].fa,orbita-esa-malargue,ایستگاه فضای دور مالارگوئه,ایستگاه اعماق فضا مالارگوئه (ESA)
+data/companies.json,$[298].fa,orbita-esa-kiruna,ایستگاه کیرونای آژانس فضایی اروپا,ایستگاه زمینی کیرونا (ESA)
+data/companies.json,$[299].fa,orbita-esa-santa-maria,ایستگاه سانتا ماریای آژانس فضایی اروپا,ایستگاه زمینی سانتا ماریا (ESA)
+data/companies.json,$[300].fa,orbita-nasa-goldstone,مجموعه ارتباطات اعماق فضای گلدستون,مجموعه ارتباطات اعماق فضا گلدستون (NASA)
+data/companies.json,$[301].fa,orbita-nasa-madrid,مجموعه ارتباطات اعماق فضای مادرید,مجموعه ارتباطات اعماق فضا مادرید (NASA)
+data/companies.json,$[302].fa,orbita-nasa-canberra,مجموعه ارتباطات اعماق فضای کانبرا,مجموعه ارتباطات اعماق فضا کانبرا (NASA)
+data/companies.json,$[303].fa,orbita-dlr-gsoc,مرکز عملیات فضایی آلمان (GSOC),مرکز عملیات فضایی آلمان (DLR، GSOC)
+data/companies.json,$[304].fa,orbita-dlr-columbus-control,مرکز کنترل کلمبوس,مرکز کنترل کلمبوس (DLR)
+data/companies.json,$[308].fa,raspehr-0019-meisei-electric-co-ltd,میسه الکتریک,MEISEI ELECTRIC
+data/companies.json,$[310].fa,raspehr-0041-3d-plus,تری‌دی پلاس,3D PLUS
+data/companies.json,$[311].fa,raspehr-0043-satlantis,ستلنتیس,SATLANTIS
+data/companies.json,$[316].fa,raspehr-0106-isro-isite-satellite-integration-an,مرکز یکپارچه‌سازی و آزمون ماهواره ایسرو (ISITE),مرکز یکپارچه‌سازی و آزمون ماهواره ISRO (ISITE)
+data/companies.json,$[317].fa,raspehr-0113-nasa-in-space-propulsion-facility,تأسیسات آزمون پیشرانش در فضا ناسا,تأسیسات آزمون پیشرانش در فضا (NASA)
+data/companies.json,$[318].fa,raspehr-0131-noaa-fairbanks-command-and-data-acq,ایستگاه دریافت و فرمان فربنکس نوآ,ایستگاه دریافت و فرمان فربنکس (NOAA)
+data/companies.json,$[319].fa,raspehr-0157-isro-istrac-mission-operations,مرکز عملیات مأموریت ایستراک ایسرو,مرکز عملیات مأموریت ISTRAC (ISRO)
+data/companies.json,$[321].fa,raspehr-gs-esa-kourou,ایستگاه زمینی کورو آژانس فضایی اروپا,ایستگاه زمینی کورو (ESA)
+data/companies.json,$[322].fa,raspehr-gs-esa-redu,ایستگاه زمینی ردو آژانس فضایی اروپا,ایستگاه زمینی ردو (ESA)
+data/companies.json,$[323].fa,raspehr-gs-jaxa-katsuura,ایستگاه رهگیری و ارتباطات کاتسورا جاکسا,ایستگاه رهگیری و ارتباطات کاتسورا (JAXA)
+data/companies.json,$[324].fa,raspehr-gs-jaxa-usuda,مرکز اعماق فضای اوسودا جاکسا,مرکز اعماق فضا اوسودا (JAXA)
+data/companies.json,$[325].fa,raspehr-gs-jaxa-misasa,ایستگاه اعماق فضای میساسا جاکسا,ایستگاه اعماق فضا میساسا (JAXA)
+data/companies.json,$[326].fa,raspehr-gs-jaxa-okinawa,ایستگاه رهگیری و ارتباطات اوکیناوا جاکسا,ایستگاه رهگیری و ارتباطات اوکیناوا (JAXA)
+data/companies.json,$[327].fa,raspehr-gs-inpe-cuiaba,ایستگاه زمینی کویابا مؤسسه پژوهش‌های فضایی برزیل,ایستگاه زمینی کویابا (INPE، ETC)
+data/companies.json,$[328].fa,raspehr-gs-inpe-alcantara,ایستگاه زمینی آلکانتارا مؤسسه پژوهش‌های فضایی برزیل,ایستگاه زمینی آلکانتارا (INPE، ETA)
+data/companies.json,$[329].fa,raspehr-gs-sansa-hartebeesthoek,ایستگاه زمینی هارتبستهوک سازمان فضایی آفریقای جنوبی,ایستگاه زمینی هارتبستهوک (SANSA)
+data/companies.json,$[330].fa,raspehr-gs-ssc-clewiston,ایستگاه زمینی کلیویستون اس‌اس‌سی,ایستگاه زمینی کلیویستون (SSC)
+data/companies.json,$[331].fa,raspehr-gs-ssc-irbene,ایستگاه زمینی ایربنه اس‌اس‌سی,ایستگاه زمینی ایربنه (SSC)
+data/companies.json,$[332].fa,raspehr-gs-ssc-north-pole,ایستگاه زمینی نورث‌پل اس‌اس‌سی,ایستگاه زمینی نورث‌پل (SSC)
+data/companies.json,$[333].fa,raspehr-gs-ssc-siracha,ایستگاه زمینی سیراچا اس‌اس‌سی,ایستگاه زمینی سیراچا (SSC)
+data/companies.json,$[334].fa,raspehr-gs-kari-yeoju,آنتن ۳۵متری اعماق فضای یوجو مؤسسه پژوهش هوافضای کره,آنتن ۳۵متری اعماق فضا یوجو (KARI)
+data/companies.json,$[335].fa,raspehr-gs-nasa-asf-fairbanks,سایت اصلی مرکز ماهواره‌ای آلاسکا در فربنکس,سایت اصلی مرکز ماهواره‌ای آلاسکا، فربنکس (NASA)
+data/companies.json,$[336].fa,raspehr-gs-nasa-asf-richardson-as4,سایت ریچاردسون آنتن AS4 مرکز ماهواره‌ای آلاسکا,سایت ریچاردسون، آنتن AS4 مرکز ماهواره‌ای آلاسکا (NASA)
+data/companies.json,$[337].fa,raspehr-gs-nasa-kennedy-uplink,ایستگاه ارسال فرمان کندی ناسا,ایستگاه ارسال فرمان کندی (NASA)
+data/companies.json,$[338].fa,raspehr-gs-nasa-ponce-de-leon,ایستگاه پونس د لئون ناسا,ایستگاه پونس د لئون (NASA)
+data/companies.json,$[339].fa,raspehr-gs-nasa-white-sands-complex,مجموعه وایت سندز ناسا,مجموعه وایت سندز (NASA)
+data/companies.json,$[340].fa,raspehr-gs-nasa-mcmurdo,ایستگاه زمینی مک‌موردو ناسا,ایستگاه زمینی مک‌موردو (NASA)
+data/companies.json,$[341].fa,raspehr-gs-ksat-singapore,ایستگاه زمینی ماهواره‌ای کی‌ست در سنگاپور,ایستگاه زمینی ماهواره‌ای سنگاپور (KSAT)
+data/companies.json,$[342].fa,raspehr-gs-noaa-wcdas,ایستگاه فرمان‌دهی و دریافت داده والاپس NOAA,ایستگاه فرمان‌دهی و دریافت داده والاپس (NOAA، WCDAS)
+data/companies.json,$[344].fa,raspehr-gs-atlas-space-operations,اطلس اسپیس آپریشنز,ATLAS Space Operations
+data/companies.json,$[345].fa,raspehr-gs-rbc-signals,آر‌بی‌سی سیگنالز,RBC Signals
+data/companies.json,$[348].fa,raspehr-gs-ssc-space,شرکت فضایی اس‌اس‌سی,SSC Space AB
+data/companies.json,$[353].fa,raspehr-mc-nasa-mission-control-center-mcc-h,مرکز کنترل مأموریت کریستوفر کرافت ناسا,مرکز کنترل مأموریت کریستوفر کرافت (NASA، MCC-H)
+data/companies.json,$[355].fa,raspehr-mc-jaxa-tsukuba-space-center-mission-control,مرکز کنترل مأموریت تسوکوبا جاکسا و آزمایشگاه کیبو,مرکز فضایی تسوکوبا (JAXA)
+data/companies.json,$[356].fa,raspehr-mc-beijing-aerospace-flight-control-center-bacc,مرکز کنترل پرواز فضایی پکن,مرکز کنترل پرواز فضایی پکن (BACC)
+data/companies.json,$[357].fa,raspehr-mc-inpe-satellite-control-center-ccs,مرکز کنترل ماهواره‌های اینپه,مرکز کنترل ماهواره‌های INPE (CCS)
+data/companies.json,$[358].fa,raspehr-mc-mbrsc-mission-control-and-satellite-operations,مرکز کنترل مأموریت مرکز فضایی محمد بن راشد,مرکز کنترل مأموریت و عملیات ماهواره‌ای MBRSC
+data/companies.json,$[359].fa,raspehr-mc-jpl-space-flight-operations-facility-sfof,مرکز عملیات شبکه اعماق فضا جی‌پی‌ال ناسا,مرکز عملیات پرواز فضایی JPL (SFOF)
+data/companies.json,$[360].fa,raspehr-mc-noaa-satellite-operations-control-center-socc,مرکز کنترل عملیات ماهواره‌ای نوآ,مرکز کنترل عملیات ماهواره‌ای NOAA (SOCC)
+data/companies.json,$[361].fa,raspehr-mc-isro-master-control-facility-mcf-hassan,مرکز کنترل اصلی ماهواره‌های هند در حسن,مرکز کنترل اصلی ماهواره‌های ISRO (MCF)، حسن
+data/companies.json,$[363].fa,raspehr-mc-isro-mcf-bhopal,مرکز کنترل اصلی ماهواره‌های هند در بوپال,مرکز کنترل اصلی ماهواره‌های ISRO، بوپال
+data/companies_components.json,$[2].fa,dhv-technology,دی‌اچ‌وی تکنولوژی,DHV Technology
+data/companies_components.json,$[3].fa,orbita-addnics,آدنیکس,ADDNICS
+data/companies_components.json,$[10].fa,orbita-eagle-industry,ایگل اینداستری,EAGLE INDUSTRY
+data/companies_components.json,$[11].fa,orbita-genesia,جنزیا,GENESIA
+data/companies_components.json,$[13].fa,orbita-nec-space-technologies,ان‌ای‌سی اسپیس تکنولوژیز,فناوری‌های فضایی NEC
+data/companies_components.json,$[16].fa,raspehr-0019-meisei-electric-co-ltd,میسه الکتریک,MEISEI ELECTRIC
+data/companies_components.json,$[18].fa,raspehr-0041-3d-plus,تری‌دی پلاس,3D PLUS
+data/companies_satmaker.json,$[7].fa,mt-aerospace,ام‌تی ایروسپیس,MT Aerospace
+data/companies_satmaker.json,$[8].fa,coaes,سی‌ای‌ای‌اس (الکترونیک فضایی),CAES Advanced Electronics
+data/companies_satmaker.json,$[9].fa,apco-technologies,آپکو تکنولوژیز,APCO Technologies
+data/companies_satmaker.json,$[12].fa,ohb,او‌اچ‌بی,OHB
+data/companies_satmaker.json,$[14].fa,sstl,اس‌اس‌تی‌ال (سوری),سوری ستلایت تکنولوژی (SSTL)
+data/companies_satmaker.json,$[15].fa,reshetnev,رشتنف,ISS Reshetnev
+data/companies_satmaker.json,$[19].fa,iceye,آیس‌آی,ICEYE
+data/companies_satmaker.json,$[21].fa,cast,پژوهشکدهٔ فناوری فضایی چین (کست),آکادمی فناوری فضایی چین (CAST)
+data/companies_satmaker.json,$[26].fa,aac-clyde,ای‌ای‌سی کلاید اسپیس,AAC Clyde Space
+data/companies_satmaker.json,$[28].fa,avs-uk,ای‌وی‌اس بریتانیا,AVS Added Value Solutions UK
+data/companies_satmaker.json,$[34].fa,all-space,آل‌اسپیس,ALL.SPACE Networks Limited
+data/companies_university_space.json,$[1].fa,stanford-space-rendezvous-lab,آزمایشگاه ملاقات فضایی دانشگاه استنفورد,آزمایشگاه ملاقات فضایی دانشگاه استنفورد (SLAB)
+data/companies_agency.json,$[0].fa,nasa,ناسا,NASA
+data/companies_agency.json,$[1].fa,esa,آژانس فضایی اروپا,آژانس فضایی اروپا (ESA)
+data/companies_agency.json,$[3].fa,casc,کاسک - شرکت علوم و فناوری هوافضای چین,شرکت علوم و فناوری هوافضای چین (CASC)
+data/companies_agency.json,$[4].fa,isro,سازمان تحقیقات فضایی هند,سازمان تحقیقات فضایی هند (ISRO)
+data/companies_agency.json,$[5].fa,jaxa,جاکسا - آژانس اکتشافات هوافضای ژاپن,آژانس اکتشافات هوافضای ژاپن (JAXA)
+data/companies_agency.json,$[7].fa,isa-iran,سازمان فضایی ایران,سازمان فضایی ایران (ISA)
+data/companies_agency.json,$[8].fa,isrc-iran,پژوهشگاه فضایی ایران,پژوهشگاه فضایی ایران (ISRC)
+data/companies_agency.json,$[10].fa,aeb,آژانس فضایی برزیل,آژانس فضایی برزیل (AEB)
+data/companies_agency.json,$[25].fa,suparco,کمیسیون تحقیقات فضا و جو فراز پاکستان (سوپارکو),کمیسیون تحقیقات فضا و جو فراز پاکستان (SUPARCO)
+data/companies_agency.json,$[65].fa,uae-space-agency,آژانس فضایی امارات متحده عربی,آژانس فضایی امارات متحده عربی (UAE)
+data/industrial_search_relationships_v1.json,$.by_record.kari[0].other_name.fa,rel-034,آنتن ۳۵متری اعماق فضای یوجو مؤسسه پژوهش هوافضای کره,آنتن ۳۵متری اعماق فضا یوجو (KARI)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-nasa-mcmurdo[0].other_name.fa,rel-038,ناسا,NASA
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-mc-jpl-space-flight-operations-facility-sfof[0].other_name.fa,rel-048,ناسا,NASA
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-ssc-siracha[0].other_name.fa,rel-054,شرکت فضایی اس‌اس‌سی,SSC Space AB
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-telespazio[0].other_name.fa,rel-059,آژانس فضایی اروپا,آژانس فضایی اروپا (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-nasa-ponce-de-leon[0].other_name.fa,rel-036,ناسا,NASA
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-ssc-space[0].other_name.fa,rel-051,ایستگاه زمینی کلیویستون اس‌اس‌سی,ایستگاه زمینی کلیویستون (SSC)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-ssc-space[1].other_name.fa,rel-052,ایستگاه زمینی ایربنه اس‌اس‌سی,ایستگاه زمینی ایربنه (SSC)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-ssc-space[2].other_name.fa,rel-053,ایستگاه زمینی نورث‌پل اس‌اس‌سی,ایستگاه زمینی نورث‌پل (SSC)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-ssc-space[3].other_name.fa,rel-054,ایستگاه زمینی سیراچا اس‌اس‌سی,ایستگاه زمینی سیراچا (SSC)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-ssc-space[4].other_name.fa,rel-055,ایستگاه زمینی اسرنگ (کی‌رونا),ایستگاه زمینی اسرنگ (SSC)، کیرونا
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-ssc-space[5].other_name.fa,rel-056,ایستگاه سانتیاگوی اس‌اس‌سی,ایستگاه سانتیاگو (SSC)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-ssc-space[6].other_name.fa,rel-057,مرکز فضایی استرالیای غربی اس‌اس‌سی (WASC),مرکز فضایی استرالیای غربی (SSC، WASC)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-ssc-space[7].other_name.fa,rel-058,ایستگاه ساوث پوینت اس‌اس‌سی,ایستگاه ساوث پوینت (SSC)، هاوایی
+data/industrial_search_relationships_v1.json,$.by_record.esa-cebreros-dsa2[0].other_name.fa,rel-019,آژانس فضایی اروپا,آژانس فضایی اروپا (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.esa-cebreros-dsa2[2].other_name.fa,rel-025,آژانس فضایی اروپا,آژانس فضایی اروپا (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.esa-cebreros-dsa2[3].other_name.fa,rel-026,مرکز عملیات فضایی اروپا (اسوک),مرکز عملیات فضایی اروپا (ESOC، ESA)
+data/industrial_search_relationships_v1.json,$.by_record.esa-cebreros-dsa2[4].other_name.fa,rel-041,مرکز عملیات فضایی اروپا (اسوک),مرکز عملیات فضایی اروپا (ESOC، ESA)
+data/industrial_search_relationships_v1.json,$.by_record.esa-cebreros-dsa2[5].other_name.fa,rel-020,مرکز عملیات فضایی اروپا (اسوک),مرکز عملیات فضایی اروپا (ESOC، ESA)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-spaceopal[0].other_name.fa,rel-060,آژانس فضایی اروپا,آژانس فضایی اروپا (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-ssc-irbene[0].other_name.fa,rel-052,شرکت فضایی اس‌اس‌سی,SSC Space AB
+data/industrial_search_relationships_v1.json,$.by_record.mbrsc[0].other_name.fa,rel-047,مرکز کنترل مأموریت مرکز فضایی محمد بن راشد,مرکز کنترل مأموریت و عملیات ماهواره‌ای MBRSC
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-mc-isro-master-control-facility-mcf-hassan[0].other_name.fa,rel-049,سازمان تحقیقات فضایی هند,سازمان تحقیقات فضایی هند (ISRO)
+data/industrial_search_relationships_v1.json,$.by_record.sansa[0].other_name.fa,rel-033,ایستگاه زمینی هارتبستهوک سازمان فضایی آفریقای جنوبی,ایستگاه زمینی هارتبستهوک (SANSA)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-inpe-alcantara[0].other_name.fa,rel-046,مرکز کنترل ماهواره‌های اینپه,مرکز کنترل ماهواره‌های INPE (CCS)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-ksat-singapore[0].other_name.fa,rel-039,کُنگسبرگ ستلایت سرویسز (کی‌ست),کُنگسبرگ ستلایت سرویسز (KSAT)
+data/industrial_search_relationships_v1.json,$.by_record.ksat-ground-services[0].other_name.fa,rel-039,ایستگاه زمینی ماهواره‌ای کی‌ست در سنگاپور,ایستگاه زمینی ماهواره‌ای سنگاپور (KSAT)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-mc-isro-mcf-bhopal[0].other_name.fa,rel-067,سازمان تحقیقات فضایی هند,سازمان تحقیقات فضایی هند (ISRO)
+data/industrial_search_relationships_v1.json,$.by_record.esa-esoc[0].other_name.fa,rel-018,آژانس فضایی اروپا,آژانس فضایی اروپا (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.esa-esoc[2].other_name.fa,rel-026,ایستگاه فضای دور سبروس (DSA 2),آنتن اعماق فضا سبروس (DSA 2)، آژانس فضایی اروپا (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.esa-esoc[3].other_name.fa,rel-040,آژانس فضایی اروپا,آژانس فضایی اروپا (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.esa-esoc[4].other_name.fa,rel-041,ایستگاه فضای دور سبروس (DSA 2),آنتن اعماق فضا سبروس (DSA 2)، آژانس فضایی اروپا (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.esa-esoc[5].other_name.fa,rel-020,ایستگاه فضای دور سبروس (DSA 2),آنتن اعماق فضا سبروس (DSA 2)، آژانس فضایی اروپا (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.orbita-ssc-kiruna[0].other_name.fa,rel-055,شرکت فضایی اس‌اس‌سی,SSC Space AB
+data/industrial_search_relationships_v1.json,$.by_record.orbita-ssc-dongara[0].other_name.fa,rel-057,شرکت فضایی اس‌اس‌سی,SSC Space AB
+data/industrial_search_relationships_v1.json,$.by_record.orbita-ssc-south-point[0].other_name.fa,rel-058,شرکت فضایی اس‌اس‌سی,SSC Space AB
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-jaxa-misasa[0].other_name.fa,rel-031,جاکسا - آژانس اکتشافات هوافضای ژاپن,آژانس اکتشافات هوافضای ژاپن (JAXA)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-jaxa-usuda[0].other_name.fa,rel-030,جاکسا - آژانس اکتشافات هوافضای ژاپن,آژانس اکتشافات هوافضای ژاپن (JAXA)
+data/industrial_search_relationships_v1.json,$.by_record.jaxa[0].other_name.fa,rel-029,ایستگاه رهگیری و ارتباطات کاتسورا جاکسا,ایستگاه رهگیری و ارتباطات کاتسورا (JAXA)
+data/industrial_search_relationships_v1.json,$.by_record.jaxa[1].other_name.fa,rel-030,مرکز اعماق فضای اوسودا جاکسا,مرکز اعماق فضا اوسودا (JAXA)
+data/industrial_search_relationships_v1.json,$.by_record.jaxa[2].other_name.fa,rel-031,ایستگاه اعماق فضای میساسا جاکسا,ایستگاه اعماق فضا میساسا (JAXA)
+data/industrial_search_relationships_v1.json,$.by_record.jaxa[3].other_name.fa,rel-032,ایستگاه رهگیری و ارتباطات اوکیناوا جاکسا,ایستگاه رهگیری و ارتباطات اوکیناوا (JAXA)
+data/industrial_search_relationships_v1.json,$.by_record.jaxa[4].other_name.fa,rel-044,مرکز کنترل مأموریت تسوکوبا جاکسا و آزمایشگاه کیبو,مرکز فضایی تسوکوبا (JAXA)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-esa-kourou[0].other_name.fa,rel-027,آژانس فضایی اروپا,آژانس فضایی اروپا (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-ssc-north-pole[0].other_name.fa,rel-053,شرکت فضایی اس‌اس‌سی,SSC Space AB
+data/industrial_search_relationships_v1.json,$.by_record.surrey-space-centre[0].other_name.fa,rel-014,اس‌اس‌تی‌ال (سوری),سوری ستلایت تکنولوژی (SSTL)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-mc-inpe-satellite-control-center-ccs[0].other_name.fa,rel-045,ایستگاه زمینی کویابا مؤسسه پژوهش‌های فضایی برزیل,ایستگاه زمینی کویابا (INPE، ETC)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-mc-inpe-satellite-control-center-ccs[1].other_name.fa,rel-046,ایستگاه زمینی آلکانتارا مؤسسه پژوهش‌های فضایی برزیل,ایستگاه زمینی آلکانتارا (INPE، ETA)
+data/industrial_search_relationships_v1.json,$.by_record.orbita-ssc-santiago[0].other_name.fa,rel-056,شرکت فضایی اس‌اس‌سی,SSC Space AB
+data/industrial_search_relationships_v1.json,$.by_record.nasa[0].other_name.fa,rel-035,ایستگاه ارسال فرمان کندی ناسا,ایستگاه ارسال فرمان کندی (NASA)
+data/industrial_search_relationships_v1.json,$.by_record.nasa[1].other_name.fa,rel-036,ایستگاه پونس د لئون ناسا,ایستگاه پونس د لئون (NASA)
+data/industrial_search_relationships_v1.json,$.by_record.nasa[2].other_name.fa,rel-037,مجموعه وایت سندز ناسا,مجموعه وایت سندز (NASA)
+data/industrial_search_relationships_v1.json,$.by_record.nasa[3].other_name.fa,rel-038,ایستگاه زمینی مک‌موردو ناسا,ایستگاه زمینی مک‌موردو (NASA)
+data/industrial_search_relationships_v1.json,$.by_record.nasa[4].other_name.fa,rel-042,مرکز کنترل مأموریت کریستوفر کرافت ناسا,مرکز کنترل مأموریت کریستوفر کرافت (NASA، MCC-H)
+data/industrial_search_relationships_v1.json,$.by_record.nasa[5].other_name.fa,rel-048,مرکز عملیات شبکه اعماق فضا جی‌پی‌ال ناسا,مرکز عملیات پرواز فضایی JPL (SFOF)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-mc-galileo-control-centre-gcc-i-fucino[0].other_name.fa,rel-050,آژانس فضایی اروپا,آژانس فضایی اروپا (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-esa-redu[0].other_name.fa,rel-028,آژانس فضایی اروپا,آژانس فضایی اروپا (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.esa[0].other_name.fa,rel-019,ایستگاه فضای دور سبروس (DSA 2),آنتن اعماق فضا سبروس (DSA 2)، آژانس فضایی اروپا (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.esa[1].other_name.fa,rel-017,مرکز آزمون استک آژانس فضایی اروپا,مرکز آزمون ESTEC، آژانس فضایی اروپا (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.esa[2].other_name.fa,rel-018,مرکز عملیات فضایی اروپا (اسوک),مرکز عملیات فضایی اروپا (ESOC، ESA)
+data/industrial_search_relationships_v1.json,$.by_record.esa[3].other_name.fa,rel-025,ایستگاه فضای دور سبروس (DSA 2),آنتن اعماق فضا سبروس (DSA 2)، آژانس فضایی اروپا (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.esa[4].other_name.fa,rel-027,ایستگاه زمینی کورو آژانس فضایی اروپا,ایستگاه زمینی کورو (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.esa[5].other_name.fa,rel-028,ایستگاه زمینی ردو آژانس فضایی اروپا,ایستگاه زمینی ردو (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.esa[6].other_name.fa,rel-040,مرکز عملیات فضایی اروپا (اسوک),مرکز عملیات فضایی اروپا (ESOC، ESA)
+data/industrial_search_relationships_v1.json,$.by_record.isro[0].other_name.fa,rel-049,مرکز کنترل اصلی ماهواره‌های هند در حسن,مرکز کنترل اصلی ماهواره‌های ISRO (MCF)، حسن
+data/industrial_search_relationships_v1.json,$.by_record.isro[1].other_name.fa,rel-067,مرکز کنترل اصلی ماهواره‌های هند در بوپال,مرکز کنترل اصلی ماهواره‌های ISRO، بوپال
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-nasa-kennedy-uplink[0].other_name.fa,rel-035,ناسا,NASA
+data/industrial_search_relationships_v1.json,$.by_record.esa-estec-test-centre[0].other_name.fa,rel-017,آژانس فضایی اروپا,آژانس فضایی اروپا (ESA)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-jaxa-okinawa[0].other_name.fa,rel-032,جاکسا - آژانس اکتشافات هوافضای ژاپن,آژانس اکتشافات هوافضای ژاپن (JAXA)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-mc-nasa-mission-control-center-mcc-h[0].other_name.fa,rel-042,ناسا,NASA
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-jaxa-katsuura[0].other_name.fa,rel-029,جاکسا - آژانس اکتشافات هوافضای ژاپن,آژانس اکتشافات هوافضای ژاپن (JAXA)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-mc-jaxa-tsukuba-space-center-mission-control[0].other_name.fa,rel-044,جاکسا - آژانس اکتشافات هوافضای ژاپن,آژانس اکتشافات هوافضای ژاپن (JAXA)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-ssc-clewiston[0].other_name.fa,rel-051,شرکت فضایی اس‌اس‌سی,SSC Space AB
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-inpe-cuiaba[0].other_name.fa,rel-045,مرکز کنترل ماهواره‌های اینپه,مرکز کنترل ماهواره‌های INPE (CCS)
+data/industrial_search_relationships_v1.json,$.by_record.raspehr-gs-nasa-white-sands-complex[0].other_name.fa,rel-037,ناسا,NASA
+data/media/raspehr-unified-images-by-profile-v3.json,$.images_by_profile_key.military:mil-eco-P2-069[0].caption_fa,,تصویر نیواسپیس ایندیا,تصویر NewSpace India Limited (NSIL)
+data/media/raspehr-unified-extended-v3.json,$.items[0].name_fa,company_or_organization:ground_services:raspehr-gs-atlas-space-operations,اطلس اسپیس آپریشنز,ATLAS Space Operations
+data/media/raspehr-unified-extended-v3.json,$.items[3].name_fa,company_or_organization:ground_services:raspehr-gs-rbc-signals,آر‌بی‌سی سیگنالز,RBC Signals
+data/media/raspehr-unified-extended-v3.json,$.items[6].name_fa,company_or_organization:ground_services:raspehr-gs-ssc-space,شرکت فضایی اس‌اس‌سی,SSC Space AB
+data/media/raspehr-unified-extended-v3.json,$.items[9].name_fa,company_or_organization:ground_station:raspehr-gs-esa-kourou,ایستگاه زمینی کورو آژانس فضایی اروپا,ایستگاه زمینی کورو (ESA)
+data/media/raspehr-unified-extended-v3.json,$.items[10].name_fa,company_or_organization:ground_station:raspehr-gs-esa-redu,ایستگاه زمینی ردو آژانس فضایی اروپا,ایستگاه زمینی ردو (ESA)
+data/media/raspehr-unified-extended-v3.json,$.items[11].name_fa,company_or_organization:ground_station:raspehr-gs-inpe-alcantara,ایستگاه زمینی آلکانتارا مؤسسه پژوهش‌های فضایی برزیل,ایستگاه زمینی آلکانتارا (INPE، ETA)
+data/media/raspehr-unified-extended-v3.json,$.items[12].name_fa,company_or_organization:ground_station:raspehr-gs-inpe-cuiaba,ایستگاه زمینی کویابا مؤسسه پژوهش‌های فضایی برزیل,ایستگاه زمینی کویابا (INPE، ETC)
+data/media/raspehr-unified-extended-v3.json,$.items[13].name_fa,company_or_organization:ground_station:raspehr-gs-jaxa-katsuura,ایستگاه رهگیری و ارتباطات کاتسورا جاکسا,ایستگاه رهگیری و ارتباطات کاتسورا (JAXA)
+data/media/raspehr-unified-extended-v3.json,$.items[14].name_fa,company_or_organization:ground_station:raspehr-gs-jaxa-misasa,ایستگاه اعماق فضای میساسا جاکسا,ایستگاه اعماق فضا میساسا (JAXA)
+data/media/raspehr-unified-extended-v3.json,$.items[15].name_fa,company_or_organization:ground_station:raspehr-gs-jaxa-okinawa,ایستگاه رهگیری و ارتباطات اوکیناوا جاکسا,ایستگاه رهگیری و ارتباطات اوکیناوا (JAXA)
+data/media/raspehr-unified-extended-v3.json,$.items[16].name_fa,company_or_organization:ground_station:raspehr-gs-jaxa-usuda,مرکز اعماق فضای اوسودا جاکسا,مرکز اعماق فضا اوسودا (JAXA)
+data/media/raspehr-unified-extended-v3.json,$.items[17].name_fa,company_or_organization:ground_station:raspehr-gs-kari-yeoju,آنتن ۳۵متری اعماق فضای یوجو مؤسسه پژوهش هوافضای کره,آنتن ۳۵متری اعماق فضا یوجو (KARI)
+data/media/raspehr-unified-extended-v3.json,$.items[18].name_fa,company_or_organization:ground_station:raspehr-gs-ksat-singapore,ایستگاه زمینی ماهواره‌ای کی‌ست در سنگاپور,ایستگاه زمینی ماهواره‌ای سنگاپور (KSAT)
+data/media/raspehr-unified-extended-v3.json,$.items[19].name_fa,company_or_organization:ground_station:raspehr-gs-nasa-asf-fairbanks,سایت اصلی مرکز ماهواره‌ای آلاسکا در فربنکس,سایت اصلی مرکز ماهواره‌ای آلاسکا، فربنکس (NASA)
+data/media/raspehr-unified-extended-v3.json,$.items[20].name_fa,company_or_organization:ground_station:raspehr-gs-nasa-asf-richardson-as4,سایت ریچاردسون آنتن AS4 مرکز ماهواره‌ای آلاسکا,سایت ریچاردسون، آنتن AS4 مرکز ماهواره‌ای آلاسکا (NASA)
+data/media/raspehr-unified-extended-v3.json,$.items[21].name_fa,company_or_organization:ground_station:raspehr-gs-nasa-kennedy-uplink,ایستگاه ارسال فرمان کندی ناسا,ایستگاه ارسال فرمان کندی (NASA)
+data/media/raspehr-unified-extended-v3.json,$.items[22].name_fa,company_or_organization:ground_station:raspehr-gs-nasa-mcmurdo,ایستگاه زمینی مک‌موردو ناسا,ایستگاه زمینی مک‌موردو (NASA)
+data/media/raspehr-unified-extended-v3.json,$.items[23].name_fa,company_or_organization:ground_station:raspehr-gs-nasa-ponce-de-leon,ایستگاه پونس د لئون ناسا,ایستگاه پونس د لئون (NASA)
+data/media/raspehr-unified-extended-v3.json,$.items[24].name_fa,company_or_organization:ground_station:raspehr-gs-nasa-white-sands-complex,مجموعه وایت سندز ناسا,مجموعه وایت سندز (NASA)
+data/media/raspehr-unified-extended-v3.json,$.items[26].name_fa,company_or_organization:ground_station:raspehr-gs-noaa-wcdas,ایستگاه فرمان‌دهی و دریافت داده والاپس NOAA,ایستگاه فرمان‌دهی و دریافت داده والاپس (NOAA، WCDAS)
+data/media/raspehr-unified-extended-v3.json,$.items[27].name_fa,company_or_organization:ground_station:raspehr-gs-sansa-hartebeesthoek,ایستگاه زمینی هارتبستهوک سازمان فضایی آفریقای جنوبی,ایستگاه زمینی هارتبستهوک (SANSA)
+data/media/raspehr-unified-extended-v3.json,$.items[28].name_fa,company_or_organization:ground_station:raspehr-gs-ssc-clewiston,ایستگاه زمینی کلیویستون اس‌اس‌سی,ایستگاه زمینی کلیویستون (SSC)
+data/media/raspehr-unified-extended-v3.json,$.items[29].name_fa,company_or_organization:ground_station:raspehr-gs-ssc-irbene,ایستگاه زمینی ایربنه اس‌اس‌سی,ایستگاه زمینی ایربنه (SSC)
+data/media/raspehr-unified-extended-v3.json,$.items[30].name_fa,company_or_organization:ground_station:raspehr-gs-ssc-north-pole,ایستگاه زمینی نورث‌پل اس‌اس‌سی,ایستگاه زمینی نورث‌پل (SSC)
+data/media/raspehr-unified-extended-v3.json,$.items[31].name_fa,company_or_organization:ground_station:raspehr-gs-ssc-siracha,ایستگاه زمینی سیراچا اس‌اس‌سی,ایستگاه زمینی سیراچا (SSC)
+data/media/raspehr-unified-extended-v3.json,$.items[32].name_fa,company_or_organization:mission_control:raspehr-mc-beijing-aerospace-flight-control-center-bacc,مرکز کنترل پرواز فضایی پکن,مرکز کنترل پرواز فضایی پکن (BACC)
+data/media/raspehr-unified-extended-v3.json,$.items[34].name_fa,company_or_organization:mission_control:raspehr-mc-inpe-satellite-control-center-ccs,مرکز کنترل ماهواره‌های اینپه,مرکز کنترل ماهواره‌های INPE (CCS)
+data/media/raspehr-unified-extended-v3.json,$.items[35].name_fa,company_or_organization:mission_control:raspehr-mc-isro-master-control-facility-mcf-hassan,مرکز کنترل اصلی ماهواره‌های هند در حسن,مرکز کنترل اصلی ماهواره‌های ISRO (MCF)، حسن
+data/media/raspehr-unified-extended-v3.json,$.items[36].name_fa,company_or_organization:mission_control:raspehr-mc-isro-mcf-bhopal,مرکز کنترل اصلی ماهواره‌های هند در بوپال,مرکز کنترل اصلی ماهواره‌های ISRO، بوپال
+data/media/raspehr-unified-extended-v3.json,$.items[37].name_fa,company_or_organization:mission_control:raspehr-mc-jaxa-tsukuba-space-center-mission-control,مرکز کنترل مأموریت تسوکوبا جاکسا و آزمایشگاه کیبو,مرکز فضایی تسوکوبا (JAXA)
+data/media/raspehr-unified-extended-v3.json,$.items[38].name_fa,company_or_organization:mission_control:raspehr-mc-jpl-space-flight-operations-facility-sfof,مرکز عملیات شبکه اعماق فضا جی‌پی‌ال ناسا,مرکز عملیات پرواز فضایی JPL (SFOF)
+data/media/raspehr-unified-extended-v3.json,$.items[39].name_fa,company_or_organization:mission_control:raspehr-mc-mbrsc-mission-control-and-satellite-operations,مرکز کنترل مأموریت مرکز فضایی محمد بن راشد,مرکز کنترل مأموریت و عملیات ماهواره‌ای MBRSC
+data/media/raspehr-unified-extended-v3.json,$.items[40].name_fa,company_or_organization:mission_control:raspehr-mc-nasa-mission-control-center-mcc-h,مرکز کنترل مأموریت کریستوفر کرافت ناسا,مرکز کنترل مأموریت کریستوفر کرافت (NASA، MCC-H)
+data/media/raspehr-unified-extended-v3.json,$.items[41].name_fa,company_or_organization:mission_control:raspehr-mc-noaa-satellite-operations-control-center-socc,مرکز کنترل عملیات ماهواره‌ای نوآ,مرکز کنترل عملیات ماهواره‌ای NOAA (SOCC)
+data/media/raspehr-unified-extended-v3.json,$.items[43].name_fa,military:mil-eco-P2-003,سازمان توسعه فضایی آمریکا,سازمان توسعه فضایی آمریکا (SDA)
+data/media/raspehr-unified-extended-v3.json,$.items[47].name_fa,military:mil-eco-P2-021,اداره کل تسلیحات فرانسه,اداره کل تسلیحات فرانسه (DGA)
+data/media/raspehr-unified-extended-v3.json,$.items[49].name_fa,military:mil-eco-P2-030,گروه خرید و پشتیبانی قابلیت دفاعی,گروه خرید و پشتیبانی قابلیت دفاعی (CASG)
+data/media/raspehr-unified-extended-v3.json,$.items[58].name_fa,military:mil-eco-P2-066,سازمان پژوهش و توسعه دفاعی هند,سازمان پژوهش و توسعه دفاعی هند (DRDO)
+data/media/raspehr-unified-extended-v3.json,$.items[59].name_fa,military:mil-eco-P2-069,نیواسپیس ایندیا,NewSpace India Limited (NSIL)
+data/media/raspehr-unified-extended-v3.json,$.items[60].name_fa,military:mil-eco-P2-077,اداره برنامه خرید دفاعی کره جنوبی,اداره برنامه خرید دفاعی کره جنوبی (DAPA)
+data/media/raspehr-unified-extended-v3.json,$.items[64].name_fa,military:mil-eco-P2-089,ریاست صنایع دفاعی ترکیه,ریاست صنایع دفاعی ترکیه (SSB)
+data/media/raspehr-unified-extended-v3.json,$.items[72].name_fa,military:mil-fac-P2-031,تلسکوپ پایش فضایی اکسماوث,تلسکوپ پایش فضایی (SST)، اکسماوث
+data/media/raspehr-unified-extended-v3.json,$.items[73].name_fa,military:mil-fac-P2-043,مرکز اصلی عملیات فضایی,مرکز اصلی عملیات فضایی (COPE-P)
+data/media/raspehr-unified-extended-v3.json,$.items[74].name_fa,military:mil-fac-P2-044,مرکز ثانویه عملیات فضایی,مرکز ثانویه عملیات فضایی (COPE-S)
+data/media/raspehr-unified-extended-v3.json,$.items[78].name_fa,military:mil-fac-P2-054,رادار پایش فضایی گِسترا,رادار آزمایشی پایش فضایی آلمان (GESTRA)
+data/media/raspehr-unified-extended-v3.json,$.items[80].name_fa,military:mil-fac-P2-058,مرکز مشترک سنجش از دور ماهواره‌ای ایتالیا,مرکز مشترک سنجش از دور ماهواره‌ای ایتالیا (CITS)
+data/media/raspehr-unified-extended-v3.json,$.items[82].name_fa,military:mil-fac-P2-063,ایستگاه ردیابی ماهواره‌ای پیتوفیک,ایستگاه ردیابی ماهواره‌ای پیتوفیک (POGO)
+data/media/raspehr-unified-extended-v3.json,$.items[86].name_fa,military:raspehr-mil-p2-001,نیروی فضایی ایالات متحده,نیروی فضایی ایالات متحده (USSF)
+data/media/raspehr-unified-extended-v3.json,$.items[87].name_fa,military:raspehr-mil-p2-002,فرماندهی فضایی ایالات متحده,فرماندهی فضایی ایالات متحده (USSPACECOM)
+data/media/raspehr-unified-extended-v3.json,$.items[88].name_fa,military:raspehr-mil-p2-004,نیروهای فضایی آمریکا–فضا,نیروهای فضایی آمریکا–فضا (S4S)
+data/media/raspehr-unified-extended-v3.json,$.items[92].name_fa,military:raspehr-mil-p2-020,فرماندهی فضایی فرانسه,فرماندهی فضایی فرانسه (CDE)
+data/media/raspehr-unified-extended-v3.json,$.items[93].name_fa,military:raspehr-mil-p2-025,فرماندهی عملیات فضایی ایتالیا,فرماندهی عملیات فضایی ایتالیا (COS)
+data/media/raspehr-unified-extended-v3.json,$.items[96].name_fa,military:raspehr-mil-p2-032,آژانس فضایی دفاعی هند,آژانس فضایی دفاعی هند (DSA)
+data/media/raspehr-unified-extended-v3.json,$.items[100].name_fa,military:raspehr-mil-p2-046,فرماندهی سامانه‌های فضایی,فرماندهی سامانه‌های فضایی (SSC)
+data/media/raspehr-unified-extended-v3.json,$.items[112].name_fa,military:raspehr-mil-p2-092,فرماندهی فعالیت‌های فضایی,فرماندهی فعالیت‌های فضایی (COES)
+data/media/raspehr-unified-extended-v3.json,$.items[114].name_fa,military:ussf18-org-central,نیروهای فضایی آمریکا در فرماندهی مرکزی,نیروهای فضایی آمریکا در فرماندهی مرکزی (SPACECENT)
+data/media/raspehr-unified-extended-v3.json,$.items[115].name_fa,military:ussf18-org-cfc,فرماندهی نیروهای رزمی فضایی,فرماندهی نیروهای رزمی (CFC)
+data/media/raspehr-unified-extended-v3.json,$.items[129].name_fa,military:ussf18-org-nsic,مرکز ملی اطلاعات فضایی,مرکز ملی اطلاعات فضایی (NSIC)
+data/media/raspehr-unified-extended-v3.json,$.items[143].name_fa,military:ussf18-org-starcom,فرماندهی آموزش و آمادگی فضایی,فرماندهی آموزش و آمادگی فضایی (STARCOM)
+data/media/raspehr-unified-extended-v3.json,$.items[144].name_fa,military:ussf18-org-swac,مرکز تحلیل نبرد فضایی,مرکز تحلیل نبرد فضایی (SWAC)

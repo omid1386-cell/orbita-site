@@ -7,7 +7,7 @@
     {
       "profile_key": "company_or_organization:ground_services:raspehr-gs-atlas-space-operations",
       "name_en": "ATLAS Space Operations",
-      "name_fa": "اطلس اسپیس آپریشنز",
+      "name_fa": "ATLAS Space Operations",
       "media": []
     },
     {
@@ -25,7 +25,7 @@
     {
       "profile_key": "company_or_organization:ground_services:raspehr-gs-rbc-signals",
       "name_en": "RBC Signals",
-      "name_fa": "آر‌بی‌سی سیگنالز",
+      "name_fa": "RBC Signals",
       "media": []
     },
     {
@@ -43,7 +43,7 @@
     {
       "profile_key": "company_or_organization:ground_services:raspehr-gs-ssc-space",
       "name_en": "SSC Space AB",
-      "name_fa": "شرکت فضایی اس‌اس‌سی",
+      "name_fa": "SSC Space AB",
       "media": []
     },
     {
@@ -61,97 +61,97 @@
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-esa-kourou",
       "name_en": "ESA Kourou Station",
-      "name_fa": "ایستگاه زمینی کورو آژانس فضایی اروپا",
+      "name_fa": "ایستگاه زمینی کورو (ESA)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-esa-redu",
       "name_en": "ESA Redu Station",
-      "name_fa": "ایستگاه زمینی ردو آژانس فضایی اروپا",
+      "name_fa": "ایستگاه زمینی ردو (ESA)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-inpe-alcantara",
       "name_en": "INPE Alcântara Earth Station (ETA)",
-      "name_fa": "ایستگاه زمینی آلکانتارا مؤسسه پژوهش‌های فضایی برزیل",
+      "name_fa": "ایستگاه زمینی آلکانتارا (INPE، ETA)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-inpe-cuiaba",
       "name_en": "INPE Cuiabá Earth Station (ETC)",
-      "name_fa": "ایستگاه زمینی کویابا مؤسسه پژوهش‌های فضایی برزیل",
+      "name_fa": "ایستگاه زمینی کویابا (INPE، ETC)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-jaxa-katsuura",
       "name_en": "JAXA Katsuura Tracking and Communications Station",
-      "name_fa": "ایستگاه رهگیری و ارتباطات کاتسورا جاکسا",
+      "name_fa": "ایستگاه رهگیری و ارتباطات کاتسورا (JAXA)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-jaxa-misasa",
       "name_en": "JAXA Misasa Deep Space Station",
-      "name_fa": "ایستگاه اعماق فضای میساسا جاکسا",
+      "name_fa": "ایستگاه اعماق فضا میساسا (JAXA)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-jaxa-okinawa",
       "name_en": "JAXA Okinawa Tracking and Communications Station",
-      "name_fa": "ایستگاه رهگیری و ارتباطات اوکیناوا جاکسا",
+      "name_fa": "ایستگاه رهگیری و ارتباطات اوکیناوا (JAXA)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-jaxa-usuda",
       "name_en": "JAXA Usuda Deep Space Center",
-      "name_fa": "مرکز اعماق فضای اوسودا جاکسا",
+      "name_fa": "مرکز اعماق فضا اوسودا (JAXA)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-kari-yeoju",
       "name_en": "KARI Yeoju 35 m Deep Space Ground Antenna",
-      "name_fa": "آنتن ۳۵متری اعماق فضای یوجو مؤسسه پژوهش هوافضای کره",
+      "name_fa": "آنتن ۳۵متری اعماق فضا یوجو (KARI)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-ksat-singapore",
       "name_en": "KSAT Singapore Satellite Ground Station",
-      "name_fa": "ایستگاه زمینی ماهواره‌ای کی‌ست در سنگاپور",
+      "name_fa": "ایستگاه زمینی ماهواره‌ای سنگاپور (KSAT)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-nasa-asf-fairbanks",
       "name_en": "NASA Alaska Satellite Facility — Fairbanks Main Site",
-      "name_fa": "سایت اصلی مرکز ماهواره‌ای آلاسکا در فربنکس",
+      "name_fa": "سایت اصلی مرکز ماهواره‌ای آلاسکا، فربنکس (NASA)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-nasa-asf-richardson-as4",
       "name_en": "NASA Alaska Satellite Facility — Richardson AS4 Site",
-      "name_fa": "سایت ریچاردسون آنتن AS4 مرکز ماهواره‌ای آلاسکا",
+      "name_fa": "سایت ریچاردسون، آنتن AS4 مرکز ماهواره‌ای آلاسکا (NASA)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-nasa-kennedy-uplink",
       "name_en": "NASA Kennedy Uplink Station",
-      "name_fa": "ایستگاه ارسال فرمان کندی ناسا",
+      "name_fa": "ایستگاه ارسال فرمان کندی (NASA)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-nasa-mcmurdo",
       "name_en": "NASA McMurdo Ground Station",
-      "name_fa": "ایستگاه زمینی مک‌موردو ناسا",
+      "name_fa": "ایستگاه زمینی مک‌موردو (NASA)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-nasa-ponce-de-leon",
       "name_en": "NASA Ponce de Leon Station",
-      "name_fa": "ایستگاه پونس د لئون ناسا",
+      "name_fa": "ایستگاه پونس د لئون (NASA)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-nasa-white-sands-complex",
       "name_en": "NASA White Sands Complex",
-      "name_fa": "مجموعه وایت سندز ناسا",
+      "name_fa": "مجموعه وایت سندز (NASA)",
       "media": []
     },
     {
@@ -163,43 +163,43 @@
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-noaa-wcdas",
       "name_en": "NOAA Wallops Command and Data Acquisition Station (WCDAS)",
-      "name_fa": "ایستگاه فرمان‌دهی و دریافت داده والاپس NOAA",
+      "name_fa": "ایستگاه فرمان‌دهی و دریافت داده والاپس (NOAA، WCDAS)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-sansa-hartebeesthoek",
       "name_en": "SANSA Hartebeesthoek Ground Station",
-      "name_fa": "ایستگاه زمینی هارتبستهوک سازمان فضایی آفریقای جنوبی",
+      "name_fa": "ایستگاه زمینی هارتبستهوک (SANSA)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-ssc-clewiston",
       "name_en": "SSC Clewiston Ground Station",
-      "name_fa": "ایستگاه زمینی کلیویستون اس‌اس‌سی",
+      "name_fa": "ایستگاه زمینی کلیویستون (SSC)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-ssc-irbene",
       "name_en": "SSC Irbene Ground Station",
-      "name_fa": "ایستگاه زمینی ایربنه اس‌اس‌سی",
+      "name_fa": "ایستگاه زمینی ایربنه (SSC)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-ssc-north-pole",
       "name_en": "SSC North Pole Ground Station",
-      "name_fa": "ایستگاه زمینی نورث‌پل اس‌اس‌سی",
+      "name_fa": "ایستگاه زمینی نورث‌پل (SSC)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:ground_station:raspehr-gs-ssc-siracha",
       "name_en": "SSC Siracha Ground Station",
-      "name_fa": "ایستگاه زمینی سیراچا اس‌اس‌سی",
+      "name_fa": "ایستگاه زمینی سیراچا (SSC)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:mission_control:raspehr-mc-beijing-aerospace-flight-control-center-bacc",
       "name_en": "Beijing Aerospace Flight Control Center (BACC)",
-      "name_fa": "مرکز کنترل پرواز فضایی پکن",
+      "name_fa": "مرکز کنترل پرواز فضایی پکن (BACC)",
       "media": []
     },
     {
@@ -211,49 +211,49 @@
     {
       "profile_key": "company_or_organization:mission_control:raspehr-mc-inpe-satellite-control-center-ccs",
       "name_en": "INPE Satellite Control Center (CCS)",
-      "name_fa": "مرکز کنترل ماهواره‌های اینپه",
+      "name_fa": "مرکز کنترل ماهواره‌های INPE (CCS)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:mission_control:raspehr-mc-isro-master-control-facility-mcf-hassan",
       "name_en": "ISRO Master Control Facility (MCF), Hassan",
-      "name_fa": "مرکز کنترل اصلی ماهواره‌های هند در حسن",
+      "name_fa": "مرکز کنترل اصلی ماهواره‌های ISRO (MCF)، حسن",
       "media": []
     },
     {
       "profile_key": "company_or_organization:mission_control:raspehr-mc-isro-mcf-bhopal",
       "name_en": "ISRO Master Control Facility — Bhopal",
-      "name_fa": "مرکز کنترل اصلی ماهواره‌های هند در بوپال",
+      "name_fa": "مرکز کنترل اصلی ماهواره‌های ISRO، بوپال",
       "media": []
     },
     {
       "profile_key": "company_or_organization:mission_control:raspehr-mc-jaxa-tsukuba-space-center-mission-control",
       "name_en": "JAXA Tsukuba Space Center Mission Control",
-      "name_fa": "مرکز کنترل مأموریت تسوکوبا جاکسا و آزمایشگاه کیبو",
+      "name_fa": "مرکز فضایی تسوکوبا (JAXA)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:mission_control:raspehr-mc-jpl-space-flight-operations-facility-sfof",
       "name_en": "JPL Space Flight Operations Facility (SFOF)",
-      "name_fa": "مرکز عملیات شبکه اعماق فضا جی‌پی‌ال ناسا",
+      "name_fa": "مرکز عملیات پرواز فضایی JPL (SFOF)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:mission_control:raspehr-mc-mbrsc-mission-control-and-satellite-operations",
       "name_en": "MBRSC Mission Control and Satellite Operations",
-      "name_fa": "مرکز کنترل مأموریت مرکز فضایی محمد بن راشد",
+      "name_fa": "مرکز کنترل مأموریت و عملیات ماهواره‌ای MBRSC",
       "media": []
     },
     {
       "profile_key": "company_or_organization:mission_control:raspehr-mc-nasa-mission-control-center-mcc-h",
       "name_en": "NASA Mission Control Center (MCC-H)",
-      "name_fa": "مرکز کنترل مأموریت کریستوفر کرافت ناسا",
+      "name_fa": "مرکز کنترل مأموریت کریستوفر کرافت (NASA، MCC-H)",
       "media": []
     },
     {
       "profile_key": "company_or_organization:mission_control:raspehr-mc-noaa-satellite-operations-control-center-socc",
       "name_en": "NOAA Satellite Operations Control Center (SOCC)",
-      "name_fa": "مرکز کنترل عملیات ماهواره‌ای نوآ",
+      "name_fa": "مرکز کنترل عملیات ماهواره‌ای NOAA (SOCC)",
       "media": []
     },
     {
@@ -265,7 +265,7 @@
     {
       "profile_key": "military:mil-eco-P2-003",
       "name_en": "Space Development Agency (SDA)",
-      "name_fa": "سازمان توسعه فضایی آمریکا",
+      "name_fa": "سازمان توسعه فضایی آمریکا (SDA)",
       "media": []
     },
     {
@@ -289,7 +289,7 @@
     {
       "profile_key": "military:mil-eco-P2-021",
       "name_en": "Direction générale de l’armement (DGA)",
-      "name_fa": "اداره کل تسلیحات فرانسه",
+      "name_fa": "اداره کل تسلیحات فرانسه (DGA)",
       "media": []
     },
     {
@@ -301,7 +301,7 @@
     {
       "profile_key": "military:mil-eco-P2-030",
       "name_en": "Capability Acquisition and Sustainment Group (CASG)",
-      "name_fa": "گروه خرید و پشتیبانی قابلیت دفاعی",
+      "name_fa": "گروه خرید و پشتیبانی قابلیت دفاعی (CASG)",
       "media": []
     },
     {
@@ -375,13 +375,13 @@
     {
       "profile_key": "military:mil-eco-P2-066",
       "name_en": "Defence Research and Development Organisation (DRDO)",
-      "name_fa": "سازمان پژوهش و توسعه دفاعی هند",
+      "name_fa": "سازمان پژوهش و توسعه دفاعی هند (DRDO)",
       "media": []
     },
     {
       "profile_key": "military:mil-eco-P2-069",
       "name_en": "NewSpace India Limited (NSIL)",
-      "name_fa": "نیواسپیس ایندیا",
+      "name_fa": "NewSpace India Limited (NSIL)",
       "media": [
         {
           "file_path": "assets/media/raspehr-unified/ebc0313657a6a46e3d945ca5.webp",
@@ -397,7 +397,7 @@
     {
       "profile_key": "military:mil-eco-P2-077",
       "name_en": "Defense Acquisition Program Administration (DAPA)",
-      "name_fa": "اداره برنامه خرید دفاعی کره جنوبی",
+      "name_fa": "اداره برنامه خرید دفاعی کره جنوبی (DAPA)",
       "media": []
     },
     {
@@ -431,7 +431,7 @@
     {
       "profile_key": "military:mil-eco-P2-089",
       "name_en": "Secretariat of Defence Industries (SSB)",
-      "name_fa": "ریاست صنایع دفاعی ترکیه",
+      "name_fa": "ریاست صنایع دفاعی ترکیه (SSB)",
       "media": []
     },
     {
@@ -519,19 +519,19 @@
     {
       "profile_key": "military:mil-fac-P2-031",
       "name_en": "Space Surveillance Telescope (SST), Exmouth",
-      "name_fa": "تلسکوپ پایش فضایی اکسماوث",
+      "name_fa": "تلسکوپ پایش فضایی (SST)، اکسماوث",
       "media": []
     },
     {
       "profile_key": "military:mil-fac-P2-043",
       "name_en": "Centro de Operações Espaciais Principal (COPE-P)",
-      "name_fa": "مرکز اصلی عملیات فضایی",
+      "name_fa": "مرکز اصلی عملیات فضایی (COPE-P)",
       "media": []
     },
     {
       "profile_key": "military:mil-fac-P2-044",
       "name_en": "Centro de Operações Espaciais Secundário (COPE-S)",
-      "name_fa": "مرکز ثانویه عملیات فضایی",
+      "name_fa": "مرکز ثانویه عملیات فضایی (COPE-S)",
       "media": []
     },
     {
@@ -555,7 +555,7 @@
     {
       "profile_key": "military:mil-fac-P2-054",
       "name_en": "German Experimental Surveillance and Tracking Radar (GESTRA)",
-      "name_fa": "رادار پایش فضایی گِسترا",
+      "name_fa": "رادار آزمایشی پایش فضایی آلمان (GESTRA)",
       "media": []
     },
     {
@@ -567,7 +567,7 @@
     {
       "profile_key": "military:mil-fac-P2-058",
       "name_en": "Centro Interforze Telerilevamento Satellitare (CITS)",
-      "name_fa": "مرکز مشترک سنجش از دور ماهواره‌ای ایتالیا",
+      "name_fa": "مرکز مشترک سنجش از دور ماهواره‌ای ایتالیا (CITS)",
       "media": []
     },
     {
@@ -579,7 +579,7 @@
     {
       "profile_key": "military:mil-fac-P2-063",
       "name_en": "Pituffik Tracking Station (POGO)",
-      "name_fa": "ایستگاه ردیابی ماهواره‌ای پیتوفیک",
+      "name_fa": "ایستگاه ردیابی ماهواره‌ای پیتوفیک (POGO)",
       "media": []
     },
     {
@@ -603,13 +603,13 @@
     {
       "profile_key": "military:raspehr-mil-p2-001",
       "name_en": "United States Space Force (USSF)",
-      "name_fa": "نیروی فضایی ایالات متحده",
+      "name_fa": "نیروی فضایی ایالات متحده (USSF)",
       "media": []
     },
     {
       "profile_key": "military:raspehr-mil-p2-002",
       "name_en": "United States Space Command (USSPACECOM)",
-      "name_fa": "فرماندهی فضایی ایالات متحده",
+      "name_fa": "فرماندهی فضایی ایالات متحده (USSPACECOM)",
       "media": [
         {
           "file_path": "assets/media/raspehr-unified/0bdcae682f629d0c2f2514bf.webp",
@@ -625,7 +625,7 @@
     {
       "profile_key": "military:raspehr-mil-p2-004",
       "name_en": "U.S. Space Forces–Space (S4S)",
-      "name_fa": "نیروهای فضایی آمریکا–فضا",
+      "name_fa": "نیروهای فضایی آمریکا–فضا (S4S)",
       "media": [
         {
           "file_path": "assets/media/raspehr-unified/a4e5019d463b5f4088d054cf.webp",
@@ -659,7 +659,7 @@
     {
       "profile_key": "military:raspehr-mil-p2-020",
       "name_en": "Commandement de l’espace (CDE)",
-      "name_fa": "فرماندهی فضایی فرانسه",
+      "name_fa": "فرماندهی فضایی فرانسه (CDE)",
       "media": [
         {
           "file_path": "assets/media/raspehr-unified/514e58dff5faba1fc6f694b8.webp",
@@ -675,7 +675,7 @@
     {
       "profile_key": "military:raspehr-mil-p2-025",
       "name_en": "Comando delle Operazioni Spaziali (COS)",
-      "name_fa": "فرماندهی عملیات فضایی ایتالیا",
+      "name_fa": "فرماندهی عملیات فضایی ایتالیا (COS)",
       "media": []
     },
     {
@@ -693,7 +693,7 @@
     {
       "profile_key": "military:raspehr-mil-p2-032",
       "name_en": "Defence Space Agency (DSA)",
-      "name_fa": "آژانس فضایی دفاعی هند",
+      "name_fa": "آژانس فضایی دفاعی هند (DSA)",
       "media": []
     },
     {
@@ -717,7 +717,7 @@
     {
       "profile_key": "military:raspehr-mil-p2-046",
       "name_en": "Space Systems Command (SSC)",
-      "name_fa": "فرماندهی سامانه‌های فضایی",
+      "name_fa": "فرماندهی سامانه‌های فضایی (SSC)",
       "media": [
         {
           "file_path": "assets/media/raspehr-unified/6b00fc47dedc95c97f88bc78.webp",
@@ -829,7 +829,7 @@
     {
       "profile_key": "military:raspehr-mil-p2-092",
       "name_en": "Comando de Atividades Espaciais (COES)",
-      "name_fa": "فرماندهی فعالیت‌های فضایی",
+      "name_fa": "فرماندهی فعالیت‌های فضایی (COES)",
       "media": []
     },
     {
@@ -841,13 +841,13 @@
     {
       "profile_key": "military:ussf18-org-central",
       "name_en": "U.S. Space Forces–Central (SPACECENT)",
-      "name_fa": "نیروهای فضایی آمریکا در فرماندهی مرکزی",
+      "name_fa": "نیروهای فضایی آمریکا در فرماندهی مرکزی (SPACECENT)",
       "media": []
     },
     {
       "profile_key": "military:ussf18-org-cfc",
       "name_en": "Combat Forces Command (CFC)",
-      "name_fa": "فرماندهی نیروهای رزمی فضایی",
+      "name_fa": "فرماندهی نیروهای رزمی (CFC)",
       "media": []
     },
     {
@@ -951,7 +951,7 @@
     {
       "profile_key": "military:ussf18-org-nsic",
       "name_en": "National Space Intelligence Center (NSIC)",
-      "name_fa": "مرکز ملی اطلاعات فضایی",
+      "name_fa": "مرکز ملی اطلاعات فضایی (NSIC)",
       "media": []
     },
     {
@@ -1095,7 +1095,7 @@
     {
       "profile_key": "military:ussf18-org-starcom",
       "name_en": "Space Training and Readiness Command (STARCOM)",
-      "name_fa": "فرماندهی آموزش و آمادگی فضایی",
+      "name_fa": "فرماندهی آموزش و آمادگی فضایی (STARCOM)",
       "media": [
         {
           "file_path": "assets/media/raspehr-unified/32faa682dbd85585854e299f.webp",
@@ -1111,7 +1111,7 @@
     {
       "profile_key": "military:ussf18-org-swac",
       "name_en": "Space Warfighting Analysis Center (SWAC)",
-      "name_fa": "مرکز تحلیل نبرد فضایی",
+      "name_fa": "مرکز تحلیل نبرد فضایی (SWAC)",
       "media": []
     },
     {

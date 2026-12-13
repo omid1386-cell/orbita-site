@@ -3,7 +3,7 @@
     "id": "ksat-ground-services",
     "cat": "ground_services",
     "en": "Kongsberg Satellite Services (KSAT)",
-    "fa": "کُنگسبرگ ستلایت سرویسز (کی‌ست)",
+    "fa": "کُنگسبرگ ستلایت سرویسز (KSAT)",
     "ar": "خدمات كونغسبيرغ للأقمار الصناعية (KSAT)",
     "country": "Norway",
     "country_fa": "نروژ",
@@ -854,7 +854,7 @@
   {
     "id": "raspehr-gs-atlas-space-operations",
     "en": "ATLAS Space Operations",
-    "fa": "اطلس اسپیس آپریشنز",
+    "fa": "ATLAS Space Operations",
     "ar": "أطلس لعمليات الفضاء",
     "country": "United States",
     "country_fa": "ایالات متحده آمریکا",
@@ -1131,7 +1131,7 @@
   {
     "id": "raspehr-gs-rbc-signals",
     "en": "RBC Signals",
-    "fa": "آر‌بی‌سی سیگنالز",
+    "fa": "RBC Signals",
     "ar": "آر بي سي سيغنلز",
     "country": "United States",
     "country_fa": "ایالات متحده آمریکا",
@@ -1913,7 +1913,7 @@
   {
     "id": "raspehr-gs-ssc-space",
     "en": "SSC Space AB",
-    "fa": "شرکت فضایی اس‌اس‌سی",
+    "fa": "SSC Space AB",
     "ar": "شركة SSC Space",
     "country": "Sweden",
     "country_fa": "سوئد",

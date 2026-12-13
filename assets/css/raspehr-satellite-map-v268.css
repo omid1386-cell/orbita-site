@@ -1,0 +1,41 @@
+/* RASPEHR K4 — compact optional satellite map control */
+.raspehr-satellite-switch{
+  position:absolute;top:60px;right:12px;z-index:23;
+  display:flex;flex-direction:column;gap:5px;
+  width:min(246px,calc(100vw - 24px));
+  padding:8px 9px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:var(--panel);
+  color:var(--text);
+  box-shadow:var(--shadow);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  font-family:inherit;
+}
+.raspehr-satellite-switch[hidden]{display:none!important}
+.raspehr-satellite-head{display:flex;align-items:center;gap:7px;font-size:10.5px;font-weight:800;color:var(--muted)}
+.raspehr-satellite-head svg{width:15px;height:15px;flex:0 0 auto;color:var(--accent)}
+.raspehr-satellite-options{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.raspehr-satellite-option{
+  min-width:0;min-height:33px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;
+  background:var(--bg2);color:var(--text);font-family:inherit;font-size:10.5px;font-weight:700;line-height:1.4;cursor:pointer;
+  transition:background .15s ease,border-color .15s ease,opacity .15s ease;
+}
+.raspehr-satellite-option:hover:not(:disabled){border-color:var(--accent)}
+.raspehr-satellite-option.active{background:color-mix(in srgb,var(--accent) 13%,var(--panel-solid));border-color:var(--accent);color:var(--accent)}
+.raspehr-satellite-option:disabled{opacity:.42;cursor:not-allowed}
+.raspehr-satellite-option:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.raspehr-satellite-status{margin:0;padding:2px 2px 0;color:var(--muted);font-size:9.5px;line-height:1.65;overflow-wrap:anywhere}
+.raspehr-satellite-status.is-error{color:var(--warn,var(--rose))}
+.raspehr-satellite-status.is-note{color:var(--muted)}
+.raspehr-satellite-switch.is-sidebar-open{display:none}
+@media(max-width:760px){
+  .raspehr-satellite-switch{top:58px;right:9px;width:min(218px,calc(100vw - 18px));padding:7px 8px;border-radius:10px}
+  .raspehr-satellite-option{min-height:31px;font-size:10px;padding:5px 6px}
+  .raspehr-satellite-status{font-size:9px}
+}
+@media(max-width:380px){
+  .raspehr-satellite-switch{width:196px}
+  .raspehr-satellite-head{font-size:9.5px}
+}
