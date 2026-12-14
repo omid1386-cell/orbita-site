@@ -1,0 +1,23 @@
+/* Historical map layer control. All styles scoped; does not change existing app. */
+.rs-wb-root{position:absolute;right:14px;top:66px;z-index:25;direction:rtl;font-family:inherit;max-width:min(94vw,350px);pointer-events:none}
+.rs-wb-root *{box-sizing:border-box}
+.rs-wb-toggle,.rs-wb-panel{pointer-events:auto}
+.rs-wb-toggle{background:#102a3b;color:#f8f6ef;border:1px solid #c5a14b;padding:8px 12px;border-radius:9px;font:inherit;cursor:pointer;box-shadow:0 3px 16px #0018}
+.rs-wb-toggle:hover,.rs-wb-toggle:focus-visible{outline:2px solid #e1b447;outline-offset:1px}
+.rs-wb-panel{width:min(90vw,330px);max-height:min(75vh,540px);overflow:auto;margin-top:6px;background:#112b3def;color:#edf3f7;border:1px solid #618495;border-radius:12px;padding:12px;box-shadow:0 9px 32px #0009}
+.rs-wb-panel[hidden],.rs-wb-root[hidden]{display:none!important}
+.rs-wb-title{font-size:15px;font-weight:750;margin:0 0 9px;color:#fff}
+.rs-wb-options{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.rs-wb-options button{border:1px solid #718a99;border-radius:7px;background:#244455;color:#eff7fa;padding:8px 2px;font:inherit;font-size:12px;cursor:pointer}
+.rs-wb-options button[aria-pressed=true]{background:#e5b842;border-color:#e5b842;color:#142b39;font-weight:750}
+.rs-wb-options button:disabled{opacity:.55;cursor:not-allowed}
+.rs-wb-option-row{display:grid;gap:5px;margin-top:9px}
+.rs-wb-label{font-size:12px;color:#e3edf2}
+.rs-wb-select{width:100%;padding:6px;border-radius:6px;border:1px solid #a2b4be;background:#1a394b;color:white;font:inherit;font-size:12px}
+.rs-wb-compare{display:flex;justify-content:space-between;align-items:center;gap:5px;margin-top:8px;font-size:12px}
+.rs-wb-range{width:100%;accent-color:#e5b842;cursor:pointer}
+.rs-wb-note{font-size:11px;line-height:1.8;color:#d3dfe6;margin:9px 0 0}
+.rs-wb-status{font-size:12px;line-height:1.65;margin:8px 0 0;min-height:15px;color:#f2d886}
+.rs-wb-link{font-size:12px;color:#ffdb83;text-decoration:underline}
+.rs-wb-root[dir=ltr]{direction:ltr}
+@media(max-width:760px){.rs-wb-root{top:54px;right:8px;max-width:calc(100vw - 16px)}.rs-wb-panel{width:min(92vw,295px);max-height:52vh}.rs-wb-toggle{font-size:12px;padding:6px 10px}}

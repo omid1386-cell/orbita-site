@@ -1,0 +1,19 @@
+/* Step 6: unobtrusive way to return from a satellite handoff to the same globe. */
+#raspehrStep6ReturnBar{
+ position:absolute;z-index:31;top:clamp(68px,10vh,115px);left:50%;
+ transform:translateX(-50%);display:flex;align-items:center;justify-content:center;
+ gap:10px;max-width:min(90vw,550px);padding:8px 12px;
+ border:1px solid rgba(235,180,15,.55);border-radius:13px;
+ background:rgba(6,29,42,.96);color:white;box-shadow:0 9px 28px #0005;
+ font-family:inherit;direction:rtl;
+}
+#raspehrStep6ReturnBar[hidden]{display:none!important}
+#raspehrStep6BackToGlobe{min-height:42px;padding:8px 13px;background:#007d91;color:#fff;
+ border:1px solid #ebb40f;border-radius:9px;font-family:inherit;font-size:12px;font-weight:600;line-height:1.5;white-space:nowrap;cursor:pointer}
+#raspehrStep6BackToGlobe:focus-visible{outline:3px solid #ebb40f;outline-offset:2px}
+#raspehrStep6Status{font-size:11px;line-height:1.6;color:#dbeaf0;margin:0;max-width:250px}
+#raspehrStep6Status:empty{display:none}
+@media(max-width:700px){
+ #raspehrStep6ReturnBar{top:calc(70px + env(safe-area-inset-top,0px));left:12px;right:12px;transform:none;max-width:none;flex-wrap:wrap}
+ #raspehrStep6Status{max-width:100%}
+}

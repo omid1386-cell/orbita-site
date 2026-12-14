@@ -1,0 +1,71 @@
+/* RASPEHR - step 1: shared desktop dossier maximize, additive to all 14 layers and countries.
+   No changes to dossier renderers, media, analytics or source data. */
+@media (min-width: 761px) {
+  html:not(.raspehr-profile-host) #detail.rs-dossier-expanded {
+    position: fixed !important;
+    inset: 8px !important;
+    top: 8px !important;
+    right: 8px !important;
+    bottom: 8px !important;
+    left: 8px !important;
+    height: auto !important;
+    width: auto !important;
+    max-width: none !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 20px 22px 32px !important;
+    box-sizing: border-box !important;
+    transform: none !important;
+    z-index: 9000 !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    overscroll-behavior: contain;
+    border-radius: 12px !important;
+    background: var(--panel-solid, var(--panel)) !important;
+  }
+  html:not(.raspehr-profile-host) #detail.rs-dossier-expanded #detailBody {
+    max-width: 1500px;
+    min-width: 0;
+    margin: 0 auto;
+    padding: 0 12px;
+  }
+  html:not(.raspehr-profile-host) #detail.rs-dossier-expanded .country-profile-summary-grid,
+  html:not(.raspehr-profile-host) #detail.rs-dossier-expanded .country-profile-card-list {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  }
+  html:not(.raspehr-profile-host) #detail.rs-dossier-expanded .close-x {
+    position: sticky;
+    top: 0;
+    float: left;
+    margin-inline-end: 6px;
+    z-index: 5;
+  }
+}
+#detail .rs-dossier-expand-btn {
+  position: sticky;
+  top: 0;
+  display: none;
+  float: right;
+  width: 36px;
+  height: 34px;
+  margin: -2px 0 4px 8px;
+  border: 1px solid var(--line, #64748b);
+  border-radius: 9px;
+  color: var(--text, #fff);
+  background: var(--bg2, #213447);
+  font: inherit;
+  font-size: 19px;
+  line-height: 1;
+  z-index: 8;
+  cursor: pointer;
+}
+#detail .rs-dossier-expand-btn:hover {border-color: var(--accent,#007d91)}
+#detail .rs-dossier-expand-btn:focus-visible {outline: 2px solid var(--accent,#007d91);outline-offset: 2px}
+@media (min-width: 761px) {
+  html:not(.raspehr-profile-host) #detail.open > .rs-dossier-expand-btn {display: inline-grid;place-items:center}
+}
+@media (max-width: 760px) {
+  #detail .rs-dossier-expand-btn {display:none !important}
+  #detail.rs-dossier-expanded {position:absolute !important}
+}
+html.raspehr-profile-host #detail .rs-dossier-expand-btn {display:none !important}

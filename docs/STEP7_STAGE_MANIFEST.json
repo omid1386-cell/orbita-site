@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "version": "STEP7-RC-HOLD",
+  "generated_at": "2026-12-14",
+  "stage_files": [
+    {
+      "path": "assets/css/raspehr-dossier-expand-step1.css",
+      "source_step": 1,
+      "sha256": "9d64fef4ae95f1ce2c4f2a7ed6c338576f29e1f89de99188a8f791571cd38873",
+      "bytes": 2445
+    },
+    {
+      "path": "assets/css/raspehr-satellite-handoff-step6.css",
+      "source_step": 6,
+      "sha256": "b11bc2b87d8af9e238160ad03d62710605960c1024b43191505851221280bc49",
+      "bytes": 1188
+    },
+    {
+      "path": "assets/css/raspehr-wayback-stage5.css",
+      "source_step": 5,
+      "sha256": "4449d660057d4c792b1b302f50530330f85c2486807fda3fa3a009b9394fcd4c",
+      "bytes": 2191
+    },
+    {
+      "path": "assets/js/raspehr-dossier-expand-step1.js",
+      "source_step": 1,
+      "sha256": "b2730826045b3d9cc561ec53f67dee657680ababd0839a250e41f68369c2c400",
+      "bytes": 2921
+    },
+    {
+      "path": "assets/js/raspehr-satellite-handoff-step6-parent.js",
+      "source_step": 6,
+      "sha256": "75e2cc842132595763ddfd9ead45d2d03977be7275e1b95e5190a0f32dcd2f0a",
+      "bytes": 6853
+    },
+    {
+      "path": "assets/js/raspehr-wayback-stage5-config.js",
+      "source_step": 5,
+      "sha256": "e12edcfe9c817d078d7cc8b559180c885e47d1d92206b81554efc021767ee8a1",
+      "bytes": 454
+    },
+    {
+      "path": "assets/js/raspehr-wayback-stage5.js",
+      "source_step": 5,
+      "sha256": "6f621f2234b7346e6ab2c68c23d096b7740604a7da793d2425c7b47a85525808",
+      "bytes": 15478
+    },
+    {
+      "path": "data/raspehr_corporate_relations_step3.json",
+      "source_step": 3,
+      "sha256": "c0ffdf66233a992894af24e964486c1900d9a7e8d9e8117d5b53d8c812be0c67",
+      "bytes": 15235
+    },
+    {
+      "path": "data/raspehr_editorial_followups_step3.json",
+      "source_step": 3,
+      "sha256": "26d38c2614fa7d7d6509a7d073f5c1266607a14c55601fe30fa572930b86323f",
+      "bytes": 16120
+    },
+    {
+      "path": "data/raspehr_editorial_pilot_14_drafts.json",
+      "source_step": 1,
+      "sha256": "48c881731743ceef44206d370fccb866f8f04b2ccfe2fec56d5fd0f644d84ea0",
+      "bytes": 18172
+    },
+    {
+      "path": "data/raspehr_editorial_pilot_14_sourced_step2.json",
+      "source_step": 2,
+      "sha256": "756acf907339e8eb53d810ae38c34d8440f33ccbcd9f27ea1966d36d291286a6",
+      "bytes": 39796
+    },
+    {
+      "path": "data/raspehr_gap_audit_step4.json",
+      "source_step": 4,
+      "sha256": "f2e5d3227d653db491d7112bde04be46ee916ca82fc73246cca34e80963d3efd",
+      "bytes": 39222
+    },
+    {
+      "path": "data/raspehr_stage4_source_hashes.json",
+      "source_step": 4,
+      "sha256": "a56aef3f273906df51b596edcc2b50d25e1297688755de14a4c39af3e154d97d",
+      "bytes": 5304
+    },
+    {
+      "path": "docs/CORPORATE_RELATIONS_11_FA.md",
+      "source_step": 3,
+      "sha256": "fe0faeb4fe443ce1917b50e686081c59b0866dd5623d3f8865c2e7811910c5e4",
+      "bytes": 3006
+    },
+    {
+      "path": "docs/EDITORIAL_FOLLOWUPS_8_FA.md",
+      "source_step": 3,
+      "sha256": "56f8fd65bc9ce2eefe0ba40b9cb5aaa37fa1d370c969ff6095c188b90a089aa9",
+      "bytes": 10192
+    },
+    {
+      "path": "docs/EDITORIAL_REVIEW_14_SOURCED_FA.md",
+      "source_step": 2,
+      "sha256": "f4aa2689ac56fcb057a30d300546303b7adc83f470fefcf12877e5a157a7a47d",
+      "bytes": 22965
+    },
+    {
+      "path": "docs/EDITORIAL_STANDARD_14_FA.md",
+      "source_step": 1,
+      "sha256": "058ae9faa0a1fa90f60472e19fbb8008531678cd61bdbb4722f0aeec7314324b",
+      "bytes": 5177
+    },
+    {
+      "path": "docs/PILOT_EDITORIAL_14_PREVIEW_FA.md",
+      "source_step": 1,
+      "sha256": "9a226367b6d58a22a4fe8f796398264b81cb1fc08cd3c1f637b667e27a28de4f",
+      "bytes": 15878
+    },
+    {
+      "path": "docs/STEP4_EDITORIAL_QUEUE.csv",
+      "source_step": 4,
+      "sha256": "f794ff76d6bd4e3e35a702c31a9c17f91a8d642083d00045ee2900a73922e037",
+      "bytes": 8286
+    },
+    {
+      "path": "docs/STEP4_LAYER_METRICS.csv",
+      "source_step": 4,
+      "sha256": "e2c66e65100de6eb744bf039b53186654f72439da4a948e036293ee95d194a77",
+      "bytes": 1318
+    },
+    {
+      "path": "docs/STEP4_RESEARCH_FA.md",
+      "source_step": 4,
+      "sha256": "3426917bc601df3476ee1250a994d97e7f86a1e52221c9d7538f259dd960a165",
+      "bytes": 13091
+    },
+    {
+      "path": "docs/STEP5_WAYBACK_ARCHITECTURE_FA.md",
+      "source_step": 5,
+      "sha256": "5a73aa11a7d43f29da1d1d5f4ad4710bee5da93bdf1c1045245e6b560b35f47e",
+      "bytes": 3912
+    },
+    {
+      "path": "docs/STEP6_3D_SATELLITE_HANDOFF_FA.md",
+      "source_step": 6,
+      "sha256": "4d02dba1d95d9a9f522ec2191a8ab060cf032350f45f84ba4595b2d6c8e487c3",
+      "bytes": 3825
+    },
+    {
+      "path": "docs/STEP6_E2E_CHECKLIST_FA.md",
+      "source_step": 6,
+      "sha256": "cb4ef5160b7fe60955c63fae8405b23df93e86e6145f2639b32fa97d76bc2db6",
+      "bytes": 3289
+    },
+    {
+      "path": "docs/STEP6_FILE_MANIFEST.json",
+      "source_step": 6,
+      "sha256": "aef6aa786786e09c55d6c429c03331c3b3eb6e368da17e4700299b6b66a3cfbe",
+      "bytes": 2114
+    },
+    {
+      "path": "raspehr-3d/assets/css/raspehr-dossier-expand-step1.css",
+      "source_step": 1,
+      "sha256": "3e934caaa173a39627342eda48d06b166904c2d225124c0cabfff76c0c78471a",
+      "bytes": 1153
+    },
+    {
+      "path": "raspehr-3d/assets/css/raspehr-satellite-handoff-step6.css",
+      "source_step": 6,
+      "sha256": "dc06a0a93df33dcf9fe3dfa27ee6dce5a3a063d3d0f97645e70bc9f20967b856",
+      "bytes": 1805
+    },
+    {
+      "path": "raspehr-3d/assets/js/raspehr-dossier-expand-step1.js",
+      "source_step": 1,
+      "sha256": "65bffa3fd7323dab239561d6a2ae7b12fab06ee234c4412808f32c376713fdcb",
+      "bytes": 2984
+    },
+    {
+      "path": "raspehr-3d/assets/js/raspehr-satellite-handoff-step6-child.js",
+      "source_step": 6,
+      "sha256": "3ca4dc0c272e90a0ead3e0a3561fb14a5d0e779f84883aa78d8c77c6debe1f37",
+      "bytes": 6344
+    }
+  ],
+  "source_data_policy": "never overwrite existing files; all current data must remain intact",
+  "live_deploy": "NOT AUTHORIZED",
+  "historical_wayback_enabled": false,
+  "note": "Legacy per-step installers/tests are retained separately for reference, NOT installed. Use only the unified Step7 installer."
+}

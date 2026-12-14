@@ -1,0 +1,894 @@
+{
+  "metadata": {
+    "schema_version": "1.0",
+    "stage": "RASPEHR-STEP4",
+    "review_date_utc": "2026-12-14",
+    "source_scope": "5-part RAR historical baseline only; not current GitHub",
+    "baseline_company_records": 364,
+    "baseline_launch_sites": 79,
+    "baseline_recovery_sites": 20,
+    "baseline_graph_note": "Step3 relation graph is an independent additive overlay, unchanged by this step",
+    "source_of_truth_policy": "Every proposal remains editorial/research pending, never automatically creates a live marker or modifies original data."
+  },
+  "layer_inventory": [
+    {
+      "layer": "launch_sites",
+      "title_fa": "پایگاه‌های پرتاب",
+      "baseline_count": 79,
+      "baseline_file": "sites.json",
+      "metrics": {
+        "missing_fa_d": 0,
+        "missing_en_d": 0,
+        "missing_ar_d": 0,
+        "missing_site_url_field": null,
+        "missing_coordinate_source_url_field": 77,
+        "missing_photo_url_field": 15,
+        "missing_valid_latlon": 0
+      },
+      "new_candidates": 1,
+      "review_existing": 0
+    },
+    {
+      "layer": "recovery_sites",
+      "title_fa": "مناطق فرود و بازیابی",
+      "baseline_count": 20,
+      "baseline_file": "recovery_sites.json",
+      "metrics": {
+        "missing_fa_d": 0,
+        "missing_en_d": 0,
+        "missing_ar_d": 0,
+        "missing_site_url_field": null,
+        "missing_coordinate_source_url_field": null,
+        "missing_photo_url_field": null,
+        "missing_valid_latlon": 0
+      },
+      "new_candidates": 0,
+      "review_existing": 1
+    },
+    {
+      "layer": "agency",
+      "title_fa": "سازمان‌ها و نهادهای فضایی",
+      "baseline_count": 96,
+      "baseline_file": "companies.json",
+      "metrics": {
+        "missing_fa_d": 0,
+        "missing_en_d": 0,
+        "missing_ar_d": 0,
+        "missing_site_url_field": 7,
+        "missing_coordinate_source_url_field": null,
+        "missing_photo_url_field": null,
+        "missing_valid_latlon": 0
+      },
+      "new_candidates": 0,
+      "review_existing": 1
+    },
+    {
+      "layer": "launch",
+      "title_fa": "شرکت‌ها و ارائه‌دهندگان پرتاب",
+      "baseline_count": 68,
+      "baseline_file": "companies.json",
+      "metrics": {
+        "missing_fa_d": 0,
+        "missing_en_d": 0,
+        "missing_ar_d": 0,
+        "missing_site_url_field": 1,
+        "missing_coordinate_source_url_field": null,
+        "missing_photo_url_field": null,
+        "missing_valid_latlon": 0
+      },
+      "new_candidates": 1,
+      "review_existing": 0
+    },
+    {
+      "layer": "propulsion",
+      "title_fa": "سازندگان سامانه‌های پیشرانش",
+      "baseline_count": 65,
+      "baseline_file": "companies.json",
+      "metrics": {
+        "missing_fa_d": 0,
+        "missing_en_d": 0,
+        "missing_ar_d": 0,
+        "missing_site_url_field": 1,
+        "missing_coordinate_source_url_field": null,
+        "missing_photo_url_field": null,
+        "missing_valid_latlon": 0
+      },
+      "new_candidates": 0,
+      "review_existing": 1
+    },
+    {
+      "layer": "satmaker",
+      "title_fa": "سازندگان ماهواره و سامانه‌های فضایی",
+      "baseline_count": 37,
+      "baseline_file": "companies.json",
+      "metrics": {
+        "missing_fa_d": 0,
+        "missing_en_d": 0,
+        "missing_ar_d": 0,
+        "missing_site_url_field": 0,
+        "missing_coordinate_source_url_field": null,
+        "missing_photo_url_field": null,
+        "missing_valid_latlon": 0
+      },
+      "new_candidates": 1,
+      "review_existing": 1
+    },
+    {
+      "layer": "components",
+      "title_fa": "قطعات و زیرسامانه‌های ماهواره",
+      "baseline_count": 17,
+      "baseline_file": "companies.json",
+      "metrics": {
+        "missing_fa_d": 0,
+        "missing_en_d": 0,
+        "missing_ar_d": 0,
+        "missing_site_url_field": 2,
+        "missing_coordinate_source_url_field": null,
+        "missing_photo_url_field": null,
+        "missing_valid_latlon": 0
+      },
+      "new_candidates": 4,
+      "review_existing": 0
+    },
+    {
+      "layer": "ground_station",
+      "title_fa": "ایستگاه‌های زمینی",
+      "baseline_count": 39,
+      "baseline_file": "companies.json",
+      "metrics": {
+        "missing_fa_d": 0,
+        "missing_en_d": 0,
+        "missing_ar_d": 0,
+        "missing_site_url_field": 0,
+        "missing_coordinate_source_url_field": null,
+        "missing_photo_url_field": null,
+        "missing_valid_latlon": 0
+      },
+      "new_candidates": 0,
+      "review_existing": 1
+    },
+    {
+      "layer": "ground_services",
+      "title_fa": "خدمات و شبکه‌های زمینی",
+      "baseline_count": 12,
+      "baseline_file": "companies.json",
+      "metrics": {
+        "missing_fa_d": 0,
+        "missing_en_d": 0,
+        "missing_ar_d": 0,
+        "missing_site_url_field": 0,
+        "missing_coordinate_source_url_field": null,
+        "missing_photo_url_field": null,
+        "missing_valid_latlon": 0
+      },
+      "new_candidates": 0,
+      "review_existing": 1
+    },
+    {
+      "layer": "inspace_services",
+      "title_fa": "خدمات در مدار",
+      "baseline_count": 4,
+      "baseline_file": "companies.json",
+      "metrics": {
+        "missing_fa_d": 0,
+        "missing_en_d": 0,
+        "missing_ar_d": 0,
+        "missing_site_url_field": 0,
+        "missing_coordinate_source_url_field": null,
+        "missing_photo_url_field": null,
+        "missing_valid_latlon": 0
+      },
+      "new_candidates": 3,
+      "review_existing": 0
+    },
+    {
+      "layer": "mission_control",
+      "title_fa": "مراکز کنترل مأموریت",
+      "baseline_count": 15,
+      "baseline_file": "companies.json",
+      "metrics": {
+        "missing_fa_d": 1,
+        "missing_en_d": 1,
+        "missing_ar_d": 1,
+        "missing_site_url_field": 0,
+        "missing_coordinate_source_url_field": null,
+        "missing_photo_url_field": null,
+        "missing_valid_latlon": 0
+      },
+      "new_candidates": 1,
+      "review_existing": 1
+    },
+    {
+      "layer": "payloads",
+      "title_fa": "سازندگان محموله‌های ماهواره‌ای",
+      "baseline_count": 2,
+      "baseline_file": "companies.json",
+      "metrics": {
+        "missing_fa_d": 0,
+        "missing_en_d": 0,
+        "missing_ar_d": 0,
+        "missing_site_url_field": 0,
+        "missing_coordinate_source_url_field": null,
+        "missing_photo_url_field": null,
+        "missing_valid_latlon": 0
+      },
+      "new_candidates": 1,
+      "review_existing": 1
+    },
+    {
+      "layer": "test_facility",
+      "title_fa": "مراکز آزمون فضایی",
+      "baseline_count": 4,
+      "baseline_file": "companies.json",
+      "metrics": {
+        "missing_fa_d": 0,
+        "missing_en_d": 0,
+        "missing_ar_d": 0,
+        "missing_site_url_field": 0,
+        "missing_coordinate_source_url_field": null,
+        "missing_photo_url_field": null,
+        "missing_valid_latlon": 0
+      },
+      "new_candidates": 1,
+      "review_existing": 0
+    },
+    {
+      "layer": "university_space",
+      "title_fa": "دانشگاه‌ها و آزمایشگاه‌های فضایی",
+      "baseline_count": 5,
+      "baseline_file": "companies.json",
+      "metrics": {
+        "missing_fa_d": 0,
+        "missing_en_d": 0,
+        "missing_ar_d": 0,
+        "missing_site_url_field": 0,
+        "missing_coordinate_source_url_field": null,
+        "missing_photo_url_field": null,
+        "missing_valid_latlon": 0
+      },
+      "new_candidates": 1,
+      "review_existing": 0
+    }
+  ],
+  "candidate_additions": [
+    {
+      "proposal_id": "S4-GAP-01",
+      "action": "research_candidate_only",
+      "target_layer": "launch_sites",
+      "name_en": "Spaceport Nova Scotia",
+      "name_fa_review": "اسپیس‌پورت نوا اسکوشیا",
+      "country_approx": "Canada",
+      "why_relevant_fa": "پایگاه تجاری کانادا در استان نوا اسکوشیا؛ در آرشیو ۷۹ پایگاه موجود دیده نشد. در ۲۰۲۶ ساخت جایگاه اختصاصی Isar شروع شده، نه پرتاب عملیاتی تأییدشده.",
+      "value_add_fa": "نمونه‌ای از تفاوت «پایگاه در حال توسعه» با «پایگاه عملیاتی»، و رابطه زیرساخت با پرتابگر Spectrum.",
+      "official_sources": [
+        "https://maritimelaunch.com/",
+        "https://cdn.maritimelaunch.com/news/isar-aerospace-starts-build-out-of-launch-site-at-spaceport-nova-scotia"
+      ],
+      "priority": "P1",
+      "exact_name_in_5part_baseline": false,
+      "missing_in_latest_github": "unknown",
+      "suggested_roles": [
+        "spaceport_in_development"
+      ],
+      "existing_links": [],
+      "approval_gates": [
+        "جلوگیری از ثبت وضعیت عملیاتی بدون تأیید پرتاب",
+        "مختصات فیزیکی و منبع برای مرکز مجموعه",
+        "مقایسه با آخرین مخزن و دیگر نام‌های موقعیت",
+        "شناسنامه سه‌زبانه و منابع"
+      ],
+      "existing_baseline_associations": []
+    },
+    {
+      "proposal_id": "S4-GAP-02",
+      "action": "research_candidate_only",
+      "target_layer": "launch",
+      "name_en": "Maritime Launch Services",
+      "name_fa_review": "مری‌تایم لانچ سرویسز",
+      "country_approx": "Canada",
+      "why_relevant_fa": "شرکت بهره‌بردار زیرساخت Spaceport Nova Scotia است؛ تولیدکنندهٔ مستقیم پرتابگر Spectrum نیست. در فهرست شرکت‌های پرتاب آرشیو وجود ندارد.",
+      "value_add_fa": "تفکیک نقش شرکت پرتابگر از مالک/بهره‌بردار پایگاه و قراردادهای دسترسی به فضا.",
+      "official_sources": [
+        "https://www.maritimelaunch.com/news/isar-aerospace-partners-maritime-launch-services-orbital-launch-readiness-nova-scotia"
+      ],
+      "priority": "P1",
+      "exact_name_in_5part_baseline": false,
+      "missing_in_latest_github": "unknown",
+      "suggested_roles": [
+        "spaceport_operator"
+      ],
+      "existing_links": [
+        "candidate:Spaceport Nova Scotia",
+        "existing:isar-aerospace"
+      ],
+      "approval_gates": [
+        "تأیید این که نقش اپراتور پایگاه در لایه launch مجاز است یا باید نقش پیوندی بگیرد",
+        "بررسی احتمال حضور در آخرین GitHub",
+        "آدرس دفتر مرکزی در مقابل جایگاه پایگاه",
+        "متن و منبع سه‌زبانه"
+      ],
+      "existing_baseline_associations": []
+    },
+    {
+      "proposal_id": "S4-GAP-03",
+      "action": "research_candidate_only",
+      "target_layer": "satmaker",
+      "name_en": "Open Cosmos",
+      "name_fa_review": "اوپن کاسموس",
+      "country_approx": "United Kingdom / Spain",
+      "why_relevant_fa": "طراح، سازنده و بهره‌بردار ماهواره‌ها، با خدمت مأموریت یکپارچه OpenOrbit؛ در ۳۷ سازنده ماهواره آرشیو وجود ندارد.",
+      "value_add_fa": "ارزش تمایز سازنده باس/ماهواره از ارائه‌دهنده داده و اپراتور منظومه.",
+      "official_sources": [
+        "https://www.open-cosmos.com/about"
+      ],
+      "priority": "P1",
+      "exact_name_in_5part_baseline": false,
+      "missing_in_latest_github": "unknown",
+      "suggested_roles": [
+        "spacecraft_manufacturer",
+        "mission_operator"
+      ],
+      "existing_links": [],
+      "approval_gates": [
+        "بررسی موجودیت/نام مستعار در آخرین GitHub",
+        "تأیید نام رسمی و نقش در لایه",
+        "تأیید موقعیت دفتر/تأسیسات پیش از ایجاد نشانگر",
+        "تهیه ترجمهٔ دقیق فارسی، انگلیسی و عربی",
+        "بازبینی سردبیری پیش از انتشار"
+      ],
+      "existing_baseline_associations": []
+    },
+    {
+      "proposal_id": "S4-GAP-04",
+      "action": "research_candidate_only",
+      "target_layer": "components",
+      "name_en": "AZUR SPACE Solar Power GmbH",
+      "name_fa_review": "آزور اسپیس",
+      "country_approx": "Germany",
+      "why_relevant_fa": "سازنده سلول خورشیدی و مجموعه‌های CIC/SCA فضایی؛ در ۱۷ سازنده قطعه آرشیو دیده نمی‌شود.",
+      "value_add_fa": "تفاوت سلول خورشیدی، مجموعه مونتاژشده و سامانه توان الکتریکی ماهواره.",
+      "official_sources": [
+        "https://www.azurspace.com/en/products/space-products/"
+      ],
+      "priority": "P1",
+      "exact_name_in_5part_baseline": false,
+      "missing_in_latest_github": "unknown",
+      "suggested_roles": [
+        "solar_cells"
+      ],
+      "existing_links": [],
+      "approval_gates": [
+        "بررسی موجودیت/نام مستعار در آخرین GitHub",
+        "تأیید نام رسمی و نقش در لایه",
+        "تأیید موقعیت دفتر/تأسیسات پیش از ایجاد نشانگر",
+        "تهیه ترجمهٔ دقیق فارسی، انگلیسی و عربی",
+        "بازبینی سردبیری پیش از انتشار"
+      ],
+      "existing_baseline_associations": []
+    },
+    {
+      "proposal_id": "S4-GAP-05",
+      "action": "research_candidate_only",
+      "target_layer": "components",
+      "name_en": "Sodern",
+      "name_fa_review": "سودرْن",
+      "country_approx": "France",
+      "why_relevant_fa": "تأمین‌کننده حسگرهای ستاره‌ای Auriga و سایر حسگرهای فضایی؛ نام در فهرست نام شرکت‌های آرشیوی نیست.",
+      "value_add_fa": "نقش تعیین وضعیت ماهواره و تفاوت حسگر ستاره‌ای از دوربین تصویربرداری.",
+      "official_sources": [
+        "https://sodern.com/en/categories/star-trackers"
+      ],
+      "priority": "P1",
+      "exact_name_in_5part_baseline": false,
+      "missing_in_latest_github": "unknown",
+      "suggested_roles": [
+        "attitude_sensor"
+      ],
+      "existing_links": [],
+      "approval_gates": [
+        "بررسی موجودیت/نام مستعار در آخرین GitHub",
+        "تأیید نام رسمی و نقش در لایه",
+        "تأیید موقعیت دفتر/تأسیسات پیش از ایجاد نشانگر",
+        "تهیه ترجمهٔ دقیق فارسی، انگلیسی و عربی",
+        "بازبینی سردبیری پیش از انتشار"
+      ],
+      "existing_baseline_associations": []
+    },
+    {
+      "proposal_id": "S4-GAP-06",
+      "action": "research_candidate_only",
+      "target_layer": "components",
+      "name_en": "Dcubed",
+      "name_fa_review": "دی‌کیوبد",
+      "country_approx": "Germany",
+      "why_relevant_fa": "سازنده مکانیزم‌های بازکردن و رهاسازی قطعات فضایی و سازه‌های بازشونده.",
+      "value_add_fa": "معرفی مکانیزم Hold-Down and Release و نقش آن در بازشدن آنتن/پنل پس از پرتاب.",
+      "official_sources": [
+        "https://dcubed.space/products/"
+      ],
+      "priority": "P1",
+      "exact_name_in_5part_baseline": false,
+      "missing_in_latest_github": "unknown",
+      "suggested_roles": [
+        "deployment_mechanism"
+      ],
+      "existing_links": [],
+      "approval_gates": [
+        "بررسی موجودیت/نام مستعار در آخرین GitHub",
+        "تأیید نام رسمی و نقش در لایه",
+        "تأیید موقعیت دفتر/تأسیسات پیش از ایجاد نشانگر",
+        "تهیه ترجمهٔ دقیق فارسی، انگلیسی و عربی",
+        "بازبینی سردبیری پیش از انتشار"
+      ],
+      "existing_baseline_associations": []
+    },
+    {
+      "proposal_id": "S4-GAP-07",
+      "action": "research_candidate_only",
+      "target_layer": "components",
+      "name_en": "Jena-Optronik",
+      "name_fa_review": "ینا-اپترونیک",
+      "country_approx": "Germany",
+      "why_relevant_fa": "سازنده حسگرهای ستاره‌ای ASTRO APS؛ لازم است از نام محصولات و کاربردهای رسمی استفاده شود.",
+      "value_add_fa": "نمونه‌ای از نقش حسگرهای ستاره‌ای در تعیین جهت‌گیری دقیق فضاپیما؛ از ادعای موفقیت آینده خودداری شود.",
+      "official_sources": [
+        "https://www.jena-optronik.de/products/star-sensors/astro-aps.html"
+      ],
+      "priority": "P2",
+      "exact_name_in_5part_baseline": false,
+      "missing_in_latest_github": "unknown",
+      "suggested_roles": [
+        "star_tracker"
+      ],
+      "existing_links": [],
+      "approval_gates": [
+        "بررسی موجودیت/نام مستعار در آخرین GitHub",
+        "تأیید نام رسمی و نقش در لایه",
+        "تأیید موقعیت دفتر/تأسیسات پیش از ایجاد نشانگر",
+        "تهیه ترجمهٔ دقیق فارسی، انگلیسی و عربی",
+        "بازبینی سردبیری پیش از انتشار"
+      ],
+      "existing_baseline_associations": []
+    },
+    {
+      "proposal_id": "S4-GAP-08",
+      "action": "research_candidate_only",
+      "target_layer": "inspace_services",
+      "name_en": "ClearSpace",
+      "name_fa_review": "کلیرسپیس",
+      "country_approx": "Switzerland",
+      "why_relevant_fa": "ارائه‌دهنده خدمات و مأموریت‌های سرویس‌دهی در مدار و حذف زباله فضایی؛ در چهار پرونده این لایه دیده نمی‌شود.",
+      "value_add_fa": "تفاوت طرح حذف زباله فضایی با یک عملیات انجام‌شده و بیان وضعیت واقعی مأموریت‌ها.",
+      "official_sources": [
+        "https://clearspace.today/about"
+      ],
+      "priority": "P1",
+      "exact_name_in_5part_baseline": false,
+      "missing_in_latest_github": "unknown",
+      "suggested_roles": [
+        "active_debris_removal",
+        "in_orbit_services"
+      ],
+      "existing_links": [],
+      "approval_gates": [
+        "بررسی موجودیت/نام مستعار در آخرین GitHub",
+        "تأیید نام رسمی و نقش در لایه",
+        "تأیید موقعیت دفتر/تأسیسات پیش از ایجاد نشانگر",
+        "تهیه ترجمهٔ دقیق فارسی، انگلیسی و عربی",
+        "بازبینی سردبیری پیش از انتشار"
+      ],
+      "existing_baseline_associations": []
+    },
+    {
+      "proposal_id": "S4-GAP-09",
+      "action": "research_candidate_only",
+      "target_layer": "inspace_services",
+      "name_en": "Orbit Fab",
+      "name_fa_review": "اوربیت فب",
+      "country_approx": "United States",
+      "why_relevant_fa": "توسعه رابط سوخت‌گیری RAFTI و معماری سوخت‌رسانی در مدار؛ خدمات آینده با فعالیت انجام‌شده خلط نشود.",
+      "value_add_fa": "نحوه طراحی ماهواره برای سوخت‌گیری مجدد و تفاوت رابط سوخت‌گیری، مخزن و سرویس عملیاتی.",
+      "official_sources": [
+        "https://www.orbitfab.com/news/orbit-fab-unveils-raven-shuttle-nest-depot-for-in-space-refueling-network/",
+        "https://www.orbitfab.com/missions/"
+      ],
+      "priority": "P1",
+      "exact_name_in_5part_baseline": false,
+      "missing_in_latest_github": "unknown",
+      "suggested_roles": [
+        "space_refueling"
+      ],
+      "existing_links": [],
+      "approval_gates": [
+        "بررسی موجودیت/نام مستعار در آخرین GitHub",
+        "تأیید نام رسمی و نقش در لایه",
+        "تأیید موقعیت دفتر/تأسیسات پیش از ایجاد نشانگر",
+        "تهیه ترجمهٔ دقیق فارسی، انگلیسی و عربی",
+        "بازبینی سردبیری پیش از انتشار"
+      ],
+      "existing_baseline_associations": []
+    },
+    {
+      "proposal_id": "S4-GAP-10",
+      "action": "research_candidate_only",
+      "target_layer": "inspace_services",
+      "name_en": "Starfish Space",
+      "name_fa_review": "استارفیش اسپیس",
+      "country_approx": "United States",
+      "why_relevant_fa": "توسعه فضاپیمای خدماتی Otter برای اتصال/خدمات‌رسانی در مدار، با قراردادها و مأموریت‌های آینده.",
+      "value_add_fa": "تفاوت توانمندی اعلام‌شده یا قرارداد خدمات در مدار با عملیات واقعاً انجام‌شده در مدار.",
+      "official_sources": [
+        "https://www.starfishspace.com/press-release/starfish-spaces-first-otter-is-going-to-space/"
+      ],
+      "priority": "P1",
+      "exact_name_in_5part_baseline": false,
+      "missing_in_latest_github": "unknown",
+      "suggested_roles": [
+        "satellite_servicing"
+      ],
+      "existing_links": [],
+      "approval_gates": [
+        "بررسی موجودیت/نام مستعار در آخرین GitHub",
+        "تأیید نام رسمی و نقش در لایه",
+        "تأیید موقعیت دفتر/تأسیسات پیش از ایجاد نشانگر",
+        "تهیه ترجمهٔ دقیق فارسی، انگلیسی و عربی",
+        "بازبینی سردبیری پیش از انتشار"
+      ],
+      "existing_baseline_associations": []
+    },
+    {
+      "proposal_id": "S4-GAP-11",
+      "action": "research_candidate_only",
+      "target_layer": "mission_control",
+      "name_en": "EUMETSAT Mission Control Centre",
+      "name_fa_review": "مرکز کنترل مأموریت یومتست",
+      "country_approx": "Germany",
+      "why_relevant_fa": "در دارمشتات مسئول هدایت و کنترل منظومه‌های هواشناسی EUMETSAT است؛ خود EUMETSAT به‌عنوان agency در آرشیو وجود دارد.",
+      "value_add_fa": "تفکیک مقر سازمان بهره‌بردار از مرکز اجرایی کنترل مأموریت و زنجیره ارسال فرمان/دریافت داده.",
+      "official_sources": [
+        "https://www.eumetsat.int/ground-segment"
+      ],
+      "priority": "P1",
+      "exact_name_in_5part_baseline": false,
+      "missing_in_latest_github": "unknown",
+      "suggested_roles": [
+        "mission_operations"
+      ],
+      "existing_links": [
+        "existing:eumetsat"
+      ],
+      "approval_gates": [
+        "راستی‌آزمایی نقش مستقل نقطه مرکز کنترل از مقر سازمان",
+        "عدم ساخت نشانگر تکراری برای ساختمان واحد",
+        "تأیید مختصات رسمی در سطح مناسب",
+        "کنترل شناسه در GitHub جدید",
+        "تهیه شناسنامه سه‌زبانه"
+      ],
+      "existing_baseline_associations": []
+    },
+    {
+      "proposal_id": "S4-GAP-12",
+      "action": "research_candidate_only",
+      "target_layer": "payloads",
+      "name_en": "Satrec Initiative",
+      "name_fa_review": "ست‌رک اینیشیتیو",
+      "country_approx": "South Korea",
+      "why_relevant_fa": "ارائه‌دهنده ماهواره‌ها و محموله‌های الکترواپتیکی رصد زمین؛ ممکن است لایه satmaker نیز برایش مناسب باشد.",
+      "value_add_fa": "تمایز «محموله تصویربرداری» از خود ماهواره و چرخه طراحی/یکپارچه‌سازی آن.",
+      "official_sources": [
+        "https://www.satreci.com/page/21"
+      ],
+      "priority": "P1",
+      "exact_name_in_5part_baseline": false,
+      "missing_in_latest_github": "unknown",
+      "suggested_roles": [
+        "electro_optical_payload",
+        "satellite_manufacturing"
+      ],
+      "existing_links": [],
+      "approval_gates": [
+        "تأیید نبود شناسه هم‌ارز در آخرین GitHub",
+        "تعیین نقش اصلی و پیوند به لایه دیگر بدون ایجاد دوباره شرکت",
+        "تأیید نشانی/موقعیت",
+        "شناسنامه سه‌زبانه"
+      ],
+      "existing_baseline_associations": []
+    },
+    {
+      "proposal_id": "S4-GAP-13",
+      "action": "research_candidate_only",
+      "target_layer": "test_facility",
+      "name_en": "Centre Spatial de Liège (CSL)",
+      "name_fa_review": "مرکز فضایی لیژ",
+      "country_approx": "Belgium",
+      "why_relevant_fa": "مرکز آزمایش محیطی و کالیبراسیون اپتیکی تجهیزات فضایی وابسته به دانشگاه لیژ.",
+      "value_add_fa": "توضیح آزمون‌های خلأ-حرارتی، کالیبراسیون اپتیکی و تمایز مرکز آزمون از سازنده تجهیزات.",
+      "official_sources": [
+        "https://www.csl.uliege.be/cms/c_10315920/en/csl-space-tests"
+      ],
+      "priority": "P1",
+      "exact_name_in_5part_baseline": false,
+      "missing_in_latest_github": "unknown",
+      "suggested_roles": [
+        "environmental_testing",
+        "optical_calibration"
+      ],
+      "existing_links": [],
+      "approval_gates": [
+        "بررسی موجودیت/نام مستعار در آخرین GitHub",
+        "تأیید نام رسمی و نقش در لایه",
+        "تأیید موقعیت دفتر/تأسیسات پیش از ایجاد نشانگر",
+        "تهیه ترجمهٔ دقیق فارسی، انگلیسی و عربی",
+        "بازبینی سردبیری پیش از انتشار"
+      ],
+      "existing_baseline_associations": []
+    },
+    {
+      "proposal_id": "S4-GAP-14",
+      "action": "research_candidate_only",
+      "target_layer": "university_space",
+      "name_en": "Cal Poly CubeSat/PolySat Laboratory",
+      "name_fa_review": "آزمایشگاه کیوب‌ست/پلی‌ست دانشگاه کال‌پلی",
+      "country_approx": "United States",
+      "why_relevant_fa": "آزمایشگاه دانشگاهی مربوط به توسعه ماهواره‌های کوچک؛ در پنج رکورد دانشگاهی آرشیو دیده نمی‌شود.",
+      "value_add_fa": "نقش آموزش، طراحی و تست ماهواره‌های دانشجویی در زنجیره فناوری ماهواره کوچک.",
+      "official_sources": [
+        "https://ceng.calpoly.edu/aerospace-engineering/academics/lab-facilities/cubesat-polysat-lab"
+      ],
+      "priority": "P1",
+      "exact_name_in_5part_baseline": false,
+      "missing_in_latest_github": "unknown",
+      "suggested_roles": [
+        "university_laboratory"
+      ],
+      "existing_links": [],
+      "approval_gates": [
+        "بررسی موجودیت/نام مستعار در آخرین GitHub",
+        "تأیید نام رسمی و نقش در لایه",
+        "تأیید موقعیت دفتر/تأسیسات پیش از ایجاد نشانگر",
+        "تهیه ترجمهٔ دقیق فارسی، انگلیسی و عربی",
+        "بازبینی سردبیری پیش از انتشار"
+      ],
+      "existing_baseline_associations": []
+    }
+  ],
+  "existing_record_reviews": [
+    {
+      "proposal_id": "S4-REVIEW-01",
+      "action": "review_existing_no_overwrite",
+      "target_layer": "recovery_sites",
+      "existing_id": "recovery-dragon-pacific",
+      "name_en": "Dragon Pacific splashdown zone",
+      "base_record_sha256_canonical": "d6a3e48953a9f85769c9907b35a72a44bf64c4681feff5971706f62ca8d01a92",
+      "issue_fa": "وجود محل بازیابی فعلی را بررسی کنیم و از ثبت هر نقطه ثابت به‌عنوان محل قطعی هر فرود جلوگیری کنیم.",
+      "suggested_review_fa": "فرودهای اقیانوسی به منطقه، مأموریت و تاریخ وابسته‌اند؛ لینک رویدادها و تاریخ را حفظ کنیم، نشانگر ثابت جدید نسازیم.",
+      "official_sources": [
+        "https://www.nasa.gov/news-release/nasas-spacex-crew-12-splashes-down-sets-briefing-to-discuss-mission/",
+        "https://www.spacex.com/launches/crs35/"
+      ],
+      "priority": "P1",
+      "status": "editorial_review_pending",
+      "write_to_source": false
+    },
+    {
+      "proposal_id": "S4-REVIEW-02",
+      "action": "review_existing_no_overwrite",
+      "target_layer": "agency",
+      "existing_id": "uksa-uk",
+      "name_en": "UK Space Agency (UKSA, historical; merged into DSIT in 2026)",
+      "base_record_sha256_canonical": "d182816605d508bc765e43626cbd7fb1c72059dc702cb8f765b3a1dda5d8b0b4",
+      "issue_fa": "رکورد تاریخی بودن و انتقال وظایف در اول آوریل ۲۰۲۶ را می‌گوید؛ وضعیت وزارتخانه مادر ممکن است طی نوامبر ۲۰۲۶ نیز تغییر کرده باشد.",
+      "suggested_review_fa": "رکورد تاریخی حفظ شود و ارتباط با سازمان جانشین/عنوان وزارتخانه جاری در بخش جداگانه و تاریخ‌دار تأیید شود.",
+      "official_sources": [
+        "https://www.gov.uk/government/publications/uk-space-agency-annual-report-and-accounts-2025-2026/uk-space-agency-annual-report-2025-2026",
+        "https://www.gov.uk/guidance/find-information-and-contact-the-uk-space-agency"
+      ],
+      "priority": "P1",
+      "status": "editorial_review_pending",
+      "write_to_source": false
+    },
+    {
+      "proposal_id": "S4-REVIEW-03",
+      "action": "review_existing_no_overwrite",
+      "target_layer": "propulsion",
+      "existing_id": "rocketdyne",
+      "name_en": "Rocketdyne",
+      "base_record_sha256_canonical": "936d646896449d7b0d4de48a8f99731d08171524887b03bbfb65d1be53859d9b",
+      "issue_fa": "در آرشیو، تفکیک Rocketdyne و L3Harris RS-25 از پیش درج شده است؛ فروش کنترل تجاری در ۴ اوت ۲۰۲۶ نیازمند کنترل پیوستهٔ تاریخ/مالک است.",
+      "suggested_review_fa": "ادعای مالکیت جدید ایجاد نکنیم؛ تنها زمان و دامنه فروش، و مستثنا بودن RS-25 از معامله تأیید شود.",
+      "official_sources": [
+        "https://investors.l3harris.com/news/news-details/2026/L3Harris-Completes-Sale-of-Majority-Stake-in-Commercial-Space-Propulsion-Power-and-Electronics-Businesses-to-AE-Industrial-Partners/default.aspx",
+        "https://www.l3harris.com/newsroom/press-release/2026/01/l3harris-sell-majority-stake-space-propulsion-power-business-ae"
+      ],
+      "priority": "P1",
+      "status": "editorial_review_pending",
+      "write_to_source": false
+    },
+    {
+      "proposal_id": "S4-REVIEW-04",
+      "action": "review_existing_no_overwrite",
+      "target_layer": "ground_station",
+      "existing_id": "orbita-esa-new-norcia",
+      "name_en": "ESA New Norcia Deep Space Station",
+      "base_record_sha256_canonical": "b3284b2e0c90b24c7191da1b1fe2e24c549b772d7b2963989f0e7e6342b552b1",
+      "issue_fa": "در متن فعلی هر دو آنتن DSA 1 و DSA 4 موجودند؛ تنها تکمیل وضعیت عملیاتی DSA 4 در ۱ آوریل ۲۰۲۶ و منابع مربوط بررسی شود.",
+      "suggested_review_fa": "همان مکان و شناسه حفظ شود؛ DSA 4 در این سطح یک تأسیسات همان پایگاه است، نه نقطه مستقل جغرافیایی.",
+      "official_sources": [
+        "https://www.esa.int/articles/about-us/directorates/operations/esa-ground-stations/doubling-esa-s-deep-space-capabilities-at-new-norcia-with-deep-space-antenna-4"
+      ],
+      "priority": "P1",
+      "status": "editorial_review_pending",
+      "write_to_source": false
+    },
+    {
+      "proposal_id": "S4-REVIEW-05",
+      "action": "review_existing_no_overwrite",
+      "target_layer": "ground_services",
+      "existing_id": "raspehr-gs-ssc-space",
+      "name_en": "SSC Space AB",
+      "base_record_sha256_canonical": "0bf26f9c02933f8ca0115be187505f90f73e91e6ce3969f5eaff8a3993893ae2",
+      "issue_fa": "خدمات شبکه زمینی در متن اصلی موجود است و اضافه‌کردن «شرکت جدید» تکراری است؛ فقط ارتباط با ایستگاه‌های SSC و خدمات جدید بازبینی شود.",
+      "suggested_review_fa": "پیوند خدمت ground_services با ایستگاه‌های موجود ground_station ساخته شود؛ مالکیت و بهره‌برداری از ایستگاه‌ها جدا شوند.",
+      "official_sources": [
+        "https://sscspace.com/services/satellite-ground-stations/"
+      ],
+      "priority": "P2",
+      "status": "editorial_review_pending",
+      "write_to_source": false
+    },
+    {
+      "proposal_id": "S4-REVIEW-06",
+      "action": "review_existing_no_overwrite",
+      "target_layer": "payloads",
+      "existing_id": "simera-sense",
+      "name_en": "Simera Sense",
+      "base_record_sha256_canonical": "d08e83de617c4a9127125d8d6002c0863514924b7468cae80155f3374967978c",
+      "issue_fa": "در پرونده‌ اصلی cat=satmaker است، اما متن خود پرونده آن را متخصص محموله اپتیکی معرفی می‌کند؛ تغییر فیزیکی جایگاه رکورد بدون بررسی لازم نیست.",
+      "suggested_review_fa": "نقش payload specialist به‌صورت برچسب یا رابطه افزوده شود؛ همان شناسه حفظ شود و نشانگر دوم ساخته نشود.",
+      "official_sources": [
+        "https://simera-sense.com/"
+      ],
+      "priority": "P1",
+      "status": "editorial_review_pending",
+      "write_to_source": false
+    },
+    {
+      "proposal_id": "S4-REVIEW-07",
+      "action": "review_existing_no_overwrite",
+      "target_layer": "satmaker",
+      "existing_id": "iceye",
+      "name_en": "ICEYE",
+      "base_record_sha256_canonical": "e251f98b7062e1babbe6434b5ec7f493efa59d3191c15bfe20c0d1391e94dada",
+      "issue_fa": "عدد تقریبی ۸۰ ماهواره پرتاب‌شده در شناسنامه با اعلامیه جدید شرکت در نوامبر ۲۰۲۶ نیاز به بررسی تاریخ مبنا و به‌روزرسانی دارد.",
+      "suggested_review_fa": "عدد جدید فقط در صورت صحت و با قید «تا تاریخ ...» وارد شود؛ اعداد زمان‌دار بدون تاریخ منقضی می‌شوند.",
+      "official_sources": [
+        "https://www.iceye.com/newsroom/press-releases/iceye-launches-four-new-satellites-aboard-bandwagon-5-rideshare-mission"
+      ],
+      "priority": "P1",
+      "status": "editorial_review_pending",
+      "write_to_source": false
+    },
+    {
+      "proposal_id": "S4-REVIEW-08",
+      "action": "review_existing_no_overwrite",
+      "target_layer": "mission_control",
+      "existing_id": "raspehr-mc-isro-mcf-bhopal",
+      "name_en": "ISRO Master Control Facility — Bhopal",
+      "base_record_sha256_canonical": "071093e2b9246ab995d1f2ffe74e61034a0e0858a76c76cecd1e05e4cc612015",
+      "issue_fa": "در رکورد موجود، هر سه فیلد fa_d، en_d و ar_d خالی‌اند؛ سایت ISRO وظایف کنترل ماهواره‌های زمین‌آهنگ و عملیاتی را مشخص کرده است.",
+      "suggested_review_fa": "یک متن دقیق سه‌زبانه درباره TT&C، افزایش مدار، آزمون محموله و نگهداری مدار تهیه شود؛ شناسه و مختصات موجود بدون تغییر بمانند.",
+      "official_sources": [
+        "https://www.isro.gov.in/MCF.html"
+      ],
+      "priority": "P1",
+      "status": "editorial_review_pending",
+      "write_to_source": false
+    }
+  ],
+  "cross_file_id_reuse": [
+    {
+      "id": "blue-canyon",
+      "occurrences": [
+        {
+          "file": "companies_components.json",
+          "en": "Blue Canyon Technologies",
+          "category": "satmaker"
+        },
+        {
+          "file": "companies_satmaker.json",
+          "en": "Blue Canyon Technologies",
+          "category": "satmaker"
+        }
+      ],
+      "classification": "cross_dataset_reuse_review_not_automatically_duplicate"
+    },
+    {
+      "id": "borospace",
+      "occurrences": [
+        {
+          "file": "companies_launch.json",
+          "en": "Borospace",
+          "category": "launch"
+        },
+        {
+          "file": "companies_propulsion.json",
+          "en": "Borospace",
+          "category": "launch"
+        }
+      ],
+      "classification": "cross_dataset_reuse_review_not_automatically_duplicate"
+    },
+    {
+      "id": "cubespace",
+      "occurrences": [
+        {
+          "file": "companies_components.json",
+          "en": "CubeSpace Satellite Systems",
+          "category": "satmaker"
+        },
+        {
+          "file": "companies_satmaker.json",
+          "en": "CubeSpace Satellite Systems",
+          "category": "satmaker"
+        }
+      ],
+      "classification": "cross_dataset_reuse_review_not_automatically_duplicate"
+    },
+    {
+      "id": "dragonfly-space",
+      "occurrences": [
+        {
+          "file": "companies_payloads.json",
+          "en": "Dragonfly Aerospace",
+          "category": "satmaker"
+        },
+        {
+          "file": "companies_satmaker.json",
+          "en": "Dragonfly Aerospace",
+          "category": "satmaker"
+        }
+      ],
+      "classification": "cross_dataset_reuse_review_not_automatically_duplicate"
+    },
+    {
+      "id": "hyprspace",
+      "occurrences": [
+        {
+          "file": "companies_launch.json",
+          "en": "HyPrSpace",
+          "category": "launch"
+        },
+        {
+          "file": "companies_propulsion.json",
+          "en": "HyPrSpace",
+          "category": "launch"
+        }
+      ],
+      "classification": "cross_dataset_reuse_review_not_automatically_duplicate"
+    },
+    {
+      "id": "otespace",
+      "occurrences": [
+        {
+          "file": "companies_launch.json",
+          "en": "OteSpace",
+          "category": "launch"
+        },
+        {
+          "file": "companies_propulsion.json",
+          "en": "OteSpace",
+          "category": "launch"
+        }
+      ],
+      "classification": "cross_dataset_reuse_review_not_automatically_duplicate"
+    }
+  ],
+  "publication_guards": [
+    "check latest repository first",
+    "no blind overwrite",
+    "no auto coordinates",
+    "no new markers for same entity",
+    "preserve all original data JSON files",
+    "publish only after editorial review"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "generated_on": "2026-12-14",
+  "historical_baseline_only": true,
+  "files": [
+    {
+      "path": "cities.json",
+      "sha256": "a75f57bef326fbc26a19a382a5836f93778f752da93fb95b621779906b2c25cd"
+    },
+    {
+      "path": "companies.json",
+      "sha256": "cc8979032624f5abce3abf8c7089299240bb511f0d482617a8cd71599db521f4"
+    },
+    {
+      "path": "companies_agency.json",
+      "sha256": "a49263c887939c92d15e10dbc175090ffe56ab310a8a37a7d0549ef9baad05e6"
+    },
+    {
+      "path": "companies_agency_map.json",
+      "sha256": "3770a052a6c22445ad1216952669ae0646fd83573a2afd91917ed7225c79caf0"
+    },
+    {
+      "path": "companies_components.json",
+      "sha256": "f98089d434017e39cd846196c0a977acfeb21cd253298b9cfd210f07b35445b8"
+    },
+    {
+      "path": "companies_ground_services.json",
+      "sha256": "66a8859c09aeb991e696251578ce2bf2cc202d4936cc1a9a317d469c6691c839"
+    },
+    {
+      "path": "companies_ground_station.json",
+      "sha256": "7cf2586f1ed7a599d3fb4a4cae7f6a8f8ee58d86a23bb5179f5ef4285c393fd9"
+    },
+    {
+      "path": "companies_inspace_services.json",
+      "sha256": "a12725ea6171cdea0d0549d55ac9023919a4c5ccc2a2e4ce9694bf53d14ba9f2"
+    },
+    {
+      "path": "companies_launch.json",
+      "sha256": "8b1aab11946f8d498a34c86a012c9e36819f5a8593045a9eba6bd2f7697d5433"
+    },
+    {
+      "path": "companies_launch_map.json",
+      "sha256": "0d52d6f4c0bbbe6722a485858510997f20e6e7fe10634ff728d519bfd9a8c9fa"
+    },
+    {
+      "path": "companies_mission_control.json",
+      "sha256": "f418112b61ee8ad60a19a7268b2c49924b165948482f5343d80daff26ca2c15e"
+    },
+    {
+      "path": "companies_payloads.json",
+      "sha256": "b4e4c8f79717f2ec4ea765e4f56400664eb08e3db576bb32c137e5ac5494b426"
+    },
+    {
+      "path": "companies_propulsion.json",
+      "sha256": "0cdd39bea6c8816df51e0cb07bb3d6adbd7f13dd79e14b6c82351a6e48c1f0e2"
+    },
+    {
+      "path": "companies_satmaker.json",
+      "sha256": "0d898f0163e78c230cb2290e444d02e35f4aa2df196fc8a7a41cc9ca1a7b9dab"
+    },
+    {
+      "path": "companies_test_facility.json",
+      "sha256": "02298b8b2f9d6b1b7432b0119aa4f915483923da7d52186b1ded622cb9ecf2d4"
+    },
+    {
+      "path": "companies_university_space.json",
+      "sha256": "b59e273acd4a387da72961c901f2c874d602a1e90463748b62da924ca3273329"
+    },
+    {
+      "path": "country_codes.json",
+      "sha256": "74347d84db14e97ae46aa94dff06667829a8d59c74fc83277230e42b6951ca18"
+    },
+    {
+      "path": "country_profile_fast_v1.json",
+      "sha256": "9340b150757797fa39a5eadef1fd26772aaf4fabe02205c139ad9c3250559eec"
+    },
+    {
+      "path": "launch_schedule_history_v1.json",
+      "sha256": "5aa130ebfae0d61e80373a9ed0438c505f32c6ffbec1245700d8b0a99613fcf8"
+    },
+    {
+      "path": "mission_bank_v1.json",
+      "sha256": "159390f4eea48c29b7de19c0564f461e979c432aa775fb6d9880069ddb460e8c"
+    },
+    {
+      "path": "mission_image_manifest.json",
+      "sha256": "65db9eae12b4718555c069f456b721dd063a3ce4cac3e472b95c8379514d61a5"
+    },
+    {
+      "path": "missions.json",
+      "sha256": "44d5bfa2be6d298ea0b43434133b6563bc5410e155246db26f085cccdbafd102"
+    },
+    {
+      "path": "news_link_reviews_v1.json",
+      "sha256": "c211aa20269a7c24e1a8575fbe47068b5433a1f888b6430cd7be1caccb827ca0"
+    },
+    {
+      "path": "news_links_v1.json",
+      "sha256": "6fd297598a7d5077d9f8abcaa6ef95608cc30ea2a14629fc5b9b65de0772119d"
+    },
+    {
+      "path": "news_sources_v1.json",
+      "sha256": "f7eeb3065eb4a17b70e60a0fc9468eb377c82412bb77db2cc702500f2ea5e982"
+    },
+    {
+      "path": "raspehr_coordinates_stage7_provenance.json",
+      "sha256": "b624ad7e80d786678fdd82d677be1d22c485b38434e27821a726681b0bdc533c"
+    },
+    {
+      "path": "recovery_past_schedule_snapshot.json",
+      "sha256": "027c479f1a3f2435ba1deb142c05f39b9df83949cc04d9e5908f87714dc541ce"
+    },
+    {
+      "path": "recovery_sites.json",
+      "sha256": "a22a2de67a679d89f33fc046890a5ee3d7794bbb3b36d05eb2f72f4ee8d4995d"
+    },
+    {
+      "path": "sat_featured.json",
+      "sha256": "f94ffde7706e6987f073958b1815134f23f28f361c2db6219a78ac81b19b51a2"
+    },
+    {
+      "path": "sats.json",
+      "sha256": "825faae651703d4b2ae0e47e9b432ebb16641e277f9f99fad8d166675126c833"
+    },
+    {
+      "path": "site_history_state.json",
+      "sha256": "4c214012dee3ba692b8ca2ecda2bae687cb8f5e931e0e3073aaf2bf700f4f963"
+    },
+    {
+      "path": "sites.json",
+      "sha256": "6233febd8da43c85d60d9c4bdca0fcfd44e4b645c9765e13d9639d49c6b668e3"
+    },
+    {
+      "path": "upcoming.json",
+      "sha256": "9b4bf765205639596165849bb891ddc25cf32daabf5d6d33719ae317e0ec9900"
+    },
+    {
+      "path": "upcoming_global.json",
+      "sha256": "2cf952da8026194826bcb98cb9c04b10b7bf720e538f0dc13507186a6c31ba76"
+    },
+    {
+      "path": "upcoming_global_landings.json",
+      "sha256": "c1ed9e8f109164c40111c42f14e62d8abbc6f06a44baca80bd13a62d56aac07a"
+    },
+    {
+      "path": "upcoming_landings.json",
+      "sha256": "9b205db8fe535a9c7c63ead1adce0ac1bc2d959ab6946b2838b68f50e4e70058"
+    },
+    {
+      "path": "verified_relations.json",
+      "sha256": "ce04e042d2b286aaba919c43c47c3ca5a7746d4f60bc1f1a7264341dda95af03"
+    },
+    {
+      "path": "verified_relations_index.json",
+      "sha256": "b0ee9ac1dc2eea64e4501103e10bcec5458e60858d857af11afe6583b325c1d2"
+    }
+  ]
+}

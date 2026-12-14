@@ -1,0 +1,23 @@
+{
+  "results": {
+    "rejects_old_without_K4": true,
+    "no_change_to_old_repo": true,
+    "preflight_ready": true,
+    "applied": true,
+    "repeat_no_changes": true,
+    "all_original_json_untouched": true,
+    "single_step8_ref": true,
+    "step8_last_css_in_styles_list": true,
+    "step1_step5_step6_refs": true,
+    "3d_scripts_single": true,
+    "wayback_stays_disabled": true,
+    "conflict_blocked": true,
+    "no_mutations_on_conflict": true,
+    "backup_created": true,
+    "all_js_syntax_ok": true,
+    "all_json_parse_ok": true
+  },
+  "passed": 16,
+  "failed": [],
+  "jsbad": []
+}

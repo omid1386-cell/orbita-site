@@ -1,0 +1,63 @@
+{
+  "release": "RASPEHR_STEP6_2026-12-14",
+  "baseline": "Stage5 bridge plus K4 installed, latest GitHub not fully available",
+  "deployment": "NONE",
+  "modified_data_paths": [],
+  "qa": {
+    "node_vm_bridge": "25/25",
+    "safe_installer": "12/12",
+    "real_browser": "BLOCKED_BY_ADMINISTRATOR"
+  },
+  "files": [
+    {
+      "path": "TOOLING/step6_preflight_apply.py",
+      "sha256": "46b737f7f66f0e27bdf172d20c03ffbd30715ea5c2f11505f93861a430c4eef3",
+      "size_bytes": 4225
+    },
+    {
+      "path": "assets/css/raspehr-satellite-handoff-step6.css",
+      "sha256": "b11bc2b87d8af9e238160ad03d62710605960c1024b43191505851221280bc49",
+      "size_bytes": 1188
+    },
+    {
+      "path": "assets/js/raspehr-satellite-handoff-step6-parent.js",
+      "sha256": "75e2cc842132595763ddfd9ead45d2d03977be7275e1b95e5190a0f32dcd2f0a",
+      "size_bytes": 6853
+    },
+    {
+      "path": "docs/STEP6_3D_SATELLITE_HANDOFF_FA.md",
+      "sha256": "4d02dba1d95d9a9f522ec2191a8ab060cf032350f45f84ba4595b2d6c8e487c3",
+      "size_bytes": 3825
+    },
+    {
+      "path": "docs/STEP6_E2E_CHECKLIST_FA.md",
+      "sha256": "cb4ef5160b7fe60955c63fae8405b23df93e86e6145f2639b32fa97d76bc2db6",
+      "size_bytes": 3289
+    },
+    {
+      "path": "raspehr-3d/assets/css/raspehr-satellite-handoff-step6.css",
+      "sha256": "dc06a0a93df33dcf9fe3dfa27ee6dce5a3a063d3d0f97645e70bc9f20967b856",
+      "size_bytes": 1805
+    },
+    {
+      "path": "raspehr-3d/assets/js/raspehr-satellite-handoff-step6-child.js",
+      "sha256": "3ca4dc0c272e90a0ead3e0a3561fb14a5d0e779f84883aa78d8c77c6debe1f37",
+      "size_bytes": 6344
+    },
+    {
+      "path": "tests/qa_step6_bridge.cjs",
+      "sha256": "490070edd21aeba334246e679255322af7ea7858f517eaab8ad54e8b482d4b33",
+      "size_bytes": 10831
+    },
+    {
+      "path": "tests/qa_step6_browser.py",
+      "sha256": "64bb53cdc550db7ddf336f9fb05e9dc342400d36cc4da650a17bc8c23b43b7bb",
+      "size_bytes": 10385
+    },
+    {
+      "path": "tests/qa_step6_installer.py",
+      "sha256": "635d3be5747cd790afffac6fa0b60e98f961544ddb5f00462c4f987ef24c987b",
+      "size_bytes": 3870
+    }
+  ]
+}

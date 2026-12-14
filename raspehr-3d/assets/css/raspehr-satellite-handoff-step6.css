@@ -1,0 +1,32 @@
+/* Stage 6 — nonintrusive satellite transition offer. Does not touch existing controls. */
+.globe-panel .raspehr-step6-satellite-offer {
+  box-sizing:border-box;position:absolute;z-index:19;
+  left:50%;transform:translateX(-50%);
+  bottom:calc(24px + env(safe-area-inset-bottom,0px));
+  width:min(450px,calc(100% - 36px));min-height:70px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:11px 13px;border:1px solid rgba(235,180,15,.65);
+  border-radius:15px;background:rgba(7,30,43,.96);color:#eef7fa;
+  box-shadow:0 8px 30px rgba(0,0,0,.43);
+  font-family:inherit;line-height:1.6;direction:rtl;
+}
+.globe-panel .raspehr-step6-satellite-offer[hidden]{display:none!important}
+.raspehr-step6-satellite-offer>div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.raspehr-step6-satellite-offer strong{font-size:13px;color:#ffdfa0}
+.raspehr-step6-satellite-offer small{font-size:11px;color:#d4e7ef}
+.raspehr-step6-satellite-offer button{
+  flex:0 0 auto;min-height:44px;min-width:115px;padding:8px 12px;
+  background:#006e80;color:white;border:1px solid #d7b36b;
+  border-radius:10px;font-family:inherit;font-size:12px;font-weight:600;line-height:1.5;cursor:pointer
+}
+.raspehr-step6-satellite-offer button:focus-visible{outline:3px solid #ebb40f;outline-offset:3px}
+@media(max-width:700px){
+ .globe-panel .raspehr-step6-satellite-offer{
+  bottom:calc(158px + env(safe-area-inset-bottom,0px));
+  width:calc(100% - 26px);padding:8px 10px;gap:7px
+ }
+ .raspehr-step6-satellite-offer strong{font-size:12px}
+ .raspehr-step6-satellite-offer small{font-size:10px}
+ .raspehr-step6-satellite-offer button{min-width:97px;padding:7px 8px;font-size:11px}
+ body.mobile-sheet-ready:has(.stage-panel[data-mobile-snap="full"]) .raspehr-step6-satellite-offer{display:none!important}
+}

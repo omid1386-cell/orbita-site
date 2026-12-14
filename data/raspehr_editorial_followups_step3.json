@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "created_on": "2026-12-14",
+  "note_fa": "این متن‌ها فقط پیشنهاد تکمیلی هستند؛ متن فعلی هر شناسنامه کلمه‌به‌کلمه حفظ شده است.",
+  "count": 8,
+  "entries": [
+    {
+      "record_id": "blue-canyon",
+      "source_dataset": "data/companies_components.json",
+      "category": "satmaker",
+      "name_en": "Blue Canyon Technologies",
+      "name_fa": "بلو کنیون",
+      "source_field": "fa_d",
+      "original_sha256": "6e3ee2d7a684bb16241454745c9328ff17f7cb8211e0f4db0ab4963c14bc1a62",
+      "original_text_preserved": "سکوساز و قطعه‌ساز کلرادویی با بیش از ۹۰ فضاپیمای پرتاب‌شده. چرخ‌های عکس‌العملی و ردیاب‌های ستاره‌اش در صدها مأموریت پرواز کرده‌اند.",
+      "proposed_additional_context_fa": "ساخت ماهواره کوچک و تولید زیرسامانه‌های کنترل وضعیت، دو نقش متفاوت در زنجیره ارزش فضایی هستند که بلو کنیون هر دو را پوشش می‌دهد. چرخ عکس‌العملی با تغییر سرعت دوران خود، گشتاور کنترلی لازم برای تغییر جهت ماهواره را فراهم می‌کند؛ بنابراین کیفیت این قطعه بر پایداری نشانه‌روی دوربین و آنتن اثر دارد. در ارزیابی ساختار صنعتی شرکت باید تغییر مالکیت آن هم لحاظ شود: ام‌دی‌ای اسپیس در ۲۷ نوامبر ۲۰۲۶ خرید بلو کنیون را تکمیل کرد و معرفی آن به‌عنوان زیرمجموعه فعلی RTX دیگر دقیق نیست.",
+      "reader_value_fa": "تفاوت سازنده ماهواره و قطعه‌ساز + کاربرد چرخ عکس‌العملی + مالکیت به‌روز",
+      "sources": [
+        "https://www.bluecanyontech.com/components/reaction-wheels/",
+        "https://mda.space/article/mda-space-completes-acquisition-of-blue-canyon-technologies"
+      ],
+      "editorial_status": "draft_with_source_references_human_review_required",
+      "applied_to_live_data": false,
+      "proposed_usage": "additive_optional_explanatory_section_not_replace_original"
+    },
+    {
+      "record_id": "sstl",
+      "source_dataset": "data/companies_satmaker.json",
+      "category": "satmaker",
+      "name_en": "Surrey Satellite Technology (SSTL)",
+      "name_fa": "اس‌اس‌تی‌ال (سوری)",
+      "source_field": "fa_d",
+      "original_sha256": "823a8901d859e34cf436d5b50afe158b55a5dac705666c7ba97be973d11ee910",
+      "original_text_preserved": "پدر ماهواره‌های کوچک جهان. بیش از ۷۰ ماهواره برای ۲۲ کشور و ۳۴ محمولهٔ ناوبری گالیله از دل دانشگاه سوری.",
+      "proposed_additional_context_fa": "شرکت اس‌اس‌تی‌ال سازنده و یکپارچه‌ساز ماهواره‌های کوچک است؛ کار آن را نباید با مرکز پژوهشی دانشگاه ساری یکسان گرفت. در تولید یک ماهواره، یکپارچه‌سازی به معنای کنار هم قرار دادن باس، محموله و زیرسامانه‌ها و سپس آزمودن عملکرد کل سامانه است. اس‌اس‌تی‌ال از نظر حقوقی زیرمجموعه کاملاً متعلق به ایرباس محسوب می‌شود، هرچند هویت تجاری و سابقه تخصصی مستقل خود را در حوزه ماهواره‌های کوچک حفظ کرده است.",
+      "reader_value_fa": "تمایز اسپین‌آف دانشگاهی/شرکت و یکپارچه‌سازی سامانه + مالکیت",
+      "sources": [
+        "https://www.sstl.co.uk/about-us"
+      ],
+      "editorial_status": "draft_with_source_references_human_review_required",
+      "applied_to_live_data": false,
+      "proposed_usage": "additive_optional_explanatory_section_not_replace_original"
+    },
+    {
+      "record_id": "thales-alenia",
+      "source_dataset": "data/companies_satmaker.json",
+      "category": "satmaker",
+      "name_en": "Thales Alenia Space",
+      "name_fa": "تالس آلنیا اسپیس",
+      "source_field": "fa_d",
+      "original_sha256": "4eb125f9d0fc4fcc6c4b238cfe24a0fa82af8e9519fb987a25880d18b79916ad",
+      "original_text_preserved": "بزرگ‌ترین ماهواره‌ساز اروپا در بخش‌های مدنی و نظامی از ۲۰۰۷. از ماژول‌های ایستگاه فضایی تا محموله‌های ۳۳۰ ماهوارهٔ ایریس۲.",
+      "proposed_additional_context_fa": "تالس آلنیا اسپیس یک شرکت مشترک صنعتی در حوزه طراحی و ساخت سامانه‌ها و ماهواره‌های فضایی است، نه واحدی که تماماً به یک شرکت مادر تعلق داشته باشد. تالس ۶۷ درصد و لئوناردو ۳۳ درصد سهام آن را در اختیار دارند. شناخت این ساختار برای بررسی زنجیره تأمین و مسئولیت‌های قراردادی مهم است؛ زیرا سهم مالکیت، به‌تنهایی به معنی سازنده بودن همه قطعات یک ماهواره یا بهره‌برداری از همه خدمات آن نیست. شرکت تلسپاتزیو نیز عضو اتحاد فضایی همین گروه‌هاست، اما ترکیب سهام آن برعکس است.",
+      "reader_value_fa": "تفکیک ساخت ماهواره و خدمات + ساختار JV با درصد معتبر",
+      "sources": [
+        "https://www.thalesaleniaspace.com/en",
+        "https://www.thalesaleniaspace.com/en/space-alliance"
+      ],
+      "editorial_status": "draft_with_source_references_human_review_required",
+      "applied_to_live_data": false,
+      "proposed_usage": "additive_optional_explanatory_section_not_replace_original"
+    },
+    {
+      "record_id": "raspehr-gs-telespazio",
+      "source_dataset": "data/companies_ground_services.json",
+      "category": "ground_services",
+      "name_en": "Telespazio S.p.A.",
+      "name_fa": "تل‌اسپازیو",
+      "source_field": "fa_d",
+      "original_sha256": "b00af2ee2cc43f21891493d24ad6f21ef9575743709e88e1e2e2f09eae00ff5f",
+      "original_text_preserved": "تل‌اسپازیو شرکت خدمات فضایی ایتالیایی فعال در کنترل ماهواره، مدیریت مأموریت، عملیات بخش زمینی، ارتباطات و خدمات داده است. مرکز فضایی پیرو فانتی در فوچینو یکی از زیرساخت‌های شاخص آن است که ۱۷۰ آنتن و فعالیت‌هایی مانند کنترل ماهواره‌های COSMO-SkyMed و میزبانی مرکز کنترل گالیله GCC-I را دربر می‌گیرد. دفتر شرکت و سایت عملیاتی فوچینو باید در رسپهر دو موجودیت مکانی متفاوت باشند.",
+      "proposed_additional_context_fa": "تلسپاتزیو شرکتی فعال در خدمات ماهواره‌ای و بخش زمینی است و نباید با تالس آلنیا اسپیس که بر تولید سامانه‌های فضایی تمرکز دارد یکسان گرفته شود. هر دو در اتحاد فضایی شرکت‌های لئوناردو و تالس حضور دارند؛ اما در تلسپاتزیو سهم لئوناردو ۶۷ درصد و سهم تالس ۳۳ درصد است. برای تحلیل جایگاه آن باید میان مالکیت شرکت، بهره‌برداری از زیرساخت‌های زمینی و قراردادهای خدماتی با مشتریان تفاوت گذاشت.",
+      "reader_value_fa": "تفکیک خدمات ماهواره‌ای، بهره‌برداری شبکه و مالکیت",
+      "sources": [
+        "https://www.thalesaleniaspace.com/en/space-alliance"
+      ],
+      "editorial_status": "draft_with_source_references_human_review_required",
+      "applied_to_live_data": false,
+      "proposed_usage": "additive_optional_explanatory_section_not_replace_original"
+    },
+    {
+      "record_id": "ula",
+      "source_dataset": "data/companies_launch.json",
+      "category": "launch",
+      "name_en": "United Launch Alliance (ULA)",
+      "name_fa": "یونایتد لانچ الاینس",
+      "source_field": "fa_d",
+      "original_sha256": "c833105b64f5dfb0529e5d3b4001c39ad546d8e44cfa3e673f56d5c72d9b8fda",
+      "original_text_preserved": "اصلی‌ترین اپراتور پرتاب‌های راهبردی و امنیت ملی ایالات متحده؛ سازنده موشک‌های باسابقه اطلس ۵، دلتا ۴ سنگین و پرتاب‌گر نسل جدید ولکان سنتور جهت ماموریت‌های نظامی و علمی ناسا.",
+      "proposed_additional_context_fa": "اتحاد پرتاب آمریکا یا ULA یک شرکت مشترک متعلق به بوئینگ و لاکهید مارتین با سهم برابر ۵۰ درصد برای هر یک است. این نسبت مالکیت نباید با سهم بازار یا تعداد مأموریت‌ها اشتباه گرفته شود. کارکرد اصلی ULA ارائه خدمات پرتاب و یکپارچه‌سازی پرتابگر با محموله است؛ در بررسی توان آن باید وضعیت هر خانواده پرتابگر، سوابق مأموریت و الزامات مشتری را مستقل از ساختار سهامداران مطالعه کرد.",
+      "reader_value_fa": "تفاوت سهام، ظرفیت پرتاب و عملکرد عملیاتی",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+        "https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/lmt-20260927.htm"
+      ],
+      "editorial_status": "draft_with_source_references_human_review_required",
+      "applied_to_live_data": false,
+      "proposed_usage": "additive_optional_explanatory_section_not_replace_original"
+    },
+    {
+      "record_id": "raspehr-0062-infostellar",
+      "source_dataset": "data/companies_ground_services.json",
+      "category": "ground_services",
+      "name_en": "Infostellar",
+      "name_fa": "اینفوستلار",
+      "source_field": "fa_d",
+      "original_sha256": "d761ff2a6808987be02bd3cd0ff4c462444d6bd75575cb4c36bbd90f315fea51",
+      "original_text_preserved": "اینفواستلار ارائه‌دهنده خدمات Ground Segment as a Service و توسعه‌دهنده بستر ابری StellarStation است. میتسوبیشی الکتریک در اول ژوئیه ۲۰۲۶ تمام سهام شرکت را خرید و اینفواستلار به زیرمجموعه کاملاً متعلق به آن تبدیل شد.",
+      "proposed_additional_context_fa": "اینفواستلار ارائه‌دهنده خدمات بخش زمینی ماهواره است؛ یعنی به اپراتورها کمک می‌کند به شبکه‌ای از آنتن‌ها و ظرفیت تماس زمینی دسترسی داشته باشند. این نقش با مالکیت یک ایستگاه فیزیکی مشخص تفاوت دارد، زیرا خدمات شبکه‌ای ممکن است از ظرفیت چند تأمین‌کننده استفاده کنند. میتسوبیشی الکتریک در اول ژوئیه ۲۰۲۶ تمام سهام اینفواستلار را خرید؛ بنابراین در شناسنامه باید میان برند ارائه‌دهنده خدمت و شرکت مادر حقوقی تمایز گذاشت.",
+      "reader_value_fa": "مفهوم Ground Segment as a Service و تغییر مالکیت",
+      "sources": [
+        "https://www.infostellar.net/news/melco-acquires-infostellar"
+      ],
+      "editorial_status": "draft_with_source_references_human_review_required",
+      "applied_to_live_data": false,
+      "proposed_usage": "additive_optional_explanatory_section_not_replace_original"
+    },
+    {
+      "record_id": "raspehr-0023-mitsubishi-electric-corporation",
+      "source_dataset": "data/companies_components.json",
+      "category": "components",
+      "name_en": "Mitsubishi Electric Corporation",
+      "name_fa": "میتسوبیشی الکتریک",
+      "source_field": "fa_d",
+      "original_sha256": "410502fb71283fafd082b8cd228c3e6b4897d8432710b6d17952844bfba6d954",
+      "original_text_preserved": "میتسوبیشی الکتریک شرکت ژاپنی فعال در ساخت سامانه‌های فضایی، زیرسامانه‌های توان و تجهیزات مخابراتی است. این شرکت از Mitsubishi Heavy Industries مستقل است و از ژوئیه ۲۰۲۶ مالک کامل Infostellar محسوب می‌شود.",
+      "proposed_additional_context_fa": "میتسوبیشی الکتریک علاوه بر فعالیت در فناوری‌های الکترونیک و فضایی، با خرید کامل اینفواستلار در ژوئیه ۲۰۲۶ به ارائه خدمات شبکه زمینی ماهواره نیز پیوند مستقیم مالکیتی پیدا کرد. نکته مهم برای مخاطب این است که مالکیت یک ارائه‌دهنده خدمات بخش زمینی با داشتن یا ساختن تک‌تک ایستگاه‌های شبکه برابر نیست؛ برای فهم توان واقعی مجموعه باید خدمات، دارایی‌ها و قراردادهای بهره‌برداری به‌صورت جداگانه مستند شوند.",
+      "reader_value_fa": "پیوند قطعه‌سازی و ارائه خدمات شبکه با احتیاط از ادعای دارایی",
+      "sources": [
+        "https://www.infostellar.net/news/melco-acquires-infostellar"
+      ],
+      "editorial_status": "draft_with_source_references_human_review_required",
+      "applied_to_live_data": false,
+      "proposed_usage": "additive_optional_explanatory_section_not_replace_original"
+    },
+    {
+      "record_id": "ksat-ground-services",
+      "source_dataset": "data/companies_ground_services.json",
+      "category": "ground_services",
+      "name_en": "Kongsberg Satellite Services (KSAT)",
+      "name_fa": "کُنگسبرگ ستلایت سرویسز (کی‌ست)",
+      "source_field": "fa_d",
+      "original_sha256": "1211fe8a7f1a58bcee7f09b34527bbeebf81ba530ae37b2258c5b90eb8211e3b",
+      "original_text_preserved": "شرکت نروژی ارائه‌دهنده خدمات شبکه ایستگاه زمینی، ارتباط با ماهواره‌ها و تحویل داده؛ این رکورد شرکت است، نه یک ایستگاه مشخص.",
+      "proposed_additional_context_fa": "کی‌ست یا KSAT از طریق شبکه ایستگاه‌های زمینی به مأموریت‌های ماهواره‌ای خدمات ارتباط، دریافت داده و پشتیبانی عملیات می‌دهد. ارزش شبکه‌های زمینی به موقعیت جغرافیایی ایستگاه‌ها و فرصت تماس با ماهواره بستگی دارد؛ برای ماهواره‌های مدار قطبی، ایستگاه‌های عرض بالا می‌توانند تماس‌های مکررتری در هر شبانه‌روز فراهم کنند. KSAT شرکتی مشترک است و اسپیس نروژ و کنگسبرگ دیفنس اند ایروسپیس هر کدام ۵۰ درصد سهام آن را دارند.",
+      "reader_value_fa": "رابطه مدار قطبی، تماس زمینی و مالکیت JV",
+      "sources": [
+        "https://www.ksat.no/about-us/",
+        "https://www.kongsberg.com/what-we-do/space/satellite-services/"
+      ],
+      "editorial_status": "draft_with_source_references_human_review_required",
+      "applied_to_live_data": false,
+      "proposed_usage": "additive_optional_explanatory_section_not_replace_original"
+    }
+  ]
+}

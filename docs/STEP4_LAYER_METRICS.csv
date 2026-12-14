@@ -1,0 +1,15 @@
+﻿layer,title_fa,baseline_count,new_candidates,review_existing,missing_fa_d,missing_en_d,missing_ar_d,missing_valid_latlon,missing_site_url_field,missing_coordinate_source_url_field,missing_photo_url_field
+launch_sites,پایگاه‌های پرتاب,79,1,0,0,0,0,0,,77,15
+recovery_sites,مناطق فرود و بازیابی,20,0,1,0,0,0,0,,,
+agency,سازمان‌ها و نهادهای فضایی,96,0,1,0,0,0,0,7,,
+launch,شرکت‌ها و ارائه‌دهندگان پرتاب,68,1,0,0,0,0,0,1,,
+propulsion,سازندگان سامانه‌های پیشرانش,65,0,1,0,0,0,0,1,,
+satmaker,سازندگان ماهواره و سامانه‌های فضایی,37,1,1,0,0,0,0,0,,
+components,قطعات و زیرسامانه‌های ماهواره,17,4,0,0,0,0,0,2,,
+ground_station,ایستگاه‌های زمینی,39,0,1,0,0,0,0,0,,
+ground_services,خدمات و شبکه‌های زمینی,12,0,1,0,0,0,0,0,,
+inspace_services,خدمات در مدار,4,3,0,0,0,0,0,0,,
+mission_control,مراکز کنترل مأموریت,15,1,1,1,1,1,0,0,,
+payloads,سازندگان محموله‌های ماهواره‌ای,2,1,1,0,0,0,0,0,,
+test_facility,مراکز آزمون فضایی,4,1,0,0,0,0,0,0,,
+university_space,دانشگاه‌ها و آزمایشگاه‌های فضایی,5,1,0,0,0,0,0,0,,

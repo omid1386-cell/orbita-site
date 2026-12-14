@@ -1,0 +1,45 @@
+/* RASPEHR Step 8 — safeguard specialist-dossier tab labels.
+ * Fix for the JAXA Okinawa ground-station dossier's narrow RTL tab bar.
+ * Scoped to verified-profile-v2 only; never changes other map controls/tabs.
+ * Keeps all five labels intact. A narrower viewport scrolls the TAB BAR,
+ * not the individual labels; both RTL and LTR are supported.
+ */
+.verified-profile-v2 > nav.site-tabs.verified-tabs {
+  display: flex !important;
+  flex-flow: row nowrap !important;
+  align-items: stretch;
+  column-gap: 6px;
+  box-sizing: border-box;
+  inline-size: 100%;
+  max-inline-size: 100%;
+  min-inline-size: 0;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+  scroll-padding-inline: 10px;
+}
+.verified-profile-v2 > nav.site-tabs.verified-tabs > button.site-tab-btn.verified-tab {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 0 !important;
+  flex-shrink: 0 !important;
+  flex-basis: max-content !important;
+  inline-size: max-content !important;
+  min-inline-size: max-content !important;
+  max-inline-size: none !important;
+  box-sizing: border-box;
+  position: relative;
+  margin: 0;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: clip !important;
+  line-height: 1.8;
+  scroll-margin-inline: 10px;
+}
+.verified-profile-v2 > nav.site-tabs.verified-tabs > button.site-tab-btn.verified-tab:focus-visible {
+  outline: 2px solid var(--v-hi,var(--accent));
+  outline-offset: -2px;
+}
