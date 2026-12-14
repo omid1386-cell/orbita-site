@@ -65,6 +65,7 @@
       document.write('<link rel="preconnect" href="https://api.jawg.io" crossorigin>');
       document.write('<link rel="preload" as="image" href="assets/brand/espash-full.png">');
     }
+    styles.push('assets/css/raspehr-verified-tabs-overflow-step8.css?v=20261214-step8-v1');
     styles.forEach(function (href) { document.write('<link rel="stylesheet" href="' + href + '">'); });
     var scripts = embedded ? [
       'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
@@ -86,7 +87,7 @@
       'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',
       'assets/js/raspehr-launch-operations-v216-data.js?v=20261211-v216',
       'assets/js/app.js?_t=20261213-k5-v269',
-      'assets/js/raspehr-satellite-config.js?v=20261213-esri-live1',
+      'assets/js/raspehr-satellite-config.js?v=20261213-k4-v268',
       'assets/js/raspehr-satellite-map-v268.js?v=20261213-k5-v269',
       'assets/js/raspehr-dossier-analysis-v267.js?v=20261213-k3-v267',
       'assets/js/raspehr-country-dashboard.js?v=20261212-stageD-v258',
@@ -149,6 +150,9 @@
   window.ORBITA_REPORT_API_URL = "https://orbita-report-api.onrender.com/api/report";
 
 </script>
+  <link rel="stylesheet" href="assets/css/raspehr-dossier-expand-step1.css?v=step7-20261214">
+  <link rel="stylesheet" href="assets/css/raspehr-wayback-stage5.css?v=step7-20261214">
+  <link rel="stylesheet" href="assets/css/raspehr-satellite-handoff-step6.css?v=step7-20261214">
 </head>
 <body>
 
@@ -1052,5 +1056,9 @@
   </div>
 </dialog>
 
+  <script defer src="assets/js/raspehr-dossier-expand-step1.js?v=step7-20261214"></script>
+  <script defer src="assets/js/raspehr-wayback-stage5-config.js?v=step7-20261214"></script>
+  <script defer src="assets/js/raspehr-wayback-stage5.js?v=step7-20261214"></script>
+  <script defer src="assets/js/raspehr-satellite-handoff-step6-parent.js?v=step7-20261214"></script>
 </body>
 </html>
