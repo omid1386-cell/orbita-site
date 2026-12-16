@@ -63,10 +63,35 @@
       document.write('<link rel="preconnect" href="https://basemaps.cartocdn.com" crossorigin>');
       document.write('<link rel="preconnect" href="https://tile.jawg.io" crossorigin>');
       document.write('<link rel="preconnect" href="https://api.jawg.io" crossorigin>');
+      document.write('<link rel="preconnect" href="https://ll.thespacedevs.com" crossorigin>');
       document.write('<link rel="preload" as="image" href="assets/brand/espash-full.png">');
     }
     styles.push('assets/css/raspehr-verified-tabs-overflow-step8.css?v=20261214-step8-v1');
-    styles.forEach(function (href) { document.write('<link rel="stylesheet" href="' + href + '">'); });
+    // On the main map (never inside the dossier iframe, where these same files style
+    // content shown immediately) a chunk of these stylesheets only style panels the user
+    // opens later: dossier tabs/analysis/provenance/relations/news, the country profile,
+    // and the comparison/industrial-search/infrastructure-bank/mission-bank tools. Loading
+    // them as normal render-blocking <link> tags makes the browser hold first paint of the
+    // map shell on ~13 extra requests it does not need yet. Load those non-blocking (the
+    // classic media="print" swap) while keeping the map-shell-critical stylesheets blocking
+    // so the initial view never flashes unstyled.
+    var deferableStyles = !embedded ? {
+      'raspehr-country-dashboard.css': 1, 'raspehr-country-report-v258.css': 1,
+      'raspehr-data-provenance-v257.css': 1, 'mission-bank-c-v180.css': 1,
+      'raspehr-relations.css': 1, 'raspehr-infrastructure-bank-v230.css': 1,
+      'raspehr-industrial-search-v240.css': 1, 'raspehr-comparison-v250.css': 1,
+      'raspehr-comparison-insights-v266.css': 1, 'raspehr-news.css': 1,
+      'raspehr-detail-tabs-v260.css': 1, 'raspehr-dossier-analysis-v267.css': 1,
+      'raspehr-verified-tabs-overflow-step8.css': 1
+    } : {};
+    styles.forEach(function (href) {
+      var basename = href.split('/').pop().split('?')[0];
+      if (deferableStyles[basename]) {
+        document.write('<link rel="stylesheet" href="' + href + '" media="print" onload="this.media=\'all\'">');
+      } else {
+        document.write('<link rel="stylesheet" href="' + href + '">');
+      }
+    });
     var scripts = embedded ? [
       'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
       'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',

@@ -560,7 +560,7 @@
   }
   var filters = readMapFilters();
   // A2 temporary country lens. This never overwrites saved user layer settings.
-  var countryMapLens = null, countryMapLensSeq = 0, countryMapPriorSearch = null;
+  var countryMapLens = null, countryMapLensSeq = 0, countryMapPriorSearch = null, countryMapPriorCamera = null;
   function saveMapFilters() {
     try {
       localStorage.setItem(MAP_FILTERS_V2_STORAGE_KEY, JSON.stringify(filters));
@@ -12105,7 +12105,7 @@
     COMPANY_MAP_SUMMARY_PROMISES[category] = request;
     return request;
   }
-  function loadCompanyCategory(category) {
+  function loadCompanyCategory(category, lowPriority) {
     if (!COMPANY_CATEGORY_FILES[category]) return Promise.resolve(false);
     // 'ready' might refer to the map summary; opening details must still fetch
     // the full category once, without performing duplicate requests.
@@ -12114,7 +12114,10 @@
     COMPANY_CATEGORY_STATE[category] = "loading";
     updateLayerChipStatus(category);
     var url = COMPANY_CATEGORY_FILES[category] + "?v=" + ((category === "launch" || category === "propulsion") ? (window.ORBITA_COMPANIES_V || window.ORBITA_V || "1") : (window.ORBITA_V || "1"));
-    var request = fetch(url)
+    // Background warm-up fetches are hinted as low priority so a user opening a dossier
+    // right after page load is never starved of bandwidth by our own idle prefetching.
+    var fetchOptions = lowPriority ? { priority: "low" } : undefined;
+    var request = fetch(url, fetchOptions)
       .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
       .then(function (rows) {
         if (!Array.isArray(rows)) throw new Error("Invalid company category data");
@@ -12238,6 +12241,16 @@
     }
     var banner=document.getElementById('raspehrCountryLens');if(banner)banner.remove();
     if(render!==false){clusterMode=null;renderMarkers(true);renderList();}
+    // Restore the camera the user had before the country lens zoomed in; otherwise the
+    // full unfiltered marker set pops in at the lens's tight framing, which reads as
+    // markers jumping/disappearing since most of them sit far outside that viewport.
+    if (map && countryMapPriorCamera) {
+      var priorCamera = countryMapPriorCamera;
+      countryMapPriorCamera = null;
+      try { map.flyTo({ center: priorCamera.center, zoom: priorCamera.zoom, duration: 700 }); } catch (e) {}
+    } else {
+      countryMapPriorCamera = null;
+    }
   }
   function showCountryMapLensBanner(lens, count) {
     var old=document.getElementById('raspehrCountryLens');if(old)old.remove();
@@ -12264,6 +12277,10 @@
       var input=document.getElementById('mapSearch');
       if(countryMapPriorSearch===null)countryMapPriorSearch=input?input.value:'';
       if(input)input.value='';
+      // Remember the camera framing from before this lens zoomed in, so exiting
+      // the lens can restore it instead of leaving unrelated world markers to pop
+      // into the lens's tight viewport with no transition.
+      if(countryMapPriorCamera===null&&map){try{countryMapPriorCamera={center:map.getCenter(),zoom:map.getZoom()};}catch(e){countryMapPriorCamera=null;}}
       countryMapLens={country:country,countryFa:countryFa||'',display:display||country,category:category};
       clusterMode=null;
       var current=filteredPoints();
@@ -12410,6 +12427,25 @@
     Promise.all(initialMapLoads).then(function () {
       var idle = window.requestIdleCallback || function (fn) { return setTimeout(fn, 900); };
       idle(function () { loadNextLaunch(); loadSiteUpcomingData(); }, { timeout: 2500 });
+      // Opening a dossier for a map pin that only carries a lightweight summary
+      // (__orbita_fast_summary) has to wait on its whole category file (hundreds of KB
+      // to ~2MB) before the full profile can render. The map itself only ever needed the
+      // small *_map.json summaries, so that full data has not been fetched yet at this
+      // point. Warm it in the background, one category at a time and only while the
+      // browser is otherwise idle, so a dossier click later in the session resolves from
+      // the already-completed fetch instead of starting a multi-hundred-KB download then.
+      var saveData = navigator.connection && navigator.connection.saveData;
+      if (!saveData) {
+        var prefetchQueue = COMPANY_CATEGORY_KEYS.slice();
+        var prefetchNext = function () {
+          if (!prefetchQueue.length || window.RASPEHR_PROFILE_EMBEDDED) return;
+          var nextCategory = prefetchQueue.shift();
+          loadCompanyCategory(nextCategory, true).then(function () {
+            idle(prefetchNext, { timeout: 4000 });
+          });
+        };
+        idle(prefetchNext, { timeout: 4000 });
+      }
     });
   } else {
     // The dossier iframe renders the *same* original profiles and media, but
