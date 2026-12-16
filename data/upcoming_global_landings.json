@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source": "Launch Library 2 /landings/ v2.3.0 + ORBITA curated schedule",
+  "source": "Launch Library 2 /landings/ v2.3.0 + KEYBAN curated schedule",
   "scope": "best_effort_recent_LL2_landing_records_and_legacy_schedule",
   "coverage_status": "partial_source_coverage",
   "coverage_note": "Landing API has no future-date filter; recent IDs only plus curated records. Not a complete worldwide landing schedule.",
@@ -34,7 +34,7 @@
       "landing_location_abbrev": null,
       "description": "Auto-tracked from Launch Library 2 for USSF-xxx (\"R-8\"); landing on OCISLY.",
       "related_launch_id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "source": "ORBITA legacy landing schedule (requires verification)"
+      "source": "KEYBAN legacy landing schedule (requires verification)"
     },
     {
       "event_id": "landing:ll2:1992",
@@ -232,7 +232,7 @@
       "landing_location_abbrev": null,
       "description": "Return of Starliner's first operational mission; a parachute land landing.",
       "related_launch_id": null,
-      "source": "ORBITA legacy landing schedule (requires verification)"
+      "source": "KEYBAN legacy landing schedule (requires verification)"
     },
     {
       "event_id": "landing:ll2:1049",

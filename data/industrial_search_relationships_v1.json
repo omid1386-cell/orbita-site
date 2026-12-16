@@ -2,7 +2,7 @@
   "schema_version": 1,
   "version": "V2.4.1-P4B",
   "review_notice": {
-    "fa": "روابط فقط از شبکه مستند موجود رسپهر استخراج شده‌اند. منبع بیرونی به معنی تأیید مستقل تمام ادعاها نیست؛ داده کاتالوگی نیز قرارداد یا همکاری جدید را اثبات نمی‌کند.",
+    "fa": "روابط فقط از شبکه مستند موجود کی‌بان استخراج شده‌اند. منبع بیرونی به معنی تأیید مستقل تمام ادعاها نیست؛ داده کاتالوگی نیز قرارداد یا همکاری جدید را اثبات نمی‌کند.",
     "en": "Edges come solely from RASPEHR’s existing relation graph. An external URL is not independent verification of every claim; catalogue entries are not evidence of new business contracts.",
     "ar": "العلاقات مشتقة فقط من شبكة رَسپهر الحالية. المصدر الخارجي لا يثبت كل التفاصيل، وسجل الكتالوج لا يثبت عقودًا جديدة."
   },

@@ -1,4 +1,4 @@
-/* RASPEHR V2.5.8 — Country-only report and deep link. No map-state serialization. */
+/* KEYBAN V2.5.8 — Country-only report and deep link. No map-state serialization. */
 (function (root, factory) {
   'use strict';
   var api = factory(root);
@@ -53,7 +53,7 @@
     var date=dateNow || new Date();
     return {country:country,language:language(lang),generatedAt:date.toISOString(),
       partial:!!partial,total:Number(s.total||0),companies:Number(s.companies||0),sites:Number(s.sites||0),recoveries:Number(s.recoveries||0),
-      categories:categories,source:(typeof adapter.source==='function'?adapter.source():'بانک داده‌های داخلی رسپهر'),lastReviewed:null};
+      categories:categories,source:(typeof adapter.source==='function'?adapter.source():'بانک داده‌های داخلی کی‌بان'),lastReviewed:null};
   }
   function htmlFor(report,shareUrl,fontUrl) {
     if (!report) return '';
@@ -63,9 +63,9 @@
     try { date=new Intl.DateTimeFormat(lang==='fa'?'fa-IR':lang==='ar'?'ar':'en-US',{dateStyle:'long',timeStyle:'short'}).format(new Date(report.generatedAt)); }
     catch(e){ date=String(report.generatedAt).slice(0,16); }
     var text=lang==='fa'?{
-      subtitle:'گزارش شناسنامه فضایی کشور',generate:'زمان تهیه گزارش',total:'مجموع موارد ثبت‌شده',company:'شرکت‌ها و سازمان‌ها',sites:'پایگاه‌های پرتاب',recovery:'مراکز فرود و بازیابی',distribution:'رکوردهای ثبت‌شده به تفکیک حوزه',record:'نام مجموعه یا تأسیسات',location:'شهر / موقعیت',source:'منبع داده',validation:'آخرین اعتبارسنجی مستقل',unknown:'در داده مبنا ثبت نشده',notice:'آمار بر اساس پرونده‌های ثبت‌شده در رسپهر است، نه آمار رسمی و جامع صنعت فضایی کشور. یک بازیگر ممکن است در چند دسته وجود داشته باشد، اما در مجموع فقط یک‌بار شمرده می‌شود.',partial:'هشدار: برخی داده‌های کشور بارگذاری نشده‌اند؛ این گزارش ممکن است ناقص باشد.',print:'چاپ / ذخیره به‌صورت PDF',close:'بستن',none:'موردی ثبت نشده',share:'لینک شناسنامه',site:'پایگاه/تأسیسات',website:'وب‌سایت رسمی',websiteCaution:'نشانی وب‌سایت مجموعه به معنای تأیید مستقل تمام آمار نیست.',report:'رَسپهر | اطلس صنعت فضایی جهان'}:
-      lang==='ar'?{subtitle:'تقرير الملف الفضائي للدولة',generate:'وقت إنشاء التقرير',total:'إجمالي السجلات المسجلة',company:'الشركات والهيئات',sites:'مواقع الإطلاق',recovery:'مواقع الهبوط والاستعادة',distribution:'السجلات حسب المجال',record:'اسم الجهة أو المرفق',location:'المدينة / الموقع',source:'مصدر البيانات',validation:'آخر تحقق مستقل',unknown:'غير مسجل في البيانات',notice:'الأعداد مأخوذة من بيانات رسپهر وليست إحصاء رسميا شاملا. قد تظهر الجهة في أكثر من مجال ولكنها تحسب مرة واحدة في الإجمالي.',partial:'تنبيه: البيانات غير مكتملة.',print:'طباعة / حفظ PDF',close:'إغلاق',none:'لا سجلات',share:'رابط الملف',site:'موقع/مرفق',website:'الموقع الرسمي',websiteCaution:'الموقع الرسمي ليس توثيقاً مستقلاً لجميع الإحصاءات.',report:'رَسپهر | أطلس الفضاء العالمي'}:
-      {subtitle:'National space sector dossier',generate:'Report generated',total:'Registered records',company:'Companies and agencies',sites:'Launch sites',recovery:'Landing and recovery sites',distribution:'Records by field',record:'Organization / facility',location:'City / location',source:'Dataset source',validation:'Last independent verification',unknown:'Not recorded in dataset',notice:'Counts represent RASPEHR registered records, not an official or complete census. One entity can have multiple roles but appears only once in the overall total.',partial:'Warning: some country datasets did not load; this report may be incomplete.',print:'Print / Save as PDF',close:'Close',none:'No records',share:'Dossier link',site:'Site/facility',website:'Official website',websiteCaution:'A website link does not independently verify all figures.',report:'RASPEHR | Global Space Atlas'};
+      subtitle:'گزارش شناسنامه فضایی کشور',generate:'زمان تهیه گزارش',total:'مجموع موارد ثبت‌شده',company:'شرکت‌ها و سازمان‌ها',sites:'پایگاه‌های پرتاب',recovery:'مراکز فرود و بازیابی',distribution:'رکوردهای ثبت‌شده به تفکیک حوزه',record:'نام مجموعه یا تأسیسات',location:'شهر / موقعیت',source:'منبع داده',validation:'آخرین اعتبارسنجی مستقل',unknown:'در داده مبنا ثبت نشده',notice:'آمار بر اساس پرونده‌های ثبت‌شده در کی‌بان است، نه آمار رسمی و جامع صنعت فضایی کشور. یک بازیگر ممکن است در چند دسته وجود داشته باشد، اما در مجموع فقط یک‌بار شمرده می‌شود.',partial:'هشدار: برخی داده‌های کشور بارگذاری نشده‌اند؛ این گزارش ممکن است ناقص باشد.',print:'چاپ / ذخیره به‌صورت PDF',close:'بستن',none:'موردی ثبت نشده',share:'لینک شناسنامه',site:'پایگاه/تأسیسات',website:'وب‌سایت رسمی',websiteCaution:'نشانی وب‌سایت مجموعه به معنای تأیید مستقل تمام آمار نیست.',report:'رَسپهر | اطلس صنعت فضایی جهان'}:
+      lang==='ar'?{subtitle:'تقرير الملف الفضائي للدولة',generate:'وقت إنشاء التقرير',total:'إجمالي السجلات المسجلة',company:'الشركات والهيئات',sites:'مواقع الإطلاق',recovery:'مواقع الهبوط والاستعادة',distribution:'السجلات حسب المجال',record:'اسم الجهة أو المرفق',location:'المدينة / الموقع',source:'مصدر البيانات',validation:'آخر تحقق مستقل',unknown:'غير مسجل في البيانات',notice:'الأعداد مأخوذة من بيانات کی‌بان وليست إحصاء رسميا شاملا. قد تظهر الجهة في أكثر من مجال ولكنها تحسب مرة واحدة في الإجمالي.',partial:'تنبيه: البيانات غير مكتملة.',print:'طباعة / حفظ PDF',close:'إغلاق',none:'لا سجلات',share:'رابط الملف',site:'موقع/مرفق',website:'الموقع الرسمي',websiteCaution:'الموقع الرسمي ليس توثيقاً مستقلاً لجميع الإحصاءات.',report:'رَسپهر | أطلس الفضاء العالمي'}:
+      {subtitle:'National space sector dossier',generate:'Report generated',total:'Registered records',company:'Companies and agencies',sites:'Launch sites',recovery:'Landing and recovery sites',distribution:'Records by field',record:'Organization / facility',location:'City / location',source:'Dataset source',validation:'Last independent verification',unknown:'Not recorded in dataset',notice:'Counts represent KEYBAN registered records, not an official or complete census. One entity can have multiple roles but appears only once in the overall total.',partial:'Warning: some country datasets did not load; this report may be incomplete.',print:'Print / Save as PDF',close:'Close',none:'No records',share:'Dossier link',site:'Site/facility',website:'Official website',websiteCaution:'A website link does not independently verify all figures.',report:'KEYBAN | Global Space Atlas'};
     var sourceURL=report.source;
     var nums=[{n:report.total,label:text.total},{n:report.companies,label:text.company},{n:report.sites,label:text.sites},{n:report.recoveries,label:text.recovery}];
     var css = `@font-face{font-family:RaspehrReport;src:url('${fontUrl}') format('woff2');font-weight:400;font-display:swap}
@@ -124,7 +124,7 @@
     if(!a||!a.countries)return;
     var c=countryOf(section,a),url=urlFor(root.location,c);
     if(!url)return status(section,lang==='fa'?'لینک معتبر ساخته نشد.':'Could not create link.');
-    var title=lang==='fa'?'شناسنامه فضایی '+(c.fa||c.en):'RASPEHR country dossier — '+c.en;
+    var title=lang==='fa'?'شناسنامه فضایی '+(c.fa||c.en):'KEYBAN country dossier — '+c.en;
     try {
       if(root.navigator.share){await root.navigator.share({title:title,url:url});status(section,lang==='fa'?'گزینه‌های اشتراک‌گذاری نمایش داده شدند.':'Share options opened.');return;}
     }catch(e){if(e.name==='AbortError')return;}
@@ -146,7 +146,7 @@
       if(!c)return;
       if(normalize(c.en)==='antarctica'||normalize(c.code)==='aq')return;
       root.openDetail({kind:'country',cat:'country',country_en:c.en,country_fa:c.fa||c.en,country_iso:c.code||''});
-    }).catch(function(e){if(root.console&&root.console.warn)root.console.warn('[RASPEHR country link]',e);});
+    }).catch(function(e){if(root.console&&root.console.warn)root.console.warn('[KEYBAN country link]',e);});
   }
   if (root && root.document) {
     root.document.addEventListener('click',function(e){

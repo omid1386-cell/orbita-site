@@ -1,4 +1,4 @@
-/* RASPEHR K3 / v2.6.7 — source-scoped dossier analysis.
+/* KEYBAN K3 / v2.6.7 — source-scoped dossier analysis.
  * No network/AI generation. A tab appears only if deterministic evidence gates pass.
  * Same panel supports main 2D dossiers and embedded 3D dossier iframe.
  */
@@ -9,8 +9,8 @@
   'use strict';
   var TITLE={fa:'تحلیل و ارزیابی',en:'Analysis & assessment',ar:'التحليل والتقييم'};
   var K={
-    fa:{intro:'این تحلیل فقط از داده‌های ثبت‌شده در رسپهر و منابع مشخص‌شده استفاده می‌کند؛ نه ارزیابی مستقل تمام صنعت.',evidence:'داده و منبع پشتیبان',limits:'محدودیت‌های تحلیل',scope:'دامنه داده',read:'مشاهده مرجع',internal:'داده داخلی رسپهر (تأیید مستقل نشده)',catalog:'فهرست ثبت‌شده در رسپهر',asof:'تاریخ مرجع'},
-    en:{intro:'This analysis describes recorded RASPEHR data and identified sources, not an independent assessment of the whole industry.',evidence:'Evidence and provenance',limits:'Interpretation limits',scope:'Data scope',read:'Open source',internal:'RASPEHR internal record (not independently reverified)',catalog:'RASPEHR recorded catalogue',asof:'As-of date'},
+    fa:{intro:'این تحلیل فقط از داده‌های ثبت‌شده در کی‌بان و منابع مشخص‌شده استفاده می‌کند؛ نه ارزیابی مستقل تمام صنعت.',evidence:'داده و منبع پشتیبان',limits:'محدودیت‌های تحلیل',scope:'دامنه داده',read:'مشاهده مرجع',internal:'داده داخلی کی‌بان (تأیید مستقل نشده)',catalog:'فهرست ثبت‌شده در کی‌بان',asof:'تاریخ مرجع'},
+    en:{intro:'This analysis describes recorded KEYBAN data and identified sources, not an independent assessment of the whole industry.',evidence:'Evidence and provenance',limits:'Interpretation limits',scope:'Data scope',read:'Open source',internal:'KEYBAN internal record (not independently reverified)',catalog:'KEYBAN recorded catalogue',asof:'As-of date'},
     ar:{intro:'يعتمد هذا التحليل على بيانات رَسپهر ومراجعها المذكورة، ولا يمثل تقييماً مستقلاً للصناعة بأكملها.',evidence:'المصدر والدليل',limits:'حدود التفسير',scope:'نطاق البيانات',read:'عرض المرجع',internal:'سجل رَسپهر الداخلي (غير معاد التحقق مستقلاً)',catalog:'فهرس رَسپهر المسجل',asof:'تاريخ المرجع'}
   };
   var COUNTRY_CATEGORY_LABELS={
@@ -57,7 +57,7 @@
           records+' unique records appear in '+parts.length+' categories. This is not an industry-size or market-share estimate.',
           'يوجد '+records+' سجل فريد ضمن '+parts.length+' فئات؛ وهذا لا يقيس حجم الصناعة أو حصتها السوقية.'),
         [ev('data/country_profile_fast_v1.json → companies/sites/recoveries')]),
-      fact(words('پرتراکم‌ترین دسته‌ها در بانک رسپهر','Most represented categories in the registry','الفئات الأكثر حضوراً في السجل'),
+      fact(words('پرتراکم‌ترین دسته‌ها در بانک کی‌بان','Most represented categories in the registry','الفئات الأكثر حضوراً في السجل'),
         words(topFa+'؛ یک مجموعه ممکن است در چند دسته ثبت شده باشد و جمع دسته‌ها برابر شمار شرکت‌های یکتا نیست.',
           topEn+'. One entity may appear in multiple categories; category counts must not be summed as unique companies.',
           topAr+'؛ قد تُصنّف الجهة في أكثر من فئة، ولا يجوز جمع الفئات باعتبارها جهات فريدة.'),

@@ -1042,7 +1042,7 @@
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
             },
             {
-              "fa": "شبکه فدره‌شده ATLAS دسترسی به ظرفیت ATLAS، AWS Ground Station، Viasat Real-Time Earth و سایت‌های ثالث دیگر را در یک ورودی نرم‌افزاری واحد ادغام می‌کند. برای رسپهر، هر سایت باید با مالک و اپراتور واقعی خودش ثبت شود.",
+              "fa": "شبکه فدره‌شده ATLAS دسترسی به ظرفیت ATLAS، AWS Ground Station، Viasat Real-Time Earth و سایت‌های ثالث دیگر را در یک ورودی نرم‌افزاری واحد ادغام می‌کند. برای کی‌بان، هر سایت باید با مالک و اپراتور واقعی خودش ثبت شود.",
               "en": "The federated ATLAS network integrates ATLAS capacity, AWS Ground Station, Viasat Real-Time Earth and other third-party sites through a unified software entry point. In RASPEHR, each physical site must retain its actual owner and operator.",
               "ar": "تدمج شبكة ATLAS الاتحادية سعة الشركة مع AWS Ground Station وViasat Real-Time Earth ومواقع أخرى لأطراف ثالثة عبر واجهة برمجية موحدة. وفي RASPEHR يجب تسجيل كل موقع فعلي بمالكه ومشغله الحقيقيين.",
               "kind": "technical",
@@ -1354,7 +1354,7 @@
           "ar": "العملاء والروابط التشغيلية",
           "items": [
             {
-              "fa": "RBC خدمات خود را برای اپراتورهای ماهواره و منظومه‌ها به‌عنوان راهکار اصلی یا پشتیبان ارتباط زمینی عرضه می‌کند. سایت‌های شریک باید در رسپهر به اپراتور فیزیکی واقعی متصل شوند، نه به‌عنوان مالکیت RBC ثبت شوند.",
+              "fa": "RBC خدمات خود را برای اپراتورهای ماهواره و منظومه‌ها به‌عنوان راهکار اصلی یا پشتیبان ارتباط زمینی عرضه می‌کند. سایت‌های شریک باید در کی‌بان به اپراتور فیزیکی واقعی متصل شوند، نه به‌عنوان مالکیت RBC ثبت شوند.",
               "en": "RBC markets its services to satellite and constellation operators as a primary or supplemental ground-communications solution. Partner sites in RASPEHR should be linked to their actual physical operators, not recorded as RBC-owned.",
               "ar": "تقدم RBC خدماتها لمشغلي الأقمار والكوكبات كحل اتصالات أرضية أساسي أو تكميلي. وينبغي ربط مواقع الشركاء في RASPEHR بمشغليها الفعليين لا تسجيلها كملكية لـRBC.",
               "kind": "technical",
@@ -1610,7 +1610,7 @@
           "ar": "حدود البيانات والسعة",
           "items": [
             {
-              "fa": "ظرفیت قابل رزرو به محل، آنتن و برنامه زمانی مشتری وابسته است. برای رسپهر نباید از برچسب منطقه‌ای مانند «Alaska» مختصات شهر یا مرکز ایالت ساخت؛ مختصات دقیق آنتن باید از منبع مستقل و مجاز تأیید شود.",
+              "fa": "ظرفیت قابل رزرو به محل، آنتن و برنامه زمانی مشتری وابسته است. برای کی‌بان نباید از برچسب منطقه‌ای مانند «Alaska» مختصات شهر یا مرکز ایالت ساخت؛ مختصات دقیق آنتن باید از منبع مستقل و مجاز تأیید شود.",
               "en": "Reservable capacity depends on the location, antenna and customer schedule. RASPEHR must not infer a city or state-centre coordinate from a regional label such as “Alaska”; exact antenna coordinates require an independent authorized source.",
               "ar": "تعتمد السعة القابلة للحجز على الموقع والهوائي وجدول العميل. ولا ينبغي لـRASPEHR استنتاج إحداثيات مدينة أو مركز ولاية من تسمية إقليمية مثل «ألاسكا»؛ بل يلزم مصدر مستقل ومصرح به لإحداثيات الهوائي.",
               "kind": "technical",
@@ -2114,7 +2114,7 @@
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
             },
             {
-              "fa": "صفحه رسمی تماس، سایت‌ها و دفاتر SSC را در چند کشور فهرست می‌کند. در رسپهر باید فقط تأسیسات فیزیکی تأییدشده به‌عنوان نشانگر ثبت شوند و دفاتر اداری از سایت‌های آنتنی جدا بمانند.",
+              "fa": "صفحه رسمی تماس، سایت‌ها و دفاتر SSC را در چند کشور فهرست می‌کند. در کی‌بان باید فقط تأسیسات فیزیکی تأییدشده به‌عنوان نشانگر ثبت شوند و دفاتر اداری از سایت‌های آنتنی جدا بمانند.",
               "en": "SSC’s official contact page lists sites and offices in several countries. RASPEHR should map only verified physical facilities as station markers and keep administrative offices distinct from antenna sites.",
               "ar": "تسرد صفحة الاتصال الرسمية مواقع ومكاتب SSC في عدة دول. وينبغي لـRASPEHR رسم المنشآت الفعلية المؤكدة فقط كمحطات، مع فصل المكاتب الإدارية عن مواقع الهوائيات.",
               "kind": "technical",
@@ -2150,7 +2150,7 @@
           "ar": "الروابط التشغيلية",
           "items": [
             {
-              "fa": "SSC از اپراتورهای ماهواره و ارائه‌دهندگان پرتاب به‌عنوان گروه‌های مشتری خود نام می‌برد. برای رسپهر، رابطه هر سایت با شبکه SSC باید با نوع رابطه مالکیت، اپراتوری یا میزبانی مشخص شود.",
+              "fa": "SSC از اپراتورهای ماهواره و ارائه‌دهندگان پرتاب به‌عنوان گروه‌های مشتری خود نام می‌برد. برای کی‌بان، رابطه هر سایت با شبکه SSC باید با نوع رابطه مالکیت، اپراتوری یا میزبانی مشخص شود.",
               "en": "SSC identifies satellite operators and launch-service providers among its customer groups. In RASPEHR, each site’s relationship to SSC should be classified as ownership, operation or hosting.",
               "ar": "تذكر SSC مشغلي الأقمار ومقدمي خدمات الإطلاق ضمن فئات عملائها. وفي RASPEHR ينبغي تصنيف علاقة كل موقع بـSSC إلى ملكية أو تشغيل أو استضافة.",
               "kind": "technical",
@@ -2576,7 +2576,7 @@
       "schema_version": 3,
       "profile_type": "ground_services",
       "summary": {
-        "fa": "تل‌اسپازیو شرکت خدمات فضایی ایتالیایی فعال در کنترل ماهواره، مدیریت مأموریت، عملیات بخش زمینی، ارتباطات و خدمات داده است. مرکز فضایی پیرو فانتی در فوچینو یکی از زیرساخت‌های شاخص آن است که ۱۷۰ آنتن و فعالیت‌هایی مانند کنترل ماهواره‌های COSMO-SkyMed و میزبانی مرکز کنترل گالیله GCC-I را دربر می‌گیرد. دفتر شرکت و سایت عملیاتی فوچینو باید در رسپهر دو موجودیت مکانی متفاوت باشند.",
+        "fa": "تل‌اسپازیو شرکت خدمات فضایی ایتالیایی فعال در کنترل ماهواره، مدیریت مأموریت، عملیات بخش زمینی، ارتباطات و خدمات داده است. مرکز فضایی پیرو فانتی در فوچینو یکی از زیرساخت‌های شاخص آن است که ۱۷۰ آنتن و فعالیت‌هایی مانند کنترل ماهواره‌های COSMO-SkyMed و میزبانی مرکز کنترل گالیله GCC-I را دربر می‌گیرد. دفتر شرکت و سایت عملیاتی فوچینو باید در کی‌بان دو موجودیت مکانی متفاوت باشند.",
         "en": "Telespazio is an Italian space-services company active in satellite control, mission management, ground-segment operations, communications and data services. Its Piero Fanti Fucino Space Centre is a major facility with 170 antennas and functions including COSMO-SkyMed satellite control and hosting Galileo GCC-I. The corporate office and Fucino operational site must remain distinct locations in RASPEHR.",
         "ar": "تيليسبازيو شركة خدمات فضائية إيطالية تعمل في التحكم بالأقمار وإدارة المهمات وتشغيل القطاع الأرضي والاتصالات وخدمات البيانات. ويُعد مركز بييرو فانتي الفضائي في فوشينو منشأة رئيسية تضم 170 هوائياً ووظائف منها التحكم بأقمار COSMO-SkyMed واستضافة مركز غاليليو GCC-I. ويجب الفصل في RASPEHR بين مقر الشركة وموقع فوشينو التشغيلي."
       },
@@ -2625,7 +2625,7 @@
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
             },
             {
-              "fa": "مرکز فضایی فوچینو از سال ۱۹۶۳ فعال است و باید در رسپهر به‌عنوان تأسیسات فیزیکی عملیاتی مرتبط با شرکت ثبت شود؛ دفتر مرکزی شرکت در رم موضوع جداگانه‌ای است.",
+              "fa": "مرکز فضایی فوچینو از سال ۱۹۶۳ فعال است و باید در کی‌بان به‌عنوان تأسیسات فیزیکی عملیاتی مرتبط با شرکت ثبت شود؛ دفتر مرکزی شرکت در رم موضوع جداگانه‌ای است.",
               "en": "The Fucino Space Centre has been active since 1963 and should be recorded as a physical operational facility linked to the company; the company’s Rome office is a separate entity location.",
               "ar": "يعمل مركز فوشينو الفضائي منذ عام 1963 وينبغي تسجيله في RASPEHR كمنشأة تشغيلية فعلية مرتبطة بالشركة؛ أما مكتب الشركة في روما فهو موقع منفصل.",
               "kind": "technical",
@@ -2819,7 +2819,7 @@
         "ar": "ملف ثلاثي اللغة يستند إلى المصادر الرسمية المرتبطة. يمثل هذا السجل مزود الخدمة، لا ملكية جميع محطات الشبكة؛ وإحداثيات الشركة تقريبية على مستوى المقر أو الموقع المعلن."
       }
     },
-    "fa_d": "تل‌اسپازیو شرکت خدمات فضایی ایتالیایی فعال در کنترل ماهواره، مدیریت مأموریت، عملیات بخش زمینی، ارتباطات و خدمات داده است. مرکز فضایی پیرو فانتی در فوچینو یکی از زیرساخت‌های شاخص آن است که ۱۷۰ آنتن و فعالیت‌هایی مانند کنترل ماهواره‌های COSMO-SkyMed و میزبانی مرکز کنترل گالیله GCC-I را دربر می‌گیرد. دفتر شرکت و سایت عملیاتی فوچینو باید در رسپهر دو موجودیت مکانی متفاوت باشند.",
+    "fa_d": "تل‌اسپازیو شرکت خدمات فضایی ایتالیایی فعال در کنترل ماهواره، مدیریت مأموریت، عملیات بخش زمینی، ارتباطات و خدمات داده است. مرکز فضایی پیرو فانتی در فوچینو یکی از زیرساخت‌های شاخص آن است که ۱۷۰ آنتن و فعالیت‌هایی مانند کنترل ماهواره‌های COSMO-SkyMed و میزبانی مرکز کنترل گالیله GCC-I را دربر می‌گیرد. دفتر شرکت و سایت عملیاتی فوچینو باید در کی‌بان دو موجودیت مکانی متفاوت باشند.",
     "en_d": "Telespazio is an Italian space-services company active in satellite control, mission management, ground-segment operations, communications and data services. Its Piero Fanti Fucino Space Centre is a major facility with 170 antennas and functions including COSMO-SkyMed satellite control and hosting Galileo GCC-I. The corporate office and Fucino operational site must remain distinct locations in RASPEHR.",
     "ar_d": "تيليسبازيو شركة خدمات فضائية إيطالية تعمل في التحكم بالأقمار وإدارة المهمات وتشغيل القطاع الأرضي والاتصالات وخدمات البيانات. ويُعد مركز بييرو فانتي الفضائي في فوشينو منشأة رئيسية تضم 170 هوائياً ووظائف منها التحكم بأقمار COSMO-SkyMed واستضافة مركز غاليليو GCC-I. ويجب الفصل في RASPEHR بين مقر الشركة وموقع فوشينو التشغيلي.",
     "linked_entities": [
@@ -2980,7 +2980,7 @@
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
             },
             {
-              "fa": "Goonhilly و COMSAT سایت‌های عملیاتی در بریتانیا و آمریکا را به اشتراک می‌گذارند. در رسپهر باید شرکت و شبکه خدمات از هر سایت فیزیکی تفکیک شوند.",
+              "fa": "Goonhilly و COMSAT سایت‌های عملیاتی در بریتانیا و آمریکا را به اشتراک می‌گذارند. در کی‌بان باید شرکت و شبکه خدمات از هر سایت فیزیکی تفکیک شوند.",
               "en": "Goonhilly and COMSAT share operational sites in the UK and US. RASPEHR should distinguish the corporate/service network from each physical site.",
               "ar": "تتشارك Goonhilly وCOMSAT مواقع تشغيلية في المملكة المتحدة والولايات المتحدة. وينبغي لـRASPEHR التمييز بين شبكة الشركة والخدمات وبين كل موقع فعلي.",
               "kind": "technical",
@@ -3305,7 +3305,7 @@
           "ar": "المهمات والروابط التشغيلية",
           "items": [
             {
-              "fa": "مأموریت اصلی Spaceopal بهره‌برداری از سامانه گالیله برای اتحادیه اروپا و همکاری عملیاتی با EUSPA است. ارتباطات مراکز GCC-I، GCC-D و GSC باید به‌صورت روابط مکانی و عملکردی جداگانه در رسپهر ثبت شوند.",
+              "fa": "مأموریت اصلی Spaceopal بهره‌برداری از سامانه گالیله برای اتحادیه اروپا و همکاری عملیاتی با EUSPA است. ارتباطات مراکز GCC-I، GCC-D و GSC باید به‌صورت روابط مکانی و عملکردی جداگانه در کی‌بان ثبت شوند.",
               "en": "Spaceopal’s primary mission is operation of Galileo for the European Union in partnership with EUSPA. GCC-I, GCC-D and GSC should be represented as distinct functional and geographic relationships in RASPEHR.",
               "ar": "تتمثل مهمة Spaceopal الرئيسية في تشغيل غاليليو للاتحاد الأوروبي بالشراكة مع EUSPA. وينبغي تمثيل GCC-I وGCC-D وGSC كعلاقات وظيفية وجغرافية منفصلة في RASPEHR.",
               "kind": "technical",

@@ -1,4 +1,4 @@
-/* RASPEHR UX V2.5.4 — navigation only. Original modal action buttons are reused. */
+/* KEYBAN UX V2.5.4 — navigation only. Original modal action buttons are reused. */
 (function () {
   'use strict';
   if (window.RASPEHR_PROFILE_EMBEDDED) return;
@@ -30,7 +30,7 @@
     if (searchButton) {
       var label = searchButton.querySelector('span');
       if (label) label.textContent = code === 'fa' ? 'جست‌وجو در اطلس...' : code === 'ar' ? 'البحث في الأطلس...' : 'Search the atlas...';
-      searchButton.setAttribute('aria-label', code === 'fa' ? 'جست‌وجوی سراسری در رسپهر' : code === 'ar' ? 'بحث شامل في راسبهر' : 'Global atlas search');
+      searchButton.setAttribute('aria-label', code === 'fa' ? 'جست‌وجوی سراسری در کی‌بان' : code === 'ar' ? 'بحث شامل في راسبهر' : 'Global atlas search');
     }
   }
   function closeMenus(restoreFocus) {

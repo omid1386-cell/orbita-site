@@ -1,4 +1,4 @@
-/* RASPEHR K2 (V2.6.6): rules-based, evidence-scoped comparison insights.
+/* KEYBAN K2 (V2.6.6): rules-based, evidence-scoped comparison insights.
  * No remote AI, no rankings, no inferred performance. Pure analysis API for tests.
  * Only data already present in the canonical search index and vetted local facets.
  */
@@ -19,7 +19,7 @@
    recoveryEvents:'پوشش رویدادهای ثبت‌شده',scope:'دامنه مجاز مقایسه',
    noEvidence:'اطلاعات مقایسه‌پذیر کافی برای نتیجه‌گیری تحلیلی در این انتخاب ثبت نشده است.',
    sectorShared:'در همه شناسنامه‌های انتخاب‌شده این حوزه‌ها ثبت شده‌اند: {values}. اشتراک دسته‌بندی به معنی یکسان‌بودن توانمندی فنی نیست.',
-   sectorDifferent:'حوزه‌های درج‌شده به یک شکل توزیع نشده‌اند: {values}. این تفاوت مربوط به طبقه‌بندی بانک رسپهر است، نه سهم واقعی بازار.',
+   sectorDifferent:'حوزه‌های درج‌شده به یک شکل توزیع نشده‌اند: {values}. این تفاوت مربوط به طبقه‌بندی بانک کی‌بان است، نه سهم واقعی بازار.',
    productsDifferent:'مجموعه نام محصولات و سامانه‌های ثبت‌شده در شناسنامه‌ها متفاوت است: {values}. این فهرست، جامع‌بودن سبد محصولات یا برتری عملیاتی را اثبات نمی‌کند.',
    foundedDifferent:'سال تأسیس درج‌شده: {values}. تقدم زمانی به‌تنهایی نشانه برتری فنی یا تجربه عملیاتی بیشتر نیست.',
    countriesSame:'همه رکوردهای انتخاب‌شده در کشور {country} ثبت شده‌اند؛ این مورد صرفاً زمینه جغرافیایی مقایسه است.',
@@ -33,7 +33,7 @@
    recoveryEventsText:'تعداد رویدادهای فهرست‌شده در این بانک: {values}. پوشش سوابق ناقص است و این اعداد نباید به‌عنوان حجم کل عملیات مقایسه شوند.',
    mixedScope:'این انتخاب شامل چند نوع شناسنامه است؛ تحلیل فقط از اطلاعات مشترک مانند کشور استفاده می‌کند و مشخصات فنی نامتجانس با یکدیگر سنجیده نمی‌شوند.',
    sameScope:'این مقایسه بر اساس فیلدهای هم‌نوعِ موجود در شناسنامه‌های انتخاب‌شده انجام شده است؛ هیچ امتیاز یا رتبه‌ای محاسبه نشده است.',
-   caveat:'تمام یافته‌ها توصیف داده‌های ثبت‌شده رسپهر هستند و تأیید مستقل، رتبه‌بندی یا پیش‌بینی عملکرد محسوب نمی‌شوند.',
+   caveat:'تمام یافته‌ها توصیف داده‌های ثبت‌شده کی‌بان هستند و تأیید مستقل، رتبه‌بندی یا پیش‌بینی عملکرد محسوب نمی‌شوند.',
    missing:'فیلدهای ناقص مانع برخی مقایسه‌ها شده‌اند: {values}. نبود مقدار به معنی صفر نیست.',
    fields:{categories:'حوزه‌های فعالیت',products:'محصولات ثبت‌شده',founded:'سال تأسیس',country:'کشور',status:'وضعیت پایگاه',vehicles:'فهرست پرتابگرها',target_orbits:'مدارهای هدف',first:'سال نخست',recovery_type:'رده بازیابی',method:'روش بازیابی',recorded_event_count:'رویدادهای ثبت‌شده'}
   },
@@ -44,7 +44,7 @@
    recoveryType:'Recovery location classes',recoveryMethod:'Recorded recovery methods',recoveryEvents:'Partial event coverage',scope:'Comparison scope',
    noEvidence:'Not enough comparable information is recorded to support an analytical conclusion for this selection.',
    sectorShared:'Every selected dossier lists these sectors: {values}. Shared catalog categories do not establish equivalent technical capability.',
-   sectorDifferent:'Catalog sector memberships differ: {values}. This describes RASPEHR classification, not real-world market share.',
+   sectorDifferent:'Catalog sector memberships differ: {values}. This describes KEYBAN classification, not real-world market share.',
    productsDifferent:'Registered product and system lists differ: {values}. These lists do not establish catalog completeness or operational superiority.',
    foundedDifferent:'Recorded founding years: {values}. An earlier founding date alone does not prove stronger technical performance.',
    countriesSame:'All records are listed under {country}; this is geographic context only.',
@@ -58,7 +58,7 @@
    recoveryEventsText:'Events listed in this catalog: {values}. Historical coverage is partial; these are not total lifetime operations.',
    mixedScope:'Different record kinds are selected; only compatible shared information is analyzed. Incommensurate technical specifications are not combined.',
    sameScope:'This comparison uses available fields from compatible dossier types. It does not calculate scores or rankings.',
-   caveat:'All findings describe RASPEHR catalog records, not independent verification, rankings or performance predictions.',
+   caveat:'All findings describe KEYBAN catalog records, not independent verification, rankings or performance predictions.',
    missing:'Incomplete fields prevent some comparisons: {values}. Missing is not zero.',
    fields:{categories:'listed sectors',products:'listed products',founded:'founding year',country:'country',status:'site status',vehicles:'launch vehicles',target_orbits:'target orbits',first:'first year',recovery_type:'recovery class',method:'recovery method',recorded_event_count:'listed events'}
   },
@@ -69,7 +69,7 @@
    recoveryType:'فئات مواقع الاستعادة',recoveryMethod:'طرق الاستعادة المسجلة',recoveryEvents:'تغطية الأحداث الجزئية',scope:'نطاق المقارنة',
    noEvidence:'لا تتوفر بيانات كافية قابلة للمقارنة لدعم استنتاج تحليلي لهذا الاختيار.',
    sectorShared:'تسجل جميع الملفات هذه القطاعات: {values}. التشابه في التصنيف لا يثبت تكافؤ القدرات التقنية.',
-   sectorDifferent:'تختلف القطاعات المذكورة: {values}. هذا وصف لتصنيف فهرس رسپهر وليس حصة السوق.',
+   sectorDifferent:'تختلف القطاعات المذكورة: {values}. هذا وصف لتصنيف فهرس کی‌بان وليس حصة السوق.',
    productsDifferent:'تختلف قوائم المنتجات المسجلة: {values}. لا تثبت القوائم شمولية المنتجات أو التفوق التشغيلي.',
    foundedDifferent:'سنوات التأسيس المسجلة: {values}. الأسبقية الزمنية لا تثبت تفوقاً تقنياً.',
    countriesSame:'كل السجلات مسجلة في {country}؛ وهذا سياق جغرافي فقط.',
@@ -83,7 +83,7 @@
    recoveryEventsText:'أعداد الأحداث المدرجة: {values}. التغطية جزئية وليست العدد الكلي للعمليات.',
    mixedScope:'تضم المقارنة أنواع سجلات مختلفة؛ تُحلل الحقول المشتركة فقط دون خلط مواصفات غير متجانسة.',
    sameScope:'تستخدم المقارنة الحقول المتاحة لسجلات من النوع نفسه دون درجات أو ترتيب.',
-   caveat:'النتائج وصف لبيانات رسپهر وليست تحققاً مستقلاً أو ترتيباً أو توقعاً للأداء.',
+   caveat:'النتائج وصف لبيانات کی‌بان وليست تحققاً مستقلاً أو ترتيباً أو توقعاً للأداء.',
    missing:'حقول غير مكتملة تمنع بعض المقارنات: {values}. الغياب لا يعني الصفر.',
    fields:{categories:'قطاعات النشاط',products:'المنتجات',founded:'سنة التأسيس',country:'البلد',status:'حالة الموقع',vehicles:'مركبات الإطلاق',target_orbits:'المدارات المستهدفة',first:'السنة الأولى',recovery_type:'فئة الاستعادة',method:'طريقة الاستعادة',recorded_event_count:'الأحداث المدرجة'}
   }

@@ -4865,7 +4865,7 @@
     h += '<img src="' + esc(logoSrc) + '" alt="' + esc(localizedName) + '"' + (hasRealLogo ? logoZoomAttrs(localizedName) : '') + ' style="max-width:100%; max-height:100%; object-fit:contain;" />';
     h += '</div>';
     h += '<div><div class="d-kicker">الجهات الفضائية</div>';
-    h += '<h2 class="d-title" style="margin:0;">' + esc(localizedName) + '</h2></div></div>';
+    h += '<h2 class="d-title d-title-company" style="margin:0;" title="' + esc(localizedName) + '">' + esc(localizedName) + '</h2></div></div>';
     h += '<span class="badge-gov" style="padding:3px 10px; border-radius:12px; font-size:10.5px; font-weight:bold; white-space:nowrap;">' + esc(orgTypeStr) + '</span>';
     h += '</div>';
     if (officialName) h += '<div class="d-sub" style="margin-top:4px;"><bdi>' + esc(officialName) + '</bdi></div>';
@@ -5918,7 +5918,7 @@
     h += '<img src="' + esc(logoSrc) + '" alt="' + esc(name(o)) + '"' + (hasRealLogo ? logoZoomAttrs(name(o)) : '') + fallbackImageErrorAttribute(defaultLogoSvg) + ' style="max-width:100%; max-height:100%; object-fit:contain;" />';
     h += '</div>';
     h += '<div><div class="d-kicker">' + esc(o.en || o.fa || "") + '</div>';
-    h += '<h2 class="d-title" style="margin:0;">' + esc(name(o)) + '</h2></div></div>';
+    h += '<h2 class="d-title d-title-company" style="margin:0;" title="' + esc(name(o)) + '">' + esc(name(o)) + '</h2></div></div>';
     h += '<span class="' + stClass + '" style="padding:3px 10px; border-radius:12px; font-size:10.5px; font-weight:bold; white-space:nowrap;">' + esc(orgTypeStr) + '</span>';
     h += '</div>';
     h += '<div class="d-sub" style="margin-top:4px;">' + esc(officialName) + '</div>';
@@ -6191,7 +6191,7 @@
     h += '</div>';
     
     h += '<div><div class="d-kicker">' + esc(isFa ? (o.acronym_fa || o.en) : (o.en || o.fa)) + '</div>';
-    h += '<h2 class="d-title" style="margin:0;">' + esc(name(o)) + '</h2></div></div>';
+    h += '<h2 class="d-title d-title-company" style="margin:0;" title="' + esc(name(o)) + '">' + esc(name(o)) + '</h2></div></div>';
 
     h += '<span class="' + stClass + '" style="padding:3px 10px; border-radius:12px; font-size:10.5px; font-weight:bold; white-space:nowrap;">' + esc(orgTypeStr) + '</span>';
     h += '</div>';
@@ -7081,7 +7081,7 @@
     h += '<img src="' + esc(logoSrc) + '" alt="' + esc(name(o)) + '"' + (hasRealLogo ? logoZoomAttrs(name(o)) : '') + fallbackImageErrorAttribute(defaultLogoSvg) + ' style="max-width:100%; max-height:100%; object-fit:contain;" />';
     h += '</div>';
     h += '<div><div class="d-kicker">' + esc(t("cat_agency")) + '</div>';
-    h += '<h2 class="d-title" style="margin:0;">' + esc(name(o)) + '</h2></div></div>';
+    h += '<h2 class="d-title d-title-company" style="margin:0;" title="' + esc(name(o)) + '">' + esc(name(o)) + '</h2></div></div>';
     h += '<span class="badge-gov" style="padding:3px 10px; border-radius:12px; font-size:10.5px; font-weight:bold; white-space:nowrap;">' + esc(orgTypeStr) + '</span>';
     h += '</div>';
 
@@ -7364,7 +7364,7 @@
       h += '<div>' + ic + '</div>';
     }
     h += '<div><div class="d-kicker">' + esc(isAr ? "أنظمة الدفع الفضائي" : t("cat_propulsion")) + '</div>';
-    h += '<h2 class="d-title" style="margin:0;">' + esc(isAr ? ar.localizedName : name(o)) + '</h2></div></div>';
+    h += '<h2 class="d-title d-title-company" style="margin:0;" title="' + esc(isAr ? ar.localizedName : name(o)) + '">' + esc(isAr ? ar.localizedName : name(o)) + '</h2></div></div>';
     h += '<span class="badge-private" style="padding:3px 10px; border-radius:12px; font-size:10.5px; font-weight:bold; white-space:nowrap;">' + esc(propCat) + '</span>';
     h += '</div>';
 
@@ -10075,7 +10075,7 @@
     h += '<div style="width:48px; height:48px; border-radius:8px; background:' + logoBg + '; border:1px solid var(--line); display:flex; align-items:center; justify-content:center; flex:0 0 auto; overflow:hidden; padding:2px;">';
     h += '<img src="' + esc(logoSrc) + '" alt="' + esc(localizedName) + '"' + (hasRealLogo ? logoZoomAttrs(localizedName) : '') + fallbackImageErrorAttribute(defaultLogoSvg) + ' style="max-width:100%; max-height:100%; object-fit:contain;" /></div>';
     h += '<div><div class="d-kicker">' + esc(safeEnglish(o.en || o.fa, "")) + '</div>';
-    h += '<h2 class="d-title" style="margin:0;">' + esc(localizedName) + '</h2></div></div>';
+    h += '<h2 class="d-title d-title-company" style="margin:0;" title="' + esc(localizedName) + '">' + esc(localizedName) + '</h2></div></div>';
     h += '<span class="' + stClass + '" style="padding:3px 10px; border-radius:12px; font-size:10.5px; font-weight:bold; white-space:nowrap;"><bdi>' + esc(orgTypeStr) + '</bdi></span>';
     h += '</div>';
     h += '<div class="d-desc" style="margin-top:6px; line-height:1.6;">' + esc(profileDesc) + '</div>';
@@ -10273,7 +10273,7 @@
     h += '<div style="width:48px; height:48px; border-radius:8px; background:' + logoBg + '; border:1px solid var(--line); display:flex; align-items:center; justify-content:center; flex:0 0 auto; overflow:hidden; padding:2px;">';
     h += '<img src="' + esc(logoSrc) + '" alt="' + esc(name(o)) + '"' + (hasRealLogo ? logoZoomAttrs(name(o)) : '') + fallbackImageErrorAttribute(defaultLogoSvg) + ' style="max-width:100%; max-height:100%; object-fit:contain;" /></div>';
     h += '<div><div class="d-kicker">' + esc(isFa ? (o.en || o.fa) : (o.en || o.fa)) + '</div>';
-    h += '<h2 class="d-title" style="margin:0;">' + esc(name(o)) + '</h2></div></div>';
+    h += '<h2 class="d-title d-title-company" style="margin:0;" title="' + esc(name(o)) + '">' + esc(name(o)) + '</h2></div></div>';
     h += '<span class="' + stClass + '" style="padding:3px 10px; border-radius:12px; font-size:10.5px; font-weight:bold; white-space:nowrap;"><bdi>' + esc(orgTypeStr) + '</bdi></span>';
     h += '</div>';
     h += '<div class="d-desc" style="margin-top:6px; line-height:1.6;">' + esc(desc(o)) + '</div>';
@@ -12292,7 +12292,7 @@
     });},
     countries:function(){return insightCandidates();},
     stats:function(country,countryFa){return insightForCountry(country,countryFa);},
-    source:function(){return countryProfileFastData ? 'data/country_profile_fast_v1.json' : 'فایل‌های داده دسته‌بندی‌شده رسپهر (fallback)';},
+    source:function(){return countryProfileFastData ? 'data/country_profile_fast_v1.json' : 'فایل‌های داده دسته‌بندی‌شده کی‌بان (fallback)';},
     records:function(country,countryFa,category){
       var d=insightForCountry(country,countryFa),rows=category==='site'||category==='recovery'?d.records[category]:
         d.records.companies.filter(function(row){return companyBelongsToCategory(row,category);});

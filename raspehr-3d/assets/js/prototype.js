@@ -1,4 +1,4 @@
-/* RASPEHR Stage-03: Stage-01 globe + Stage-02 locations + Stage-03 explorer. */
+/* KEYBAN Stage-03: Stage-01 globe + Stage-02 locations + Stage-03 explorer. */
 (function () {
   'use strict';
   const $ = id => document.getElementById(id);
@@ -156,8 +156,8 @@
       $('markerStatus').textContent = catalog.counts.markers.toLocaleString('fa-IR') + ' مکان دارای مختصات، از مجموع ' + catalog.counts.total.toLocaleString('fa-IR') + ' شناسنامه. ' + catalog.counts.missing.toLocaleString('fa-IR') + ' رکورد بدون مختصات معتبر نمایش داده نمی‌شود. برای ۲۳ مورد، نقطه مرجع تقریبی استفاده شده است؛ محل دقیق آن‌ها تأیید نشده.';
       // Stage 03 owns the interactive category controls and counts.
     }).catch(err => {
-      console.error('[RASPEHR Stage 02] Entity data:',err);
-      $('markerStatus').textContent = 'بارگذاری مکان‌های رسپهر موفق نبود: ' + err.message;
+      console.error('[KEYBAN Stage 02] Entity data:',err);
+      $('markerStatus').textContent = 'بارگذاری مکان‌های کی‌بان موفق نبود: ' + err.message;
     });
   }
 
@@ -220,9 +220,9 @@
   };
 
   function reportFailure(err) {
-    console.error('[RASPEHR / 3D]', err);
+    console.error('[KEYBAN / 3D]', err);
     loader.classList.add('is-hidden');
-    $('errorMessage').textContent = 'نمای سه‌بعدی اجرا نشد: ' + (err && err.message ? err.message : 'خطای ناشناخته') + ' — دسترسی به WebGL و فایل‌های اصلی رسپهر را بررسی کنید.';
+    $('errorMessage').textContent = 'نمای سه‌بعدی اجرا نشد: ' + (err && err.message ? err.message : 'خطای ناشناخته') + ' — دسترسی به WebGL و فایل‌های اصلی کی‌بان را بررسی کنید.';
     if(window.RaspehrStage5Child)window.RaspehrStage5Child.fail(err);
     error.hidden = false;
     $('retryBtn').hidden = false;
@@ -247,7 +247,7 @@
     } else if (status.type === 'terrain-ready' || status.type === 'terrain-loading' || status.type === 'terrain-warning' || status.type === 'terrain-off') {
       $('terrainStatus').textContent = status.message || '';
       $('terrainRetry').hidden = status.type !== 'terrain-warning';
-      if (status.type === 'terrain-warning') console.warn('[RASPEHR / Terrain]', status.message);
+      if (status.type === 'terrain-warning') console.warn('[KEYBAN / Terrain]', status.message);
     } else if (status.type === 'context-lost') {
       $('engineStatus').textContent = 'ارتباط گرافیکی قطع شد';
       $('qualityStatus').textContent = status.message;
@@ -260,7 +260,7 @@
     } else if (status.type === 'warning') {
       $('qualityStatus').textContent = status.message || 'هشدار در بارگذاری';
       if (engine && $('quality').value !== engine.options.quality) $('quality').value = engine.options.quality;
-      console.warn('[RASPEHR / 3D]', status.message);
+      console.warn('[KEYBAN / 3D]', status.message);
     }
   }
 
@@ -369,7 +369,7 @@
     engine.ready.then(result => {
       $('quality').disabled = false;
       loader.classList.add('is-hidden');
-      if (result.errors && result.errors.length) console.warn('[RASPEHR / 3D] optional texture warnings:', result.errors);
+      if (result.errors && result.errors.length) console.warn('[KEYBAN / 3D] optional texture warnings:', result.errors);
     }).catch(reportFailure);
     window.addEventListener('pagehide', () => { if(tourController)tourController.dispose(); if(mapNoticeTimer)clearTimeout(mapNoticeTimer); if(localFacility)localFacility.dispose(); if(stage3)stage3.dispose(); if(markers)markers.dispose(); if(engine)engine.dispose(); }, {once:true});
   } catch (err) { reportFailure(err); }

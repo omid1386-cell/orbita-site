@@ -110,7 +110,7 @@
               ]
             },
             {
-              "fa": "سبروس یک ایستگاه مستقل از مرکز کنترل مأموریت ESOC است؛ آنتن و تجهیزات رادیویی در اسپانیا قرار دارند و هماهنگی شبکه و عملیات مأموریت می‌تواند از دارمشتات انجام شود. بنابراین نقش «ایستگاه زمینی» و «مرکز کنترل» را نباید در ORBITA برای یک رکورد یکسان فرض کرد.",
+              "fa": "سبروس یک ایستگاه مستقل از مرکز کنترل مأموریت ESOC است؛ آنتن و تجهیزات رادیویی در اسپانیا قرار دارند و هماهنگی شبکه و عملیات مأموریت می‌تواند از دارمشتات انجام شود. بنابراین نقش «ایستگاه زمینی» و «مرکز کنترل» را نباید در KEYBAN برای یک رکورد یکسان فرض کرد.",
               "en": "Cebreros is a physical antenna site distinct from ESA’s ESOC mission control centre. Its RF hardware is in Spain, while network coordination and mission operations can be based in Darmstadt. The “ground station” and “mission control centre” categories refer to different physical and functional entities.",
               "ar": "سيبريروس موقع هوائي فعلي منفصل عن مركز ESOC للتحكم بالمهمات. تقع معدات التردد الراديوي في إسبانيا، بينما تُنسق عمليات الشبكة من دارمشتات. لذا لا يجوز دمج فئة المحطة الأرضية وفئة مركز التحكم.",
               "heading": {
@@ -360,9 +360,9 @@
         "ar": "SvalSat موقع محطة أرضية تشغله KSAT في سفالبارد، وليس وكالة فضاء مستقلة. وتشير قوائم شبكة ناسا للفضاء القريب وخدمات ESA المكملة إلى شراء خدمات اتصال، وليس إلى امتلاك الوكالتين للمحطة."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -807,9 +807,9 @@
         "ar": "تُعد TrollSat محطة KSAT القطبية في محطة ترول بالقارة القطبية الجنوبية. وتعمل مع شبكة سفالبارد لزيادة فرص الاتصال بالأقمار ذات المدارات القطبية. وفي تحديث نوفمبر 2026، أعلنت KSAT أن الشبكة القطبية المجمعة تحقق 26 مروراً من أصل 28 يومياً؛ وهذا رقم للشبكة وليس لهوائي منفرد."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -1300,9 +1300,9 @@
         "ar": "تقع محطة إسرانج الأرضية على بُعد نحو 40 كيلومتراً خارج كيرونا وفوق الدائرة القطبية. وتدعم أنظمة TT&C مستقلة في النطاق S وهوائيات استقبال في النطاقات S وX وKa مهمات المدار الأرضي المنخفض وجمع البيانات وعمليات الإطلاق والمدار المبكر."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -1720,9 +1720,9 @@
         "ar": "SSC Santiago موقع محطة أرضية في تشيلي تديره جهة ضمن مجموعة SSC. ولا يجوز الخلط بينه وبين الشركة الأم أو منشأة ناسا التاريخية الأخرى في سانتياغو."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -2184,9 +2184,9 @@
         "ar": "يدير مركز WASC في أستراليا الغربية كيان SSC Space Australia. ويضم الموقع هوائيات متحركة متعددة بأقطار تقارب 7.3 إلى 13.5 متراً، ويستخدم نطاقات S وX وKu لدعم TT&C واستقبال البيانات وعمليات الإطلاق والمهمات القمرية."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -2641,9 +2641,9 @@
         "ar": "SSC South Point موقع محطة أرضية على جزيرة هاواي الكبرى ضمن شبكة خدمات SSC، وليس شركة فضائية مستقلة مسجلة قانونياً."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -2735,9 +2735,9 @@
               "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
-              "fa": "دارایی ایستگاه South Point بخشی از شبکه SSC Space است و در ORBITA به صورت site/ground-station، نه شرکت مستقل، مدل می‌شود.",
-              "en": "South Point is an asset within SSC Space's network and is modelled in ORBITA as a ground-station site, not an independent company.",
-              "ar": "ساوث بوينت أصل ضمن شبكة SSC Space ويُمثل في ORBITA بوصفه موقع محطة أرضية، لا شركة مستقلة.",
+              "fa": "دارایی ایستگاه South Point بخشی از شبکه SSC Space است و در KEYBAN به صورت site/ground-station، نه شرکت مستقل، مدل می‌شود.",
+              "en": "South Point is an asset within SSC Space's network and is modelled in KEYBAN as a ground-station site, not an independent company.",
+              "ar": "ساوث بوينت أصل ضمن شبكة SSC Space ويُمثل في KEYBAN بوصفه موقع محطة أرضية، لا شركة مستقلة.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-2d7c5705aecc"
@@ -3212,9 +3212,9 @@
               "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
             },
             {
-              "fa": "در مدل ORBITA باید Wallops Ground Station از Wallops Flight Facility و پایگاه پرتاب تفکیک شود، با رابطه مکانی و تابعیت سازمانی به ناسا.",
-              "en": "ORBITA should distinguish Wallops Ground Station from Wallops Flight Facility and its launch site, while preserving geographic and NASA organisational relationships.",
-              "ar": "ينبغي أن يميز ORBITA محطة والوبس الأرضية عن مرفق والوبس للطيران وموقع إطلاقه، مع الحفاظ على الارتباط الجغرافي والتبعية التنظيمية لناسا.",
+              "fa": "در مدل KEYBAN باید Wallops Ground Station از Wallops Flight Facility و پایگاه پرتاب تفکیک شود، با رابطه مکانی و تابعیت سازمانی به ناسا.",
+              "en": "KEYBAN should distinguish Wallops Ground Station from Wallops Flight Facility and its launch site, while preserving geographic and NASA organisational relationships.",
+              "ar": "ينبغي أن يميز KEYBAN محطة والوبس الأرضية عن مرفق والوبس للطيران وموقع إطلاقه، مع الحفاظ على الارتباط الجغرافي والتبعية التنظيمية لناسا.",
               "kind": "verified_research_supplement",
               "source_ids": [
                 "UPG-e1b94a304da1"
@@ -3542,9 +3542,9 @@
         "ar": "تُعد محطة نيو نورسيا في أستراليا الغربية موقعاً للفضاء العميق ضمن شبكة ESTRACK. وتضم هوائيي DSA-1 وDSA-4 بقطر 35 متراً؛ ودخل DSA-4 العمليات الاسمية في 1 أبريل 2026."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -4088,9 +4088,9 @@
         "ar": "محطة Malargüe التابعة لـESA في الأرجنتين هي الموقع الجغرافي الثالث للفضاء العميق في شبكة الوكالة، وتكمل New Norcia وCebreros. وهي منشأة ضمن ESTRACK وليست وكالة فضاء وطنية مستقلة."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -4552,9 +4552,9 @@
         "ar": "محطة ESA Kiruna ضمن ESTRACK للفضاء القريب تقع في Salmijärvi على بعد نحو 38 كم شرق كيرونا في السويد. وهي منفصلة عن محطة SSC التجارية في Esrange/Kiruna ذات المشغل والموقع المختلفين."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -5017,9 +5017,9 @@
         "ar": "ESA Santa Maria محطة أرضية ضمن ESTRACK في جزيرة سانتا ماريا بجزر الأزور البرتغالية، مخصصة أساساً لقياس بيانات مركبات الإطلاق وتتبع الفضاء القريب. وهي منشأة تشغلها ESA وليست شركة مستقلة أو موقع هوائي فضاء عميق بقطر 35 م."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -5444,9 +5444,9 @@
         "ar": "Goldstone في كاليفورنيا مجمع اتصالات تابع لشبكة ناسا للفضاء العميق ويشغّل بالتعاون مع JPL، وليس وكالة مستقلة أو طبقاً واحداً. وهو أحد ثلاثة مجمعات عالمية لشبكة DSN."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -5921,9 +5921,9 @@
         "ar": "مجمع مدريد لاتصالات الفضاء العميق قرب Robledo de Chavela في إسبانيا منشأة تابعة لشبكة ناسا DSN وتعمل وفق ترتيبات دولية. وهو ليس شركة مستقلة أو هوائياً واحداً."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -6389,9 +6389,9 @@
         "ar": "مجمع Canberra لاتصالات الفضاء العميق هو موقع شبكة DSN التابعة لناسا في Tidbinbilla بأستراليا. وهو منفصل عن محطة Honeysuckle Creek التاريخية، ولا ينبغي نقل جميع مهمات تلك المحطة إلى سجله."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {

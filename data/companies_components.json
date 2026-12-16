@@ -416,8 +416,8 @@
               ]
             },
             {
-              "fa": "شرکت برای برخی محصولات خود سابقه استفاده مداری گزارش می‌کند؛ اما وجود نام «فضایی» در کاتالوگ به معنی پرواز هر مدل نیست. در ORBITA باید میان محصول عرضه‌شده، محصول آزمون‌شده و مدل پروازکرده تفکیک شود و برای سابقه هر مدل، مأموریت میزبان و مدرک اختصاصی ثبت گردد.",
-              "en": "The manufacturer reports on-orbit experience for parts of its portfolio, but the catalog does not prove that every listed variant has flown. ORBITA should distinguish catalog availability, qualification, and model-specific flight use, tying heritage to a named host mission whenever evidence exists.",
+              "fa": "شرکت برای برخی محصولات خود سابقه استفاده مداری گزارش می‌کند؛ اما وجود نام «فضایی» در کاتالوگ به معنی پرواز هر مدل نیست. در KEYBAN باید میان محصول عرضه‌شده، محصول آزمون‌شده و مدل پروازکرده تفکیک شود و برای سابقه هر مدل، مأموریت میزبان و مدرک اختصاصی ثبت گردد.",
+              "en": "The manufacturer reports on-orbit experience for parts of its portfolio, but the catalog does not prove that every listed variant has flown. KEYBAN should distinguish catalog availability, qualification, and model-specific flight use, tying heritage to a named host mission whenever evidence exists.",
               "ar": "تذكر الشركة استخدام بعض منتجاتها في المدار، لكن إدراج طراز في الكتالوج لا يثبت إطلاقه. يجب فصل حالة الإتاحة والاختبار والطيران لكل طراز وربط السجل بمهمة مضيفة محددة عندما تتوفر الأدلة.",
               "heading": {
                 "fa": "الزام اثبات سابقه پرواز",
@@ -1398,9 +1398,9 @@
         "ar": "تأسست ADDNICS في مارس 1998 ويقع مقرها في هاتشيوجي بطوكيو، وهي تطور معدات الراديو والقياس والتحكم والاتصالات للأقمار الصغيرة باستخدام معالجة الإشارات الرقمية. إن إدراجها في دليل المكونات الفضائية الياباني لعام 2025 لا يثبت التراث المداري لجميع طرازاتها، وليست مصنّعاً لحافلة قمر صناعي متكاملة."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -1507,7 +1507,7 @@
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
             },
             {
-              "fa": "در تقسیم‌بندی ORBITA این شرکت سازنده تجهیزات ارتباطات TT&C و سخت‌افزار پشتیبان بخش زمینی است. وجود چند خط محصولات S و X به معنی داشتن یک سامانه کامل مستقل زمینی برای هر مأموریت نیست؛ باید شناسه محصول و مأموریت جدا ثبت شود.",
+              "fa": "در تقسیم‌بندی KEYBAN این شرکت سازنده تجهیزات ارتباطات TT&C و سخت‌افزار پشتیبان بخش زمینی است. وجود چند خط محصولات S و X به معنی داشتن یک سامانه کامل مستقل زمینی برای هر مأموریت نیست؛ باید شناسه محصول و مأموریت جدا ثبت شود.",
               "en": "",
               "ar": "",
               "kind": "identity",
@@ -1682,7 +1682,7 @@
               "editorial_scope": "EN_AR_SECTION_SYNOPSIS_NOT_FULL_CLAIM_PARITY"
             },
             {
-              "fa": "ارتباط با مأموریت‌های REIMEI، PROCYON و HODOYOSHI در سطح فهرست توزیع‌کننده ثبت شده است، نه لزوماً قرارداد مستقیم ADDNICS با متولی مأموریت. برای مدل روابط ORBITA باید نقش «تأمین تجهیزات» با نقش «اپراتور مأموریت» و «تأمین‌کننده ایستگاه زمینی» متفاوت تعریف شود.",
+              "fa": "ارتباط با مأموریت‌های REIMEI، PROCYON و HODOYOSHI در سطح فهرست توزیع‌کننده ثبت شده است، نه لزوماً قرارداد مستقیم ADDNICS با متولی مأموریت. برای مدل روابط KEYBAN باید نقش «تأمین تجهیزات» با نقش «اپراتور مأموریت» و «تأمین‌کننده ایستگاه زمینی» متفاوت تعریف شود.",
               "en": "",
               "ar": "",
               "kind": "operations",
@@ -1826,9 +1826,9 @@
         "ar": "تأسست Alouette Technology Inc. في 29 يونيو 2007 ومقرها ميتاكا بطوكيو. تصمم الرادار ذي الفتحة الاصطناعية ومعالجة الصور الرادارية والأنظمة الفرعية للموجات الدقيقة للتطبيقات الجوية والفضائية المقترحة؛ ونسب التصميم الداخلي التي تذكرها الشركة غير مدققة بصورة مستقلة."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -2204,9 +2204,9 @@
         "ar": "تأسست ArkEdge Space باسم Space Edge Lab في 18 يوليو 2018 واتخذت اسمها الحالي في يناير 2021. يقع مقرها في طوكيو، وتصمم الأقمار الصغيرة وتشغلها وتطور أنظمتها الفرعية وبنيتها الأرضية؛ ولا تجعل جذورها الجامعية منها كياناً قانونياً مطابقاً لمختبر جامعة طوكيو."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -2478,7 +2478,7 @@
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
             },
             {
-              "fa": "شراکت فنی توسعه ADCS با وزارت اقتصاد ژاپن و چند شرکت ژاپنی در اطلاعیه رسمی ذکر شده است. نقش دقیق هر شریک در طراحی، ساخت یا آزمون باید قبل از رسم یال‌های محصول به مؤسسه در ORBITA از مدارک جزئی استخراج شود.",
+              "fa": "شراکت فنی توسعه ADCS با وزارت اقتصاد ژاپن و چند شرکت ژاپنی در اطلاعیه رسمی ذکر شده است. نقش دقیق هر شریک در طراحی، ساخت یا آزمون باید قبل از رسم یال‌های محصول به مؤسسه در KEYBAN از مدارک جزئی استخراج شود.",
               "en": "",
               "ar": "",
               "kind": "operations",
@@ -2624,9 +2624,9 @@
         "ar": "تظهر ArumoTech في معرض ياباني متخصص بالموجات الدقيقة لعام 2025 بعنوان في كيوتو. يشمل نشاطها مكونات الترددات الراديوية والموجات المليمترية والتصميم والاختبار؛ ولم يُثبت بصورة مستقلة تاريخ تأسيسها وشكلها القانوني المسجل الحالي."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -2940,9 +2940,9 @@
         "ar": "AstreX Inc. شركة يابانية مقرها كوبي، تأسست في أكتوبر 2024 وتذكر رأسمال قدره 30 مليون ين. تطور بطاريات الأقمار ووحدات إدارة وتوزيع الطاقة والتصميم الميكانيكي؛ وتختلف جذور خبرة فريقها منذ 2009 عن تاريخ تأسيس الشركة قانونياً."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -3062,7 +3062,7 @@
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
             },
             {
-              "fa": "شرکت می‌گوید ریشه فعالیت فنی گروه همکارش به سال ۲۰۰۹ می‌رسد، اما خود شخصیت حقوقی AstreX متعلق به ۲۰۲۴ است. در صفحه ORBITA باید سابقه تیم پیشین و سابقه شرکت مستقل جدا نوشته شود؛ فهرست مأموریت‌های قبلی معادل پرواز محصول با برند AstreX در آن تاریخ نیست.",
+              "fa": "شرکت می‌گوید ریشه فعالیت فنی گروه همکارش به سال ۲۰۰۹ می‌رسد، اما خود شخصیت حقوقی AstreX متعلق به ۲۰۲۴ است. در صفحه KEYBAN باید سابقه تیم پیشین و سابقه شرکت مستقل جدا نوشته شود؛ فهرست مأموریت‌های قبلی معادل پرواز محصول با برند AstreX در آن تاریخ نیست.",
               "en": "",
               "ar": "",
               "kind": "identity",
@@ -3380,9 +3380,9 @@
         "ar": "تأسست Composite Tailors في اليابان في 24 سبتمبر 2024، ولها مكتب في طوكيو ومختبر تطوير في كوبي. تتخصص في المرايا والتلسكوبات البصرية الخفيفة المصنوعة من ألياف الكربون المقواة بالبوليمر CFRP؛ ولا يجوز عد أبحاث مؤسسيها السابقة سجلاً مدارياً للشركة القانونية الجديدة."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -3758,9 +3758,9 @@
         "ar": "تأسست cosmobloom اليابانية في 24 أبريل 2023، وتطور هياكل فضائية مرنة وقابلة للنشر وهوائيات غشائية وأجهزة للحد من الحطام الفضائي. يعود إرث تحليل الهياكل ببرنامج NEDA إلى أبحاث جامعة نيهون، وليس إلى معدات تجارية طارت باسم الشركة التي تأسست لاحقاً."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -4193,9 +4193,9 @@
         "ar": "تأسست EAGLE Industry في 1 أكتوبر 1964 ومقرها طوكيو، وتصنع موانع التسرب الميكانيكية والمنفاخات المعدنية وأجزاء صناعية متخصصة. وتشمل أعمالها الفضائية موانع تسرب مضخات محركات الصواريخ، لكن لا يجوز عد جميع منتجاتها مكونات للأقمار الصناعية."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -4412,8 +4412,8 @@
           "items": [
             {
               "fa": "",
-              "en": "EAGLE directly manufactures selected Japanese rocket seals and separately distributes tanks, valves and sensors made by other firms. ORBITA must distinguish the manufacturer-of relationship from importer/distributor links.",
-              "ar": "تصنع EAGLE مباشرةً بعض موانع التسرب للصواريخ اليابانية، وتوزع بصورة منفصلة خزانات وصمامات ومستشعرات تنتجها شركات أخرى. يجب في ORBITA التفريق بين علاقة التصنيع وعلاقة الاستيراد أو التوزيع.",
+              "en": "EAGLE directly manufactures selected Japanese rocket seals and separately distributes tanks, valves and sensors made by other firms. KEYBAN must distinguish the manufacturer-of relationship from importer/distributor links.",
+              "ar": "تصنع EAGLE مباشرةً بعض موانع التسرب للصواريخ اليابانية، وتوزع بصورة منفصلة خزانات وصمامات ومستشعرات تنتجها شركات أخرى. يجب في KEYBAN التفريق بين علاقة التصنيع وعلاقة الاستيراد أو التوزيع.",
               "kind": "technical",
               "source_ids": [
                 "SRC-bc61297c4ff4"
@@ -4524,7 +4524,7 @@
     "coordinate_precision": "approximate_city_center",
     "site": "https://www.genesia.com/",
     "en_d": "Tokyo-based GENESIA develops ultraviolet, visible and infrared space optics, including imaging payloads and star trackers. The JAXA industry catalogue reports more than 50 space telescopes used across over 20 satellites/probes; these aggregate claims need mission/model attribution.",
-    "fa_d": "شرکت با ابزارهای تصویربرداری چندطیفی و طیف‌سنجی از فرابنفش عمیق تا فروسرخ گرمایی و نیز ردیاب ستاره شناخته می‌شود. در بانک ORBITA باید فعالیت «اپتیک محموله» را از «ردیاب ستاره به‌عنوان قطعه تعیین وضعیت» جدا کرد، هرچند متعلق به یک شرکت باشد.",
+    "fa_d": "شرکت با ابزارهای تصویربرداری چندطیفی و طیف‌سنجی از فرابنفش عمیق تا فروسرخ گرمایی و نیز ردیاب ستاره شناخته می‌شود. در بانک KEYBAN باید فعالیت «اپتیک محموله» را از «ردیاب ستاره به‌عنوان قطعه تعیین وضعیت» جدا کرد، هرچند متعلق به یک شرکت باشد.",
     "ar_d": "تطور GENESIA ومقرها طوكيو بصريات فضائية في المجالات فوق البنفسجية والمرئية وتحت الحمراء، بما فيها حمولات التصوير ومتتبعات النجوم. ويذكر دليل JAXA الصناعي أكثر من 50 تلسكوباً فضائياً استخدمت في أكثر من 20 قمراً ومسباراً؛ وتحتاج هذه الأرقام الإجمالية إلى ربط كل طراز بمهمته.",
     "org_type_fa": "سازنده قطعات و زیرسامانه‌های فضایی",
     "org_type_en": "Space components and subsystems",
@@ -4537,14 +4537,14 @@
       "schema_version": 3,
       "profile_type": "components",
       "summary": {
-        "fa": "شرکت با ابزارهای تصویربرداری چندطیفی و طیف‌سنجی از فرابنفش عمیق تا فروسرخ گرمایی و نیز ردیاب ستاره شناخته می‌شود. در بانک ORBITA باید فعالیت «اپتیک محموله» را از «ردیاب ستاره به‌عنوان قطعه تعیین وضعیت» جدا کرد، هرچند متعلق به یک شرکت باشد.",
+        "fa": "شرکت با ابزارهای تصویربرداری چندطیفی و طیف‌سنجی از فرابنفش عمیق تا فروسرخ گرمایی و نیز ردیاب ستاره شناخته می‌شود. در بانک KEYBAN باید فعالیت «اپتیک محموله» را از «ردیاب ستاره به‌عنوان قطعه تعیین وضعیت» جدا کرد، هرچند متعلق به یک شرکت باشد.",
         "en": "Tokyo-based GENESIA develops ultraviolet, visible and infrared space optics, including imaging payloads and star trackers. The JAXA industry catalogue reports more than 50 space telescopes used across over 20 satellites/probes; these aggregate claims need mission/model attribution.",
         "ar": "تطور GENESIA ومقرها طوكيو بصريات فضائية في المجالات فوق البنفسجية والمرئية وتحت الحمراء، بما فيها حمولات التصوير ومتتبعات النجوم. ويذكر دليل JAXA الصناعي أكثر من 50 تلسكوباً فضائياً استخدمت في أكثر من 20 قمراً ومسباراً؛ وتحتاج هذه الأرقام الإجمالية إلى ربط كل طراز بمهمته."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -4625,7 +4625,7 @@
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
             },
             {
-              "fa": "شرکت با ابزارهای تصویربرداری چندطیفی و طیف‌سنجی از فرابنفش عمیق تا فروسرخ گرمایی و نیز ردیاب ستاره شناخته می‌شود. در بانک ORBITA باید فعالیت «اپتیک محموله» را از «ردیاب ستاره به‌عنوان قطعه تعیین وضعیت» جدا کرد، هرچند متعلق به یک شرکت باشد.",
+              "fa": "شرکت با ابزارهای تصویربرداری چندطیفی و طیف‌سنجی از فرابنفش عمیق تا فروسرخ گرمایی و نیز ردیاب ستاره شناخته می‌شود. در بانک KEYBAN باید فعالیت «اپتیک محموله» را از «ردیاب ستاره به‌عنوان قطعه تعیین وضعیت» جدا کرد، هرچند متعلق به یک شرکت باشد.",
               "en": "",
               "ar": "",
               "kind": "identity",
@@ -4915,9 +4915,9 @@
         "ar": "NanoBridge Semiconductor شركة يابانية مقرها تسوكوبا، تأسست في 17 سبتمبر 2019 بوصفها شركة منبثقة عن أبحاث NEC. والكيان القانوني الجديد منفصل عن البرنامج البحثي السابق؛ ولا يمكن استنتاج ملكيته الحالية من هذا الأصل وحده."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -5294,9 +5294,9 @@
         "ar": "NEC Space Technologies شركة يابانية للمعدات الفضائية؛ وتذكر بيانات أبريل 2026 عدد 482 موظفاً ورأسمالاً مع الاحتياطيات قدره 7 مليارات ين. يجب تمييز شخصيتها القانونية عن التاريخ الفضائي الأوسع لمجموعة NEC."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -5535,8 +5535,8 @@
           "items": [
             {
               "fa": "",
-              "en": "NEC Space Technologies has been a wholly owned subsidiary of NEC Corporation since 2015. The parent–subsidiary connection must be recorded without collapsing two legal entities into one ORBITA record.",
-              "ar": "NEC Space Technologies شركة تابعة مملوكة بالكامل لـNEC Corporation منذ 2015. ويجب تسجيل علاقة الشركة الأم والتابعة دون دمج الشخصيتين القانونيتين في سجل ORBITA واحد.",
+              "en": "NEC Space Technologies has been a wholly owned subsidiary of NEC Corporation since 2015. The parent–subsidiary connection must be recorded without collapsing two legal entities into one KEYBAN record.",
+              "ar": "NEC Space Technologies شركة تابعة مملوكة بالكامل لـNEC Corporation منذ 2015. ويجب تسجيل علاقة الشركة الأم والتابعة دون دمج الشخصيتين القانونيتين في سجل KEYBAN واحد.",
               "kind": "technical",
               "source_ids": [
                 "UPG-cc11bd03bde5",
@@ -5688,9 +5688,9 @@
         "ar": "تطور arcsec البلجيكية، التي تأسست في 2020 كشركة منبثقة عن جامعة KU Leuven، مستشعرات دقيقة للاتجاه وأنظمة فرعية للتحكم في وضعية المركبات الفضائية. ويقدم ذكرها في مراجعة ناسا للأقمار الصغيرة لعام 2026 سياقاً، لكنه لا يصادق تلقائياً على كل ادعاء أداء تسويقي."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {

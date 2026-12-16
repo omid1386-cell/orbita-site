@@ -347,9 +347,9 @@
         "ar": "مختبر التكامل والاختبار LIT التابع لمعهد INPE هو منشأة حكومية برازيلية لتكامل الأقمار واختبارها بيئياً، وليس شركة مستقلة قانونياً. وينبغي ربطه بالمعهد الأم بوصفه منشأة تابعة."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -442,7 +442,7 @@
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
             },
             {
-              "fa": "LIT تأسیسات سازمان دولتی INPE است؛ در داده ORBITA باید رابطه «facility_of:INPE» تعریف شود و شخصیت حقوقی جداگانه فرض نشود.",
+              "fa": "LIT تأسیسات سازمان دولتی INPE است؛ در داده KEYBAN باید رابطه «facility_of:INPE» تعریف شود و شخصیت حقوقی جداگانه فرض نشود.",
               "en": "",
               "ar": "",
               "kind": "verified_research_supplement",

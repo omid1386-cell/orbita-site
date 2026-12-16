@@ -88,7 +88,7 @@
         "name": "Norwegian aerial mapping",
         "url": "https://www.norgeibilder.no/"
       },
-      "position_limitation": "نقطه رسپهر با محل سکوی مداری جدید در داده ثانویه حدود ۲۶٫۸ کیلومتر تفاوت دارد."
+      "position_limitation": "نقطه کی‌بان با محل سکوی مداری جدید در داده ثانویه حدود ۲۶٫۸ کیلومتر تفاوت دارد."
     },
     {
       "site_id": "arnhem",
@@ -907,7 +907,7 @@
         "name": "Copernicus Sentinel-2 10m",
         "url": "https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-2"
       },
-      "position_limitation": "مختصات سایت رسپهر منطبق با Second Launch Pad (SLP) است، نه کل مرکز.",
+      "position_limitation": "مختصات سایت کی‌بان منطبق با Second Launch Pad (SLP) است، نه کل مرکز.",
       "coordinate_source_url": "https://www.isro.gov.in/launchservices.html",
       "coordinate_role": "launch_pad",
       "source_reviewed_on": "2026-11-25"
@@ -1225,7 +1225,7 @@
         "name": "Copernicus Sentinel-2 10m",
         "url": "https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-2"
       },
-      "position_limitation": "مختصات رسپهر احتمالاً سکوی ۱۰۱ است، نه مرکز کل مجموعه."
+      "position_limitation": "مختصات کی‌بان احتمالاً سکوی ۱۰۱ است، نه مرکز کل مجموعه."
     },
     {
       "site_id": "whalersway",

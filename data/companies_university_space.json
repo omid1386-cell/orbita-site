@@ -99,7 +99,7 @@
               ]
             },
             {
-              "fa": "مرکز فضایی دانشگاه ساری یک واحد پژوهشی و آموزشی است، نه کارخانه تجاری ماهواره. سابقه تاریخی توسعه فناوری‌های ماهواره کوچک به تأسیس SSTL کمک کرد، اما داده‌های استخدام، مالکیت، محصولات تجاری و قراردادهای SSTL باید در شناسنامه شرکت نگهداری شوند. رابطه دانشگاه و شرکت در ORBITA پیوند است، نه ادغام.",
+              "fa": "مرکز فضایی دانشگاه ساری یک واحد پژوهشی و آموزشی است، نه کارخانه تجاری ماهواره. سابقه تاریخی توسعه فناوری‌های ماهواره کوچک به تأسیس SSTL کمک کرد، اما داده‌های استخدام، مالکیت، محصولات تجاری و قراردادهای SSTL باید در شناسنامه شرکت نگهداری شوند. رابطه دانشگاه و شرکت در KEYBAN پیوند است، نه ادغام.",
               "en": "Surrey Space Centre is an academic research and teaching unit, not a commercial satellite factory. Its early small-satellite activity helped give rise to SSTL; however, SSTL contracts, ownership and industrial products belong to the separate company record. The connection is a documented relationship, not a merger.",
               "ar": "مركز ساري وحدة بحث وتعليم، لا مصنع أقمار تجاري. ساهمت أعماله المبكرة في ظهور SSTL، لكن العقود والملكية والمنتجات التجارية تخص سجل الشركة المستقل. والصلة بينهما علاقة موثقة وليست دمجاً للكيانين.",
               "heading": {
@@ -539,7 +539,7 @@
               ]
             },
             {
-              "fa": "VISORS یک پروژه چندمؤسسه‌ای شامل دانشگاه‌های مختلف و مرکز گادرد ناساست. نقش استنفورد در GN&C از نقش سازنده باس، توسعه‌دهنده محموله اپتیکی یا تأمین‌کننده سامانه پرتاب جداست. در ORBITA چنین پیوندهایی باید به‌صورت «مشارکت در مأموریت» ثبت شوند، نه «مالکیت مشترک».",
+              "fa": "VISORS یک پروژه چندمؤسسه‌ای شامل دانشگاه‌های مختلف و مرکز گادرد ناساست. نقش استنفورد در GN&C از نقش سازنده باس، توسعه‌دهنده محموله اپتیکی یا تأمین‌کننده سامانه پرتاب جداست. در KEYBAN چنین پیوندهایی باید به‌صورت «مشارکت در مأموریت» ثبت شوند، نه «مالکیت مشترک».",
               "en": "VISORS brings together universities and NASA Goddard. Stanford’s GN&C work is distinct from the bus provider, optical payload team and launch organization. Such links belong in a mission-contribution graph, not under an invented common-ownership relationship.",
               "ar": "تشارك جامعات عدة ومركز غودارد التابع لناسا في VISORS. ويختلف دور ستانفورد في GN&C عن مورّد المنصة أو مطور البصريات. وينبغي تسجيل العلاقة كمساهمة في مهمة لا كملكية مشتركة مفترضة.",
               "heading": {
@@ -638,9 +638,9 @@
         "ar": "مركز أبحاث الأقمار الصناعية SaRC في جامعة نانيانغ التقنية وحدة أكاديمية سنغافورية لتصميم المركبات وتجميعها واختبارها وتشغيلها، وليس شركة أقمار مستقلة. وبدأ برنامج الأقمار الجامعي قبل إنشاء هذا المركز التنظيمي."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -1039,9 +1039,9 @@
         "ar": "تأسس مختبر Delfi Space Laboratory بجامعة دلفت التقنية في 2022 ضمن كلية هندسة الطيران والفضاء، رغم أن برنامج أقمار Delfi يعود إلى 2004. والمختبر منشأة أكاديمية لا شركة؛ وتنتمي المهمات السابقة إلى البرنامج الجامعي الأوسع."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {

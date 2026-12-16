@@ -190,8 +190,8 @@
               ]
             },
             {
-              "fa": "ESOC در دارمشتات به‌عنوان گره فرماندهی و برنامه‌ریزی عمل می‌کند؛ ایستگاه‌های ESTRACK در نقاط جغرافیایی مختلف تماس رادیویی با فضاپیما را برقرار می‌کنند. همچنین مرکز عملیات شبکه برای تخصیص منابع و پایش ارتباطات نقش دارد. این روابط در ORBITA باید با پیوندهای سازمانی و عملیاتی نشان داده شوند، نه کپی یک شناسنامه برای هر آنتن.",
-              "en": "ESOC is the operational planning and control node in Darmstadt; distributed ESTRACK stations establish the RF links to spacecraft. Network operations coordinate and monitor those resources. ORBITA should represent these functions as linked entities rather than duplicating an identical dossier for every antenna.",
+              "fa": "ESOC در دارمشتات به‌عنوان گره فرماندهی و برنامه‌ریزی عمل می‌کند؛ ایستگاه‌های ESTRACK در نقاط جغرافیایی مختلف تماس رادیویی با فضاپیما را برقرار می‌کنند. همچنین مرکز عملیات شبکه برای تخصیص منابع و پایش ارتباطات نقش دارد. این روابط در KEYBAN باید با پیوندهای سازمانی و عملیاتی نشان داده شوند، نه کپی یک شناسنامه برای هر آنتن.",
+              "en": "ESOC is the operational planning and control node in Darmstadt; distributed ESTRACK stations establish the RF links to spacecraft. Network operations coordinate and monitor those resources. KEYBAN should represent these functions as linked entities rather than duplicating an identical dossier for every antenna.",
               "ar": "يعمل ESOC كعقدة تخطيط وتحكم في دارمشتات، بينما تنشئ محطات ESTRACK المنتشرة روابط التردد الراديوي. وتنسق عمليات الشبكة هذه الموارد. وينبغي تمثيل العلاقة بروابط تشغيلية لا بنسخ سجل واحد لكل هوائي.",
               "heading": {
                 "fa": "تفاوت مرکز کنترل و زیرساخت ارتباط",
@@ -339,9 +339,9 @@
         "ar": "مركز العمليات الفضائية الألماني GSOC في موقع DLR بأوبرفافنهوفن يوفر تشغيل المركبات الفضائية ودعم الرحلات المأهولة. وهو مركز عمليات ضمن مؤسسة وليس شركة مستقلة أو مجموع مختبرات DLR كلها."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {
@@ -773,9 +773,9 @@
         "ar": "مركز التحكم Columbus أو Col-CC منشأة متخصصة لعمليات الوحدة الأوروبية على محطة الفضاء الدولية، تقع ضمن GSOC التابع لـDLR في أوبرفافنهوفن. وهو ليس شركة قانونية مستقلة، ولا تُنسب إليه مهمات GSOC الأخرى."
       },
       "review_scope": {
-        "fa": "نسخه نمایشی پژوهشی ORBITA بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-        "en": "ORBITA research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-        "ar": "نسخة بحثية تجريبية من ORBITA تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
+        "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
+        "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
+        "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
       },
       "sources": [
         {

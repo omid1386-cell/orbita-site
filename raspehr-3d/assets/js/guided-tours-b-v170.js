@@ -1,4 +1,4 @@
-/* RASPEHR B / v1.7.0 — guided tours using only canonical 3D catalog records.
+/* KEYBAN B / v1.7.0 — guided tours using only canonical 3D catalog records.
  * Offline/static; no new locations, coordinates, external requests or dependencies.
  */
 (function(global){
@@ -58,7 +58,7 @@
    const kind=row.kind==='site'?'پایگاه پرتاب':(row.categories||[]).includes('launch')?'بازیگر صنعت پرتاب':'بازیگر صنعت فضایی';
    const place=[row.cityFa||row.city,row.countryFa||row.country].filter(Boolean).join('، ');
    const approx=/approx|representative|reference|city|region|area|تقریبی|مرجع|نماینده|ناحیه/i.test(String(row.precision||'')+' '+String(row.coordinateNote||''));
-   return {kind,place:place||'موقعیت ثبت‌شده در رسپهر',precision:approx?'مختصات با دقت تقریبی':'مختصات ثبت‌شده در رسپهر'};
+   return {kind,place:place||'موقعیت ثبت‌شده در کی‌بان',precision:approx?'مختصات با دقت تقریبی':'مختصات ثبت‌شده در کی‌بان'};
  }
  class GuidedTour{
    constructor(options){
@@ -215,7 +215,7 @@
      if(!running){$('raspehrTourSteps')?.replaceChildren();return;}
      const row=this.steps[this.index],note=makeNote(row);
      const $set=(id,value)=>{const node=$(id);if(node)node.textContent=value;};
-     $set('rsTourHudHeading',ids.find(t=>t.id===this.id)?.title||'تور رسپهر');
+     $set('rsTourHudHeading',ids.find(t=>t.id===this.id)?.title||'تور کی‌بان');
      $set('rsTourHudProgress',nf(this.index+1)+' / '+nf(this.steps.length));
      $set('rsTourHudTitle',row.fa||row.en||'مکان ثبت‌شده');
      $set('rsTourHudMeta',[note.kind,note.place].filter(Boolean).join(' · '));

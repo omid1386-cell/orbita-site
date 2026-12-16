@@ -1,4 +1,4 @@
-/* RASPEHR Launch Site Operations | V2.1.4
+/* KEYBAN Launch Site Operations | V2.1.4
  * Progressive enrichment of existing 79 launch-site dossiers.
  * IMPORTANT: Original data/sites.json remains canonical; this module never
  * infers readiness, site certification, capacity, or existence from blanks.
@@ -14,11 +14,11 @@
   var REPORT_DATE='2026-12-11';
   var labels={
     fa:{title:'مشخصات فنی و عملیاتی پایگاه',eyebrow:'پرونده عملیاتی | بر پایه داده‌های ثبت‌شده',
-      core:'مشخصات ثبت‌شده در رسپهر', operator:'بهره‌بردار ثبت‌شده',pads:'سکوها و مجتمع‌ها',vehicles:'پرتابگرهای مرتبط',orbits:'مدارهای هدف / ثبت‌شده',
+      core:'مشخصات ثبت‌شده در کی‌بان', operator:'بهره‌بردار ثبت‌شده',pads:'سکوها و مجتمع‌ها',vehicles:'پرتابگرهای مرتبط',orbits:'مدارهای هدف / ثبت‌شده',
       first:'نخستین پرتاب ثبت‌شده',status:'وضعیت پایگاه در بانک',features:'زیرساخت‌ها و ظرفیت‌های مستند',coverage:'وضعیت پوشش اطلاعات',
       reviewed:'جزئیات منتخب با منابع مشخص بررسی شده‌اند',pending:'جزئیات عملیاتی نیازمند بررسی منابع مستقل است',
       recorded:'ثبت اولیه در بانک؛ هنوز راستی‌آزمایی فیلدی نشده',inventory:'موارد دارای علامت مثبت در چک‌لیست قدیمی',
-      inventoryNote:'این فهرست فقط بازتاب داده‌های پیشین رسپهر است؛ «ثبت‌شده» به معنی تأیید مستقل، فعالیت فعلی یا آمادگی عملیاتی نیست.',
+      inventoryNote:'این فهرست فقط بازتاب داده‌های پیشین کی‌بان است؛ «ثبت‌شده» به معنی تأیید مستقل، فعالیت فعلی یا آمادگی عملیاتی نیست.',
       noInventory:'در چک‌لیست فعلی مورد تأییدشده‌ای برای نمایش وجود ندارد؛ این به معنی نبود تأسیسات نیست.',
       foot:'وضعیت عملیاتی و تجهیزات ممکن است تغییر کنند. مدارهای هدف، پرتابگرها و وجود تأسیسات، مجوز یا آمادگی پرتاب در زمان حاضر را اثبات نمی‌کنند.',
       source:'منبع اطلاعات',date:'تاریخ بررسی',unknown:'اطلاعات ثبت نشده',more:'بازکردن فهرست اولیه زیرساخت‌ها',
@@ -28,11 +28,11 @@
       statuses:{operational_record:'کاربری مستند',under_construction:'در حال ساخت / توسعه',planned:'برنامه اعلام‌شده',historical:'سابقه تاریخی',testing:'مرکز آزمون',limited:'کاربری محدود'},
       count:'مورد مستند',method:'راهنمای تفسیر اطلاعات',missing:'فیلدهای نامشخص به جای حدس زدن، خالی یا «ثبت نشده» باقی می‌مانند.'},
     en:{title:'Launch-site operations & facilities',eyebrow:'Operational dossier | registered data',
-      core:'Recorded in RASPEHR',operator:'Recorded operator',pads:'Pads & launch complexes',vehicles:'Associated launch vehicles',orbits:'Recorded / target orbits',
+      core:'Recorded in KEYBAN',operator:'Recorded operator',pads:'Pads & launch complexes',vehicles:'Associated launch vehicles',orbits:'Recorded / target orbits',
       first:'Recorded first launch',status:'Site status in catalogue',features:'Source-backed facilities & functions',coverage:'Evidence coverage',
       reviewed:'Selected details checked against identified sources',pending:'Operational details await independent source review',
       recorded:'Legacy catalogue entry — not individually verified',inventory:'Positive entries in legacy facility checklist',
-      inventoryNote:'These are legacy RASPEHR entries, not independent confirmation of current operations, licensing or launch readiness.',
+      inventoryNote:'These are legacy KEYBAN entries, not independent confirmation of current operations, licensing or launch readiness.',
       noInventory:'No confirmed entry to display in the legacy checklist. This does not mean the facilities are absent.',
       foot:'Facilities and operations change. Target orbits, vehicle associations and listed equipment do not establish a live launch license or readiness.',
       source:'Evidence source',date:'Reviewed',unknown:'Not recorded',more:'Show existing facility checklist',
@@ -42,11 +42,11 @@
       statuses:{operational_record:'Documented facility',under_construction:'Under development',planned:'Announced plan',historical:'Historical activity',testing:'Test facility',limited:'Limited scope'},
       count:'documented items',method:'How to read these data',missing:'Unknown values remain unfilled rather than guessed.'},
     ar:{title:'المواصفات التشغيلية ومرافق الإطلاق',eyebrow:'ملف تشغيلي | بيانات مسجلة',
-      core:'البيانات المسجلة في RASPEHR',operator:'المشغل المسجل',pads:'المنصات ومجمعات الإطلاق',vehicles:'مركبات الإطلاق المرتبطة',orbits:'المدارات المسجلة / المستهدفة',
+      core:'البيانات المسجلة في KEYBAN',operator:'المشغل المسجل',pads:'المنصات ومجمعات الإطلاق',vehicles:'مركبات الإطلاق المرتبطة',orbits:'المدارات المسجلة / المستهدفة',
       first:'أول إطلاق مسجل',status:'حالة الموقع في قاعدة البيانات',features:'مرافق ووظائف موثقة بالمصادر',coverage:'تغطية الأدلة',
       reviewed:'تمت مراجعة تفاصيل مختارة وفق مصادر محددة',pending:'التفاصيل التشغيلية بانتظار مراجعة مستقلة',
       recorded:'بيانات قديمة مسجلة، دون تحقق منفصل',inventory:'المرافق المشار إليها في القائمة القديمة',
-      inventoryNote:'هذه بيانات RASPEHR السابقة ولا تؤكد التشغيل الحالي أو الترخيص أو الجاهزية للإطلاق.',
+      inventoryNote:'هذه بيانات KEYBAN السابقة ولا تؤكد التشغيل الحالي أو الترخيص أو الجاهزية للإطلاق.',
       noInventory:'لا توجد عناصر مؤكدة للعرض في القائمة السابقة؛ هذا لا يعني غياب المرافق.',
       foot:'قد تتغير المرافق والعمليات. لا تثبت البيانات المسجلة صلاحية ترخيص الإطلاق أو الجاهزية الحالية.',
       source:'مصدر المعلومات',date:'تاريخ المراجعة',unknown:'غير مسجل',more:'عرض قائمة المرافق السابقة',
