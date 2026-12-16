@@ -4,6 +4,20 @@
   'use strict';
 
   const T = global.THREE;
+  const engineScript = typeof document!=='undefined' && document.currentScript && document.currentScript.src;
+  const idleWork = fn => global.requestIdleCallback ? global.requestIdleCallback(fn,{timeout:1600}) : global.setTimeout(fn,120);
+  let politicalModulePromise;
+  function loadPoliticalModule(){
+    if(global.KeybanPoliticalLayer)return Promise.resolve(global.KeybanPoliticalLayer);
+    if(!politicalModulePromise)politicalModulePromise=new Promise((resolve,reject)=>{
+      const tag=document.createElement('script');
+      tag.src=new URL('keyban-political-v6.js?v=20261216-s6',engineScript||document.baseURI).href;
+      tag.onload=()=>global.KeybanPoliticalLayer?resolve(global.KeybanPoliticalLayer):reject(new Error('Political layer unavailable'));
+      tag.onerror=()=>reject(new Error('Political layer could not load'));
+      document.head.appendChild(tag);
+    });
+    return politicalModulePromise;
+  }
   const DEG = Math.PI / 180;
   const TAU = Math.PI * 2;
   const RADIUS = 1.72;
@@ -230,12 +244,15 @@
 
       const dayFallback = new T.DataTexture(new Uint8Array([19, 59, 92, 255]), 1, 1, T.RGBAFormat);
       const nightFallback = new T.DataTexture(new Uint8Array([1, 5, 10, 255]), 1, 1, T.RGBAFormat);
+      const clearPolitical = new T.DataTexture(new Uint8Array([0,0,0,0]),1,1,T.RGBAFormat);
+      clearPolitical.needsUpdate=true;
       const blackFallback = new T.DataTexture(new Uint8Array([0, 0, 0, 255]), 1, 1, T.RGBAFormat);
       dayFallback.needsUpdate = nightFallback.needsUpdate = blackFallback.needsUpdate = true;
-      this.fallbackTextures = [dayFallback, nightFallback, blackFallback];
+      this.fallbackTextures = [dayFallback, nightFallback, blackFallback, clearPolitical];
 
       this.uniforms = {
         uDay:{value:dayFallback}, uNight:{value:nightFallback},
+        uPolitical:{value:clearPolitical},uPoliticalOn:{value:0},
         uRelief:{value:blackFallback}, uSpecular:{value:blackFallback},
         uSun:{value:new T.Vector3(1,0,0)}, uLighting:{value:1}, uLightMode:{value:1},
         uReliefStrength:{value:QUALITY.balanced.relief}, uSpecularStrength:{value:0.22},
@@ -278,15 +295,15 @@
       this.setQuality(this.perfPolicy.quality, false);
       this.textureLoadingStarted = true;
       this.ready = this.loadImageryStack(this.perfPolicy.quality, true);
-      this.ready.then(() => { if (this.options.terrain && !this.stopped) this.enableTerrain(); }).catch(() => {});
       this.raf = requestAnimationFrame(this.boundAnimate);
     }
 
     createSingleEarthMaterial() {
       return new T.ShaderMaterial({
         uniforms:this.uniforms,
-        vertexShader:`varying vec2 vUvPoint; varying vec3 vWorldNormal; varying vec3 vWorldPosition; varying vec3 vWorldTangent; varying vec3 vWorldBitangent;
+        vertexShader:`varying vec3 vPoliticalDirection; varying vec2 vUvPoint; varying vec3 vWorldNormal; varying vec3 vWorldPosition; varying vec3 vWorldTangent; varying vec3 vWorldBitangent;
           void main(){
+            vPoliticalDirection=position;
             vUvPoint=uv;
             float phi=uv.x*6.28318530718;
             float theta=uv.y*3.14159265359;
@@ -300,6 +317,7 @@
             gl_Position=projectionMatrix*viewMatrix*worldPosition;
           }`,
         fragmentShader:`precision mediump float;
+          uniform sampler2D uPolitical; uniform float uPoliticalOn; varying vec3 vPoliticalDirection;
           uniform sampler2D uDay; uniform sampler2D uNight; uniform sampler2D uRelief; uniform sampler2D uSpecular;
           uniform vec3 uSun; uniform float uLighting; uniform float uLightMode; uniform float uReliefStrength; uniform float uSpecularStrength; uniform vec2 uReliefTexel; uniform float uTwilightStrength;
           varying vec2 vUvPoint; varying vec3 vWorldNormal; varying vec3 vWorldPosition; varying vec3 vWorldTangent; varying vec3 vWorldBitangent;
@@ -327,6 +345,12 @@
             // Subtle dawn/dusk warmth is applied equally to tiled and fallback terrain.
             float dusk=smoothstep(-0.19,-0.02,ndl)*(1.0-smoothstep(0.07,0.31,ndl));
             color+=vec3(0.075,0.034,0.012)*dusk*uTwilightStrength*uLighting*step(0.5,uLightMode)*(1.0-step(1.5,uLightMode)*(1.0-step(2.5,uLightMode)));
+            if(uPoliticalOn>0.5){
+              vec3 direction=normalize(vPoliticalDirection);
+              vec2 politicalUv=vec2(atan(-direction.z,direction.x)/6.28318530718+0.5,asin(clamp(direction.y,-1.0,1.0))/3.14159265359+0.5);
+              vec4 political=texture2D(uPolitical,politicalUv);
+              color=mix(color,political.rgb,political.a);
+            }
             gl_FragColor=vec4(color,1.0);
           }`
       });
@@ -335,6 +359,7 @@
     createEarthTileMaterial() {
       return new T.ShaderMaterial({
         uniforms:{
+          uPolitical:this.uniforms.uPolitical,uPoliticalOn:this.uniforms.uPoliticalOn,
           uDayTile:{value:this.fallbackTextures[0]},
           uNightTile:{value:this.fallbackTextures[1]},
           uRelief:this.uniforms.uRelief,
@@ -347,8 +372,9 @@
           uReliefTexel:this.uniforms.uReliefTexel,
           uTwilightStrength:this.uniforms.uTwilightStrength
         },
-        vertexShader:`varying vec2 vTileUv; varying vec2 vGlobalUv; varying vec3 vWorldNormal; varying vec3 vWorldPosition; varying vec3 vWorldTangent; varying vec3 vWorldBitangent;
+        vertexShader:`varying vec3 vPoliticalDirection; varying vec2 vTileUv; varying vec2 vGlobalUv; varying vec3 vWorldNormal; varying vec3 vWorldPosition; varying vec3 vWorldTangent; varying vec3 vWorldBitangent;
           void main(){
+            vPoliticalDirection=position;
             vTileUv=uv;
             vec3 objectNormal=normalize(position);
             float u=atan(-objectNormal.z,objectNormal.x)/6.28318530718+0.5;
@@ -366,6 +392,7 @@
             gl_Position=projectionMatrix*viewMatrix*worldPosition;
           }`,
         fragmentShader:`precision mediump float;
+          uniform sampler2D uPolitical; uniform float uPoliticalOn; varying vec3 vPoliticalDirection;
           uniform sampler2D uDayTile; uniform sampler2D uNightTile; uniform sampler2D uRelief; uniform sampler2D uSpecular;
           uniform vec3 uSun; uniform float uLighting; uniform float uLightMode; uniform float uReliefStrength; uniform float uSpecularStrength; uniform vec2 uReliefTexel; uniform float uTwilightStrength;
           varying vec2 vTileUv; varying vec2 vGlobalUv; varying vec3 vWorldNormal; varying vec3 vWorldPosition; varying vec3 vWorldTangent; varying vec3 vWorldBitangent;
@@ -393,6 +420,12 @@
             // Subtle dawn/dusk warmth is applied equally to tiled and fallback terrain.
             float dusk=smoothstep(-0.19,-0.02,ndl)*(1.0-smoothstep(0.07,0.31,ndl));
             color+=vec3(0.075,0.034,0.012)*dusk*uTwilightStrength*uLighting*step(0.5,uLightMode)*(1.0-step(1.5,uLightMode)*(1.0-step(2.5,uLightMode)));
+            if(uPoliticalOn>0.5){
+              vec3 direction=normalize(vPoliticalDirection);
+              vec2 politicalUv=vec2(atan(-direction.z,direction.x)/6.28318530718+0.5,asin(clamp(direction.y,-1.0,1.0))/3.14159265359+0.5);
+              vec4 political=texture2D(uPolitical,politicalUv);
+              color=mix(color,political.rgb,political.a);
+            }
             gl_FragColor=vec4(color,1.0);
           }`
       });
@@ -578,7 +611,9 @@
         const descriptors = this.buildLevelDescriptors(level, profile);
         // allSettled for each pair ensures one successful texture isn't leaked
         // when the other texture for that tile fails.
-        const results = await Promise.allSettled(descriptors.map(async desc => {
+        const results = [];
+        let next=0;
+        const loadPair=async desc=>{
           const pair = await Promise.allSettled([
             this.loadOneTexture(`day-${levelId}-${desc.row}-${desc.col}`, desc.day, desc.size, true),
             this.loadOneTexture(`night-${levelId}-${desc.row}-${desc.col}`, desc.night, desc.size, true)
@@ -589,6 +624,14 @@
           pair.forEach(item => { if (item.status === 'fulfilled') this.disposeTexture(item.value); });
           const error = pair.find(item => item.status === 'rejected');
           throw (error ? error.reason : new Error('Incomplete imagery pair'));
+        };
+        const workers=Math.min(descriptors.length,this.perfPolicy.mode==='economy'?2:4);
+        await Promise.all(Array.from({length:workers},async()=>{
+          while(next<descriptors.length&&epoch===this.textureToken&&!this.stopped){
+            const index=next++,desc=descriptors[index];
+            try{results[index]={status:'fulfilled',value:await loadPair(desc)};}
+            catch(reason){results[index]={status:'rejected',reason};}
+          }
         }));
         const entries = [], errors = [];
         results.forEach(result => {
@@ -680,7 +723,7 @@
       const token = ++this.textureToken;
       const profile = QUALITY[level] || QUALITY.balanced;
       this.onStatus({type:'loading', quality:level, message:initial ? 'در حال بارگذاری هرم چندسطحی تصاویر زمین...' : 'در حال بازآرایی هرم چندسطحی تصاویر...'});
-      const errors = await this.loadAuxTextures(profile);
+      const errors = [];
       if (token !== this.textureToken || this.stopped) return {stale:true, loaded:0, errors};
       const targetLevel = getTileLevelForDistance(this.target.distance).id;
       try {
@@ -693,10 +736,24 @@
         // Retain the previous visible level if possible instead of flashing blank.
         if (!this.activeLevel) await this.loadFallbackSurface(profile, token);
       }
+      if(token!==this.textureToken||this.stopped)return {stale:true,loaded:0,errors};
       this.textureQuality = level;
+      if(!this.keybanPrimaryReady){
+        this.keybanPrimaryReady=true;
+        if(global.performance&&performance.mark)performance.mark('keyban-3d-primary-ready');
+        // Optional cartography and terrain do not block the main surface.
+        idleWork(()=>{if(!this.stopped)loadPoliticalModule().then(api=>{if(!this.stopped)this.politicalLayer=api.mount(this);}).catch(err=>console.warn('[KEYBAN S6]',err));});
+        idleWork(()=>{if(this.options.terrain && !this.stopped && this.active)this.enableTerrain();else if(this.options.terrain&&!this.stopped)this.keybanTerrainPending=true;});
+      }
+      // Main imagery is now visible. Optional maps are loaded after the first
+      // surface frame, not before the primary textures.
+      idleWork(()=>{if(token===this.textureToken&&!this.stopped&&this.active)this.loadAuxTextures(profile).then(warnings=>{if(warnings.length)console.warn('[KEYBAN optional imagery]',warnings)}).catch(()=>{});else if(token===this.textureToken&&!this.stopped)this.keybanAuxPending={profile,token};});
       // Adjacent-level prefetch is optional and must never override the visible level.
       const nextLevel = targetLevel === 'z0' ? 'z1' : targetLevel === 'z1' ? 'z2' : null;
-      if (nextLevel && this.perfPolicy.prefetch) this.ensureLevelLoaded(nextLevel, profile, level).catch(() => {});
+      if (nextLevel && this.perfPolicy.prefetch) idleWork(()=>{
+        if(token===this.textureToken&&!this.stopped&&this.active&&this.activeLevel===targetLevel&&!this.controls.size)
+          this.ensureLevelLoaded(nextLevel, profile, level).catch(()=>{});
+      });
       // Keep one-pixel fallback textures alive until dispose() because some
       // inactive ShaderMaterials still reference them.
       const loadedCount = Object.values(this.levelCache).reduce((sum, cache) => sum + (cache && cache.entries ? cache.entries.length * 2 : 0), 0)
@@ -1028,6 +1085,8 @@
         this.fpsTime = this.lastTime;
         this.frameCount = 0;
         this.resize();
+        if(this.keybanAuxPending){const pending=this.keybanAuxPending;this.keybanAuxPending=null;if(pending.token===this.textureToken)this.loadAuxTextures(pending.profile).catch(()=>{});}
+        if(this.keybanTerrainPending){this.keybanTerrainPending=false;if(this.options.terrain)this.enableTerrain();}
         if (!document.hidden && !this.contextLost && !this.raf)
           this.raf = requestAnimationFrame(this.boundAnimate);
       }
@@ -1153,6 +1212,7 @@
       }
       const drawStart=performance.now();
       this.renderer.render(this.scene, this.camera);
+      if(this.activeLevel&&!this.keybanFirstFrame){this.keybanFirstFrame=true;if(global.performance&&performance.mark)performance.mark('keyban-3d-first-surface-frame');}
       const drawMs=Math.max(0,performance.now()-drawStart);
       this.renderTiming.total+=drawMs;
       this.renderTiming.max=Math.max(this.renderTiming.max,drawMs);
@@ -1206,6 +1266,7 @@
       Object.values(this.levelCache).forEach(cache => cache && cache.entries && this.disposeLevelEntries(cache.entries));
       this.flushRetiredTextures();
       if (this.ownedFallback) { this.disposeTexture(this.ownedFallback.day); this.disposeTexture(this.ownedFallback.night); }
+      if(this.politicalLayer)this.politicalLayer.dispose();
       this.fallbackTextures.forEach(texture => texture.dispose());
       this.renderer.dispose();
       this.renderer.domElement.remove();

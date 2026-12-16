@@ -10,7 +10,7 @@
   var root = new URL('../../', scriptUrl);
   var three = location.pathname.indexOf(new URL('raspehr-3d/', root).pathname) === 0;
   var embedded = !!window.RASPEHR_PROFILE_EMBEDDED;
-  var version = '?v=20261216-keyban-merged';
+  var version = '?v=20261216-keyban-s11b';
   var phrases = {
   "این فهرست از داده‌های فعلی رسپهر ساخته شده و شامل سایت‌های غیرفعال یا برنامه‌ریزی‌شده نیز هست؛ منابعِ شناسنامه تأیید همه تجهیزات نیستند.": "این فهرست از داده‌های فعلی کی‌بان ساخته شده و شامل سایت‌های غیرفعال یا برنامه‌ریزی‌شده نیز هست؛ منابعِ شناسنامه تأیید همه تجهیزات نیستند.",
   "Built from current RASPEHR data, including inactive or planned launch sites; dossier sources do not verify every listed component.": "Built from current KEYBAN data, including inactive or planned launch sites; dossier sources do not verify every listed component.",
@@ -153,7 +153,8 @@
       if(!scheduled){scheduled=true;requestAnimationFrame(flush);}
     }).observe(document.body,{childList:true,subtree:true,characterData:true});
     if(!three && !embedded)new MutationObserver(localizeNav).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
-    if(embedded)return; // legacy profile-only iframe keeps original isolated resource set.
+    if(!three){css('assets/css/keyban-mobile-v3.css');js('assets/js/keyban-mobile-v3.js');}
+    if(embedded)return; // profile-only iframe receives only the mobile dossier patch.
     if(three) {
       css('raspehr-3d/assets/css/raspehr-i18n-3d-step1.css');
       css('raspehr-3d/assets/css/raspehr-dossier-expand-step1.css');
@@ -161,6 +162,16 @@
     } else {
       css('assets/css/raspehr-dossier-expand-step1.css');
       css('assets/css/raspehr-wayback-stage5.css');
+      css('assets/css/keyban-research-v45.css');
+      js('assets/js/keyban-research-v45.js');
+      css('assets/css/keyban-guide-v7.css');
+      js('assets/js/keyban-guide-v7.js');
+      css('assets/css/keyban-tour-v7.css');
+      js('assets/js/keyban-tour-v7.js');
+      css('assets/css/keyban-financial-v9.css');
+      js('assets/js/keyban-financial-v9.js');
+      css('assets/css/keyban-mission-partners-v8.css');
+      js('assets/js/keyban-mission-partners-v8.js');
       // K4 must already exist in the current site. Do not replace its settings or API key.
       js('assets/js/raspehr-i18n-bridge-step1.js').then(function(){return js('assets/js/raspehr-dossier-expand-step1.js');}).then(function(){return js('assets/js/raspehr-wayback-stage5-config.js');}).then(function(){return js('assets/js/raspehr-wayback-stage5.js');});
       registerFrame();

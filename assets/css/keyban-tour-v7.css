@@ -1,0 +1,16 @@
+.keyban-tour-replay{font:inherit;font-weight:650;min-height:44px;background:var(--panel-solid,#172a3c);color:var(--text,#e6eef7);border:1px solid var(--accent,#2bbbc5);border-radius:8px;padding:8px 12px;max-width:100%;white-space:normal}
+.keyban-tour[open]{position:fixed;inset:0!important;margin:0!important;padding:0!important;border:0!important;width:100vw!important;height:100dvh!important;max-width:none!important;max-height:none!important;background:transparent!important;color:var(--text,#e6eef7);overflow:hidden!important}
+.keyban-tour::backdrop{background:rgba(0,0,0,.20)}
+.keyban-tour-spot{position:absolute;box-sizing:border-box;border:2px solid #ebb40f;border-radius:10px;box-shadow:0 0 0 200vmax rgba(0,0,0,.70);pointer-events:none}
+.keyban-tour-spot[hidden]{display:none}
+.keyban-tour-card{position:absolute;box-sizing:border-box;width:min(380px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow-y:auto;border:1px solid #ebb40f;border-radius:13px;background:var(--panel-solid,#172a3c);color:var(--text,#e6eef7);padding:16px;box-shadow:0 12px 40px rgba(0,0,0,.5);line-height:1.75;overflow-wrap:anywhere}
+.keyban-tour-card h2{font-size:1.1rem;margin:6px 0}
+.keyban-tour-card p{font-size:.92rem;margin:0 0 14px}
+.keyban-tour-progress{color:var(--muted,#b2c4d2)}
+.keyban-tour-actions{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.keyban-tour-actions button{font:inherit;min-height:42px;padding:6px 13px;border:1px solid #50667a;border-radius:8px;color:inherit;background:transparent;cursor:pointer}
+.keyban-tour-actions .keyban-tour-next{background:#ebb40f;color:#14202b;border-color:#ebb40f;font-weight:700}
+.keyban-tour-actions .keyban-tour-exit{margin-inline-start:auto}
+.keyban-tour-actions button:disabled{opacity:.45}
+.keyban-tour-actions button:focus-visible,.keyban-tour-replay:focus-visible{outline:2px solid #2bbbc5;outline-offset:3px}
+@supports not (height:100dvh){.keyban-tour[open]{height:100vh!important}.keyban-tour-card{max-height:calc(100vh - 24px)}}

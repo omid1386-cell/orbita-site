@@ -1,0 +1,10 @@
+/* S7: prominent guide control and practical walkthroughs. */
+#siteGuideBtn.keyban-guide-prominent{order:-10;flex-shrink:0;min-inline-size:44px;min-block-size:44px;padding-inline:10px;border:1px solid var(--accent,#2bbbc5);color:var(--text,#e6eef7);background:var(--panel-solid,var(--panel,#172a3c));gap:6px;border-radius:10px}
+#siteGuideBtn.keyban-guide-prominent svg{width:24px;height:24px;flex-shrink:0;color:var(--accent,#42d1da)}
+#siteGuideBtn.keyban-guide-prominent .guide-trigger-label{font-weight:700}
+#siteGuideBtn.keyban-guide-prominent:focus-visible{outline:2px solid var(--accent,#42d1da);outline-offset:3px}
+.keyban-guide-steps{padding-inline-start:1.55em;margin:0;line-height:1.75;overflow-wrap:anywhere}
+.keyban-guide-steps li+li{margin-block-start:.55em}
+.keyban-guide-topic .site-guide-topic-actions button{min-block-size:44px;white-space:normal}
+@media(min-width:480px){#siteGuideBtn.keyban-guide-prominent .guide-trigger-label{display:inline}}
+@media(max-width:479px){#siteGuideBtn.keyban-guide-prominent{padding-inline:7px;min-inline-size:42px;min-block-size:42px}#siteGuideBtn.keyban-guide-prominent .guide-trigger-label{display:none}}

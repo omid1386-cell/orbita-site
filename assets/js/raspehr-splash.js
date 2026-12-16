@@ -6,7 +6,7 @@
   function compat() {
     if(window.KEYBAN_UI_COMPAT_LOADED || document.querySelector('script[data-keyban-compat]'))return;
     if(!current||!current.src)return;
-    var tag=document.createElement('script');tag.src=new URL('keyban-ui-compat.js?v=20261216-keyban-merged',current.src).href;
+    var tag=document.createElement('script');tag.src=new URL('keyban-ui-compat.js?v=20261216-keyban-s11b',current.src).href;
     tag.setAttribute('data-keyban-compat','1');document.head.appendChild(tag);
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',compat,{once:true});else compat();

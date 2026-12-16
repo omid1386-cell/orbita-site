@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-16",
+  "coverage": "selected_scientific_missions",
+  "missions": {
+    "mission:jwst": {
+      "source": {
+        "url": "https://science.nasa.gov/wp-content/uploads/2024/08/webbmediakit.pdf#page=20",
+        "title": "NASA — Webb launch media kit, international collaboration"
+      },
+      "roles": [
+        {
+          "partner": "NASA",
+          "fa": "مسئولیت کلی مأموریت و مدیریت پروژه",
+          "en": "Overall mission responsibility and project management",
+          "ar": "المسؤولية العامة للمهمة وإدارة المشروع"
+        },
+        {
+          "partner": "ESA",
+          "fa": "تأمین طیف‌سنج NIRSpec و مشارکت در ابزار MIRI",
+          "en": "NIRSpec spectrograph and contribution to MIRI",
+          "ar": "توفير مطياف NIRSpec والمساهمة في MIRI"
+        },
+        {
+          "partner": "CSA",
+          "fa": "تأمین حسگر هدایت دقیق FGS و ابزار علمی NIRISS",
+          "en": "FGS fine-guidance sensor and NIRISS scientific instrument",
+          "ar": "توفير مستشعر التوجيه الدقيق FGS والأداة العلمية NIRISS"
+        }
+      ]
+    },
+    "mission:hubble": {
+      "source": {
+        "url": "https://science.nasa.gov/mission/hubble/team/",
+        "title": "NASA — Hubble Team"
+      },
+      "roles": [
+        {
+          "partner": "NASA",
+          "fa": "مدیریت پروژه و عملیات علمی و پشتیبانی مأموریت",
+          "en": "Project management, operations and mission support",
+          "ar": "إدارة المشروع والعمليات ودعم المهمة"
+        },
+        {
+          "partner": "ESA",
+          "fa": "مشارکت در تأمین ابزارها و پنل‌های خورشیدی و پشتیبانی علمی",
+          "en": "Contribution of instruments, solar panels and science support",
+          "ar": "المساهمة بالأدوات والألواح الشمسية والدعم العلمي"
+        }
+      ]
+    },
+    "mission:bepicolombo": {
+      "source": {
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-factsheet",
+        "title": "ESA — BepiColombo factsheet"
+      },
+      "roles": [
+        {
+          "partner": "ESA",
+          "fa": "تأمین مدارگرد سیاره‌ای عطارد (MPO) و ماژول انتقال",
+          "en": "Mercury Planetary Orbiter (MPO) and transfer module",
+          "ar": "توفير المركبة المدارية الكوكبية لعطارد MPO ووحدة النقل"
+        },
+        {
+          "partner": "JAXA",
+          "fa": "تأمین مدارگرد علمی مغناطیس‌سپهر عطارد (Mio)",
+          "en": "Mio scientific magnetospheric orbiter",
+          "ar": "توفير المركبة المدارية العلمية Mio لدراسة الغلاف المغناطيسي"
+        }
+      ]
+    },
+    "mission:solarorbiter": {
+      "source": {
+        "url": "https://www.esa.int/ga/articles/about-us/directorates/science/solar-orbiter/solar-orbiter-factsheet",
+        "title": "ESA — Solar Orbiter factsheet"
+      },
+      "roles": [
+        {
+          "partner": "ESA",
+          "fa": "هدایت مأموریت علمی مطالعه خورشید",
+          "en": "Leadership of the solar science mission",
+          "ar": "قيادة مهمة دراسة الشمس العلمية"
+        },
+        {
+          "partner": "NASA",
+          "fa": "مشارکت علمی از جمله تأمین ابزار تصویربرداری SoloHI و حسگر HIS",
+          "en": "Science contributions including SoloHI imaging and the HIS sensor",
+          "ar": "مساهمات علمية تشمل أداة التصوير SoloHI ومستشعر HIS",
+          "source": {
+            "url": "https://science.nasa.gov/wp-content/uploads/2023/04/Oct_1_1_FOX_20191001_HPAC_final.pdf#page=23",
+            "title": "NASA — Solar Orbiter collaboration, p. 23"
+          }
+        }
+      ]
+    },
+    "mission:euclid": {
+      "source": {
+        "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/esa-s-euclid-celebrates-first-science-with-sparkling-cosmic-views",
+        "title": "ESA — Euclid science mission"
+      },
+      "roles": [
+        {
+          "partner": "ESA",
+          "fa": "توسعه و بهره‌برداری مأموریت فضایی",
+          "en": "Mission development and operations",
+          "ar": "تطوير المهمة وتشغيلها"
+        },
+        {
+          "partner": "NASA",
+          "fa": "تأمین آشکارسازهای ابزار علمی NISP",
+          "en": "Detectors for the NISP science instrument",
+          "ar": "توفير كواشف الأداة العلمية NISP"
+        }
+      ]
+    },
+    "mission:nisar": {
+      "source": {
+        "url": "https://science.nasa.gov/mission/nisar/isro-partnership/",
+        "title": "NASA — NASA/ISRO partnership"
+      },
+      "roles": [
+        {
+          "partner": "NASA",
+          "fa": "مشارکت در مأموریت مشترک علمی رصد تغییرات سطح زمین",
+          "en": "Joint Earth-science mission participation",
+          "ar": "المشاركة في المهمة العلمية المشتركة لرصد تغيرات سطح الأرض"
+        },
+        {
+          "partner": "ISRO",
+          "fa": "مشارکت در تعیین اهداف علمی و توسعه مأموریت مشترک رصد زمین",
+          "en": "Joint mission development and science priorities",
+          "ar": "المشاركة في تطوير المهمة المشتركة وتحديد أولوياتها العلمية"
+        }
+      ]
+    },
+    "mission:newhorizons": {
+      "source": {
+        "url": "https://science.nasa.gov/mission/new-horizons/",
+        "title": "NASA — New Horizons mission overview"
+      },
+      "roles": [
+        {
+          "partner": "NASA",
+          "fa": "مسئولیت برنامه علمی کاوش پلوتو و کمربند کویپر",
+          "en": "Scientific program for exploring Pluto and the Kuiper Belt",
+          "ar": "مسؤولية البرنامج العلمي لاستكشاف بلوتو وحزام كايبر"
+        },
+        {
+          "partner": "Johns Hopkins APL",
+          "fa": "مشارکت در طراحی و مدیریت مأموریت",
+          "en": "Participation in mission design and management",
+          "ar": "المشاركة في تصميم المهمة وإدارتها"
+        }
+      ]
+    },
+    "mission:juno": {
+      "source": {
+        "url": "https://science.nasa.gov/mission/juno/",
+        "title": "NASA — Juno mission overview"
+      },
+      "roles": [
+        {
+          "partner": "NASA / JPL",
+          "fa": "مدیریت مأموریت علمی مشتری برای برنامه نیوفرانتیرز",
+          "en": "Management of the Jupiter science mission under New Frontiers",
+          "ar": "إدارة مهمة دراسة المشتري ضمن برنامج نيو فرونتيرز"
+        },
+        {
+          "partner": "Southwest Research Institute (SwRI)",
+          "fa": "هدایت پژوهش علمی مأموریت از طریق پژوهشگر اصلی",
+          "en": "Scientific investigation leadership through the principal investigator",
+          "ar": "قيادة البحث العلمي من خلال الباحث الرئيسي"
+        },
+        {
+          "partner": "Lockheed Martin Space",
+          "fa": "ساخت فضاپیمای پژوهشی",
+          "en": "Construction of the scientific spacecraft",
+          "ar": "بناء المركبة الفضائية العلمية"
+        }
+      ]
+    },
+    "mission:parker": {
+      "source": {
+        "url": "https://science.nasa.gov/svs/cutting-edge-heat-shield-installed-on-nasas-parker-solar-probe/",
+        "title": "NASA — Parker Solar Probe project collaboration"
+      },
+      "roles": [
+        {
+          "partner": "NASA",
+          "fa": "مسئولیت برنامه علمی مطالعه خورشید و محیط پیرامون آن",
+          "en": "Scientific program responsibility for studying the Sun and its environment",
+          "ar": "مسؤولية البرنامج العلمي لدراسة الشمس وبيئتها"
+        },
+        {
+          "partner": "Johns Hopkins APL",
+          "fa": "مدیریت پروژه برای ناسا و طراحی و ساخت فضاپیما",
+          "en": "Project management for NASA and spacecraft design and construction",
+          "ar": "إدارة المشروع لصالح ناسا وتصميم المركبة وبناؤها"
+        }
+      ]
+    },
+    "mission:juice": {
+      "source": {
+        "url": "https://www.esa.int/ga/articles/about-us/directorates/science/juice/juice-factsheet",
+        "title": "ESA — Juice factsheet"
+      },
+      "roles": [
+        {
+          "partner": "ESA",
+          "fa": "هدایت مأموریت کاوش علمی قمرهای یخی مشتری",
+          "en": "Leadership of the scientific exploration of Jupiter’s icy moons",
+          "ar": "قيادة الاستكشاف العلمي لأقمار المشتري الجليدية"
+        },
+        {
+          "partner": "NASA",
+          "fa": "تأمین طیف‌سنج فرابنفش و مشارکت در ابزارهای علمی اروپایی",
+          "en": "Ultraviolet spectrograph and contributions to European scientific instruments",
+          "ar": "توفير مطياف الأشعة فوق البنفسجية والمساهمة في الأدوات العلمية الأوروبية"
+        },
+        {
+          "partner": "JAXA",
+          "fa": "مشارکت سخت‌افزاری در چند ابزار علمی",
+          "en": "Hardware contributions to several scientific instruments",
+          "ar": "المساهمة بمكونات عدد من الأدوات العلمية"
+        }
+      ]
+    },
+    "mission:psyche": {
+      "source": {
+        "url": "https://science.nasa.gov/mission/psyche/meet-the-psyche-team/",
+        "title": "NASA — Meet the Psyche team"
+      },
+      "roles": [
+        {
+          "partner": "Arizona State University (ASU)",
+          "fa": "مدیریت ارتباطات علمی و مرکز داده‌های علمی مأموریت",
+          "en": "Management of outreach and the science data center",
+          "ar": "إدارة التواصل العلمي ومركز البيانات العلمية"
+        },
+        {
+          "partner": "NASA / JPL",
+          "fa": "مدیریت پروژه مأموریت پژوهشی سیارک سایکی",
+          "en": "Project management of the Psyche asteroid science mission",
+          "ar": "إدارة مشروع المهمة العلمية إلى الكويكب سايكي",
+          "source": {
+            "url": "https://science.nasa.gov/resource/nasas-psyche-mission-to-an-asteroid-official-nasa-trailer/",
+            "title": "NASA — official Psyche mission trailer (project management)"
+          }
+        }
+      ]
+    },
+    "mission:spherex": {
+      "source": {
+        "url": "https://science.nasa.gov/photojournal/spherex-team-at-caltech/",
+        "title": "NASA — SPHEREx team"
+      },
+      "roles": [
+        {
+          "partner": "NASA / JPL",
+          "fa": "مدیریت مأموریت رصدخانه برای بخش اخترفیزیک ناسا",
+          "en": "Observatory mission management for NASA astrophysics",
+          "ar": "إدارة مهمة المرصد لصالح قسم الفيزياء الفلكية في ناسا"
+        },
+        {
+          "partner": "Caltech / IPAC",
+          "fa": "پردازش و بایگانی داده‌های علمی",
+          "en": "Science data processing and archiving",
+          "ar": "معالجة البيانات العلمية وأرشفتها"
+        },
+        {
+          "partner": "BAE Systems",
+          "fa": "ساخت تلسکوپ و بدنه فضاپیمای رصدخانه",
+          "en": "Construction of the telescope and observatory spacecraft bus",
+          "ar": "بناء التلسكوب ومنصة المركبة الفضائية للمرصد"
+        }
+      ]
+    },
+    "mission:lisa": {
+      "source": {
+        "url": "https://science.nasa.gov/missions/lisa/nasa-advances-lisa-mission-contributions-with-new-test-telescope/",
+        "title": "NASA — LISA mission contributions"
+      },
+      "roles": [
+        {
+          "partner": "ESA",
+          "fa": "هدایت مأموریت برنامه‌ریزی‌شده رصد امواج گرانشی",
+          "en": "Leadership of the planned gravitational-wave observatory",
+          "ar": "قيادة مهمة مرصد موجات الجاذبية المخطط لها"
+        },
+        {
+          "partner": "NASA",
+          "fa": "مشارکت برنامه‌ریزی‌شده در تأمین تلسکوپ‌ها و پشتیبانی علمی و مهندسی",
+          "en": "Planned contribution of telescopes and scientific and engineering support",
+          "ar": "المساهمة المخطط لها بالتلسكوبات والدعم العلمي والهندسي"
+        }
+      ]
+    },
+    "mission:exomars": {
+      "source": {
+        "url": "https://www.esa.int/Newsroom/Press_Releases/ESA_and_NASA_join_forces_to_land_Europe_s_rover_on_Mars",
+        "title": "ESA — ESA and NASA Rosalind Franklin agreement"
+      },
+      "roles": [
+        {
+          "partner": "ESA",
+          "fa": "هدایت مأموریت برنامه‌ریزی‌شده مریخ‌نورد روزالیند فرانکلین",
+          "en": "Leadership of the planned Rosalind Franklin rover mission",
+          "ar": "قيادة المهمة المخطط لها لمركبة روزاليند فرانكلين الجوالة"
+        },
+        {
+          "partner": "NASA",
+          "fa": "مشارکت برنامه‌ریزی‌شده در تأمین خدمات و تجهیزات مأموریت طبق توافق ۲۰۲۴",
+          "en": "Planned mission service and hardware support under the 2024 agreement",
+          "ar": "دعم مخطط لخدمات ومعدات المهمة وفق اتفاق عام 2024"
+        }
+      ]
+    }
+  }
+}

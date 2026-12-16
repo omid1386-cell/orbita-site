@@ -1,0 +1,18 @@
+.keyban-financial{min-width:0;margin-block:12px;border:1px solid var(--line,#50667a);border-radius:10px;padding:10px;overflow-wrap:anywhere}
+.keyban-financial-toggle{font:inherit;font-weight:650;min-height:44px;width:100%;border:1px solid var(--accent,#2bbbc5);border-radius:8px;background:var(--panel-solid,#172a3c);color:var(--text,#e6eef7);cursor:pointer}
+#keyban-financial-panel[hidden]{display:none}
+#keyban-financial-panel h3{margin-block:14px 6px}
+.keyban-financial-note{font-size:.84rem;line-height:1.75;color:var(--muted,#a9bed1);margin-block:8px}
+.keyban-financial-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:7px;min-width:0}
+.keyban-financial-filters label{display:flex;flex-direction:column;gap:4px;min-width:0;font-size:.85rem}
+.keyban-financial-filters select{font:inherit;min-height:40px;width:100%;max-width:100%;min-width:0;color:var(--text,#e6eef7);background:var(--panel-solid,#172a3c);border:1px solid var(--line,#50667a);border-radius:7px;padding:5px}
+.keyban-financial-list{list-style:none;padding:0;display:grid;gap:12px;margin:6px 0}
+.keyban-financial-list li{min-width:0;border-bottom:1px solid var(--line,#50667a);padding-bottom:10px}
+.keyban-financial-row{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;flex-wrap:wrap}
+.keyban-financial-amount{font-weight:700;white-space:normal}
+.keyban-financial-track{position:relative;direction:ltr;height:13px;border-radius:4px;background:rgba(127,127,127,.15);margin:7px 0;overflow:hidden}
+.keyban-financial-track i{position:absolute;height:100%;width:1px;background:currentColor;opacity:.5}
+.keyban-financial-bar{position:absolute;height:100%;background:#167f91;border-radius:3px}
+.keyban-financial-list small,.keyban-financial-list a{display:block;font-size:.79rem;line-height:1.65}
+.keyban-financial-list a{color:var(--accent,#42b7c5)}
+@media(max-width:760px){.keyban-financial-filters select{font-size:16px}}

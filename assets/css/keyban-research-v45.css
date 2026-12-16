@@ -1,0 +1,15 @@
+/* KEYBAN S4/S5; isolated styles, no layout changes elsewhere */
+.keyban-r45-help{box-sizing:border-box;grid-column:1/-1;min-width:0;margin:6px 0 0;padding:10px 12px;border:1px solid var(--line,#50667a);border-inline-start:3px solid var(--accent,#2bbbc5);border-radius:8px;background:var(--panel-solid,var(--panel,#172a3c));color:var(--text,#e6eef7);font-size:.875rem;line-height:1.75;overflow-wrap:anywhere}
+.keyban-r45-help strong{display:block;color:var(--accent,#42d1da);margin-bottom:3px}
+.keyban-r45-return,.keyban-r45-button{font:inherit;cursor:pointer;color:var(--text,#e6eef7);background:var(--panel-solid,var(--panel,#172a3c));border:1px solid var(--line,#50667a);border-radius:8px;padding:8px 12px;min-height:40px}
+.keyban-r45-return{margin:8px;display:inline-flex;align-items:center;gap:6px}
+.keyban-r45-ticker{cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.keyban-r45-ticker:focus-visible,.keyban-r45-button:focus-visible,.keyban-r45-return:focus-visible{outline:2px solid var(--accent,#42d1da);outline-offset:3px}
+.keyban-r45-dialog{box-sizing:border-box;width:min(92vw,480px);max-height:85dvh;overflow:auto;background:var(--panel-solid,var(--panel,#172a3c));color:var(--text,#e6eef7);border:1px solid var(--line,#50667a);border-radius:14px;padding:18px;line-height:1.65}
+.keyban-r45-dialog::backdrop{background:rgba(0,0,0,.62)}
+.keyban-r45-dialog h2{font-size:1.1rem;margin:0 0 12px;overflow-wrap:anywhere}
+.keyban-r45-dialog dl{margin:0 0 12px;display:grid;grid-template-columns:minmax(90px,auto) minmax(0,1fr);gap:8px}
+.keyban-r45-dialog dt{color:var(--muted,#a9bed1)}.keyban-r45-dialog dd{margin:0;overflow-wrap:anywhere}
+.keyban-r45-actions{display:flex;flex-wrap:wrap;gap:8px}
+.keyban-r45-actions a{display:inline-flex;align-items:center;text-decoration:none}
+.keyban-r45-dialog p{font-size:.85rem;line-height:1.7;color:var(--muted,#a9bed1)}

@@ -1198,7 +1198,7 @@
     var status = $("#siteGuideResultsStatus"), topicsHeading = $("#siteGuideTopicsTitle");
     if (!trigger || !dialog || !close || typeof dialog.showModal !== "function") return;
 
-    var topicEls = $$("[data-guide-topic]");
+    // S7 guide topics may be registered after the original shell boots.
     function teaserFor(topic) {
       var copy = topic.querySelector(".site-guide-copy"), text = copy ? copy.textContent.trim().replace(/\s+/g, " ") : "";
       if (!text) return "";
@@ -1213,7 +1213,7 @@
       var raw = search.value || "", query = guideSearchNormalize(raw);
       var words = query ? query.split(/\s+/).filter(Boolean) : [];
       var active = words.length > 0, matchCount = 0;
-      topicEls.forEach(function (topic) {
+      $$("[data-guide-topic]").forEach(function (topic) {
         var title = topic.querySelector("summary");
         var teaser = topic.querySelector("[data-guide-teaser]");
         var copy = topic.querySelector(".site-guide-copy");
@@ -4257,6 +4257,12 @@
     }
     if (loc) loc.textContent = siteName || "";
     if (date) date.textContent = landingDateLabel(next);
+    window.KEYBAN_EVENT_DETAILS = window.KEYBAN_EVENT_DETAILS || {};
+    window.KEYBAN_EVENT_DETAILS.landing = {
+      name: mission || recoveryUi("فرود برنامه‌ریزی‌شده", "Planned landing", "هبوط مخطط"),
+      provider: siteName || "", date: landingDateLabel(next), status: landingStatusLabel(row),
+      exact: !!next.info.exact, source: row.source_url || row.calendar_url || "", video: row.stream_url || ""
+    };
     if (status) {
       status.textContent = landingStatusLabel(row);
       status.classList.toggle("pending", String(row.status || "").toLowerCase() === "tbc");
@@ -11680,6 +11686,11 @@
 
   function showLnch(l) {
     LNCH = l;
+    window.KEYBAN_EVENT_DETAILS = window.KEYBAN_EVENT_DETAILS || {};
+    window.KEYBAN_EVENT_DETAILS.launch = {
+      name: l.name || "", provider: l.prov || "", epoch: l.net, exact: !!l.exact,
+      status: l.status || "", source: l.source || "", video: l.video || ""
+    };
     var bar = $("#lnchBar"); if (!bar) return;
     $("#lnchName").textContent = l.name;
     $("#lnchProv").textContent = provLabel(l.prov);
@@ -11723,6 +11734,8 @@
           net: new Date(l.net).getTime(),
           exact: precRank(l.net_precision) >= 3,          // minute-or-better only
           video: vid,
+          source: typeof l.url === "string" ? l.url : "",
+          status: (l.status && (l.status.name || l.status.abbrev)) || "",
           pad: (pad.latitude != null && pad.longitude != null) ? {
             name: pad.name || "", loc: ploc.name || "",
             lat: +pad.latitude, lon: +pad.longitude

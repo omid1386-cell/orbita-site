@@ -1,0 +1,7 @@
+.keyban-mission-partners,.keyban-country-coverage-note{border:1px solid var(--line,#345568);border-radius:12px;padding:12px;margin-block:12px;background:var(--panel-solid,#14283a);color:var(--text,#e6eff9);overflow-wrap:anywhere;min-inline-size:0}
+.keyban-mission-partners h4{margin:0 0 8px;color:var(--accent,#51c0d0);font-size:1.04rem}
+.keyban-mission-partners ul{list-style:none;padding:0;margin:8px 0}
+.keyban-mission-partners li{padding:8px 0;border-bottom:1px solid var(--line,#345568)}
+.keyban-mission-partners li p{margin:4px 0;line-height:1.65}
+.keyban-mission-partners a{display:block;color:var(--accent,#64c6db);margin-block:5px;text-decoration:underline;overflow-wrap:anywhere}
+.keyban-partner-note,.keyban-country-coverage-note{font-size:.9rem;line-height:1.7}

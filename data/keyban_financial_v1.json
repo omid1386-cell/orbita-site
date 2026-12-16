@@ -1,0 +1,628 @@
+{
+  "schema_version": 1,
+  "coverage": "international_partial",
+  "as_of": "2026-12-16",
+  "metric_definitions": {
+    "revenue": "Annual consolidated revenue (flow), as reported, not net income.",
+    "stockholders_equity": "Reported permanent stockholders equity attributable to the parent at fiscal year-end, excluding separately reported noncontrolling interests and mezzanine equity.",
+    "paid_in_capital": "Permanent equity share capital plus share premium / additional paid-in capital; excludes temporary equity and unrelated reserves. Null when comparability or source data are insufficient."
+  },
+  "sources": {
+    "planet2025": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1836833/000183683325000050/pl-20250131.htm",
+      "title": "Planet Labs PBC — FY2025 Form 10-K",
+      "sections": "Consolidated Balance Sheets and Statements of Operations, pp. 79–80",
+      "checked_on": "2026-12-16"
+    },
+    "planet2026": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm",
+      "title": "Planet Labs PBC — FY2026 Form 10-K",
+      "sections": "Consolidated Balance Sheets and Statements of Operations, pp. 90–91",
+      "checked_on": "2026-12-16"
+    },
+    "rocketlab2024": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000162828025008724/rklb-20241231.htm",
+      "title": "Rocket Lab USA, Inc. — FY2024 Form 10-K",
+      "sections": "Consolidated Balance Sheets and Statements of Operations, F-5–F-6",
+      "checked_on": "2026-12-16"
+    },
+    "rocketlab2025": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+      "title": "Rocket Lab Corporation — FY2025 Form 10-K",
+      "sections": "Consolidated Balance Sheets and Statements of Operations, F-5–F-6",
+      "checked_on": "2026-12-16"
+    },
+    "redwire2024": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1819810/000181981025000128/redwire_2024annualreport.pdf",
+      "title": "Redwire — FY2024 Annual Report",
+      "sections": "Consolidated Balance Sheets and Statements of Operations, pp. 55–56",
+      "checked_on": "2026-12-16"
+    },
+    "redwire2025": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000052/redwire_2025ars.pdf",
+      "title": "Redwire — FY2025 Annual Report",
+      "sections": "Consolidated Balance Sheets and Statements of Operations, pp. 64–65",
+      "checked_on": "2026-12-16"
+    },
+    "intuitive2024": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1844452/000184445225000023/lunr-20241231.htm",
+      "title": "Intuitive Machines — FY2024 Form 10-K",
+      "sections": "Consolidated Balance Sheets and Statements of Operations, pp. 54–55",
+      "checked_on": "2026-12-16"
+    },
+    "intuitive2025": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/lunr-20251231.htm",
+      "title": "Intuitive Machines — FY2025 Form 10-K",
+      "sections": "Consolidated Balance Sheets and Statements of Operations, pp. 54–55",
+      "checked_on": "2026-12-16"
+    },
+    "momentus2024": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1781162/000114036125016023/ny20045870x4_ars.pdf",
+      "title": "Momentus — FY2024 Annual Report",
+      "sections": "Consolidated Balance Sheets and Statements of Operations, PDF pp. 59–60",
+      "checked_on": "2026-12-16"
+    },
+    "momentus2025": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1781162/000162828026022291/mnts-20251231.htm",
+      "title": "Momentus — FY2025 Form 10-K",
+      "sections": "Consolidated Balance Sheets and Statements of Operations, pp. 54–55",
+      "checked_on": "2026-12-16"
+    },
+    "firefly2025": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1860160/000119312526116309/fly-20251231.htm",
+      "title": "Firefly Aerospace — FY2025 Form 10-K",
+      "sections": "Consolidated Balance Sheets, Statements of Net Loss and Statements of Convertible Preferred Stock and Stockholders Equity.",
+      "checked_on": "2026-12-16"
+    },
+    "satellogic2024": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1874315/000143774925031430/satlars.pdf",
+      "title": "Satellogic — FY2024 Annual Report",
+      "sections": "Consolidated balance sheets, p. 85; revenue note.",
+      "checked_on": "2026-12-16"
+    },
+    "satellogic2025": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1874315/000187431526000013/satl-20251231.htm",
+      "title": "Satellogic — FY2025 Form 10-K",
+      "sections": "Consolidated Statements of Operations and Balance Sheets, pp. 74–75.",
+      "checked_on": "2026-12-16"
+    },
+    "avio2024": {
+      "url": "https://www.avio.com/sites/avio.com/files/attachments/2025_03_13%20-%20AVIO%20Risultati%20FY2024_v4%20%28ENG%29.pdf",
+      "title": "Avio — FY2024 Results",
+      "sections": "Consolidated Balance Sheet and Income Statement, pp. 8–9; IFRS confirmed in the issued annual report section 2.1.",
+      "checked_on": "2026-12-16"
+    },
+    "avio2025": {
+      "url": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-03/20260331_180944.pdf",
+      "title": "Avio — FY2025 Annual Financial Report (regulated disclosure)",
+      "sections": "Consolidated Statement of Financial Position and Profit or Loss, PDF pp. 210–211. FY2024 comparative restated; selected three values unchanged.",
+      "checked_on": "2026-12-16"
+    }
+  },
+  "entities": [
+    {
+      "catalog_id": "planet",
+      "legal_name": "Planet Labs PBC",
+      "activity": "satmaker",
+      "aliases": [
+        "Planet Labs",
+        "Planet Labs PBC",
+        "پلنت لبز",
+        "پلنت لبس",
+        "بلانت لابز",
+        "بلانت لابس"
+      ],
+      "periods": [
+        {
+          "fiscal_year_end": "2024-01-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 220696,
+          "stockholders_equity": 518018,
+          "paid_in_capital": 1596229,
+          "paid_in_components": {
+            "common_stock": 28,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 1596201
+          },
+          "source_id": "planet2025"
+        },
+        {
+          "fiscal_year_end": "2025-01-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 244352,
+          "stockholders_equity": 441286,
+          "paid_in_capital": 1645384,
+          "paid_in_components": {
+            "common_stock": 28,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 1645356
+          },
+          "source_id": "planet2026"
+        },
+        {
+          "fiscal_year_end": "2026-01-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 307727,
+          "stockholders_equity": 188431,
+          "paid_in_capital": 1631930,
+          "paid_in_components": {
+            "common_stock": 34,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 1631896
+          },
+          "source_id": "planet2026"
+        }
+      ]
+    },
+    {
+      "catalog_id": "rocketlab",
+      "legal_name": "Rocket Lab Corporation",
+      "activity": "launch",
+      "aliases": [
+        "Rocket Lab",
+        "Rocket Lab USA, Inc.",
+        "Rocket Lab Corporation",
+        "راکت لب",
+        "روكيت لاب",
+        "روکیت لاب"
+      ],
+      "periods": [
+        {
+          "fiscal_year_end": "2023-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 244592,
+          "stockholders_equity": 554544,
+          "paid_in_capital": 1176533,
+          "paid_in_components": {
+            "common_stock": 49,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 1176484
+          },
+          "source_id": "rocketlab2024"
+        },
+        {
+          "fiscal_year_end": "2024-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 436214,
+          "stockholders_equity": 382453,
+          "paid_in_capital": 1198959,
+          "paid_in_components": {
+            "common_stock": 50,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 1198909
+          },
+          "source_id": "rocketlab2025"
+        },
+        {
+          "fiscal_year_end": "2025-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 601799,
+          "stockholders_equity": 1721854,
+          "paid_in_capital": 2735728,
+          "paid_in_components": {
+            "common_stock": 54,
+            "preferred_stock": 5,
+            "additional_paid_in_capital": 2735669
+          },
+          "source_id": "rocketlab2025"
+        }
+      ]
+    },
+    {
+      "catalog_id": "redwire",
+      "legal_name": "Redwire Corporation",
+      "activity": "satmaker",
+      "aliases": [
+        "Redwire",
+        "Redwire Corporation",
+        "ردوایر",
+        "رد وایر",
+        "ردوایر کورپوریشن",
+        "ريدواير"
+      ],
+      "periods": [
+        {
+          "fiscal_year_end": "2023-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 243800,
+          "stockholders_equity": -43509,
+          "paid_in_capital": 188330,
+          "source_id": "redwire2024",
+          "paid_in_components": {
+            "common_stock": 7,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 188323
+          }
+        },
+        {
+          "fiscal_year_end": "2024-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 304101,
+          "stockholders_equity": -188714,
+          "paid_in_capital": 161626,
+          "source_id": "redwire2025",
+          "paid_in_components": {
+            "common_stock": 7,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 161619
+          }
+        },
+        {
+          "fiscal_year_end": "2025-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 335381,
+          "stockholders_equity": 1060016,
+          "paid_in_capital": 1678818,
+          "source_id": "redwire2025",
+          "paid_in_components": {
+            "common_stock": 19,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 1678799
+          }
+        }
+      ],
+      "comparability_note": {
+        "fa": "ارقام کل گروه‌اند؛ حقوق و سرمایه بخش دائمی صورت مالی، بدون سهام ممتاز موقت. تغییر دامنه کسب‌وکار قابلیت مقایسه سال‌ها را محدود می‌کند.",
+        "en": "Group totals; permanent equity only, excluding temporary preferred stock. Business scope changes limit year-to-year comparison.",
+        "ar": "إجمالي المجموعة؛ حقوق الملكية الدائمة دون الأسهم الممتازة المؤقتة. تغير نطاق الأعمال يحد من مقارنة السنوات."
+      }
+    },
+    {
+      "catalog_id": "orbita-intuitive-machines",
+      "legal_name": "Intuitive Machines, Inc.",
+      "activity": "inspace_services",
+      "aliases": [
+        "Intuitive Machines",
+        "Intuitive Machines Inc",
+        "اینتویتیو ماشینز",
+        "اینتویتیو مشینز",
+        "اینتوئیتیو ماشینز",
+        "إنتويتيف ماشينز"
+      ],
+      "periods": [
+        {
+          "fiscal_year_end": "2023-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 79551,
+          "stockholders_equity": -261435,
+          "paid_in_capital": null,
+          "source_id": "intuitive2024"
+        },
+        {
+          "fiscal_year_end": "2024-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 228000,
+          "stockholders_equity": -1009262,
+          "paid_in_capital": null,
+          "source_id": "intuitive2025"
+        },
+        {
+          "fiscal_year_end": "2025-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 210059,
+          "stockholders_equity": -754964,
+          "paid_in_capital": null,
+          "source_id": "intuitive2025"
+        }
+      ],
+      "comparability_note": {
+        "fa": "حقوق منتسب به شرکت اصلی؛ حقوق موقت و منافع فاقد کنترل جداگانه‌اند. به دلیل ساختار سرمایه خاص، شاخص سرمایه دفتری ثبت نشده است.",
+        "en": "Parent-attributable equity; mezzanine and noncontrolling interests are excluded. Book paid-in capital is omitted because of the special capital structure.",
+        "ar": "حقوق الملكية المنسوبة للشركة الأم دون الحقوق المؤقتة والمصالح غير المسيطرة. تُرك رأس المال الدفتري دون قيمة بسبب هيكل رأس المال الخاص."
+      }
+    },
+    {
+      "catalog_id": "raspehr-0091-momentus",
+      "legal_name": "Momentus Inc.",
+      "activity": "inspace_services",
+      "aliases": [
+        "Momentus",
+        "Momentus Inc",
+        "مومنتوس",
+        "مومنتس"
+      ],
+      "periods": [
+        {
+          "fiscal_year_end": "2023-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 3089,
+          "stockholders_equity": 3187,
+          "paid_in_capital": 376234,
+          "source_id": "momentus2024",
+          "paid_in_components": {
+            "common_stock": 0,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 376234
+          }
+        },
+        {
+          "fiscal_year_end": "2024-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 2114,
+          "stockholders_equity": -7810,
+          "paid_in_capital": 400183,
+          "source_id": "momentus2025",
+          "paid_in_components": {
+            "common_stock": 0,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 400183
+          }
+        },
+        {
+          "fiscal_year_end": "2025-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 1110,
+          "stockholders_equity": 17140,
+          "paid_in_capital": 455718,
+          "source_id": "momentus2025",
+          "paid_in_components": {
+            "common_stock": 0,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 455718
+          }
+        }
+      ]
+    },
+    {
+      "catalog_id": "firefly",
+      "legal_name": "Firefly Aerospace Inc.",
+      "activity": "launch",
+      "aliases": [
+        "Firefly",
+        "Firefly Aerospace",
+        "فایرفلای",
+        "فایرفلای ایروسپیس",
+        "فايرفلاي إيروسبيس"
+      ],
+      "periods": [
+        {
+          "fiscal_year_end": "2023-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 55235,
+          "stockholders_equity": -504485,
+          "paid_in_capital": null,
+          "source_id": "firefly2025"
+        },
+        {
+          "fiscal_year_end": "2024-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 60792,
+          "stockholders_equity": -767622,
+          "paid_in_capital": null,
+          "source_id": "firefly2025"
+        },
+        {
+          "fiscal_year_end": "2025-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 159855,
+          "stockholders_equity": 1189939,
+          "paid_in_capital": 2210218,
+          "source_id": "firefly2025",
+          "paid_in_components": {
+            "common_stock": 17,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 2210201
+          }
+        }
+      ],
+      "comparability_note": {
+        "fa": "پیش از عرضه عمومی، سهام ممتاز قابل بازخرید خارج از حقوق دائمی گزارش شده است؛ بنابراین سرمایه دفتری ۲۰۲۳ و ۲۰۲۴ به منظور جلوگیری از مقایسه گمراه‌کننده ثبت نشده‌اند.",
+        "en": "Before the IPO, redeemable preferred stock was reported outside permanent equity; book paid-in capital for 2023–24 is omitted to avoid misleading comparison.",
+        "ar": "قبل الطرح العام، سُجلت الأسهم الممتازة القابلة للاسترداد خارج حقوق الملكية الدائمة؛ لذلك لم يسجل رأس المال الدفتري لعامي 2023 و2024."
+      }
+    },
+    {
+      "catalog_id": "satellogic",
+      "legal_name": "Satellogic Inc.",
+      "activity": "satmaker",
+      "aliases": [
+        "Satellogic",
+        "Satellogic Inc.",
+        "ستلوجیک",
+        "ساتلوجیک",
+        "ساتلوژیک",
+        "ساتيلوغيك"
+      ],
+      "periods": [
+        {
+          "fiscal_year_end": "2023-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 10074,
+          "stockholders_equity": 51675,
+          "paid_in_capital": 344144,
+          "source_id": "satellogic2024",
+          "paid_in_components": {
+            "common_stock": 0,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 344144
+          }
+        },
+        {
+          "fiscal_year_end": "2024-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 12870,
+          "stockholders_equity": -53032,
+          "paid_in_capital": 356247,
+          "source_id": "satellogic2025",
+          "paid_in_components": {
+            "common_stock": 0,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 356247
+          }
+        },
+        {
+          "fiscal_year_end": "2025-12-31",
+          "period_months": 12,
+          "currency": "USD",
+          "unit": "thousands",
+          "scope": "consolidated_group",
+          "accounting_standard": "US_GAAP",
+          "revenue": 17707,
+          "stockholders_equity": 60526,
+          "paid_in_capital": 473486,
+          "source_id": "satellogic2025",
+          "paid_in_components": {
+            "common_stock": 0,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 473486
+          }
+        }
+      ],
+      "comparability_note": {
+        "fa": "ارقام طبق واحد گزارش‌شده هزار دلار؛ خط تیره ارزش اسمی سهام در گزارش، صفر در همان دقت است.",
+        "en": "Reported in USD thousands; nominal share amounts shown as dashes are zero at reporting precision.",
+        "ar": "الأرقام بآلاف الدولارات؛ الشرطة للقيمة الاسمية تعني صفراً ضمن دقة التقرير."
+      }
+    },
+    {
+      "catalog_id": "avio",
+      "legal_name": "Avio S.p.A.",
+      "activity": "launch",
+      "aliases": [
+        "Avio",
+        "Avio S.p.A.",
+        "آویو",
+        "اویو",
+        "أفيو"
+      ],
+      "periods": [
+        {
+          "fiscal_year_end": "2023-12-31",
+          "period_months": 12,
+          "currency": "EUR",
+          "unit": "units",
+          "scope": "consolidated_group",
+          "accounting_standard": "IFRS",
+          "revenue": 343696288,
+          "stockholders_equity": 300616709,
+          "paid_in_capital": 221884897,
+          "source_id": "avio2024",
+          "paid_in_components": {
+            "common_stock": 90964212,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 130920685
+          }
+        },
+        {
+          "fiscal_year_end": "2024-12-31",
+          "period_months": 12,
+          "currency": "EUR",
+          "unit": "units",
+          "scope": "consolidated_group",
+          "accounting_standard": "IFRS",
+          "revenue": 480420410,
+          "stockholders_equity": 302826189,
+          "paid_in_capital": 221884897,
+          "source_id": "avio2025",
+          "paid_in_components": {
+            "common_stock": 90964212,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 130920685
+          }
+        },
+        {
+          "fiscal_year_end": "2025-12-31",
+          "period_months": 12,
+          "currency": "EUR",
+          "unit": "units",
+          "scope": "consolidated_group",
+          "accounting_standard": "IFRS",
+          "revenue": 583690477,
+          "stockholders_equity": 697323594,
+          "paid_in_capital": 606098286,
+          "source_id": "avio2025",
+          "paid_in_components": {
+            "common_stock": 158506882,
+            "preferred_stock": 0,
+            "additional_paid_in_capital": 447591404
+          }
+        }
+      ],
+      "comparability_note": {
+        "fa": "ارقام IFRS به یورو؛ درآمد کل گزارش‌شده شامل درآمد عبوری است، نه درآمد خالص از آن. سرمایه دفتری = سرمایه اسمی و ذخیره صرف سهام؛ مقایسه ۲۰۲۴ بازبیان‌شده، سه شاخص انتخابی بدون تغییر.",
+        "en": "IFRS amounts in EUR; reported gross revenue includes pass-through revenues. Book capital = share capital plus share premium reserve. FY2024 restated comparative; selected metrics unchanged.",
+        "ar": "أرقام IFRS باليورو؛ الإيراد الإجمالي يشمل الإيرادات العابرة. رأس المال الدفتري = رأس المال وعلاوة الإصدار. المقارنة المعدلة لعام 2024 دون تغيير المؤشرات المختارة."
+      }
+    }
+  ]
+}
