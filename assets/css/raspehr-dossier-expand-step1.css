@@ -1,19 +1,77 @@
-/* RASPEHR - step 1: shared desktop dossier maximize, additive to all 14 layers and countries.
-   No changes to dossier renderers, media, analytics or source data. */
+/* RASPEHR Stage 2: replace floating/scrolling dossier controls with a sticky action rail.
+   IMPORTANT: scoped to 2D dossier; embedded 3D canonical iframe is untouched. */
+html:not(.raspehr-profile-host) #detail .rs-dossier-controls {
+  position: sticky !important;
+  top: 0 !important;
+  inset-inline-start: 0;
+  z-index: 60 !important;
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  min-height: 46px;
+  padding: 5px 8px;
+  margin: 0 0 10px;
+  background: var(--panel-solid, var(--panel, #102436));
+  border: 1px solid var(--line, #4e6478);
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,.12);
+  isolation: isolate;
+}
+/* The old .close-x and the old floating expansion styles must NOT overlap the logo. */
+html:not(.raspehr-profile-host) #detail .rs-dossier-controls > #detailClose,
+html:not(.raspehr-profile-host) #detail .rs-dossier-controls > .rs-dossier-expand-btn {
+  position: static !important;
+  inset: auto !important;
+  top: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  left: auto !important;
+  float: none !important;
+  transform: none !important;
+  margin: 0 !important;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 36px;
+  min-width: 38px;
+  min-height: 36px;
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
+  color: var(--text, #fff);
+  background: var(--bg2, #213447);
+  border: 1px solid var(--line, #64748b);
+  border-radius: 9px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 17px;
+  line-height: 1;
+  z-index: auto !important;
+}
+html:not(.raspehr-profile-host) #detail .rs-dossier-controls > #detailClose:hover,
+html:not(.raspehr-profile-host) #detail .rs-dossier-controls > .rs-dossier-expand-btn:hover {
+  border-color: var(--accent, #007d91);
+}
+html:not(.raspehr-profile-host) #detail .rs-dossier-controls > :is(button):focus-visible {
+  outline: 2px solid var(--accent, #007d91);
+  outline-offset: 2px;
+}
 @media (min-width: 761px) {
-  html:not(.raspehr-profile-host) #detail.rs-dossier-expanded {
-    position: fixed !important;
+  html:not(.raspehr-profile-host) #view-map #detail.rs-dossier-expanded {
+    /* Relative to #view-map, whose viewport already excludes nav and launch tickers. */
+    position: absolute !important;
     inset: 8px !important;
     top: 8px !important;
     right: 8px !important;
     bottom: 8px !important;
     left: 8px !important;
-    height: auto !important;
     width: auto !important;
+    height: auto !important;
     max-width: none !important;
     max-height: none !important;
     margin: 0 !important;
-    padding: 20px 22px 32px !important;
+    padding: 12px 18px 22px !important;
     box-sizing: border-box !important;
     transform: none !important;
     z-index: 9000 !important;
@@ -21,51 +79,25 @@
     overflow-x: hidden !important;
     overscroll-behavior: contain;
     border-radius: 12px !important;
-    background: var(--panel-solid, var(--panel)) !important;
+    background: var(--panel-solid, var(--panel, #102436)) !important;
   }
-  html:not(.raspehr-profile-host) #detail.rs-dossier-expanded #detailBody {
+  html:not(.raspehr-profile-host) #view-map #detail.rs-dossier-expanded #detailBody {
     max-width: 1500px;
     min-width: 0;
     margin: 0 auto;
     padding: 0 12px;
   }
-  html:not(.raspehr-profile-host) #detail.rs-dossier-expanded .country-profile-summary-grid,
-  html:not(.raspehr-profile-host) #detail.rs-dossier-expanded .country-profile-card-list {
+  html:not(.raspehr-profile-host) #view-map #detail.rs-dossier-expanded .country-profile-summary-grid,
+  html:not(.raspehr-profile-host) #view-map #detail.rs-dossier-expanded .country-profile-card-list {
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
   }
-  html:not(.raspehr-profile-host) #detail.rs-dossier-expanded .close-x {
-    position: sticky;
-    top: 0;
-    float: left;
-    margin-inline-end: 6px;
-    z-index: 5;
+  html:not(.raspehr-profile-host) #detail.open > .rs-dossier-controls > .rs-dossier-expand-btn {
+    display: inline-grid !important;
   }
 }
-#detail .rs-dossier-expand-btn {
-  position: sticky;
-  top: 0;
-  display: none;
-  float: right;
-  width: 36px;
-  height: 34px;
-  margin: -2px 0 4px 8px;
-  border: 1px solid var(--line, #64748b);
-  border-radius: 9px;
-  color: var(--text, #fff);
-  background: var(--bg2, #213447);
-  font: inherit;
-  font-size: 19px;
-  line-height: 1;
-  z-index: 8;
-  cursor: pointer;
-}
-#detail .rs-dossier-expand-btn:hover {border-color: var(--accent,#007d91)}
-#detail .rs-dossier-expand-btn:focus-visible {outline: 2px solid var(--accent,#007d91);outline-offset: 2px}
-@media (min-width: 761px) {
-  html:not(.raspehr-profile-host) #detail.open > .rs-dossier-expand-btn {display: inline-grid;place-items:center}
-}
 @media (max-width: 760px) {
-  #detail .rs-dossier-expand-btn {display:none !important}
-  #detail.rs-dossier-expanded {position:absolute !important}
+  html:not(.raspehr-profile-host) #detail .rs-dossier-controls > .rs-dossier-expand-btn {display: none !important}
+  #detail.rs-dossier-expanded {position: absolute !important}
 }
-html.raspehr-profile-host #detail .rs-dossier-expand-btn {display:none !important}
+html.raspehr-profile-host #detail .rs-dossier-controls {display: none !important}
+html.raspehr-profile-host #detail .rs-dossier-expand-btn {display: none !important}

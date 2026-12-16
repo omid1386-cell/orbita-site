@@ -1,0 +1,4 @@
+/* Stage 1 language selector — scoped to the 3D atlas, independent of globe controls. */
+#rs3dLanguageSwitch{flex:0 0 auto;min-width:46px;min-height:38px;margin-inline-start:6px;padding:5px 9px;font:inherit;font-size:12px;font-weight:700;line-height:1.3;white-space:nowrap;border:1px solid rgba(74,176,190,.4);border-radius:10px;background:rgba(8,55,72,.65);color:inherit;cursor:pointer;}
+#rs3dLanguageSwitch:focus-visible{outline:2px solid #ebb40f;outline-offset:2px;}
+#rs3dLanguageSwitch:hover{border-color:#ebb40f;}

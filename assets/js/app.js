@@ -49,23 +49,23 @@
       my_loc: "موقعیت شما",
       n_n: "شمال", n_ne: "شمال شرقی", n_e: "شرق", n_se: "جنوب شرقی",
       n_s: "جنوب", n_sw: "جنوب غربی", n_w: "غرب", n_nw: "شمال غربی",
-      guide_button: "راهنما", guide_title: "راهنمای استفاده از ORBITA", guide_kicker: "راهنمای سریع",
+      guide_button: "راهنما", guide_title: "راهنمای استفاده از کی‌بان", guide_kicker: "راهنمای سریع",
       guide_intro: "هر بخش را با آیکون آشنایش پیدا کن؛ یا در عنوان‌ها، توضیح‌ها و واژه‌های هم‌معنی جست‌وجو کن.",
       guide_catalog_title: "راهنمای کامل ۱۴ دسته نقشه",
-      guide_catalog_body: "ORBITA دارای ۱۴ دسته قابل انتخاب است؛ این عدد تعداد نوع‌های اطلاعاتی است، نه تعداد شرکت‌ها. هر دسته را باز کن تا بدانی چه موجودیت‌هایی در آن ثبت می‌شوند، چه اطلاعاتی در شناسنامه می‌بینی و کدام پنج زبانه برای هشت حوزه تخصصی جدید وجود دارد. برخی نهادها در چند حوزه نقش دارند، اما این نقش‌ها لزوماً شرکت‌های مستقل یا رکوردهای تکراری نیستند.",
+      guide_catalog_body: "کی‌بان دارای ۱۴ دسته قابل انتخاب است؛ این عدد تعداد نوع‌های اطلاعاتی است، نه تعداد شرکت‌ها. هر دسته را باز کن تا بدانی چه موجودیت‌هایی در آن ثبت می‌شوند، چه اطلاعاتی در شناسنامه می‌بینی و کدام پنج زبانه برای هشت حوزه تخصصی جدید وجود دارد. برخی نهادها در چند حوزه نقش دارند، اما این نقش‌ها لزوماً شرکت‌های مستقل یا رکوردهای تکراری نیستند.",
       guide_catalog_look_for: "در شناسنامه چه ببینم؟",
       guide_catalog_tabs: "پنج زبانه تخصصی این حوزه:",
       guide_catalog_shortcut: "شناخت ۱۴ دسته نقشه",
       guide_catalog_shortcut_body: "کاربرد هر دسته و زبانه‌های شناسنامه",
 
       guide_close: "بستن راهنما", guide_quick_title: "شروع در چند گام",
-      guide_quick_body: "ORBITA نقشه‌ای با ۱۴ دسته تخصصی دارد. از پنل «مدیریت لایه‌ها» دسته‌های موردنظر را روشن کن، با جست‌وجوی نقشه یک شرکت، سازمان، ایستگاه یا تأسیسات را پیدا کن و شناسنامه آن را باز کن. «راهنمای کامل ۱۴ دسته نقشه» تفاوت هر حوزه و زبانه‌های هشت حوزه جدید را توضیح می‌دهد. اطلاعات پرتاب‌های پیش‌رو در شناسنامه پایگاه‌ها و نوار «پرتاب بعدی» در صورت دسترسی به داده نمایش داده می‌شود.",
+      guide_quick_body: "کی‌بان نقشه‌ای با ۱۴ دسته تخصصی دارد. از پنل «مدیریت لایه‌ها» دسته‌های موردنظر را روشن کن، با جست‌وجوی نقشه یک شرکت، سازمان، ایستگاه یا تأسیسات را پیدا کن و شناسنامه آن را باز کن. «راهنمای کامل ۱۴ دسته نقشه» تفاوت هر حوزه و زبانه‌های هشت حوزه جدید را توضیح می‌دهد. اطلاعات پرتاب‌های پیش‌رو در شناسنامه پایگاه‌ها و نوار «پرتاب بعدی» در صورت دسترسی به داده نمایش داده می‌شود.",
       guide_map_title: "نقشه، دسته‌ها و نشانگرها",
       guide_map_body: "نقشه جای تقریبی رکوردهایی را نشان می‌دهد که دستهٔ مربوط به آن‌ها روشن است. این نسخه ۱۴ دسته قابل انتخاب دارد: شش دسته پیشین و هشت حوزه جدید در بخش شرکت‌ها، دانشگاه‌ها و زیرساخت‌های فضایی. حوزه‌های جدید فعلاً با پرونده‌های نمونه آغاز شده‌اند و ادعای پوشش کامل جهانی ندارند. خاموش‌کردن یک دسته، نمایش آن را از نقشه و فهرست نتایج پنهان می‌کند؛ رکورد را حذف نمی‌کند.\n\nعدد کنار هر دسته شمار رکوردهای فهرست آن دسته است، نه تعداد مواردی که در محدودهٔ دید یا نتیجهٔ جست‌وجوی فعلی مانده‌اند و نه سرشماری کل جهان. هنگام بارگذاری، علامت انتظار دیده می‌شود؛ علامت خطا یعنی دادهٔ آن دسته بارگذاری نشده است.\n\nنشانگر منفرد یک رکورد را باز می‌کند؛ خوشه فقط چند رکورد نزدیک را برای خوانایی نقشه کنار هم نشان می‌دهد. برای دیدن محتویات خوشه آن را باز کنید. انتخاب کشور شناسنامهٔ همان کشور را می‌آورد؛ کلیک روی فضای خالی انتخاب کشور را پاک می‌کند.\n\nدکمهٔ پوسته ظاهر نقشه را عوض می‌کند؛ در UI فعلی دکمهٔ جداگانه‌ای برای جابه‌جایی دستی بین نقشهٔ آنلاین و آفلاین دیده نمی‌شود. اگر نقشهٔ برخط در دسترس نباشد، برنامه می‌تواند به نقشهٔ محلی برگردد.",
       guide_search_title: "جست‌وجوی نقشه و فهرست نتایج",
       guide_search_body: "جست‌وجوی نقشه برای پیدا کردن شرکت، پایگاه یا کشور است و نتیجه‌ها با دسته‌های روشن‌شده هماهنگ‌اند. میانبر Ctrl/⌘ + K جست‌وجوی نقشه را باز می‌کند. اگر موردی را نمی‌بینی، دسته‌های فعال و عبارت جست‌وجو را بررسی کن. پیدا نشدن نتیجه به‌تنهایی ثابت نمی‌کند که آن مورد در جهان وجود ندارد؛ ممکن است در دادهٔ فعلی ثبت نشده یا با فیلترها پنهان باشد.\n\nانتخاب مورد از نقشه یا فهرست، پروندهٔ آن را باز می‌کند. زوم و جابه‌جایی فقط محدودهٔ دید را تغییر می‌دهند؛ شمار کنار دسته، شمار نتیجه‌های قابل‌دیدن نیست.",
       guide_country_title: "شناسنامهٔ کشور",
-      guide_country_body: "شناسنامهٔ کشور اکنون هر ۱۴ دستهٔ نقشه را پوشش می‌دهد: ۱۲ حوزهٔ شرکت‌ها و سازمان‌ها، به‌علاوهٔ پایگاه‌های پرتاب و محل‌های فرود/بازیابی. برای هر دسته یک زبانه و شمار رکوردهای منتسب به کشور نمایش داده می‌شود. عدد کل، موجودیت‌های یکتا را می‌شمارد؛ بنابراین یک شرکت چندنقشی ممکن است در چند دسته دیده شود اما در مجموع فقط یک‌بار حساب می‌شود.\n\nاین اعداد خلاصهٔ داده‌های فعلی ORBITA هستند، نه سرشماری کامل صنعت فضایی کشور و نه تعداد قطعی تأسیسات فعال؛ وضعیت‌های در حال ساخت، غیرفعال یا راکد نیز ممکن است در داده‌ها وجود داشته باشند. صفر یا خالی یعنی در مجموعهٔ فعلی رکوردی به این کشور نسبت داده نشده است و نبودن آن مورد در دنیای واقعی را ثابت نمی‌کند.",
+      guide_country_body: "شناسنامهٔ کشور اکنون هر ۱۴ دستهٔ نقشه را پوشش می‌دهد: ۱۲ حوزهٔ شرکت‌ها و سازمان‌ها، به‌علاوهٔ پایگاه‌های پرتاب و محل‌های فرود/بازیابی. برای هر دسته یک زبانه و شمار رکوردهای منتسب به کشور نمایش داده می‌شود. عدد کل، موجودیت‌های یکتا را می‌شمارد؛ بنابراین یک شرکت چندنقشی ممکن است در چند دسته دیده شود اما در مجموع فقط یک‌بار حساب می‌شود.\n\nاین اعداد خلاصهٔ داده‌های فعلی کی‌بان هستند، نه سرشماری کامل صنعت فضایی کشور و نه تعداد قطعی تأسیسات فعال؛ وضعیت‌های در حال ساخت، غیرفعال یا راکد نیز ممکن است در داده‌ها وجود داشته باشند. صفر یا خالی یعنی در مجموعهٔ فعلی رکوردی به این کشور نسبت داده نشده است و نبودن آن مورد در دنیای واقعی را ثابت نمی‌کند.",
       guide_companies_title: "پروندهٔ شرکت‌ها و سازمان‌ها",
       guide_companies_body: "پرونده‌ها بسته به نقش موجودیت متفاوت‌اند: شرکت‌های پرتاب، ناوگان و کارنامه پرتاب؛ شرکت‌های پیشرانش، موتورها و آزمون‌ها؛ سازمان‌های فضایی، برنامه‌ها و سیر تاریخی؛ و سازندگان ماهواره، محصولات و مشتریان را نمایش می‌دهند.\n\nهشت حوزه جدید برای قطعات، ابزارها و محموله‌ها، خدمات زمینی، خدمات مداری، دانشگاه‌ها، تأسیسات آزمون، ایستگاه‌های زمینی و مراکز کنترل مأموریت، پنج زبانه تخصصی متناسب با همان حوزه دارند. برای عنوان دقیق همه زبانه‌ها و تفاوت حوزه‌ها، بخش «راهنمای کامل ۱۴ دسته نقشه» را باز کنید.\n\nموجودیت‌های چندنقشی لزوماً رکوردهای جدا نیستند. فیلد خالی به معنای ثبت‌نشدن داده در شناسنامه فعلی است؛ وب‌سایت رسمی یا اعتبار تصویر نیز به‌تنهایی منبع همه مشخصات نیست.",
       guide_site_title: "پروندهٔ پایگاه پرتاب",
@@ -77,7 +77,7 @@
       guide_data_title: "اتصال و داده‌ها",
       guide_data_body: "اگر نقشهٔ برخط در دسترس نباشد، سایت از نقشهٔ محلی استفاده می‌کند. دریافت اطلاعات زندهٔ پرتاب‌های پیش‌رو به اینترنت نیاز دارد؛ پوشش و زمان به‌روزرسانی داده‌ها ممکن است میان پرونده‌ها متفاوت باشد.",
       guide_scope_title: "دامنهٔ پوشش",
-      guide_scope_body: "فهرست شرکت‌ها، سازمان‌ها و زیرساخت‌ها روی نقشه، فقط رکوردهای ثبت‌شدهٔ فعلی ORBITA را نشان می‌دهد و سرشماری کامل جهانی نیست. مجموعهٔ فرود و بازیابی ۲۰ محل نماینده در چهار کشور و آب‌های بین‌المللی را با تاریخچهٔ منتخب پوشش می‌دهد، نه همهٔ محل‌ها و فرودها. نبودن یک رکورد به‌تنهایی نشان‌دهنده نبود آن در جهان واقعی نیست.",
+      guide_scope_body: "فهرست شرکت‌ها، سازمان‌ها و زیرساخت‌ها روی نقشه، فقط رکوردهای ثبت‌شدهٔ فعلی کی‌بان را نشان می‌دهد و سرشماری کامل جهانی نیست. مجموعهٔ فرود و بازیابی ۲۰ محل نماینده در چهار کشور و آب‌های بین‌المللی را با تاریخچهٔ منتخب پوشش می‌دهد، نه همهٔ محل‌ها و فرودها. نبودن یک رکورد به‌تنهایی نشان‌دهنده نبود آن در جهان واقعی نیست.",
       guide_sources_title: "منابع و تازگی داده‌ها",
       guide_sources_body: "فهرست پرتاب‌های پیش‌رو بر پایهٔ دادهٔ The Space Devs است؛ برنامه برخی تاریخ‌ها و وضعیت‌ها را با Launch Library 2 هم‌زمان می‌کند. پنل همان فهرست، تاریخ به‌روزرسانی دادهٔ محلی و وضعیت هم‌زمان‌سازی را نشان می‌دهد. «فرودهای پیش‌رو» برداشت دستی از Launch Library 2 است، نه جریان زنده؛ تاریخ برداشت، یادداشت منبع و تاریخ به‌روزرسانی در همان زبانه دیده می‌شود. ردیف بی‌تاریخ یعنی مأموریت در صف است اما زمان‌نمای معتبر ندارد. پرونده‌های بازیابی پیوند منبع رویداد و تاریخ بررسی را نشان می‌دهند. برای شرکت‌ها، پایگاه‌ها و مأموریت‌های تاریخی، منبع و تاریخ بازبینیِ هر فیلد به‌صورت یکسان ثبت نشده؛ پیوند وب‌سایت یا اعتبار عکس الزاماً استناد به همهٔ مشخصات نیست.",
       guide_metrics_title: "وضعیت‌ها و تفسیر شمارش‌ها",
@@ -182,23 +182,23 @@
       today: "Today", tomorrow: "Tomorrow", geo_err: "Location unavailable; pick a city manually.",
       my_loc: "Your location",
       n_n: "N", n_ne: "NE", n_e: "E", n_se: "SE", n_s: "S", n_sw: "SW", n_w: "W", n_nw: "NW",
-      guide_button: "Guide", guide_title: "Using ORBITA", guide_kicker: "Quick guide",
+      guide_button: "Guide", guide_title: "Using KEYBAN", guide_kicker: "Quick guide",
       guide_intro: "Find a part of the app by its familiar icon, or search titles, explanations, and related terms.",
       guide_catalog_title: "Guide to all 14 map categories",
-      guide_catalog_body: "ORBITA has 14 selectable categories; this is a count of information types, not of companies. Expand a category to learn what it includes, how to read its profiles, and the five specialist tabs used in each of the eight new areas. An organization may have multiple roles without being a duplicate company or record.",
+      guide_catalog_body: "KEYBAN has 14 selectable categories; this is a count of information types, not of companies. Expand a category to learn what it includes, how to read its profiles, and the five specialist tabs used in each of the eight new areas. An organization may have multiple roles without being a duplicate company or record.",
       guide_catalog_look_for: "What should I look for in a profile?",
       guide_catalog_tabs: "Five specialist tabs in this category:",
       guide_catalog_shortcut: "Explore all 14 categories",
       guide_catalog_shortcut_body: "What each layer means and where to look",
 
       guide_close: "Close guide", guide_quick_title: "Get started in a few steps",
-      guide_quick_body: "ORBITA maps 14 specialist categories. Open Map layers, enable the groups you need, search for a company, agency, station or facility, and open its profile. “Guide to all 14 map categories” explains each layer and the tabs in the eight new specialist areas. Upcoming launches can appear in launch-site profiles and the Next Launch banner when data is available.",
+      guide_quick_body: "KEYBAN maps 14 specialist categories. Open Map layers, enable the groups you need, search for a company, agency, station or facility, and open its profile. “Guide to all 14 map categories” explains each layer and the tabs in the eight new specialist areas. Upcoming launches can appear in launch-site profiles and the Next Launch banner when data is available.",
       guide_map_title: "Map, categories and markers",
       guide_map_body: "The map shows approximate record locations for enabled categories. This release offers 14 selectable categories: the six original groups plus eight new industry, university and infrastructure areas. New categories currently contain verified pilot profiles rather than exhaustive worldwide coverage. Turning a category off hides its records from the map and results list; it does not delete them.\n\nThe number beside each category is the number of records in that category's list—not the number currently in view or matching the search, and not a worldwide census. An ellipsis appears while the data is loading; an exclamation mark means that category's data did not load.\n\nA single marker opens one record; a cluster groups nearby records to keep the map readable. Open a cluster to see its contents. Selecting a country opens its profile; clicking empty map space clears the country selection.\n\nThe map-style button changes the map's appearance. The current UI does not show a separate manual online/offline map switch. If the online basemap is unavailable, the app may fall back to the local map.",
       guide_search_title: "Map search and results list",
       guide_search_body: "Map search finds a company, launch site, or country, and follows the categories that are switched on. Press Ctrl/⌘ + K to open map search. If something is missing, check the active categories and search text. A missing result alone does not prove that the real-world item does not exist; it may not be recorded in the current data or may be hidden by filters.\n\nSelecting an item on the map or in the list opens its profile. Zooming and panning change only the view; the number beside a category is not the number of visible results.",
       guide_country_title: "Country profile",
-      guide_country_body: "The country profile now covers all 14 map categories: 12 company and organization fields, plus launch sites and landing/recovery locations. Each category has its own tab and country-assigned record count. The headline total counts unique entities, so a multi-role company may appear in several category tabs but is counted once in the total.\n\nThese figures summarize current ORBITA records; they are not a complete census of a country's space sector or a definitive count of operating facilities. Records marked under construction, inactive, or dormant may also be included. Zero or blank means no record is currently assigned to that country in this dataset; it does not prove real-world absence.",
+      guide_country_body: "The country profile now covers all 14 map categories: 12 company and organization fields, plus launch sites and landing/recovery locations. Each category has its own tab and country-assigned record count. The headline total counts unique entities, so a multi-role company may appear in several category tabs but is counted once in the total.\n\nThese figures summarize current KEYBAN records; they are not a complete census of a country's space sector or a definitive count of operating facilities. Records marked under construction, inactive, or dormant may also be included. Zero or blank means no record is currently assigned to that country in this dataset; it does not prove real-world absence.",
       guide_companies_title: "Company and organization profiles",
       guide_companies_body: "Profiles vary by role: launch providers cover fleets and flight record, propulsion firms cover engines and tests, agencies cover programmes and history, and satellite makers cover products and customers.\n\nThe eight new categories—components, payloads, ground services, in-space services, universities, test facilities, ground stations and mission control—have five specialized tabs for each field. Open “Guide to all 14 map categories” for every category’s purpose and exact tab titles.\n\nMultiple roles do not necessarily mean duplicate records. An empty field means data is not recorded in the current profile; a home page or photo credit is not a citation for every claim.",
       guide_site_title: "Launch-site profile",
@@ -210,11 +210,11 @@
       guide_data_title: "Connectivity and data",
       guide_data_body: "If the online basemap is unavailable, the site uses its local map. Live upcoming-launch information requires internet access; data coverage and update timing can vary between records.",
       guide_scope_title: "Coverage and scope",
-      guide_scope_body: "The companies, organizations, and infrastructure shown on the map are records currently included in ORBITA, not a complete global census. Landing and recovery data covers 20 representative locations across four countries and international waters, with selected history—not every site or landing. An absent record does not prove the real-world entity or event does not exist.",
+      guide_scope_body: "The companies, organizations, and infrastructure shown on the map are records currently included in KEYBAN, not a complete global census. Landing and recovery data covers 20 representative locations across four countries and international waters, with selected history—not every site or landing. An absent record does not prove the real-world entity or event does not exist.",
       guide_sources_title: "Sources and data freshness",
       guide_sources_body: "Upcoming-launch records are based on The Space Devs; the app synchronizes some dates and statuses with Launch Library 2. That panel shows the local-data update date and live-sync status. The Upcoming Landings list is a manual Launch Library 2 snapshot, not a live feed; its snapshot/source note and local update date appear in the tab. An undated row is queued but has no credible timeline. Recovery dossiers show event-source links and review dates. Company, site and historical-mission records do not consistently store a source and review date for every field; a website link or photo credit is not necessarily a citation for every profile detail.",
       guide_metrics_title: "Statuses and interpreting counts",
-      guide_metrics_body: "Active, Inactive, Dormant, and Under construction describe a site, not the outcome of a launch. In launch-site profiles, Go/TBC/TBD are scheduling labels from the source, while day/month/quarter/TBA indicates date precision; none guarantees a launch. A country-profile total counts currently assigned ORBITA records across categories, not all operating facilities. Zero or blank indicates that no matching value is shown in current data, not proof of real-world absence.",
+      guide_metrics_body: "Active, Inactive, Dormant, and Under construction describe a site, not the outcome of a launch. In launch-site profiles, Go/TBC/TBD are scheduling labels from the source, while day/month/quarter/TBA indicates date precision; none guarantees a launch. A country-profile total counts currently assigned KEYBAN records across categories, not all operating facilities. Zero or blank indicates that no matching value is shown in current data, not proof of real-world absence.",
       guide_limits_title: "Location accuracy, boundaries and uncertainty",
       guide_limits_body: "Recovery coordinates are reference/representative points, not necessarily the exact touchdown or operation location. An intended landing target does not prove where a vehicle actually touched down. These dossiers do not provide live vessel positions or safety zones; check each record’s coordinate note and source. Country outlines use Terrae 2026.10 based on the 28 September 2026 OpenStreetMap snapshot. They are geographic reference data, not legally authoritative boundaries; disputed areas and map releases can differ.",
       guide_glossary_title: "Shared glossary for these areas",
@@ -228,7 +228,7 @@
       guide_search_hint: "Searches titles, explanations, and related terms locally; no internet connection is needed.",
       guide_search_clear: "Clear guide search",
       guide_tasks_title: "Start with a task",
-      guide_tasks_intro: "Choose a task to open the guide for that part of ORBITA.",
+      guide_tasks_intro: "Choose a task to open the guide for that part of KEYBAN.",
       guide_task_find_title: "Find a company, site, or country",
       guide_task_find_body: "Map categories and the results list",
       guide_task_counts_title: "Understand counts and statuses",
@@ -240,7 +240,7 @@
       guide_suggestions_label: "Guide suggestions",
       guide_suggest_map: "Map and categories",
       guide_suggest_metrics: "Counts and statuses",
-      guide_topics_title: "Explore the parts of ORBITA",
+      guide_topics_title: "Explore the parts of KEYBAN",
       guide_topics_intro: "Icons and previews help identify each area; the small illustrations are schematic, not live data.",
       guide_open_map: "Open map search",
       guide_open_report: "Open the report form",
@@ -317,23 +317,23 @@
       my_loc: "موقعك",
       n_n: "شمال", n_ne: "شمال شرقي", n_e: "شرق", n_se: "جنوب شرقي",
       n_s: "جنوب", n_sw: "جنوب غربي", n_w: "غرب", n_nw: "شمال غربي",
-      guide_button: "الدليل", guide_title: "دليل استخدام ORBITA", guide_kicker: "دليل سريع",
+      guide_button: "الدليل", guide_title: "دليل استخدام KEYBAN", guide_kicker: "دليل سريع",
       guide_intro: "اعثر على القسم من أيقونته المألوفة، أو ابحث في العناوين والشروح والكلمات ذات الصلة.",
       guide_catalog_title: "دليل فئات الخريطة الأربع عشرة",
-      guide_catalog_body: "تضم ORBITA أربع عشرة فئة قابلة للاختيار؛ وهذا عدد أنواع المعلومات وليس عدد الشركات. افتح أي فئة لمعرفة ما تشمله وكيفية قراءة ملفاتها والتبويبات الخمسة لكل مجال من المجالات التخصصية الثمانية الجديدة. وقد تؤدي المؤسسة أكثر من دور دون أن تكون سجلاً مكرراً.",
+      guide_catalog_body: "تضم KEYBAN أربع عشرة فئة قابلة للاختيار؛ وهذا عدد أنواع المعلومات وليس عدد الشركات. افتح أي فئة لمعرفة ما تشمله وكيفية قراءة ملفاتها والتبويبات الخمسة لكل مجال من المجالات التخصصية الثمانية الجديدة. وقد تؤدي المؤسسة أكثر من دور دون أن تكون سجلاً مكرراً.",
       guide_catalog_look_for: "ما الذي أبحث عنه في الملف؟",
       guide_catalog_tabs: "التبويبات التخصصية الخمسة:",
       guide_catalog_shortcut: "تعرّف إلى الفئات الأربع عشرة",
       guide_catalog_shortcut_body: "وظيفة كل فئة وكيفية قراءة ملفاتها",
 
       guide_close: "إغلاق الدليل", guide_quick_title: "ابدأ في خطوات قليلة",
-      guide_quick_body: "تعرض ORBITA أربع عشرة فئة متخصصة على الخريطة. افتح إدارة الطبقات وحدّد الفئات المطلوبة، ثم ابحث عن شركة أو وكالة أو محطة أو منشأة وافتح ملفها. يوضح «دليل فئات الخريطة الأربع عشرة» وظيفة كل فئة وتبويبات المجالات الثمانية الجديدة. وقد تظهر عمليات الإطلاق المقبلة في ملفات مواقع الإطلاق وشريط الإطلاق القادم عند توافر البيانات.",
+      guide_quick_body: "تعرض KEYBAN أربع عشرة فئة متخصصة على الخريطة. افتح إدارة الطبقات وحدّد الفئات المطلوبة، ثم ابحث عن شركة أو وكالة أو محطة أو منشأة وافتح ملفها. يوضح «دليل فئات الخريطة الأربع عشرة» وظيفة كل فئة وتبويبات المجالات الثمانية الجديدة. وقد تظهر عمليات الإطلاق المقبلة في ملفات مواقع الإطلاق وشريط الإطلاق القادم عند توافر البيانات.",
       guide_map_title: "الخريطة والفئات والعلامات",
       guide_map_body: "تعرض الخريطة المواقع التقريبية للسجلات ضمن الفئات المفعّلة. يتضمن هذا الإصدار 14 فئة قابلة للاختيار: الفئات الست الأصلية وثمانية مجالات جديدة للصناعة والجامعات والبنية التحتية الفضائية. تحتوي الفئات الجديدة حالياً على ملفات تجريبية موثقة، وليست حصراً عالمياً شاملاً. يؤدي إيقاف فئة إلى إخفاء سجلاتها عن الخريطة وقائمة النتائج؛ ولا يحذفها.\n\nالعدد بجوار كل فئة هو عدد السجلات في قائمتها، وليس عدد العناصر الظاهرة حالياً أو المطابقة للبحث، ولا إحصاءً عالمياً. تظهر علامة الحذف أثناء تحميل البيانات؛ وتعني علامة التعجب أن بيانات تلك الفئة لم تُحمّل.\n\nتفتح العلامة المنفردة سجلاً واحداً؛ وتجمع المجموعة سجلات متقاربة لتسهيل قراءة الخريطة. افتح المجموعة لعرض محتوياتها. يؤدي اختيار دولة إلى فتح ملفها؛ والنقر على مساحة فارغة من الخريطة يلغي اختيار الدولة.\n\nيغيّر زر نمط الخريطة مظهرها. لا تعرض الواجهة الحالية مفتاحاً منفصلاً للتبديل اليدوي بين الخريطة المتصلة وغير المتصلة. وإذا تعذّر تحميل خريطة الإنترنت، فقد يعود التطبيق إلى الخريطة المحلية.",
       guide_search_title: "بحث الخريطة وقائمة النتائج",
       guide_search_body: "يبحث بحث الخريطة عن شركة أو موقع إطلاق أو دولة، ويتبع الفئات المفعّلة. اضغط Ctrl/⌘ + K لفتح بحث الخريطة. إذا غاب عنصر، فتحقق من الفئات النشطة وعبارة البحث. عدم ظهور نتيجة لا يثبت وحده أن العنصر غير موجود في الواقع؛ فقد لا يكون مسجلاً في البيانات الحالية أو قد تخفيه المرشحات.\n\nيؤدي اختيار عنصر على الخريطة أو في القائمة إلى فتح ملفه. يغيّر التكبير والتحريك نطاق العرض فقط؛ والعدد بجوار الفئة ليس عدد النتائج الظاهرة.",
       guide_country_title: "ملف الدولة",
-      guide_country_body: "يغطي ملف الدولة الآن فئات الخريطة الأربع عشرة كلها: 12 مجالاً للشركات والجهات، إضافة إلى مواقع الإطلاق ومواقع الهبوط والاستعادة. لكل فئة تبويب مستقل وعدد السجلات المنسوبة إلى الدولة. ويحسب الإجمالي الكيانات الفريدة؛ لذلك قد تظهر الشركة متعددة الأدوار في عدة تبويبات، لكنها تُحسب مرة واحدة في الإجمالي.\n\nتلخص هذه الأرقام سجلات ORBITA الحالية، ولا تمثل تعداداً كاملاً لقطاع الفضاء في الدولة ولا حصراً نهائياً للمنشآت العاملة. وقد تشمل سجلات قيد الإنشاء أو غير نشطة أو خاملة. ويعني الصفر أو الحقل الفارغ عدم وجود سجل منسوب حالياً إلى الدولة في مجموعة البيانات، ولا يثبت غيابه في الواقع.",
+      guide_country_body: "يغطي ملف الدولة الآن فئات الخريطة الأربع عشرة كلها: 12 مجالاً للشركات والجهات، إضافة إلى مواقع الإطلاق ومواقع الهبوط والاستعادة. لكل فئة تبويب مستقل وعدد السجلات المنسوبة إلى الدولة. ويحسب الإجمالي الكيانات الفريدة؛ لذلك قد تظهر الشركة متعددة الأدوار في عدة تبويبات، لكنها تُحسب مرة واحدة في الإجمالي.\n\nتلخص هذه الأرقام سجلات KEYBAN الحالية، ولا تمثل تعداداً كاملاً لقطاع الفضاء في الدولة ولا حصراً نهائياً للمنشآت العاملة. وقد تشمل سجلات قيد الإنشاء أو غير نشطة أو خاملة. ويعني الصفر أو الحقل الفارغ عدم وجود سجل منسوب حالياً إلى الدولة في مجموعة البيانات، ولا يثبت غيابه في الواقع.",
       guide_companies_title: "ملفات الشركات والمؤسسات",
       guide_companies_body: "تختلف الملفات بحسب الدور: تعرض شركات الإطلاق الأسطول والسجل، وشركات الدفع المحركات والاختبارات، والوكالات البرامج والتاريخ، ومصنّعو الأقمار المنتجات والعملاء.\n\nتضم الفئات الثماني الجديدة المكوّنات والحمولات والخدمات الأرضية والخدمات المدارية والجامعات ومنشآت الاختبار والمحطات الأرضية ومراكز التحكم؛ ولكل مجال خمسة تبويبات متخصصة. راجع «دليل فئات الخريطة الأربع عشرة» لمعرفة وظيفة كل فئة وعناوين تبويباتها.\n\nتعدّد الأدوار لا يعني بالضرورة تكرار السجلات. والحقل الفارغ لا يعني عدم وجود المعلومة في الواقع؛ كما أن رابط الموقع أو مصدر الصورة لا يوثق كل ادعاء.",
       guide_site_title: "ملف موقع الإطلاق",
@@ -345,11 +345,11 @@
       guide_data_title: "الاتصال والبيانات",
       guide_data_body: "إذا تعذّر تحميل الخريطة المتصلة، يستخدم الموقع الخريطة المحلية. تتطلب معلومات الإطلاقات القادمة المباشرة اتصالاً بالإنترنت؛ وقد يختلف نطاق البيانات وموعد تحديثها بين السجلات.",
       guide_scope_title: "نطاق التغطية",
-      guide_scope_body: "تعرض الخريطة سجلات الشركات والمؤسسات والبنية التحتية الموجودة حالياً في ORBITA، ولا تمثل إحصاءً عالمياً كاملاً. تغطي بيانات الهبوط والاستعادة 20 موقعاً ممثلاً في أربع دول والمياه الدولية، مع سجل تاريخي مختار، وليس جميع المواقع أو عمليات الهبوط. وغياب سجل لا يثبت عدم وجود الجهة أو الحدث في الواقع.",
+      guide_scope_body: "تعرض الخريطة سجلات الشركات والمؤسسات والبنية التحتية الموجودة حالياً في KEYBAN، ولا تمثل إحصاءً عالمياً كاملاً. تغطي بيانات الهبوط والاستعادة 20 موقعاً ممثلاً في أربع دول والمياه الدولية، مع سجل تاريخي مختار، وليس جميع المواقع أو عمليات الهبوط. وغياب سجل لا يثبت عدم وجود الجهة أو الحدث في الواقع.",
       guide_sources_title: "المصادر وحداثة البيانات",
       guide_sources_body: "تعتمد سجلات الإطلاقات القادمة على بيانات The Space Devs؛ ويزامن التطبيق بعض التواريخ والحالات مع Launch Library 2. تعرض لوحة الإطلاقات تاريخ تحديث البيانات المحلية وحالة المزامنة المباشرة. قائمة حالات الهبوط القادمة لقطة يدوية من Launch Library 2 وليست تدفقاً مباشراً؛ ويظهر في علامة التبويب مصدر اللقطة وتاريخها وتاريخ التحديث المحلي. الصف بلا تاريخ يعني أن المهمة في قائمة الانتظار دون جدول زمني موثوق. تعرض ملفات الاستعادة روابط مصادر الأحداث وتواريخ المراجعة. أما سجلات الشركات والمواقع والمهمات التاريخية فلا تحفظ مصدراً وتاريخ مراجعة لكل حقل بصورة متسقة؛ ورابط الموقع الإلكتروني أو اعتماد الصورة ليس بالضرورة مصدراً لكل تفاصيل الملف.",
       guide_metrics_title: "الحالات وتفسير الأعداد",
-      guide_metrics_body: "تصف حالات نشط/غير نشط/خامل/قيد الإنشاء حالة موقع الإطلاق وليس نتيجة إطلاق محدد. في ملفات مواقع الإطلاق، تشير Go/TBC/TBD إلى حالة الجدول من المصدر، وتوضح علامة اليوم/الشهر/الربع/TBA دقة الموعد؛ ولا يضمن أي منها حدوث الإطلاق. ويجمع ملف الدولة السجلات المسندة إليها في ORBITA، لا جميع المنشآت التشغيلية. أما الصفر أو الحقل الفارغ فيشير إلى البيانات الحالية، ولا يثبت عدم وجود الجهة في الواقع.",
+      guide_metrics_body: "تصف حالات نشط/غير نشط/خامل/قيد الإنشاء حالة موقع الإطلاق وليس نتيجة إطلاق محدد. في ملفات مواقع الإطلاق، تشير Go/TBC/TBD إلى حالة الجدول من المصدر، وتوضح علامة اليوم/الشهر/الربع/TBA دقة الموعد؛ ولا يضمن أي منها حدوث الإطلاق. ويجمع ملف الدولة السجلات المسندة إليها في KEYBAN، لا جميع المنشآت التشغيلية. أما الصفر أو الحقل الفارغ فيشير إلى البيانات الحالية، ولا يثبت عدم وجود الجهة في الواقع.",
       guide_limits_title: "دقة المواقع والحدود وعدم اليقين",
       guide_limits_body: "إحداثيات ملفات الهبوط والاستعادة نقاط مرجعية/تمثيلية، وليست بالضرورة موضع التماس أو التشغيل الدقيق. والهدف المعلن للهبوط لا يثبت أين هبطت المركبة فعلياً. لا تعرض هذه الملفات مواقع السفن مباشرة ولا مناطق السلامة؛ راجع ملاحظة الإحداثيات ومصدرها في كل سجل. تستخدم حدود الدول Terrae 2026.10 المبنية على لقطة OpenStreetMap بتاريخ 28 سبتمبر 2026. وهي بيانات مرجعية جغرافية وليست حدوداً قانونية معتمدة؛ وقد تختلف المناطق المتنازع عليها أو إصدارات الخرائط.",
       guide_glossary_title: "مصطلحات مشتركة لهذه الأقسام",
@@ -363,7 +363,7 @@
       guide_search_hint: "يبحث محلياً في العناوين والشروح والكلمات المرتبطة؛ لا حاجة إلى الإنترنت.",
       guide_search_clear: "مسح بحث الدليل",
       guide_tasks_title: "ابدأ من هنا",
-      guide_tasks_intro: "اختر مهمة لفتح شرح القسم المناسب في ORBITA.",
+      guide_tasks_intro: "اختر مهمة لفتح شرح القسم المناسب في KEYBAN.",
       guide_task_find_title: "العثور على شركة أو موقع أو دولة",
       guide_task_find_body: "شرح الخريطة والفئات وقائمة النتائج",
       guide_task_counts_title: "فهم الأعداد والحالات",
@@ -375,7 +375,7 @@
       guide_suggestions_label: "اقتراحات الدليل",
       guide_suggest_map: "الخريطة والفئات",
       guide_suggest_metrics: "الأعداد والحالات",
-      guide_topics_title: "استكشف أقسام ORBITA",
+      guide_topics_title: "استكشف أقسام KEYBAN",
       guide_topics_intro: "تساعد الأيقونات والمعاينات على تمييز القسم؛ والرسوم التوضيحية تخطيطية ولا تعرض بيانات حية.",
       guide_open_map: "فتح بحث الخريطة",
       guide_open_report: "فتح نموذج الإبلاغ",
@@ -523,6 +523,12 @@
 
   var lastMarkerSig = "", map = null, mapResizeObserver = null;
   var markerFeatureCollection = { type: "FeatureCollection", features: [] };
+  var publishedMarkerSnapshots = new WeakMap();
+  function publishMarkerSnapshot(source) {
+    if (!source || typeof source.setData !== "function" || publishedMarkerSnapshots.get(source) === markerFeatureCollection) return;
+    source.setData(markerFeatureCollection);
+    publishedMarkerSnapshots.set(source, markerFeatureCollection);
+  }
   var markerPointsByKey = Object.create(null), markerClustersByKey = Object.create(null);
   var recoveryMarkersByKey = Object.create(null), markerImagePromises = Object.create(null), markerLayerEnsurePromise = null;
   // Debounce reclustering during camera motion; the previous 100ms source churn
@@ -535,7 +541,7 @@
   var MAP_FILTERS_STORAGE_KEY = "orbita_map_filters_v1";
   var MAP_FILTERS_V2_STORAGE_KEY = "orbita_map_filters_v2";
   var DEFAULT_MAP_FILTERS = {
-    launch: false, propulsion: false, agency: true, satmaker: false, site: true, recovery: false,
+    launch: false, propulsion: false, agency: true, satmaker: true, site: false, recovery: false,
     components: false, payloads: false, ground_services: false, inspace_services: false,
     test_facility: false, ground_station: false, mission_control: false, university_space: false
   };
@@ -1037,13 +1043,13 @@
     document.documentElement.dir = (LANG === "fa" || LANG === "ar") ? "rtl" : "ltr";
 
     var pageMeta = LANG === "ar" ? {
-      title: "ORBITA — منصة معلومات الفضاء والطيران",
+      title: "KEYBAN — منصة معلومات الفضاء والطيران",
       description: "خريطة عالمية للشركات والوكالات الفضائية ومواقع الإطلاق والهبوط والاستعادة."
     } : LANG === "en" ? {
-      title: "ORBITA — Aerospace Intelligence Platform",
+      title: "KEYBAN — Aerospace Intelligence Platform",
       description: "A global map of space companies, agencies, launch sites, and landing/recovery locations."
     } : {
-      title: "ORBITA — سامانهٔ اطلاعات هوافضا",
+      title: "کی‌بان | KEYBAN — سامانهٔ اطلاعات هوافضا",
       description: "سامانهٔ اطلاعات هوافضا: نقشهٔ جهانی شرکت‌ها، سازمان‌ها، پایگاه‌ها و محل‌های فرود و بازیابی."
     };
     document.title = pageMeta.title;
@@ -1978,7 +1984,7 @@
       scheduleMapOverlayRepair(0);
     }
   }
-  function applyMapStyle() {
+  function applyMapStyle(deferUntilSettled) {
     if (!map) return;
     var requestId = ++mapStyleRequestId;
     if (BASEMODE === "offline") {
@@ -1992,7 +1998,16 @@
       if (!map || requestId !== mapStyleRequestId || BASEMODE === "offline" ||
           requestedUrl !== onlineStyleUrl() || requestedLang !== LANG) return;
       if (!st) { useOfflineStyleFallback(); return; }
-      installMapStyle(withCountryInteractionSource(st), "online");
+      var installRequestedStyle = function () {
+        if (!map || requestId !== mapStyleRequestId || BASEMODE === "offline" ||
+            requestedUrl !== onlineStyleUrl() || requestedLang !== LANG) return;
+        installMapStyle(withCountryInteractionSource(st), "online");
+      };
+      // The background startup upgrade must not clear the visible style in the
+      // middle of a wheel/trackpad gesture. Explicit theme changes remain immediate.
+      if (deferUntilSettled === true && map.isMoving && map.isMoving()) {
+        map.once("moveend", installRequestedStyle);
+      } else installRequestedStyle();
     }).catch(function () {
       if (requestId === mapStyleRequestId && BASEMODE !== "offline") useOfflineStyleFallback();
     });
@@ -2204,6 +2219,17 @@
 
   /* space hub city labels rendered as DOM markers */
   var cityMarkers = [], CITIES = null, SHOW_CITIES = localStorage.getItem("orbita_cities") === "true";
+  var cityDataPromise = null, cityZoomTier = null;
+  function ensureCityData() {
+    if (CITIES) return Promise.resolve(CITIES);
+    if (cityDataPromise) return cityDataPromise;
+    cityDataPromise = fetch("assets/geo/cities.json?v=" + (window.ORBITA_V || "1"))
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (d) { if (!d || !Array.isArray(d.features)) throw new Error("Invalid city layer"); CITIES = d; return d; })
+      .catch(function () { return null; })
+      .finally(function () { cityDataPromise = null; });
+    return cityDataPromise;
+  }
   function updateCitiesBtn() {
     var cb = $("#citiesBtnText");
     if (cb) {
@@ -2224,8 +2250,13 @@
     if (!map) return;
     cityMarkers.forEach(function (m) { m.remove(); });
     cityMarkers = [];
+    cityZoomTier = null;
     updateCitiesBtn();
-    if (!CITIES || !SHOW_CITIES || BASEMODE === "online") return;
+    if (!SHOW_CITIES || BASEMODE === "online") return;
+    if (!CITIES) {
+      ensureCityData().then(function (d) { if (d && SHOW_CITIES && BASEMODE !== "online" && !cityMarkers.length) buildCityLabels(); });
+      return;
+    }
     CITIES.features.forEach(function (f) {
       var el = document.createElement("div");
       el.className = "city-label r" + (f.properties.RANK || 2);
@@ -2242,8 +2273,11 @@
   }
 
   function zoomCityLabels() {
-    if (!map) return;
+    if (!map || !cityMarkers.length) return;
     var z = map.getZoom();
+    var tier = !SHOW_CITIES ? -1 : z < 3.2 ? 0 : z < 4.2 ? 1 : z < 5 ? 2 : 3;
+    if (tier === cityZoomTier) return;
+    cityZoomTier = tier;
     cityMarkers.forEach(function (m) {
       var el = m.getElement();
       if (!SHOW_CITIES) {
@@ -2268,11 +2302,13 @@
   }
   function initMap() {
     clearBrokenPreviewMapHash();
-    setTimeout(function() {
-      var el = document.getElementById("mapStatus");
-      if (el) el.style.display = "none";
-    }, 2000);
-    if (typeof maplibregl === "undefined") { $("#mapStatus").textContent = "MapLibre failed to load."; return; }
+    if (typeof maplibregl === "undefined") {
+      var status = $("#mapStatus");
+      if (status) { status.textContent = LANG === "fa" ? "نقشه بارگذاری نشد؛ اتصال را بررسی و صفحه را دوباره باز کنید." : LANG === "ar" ? "تعذر تحميل الخريطة؛ تحقق من الاتصال وأعد فتح الصفحة." : "Map could not load; check your connection and reload."; status.style.display = "block"; }
+      if (window.RASPEHR_READY) window.RASPEHR_READY();
+      else if (window.KEYBAN_RELEASE_SPLASH) window.KEYBAN_RELEASE_SPLASH("map-unavailable");
+      return;
+    }
     /* correct Persian/Arabic/Hebrew shaping: load RTL plugin before map creation */
     try {
       if (maplibregl.setRTLTextPlugin) {
@@ -2287,7 +2323,22 @@
       createMap(withCountryInteractionSource(cs), "online");
     } else {
       createMap(offlineStyle(), "offline");
-      if (BASEMODE !== "offline") applyMapStyle();
+      if (BASEMODE !== "offline") {
+        var initialRequestId = mapStyleRequestId, upgradeStarted = false, upgradeTimer = 0;
+        var upgrade = function () {
+          if (upgradeStarted) return;
+          upgradeStarted = true;
+          if (upgradeTimer) clearTimeout(upgradeTimer);
+          // Don't override a map style/theme explicitly selected by the visitor.
+          if (BASEMODE !== "offline" && mapStyleRequestId === initialRequestId) applyMapStyle(true);
+        };
+        // Present the local map first. Allow two animation frames for the reveal,
+        // with a bounded fallback when local assets fail or are very slow.
+        map.once("load", function () {
+          requestAnimationFrame(function () { requestAnimationFrame(upgrade); });
+        });
+        upgradeTimer = setTimeout(upgrade, 2400);
+      }
     }
   }
 
@@ -2347,7 +2398,7 @@
       maxZoom: 20,
       hash: true,
       fadeDuration: 0,
-      maxTileCacheSize: 256,
+      maxTileCacheSize: !mobileView() && (!navigator.deviceMemory || navigator.deviceMemory >= 4) ? 384 : 256,
       trackResize: true,
       attributionControl: { compact: true },
       customAttribution: "© OpenStreetMap contributors; Terrae"
@@ -2378,8 +2429,10 @@
     map.addControl(new maplibregl.FullscreenControl(), "bottom-right");
     map.addControl(new maplibregl.ScaleControl({ unit: "metric" }), "bottom-left");
 
+    var firstMapLoaded = false;
     map.on("load", function () {
       window.RASPEHR_BASEMAP_STATE = { mode: activeMapStyleMode, transitioning: false };
+      firstMapLoaded = true;
       try { map.resize(); maintainWorldCoverage(); } catch (e) {}
       // Release the branded overlay after the first usable map, not after a timer.
       if (window.RASPEHR_READY) requestAnimationFrame(function () { window.RASPEHR_READY(); });
@@ -2389,8 +2442,8 @@
       bindMarkerHoverEvents();
       renderMarkers();
       loadCountryLabels().then(function (d) { if (d) buildLabels(); });
-      fetch("assets/geo/cities.json?v=" + (window.ORBITA_V || "1")).then(function (r) { return r.json(); })
-        .then(function (d) { CITIES = d; buildCityLabels(); }).catch(function () {});
+      buildCityLabels();
+      if (window.performance && performance.mark) performance.mark("keyban-map-load");
     });
     // style.load fires after a basemap switch even while its remote tiles are still loading.
     // Install local country interaction layers then, instead of waiting for isStyleLoaded() (idle).
@@ -2411,7 +2464,7 @@
         } else scheduleMapOverlayRepair(250);
       }).catch(function () { scheduleMapOverlayRepair(400); });
       var status = $("#mapStatus");
-      if (status) status.style.display = "none";
+      if (status && firstMapLoaded) status.style.display = "none";
     });
     // styledata can fire repeatedly before a style is usable; never build
     // interaction layers against it. The style.load + idle hooks own recovery.
@@ -2437,24 +2490,30 @@
     map.on("movestart", clearMapInteractionHover); // never leave a tooltip behind during a camera flight/pan
     var rafZoom = null;
     map.on("zoom", function () {
-      clearMapInteractionHover();
-      if (rafZoom) cancelAnimationFrame(rafZoom);
+      // movestart already clears hover. Keep the desktop render loop light.
+      if (mobileView()) clearMapInteractionHover();
+      if (rafZoom || (!labelMarkers.length && !cityMarkers.length)) return;
       rafZoom = requestAnimationFrame(function () {
+        rafZoom = null;
         zoomLabels();
         zoomCityLabels();
       });
     });
     var rafMove = null;
     map.on("move", function () {
-      if (rafMove) cancelAnimationFrame(rafMove);
+      if (rafMove) return;
       rafMove = requestAnimationFrame(function () {
-        var c = map.getCenter();
-        $("#coords").textContent = c.lat.toFixed(2) + ", " + c.lng.toFixed(2) + " · z" + map.getZoom().toFixed(1);
+        rafMove = null;
+        var c = map.getCenter(), el = $("#coords");
+        var next = c.lat.toFixed(2) + ", " + c.lng.toFixed(2) + " · z" + map.getZoom().toFixed(1);
+        if (el && el.textContent !== next) el.textContent = next;
       });
     });
     var tileErrorBurst = 0, tileErrorLastAt = 0;
     map.on("error", function (e) {
       var err = e && e.error, message = String(err && err.message || "");
+      // Requests cancelled during camera motion are not a basemap failure.
+      if (err && (err.name === "AbortError" || /\b(?:aborted|cancelled|canceled)\b/i.test(message))) return;
       console.warn("map:", message || e);
       // Individual tile failures are harmless. When many remote tiles fail
       // in one burst, the basemap can be entirely blank despite style.load.
@@ -2470,7 +2529,7 @@
           return;
         }
       }
-      if (!mapStyleTransitionPending) scheduleMapOverlayRepair(600);
+      if (!mapStyleTransitionPending && !markerOverlayIsComplete()) scheduleMapOverlayRepair(600);
     });
     try {
       var canvas = map.getCanvas();
@@ -3201,6 +3260,8 @@
       if (!imagesReady || !map || generation !== mapStyleGeneration || mapStyleTransitionPending || !map.getStyle()) return false;
       if (!map.getSource(MARKER_SOURCE)) {
         map.addSource(MARKER_SOURCE, { type: "geojson", data: markerFeatureCollection, promoteId: "markerKey", maxzoom: 20 });
+        var createdSource = map.getSource(MARKER_SOURCE);
+        if (createdSource) publishedMarkerSnapshots.set(createdSource, markerFeatureCollection);
       }
       var clusterFilter = markerClusterFilter(), pointFilter = markerPointFilter();
       addMarkerLayerIfMissing({ id: MARKER_CLUSTER_SHADOW_LAYER, type: "circle", source: MARKER_SOURCE, filter: clusterFilter,
@@ -3227,7 +3288,7 @@
         layout: { "icon-image": ["get", "clusterLabelImage"], "icon-size": 1.16, "icon-anchor": "center",
           "icon-allow-overlap": true, "icon-ignore-placement": true, "icon-padding": 0 } });
       var source = map.getSource(MARKER_SOURCE);
-      if (source && source.setData) source.setData(markerFeatureCollection);
+      publishMarkerSnapshot(source);
       bindMarkerHoverEvents();
       return true;
     }).catch(function (e) {
@@ -3375,8 +3436,9 @@
       renderMarkers();
       return;
     }
-    // Keep existing rendered markers moving with the camera rather than sending
-    // a fresh large GeoJSON collection to a worker every 100ms during zoom.
+    // Desktop wheel/trackpad bursts keep the previous snapshot until zoomend.
+    // Preserve the existing intermediate update behavior on phones.
+    if (!mobileView()) return;
     markerZoomRefreshTimer = setTimeout(function () {
       markerZoomRefreshTimer = 0;
       renderMarkers();
@@ -3390,16 +3452,14 @@
       // on isStyleLoaded(): zoom/filter changes must reach the GeoJSON worker as soon as possible.
       // MapLibre keeps the current rendered tile until the replacement has been prepared.
       ensureCurrentClusterLabelImages();
-      try { if (source._data !== markerFeatureCollection) source.setData(markerFeatureCollection); } catch (e) {}
+      try { publishMarkerSnapshot(source); } catch (e) {}
       return;
     }
     ensureMarkerLayers(false).then(function (ready) {
       if (!ready || !map) return;
       ensureCurrentClusterLabelImages();
       var latestSource = map.getSource(MARKER_SOURCE);
-      if (latestSource && latestSource.setData && latestSource._data !== markerFeatureCollection) {
-        latestSource.setData(markerFeatureCollection);
-      }
+      publishMarkerSnapshot(latestSource);
     }).catch(function () {});
   }
   function renderMarkers(force) {
@@ -3413,7 +3473,7 @@
       // The feature signature may already be current even though style loading previously
       // prevented publication; reconcile the source before treating this render as a no-op.
       if (currentMarkerSource && currentMarkerSource.setData) {
-        if (currentMarkerSource._data !== markerFeatureCollection) publishMarkerFeatureCollection();
+        if (publishedMarkerSnapshots.get(currentMarkerSource) !== markerFeatureCollection) publishMarkerFeatureCollection();
         return;
       }
       ensureMarkerLayers(true);
@@ -9460,7 +9520,7 @@
     }
   },
   "blue-canyon": {
-    "history": "تأسست Blue Canyon عام 2008 في لافاييت بولاية كولورادو، وتصنع أقماراً صغيرة كاملة ومكوّنات دقيقة للتحكم بالاتجاه. وقد حلّقت عجلات ردّ الفعل ومتعقّبات النجوم التي تنتجها في مئات المهمات. واشترتها شركة Raytheon الدفاعية أواخر 2020، وأصبحت تابعة لـRTX. ووصل عدد المركبات التي أُطلقت من خطوطها إلى أكثر من 90. وفي يناير 2026 حملت منصتها Saturn-200 مهمة Pandora التابعة لـNASA إلى المدار لدراسة أجواء الكواكب الخارجية. وفي يونيو 2026 وافقت MDA Space الكندية على شراء الشركة نقداً مقابل 620 مليون دولار، بانتظار موافقة الجهات التنظيمية قبل نهاية العام.",
+    "history": "تأسست Blue Canyon عام 2008 في لافاييت بولاية كولورادو، وتصنع أقماراً صغيرة كاملة ومكوّنات دقيقة للتحكم بالاتجاه. وقد حلّقت عجلات ردّ الفعل ومتعقّبات النجوم التي تنتجها في مئات المهمات. واشترتها شركة Raytheon الدفاعية أواخر 2020، وأصبحت تابعة لـRTX. ووصل عدد المركبات التي أُطلقت من خطوطها إلى أكثر من 90. وفي يناير 2026 حملت منصتها Saturn-200 مهمة Pandora التابعة لـNASA إلى المدار لدراسة أجواء الكواكب الخارجية. وفي يونيو 2026 أعلنت MDA Space اتفاق الاستحواذ، ثم أكملت شراء Blue Canyon من RTX في 27 نوفمبر 2026. وأعلنت إعادة تسمية الشركة لتعمل باسم MDA Space USA.",
     "productHistory": "تطورت من أقمار CubeSat بحجم 3U إلى أقمار Saturn المصغّرة؛ سبع عائلات من المنصات وأكثر من 3,800 مكوّن حلّق في الفضاء.",
     "customers": {
       "NASA": "وكالة NASA",
@@ -9474,7 +9534,7 @@
       "Flight components aboard hundreds of other makers' satellites": "مكوّنات طيران على أقمار مئات المصنّعين الآخرين"
     },
     "plans": {
-      "Close the MDA sale by the end of 2026": "إتمام صفقة البيع إلى MDA قبل نهاية 2026",
+      "Close the MDA sale by the end of 2026": "أُنجز الاستحواذ في 27 نوفمبر 2026",
       "Scale up attitude-control component production": "توسيع إنتاج مكوّنات التحكم بالاتجاه",
       "Larger buses for defense constellations": "تطوير منصات أكبر لكوكبات الدفاع"
     },
@@ -9496,8 +9556,8 @@
         "زادت الشركة الطاقة التصنيعية لعجلات ردّ الفعل."
       ],
       "2026|MDA sale agreed": [
-        "اتفاق بيع MDA",
-        "صفقة نقدية بقيمة 620 مليون دولار، بانتظار الموافقات التنظيمية."
+        "إتمام استحواذ MDA",
+        "اكتملت الصفقة في 27 نوفمبر 2026 وأُعلن اسم MDA Space USA."
       ]
     },
     "products": {
@@ -10903,7 +10963,7 @@
     var atEsaCoordinate = o.coordinate_precision === "esa_published_station_coordinate";
     var tr = function(fa, en, ar) { return LANG === 'fa' ? fa : LANG === 'ar' ? ar : en; };
     var labels = {
-      mark:tr("نشان طراحی‌شده ORBITA؛ لوگوی رسمی نیست", "ORBITA-designed mark; not an official logo", "رمز صممته ORBITA؛ ليس شعاراً رسمياً"),
+      mark:tr("نشان طراحی‌شده KEYBAN؛ لوگوی رسمی نیست", "KEYBAN-designed mark; not an official logo", "رمز صممته KEYBAN؛ ليس شعاراً رسمياً"),
       evidence:tr("منابع و مدارک", "Sources & evidence", "المصادر والأدلة"),
       source:tr("مدرک", "Source", "المصدر"),
       check:tr("آخرین بررسی منابع", "Sources last reviewed", "آخر مراجعة للمصادر"),
@@ -11085,9 +11145,9 @@
   }
   function graphCopy(key) {
     var words = {
-      fa: { title: 'شبکه ارتباطات', roles: 'نقش‌های تخصصی این موجودیت', source: 'منبع رابطه', connected: 'پرونده‌های مرتبط', status: 'روابط مستند و پیوندهای ثبت‌شده؛ هر دو لزوماً به معنی همکاری مستقیم یا مالکیت نیستند', explore: 'بازکردن شناسنامه', evidence: 'منشأ داده', openNetwork: 'مشاهده در شبکه کامل', openMission: 'بازکردن رکورد مأموریت', openSite: 'بازکردن شناسنامه پایگاه', catalogueSource: 'ثبت‌شده در بانک مأموریت‌های رسپهر', externalSource: 'منبع رسمی/سازمانی' },
-      en: { title: 'Relationship network', roles: 'Specialist roles of this entity', source: 'Relationship source', connected: 'Related records', status: 'Documented links and catalogue associations; neither automatically implies direct collaboration or ownership', explore: 'Open dossier', evidence: 'Data provenance', openNetwork: 'Explore full network', openMission: 'Open mission record', openSite: 'Open launch-site dossier', catalogueSource: 'Recorded in the RASPEHR mission catalogue', externalSource: 'Official / institutional source' },
-      ar: { title: 'شبكة العلاقات', roles: 'الأدوار المتخصصة لهذا الكيان', source: 'مصدر العلاقة', connected: 'السجلات المرتبطة', status: 'روابط موثقة وارتباطات مسجلة في الفهرس؛ ولا تعني تلقائياً تعاوناً مباشراً أو ملكية', explore: 'فتح الملف', evidence: 'مصدر البيانات', openNetwork: 'استكشاف الشبكة الكاملة', openMission: 'فتح سجل المهمة', openSite: 'فتح ملف موقع الإطلاق', catalogueSource: 'مسجل في فهرس رسپهر للمهام', externalSource: 'مصدر رسمي / مؤسسي' }
+      fa: { title: 'شبکه ارتباطات', roles: 'نقش‌های تخصصی این موجودیت', source: 'منبع رابطه', connected: 'پرونده‌های مرتبط', status: 'روابط مستند و پیوندهای ثبت‌شده؛ هر دو لزوماً به معنی همکاری مستقیم یا مالکیت نیستند', explore: 'بازکردن شناسنامه', evidence: 'منشأ داده', openNetwork: 'مشاهده در شبکه کامل', openMission: 'بازکردن رکورد مأموریت', openSite: 'بازکردن شناسنامه پایگاه', catalogueSource: 'ثبت‌شده در بانک مأموریت‌های کی‌بان', externalSource: 'منبع رسمی/سازمانی' },
+      en: { title: 'Relationship network', roles: 'Specialist roles of this entity', source: 'Relationship source', connected: 'Related records', status: 'Documented links and catalogue associations; neither automatically implies direct collaboration or ownership', explore: 'Open dossier', evidence: 'Data provenance', openNetwork: 'Explore full network', openMission: 'Open mission record', openSite: 'Open launch-site dossier', catalogueSource: 'Recorded in the KEYBAN mission catalogue', externalSource: 'Official / institutional source' },
+      ar: { title: 'شبكة العلاقات', roles: 'الأدوار المتخصصة لهذا الكيان', source: 'مصدر العلاقة', connected: 'السجلات المرتبطة', status: 'روابط موثقة وارتباطات مسجلة في الفهرس؛ ولا تعني تلقائياً تعاوناً مباشراً أو ملكية', explore: 'فتح الملف', evidence: 'مصدر البيانات', openNetwork: 'استكشاف الشبكة الكاملة', openMission: 'فتح سجل المهمة', openSite: 'فتح ملف موقع الإطلاق', catalogueSource: 'مسجل في فهرس کی‌بان للمهام', externalSource: 'مصدر رسمي / مؤسسي' }
     };
     return (words[LANG] || words.en)[key] || key;
   }
@@ -11097,7 +11157,7 @@
       operational_vehicle:'وسیله عملیاتی', operational_role_public:'نقش عملیاتی اعلام‌شده',
       documented_association_not_ownership_claim:'ارتباط مستند؛ نه ادعای مالکیت', single_launch_2026:'یک خدمت پرتاب ثبت‌شده در ۲۰۲۶',
       same_headquarters_campus_no_separate_map_marker:'هم‌مکانی در پردیس؛ نشانگر مستقل ندارد', operational_subfacility_not_independent_site:'زیرتأسیسات عملیاتی؛ نه پایگاه مستقل', documented_parent_organization:'سازمان مادر ثبت‌شده',
-      catalogue_operator_field_not_independent_external_verification:'فیلد اپراتور در بانک رسپهر؛ بدون تأیید مستقل بیرونی',
+      catalogue_operator_field_not_independent_external_verification:'فیلد اپراتور در بانک کی‌بان؛ بدون تأیید مستقل بیرونی',
       catalogue_site_field_not_pad_level_verification:'پایگاه درج‌شده در رکورد؛ نه تأیید سکوی دقیق'
     };
     var en = {
@@ -11105,7 +11165,7 @@
       operational_vehicle:'Operational vehicle', operational_role_public:'Publicly documented operational role',
       documented_association_not_ownership_claim:'Documented association; not an ownership claim', single_launch_2026:'One recorded launch service in 2026',
       same_headquarters_campus_no_separate_map_marker:'Same headquarters campus; no separate map marker', operational_subfacility_not_independent_site:'Operational subfacility; not an independent site', documented_parent_organization:'Documented parent organization',
-      catalogue_operator_field_not_independent_external_verification:'RASPEHR catalogue operator field; not independently verified externally',
+      catalogue_operator_field_not_independent_external_verification:'KEYBAN catalogue operator field; not independently verified externally',
       catalogue_site_field_not_pad_level_verification:'Site listed in record; not exact-pad verification'
     };
     var ar = {
@@ -11113,7 +11173,7 @@
       operational_vehicle:'مركبة تشغيلية', operational_role_public:'دور تشغيلي معلن',
       documented_association_not_ownership_claim:'ارتباط موثق؛ وليس ادعاء ملكية', single_launch_2026:'خدمة إطلاق مسجلة واحدة في 2026',
       same_headquarters_campus_no_separate_map_marker:'في الحرم نفسه؛ دون علامة مستقلة', operational_subfacility_not_independent_site:'منشأة فرعية تشغيلية وليست موقعاً مستقلاً', documented_parent_organization:'جهة أم موثقة',
-      catalogue_operator_field_not_independent_external_verification:'حقل المشغل في فهرس رسپهر؛ دون تحقق خارجي مستقل',
+      catalogue_operator_field_not_independent_external_verification:'حقل المشغل في فهرس کی‌بان؛ دون تحقق خارجي مستقل',
       catalogue_site_field_not_pad_level_verification:'الموقع المذكور في السجل؛ وليس تحققاً من المنصة الدقيقة'
     };
     return (LANG === 'fa' ? fa : LANG === 'ar' ? ar : en)[scope] || scope || '';
@@ -11233,6 +11293,17 @@
   var raspehrStage5LastDetail = null;
   function openDetail(p) {
     if (!p) return;
+    // S3: display the role-specific source dossier, not a load-order-dependent copy.
+    if (p.o && p.cat && p.o.__raspehr_role_records) {
+      var roleVariant = p.o.__raspehr_role_records[p.cat];
+      if (roleVariant) {
+        var canonicalBase = p.o;
+        var roleDossier = Object.assign({}, canonicalBase, roleVariant);
+        roleDossier.secondary_categories = (canonicalBase.secondary_categories || []).slice();
+        roleDossier.__raspehr_role_records = canonicalBase.__raspehr_role_records;
+        p = { kind: p.kind, cat: p.cat, o: roleDossier };
+      }
+    }
     // Track the canonical dossier that is currently visible; do not copy its body.
     var stage5Source = p.o || p;
     var stage5Kind = p.kind || p.cat || stage5Source.cat || 'company';
@@ -11918,10 +11989,14 @@
   /* ================= boot: local map first, core data in parallel, optional data on demand ================= */
   var LAYER_STATE = { sites: "idle", recoveries: "idle" };
   var LAYER_PROMISES = Object.create(null);
+  var mapUIRefreshFrame = null;
   function refreshMapUI() {
-    // Profile-only iframe has no map renderer; avoid rebuilding hidden map DOM.
-    if (window.RASPEHR_PROFILE_EMBEDDED) return;
-    buildLayerBar(); renderMarkers(); renderList();
+    // Merge simultaneous layer completions into one DOM and GeoJSON update.
+    if (window.RASPEHR_PROFILE_EMBEDDED || mapUIRefreshFrame !== null) return;
+    mapUIRefreshFrame = requestAnimationFrame(function () {
+      mapUIRefreshFrame = null;
+      buildLayerBar(); renderMarkers(); renderList();
+    });
   }
   function loadLayer(key, url, assign, after) {
     if (LAYER_STATE[key] === "ready") return Promise.resolve(true);
@@ -11950,20 +12025,42 @@
     LAYER_PROMISES[key] = request;
     return request;
   }
-  function mergeCompanyCategoryRows(rows) {
+  // S3: consolidate company identities, retaining a complete dossier for each loaded role.
+  // A legal entity may appear in more than one source category; map pins remain unique by id.
+  function mergeCompanyCategoryRows(rows, sourceCategory) {
     var merged = (DATA.companies || []).slice(), indices = Object.create(null);
     merged.forEach(function (c, i) { if (c && c.id != null) indices[String(c.id)] = i; });
     rows.forEach(function (c) {
-      if (!c || c.id == null) return;
+      if (!c || c.id == null || c.alias_of_id) return;
       var key = String(c.id), index = indices[key];
-      if (index !== undefined) {
-        // Upgrade only a lightweight preview to a complete record; never overwrite
-        // an already loaded original record with a preview or secondary membership.
-        if (merged[index].__orbita_fast_summary && !c.__orbita_fast_summary) merged[index] = c;
+      var category = sourceCategory || c.cat || '';
+      if (index === undefined) {
+        var first = Object.assign({}, c);
+        if (!first.__orbita_fast_summary && category) first.__raspehr_source_category = category;
+        indices[key] = merged.length;
+        merged.push(first);
         return;
       }
-      indices[key] = merged.length;
-      merged.push(c);
+      var prior = merged[index];
+      var priorIsSummary = !!prior.__orbita_fast_summary;
+      var nextIsSummary = !!c.__orbita_fast_summary;
+      // A summary must never replace full record content, even after an async race.
+      var replacePrimary = (priorIsSummary && !nextIsSummary) ||
+        (!priorIsSummary && !nextIsSummary && category === c.cat && prior.__raspehr_source_category !== prior.cat);
+      var canonical = replacePrimary ? Object.assign({}, c) : Object.assign({}, prior);
+      var secondary = [];
+      [prior.cat].concat(prior.secondary_categories || [], c.cat, c.secondary_categories || []).forEach(function (role) {
+        if (typeof role === 'string' && role && role !== canonical.cat && secondary.indexOf(role) < 0) secondary.push(role);
+      });
+      canonical.secondary_categories = secondary;
+      var roleRecords = Object.assign({}, prior.__raspehr_role_records || {});
+      if (!priorIsSummary && prior.__raspehr_source_category && !roleRecords[prior.__raspehr_source_category])
+        roleRecords[prior.__raspehr_source_category] = prior;
+      if (!nextIsSummary && category) roleRecords[category] = c;
+      if (Object.keys(roleRecords).length > 1) canonical.__raspehr_role_records = roleRecords;
+      if (!nextIsSummary && replacePrimary) canonical.__raspehr_source_category = category;
+      else if (prior.__raspehr_source_category) canonical.__raspehr_source_category = prior.__raspehr_source_category;
+      merged[index] = canonical;
     });
     DATA.companies = merged;
   }
@@ -11980,7 +12077,7 @@
         if (!Array.isArray(rows)) throw new Error("Invalid map summary");
         // A rapid click can initiate a full dossier request before this one ends.
         // Never downgrade complete records when that happens.
-        if (!COMPANY_CATEGORY_FULL_READY[category]) mergeCompanyCategoryRows(rows);
+        if (!COMPANY_CATEGORY_FULL_READY[category]) mergeCompanyCategoryRows(rows, category);
         COMPANY_CATEGORY_STATE[category] = "ready";
         updateLayerChipStatus(category);
         refreshMapUI();
@@ -12008,7 +12105,7 @@
       .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
       .then(function (rows) {
         if (!Array.isArray(rows)) throw new Error("Invalid company category data");
-        mergeCompanyCategoryRows(rows);
+        mergeCompanyCategoryRows(rows, category);
         COMPANY_CATEGORY_FULL_READY[category] = true;
         COMPANY_CATEGORY_STATE[category] = "ready";
         COMPANY_CATEGORY_PROMISES[category] = null;

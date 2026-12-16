@@ -1,32 +1,49 @@
-/* RASPEHR - optional desktop full width for 3D canonical dossier host. */
+/* RASPEHR Stage 2: header/control separation for the 3D canonical dossier iframe. */
+#dossierOverlay:not(.stage4-dossier-prewarm) .stage4-dossier-head {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  isolation: isolate;
+}
+#dossierOverlay:not(.stage4-dossier-prewarm) .stage4-dossier-title {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+#dossierOverlay:not(.stage4-dossier-prewarm) :is(#dossierClose, #rs3dDossierExpand) {
+  flex: 0 0 auto;
+  position: static !important;
+  float: none !important;
+  inset: auto !important;
+  transform: none !important;
+  margin: 0 !important;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #bd9859;
+  border-radius: 9px;
+  background: #223c50;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+}
+#rs3dDossierExpand {display: none; min-width: 42px; padding: 7px 10px;}
+#rs3dDossierExpand:focus-visible, #dossierClose:focus-visible {outline: 2px solid #e9ba57; outline-offset: 2px;}
 @media (min-width: 761px) {
   #dossierOverlay.rs-dossier-expanded:not(.stage4-dossier-prewarm) {
-    position:fixed!important;
-    inset:0!important;
-    top:0!important;right:0!important;bottom:0!important;left:0!important;
-    width:100vw!important;max-width:none!important;
-    height:100vh!important;height:100dvh!important;
-    border:0!important;border-radius:0!important;
-    z-index:9900!important;
+    position: fixed !important;
+    inset: 0 !important;
+    top: 0 !important; right: 0 !important; bottom: 0 !important; left: 0 !important;
+    width: 100% !important; max-width: none !important;
+    height: 100vh !important; height: 100dvh !important;
+    border: 0 !important; border-radius: 0 !important;
+    z-index: 9900 !important;
+    overflow: hidden;
   }
-  #dossierOverlay.rs-dossier-expanded #dossierFrame {min-width:0; width:100%!important}
+  #dossierOverlay:not([hidden]):not(.stage4-dossier-prewarm) #rs3dDossierExpand {display: inline-flex;}
+  #dossierOverlay.rs-dossier-expanded #dossierFrame {min-width: 0; width: 100% !important; min-height: 0; flex: 1 1 auto;}
 }
-#rs3dDossierExpand {
-  display:none;
-  min-width:40px;
-  min-height:40px;
-  padding:7px 11px;
-  flex:none;
-  margin-inline-start:auto;
-  color:#fff;
-  background:#223c50;
-  border:1px solid #c1a26a;
-  border-radius:8px;
-  cursor:pointer;
-  font:inherit;
-}
-#rs3dDossierExpand:focus-visible{outline:2px solid #e9ba57;outline-offset:2px}
-@media (min-width:761px) {
-  #dossierOverlay:not([hidden]):not(.stage4-dossier-prewarm) #rs3dDossierExpand{display:inline-flex;align-items:center;justify-content:center}
-}
-@media (max-width:760px) {#rs3dDossierExpand{display:none!important}}
+@media (max-width: 760px) {#rs3dDossierExpand {display: none !important;}}

@@ -29,7 +29,7 @@
   if(!path)return;
   previewImage.src=path;previewImage.alt=(record.fa||row.fa)+' — '+record.status_fa;
   previewTitle.textContent='دیدن محیط پایگاه و جابه‌جایی در تصویر';
-  previewNote.textContent=record.status_fa+' · یک عکس واقعی ذخیره‌شده در رسپهر؛ نمای ۳۶۰ درجه نیست.';
+  previewNote.textContent=record.status_fa+' · یک عکس واقعی ذخیره‌شده در کی‌بان؛ نمای ۳۶۰ درجه نیست.';
  }
  function show(){
   if(!loaded)return false;
@@ -101,3 +101,16 @@
  global.RaspehrSiteViews={init,select,open:show,close,getStatus:()=>({loaded,count:catalogue.size,selected:selection&&selection.id,opened:open})};
  init();
 })(window);
+
+/* KEYBAN: support direct 3D entry and preserve existing 3D HTML. */
+(function () {
+  'use strict';
+  var current=document.currentScript;
+  function load(){
+    if(window.KEYBAN_UI_COMPAT_LOADED||document.querySelector('script[data-keyban-compat]')||!current||!current.src)return;
+    var tag=document.createElement('script');
+    tag.src=new URL('../../../assets/js/keyban-ui-compat.js?v=20261216-keyban-merged',current.src).href;
+    tag.setAttribute('data-keyban-compat','1');document.head.appendChild(tag);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',load,{once:true});else load();
+})();

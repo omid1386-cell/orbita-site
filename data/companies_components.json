@@ -568,15 +568,15 @@
     ],
     "fa_d": "سکوساز و قطعه‌ساز کلرادویی با بیش از ۹۰ فضاپیمای پرتاب‌شده. چرخ‌های عکس‌العملی و ردیاب‌های ستاره‌اش در صدها مأموریت پرواز کرده‌اند.",
     "en_d": "Colorado bus and component maker with 90+ spacecraft launched. Its reaction wheels and star trackers have flown on hundreds of missions.",
-    "org_type_fa": "شرکت خصوصی زیرمجموعهٔ آرتی‌ایکس (آمریکا)",
-    "org_type_en": "Private company under RTX (USA)",
+    "org_type_fa": "سازنده آمریکایی ماهواره و قطعات؛ زیرمجموعه ام‌دی‌ای اسپیس از ۶ آذر ۱۴۰۵ (۲۷ نوامبر ۲۰۲۶)",
+    "org_type_en": "U.S. spacecraft and component manufacturer; acquired by MDA Space on 27 November 2026",
     "location_fa": "لافایت، کلرادو، آمریکا",
     "maker_class_fa": "سکوساز ماهوارهٔ کوچک و قطعه‌ساز",
     "maker_class_en": "Smallsat bus and component maker",
     "specialty_fa": "سکوهای کوچک دقیق و قطعات کنترل وضعیت",
     "specialty_en": "Precision small buses and attitude-control components",
-    "history_fa": "بلو کنیون در سال ۲۰۰۸ در لافایت کلرادو بنیان گذاشته شد. کارش ساخت کامل ماهواره‌های کوچک و قطعات دقیق کنترل وضعیت است. چرخ‌های عکس‌العملی و ردیاب‌های ستاره‌اش در صدها مأموریت پرواز کرده‌اند. در پایان ۲۰۲۰ غول دفاعی ریتیان آن را خرید و شرکت زیر چتر آرتی‌ایکس رفت. تاکنون بیش از ۹۰ فضاپیما از خطوط آن پرتاب شده‌اند. در ژانویهٔ ۲۰۲۶ سکوی ساترن-۲۰۰ مأموریت پاندورا ناسا را به مدار برد. این مأموریت جو سیاره‌های فراخورشیدی را می‌کاود. در ژوئن ۲۰۲۶ شرکت کانادایی ام‌دی‌ای توافق کرد بلو کنیون را به ۶۲۰ میلیون دلار نقد بخرد. بسته‌شدن معامله به تأیید نهادهای ناظر تا پایان ۲۰۲۶ وابسته است.",
-    "history_en": "Blue Canyon was founded in 2008 in Lafayette, Colorado. It builds complete small satellites and precision attitude-control components. Its reaction wheels and star trackers have flown on hundreds of missions. In late 2020 defense giant Raytheon bought it, placing it under RTX. More than 90 spacecraft from its lines have launched so far. In January 2026 its Saturn-200 bus carried NASA's Pandora mission to orbit, a probe of exoplanet atmospheres. In June 2026 Canada's MDA Space agreed to buy Blue Canyon for 620 million dollars in cash. Closing awaits regulatory approval by the end of 2026.",
+    "history_fa": "بلو کنیون در سال ۲۰۰۸ در لافایت کلرادو بنیان گذاشته شد. کارش ساخت کامل ماهواره‌های کوچک و قطعات دقیق کنترل وضعیت است. چرخ‌های عکس‌العملی و ردیاب‌های ستاره‌اش در صدها مأموریت پرواز کرده‌اند. در پایان ۲۰۲۰ غول دفاعی ریتیان آن را خرید و شرکت زیر چتر آرتی‌ایکس رفت. تاکنون بیش از ۹۰ فضاپیما از خطوط آن پرتاب شده‌اند. در ژانویهٔ ۲۰۲۶ سکوی ساترن-۲۰۰ مأموریت پاندورا ناسا را به مدار برد. این مأموریت جو سیاره‌های فراخورشیدی را می‌کاود. در ژوئن ۲۰۲۶ شرکت کانادایی ام‌دی‌ای توافق کرد بلو کنیون را به ۶۲۰ میلیون دلار نقد بخرد. در ۲۷ نوامبر ۲۰۲۶، ام‌دی‌ای اسپیس تکمیل خرید بلو کنیون از RTX را اعلام کرد. طبق اطلاعیه خریدار، شرکت قرار است با نام MDA Space USA فعالیت کند. آمار اعلام‌شده در همان تاریخ بیش از ۹۵ فضاپیمای پرتاب‌شده و ۴۳۰۰ محصول در مدار است.",
+    "history_en": "Blue Canyon was founded in 2008 in Lafayette, Colorado. It builds complete small satellites and precision attitude-control components. Its reaction wheels and star trackers have flown on hundreds of missions. In late 2020 defense giant Raytheon bought it, placing it under RTX. More than 90 spacecraft from its lines have launched so far. In January 2026 its Saturn-200 bus carried NASA's Pandora mission to orbit, a probe of exoplanet atmospheres. In June 2026 Canada's MDA Space agreed to buy Blue Canyon for 620 million dollars in cash. On 27 November 2026 MDA Space completed its acquisition of Blue Canyon from RTX and announced the business would be rebranded as MDA Space USA. Its dated announcement reported more than 95 spacecraft launched and 4,300 products on orbit.",
     "product_history_fa": "از کیوب‌ست‌های سه‌یونیتی تا مینی‌ماهواره‌های ساترن؛ هفت خانوادهٔ سکو و بیش از ۳٬۸۰۰ قطعهٔ پروازی.",
     "product_history_en": "From 3U CubeSats to Saturn minisatellites; seven bus families and over 3,800 flown components.",
     "flagship_product_fa": "سکوی ساترن-۲۰۰",
@@ -671,8 +671,8 @@
       },
       {
         "year": "۲۰۲۶",
-        "title": "توافق فروش به ام‌دی‌ای",
-        "desc": "معاملهٔ نقدی ۶۲۰ میلیون دلاری؛ در انتظار تأیید ناظران."
+        "title": "تکمیل خرید توسط ام‌دی‌ای اسپیس",
+        "desc": "خرید از RTX در ۲۷ نوامبر ۲۰۲۶ تکمیل شد؛ تغییر برند به MDA Space USA اعلام شد."
       }
     ],
     "milestones_en": [
@@ -698,8 +698,8 @@
       },
       {
         "year": "2026",
-        "title": "MDA sale agreed",
-        "desc": "A 620 million dollar cash deal, pending regulatory approval."
+        "title": "Acquisition completed by MDA Space",
+        "desc": "Acquisition from RTX closed on 27 November 2026; MDA Space USA rebranding was announced."
       }
     ],
     "notable_missions_fa": [
@@ -713,12 +713,12 @@
       "Flight components aboard hundreds of other makers' satellites"
     ],
     "future_plans_fa": [
-      "تکمیل فروش به ام‌دی‌ای تا پایان ۲۰۲۶",
+      "برنامه اعلام‌شده برای ادغام تحت برند MDA Space USA پس از تکمیل خرید ۲۷ نوامبر ۲۰۲۶",
       "گسترش تولید انبوه قطعات کنترل وضعیت",
       "سکوهای بزرگ‌تر برای منظومه‌های دفاعی"
     ],
     "future_plans_en": [
-      "Close the MDA sale by the end of 2026",
+      "Announced integration and rebranding as MDA Space USA after the 27 November 2026 acquisition",
       "Scale up attitude-control component production",
       "Larger buses for defense constellations"
     ],
@@ -731,8 +731,8 @@
     "maker_class_ar": "مصنّع منصات ومكوّنات للأقمار الصغيرة",
     "satellite_industry_role": "platform_and_subsystems",
     "country_ar": "الولايات المتحدة",
-    "org_type_ar": "شركة خاصة تابعة لمجموعة RTX (الولايات المتحدة)",
-    "history_ar": "تأسست Blue Canyon عام 2008 في لافاييت بولاية كولورادو. تصنع الأقمار الصغيرة كاملةً ومكونات التحكم الدقيق في الاتجاه. حلقت عجلات رد الفعل ومتتبعات النجوم التابعة لها في مئات المهمات. اشترتها مجموعة Raytheon الدفاعية العملاقة في نهاية 2020 وأصبحت ضمن RTX. وأُطلق حتى الآن أكثر من 90 مركبة فضائية من خطوط إنتاجها. وفي يناير 2026 حملت منصتها Saturn-200 مهمة Pandora التابعة لناسا إلى المدار لدراسة أجواء الكواكب خارج المجموعة الشمسية. وفي يونيو 2026 وافقت شركة MDA الكندية على شراء Blue Canyon مقابل 620 مليون دولار نقدًا؛ ويعتمد إتمام الصفقة على موافقة الجهات التنظيمية حتى نهاية 2026.",
+    "org_type_ar": "شركة أمريكية لصناعة المركبات الفضائية ومكوّناتها؛ استحوذت عليها MDA Space في 27 نوفمبر 2026",
+    "history_ar": "تأسست Blue Canyon عام 2008 في لافاييت بولاية كولورادو. تصنع الأقمار الصغيرة كاملةً ومكونات التحكم الدقيق في الاتجاه. حلقت عجلات رد الفعل ومتتبعات النجوم التابعة لها في مئات المهمات. اشترتها مجموعة Raytheon الدفاعية العملاقة في نهاية 2020 وأصبحت ضمن RTX. وأُطلق حتى الآن أكثر من 90 مركبة فضائية من خطوط إنتاجها. وفي يناير 2026 حملت منصتها Saturn-200 مهمة Pandora التابعة لناسا إلى المدار لدراسة أجواء الكواكب خارج المجموعة الشمسية. وفي يونيو 2026 وافقت شركة MDA الكندية على شراء Blue Canyon مقابل 620 مليون دولار نقدًا؛ في 27 نوفمبر 2026 أعلنت MDA Space إتمام استحواذها على Blue Canyon من RTX، وأن الشركة ستُعاد تسميتها لتعمل باسم MDA Space USA. وذكر بيان ذلك اليوم إطلاق أكثر من 95 مركبة فضائية ووجود 4300 منتج في المدار.",
     "product_history_ar": "تطورت منتجاتها من أقمار CubeSat ثلاثية الوحدات إلى الأقمار الصغيرة من فئة Saturn، وتشمل سبع عائلات منصات وأكثر من 3800 مكوّن مُستخدَم في الطيران.",
     "flagship_product_status_ar": "تشغيلي",
     "future_plans_ar": [
@@ -1052,7 +1052,19 @@
     "logo_bg": "light",
     "logo_resolution_note_en": "Official website favicon/brand icon; source resolution varies (requested up to 256 px). It is not guaranteed to be a full-resolution wordmark.",
     "logo_resolution_note_fa": "نشان یا فاوآیکون وب‌سایت رسمی؛ وضوح واقعی به فایل منتشرشده در وب‌سایت وابسته است و لزوماً نسخه کامل و وضوح‌بالای لوگوتایپ نیست.",
-    "logo_domain_reviewed_on": "2026-11-14"
+    "logo_domain_reviewed_on": "2026-11-14",
+    "raspehr_ownership_update": {
+      "as_of": "2026-11-27",
+      "status": "completed_acquisition",
+      "buyer": "MDA Space",
+      "seller": "RTX",
+      "future_brand_announced": "MDA Space USA",
+      "source_title": "MDA SPACE COMPLETES ACQUISITION OF BLUE CANYON TECHNOLOGIES",
+      "source_url": "https://mda.space/article/mda-space-completes-acquisition-of-blue-canyon-technologies",
+      "note_fa": "از سال ۲۰۲۰ تا ۲۷ نوامبر ۲۰۲۶ زیرمجموعه RTX؛ پس از این تاریخ زیرمجموعه MDA Space.",
+      "note_en": "RTX ownership was historical (2020–27 Nov 2026); MDA Space ownership is current as of the announcement.",
+      "note_ar": "كانت تابعة لـRTX حتى 27 نوفمبر 2026، ثم استحوذت عليها MDA Space."
+    }
   },
   {
     "id": "dhv-technology",

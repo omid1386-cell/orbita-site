@@ -1,23 +1,45 @@
-/* Historical map layer control. All styles scoped; does not change existing app. */
-.rs-wb-root{position:absolute;right:14px;top:66px;z-index:25;direction:rtl;font-family:inherit;max-width:min(94vw,350px);pointer-events:none}
-.rs-wb-root *{box-sizing:border-box}
-.rs-wb-toggle,.rs-wb-panel{pointer-events:auto}
-.rs-wb-toggle{background:#102a3b;color:#f8f6ef;border:1px solid #c5a14b;padding:8px 12px;border-radius:9px;font:inherit;cursor:pointer;box-shadow:0 3px 16px #0018}
-.rs-wb-toggle:hover,.rs-wb-toggle:focus-visible{outline:2px solid #e1b447;outline-offset:1px}
-.rs-wb-panel{width:min(90vw,330px);max-height:min(75vh,540px);overflow:auto;margin-top:6px;background:#112b3def;color:#edf3f7;border:1px solid #618495;border-radius:12px;padding:12px;box-shadow:0 9px 32px #0009}
-.rs-wb-panel[hidden],.rs-wb-root[hidden]{display:none!important}
-.rs-wb-title{font-size:15px;font-weight:750;margin:0 0 9px;color:#fff}
-.rs-wb-options{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
-.rs-wb-options button{border:1px solid #718a99;border-radius:7px;background:#244455;color:#eff7fa;padding:8px 2px;font:inherit;font-size:12px;cursor:pointer}
-.rs-wb-options button[aria-pressed=true]{background:#e5b842;border-color:#e5b842;color:#142b39;font-weight:750}
-.rs-wb-options button:disabled{opacity:.55;cursor:not-allowed}
-.rs-wb-option-row{display:grid;gap:5px;margin-top:9px}
-.rs-wb-label{font-size:12px;color:#e3edf2}
-.rs-wb-select{width:100%;padding:6px;border-radius:6px;border:1px solid #a2b4be;background:#1a394b;color:white;font:inherit;font-size:12px}
-.rs-wb-compare{display:flex;justify-content:space-between;align-items:center;gap:5px;margin-top:8px;font-size:12px}
-.rs-wb-range{width:100%;accent-color:#e5b842;cursor:pointer}
-.rs-wb-note{font-size:11px;line-height:1.8;color:#d3dfe6;margin:9px 0 0}
-.rs-wb-status{font-size:12px;line-height:1.65;margin:8px 0 0;min-height:15px;color:#f2d886}
-.rs-wb-link{font-size:12px;color:#ffdb83;text-decoration:underline}
-.rs-wb-root[dir=ltr]{direction:ltr}
-@media(max-width:760px){.rs-wb-root{top:54px;right:8px;max-width:calc(100vw - 16px)}.rs-wb-panel{width:min(92vw,295px);max-height:52vh}.rs-wb-toggle{font-size:12px;padding:6px 10px}}
+/* RASPEHR S4: built INSIDE the existing satellite toggle; no extra floating map toolbar. */
+#raspehr-wayback-stage5{position:relative;inset:auto;width:100%;min-width:0;pointer-events:auto;font-family:inherit;direction:rtl;z-index:0}
+#raspehr-wayback-stage5[hidden],#raspehr-wayback-stage5 [hidden],.rs-wb-divider[hidden]{display:none!important}
+.rs-wb-toggle{display:block;width:100%;text-align:center;cursor:pointer;font:inherit;font-size:11px;font-weight:700;
+  border:1px solid var(--accent,#e4b44c);border-radius:8px;padding:7px;background:var(--bg2,#16354a);color:var(--text,#f3f7f8)}
+.rs-wb-toggle:hover,.rs-wb-toggle:focus-visible,.rs-wb-panel button:focus-visible,.rs-wb-panel select:focus-visible,
+.rs-wb-panel input:focus-visible{outline:2px solid var(--accent,#e4b44c);outline-offset:1px}
+.rs-wb-panel{position:absolute;top:100%;right:0;width:min(340px,calc(100vw - 24px));max-height:min(65vh,530px);overflow:auto;
+  border:1px solid var(--line,#587);border-radius:11px;padding:12px;background:var(--panel-solid,#102b3f);
+  color:var(--text,#fff);box-shadow:0 10px 25px #0008;font:inherit;z-index:90;text-align:start}
+.rs-wb-title{font-size:14px;line-height:1.45;margin:0 0 8px;font-weight:800}
+.rs-wb-mode{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.rs-wb-mode button{padding:7px 5px;border-radius:7px;border:1px solid #6a818e;background:#28485b;color:#fff;
+  cursor:pointer;font:inherit;font-size:11px;line-height:1.4}
+.rs-wb-mode button[aria-pressed=true]{background:var(--accent,#e8b448);border-color:var(--accent,#e8b448);color:#132736;font-weight:700}
+.rs-wb-year-row{display:grid;grid-template-columns:1fr;gap:4px;margin-top:10px;font-size:11px}
+.rs-wb-two{grid-template-columns:1fr 1fr;align-items:center}
+.rs-wb-two label{grid-row:1}.rs-wb-two select{grid-row:2}
+.rs-wb-two label:nth-of-type(1),.rs-wb-two select:nth-of-type(1){grid-column:1}
+.rs-wb-two label:nth-of-type(2),.rs-wb-two select:nth-of-type(2){grid-column:2}
+.rs-wb-release-row{display:grid;gap:4px;margin-top:9px;font-size:11px}
+.rs-wb-year-row select,.rs-wb-release-row select{width:100%;max-width:100%;padding:7px 6px;background:#1a3a50;border:1px solid #819ba9;
+  color:white;border-radius:6px;font:inherit;font-size:11px;min-width:0}
+.rs-wb-range-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px;margin-top:9px;font-size:11px}
+.rs-wb-range-row input{grid-column:1/-1;width:100%;accent-color:var(--accent,#e2b64b)}
+.rs-wb-status{min-height:0;margin:6px 0 0;color:#ffe2a4;font-size:11px;line-height:1.5}
+.rs-wb-note,.rs-wb-rights{font-size:10px;color:#bdd0dc;line-height:1.7;margin:9px 0 0}
+.rs-wb-rights{color:#e9ce9d;margin-bottom:4px}
+.rs-wb-panel a{color:#ffe091;font-size:10px;display:inline-block;margin-top:4px}
+#raspehr-wayback-stage5[dir=ltr]{direction:ltr}
+#raspehr-wayback-stage5[dir=ltr] .rs-wb-panel{right:auto;left:0}
+.rs-wb-swipe-overlay{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+  pointer-events:none!important;z-index:2!important;overflow:hidden!important;isolation:isolate;
+  /* Region is clipped in percentages; MapLibre camera always matches parent. */}
+.rs-wb-swipe-overlay .maplibregl-control-container,.rs-wb-swipe-overlay .mapboxgl-control-container{display:none!important}
+/* Keep DOM markers and interactive controls above the read-only overlay. */
+#map .maplibregl-marker,#map .mapboxgl-marker{z-index:4}
+#map .maplibregl-control-container,#map .mapboxgl-control-container{z-index:5}
+.rs-wb-divider{position:absolute;top:0;bottom:0;width:0;z-index:9;pointer-events:none;border-left:3px solid white;
+  filter:drop-shadow(0 1px 4px #000);transform:translateX(-1px)}
+.rs-wb-handle{position:absolute;top:50%;left:0;transform:translate(-50%,-50%);pointer-events:auto;cursor:ew-resize;
+  width:38px;height:38px;border-radius:50%;border:3px solid white;background:#18354d;color:white;font-size:20px;line-height:1}
+.rs-wb-handle:focus-visible{outline:3px solid #e5b348}
+@media(max-width:760px){.rs-wb-panel{width:min(310px,calc(100vw - 20px));max-height:55vh;padding:9px}
+ .rs-wb-title{font-size:12px}.rs-wb-mode button{font-size:10px}.rs-wb-handle{height:44px;width:44px}}
