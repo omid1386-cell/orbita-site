@@ -20,7 +20,7 @@
     "en_d": "Space-engineering research centre at the University of Surrey; research and missions in small-satellite technologies.",
     "fa_d": "مرکز پژوهشی مهندسی فضای دانشگاه ساری؛ فعال در فناوری‌های ماهواره‌های کوچک و مأموریت‌های فضایی.",
     "ar_d": "مركز بحثي لهندسة الفضاء بجامعة سَري، يعمل في تقنيات الأقمار الصغيرة والمهمات الفضائية.",
-    "logo": "assets/logos/orbita/surrey-space-centre.svg",
+    "logo": "assets/img/orbita-logo/surrey-space-centre.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "SS",
     "orbita_verified_profile": {
@@ -74,6 +74,13 @@
           "title": "University of Surrey — InflateSail mission",
           "url": "https://www.surrey.ac.uk/surrey-space-centre/missions/inflatesail",
           "checked_on": "2026-11-13"
+        },
+        {
+          "id": "H6-07-1",
+          "title": "University of Surrey — AlSat-1N mission",
+          "url": "https://www.surrey.ac.uk/surrey-space-centre/missions/alsat-1n",
+          "checked_on": "2026-12-15",
+          "review_scope": "official web search excerpt"
         }
       ],
       "sections": [
@@ -184,6 +191,21 @@
                 "ssc_debris",
                 "ssc_harpoon"
               ]
+            },
+            {
+              "fa": "مأموریت AlSat-1N در سال ۲۰۱۶ پروژه مشترک بریتانیا و الجزایر بود که برای آموزش دانشجویان الجزایری با بهره‌گیری از تجربه مهندسی بریتانیا طراحی شد. ارزش آن صرفاً ساخت ماهواره نبود؛ انتقال تجربه عملی به دانشجویان نیز هدف پروژه بود.",
+              "en": "The 2016 AlSat-1N mission was a UK–Algeria collaboration designed to train Algerian students using British engineering experience. Its value included practical skills transfer as well as satellite development.",
+              "ar": "كانت مهمة AlSat-1N عام 2016 تعاوناً بين المملكة المتحدة والجزائر صُمم لتدريب الطلاب الجزائريين بالاستفادة من الخبرة الهندسية البريطانية. وشملت قيمتها نقل المهارات العملية إلى جانب تطوير القمر الصناعي.",
+              "source_ids": [
+                "H6-07-1"
+              ],
+              "kind": "technical",
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "localization": "H6_FACTUAL_FA_EN_AR"
             }
           ]
         },
@@ -300,7 +322,7 @@
     "id": "stanford-space-rendezvous-lab",
     "cat": "university_space",
     "en": "Stanford Space Rendezvous Laboratory (SLAB)",
-    "fa": "آزمایشگاه ملاقات فضایی دانشگاه استنفورد (SLAB)",
+    "fa": "آزمایشگاه ملاقات فضایی دانشگاه استنفورد",
     "ar": "مختبر الالتقاء الفضائي بجامعة ستانفورد",
     "country": "United States",
     "country_fa": "ایالات متحده آمریکا",
@@ -317,7 +339,7 @@
     "en_d": "Academic research laboratory specializing in distributed space systems, astrodynamics and guidance, navigation and control.",
     "fa_d": "آزمایشگاه پژوهشی دانشگاهی در حوزه سامانه‌های فضایی توزیع‌شده، دینامیک مداری و هدایت، ناوبری و کنترل.",
     "ar_d": "مختبر بحثي جامعي متخصص في الأنظمة الفضائية الموزعة والديناميكا المدارية والتوجيه والملاحة والتحكم.",
-    "logo": "assets/logos/orbita/stanford-space-rendezvous-lab.svg",
+    "logo": "assets/img/orbita-logo/stanford-space-rendezvous-lab.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "SL",
     "orbita_verified_profile": {
@@ -359,6 +381,13 @@
           "title": "Stanford SLAB — VISORS project and bus allocation",
           "url": "https://slab.stanford.edu/projects/visors",
           "checked_on": "2026-11-13"
+        },
+        {
+          "id": "H7-07-1",
+          "title": "Stanford SLAB — STARI mission and partner responsibilities",
+          "url": "https://slab.stanford.edu/projects/stari",
+          "checked_on": "2026-12-15",
+          "review_scope": "official public source; claim-specific review"
         }
       ],
       "sections": [
@@ -446,6 +475,21 @@
               },
               "source_ids": [
                 "slab_visors"
+              ]
+            },
+            {
+              "fa": "در پروژهٔ STARI، دو کیوب‌ست 6U در آرایش نزدیک پرواز می‌کنند تا انتقال و بازتاب نور ستاره از یک فضاپیما به دیگری و تزریق آن به فیبر نوری تک‌مد را برای تداخل‌سنجی فضایی نمایش دهند. نقش SLAB طراحی مسیر آرایش و سامانهٔ هدایت، ناوبری و کنترل است؛ دانشگاه میشیگان محموله، مخابرات و بخش زمینی را بر عهده دارد و Georgia Tech پیشرانش را فراهم می‌کند. بنابراین سهم استنفورد را نباید با ساخت کل فضاپیما یا محموله یکی دانست.",
+              "en": "STARI uses two 6U CubeSats flying in close formation to demonstrate transfer and reflection of starlight between spacecraft and injection into a single-mode optical fibre for future space interferometry. SLAB is responsible for formation-trajectory design and guidance, navigation and control; the University of Michigan leads the payload, communications and ground segment, while Georgia Tech provides propulsion. Stanford’s contribution should not be conflated with spacecraft or payload manufacture.",
+              "ar": "يستخدم مشروع STARI قمرين من فئة 6U يطيران بتشكيل متقارب لإظهار نقل ضوء النجوم وانعكاسه بين مركبتين وحقنه في ليف بصري أحادي النمط تمهيداً للتداخل البصري الفضائي. وتتولى SLAB تصميم مسار التشكيل ونظام التوجيه والملاحة والتحكم؛ بينما تتولى جامعة ميشيغان الحمولة والاتصالات والقطاع الأرضي، وتوفر Georgia Tech نظام الدفع. لذلك لا ينبغي الخلط بين مساهمة ستانفورد وتصنيع المركبة أو الحمولة.",
+              "kind": "technical",
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "localization": "H7_FACTUAL_FA_EN_AR",
+              "source_ids": [
+                "H7-07-1"
               ]
             }
           ]
@@ -582,7 +626,7 @@
     "org_type_en": "University space laboratory",
     "org_type_ar": "مختبر فضائي جامعي",
     "parent_institution": "Nanyang Technological University (NTU)",
-    "logo": "assets/logos/orbita/orbita-ntu-satellite-research.svg",
+    "logo": "assets/img/orbita-logo/orbita-ntu-satellite-research.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "NT",
     "orbita_verified_profile": {
@@ -878,6 +922,14 @@
                 "fa"
               ],
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+            },
+            {
+              "fa": "ماهواره VELOX-I بخشی از برنامه ماهواره‌ای کارشناسی NTU بود: دانشجویان مهندسی در یک پروژه عملی میان‌رشته‌ای مشارکت کردند و مأموریت علاوه بر آموزش، نمایش فناوری و محموله‌های علمی را دنبال می‌کرد.",
+              "en": "VELOX-I was part of NTU’s undergraduate satellite programme, giving engineering students practical multidisciplinary experience. Alongside education, the mission pursued technology demonstrations and scientific payload objectives.",
+              "ar": "كان VELOX-I جزءاً من برنامج الأقمار الصناعية لطلبة البكالوريوس في NTU، وأتاح لطلاب الهندسة خبرة عملية متعددة التخصصات. وإلى جانب التعليم، استهدفت المهمة عرض التقنيات وأهداف الحمولات العلمية.",
+              "source_ids": [
+                "WEB-06c955ea20e6"
+              ]
             }
           ]
         },
@@ -975,7 +1027,7 @@
     "org_type_en": "University space laboratory",
     "org_type_ar": "مختبر فضائي جامعي",
     "parent_institution": "Delft University of Technology (TU Delft)",
-    "logo": "assets/logos/orbita/orbita-delfi-space-lab.svg",
+    "logo": "assets/img/orbita-logo/orbita-delfi-space-lab.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "DF",
     "orbita_verified_profile": {
@@ -1041,6 +1093,13 @@
           "title": "www.tudelft.nl | /lr/delfi-space/delfi-program",
           "url": "https://www.tudelft.nl/lr/delfi-space/delfi-program",
           "evidence_status": "PRIMARY_OFFICIAL_SITE_RESEARCHED_2026_11_13"
+        },
+        {
+          "id": "H6-08-1",
+          "title": "TU Delft — Understanding Low-Cost Satellite Development: The Delfi-PQ Case Study",
+          "url": "https://repository.tudelft.nl/record/uuid%3Aca8b063f-4857-439b-be63-ca2e83c4f224",
+          "checked_on": "2026-12-15",
+          "review_scope": "official web search excerpt"
         }
       ],
       "sections": [
@@ -1216,6 +1275,22 @@
                 "fa"
               ],
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+            },
+            {
+              "fa": "ماهواره آموزشی Delfi-PQ در قالب PocketQube به دست دانشجویان مهندسی هوافضای TU Delft توسعه یافت؛ ۱۳ ژانویه ۲۰۲۲ پرتاب شد و ۹ ژانویه ۲۰۲۴ وارد جو شد. این سابقه به برنامه دانشگاهی دلفی تعلق دارد، نه صرفاً آزمایشگاه تأسیس‌شده در ۲۰۲۲.",
+              "en": "Delfi-PQ was an educational PocketQube developed by TU Delft aerospace engineering students. It launched on 13 January 2022 and reentered on 9 January 2024. Its heritage belongs to the university's Delfi programme rather than exclusively to the laboratory established in 2022.",
+              "ar": "طُوّر القمر التعليمي Delfi-PQ من فئة PocketQube على يد طلاب هندسة الطيران والفضاء في جامعة دلفت التقنية. أُطلق في 13 يناير 2022 وعاد إلى الغلاف الجوي في 9 يناير 2024. وينتمي هذا الإنجاز إلى برنامج دلفي الجامعي لا حصراً إلى المختبر الذي تأسس عام 2022.",
+              "source_ids": [
+                "H6-08-1",
+                "WEB-5ef53cc99742"
+              ],
+              "kind": "technical",
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "localization": "H6_FACTUAL_FA_EN_AR"
             }
           ]
         },
@@ -1409,6 +1484,13 @@
           "provenance_types": [
             "STAGE3_PRIMARY_SOURCE_IDENTITY_RECHECK"
           ]
+        },
+        {
+          "id": "h1-9b734b5839f7",
+          "title": "UFSC — OESC project, September 2026",
+          "url": "https://noticias.ufsc.br/2026/09/projeto-do-spacelabufsc-recebe-quase-r-5-milhoes-para-estruturar-a-economia-espacial-de-santa-catarina/",
+          "checked_on": "2026-12-15",
+          "provenance": "selected evidence; see H1 source ledger"
         }
       ],
       "sections": [
@@ -1489,6 +1571,14 @@
                 "STAGE3-0b70856c5593"
               ],
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "دانشگاه از تصویب پیشنهاد ایجاد رصدخانه اقتصاد فضایی سانتا کاتارینا با هماهنگی پژوهشگر SpaceLab خبر داده است.",
+              "en": "UFSC announced approval of a proposal for a Santa Catarina space-economy observatory coordinated by a SpaceLab researcher.",
+              "ar": "أعلنت UFSC الموافقة على مقترح إنشاء مرصد لاقتصاد الفضاء في سانتا كاتارينا بتنسيق باحث من SpaceLab.",
+              "source_ids": [
+                "h1-9b734b5839f7"
+              ]
             }
           ]
         },

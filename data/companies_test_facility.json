@@ -3,7 +3,7 @@
     "id": "esa-estec-test-centre",
     "cat": "test_facility",
     "en": "ESA ESTEC Test Centre",
-    "fa": "مرکز آزمون ESTEC، آژانس فضایی اروپا (ESA)",
+    "fa": "مرکز آزمون استک آژانس فضایی اروپا",
     "ar": "مركز اختبارات ESTEC التابع لوكالة الفضاء الأوروبية",
     "country": "Netherlands",
     "country_fa": "هلند",
@@ -17,7 +17,7 @@
     "fa_d": "مرکز آزمون محیطی ماهواره‌ها و سخت‌افزار فضایی در تأسیسات استکِ هلند؛ این رکورد یک مرکز فیزیکی است، نه خود آژانس فضایی اروپا.",
     "en_d": "Satellite and space-hardware environmental test facility at ESTEC, the Netherlands; a physical facility rather than the ESA agency record.",
     "ar_d": "منشأة للاختبارات البيئية للأقمار والمعدات الفضائية في ESTEC بهولندا؛ وهي منشأة مادية وليست سجل الوكالة نفسها.",
-    "logo": "assets/logos/orbita/esa-estec-test-centre.svg",
+    "logo": "assets/img/orbita-logo/esa-estec-test-centre.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "ET",
     "coordinate_precision": "city_center_approximation",
@@ -65,6 +65,13 @@
           "title": "ESA Technology — Large Space Simulator technical parameters",
           "url": "https://technology.esa.int/page/large-space-simulator",
           "checked_on": "2026-11-13"
+        },
+        {
+          "id": "H2-b49f1d8b2536",
+          "title": "ESA — Hera environmental tests",
+          "url": "https://www.esa.int/Space_Safety/Hera/Hera_asteroid_mission_hears_the_noise",
+          "checked_on": "2026-12-15",
+          "provenance": "official_web_index_2026-12-15"
         }
       ],
       "sections": [
@@ -184,6 +191,14 @@
                 "et_tech"
               ],
               "kind": "missions"
+            },
+            {
+              "fa": "در کارزار آزمون فضاپیمای Hera، آزمون ارتعاش و سپس آزمون آکوستیک در مرکز آزمون ESTEC انجام شد. این کار بخشی از ارزیابی تحمل شرایط پرتاب برای مأموریت علمی بررسی سامانه سیارکی دیدیموس بود.",
+              "en": "Hera underwent vibration and then acoustic testing at the ESTEC Test Centre as part of its launch-environment verification for the scientific Didymos asteroid-system mission.",
+              "ar": "خضعت Hera لاختبارات الاهتزاز ثم الاختبارات الصوتية في مركز ESTEC ضمن التحقق من تحمل بيئة الإطلاق لمهمة دراسة نظام الكويكب ديديموس العلمية.",
+              "source_ids": [
+                "H2-b49f1d8b2536"
+              ]
             }
           ]
         },
@@ -301,7 +316,7 @@
     "id": "orbita-inpe-lit",
     "cat": "test_facility",
     "en": "INPE Laboratório de Integração e Testes (LIT)",
-    "fa": "آزمایشگاه یکپارچه‌سازی و آزمون INPE (LIT)",
+    "fa": "آزمایشگاه یکپارچه‌سازی و آزمون اینپه",
     "ar": "مختبر التكامل والاختبار التابع لـ INPE",
     "country": "Brazil",
     "country_fa": "برزیل",
@@ -320,7 +335,7 @@
     "org_type_en": "Space testing facility",
     "org_type_ar": "منشأة اختبار فضائي",
     "parent_institution": "Instituto Nacional de Pesquisas Espaciais (INPE)",
-    "logo": "assets/logos/orbita/orbita-inpe-lit.svg",
+    "logo": "assets/img/orbita-logo/orbita-inpe-lit.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "LI",
     "orbita_verified_profile": {
@@ -382,6 +397,13 @@
           "title": "www.cbers.inpe.br | /hotsite/",
           "url": "https://www.cbers.inpe.br/hotsite/",
           "evidence_status": "PRIMARY_OFFICIAL_SITE_RESEARCHED_2026_11_13"
+        },
+        {
+          "id": "H2-b1dd8fa2c5d4",
+          "title": "INPE — functional AIT mission history",
+          "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/montagem-integracao-e-testes/montagem-integracao-e-testes-funcionais",
+          "checked_on": "2026-12-15",
+          "provenance": "official_web_index_2026-12-15"
         }
       ],
       "sections": [
@@ -515,6 +537,14 @@
                 "fa"
               ],
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+            },
+            {
+              "fa": "INPE در معرفی بخش مونتاژ، یکپارچه‌سازی و آزمون‌های عملکردی خود، ماهواره‌های SCD-1 و SCD-2، خانواده CBERS تا CBERS-4A و Amazonia-1 را از نمونه‌های کار این بخش معرفی می‌کند. این سوابق، نقش آزمایشگاه در زنجیره ساخت ماهواره‌های رصد زمین برزیل را مستند می‌کنند.",
+              "en": "INPE lists SCD-1 and SCD-2, the CBERS family through CBERS-4A and Amazonia-1 among spacecraft assembled, integrated and functionally tested by its AIT section. These examples document the facility’s place in Brazil’s Earth-observation spacecraft production chain.",
+              "ar": "يذكر INPE القمرين SCD-1 وSCD-2 وعائلة CBERS حتى CBERS-4A وAmazonia-1 ضمن الأقمار التي جمعها ودمجها واختبرها وظيفياً قسم AIT. وتوثق هذه الأمثلة دور المنشأة في سلسلة إنتاج أقمار رصد الأرض البرازيلية.",
+              "source_ids": [
+                "H2-b1dd8fa2c5d4"
+              ]
             }
           ]
         },
@@ -640,7 +670,7 @@
     "id": "raspehr-0106-isro-isite-satellite-integration-an",
     "cat": "test_facility",
     "en": "ISRO ISITE Satellite Integration and Test Establishment",
-    "fa": "مرکز یکپارچه‌سازی و آزمون ماهواره ISRO (ISITE)",
+    "fa": "مرکز یکپارچه‌سازی و آزمون ماهواره ایسرو (ISITE)",
     "ar": "منشأة إيسرو لتكامل واختبار الأقمار الصناعية",
     "country": "India",
     "country_fa": "هند",
@@ -655,9 +685,9 @@
     "address": "ISITE, Karthik Nagar, Doddanekkundi, Marathahalli Outer Ring Road, Bengaluru 560037, India",
     "address_evidence_url": "https://www.isro.gov.in/URSC.html",
     "site": "https://www.isro.gov.in/URSC.html",
-    "fa_d": "ISITE تأسیسات یکپارچه‌سازی و آزمون ماهواره در بنگلور و وابسته به مرکز URSC سازمان فضایی هند است، نه یک شرکت مستقل. محفظه خلأحرارتی ۶٫۵متری و سامانه ارتعاش ۲۹تنی از تجهیزات شاخص آن‌اند.",
-    "en_d": "ISITE is ISRO’s satellite integration and test facility in Bengaluru, operated within the U R Rao Satellite Centre (URSC), not a separate company. Major facilities include a 6.5 m thermal-vacuum chamber and a 29-tonne vibration test system.",
-    "ar_d": "ISITE منشأة دمج واختبار أقمار صناعية في بنغالورو تتبع مركز U R Rao (URSC) ضمن ISRO، وليست شركة مستقلة. تضم غرفة فراغ حراري بقطر 6.5 أمتار ونظام اختبار اهتزاز بقدرة 29 طناً.",
+    "fa_d": "ISITE تأسیسات یکپارچه‌سازی و آزمون ماهواره در بنگلور و وابسته به مرکز URSC سازمان فضایی هند است، نه یک شرکت مستقل. محفظه خلأحرارتی ۶٫۵متری و سامانه ارتعاش ۲۹تنی از تجهیزات شاخص آن‌اند.\n\nطبق گزارش ۷ ژوئیه ۲۰۲۵ روزنامه سنتینل، گروهی از دانش‌آموزان شمال‌شرق هند در قالب برنامه ترویجی NE-SPARKS از ISITE و مرکز URSC بازدید آموزشی کردند. هدف برنامه تشویق علاقه به علوم و مهندسی فضایی بود؛ این گزارش به معنی دسترسی عمومی دائمی به مرکز نیست.\nمنبع تکمیلی: https://www.sentinelassam.com/north-east-india-news/100-kids-from-the-northeast-were-hosted-by-isro-demonstrating-indias-space-aspirations",
+    "en_d": "ISITE is ISRO’s satellite integration and test facility in Bengaluru, operated within the U R Rao Satellite Centre (URSC), not a separate company. Major facilities include a 6.5 m thermal-vacuum chamber and a 29-tonne vibration test system.\n\nA 7 July 2025 report by The Sentinel describes an educational visit by students from northeastern India to ISITE and URSC through the NE-SPARKS outreach programme. The initiative encouraged interest in space science and engineering; this does not imply permanent public access to the facility.\nAdditional source: https://www.sentinelassam.com/north-east-india-news/100-kids-from-the-northeast-were-hosted-by-isro-demonstrating-indias-space-aspirations",
+    "ar_d": "ISITE منشأة دمج واختبار أقمار صناعية في بنغالورو تتبع مركز U R Rao (URSC) ضمن ISRO، وليست شركة مستقلة. تضم غرفة فراغ حراري بقطر 6.5 أمتار ونظام اختبار اهتزاز بقدرة 29 طناً.\n\nوفق تقرير نشرته صحيفة The Sentinel في 7 يوليو 2025، زار طلاب من شمال شرق الهند منشأتي ISITE وURSC ضمن برنامج التوعية NE-SPARKS. هدفت المبادرة إلى تشجيع الاهتمام بعلوم وهندسة الفضاء، ولا تعني إتاحة زيارة المنشأة للجمهور بصورة دائمة.\nمصدر إضافي: https://www.sentinelassam.com/north-east-india-news/100-kids-from-the-northeast-were-hosted-by-isro-demonstrating-indias-space-aspirations",
     "org_type_fa": "تأسیسات آزمون فضایی",
     "org_type_en": "Space test facility",
     "org_type_ar": "منشأة لاختبارات الفضاء",
@@ -847,7 +877,7 @@
     "id": "raspehr-0113-nasa-in-space-propulsion-facility",
     "cat": "test_facility",
     "en": "NASA In-Space Propulsion Facility",
-    "fa": "تأسیسات آزمون پیشرانش در فضا (NASA)",
+    "fa": "تأسیسات آزمون پیشرانش در فضا ناسا",
     "ar": "منشأة ناسا لاختبار الدفع الفضائي",
     "country": "United States",
     "country_fa": "ایالات متحده آمریکا",
@@ -912,6 +942,13 @@
           "provenance_types": [
             "STEP2_24_INDEPENDENT_OFFICIAL_WEB_VERIFICATION_2026_11_13"
           ]
+        },
+        {
+          "id": "H6-12-1",
+          "title": "NASA — Armstrong Test Facility History",
+          "url": "https://www.nasa.gov/armstrong-test-facility-history/",
+          "checked_on": "2026-12-15",
+          "review_scope": "official web search excerpt"
         }
       ],
       "sections": [
@@ -1006,6 +1043,21 @@
                 "NEW24-3a6f231336f7"
               ],
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "ناسا گزارش می‌کند که در تابستان ۲۰۱۸ از این مرکز برای آزمون‌های غیرپیشرانشی فضاپیمای سرنشین‌دار Crew Dragon استفاده شد. این نمونه نشان می‌دهد سابقه مرکز منحصر به آزمون موتور نیست؛ نباید آن را آزمون پیشرانش Crew Dragon معرفی کرد.",
+              "en": "NASA reports that the facility was used for non-propulsive testing of the Crew Dragon crew spacecraft in summer 2018. Its heritage is therefore not limited to engine testing; this event must not be described as a Crew Dragon propulsion test.",
+              "ar": "تفيد ناسا بأن المرفق استُخدم في صيف 2018 لاختبارات غير متعلقة بالدفع لمركبة الطاقم Crew Dragon. لذا لا يقتصر تاريخه على اختبارات المحركات، ولا ينبغي وصف هذا الحدث بأنه اختبار دفع للمركبة.",
+              "source_ids": [
+                "H6-12-1"
+              ],
+              "kind": "technical",
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "localization": "H6_FACTUAL_FA_EN_AR"
             }
           ]
         }

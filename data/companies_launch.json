@@ -21,9 +21,9 @@
       "Starlink",
       "Merlin / Raptor engines"
     ],
-    "en_d": "The world's most active launch provider, operating the reusable Falcon 9 and Falcon Heavy, the Dragon crew/cargo spacecraft, the fully reusable Starship system, and the Starlink broadband constellation. Builds its own Merlin, Raptor and Draco engine families.",
-    "fa_d": "پیشگام تجاری‌سازی فضا و فناوری موشک‌های بازمصرف‌پذیر در جهان؛ طراح و اپراتور پرتاب‌گرهای فالکون ۹، فالکون هوی و ابرپرتاب‌گر استارشپ و همچنین دارنده بزرگ‌ترین منظومه ماهواره‌ای اینترنتی جهان (استارلینک).",
-    "ar_d": "أكثر مزوّدي الإطلاق نشاطًا في العالم؛ تشغّل صاروخي Falcon 9 وFalcon Heavy القابلين لإعادة الاستخدام، ومركبة Dragon للطاقم والشحن، ونظام Starship القابل لإعادة الاستخدام بالكامل، وكوكبة Starlink للاتصالات. وتطوّر عائلات محركات Merlin وRaptor وDraco.",
+    "en_d": "The world's most active launch provider, operating the reusable Falcon 9 and Falcon Heavy, the Dragon crew/cargo spacecraft, the fully reusable Starship system, and the Starlink broadband constellation. Builds its own Merlin, Raptor and Draco engine families.\n\nIn September 2021, the civilian Inspiration4 mission supported St. Jude Children’s Research Hospital. The hospital reports that the campaign exceeded its $200 million fundraising target. This was mission-related charitable fundraising, not SpaceX revenue.\nAdditional source: https://www.stjude.org/get-involved/other-ways/inspiration4.html",
+    "fa_d": "پیشگام تجاری‌سازی فضا و فناوری موشک‌های بازمصرف‌پذیر در جهان؛ طراح و اپراتور پرتاب‌گرهای فالکون ۹، فالکون هوی و ابرپرتاب‌گر استارشپ و همچنین دارنده بزرگ‌ترین منظومه ماهواره‌ای اینترنتی جهان (استارلینک).\n\nاز جنبه اجتماعی پروازهای فضایی خصوصی، مأموریت غیرنظامی Inspiration4 در سپتامبر ۲۰۲۱ به حمایت از بیمارستان پژوهشی کودکان سنت جود اختصاص یافت. به گزارش خود بیمارستان، کمک‌های جمع‌آوری‌شده از هدف ۲۰۰ میلیون دلاری فراتر رفت. این دستاورد به کارزار خیریه مأموریت مربوط است، نه درآمد اسپیس‌ایکس.\nمنبع تکمیلی: https://www.stjude.org/get-involved/other-ways/inspiration4.html",
+    "ar_d": "أكثر مزوّدي الإطلاق نشاطًا في العالم؛ تشغّل صاروخي Falcon 9 وFalcon Heavy القابلين لإعادة الاستخدام، ومركبة Dragon للطاقم والشحن، ونظام Starship القابل لإعادة الاستخدام بالكامل، وكوكبة Starlink للاتصالات. وتطوّر عائلات محركات Merlin وRaptor وDraco.\n\nفي سبتمبر 2021 دعمت مهمة Inspiration4 المدنية مستشفى سانت جود لأبحاث الأطفال. وأفاد المستشفى بأن الحملة تجاوزت هدف جمع 200 مليون دولار. ويتعلق ذلك بالتبرعات الخيرية للمهمة لا بإيرادات سبيس إكس.\nمصدر إضافي: https://www.stjude.org/get-involved/other-ways/inspiration4.html",
     "acronym_fa": "اسپیس‌ایکس",
     "org_type_fa": "خصوصی (تجاری)",
     "founder_fa": "ایلان ماسک",
@@ -746,7 +746,7 @@
     "id": "ula",
     "cat": "launch",
     "en": "United Launch Alliance (ULA)",
-    "fa": "یونایتد لانچ الاینس (ULA)",
+    "fa": "یونایتد لانچ الاینس",
     "ar": "تحالف الإطلاق المتحد",
     "country": "United States",
     "country_fa": "ایالات متحده",
@@ -761,9 +761,9 @@
       "Delta IV Heavy (retired)",
       "Vulcan Centaur"
     ],
-    "en_d": "Joint venture of Boeing and Lockheed Martin, the primary provider of US national-security launches. Atlas V is being replaced by Vulcan Centaur, powered by Blue Origin BE-4 engines.",
-    "fa_d": "اصلی‌ترین اپراتور پرتاب‌های راهبردی و امنیت ملی ایالات متحده؛ سازنده موشک‌های باسابقه اطلس ۵، دلتا ۴ سنگین و پرتاب‌گر نسل جدید ولکان سنتور جهت ماموریت‌های نظامی و علمی ناسا.",
-    "ar_d": "مشروع مشترك بين Boeing وLockheed Martin، ويُعدّ مزوّدًا رئيسيًا لإطلاق مهام الأمن القومي الأمريكي. يجري إحلال Vulcan Centaur محل Atlas V، ويعمل Vulcan بمحركات BE-4 من Blue Origin.",
+    "en_d": "Joint venture of Boeing and Lockheed Martin, the primary provider of US national-security launches. Atlas V is being replaced by Vulcan Centaur, powered by Blue Origin BE-4 engines.\n\nULA describes a ten-week summer internship programme covering engineering and science as well as business and corporate communications. It illustrates a link between university education and industry experience rather than evidence of a particular space mission.\nAdditional source: https://www.ulalaunch.com/careers/internships?trk=public_post_comment-text",
+    "fa_d": "اصلی‌ترین اپراتور پرتاب‌های راهبردی و امنیت ملی ایالات متحده؛ سازنده موشک‌های باسابقه اطلس ۵، دلتا ۴ سنگین و پرتاب‌گر نسل جدید ولکان سنتور جهت ماموریت‌های نظامی و علمی ناسا.\n\nدر حوزه توسعه نیروی انسانی، ULA برنامه کارآموزی تابستانی ده‌هفته‌ای را معرفی کرده است که علاوه بر رشته‌های مهندسی و علوم، حوزه‌هایی از مدیریت و ارتباطات سازمانی را نیز پوشش می‌دهد. این برنامه نمونه‌ای از پیوند آموزش دانشگاهی با تجربه کاری در صنعت فضایی است، نه مدرکی برای سابقه یک مأموریت مشخص.\nمنبع تکمیلی: https://www.ulalaunch.com/careers/internships?trk=public_post_comment-text",
+    "ar_d": "مشروع مشترك بين Boeing وLockheed Martin، ويُعدّ مزوّدًا رئيسيًا لإطلاق مهام الأمن القومي الأمريكي. يجري إحلال Vulcan Centaur محل Atlas V، ويعمل Vulcan بمحركات BE-4 من Blue Origin.\n\nتعرّف ULA ببرنامج تدريب صيفي مدته عشرة أسابيع يشمل الهندسة والعلوم إلى جانب إدارة الأعمال والاتصالات المؤسسية. وهو مثال على الربط بين التعليم الجامعي والخبرة المهنية في صناعة الفضاء، وليس دليلاً على تنفيذ مهمة فضائية محددة.\nمصدر إضافي: https://www.ulalaunch.com/careers/internships?trk=public_post_comment-text",
     "acronym_fa": "یو‌ال‌ای (ULA)",
     "org_type_fa": "زیرمجموعه مشترک (بوئینگ و لاکهید مارتین)",
     "founder_fa": "مشارکت بوئینگ و لاکهید مارتین",
@@ -1088,9 +1088,9 @@
       "BE-3 / BE-4 engines",
       "Blue Moon lander"
     ],
-    "en_d": "Founded by Jeff Bezos. Operates the suborbital New Shepard, the heavy-lift New Glenn orbital rocket, and develops the Blue Moon lunar lander for NASA Artemis. Also a major engine supplier (BE-4 to ULA).",
-    "fa_d": "بلو اوریجین توسعه‌دهنده نیو شپرد زیرمداری و پرتابگر مداری نیو گلن است و روی سامانه فرود ماه بلو مون و موتورهای خانواده BE کار می‌کند.",
-    "ar_d": "أسّسها Jeff Bezos. تشغّل مركبة New Shepard شبه المدارية، وتطوّر صاروخ New Glenn الثقيل ومركبة الهبوط القمرية Blue Moon لصالح برنامج Artemis التابع لـNASA؛ كما تزوّد ULA بمحرك BE-4.",
+    "en_d": "Founded by Jeff Bezos. Operates the suborbital New Shepard, the heavy-lift New Glenn orbital rocket, and develops the Blue Moon lunar lander for NASA Artemis. Also a major engine supplier (BE-4 to ULA). In December 2026, Blue Origin announced 120 additional New Glenn launches ordered by Amazon Leo, beginning in 2029; the agreement reflects planned future launch capacity and cadence.",
+    "fa_d": "بلو اوریجین توسعه‌دهنده نیو شپرد زیرمداری و پرتابگر مداری نیو گلن است و روی سامانه فرود ماه بلو مون و موتورهای خانواده BE کار می‌کند. بلو اوریجین در دسامبر ۲۰۲۶ از سفارش ۱۲۰ پرتاب افزوده نیو گلن از سوی Amazon Leo خبر داد که آغاز آن از ۲۰۲۹ برنامه‌ریزی شده است؛ این قرارداد نشان‌دهنده توسعه ظرفیت و برنامه پرتاب‌های آتی است.",
+    "ar_d": "أسّسها Jeff Bezos. تشغّل مركبة New Shepard شبه المدارية، وتطوّر صاروخ New Glenn الثقيل ومركبة الهبوط القمرية Blue Moon لصالح برنامج Artemis التابع لـNASA؛ كما تزوّد ULA بمحرك BE-4. أعلنت Blue Origin في ديسمبر 2026 أن Amazon Leo طلبت 120 عملية إطلاق إضافية لصاروخ New Glenn تبدأ في 2029؛ ويعكس الاتفاق توسيع القدرة والوتيرة المستقبلية للإطلاق.",
     "acronym_fa": "بلو اوریجین",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": "جف بزوس",
@@ -1906,6 +1906,13 @@
         "verification_status": "source_confirmed"
       },
       {
+        "year": 2023,
+        "title": "مأموریت اشتراکی Baby Come Back و پرتاب چهار کیوب‌ست Starling ناسا",
+        "desc": "در مأموریت Baby Come Back، الکترون در ۱۸ ژوئیهٔ ۲۰۲۳ به وقت نیوزیلند از سکوی B در مجتمع LC-1 ماهیا هفت ماهواره را برای چند مشتری حمل کرد. چهار کیوب‌ست مأموریت Starling ناسا برای نمایش ناوبری نسبی، شبکه‌سازی میان‌ماهواره‌ای، برنامه‌ریزی مانور و هماهنگی خودکار در مدار مستقر شدند. نقش راکت‌لب ارائهٔ پرتاب و یکپارچه‌سازی بود، نه ساخت ماهواره‌های Starling.",
+        "source_url": "https://rocketlabcorp.com/missions/launches/baby-come-back/",
+        "verification_status": "source_confirmed"
+      },
+      {
         "year": 2025,
         "title": "ثبت ۱۸ پرواز الکترون در سال",
         "desc": "شرکت مجموع ۱۸ پرواز الکترون در سال ۲۰۲۵ را گزارش کرد؛ این رقم مربوط به الکترون است، نه نوترون.",
@@ -1971,6 +1978,13 @@
       },
       {
         "year": 2023,
+        "title": "Baby Come Back rideshare launch including NASA’s four Starling CubeSats",
+        "desc": "On the Baby Come Back mission, Electron launched seven satellites for multiple customers from Pad B at LC-1, Māhia, on 18 July 2023 New Zealand time. The payload included NASA’s four Starling CubeSats, which were deployed to demonstrate relative navigation, inter-satellite networking, maneuver planning and autonomous coordination. Rocket Lab’s role was launch and integration service, not Starling spacecraft manufacture.",
+        "source_url": "https://rocketlabcorp.com/missions/launches/baby-come-back/",
+        "verification_status": "source_confirmed"
+      },
+      {
+        "year": 2023,
         "title": "HASTE suborbital service",
         "desc": "HASTE entered suborbital test launch service.",
         "verification_status": "source_confirmed",
@@ -1985,17 +1999,17 @@
       },
       {
         "year": 2026,
-        "title": "انتقال زمان پرواز نخست نوترون به ۲۰۲۷",
-        "desc": "راکت‌لب در اکتبر ۲۰۲۶ اعلام کرد نخستین پرتاب نوترون را در ۲۰۲۷ انتظار دارد.",
-        "verification_status": "legacy_source_not_rechecked",
-        "source_url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-provides-update-neutron-development-and-adjusts"
-      },
-      {
-        "year": 2026,
         "title": "97th Electron flight",
         "desc": "Rocket Lab identified its 26 September mission as Electron flight 97.",
         "source_url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-launches-97th-electron-mission/",
         "verification_status": "source_confirmed"
+      },
+      {
+        "year": 2026,
+        "title": "انتقال زمان پرواز نخست نوترون به ۲۰۲۷",
+        "desc": "راکت‌لب در اکتبر ۲۰۲۶ اعلام کرد نخستین پرتاب نوترون را در ۲۰۲۷ انتظار دارد.",
+        "verification_status": "legacy_source_not_rechecked",
+        "source_url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-provides-update-neutron-development-and-adjusts"
       }
     ],
     "linkedin": "https://linkedin.com/company/rocket-lab",
@@ -2036,6 +2050,13 @@
       },
       {
         "year": 2023,
+        "title": "إطلاق Baby Come Back المشترك وأربعة أقمار Starling التابعة لـNASA",
+        "desc": "في مهمة Baby Come Back أطلق صاروخ Electron سبعة أقمار لعدة عملاء من المنصة B في مجمع LC-1 بماهيا يوم 18 يوليو 2023 بتوقيت نيوزيلندا. وشملت الحمولة أربعة أقمار CubeSat لمهمة Starling التابعة لـNASA لاختبار الملاحة النسبية والشبكات بين الأقمار وتخطيط المناورات والتنسيق الذاتي. اقتصر دور Rocket Lab على الإطلاق والدمج، وليس تصنيع أقمار Starling.",
+        "source_url": "https://rocketlabcorp.com/missions/launches/baby-come-back/",
+        "verification_status": "source_confirmed"
+      },
+      {
+        "year": 2023,
         "title": "بدء خدمة HASTE دون المدارية",
         "desc": "أُجريت أول رحلة لـHASTE بوصفه مركبة إطلاق للاختبارات دون المدارية.",
         "verification_status": "source_confirmed",
@@ -2050,17 +2071,17 @@
       },
       {
         "year": 2026,
-        "title": "محطة تاريخية موثقة في المصدر",
-        "desc": "تفاصيل هذا الحدث متاحة في سجل المصدر الأصلي؛ وتحتاج إلى ترجمة عربية تحريرية.",
-        "verification_status": "legacy_source_not_rechecked",
-        "source_url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-provides-update-neutron-development-and-adjusts"
-      },
-      {
-        "year": 2026,
         "title": "المهمة السابعة والتسعون لـElectron",
         "desc": "أعلنت Rocket Lab تنفيذ الرحلة السابعة والتسعين لـElectron في 26 سبتمبر.",
         "source_url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-launches-97th-electron-mission/",
         "verification_status": "source_confirmed"
+      },
+      {
+        "year": 2026,
+        "title": "محطة تاريخية موثقة في المصدر",
+        "desc": "تفاصيل هذا الحدث متاحة في سجل المصدر الأصلي؛ وتحتاج إلى ترجمة عربية تحريرية.",
+        "verification_status": "legacy_source_not_rechecked",
+        "source_url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-provides-update-neutron-development-and-adjusts"
       }
     ],
     "fleet_scope_ar": "مركبات الإطلاق المرتبطة بالمؤسسة؛ لا يعني الإدراج ملكية حصرية أو حالة تشغيل راهنة. الحقول التقنية غير الموثقة تظل فارغة.",
@@ -2091,7 +2112,18 @@
     "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
     "ceo_ar": "بيتر بيك",
     "founder_ar": "بيتر بيك",
-    "city_ar": "لونغ بيتش، كاليفورنيا"
+    "city_ar": "لونغ بيتش، كاليفورنيا",
+    "secondary_categories": [
+      "components"
+    ],
+    "component_role_en": "Electrical power / optical comms",
+    "component_role_fa": "توان الکتریکی و ارتباطات نوری",
+    "component_role_ar": "الطاقة الكهربائية والاتصالات البصرية",
+    "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fwww.rocketlabcorp.com&sz=256",
+    "logo_kind": "official_site_favicon",
+    "logo_source_type": "official_website_favicon_via_google_s2",
+    "logo_source_url": "https://www.rocketlabcorp.com/",
+    "logo_bg": "light"
   },
   {
     "id": "firefly",
@@ -2324,6 +2356,13 @@
         "verification_status": "source_confirmed"
       },
       {
+        "year": 2025,
+        "title": "فرود موفق بلو گوست ۱ و تکمیل عملیات سطحی قمری",
+        "desc": "فرودگر Blue Ghost Mission 1 در ۲ مارس ۲۰۲۵ در دشت Mare Crisium فرود نرم انجام داد. این مأموریت ۱۰ ابزار ناسا در برنامه CLPS را حمل کرد، بیش از ۱۴ روز (۳۴۶ ساعت روشنایی روز) روی سطح فعالیت داشت و کمی بیش از پنج ساعت در شب قمری نیز کار کرد؛ فایرفلای اعلام کرد همه اهداف مأموریت محقق شدند.",
+        "source_url": "https://fireflyspace.com/missions/blue-ghost-mission-1/",
+        "verification_status": "source_confirmed"
+      },
+      {
         "year": 2026,
         "title": "بازگشت آلفا به پرواز",
         "desc": "پرواز هفتم در مارس با تزریق مداری محموله آزمایشی همراه بود.",
@@ -2381,6 +2420,13 @@
         "source_url": "https://fireflyspace.com/missions/"
       },
       {
+        "year": 2025,
+        "title": "Blue Ghost Mission 1 lunar landing and surface mission completion",
+        "desc": "Blue Ghost Mission 1 soft-landed in Mare Crisium on 2 March 2025. It carried 10 NASA CLPS instruments, operated on the surface for more than 14 days (346 daylight hours), and continued for just over five hours into lunar night. Firefly reported that all mission objectives were met.",
+        "source_url": "https://fireflyspace.com/missions/blue-ghost-mission-1/",
+        "verification_status": "source_confirmed"
+      },
+      {
         "year": 2026,
         "title": "Alpha return to flight",
         "desc": "Alpha Flight 7 reached orbit with a demonstration payload.",
@@ -2428,6 +2474,13 @@
         "desc": "أطلقت Firefly في سبتمبر قمرًا عسكريًا لمهمة سريعة الاستجابة باستخدام Alpha.",
         "verification_status": "source_confirmed",
         "source_url": "https://fireflyspace.com/missions/"
+      },
+      {
+        "year": 2025,
+        "title": "هبوط Blue Ghost 1 وإكمال العمليات على سطح القمر",
+        "desc": "هبطت مركبة Blue Ghost Mission 1 هبوطاً سلساً في سهل ماري كريسيوم يوم 2 مارس 2025. وحملت عشرة أجهزة تابعة لـNASA ضمن برنامج CLPS، وعملت على السطح لأكثر من 14 يوماً (346 ساعة من ضوء النهار)، واستمرت أكثر قليلاً من خمس ساعات في الليل القمري. وأعلنت Firefly تحقيق جميع أهداف المهمة.",
+        "source_url": "https://fireflyspace.com/missions/blue-ghost-mission-1/",
+        "verification_status": "source_confirmed"
       },
       {
         "year": 2026,
@@ -2485,9 +2538,9 @@
       "Terran R",
       "Aeon R engine"
     ],
-    "en_d": "Pioneer of large-scale 3D printing for rockets. After the one-flight Terran 1, the company focuses on the reusable medium-heavy Terran R.",
-    "fa_d": "رلتیویتی اسپیس از ساخت افزایشی در فناوری موشکی استفاده می‌کند؛ پس از پرواز آزمایشی تران ۱، تمرکز خود را بر توسعه تران آر قرار داده است.",
-    "ar_d": "من روّاد الطباعة ثلاثية الأبعاد واسعة النطاق للصواريخ. بعد الرحلة الوحيدة لصاروخ Terran 1، تركّز الشركة على تطوير Terran R، وهو صاروخ متوسط إلى ثقيل قابل لإعادة الاستخدام.",
+    "en_d": "Pioneer of large-scale 3D printing for rockets. After the one-flight Terran 1, the company focuses on the reusable medium-heavy Terran R. In December 2026, Relativity announced an agreement for more than 70 Terran R launches for Amazon Leo; the vehicle’s first launch is planned for 2027, with key engine and structural tests reported complete.",
+    "fa_d": "رلتیویتی اسپیس از ساخت افزایشی در فناوری موشکی استفاده می‌کند؛ پس از پرواز آزمایشی تران ۱، تمرکز خود را بر توسعه تران آر قرار داده است. ریلیتیویتی در دسامبر ۲۰۲۶ از توافق بیش از ۷۰ پرتاب Terran R برای Amazon Leo خبر داد؛ نخستین پرتاب این پرتابگر برای ۲۰۲۷ برنامه‌ریزی شده و شرکت از تکمیل آزمون‌های اصلی موتور و سازه خبر داده است.",
+    "ar_d": "من روّاد الطباعة ثلاثية الأبعاد واسعة النطاق للصواريخ. بعد الرحلة الوحيدة لصاروخ Terran 1، تركّز الشركة على تطوير Terran R، وهو صاروخ متوسط إلى ثقيل قابل لإعادة الاستخدام. أعلنت Relativity في ديسمبر 2026 اتفاقاً لأكثر من 70 عملية إطلاق لصاروخ Terran R لصالح Amazon Leo؛ ومن المقرر أن يكون الإطلاق الأول في 2027، مع إعلان الشركة اكتمال اختبارات رئيسية للمحرك والهيكل.",
     "acronym_fa": "رلتیویتی اسپیس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -2731,9 +2784,9 @@
       "Zenith engine",
       "regeneratively-cooled heat shield"
     ],
-    "en_d": "Developing Nova, a fully and rapidly reusable two-stage rocket with a novel actively-cooled upper-stage heat shield and ring of thrusters.",
-    "fa_d": "استوک اسپیس روی پرتابگر دومرحله‌ای بازگشت‌پذیر نووا با سامانه حفاظت حرارتی فعال مرحله بالایی کار می‌کند؛ توسعه با ارائه خدمات عملیاتی یکسان نیست.",
-    "ar_d": "تطوّر صاروخ Nova ذي المرحلتين، القابل لإعادة الاستخدام بالكامل وسريع التجهيز؛ ويتميّز بدرع حراري مبرّد بنشاط للمرحلة العليا وحلقة من الدافعات.",
+    "en_d": "Developing Nova, a fully and rapidly reusable two-stage rocket with a novel actively-cooled upper-stage heat shield and ring of thrusters. Stoke Space says the Nova Pathfinder orbital flight article is in integration and qualification, with first flight targeted for the first half of 2027.",
+    "fa_d": "استوک اسپیس روی پرتابگر دومرحله‌ای بازگشت‌پذیر نووا با سامانه حفاظت حرارتی فعال مرحله بالایی کار می‌کند؛ توسعه با ارائه خدمات عملیاتی یکسان نیست. استوک اسپیس اعلام کرده نمونه پروازی Pathfinder از پیکربندی مداری Nova در مرحله یکپارچه‌سازی و احراز صلاحیت است و نخستین پرواز آن برای نیمه نخست ۲۰۲۷ هدف‌گذاری شده است.",
+    "ar_d": "تطوّر صاروخ Nova ذي المرحلتين، القابل لإعادة الاستخدام بالكامل وسريع التجهيز؛ ويتميّز بدرع حراري مبرّد بنشاط للمرحلة العليا وحلقة من الدافعات. تقول Stoke Space إن نموذج الطيران المداري Nova Pathfinder يخضع للتكامل والتأهيل، مع استهداف أول رحلة في النصف الأول من 2027.",
     "acronym_fa": "استوک اسپیس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": "اندی لپسا و تام فلدمن",
@@ -2980,9 +3033,9 @@
       "Cygnus",
       "solid rocket motors"
     ],
-    "en_d": "Major US aerospace prime: Antares and Minotaur launchers, Cygnus ISS cargo ship, and the solid rocket boosters used on SLS and many defence systems.",
-    "fa_d": "نورثروپ گرومن از سازندگان سامانه‌های هوافضایی آمریکا است؛ با پرتابگرهای آنتارس و مینوتور، فضاپیمای سیگنوس و بوسترهای سوخت جامد ارتباط صنعتی دارد.",
-    "ar_d": "شركة أمريكية كبرى في قطاع الطيران والفضاء؛ تنتج صواريخ Antares وMinotaur ومركبة الشحن Cygnus لمحطة الفضاء الدولية، كما تصنع معزّزات صاروخية صلبة لـSLS وأنظمة دفاعية عديدة.",
+    "en_d": "Major US aerospace prime: Antares and Minotaur launchers, Cygnus ISS cargo ship, and the solid rocket boosters used on SLS and many defence systems.\n\nNorthrop Grumman was NASA’s lead industrial contractor for the James Webb Space Telescope. Its responsibilities included building the optical telescope, spacecraft bus and sunshield and preparing the observatory for launch.\nAdditional source: https://science.nasa.gov/mission/webb/faqs-full/",
+    "fa_d": "نورثروپ گرومن از سازندگان سامانه‌های هوافضایی آمریکا است؛ با پرتابگرهای آنتارس و مینوتور، فضاپیمای سیگنوس و بوسترهای سوخت جامد ارتباط صنعتی دارد.\n\nنورثروپ گرومن پیمانکار صنعتی اصلی ناسا در ساخت تلسکوپ فضایی جیمز وب بود. این شرکت مسئولیت ساخت بخش اپتیکی تلسکوپ، سکوی فضاپیما و سپر خورشیدی و آماده‌سازی رصدخانه برای پرتاب را بر عهده داشت.\nمنبع تکمیلی: https://science.nasa.gov/mission/webb/faqs-full/",
+    "ar_d": "شركة أمريكية كبرى في قطاع الطيران والفضاء؛ تنتج صواريخ Antares وMinotaur ومركبة الشحن Cygnus لمحطة الفضاء الدولية، كما تصنع معزّزات صاروخية صلبة لـSLS وأنظمة دفاعية عديدة.\n\nكانت نورثروب غرومان المتعاقد الصناعي الرئيسي مع ناسا في مشروع تلسكوب جيمس ويب الفضائي. وشملت مسؤولياتها بناء التلسكوب البصري ومنصة المركبة والدرع الشمسي وتجهيز المرصد للإطلاق.\nمصدر إضافي: https://science.nasa.gov/mission/webb/faqs-full/",
     "acronym_fa": "نورث‌راپ گرومن",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -3523,29 +3576,25 @@
       "LIFE habitat",
       "Orbital Reef (partner)"
     ],
-    "en_d": "Builds the Dream Chaser winged cargo spaceplane for ISS resupply and the inflatable LIFE habitat for the Orbital Reef commercial station.",
-    "fa_d": "سیرا اسپیس توسعه‌دهنده فضاپیمای باری دریم چیسر و فناوری زیستگاه بادی LIFE است و نباید بدون شاهد، اپراتور پرتابگر مستقل معرفی شود.",
-    "ar_d": "تطوّر الطائرة الفضائية المجنّحة Dream Chaser لإمداد محطة الفضاء الدولية، وموئل LIFE القابل للنفخ لمحطة Orbital Reef التجارية.",
+    "en_d": "Builds the Dream Chaser winged cargo spaceplane for ISS resupply and the inflatable LIFE habitat for the Orbital Reef commercial station.\n\nOn 25 September 2025 NASA announced a revision of its cargo contract with Sierra Space, removing the fixed resupply-mission commitment. Future orders remained possible after a successful flight demonstration. The announcement does not establish that a flight or a new order occurred.\nAdditional source: https://www.nasa.gov/missions/station/nasa-sierra-space-modify-commercial-resupply-services-contract/",
+    "fa_d": "سیرا اسپیس توسعه‌دهنده فضاپیمای باری دریم چیسر و فناوری زیستگاه بادی LIFE است و نباید بدون شاهد، اپراتور پرتابگر مستقل معرفی شود.\n\nناسا در ۲۵ سپتامبر ۲۰۲۵ اعلام کرد قرارداد خدمات باربری با سیرا اسپیس اصلاح شده و دیگر متعهد به تعداد مشخصی مأموریت تدارکاتی نیست. امکان سفارش مأموریت‌های آینده پس از نمایش موفق پرواز باقی می‌ماند. این گزارش تاریخی، موفقیت پرواز یا سفارش جدید را تأیید نمی‌کند.\nمنبع تکمیلی: https://www.nasa.gov/missions/station/nasa-sierra-space-modify-commercial-resupply-services-contract/",
+    "ar_d": "تطوّر الطائرة الفضائية المجنّحة Dream Chaser لإمداد محطة الفضاء الدولية، وموئل LIFE القابل للنفخ لمحطة Orbital Reef التجارية.\n\nأعلنت ناسا في 25 سبتمبر 2025 تعديل عقد نقل الشحنات مع سييرا سبيس وإلغاء الالتزام بعدد محدد من مهمات الإمداد. وظل طلب مهمات مستقبلية ممكنًا بعد نجاح عرض الطيران. ولا يثبت الإعلان وقوع الرحلة أو صدور طلب جديد.\nمصدر إضافي: https://www.nasa.gov/missions/station/nasa-sierra-space-modify-commercial-resupply-services-contract/",
     "acronym_fa": "سیرا اسپیس",
-    "org_type_fa": "خصوصی / تجاری پیشرو",
+    "org_type_fa": "توسعه‌دهنده فضاپیما و سامانه‌های فضایی",
     "founder_fa": null,
     "ceo_fa": null,
     "status_fa": "توسعه‌دهنده فضاپیما؛ ارائه خدمات پرتاب مستقل تأیید نشده",
     "first_launch_year": null,
     "site_ids": [],
     "mission_types_fa": [
-      "پرتاب ماهواره‌های تجاری",
-      "سنجش از دور",
-      "مخابراتی",
-      "آزمایش فناوری"
+      "توسعه فضاپیمای باری",
+      "برنامه توسعه زیستگاه فضایی"
     ],
     "orbital_capabilities_fa": [
-      "LEO",
-      "SSO"
+      "توان پرتاب مداری مستقل تأیید نشده"
     ],
     "customers_fa": [
-      "اپراتورهای ماهواره‌ای تجاری",
-      "آژانس‌های فضایی ملی"
+      "ناسا (قرارداد توسعه خدمات باربری)"
     ],
     "partners_fa": [
       "تامین‌کنندگان پیشرانه و قطعات هوافضا"
@@ -3573,23 +3622,19 @@
         "verification_status": "secondary_directory_context_not_event_verified"
       }
     ],
-    "org_type_en": "Leading Commercial Launch Operator",
+    "org_type_en": "Spacecraft and space systems developer",
     "status_en": "Spacecraft developer, not independently verified as a launch provider",
     "founder_en": null,
     "ceo_en": null,
     "mission_types_en": [
-      "Commercial satellite launches",
-      "Remote sensing",
-      "Communications missions",
-      "Technology demonstrations"
+      "Cargo spacecraft development",
+      "Space habitat development programme"
     ],
     "orbital_capabilities_en": [
-      "LEO (500-750 km)",
-      "Sun-Synchronous Orbit (SSO)"
+      "Independent orbital launch capability not established"
     ],
     "customers_en": [
-      "Commercial satellite operators",
-      "National space agencies"
+      "NASA (cargo services development contract)"
     ],
     "partners_en": [
       "Propulsion and aerospace component suppliers"
@@ -3609,7 +3654,8 @@
     "fleet_scope_en": "No independently owned orbital launch fleet is verified for this organization; partner vehicle launches must not be double-counted.",
     "launch_profile_review_date": "2026-11-11",
     "launch_sources": [
-      "https://mcval.org/launches/launchers"
+      "https://mcval.org/launches/launchers",
+      "https://www.nasa.gov/missions/station/nasa-sierra-space-modify-commercial-resupply-services-contract/"
     ],
     "timeline_ar": [
       {
@@ -3628,23 +3674,19 @@
     "country_ar": "الولايات المتحدة",
     "status_ar": "مطوّر مركبات فضائية؛ لم يُتحقق من تقديم خدمات إطلاق مستقلة",
     "mission_types_ar": [
-      "إطلاق الأقمار الصناعية التجارية",
-      "الاستشعار عن بُعد",
-      "مهمات الاتصالات",
-      "اختبارات وعروض التقنية"
+      "تطوير مركبات الشحن الفضائية",
+      "برنامج تطوير الموائل الفضائية"
     ],
     "orbital_capabilities_ar": [
-      "المدار الأرضي المنخفض (LEO)",
-      "المدار المتزامن مع الشمس (SSO)"
+      "قدرة الإطلاق المداري المستقلة غير مثبتة"
     ],
     "customers_ar": [
-      "مشغّلو الأقمار الصناعية التجارية",
-      "وكالات الفضاء الوطنية"
+      "ناسا (عقد تطوير خدمات الشحن)"
     ],
     "partners_ar": [
       "مورّدو أنظمة الدفع ومكوّنات الطيران والفضاء"
     ],
-    "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
+    "org_type_ar": "مطوّر المركبات والأنظمة الفضائية",
     "city_ar": "لويسفيل، كولورادو"
   },
   {
@@ -3896,9 +3938,9 @@
       "Rocket 4",
       "Astra Spacecraft Engine"
     ],
-    "en_d": "Small-launch company that reached orbit with Rocket 3; now private again and developing Rocket 4 plus electric propulsion for satellites.",
-    "fa_d": "آسترا سابقه پرتاب موشک راکت ۳ را دارد و درباره سامانه‌های پرتاب جدید و پیشرانش الکتریکی ماهواره‌ای فعالیت کرده است؛ وضعیت خدمات جاری باید جدا بررسی شود.",
-    "ar_d": "شركة إطلاق صغيرة أوصلت صاروخ Rocket 3 إلى المدار، وعادت بعدها إلى الملكية الخاصة. تطوّر Rocket 4 وأنظمة دفع كهربائي للأقمار الصناعية.",
+    "en_d": "Small-launch company that reached orbit with Rocket 3; now private again and developing Rocket 4 plus electric propulsion for satellites.\n\nAstra’s Spaceflight-1 mission from Kodiak, Alaska, in March 2022 carried OreSat0, a satellite from the Portland State Aerospace Society.\nAdditional source: https://astra.com/missions/spaceflight-1",
+    "fa_d": "آسترا سابقه پرتاب موشک راکت ۳ را دارد و درباره سامانه‌های پرتاب جدید و پیشرانش الکتریکی ماهواره‌ای فعالیت کرده است؛ وضعیت خدمات جاری باید جدا بررسی شود.\n\nماهوارهٔ اورست‌صفر (OreSat0) متعلق به انجمن هوافضای دانشگاه ایالتی پورتلند از محموله‌های مأموریت اسپیس‌فلایت ۱ شرکت آسترا بود. این پرواز در مارس ۲۰۲۲ از کودیاک آلاسکا انجام شد.\nمنبع تکمیلی: https://astra.com/missions/spaceflight-1",
+    "ar_d": "شركة إطلاق صغيرة أوصلت صاروخ Rocket 3 إلى المدار، وعادت بعدها إلى الملكية الخاصة. تطوّر Rocket 4 وأنظمة دفع كهربائي للأقمار الصناعية.\n\nحملت رحلة سبيس فلايت 1 لشركة أسترا التي انطلقت من كودياك في ألاسكا في مارس 2022 القمر OreSat0 التابع لجمعية الفضاء والطيران بجامعة ولاية بورتلاند.\nمصدر إضافي: https://astra.com/missions/spaceflight-1",
     "acronym_fa": "آسترا اسپیس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -4222,29 +4264,26 @@
       "SpaceShipTwo (VSS Unity)",
       "Delta-class spaceplane"
     ],
-    "en_d": "Suborbital human spaceflight operator using air-launched spaceplanes from Spaceport America; developing the higher-cadence Delta class.",
-    "fa_d": "ویرجین گلکتیک پروازهای فضایی سرنشین‌دار زیرمداری را با هواپیمای حامل و فضاپیمای بال‌دار انجام می‌دهد؛ این فعالیت پرتاب مداری ماهواره نیست.",
-    "ar_d": "تشغّل رحلات فضائية بشرية شبه مدارية باستخدام طائرات فضائية تُطلق جوًا من ميناء أمريكا الفضائي، وتطوّر فئة Delta لزيادة وتيرة الرحلات.",
+    "en_d": "Suborbital human spaceflight operator using air-launched spaceplanes from Spaceport America; developing the higher-cadence Delta class.\n\nVirgin Galactic describes autonomous experiments and experiments conducted with participating researchers as distinct research offerings. These are suborbital science activities, not satellite insertion services.\nAdditional source: https://www.virgingalactic.com/research",
+    "fa_d": "ویرجین گلکتیک پروازهای فضایی سرنشین‌دار زیرمداری را با هواپیمای حامل و فضاپیمای بال‌دار انجام می‌دهد؛ این فعالیت پرتاب مداری ماهواره نیست.\n\nویرجین گلکتیک در معرفی برنامه پژوهشی خود میان آزمایش‌های مستقل و آزمایش‌هایی که پژوهشگر در اجرای آن‌ها مشارکت دارد تفکیک می‌کند. این فعالیت پژوهشی زیرمداری است و نباید با خدمات قراردادن ماهواره در مدار یکسان شمرده شود.\nمنبع تکمیلی: https://www.virgingalactic.com/research",
+    "ar_d": "تشغّل رحلات فضائية بشرية شبه مدارية باستخدام طائرات فضائية تُطلق جوًا من ميناء أمريكا الفضائي، وتطوّر فئة Delta لزيادة وتيرة الرحلات.\n\nتميز فيرجن غالاكتيك في برنامجها البحثي بين التجارب المستقلة والتجارب التي يشارك الباحثون في تنفيذها. وهي أنشطة علمية شبه مدارية وليست خدمات وضع الأقمار الصناعية في المدار.\nمصدر إضافي: https://www.virgingalactic.com/research",
     "acronym_fa": "ویرجین گلکتیک",
-    "org_type_fa": "خصوصی / تجاری پیشرو",
+    "org_type_fa": "شرکت پرواز فضایی زیرمداری",
     "founder_fa": "ریچارد برانسون",
     "ceo_fa": "مایکل کالگلیزر",
     "status_fa": "پرواز فضایی سرنشین‌دار زیرمداری؛ فاقد خدمت پرتاب مداری",
     "first_launch_year": 2018,
     "site_ids": [],
     "mission_types_fa": [
-      "پرتاب ماهواره‌های تجاری",
-      "سنجش از دور",
-      "مخابراتی",
-      "آزمایش فناوری"
+      "پرواز فضایی سرنشین‌دار زیرمداری",
+      "پژوهش علمی زیرمداری"
     ],
     "orbital_capabilities_fa": [
-      "LEO",
-      "SSO"
+      "خدمات پرتاب مداری ارائه نمی‌شود"
     ],
     "customers_fa": [
-      "اپراتورهای ماهواره‌ای تجاری",
-      "آژانس‌های فضایی ملی"
+      "افراد علاقه‌مند به پرواز فضایی",
+      "پژوهشگران و نهادهای علمی"
     ],
     "partners_fa": [
       "تامین‌کنندگان پیشرانه و قطعات هوافضا"
@@ -4327,23 +4366,20 @@
         "verification_status": "legacy_source_not_rechecked"
       }
     ],
-    "org_type_en": "Leading Commercial Launch Operator",
+    "org_type_en": "Suborbital spaceflight company",
     "status_en": "Suborbital human spaceflight; no orbital launch service",
     "founder_en": "Richard Branson",
     "ceo_en": "Michael Colglazier",
     "mission_types_en": [
-      "Commercial satellite launches",
-      "Remote sensing",
-      "Communications missions",
-      "Technology demonstrations"
+      "Suborbital human spaceflight",
+      "Suborbital scientific research"
     ],
     "orbital_capabilities_en": [
-      "LEO (500-750 km)",
-      "Sun-Synchronous Orbit (SSO)"
+      "Not an orbital launch service"
     ],
     "customers_en": [
-      "Commercial satellite operators",
-      "National space agencies"
+      "Private spaceflight participants",
+      "Researchers and research institutions"
     ],
     "partners_en": [
       "Propulsion and aerospace component suppliers"
@@ -4393,7 +4429,8 @@
       "https://press.virgingalactic.com/virgin-galactic-completes-12th-successful-spaceflight",
       "https://www.virgingalactic.com/news/vss-unity-returns-to-the-skies-in-preparation-for-new-spaceship-flight-test-program",
       "https://investors.virgingalactic.com/governance/board-of-directors/person-details/default.aspx?ItemId=c247ba52-f8ef-40c6-9388-50fe070feab6",
-      "https://mcval.org/launches/launchers/vg"
+      "https://mcval.org/launches/launchers/vg",
+      "https://www.virgingalactic.com/research"
     ],
     "timeline_ar": [
       {
@@ -4440,23 +4477,20 @@
     "country_ar": "الولايات المتحدة",
     "status_ar": "رحلات فضائية مأهولة دون مدارية؛ دون خدمة إطلاق مداري",
     "mission_types_ar": [
-      "إطلاق الأقمار الصناعية التجارية",
-      "الاستشعار عن بُعد",
-      "مهمات الاتصالات",
-      "اختبارات وعروض التقنية"
+      "رحلات فضائية بشرية شبه مدارية",
+      "أبحاث علمية شبه مدارية"
     ],
     "orbital_capabilities_ar": [
-      "المدار الأرضي المنخفض (LEO)",
-      "المدار المتزامن مع الشمس (SSO)"
+      "لا تقدم خدمات إطلاق مداري"
     ],
     "customers_ar": [
-      "مشغّلو الأقمار الصناعية التجارية",
-      "وكالات الفضاء الوطنية"
+      "مشاركون في الرحلات الفضائية الخاصة",
+      "باحثون ومؤسسات بحثية"
     ],
     "partners_ar": [
       "مورّدو أنظمة الدفع ومكوّنات الطيران والفضاء"
     ],
-    "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
+    "org_type_ar": "شركة رحلات فضائية شبه مدارية",
     "ceo_ar": "مايكل كولغلازيير",
     "founder_ar": "ريتشارد برانسون",
     "city_ar": "توستين، كاليفورنيا"
@@ -4481,9 +4515,9 @@
       "ISS operations",
       "satellites (702 bus)"
     ],
-    "en_d": "Prime contractor for the SLS core stage, the Starliner crew capsule, and long-time ISS sustaining contractor; also a major GEO satellite manufacturer.",
-    "fa_d": "بخش دفاع و فضای بوئینگ پیمانکار مراحل اصلی سامانه پرتاب فضایی و سازنده فضاپیمای استارلاینر است؛ نباید به‌طور خودکار اپراتور مستقل پرتاب شمرده شود.",
-    "ar_d": "مقاول رئيسي للمرحلة الأساسية من صاروخ SLS وكبسولة الطاقم Starliner، وشريك طويل الأمد في دعم محطة الفضاء الدولية؛ كما تصنع أقمارًا صناعية كبيرة للمدار الثابت.",
+    "en_d": "Prime contractor for the SLS core stage, the Starliner crew capsule, and long-time ISS sustaining contractor; also a major GEO satellite manufacturer.\n\nBoeing began building the Lunar Roving Vehicle in Kent, Washington, in 1969. Apollo 15, 16 and 17 each carried a folded rover on the lunar module.\nAdditional source: https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing_Products.pdf#page=190",
+    "fa_d": "بخش دفاع و فضای بوئینگ پیمانکار مراحل اصلی سامانه پرتاب فضایی و سازنده فضاپیمای استارلاینر است؛ نباید به‌طور خودکار اپراتور مستقل پرتاب شمرده شود.\n\nبوئینگ در سال ۱۹۶۹ ساخت خودروی ماه‌نورد را در کنتِ ایالت واشینگتن آغاز کرد. در هر یک از مأموریت‌های آپولو ۱۵، ۱۶ و ۱۷ یک خودرو به‌صورت تاشده همراه ماه‌نشین به ماه رفت.\nمنبع تکمیلی: https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing_Products.pdf#page=190",
+    "ar_d": "مقاول رئيسي للمرحلة الأساسية من صاروخ SLS وكبسولة الطاقم Starliner، وشريك طويل الأمد في دعم محطة الفضاء الدولية؛ كما تصنع أقمارًا صناعية كبيرة للمدار الثابت.\n\nبدأت بوينغ عام 1969 تصنيع العربة القمرية في كِنت بولاية واشنطن. وحملت كل من بعثات أبولو 15 و16 و17 عربة مطوية على متن مركبة الهبوط القمرية.\nمصدر إضافي: https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing_Products.pdf#page=190",
     "acronym_fa": "بوئینگ (بخش دفاع و فضا)",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -4659,9 +4693,9 @@
       "GPS III",
       "interplanetary probes (MAVEN, OSIRIS-REx, Psyche bus)"
     ],
-    "en_d": "Builds the Orion deep-space crew vehicle, GPS III satellites, and many of NASA's planetary spacecraft buses.",
-    "fa_d": "بخش فضایی لاکهید مارتین در توسعه فضاپیمای اوریون، ماهواره‌های ناوبری و مأموریت‌های علمی مشارکت دارد؛ نقش آن را باید از اپراتور خدمات پرتاب تفکیک کرد.",
-    "ar_d": "تطوّر مركبة الطاقم Orion للفضاء العميق وأقمار GPS III، وتصنع منصات عدد من المركبات الكوكبية التابعة لـNASA.",
+    "en_d": "Builds the Orion deep-space crew vehicle, GPS III satellites, and many of NASA's planetary spacecraft buses.\n\nLockheed Martin Space in Littleton, Colorado, built and flew OSIRIS-REx. The mission returned a sample from asteroid Bennu to Earth for study.\nAdditional source: https://www.nasa.gov/missions/osiris-rex/surprising-phosphate-finding-in-nasas-osiris-rex-asteroid-sample/",
+    "fa_d": "بخش فضایی لاکهید مارتین در توسعه فضاپیمای اوریون، ماهواره‌های ناوبری و مأموریت‌های علمی مشارکت دارد؛ نقش آن را باید از اپراتور خدمات پرتاب تفکیک کرد.\n\nبخش فضایی لاکهید مارتین در لیتلتونِ کلرادو فضاپیمای اوسیریس‌ـ‌رکس را ساخت و عملیات پرواز آن را بر عهده داشت. این مأموریت نمونه‌ای از سیارک بنو را برای پژوهش به زمین آورد.\nمنبع تکمیلی: https://www.nasa.gov/missions/osiris-rex/surprising-phosphate-finding-in-nasas-osiris-rex-asteroid-sample/",
+    "ar_d": "تطوّر مركبة الطاقم Orion للفضاء العميق وأقمار GPS III، وتصنع منصات عدد من المركبات الكوكبية التابعة لـNASA.\n\nصنع قطاع الفضاء في لوكهيد مارتن في ليتلتون بولاية كولورادو مركبة أوزيريس ريكس وتولّى عمليات طيرانها. وأعادت البعثة عينة من الكويكب بينو إلى الأرض لدراستها.\nمصدر إضافي: https://www.nasa.gov/missions/osiris-rex/surprising-phosphate-finding-in-nasas-osiris-rex-asteroid-sample/",
     "acronym_fa": "لاکهید مارتین (بخش فضا)",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -4859,9 +4893,9 @@
       "Vega C",
       "Soyuz (ended)"
     ],
-    "en_d": "The world's first commercial launch services company, marketing Ariane 6 and Vega C flights from the Guiana Space Centre.",
-    "fa_d": "آریان‌اسپیس خدمات تجاری پرتاب با خانواده‌های آریان و وگا را از مرکز فضایی گویان عرضه می‌کند و از پیمانکار صنعتی آریان‌گروپ متمایز است.",
-    "ar_d": "أول شركة في العالم لخدمات الإطلاق التجاري؛ تسوّق رحلات Ariane 6 وVega C انطلاقًا من مركز غيانا الفضائي.",
+    "en_d": "The world's first commercial launch services company, marketing Ariane 6 and Vega C flights from the Guiana Space Centre.\n\nCNES’s student information page describes an annual Arianespace scholarship for students pursuing higher-education courses unavailable in French Guiana. It illustrates the company’s contribution to local access to higher education; future application conditions require separate confirmation.\nAdditional source: https://centrespatialguyanais.cnes.fr/index.php/en/etudiant",
+    "fa_d": "آریان‌اسپیس خدمات تجاری پرتاب با خانواده‌های آریان و وگا را از مرکز فضایی گویان عرضه می‌کند و از پیمانکار صنعتی آریان‌گروپ متمایز است.\n\nدر معرفی فرصت‌های آموزشی مرکز فضایی گویان، آریان‌اسپیس به‌عنوان ارائه‌دهنده بورسیه سالانه برای دانشجویانی معرفی شده است که قصد ادامه تحصیل در رشته‌ای را دارند که در گویان فرانسه ارائه نمی‌شود. این برنامه نمونه‌ای از نقش اجتماعی شرکت در توسعه آموزش عالی محلی است؛ شرایط دوره‌های بعد باید جداگانه بررسی شود.\nمنبع تکمیلی: https://centrespatialguyanais.cnes.fr/index.php/en/etudiant",
+    "ar_d": "أول شركة في العالم لخدمات الإطلاق التجاري؛ تسوّق رحلات Ariane 6 وVega C انطلاقًا من مركز غيانا الفضائي.\n\nتعرّف صفحة الطلاب التابعة للمركز الفضائي في غويانا بمنحة سنوية من أريان سبيس للطلاب الراغبين في دراسة تخصص جامعي غير متاح في غويانا الفرنسية. وهي مثال على دعم الشركة للتعليم العالي المحلي، مع ضرورة التحقق من شروط الدورات المقبلة بصورة مستقلة.\nمصدر إضافي: https://centrespatialguyanais.cnes.fr/index.php/en/etudiant",
     "acronym_fa": "آریان‌اسپیس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -5409,9 +5443,7 @@
     ],
     "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
     "ceo_ar": "دافيد كافايول",
-    "city_ar": "إيفري، فرنسا",
-    "logo": "assets/img/logos/arianespace.png",
-    "logo_bg": "light"
+    "city_ar": "إيفري، فرنسا"
   },
   {
     "id": "arianegroup",
@@ -5433,9 +5465,9 @@
       "M51 missile",
       "Prometheus engine"
     ],
-    "en_d": "Airbus–Safran joint venture; industrial prime of Ariane 6 and builder of the Vulcain and Vinci cryogenic engines, plus the reusable low-cost Prometheus demonstrator.",
-    "fa_d": "آریان‌گروپ سرمایه‌گذاری مشترک ایرباس و سفران و پیمانکار صنعتی اصلی آریان ۶ است و در موتورهای ولکان، وینچی و طرح پرومتئوس نقش دارد.",
-    "ar_d": "مشروع مشترك بين Airbus وSafran، والمقاول الصناعي الرئيسي لصاروخ Ariane 6. تصنع محركي Vulcain وVinci العاملين بالوقود المبرد، وتطوّر النموذج التوضيحي القابل لإعادة الاستخدام ومنخفض التكلفة Prometheus.",
+    "en_d": "Airbus–Safran joint venture; industrial prime of Ariane 6 and builder of the Vulcain and Vinci cryogenic engines, plus the reusable low-cost Prometheus demonstrator.\n\nIn its 2024 World Space Week report, ArianeGroup described employee-led space education for pupils. The company reported reaching over 11,500 pupils and students in France, Germany and French Guiana in the preceding year; this is a company-reported figure.\nAdditional source: https://www.ariane.group/en/news/arianegroup-x-wsw-back-to-school/",
+    "fa_d": "آریان‌گروپ سرمایه‌گذاری مشترک ایرباس و سفران و پیمانکار صنعتی اصلی آریان ۶ است و در موتورهای ولکان، وینچی و طرح پرومتئوس نقش دارد.\n\nدر گزارش هفته جهانی فضا در سال ۲۰۲۴، آریان‌گروپ از فعالیت کارکنان برای معرفی علوم فضایی به دانش‌آموزان خبر داد. طبق گزارش شرکت، در سال پیش از آن بیش از ۱۱٬۵۰۰ دانش‌آموز در فرانسه، آلمان و گویان فرانسه تحت پوشش این برنامه قرار گرفتند؛ این رقم خوداظهاری شرکت است.\nمنبع تکمیلی: https://www.ariane.group/en/news/arianegroup-x-wsw-back-to-school/",
+    "ar_d": "مشروع مشترك بين Airbus وSafran، والمقاول الصناعي الرئيسي لصاروخ Ariane 6. تصنع محركي Vulcain وVinci العاملين بالوقود المبرد، وتطوّر النموذج التوضيحي القابل لإعادة الاستخدام ومنخفض التكلفة Prometheus.\n\nفي تقرير أسبوع الفضاء العالمي لعام 2024، عرضت أريان غروب أنشطة موظفيها لتعريف التلاميذ بعلوم الفضاء. وأفادت الشركة بأن البرنامج وصل في العام السابق إلى أكثر من 11500 تلميذ وطالب في فرنسا وألمانيا وغويانا الفرنسية؛ وهو رقم صادر عن الشركة.\nمصدر إضافي: https://www.ariane.group/en/news/arianegroup-x-wsw-back-to-school/",
     "acronym_fa": "آریان‌گروپ",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": "سرمایه‌گذاری مشترک ایرباس و سافران",
@@ -5679,9 +5711,7 @@
     ],
     "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
     "ceo_ar": "كريستوف برونو",
-    "founder_ar": "مشروع مشترك بين إيرباص وسافران",
-    "logo": "assets/img/logos/arianegroup-logo.svg",
-    "logo_bg": "dark"
+    "founder_ar": "مشروع مشترك بين إيرباص وسافران"
   },
   {
     "id": "avio",
@@ -5702,9 +5732,9 @@
       "P120C solid boosters",
       "Zefiro motors"
     ],
-    "en_d": "Prime contractor of the Vega small launcher family and manufacturer of the P120C solid boosters shared with Ariane 6.",
-    "fa_d": "آویو پیمانکار اصلی پرتابگرهای خانواده وگا و سازنده بوسترهای سوخت جامد مورد استفاده در سامانه‌های پرتاب اروپایی است.",
-    "ar_d": "المقاول الرئيسي لعائلة صواريخ Vega الصغيرة، ومصنّع المعزّزات الصلبة P120C المشتركة بين Vega وAriane 6.",
+    "en_d": "Prime contractor of the Vega small launcher family and manufacturer of the P120C solid boosters shared with Ariane 6.\n\nAvio’s 2023 annual report records its participation in Avio Meets School with the municipality of Colleferro. The company reports that more than 120 secondary-school students from Lazio attended this STEM outreach program.\nAdditional source: https://financialfilings.com/filings/avio/annual-report/2024/2344004/",
+    "fa_d": "آویو پیمانکار اصلی پرتابگرهای خانواده وگا و سازنده بوسترهای سوخت جامد مورد استفاده در سامانه‌های پرتاب اروپایی است.\n\nدر گزارش سالانه ۲۰۲۳ آویو، مشارکت در برنامه Avio Meets School با همکاری شهرداری کولفرو ثبت شده است. طبق همان گزارش، بیش از ۱۲۰ دانش‌آموز دبیرستانی منطقه لاتزیو در این برنامه معرفی علوم، فناوری، مهندسی و ریاضیات شرکت کردند. آمار به گزارش خود شرکت نسبت داده می‌شود.\nمنبع تکمیلی: https://financialfilings.com/filings/avio/annual-report/2024/2344004/",
+    "ar_d": "المقاول الرئيسي لعائلة صواريخ Vega الصغيرة، ومصنّع المعزّزات الصلبة P120C المشتركة بين Vega وAriane 6.\n\nيسجل التقرير السنوي لشركة أفيو لعام 2023 مشاركتها في برنامج Avio Meets School بالتعاون مع بلدية كوليفيرو. ووفقاً لتقرير الشركة شارك أكثر من 120 طالباً من المدارس الثانوية في لاتسيو في هذا البرنامج للتوعية بالعلوم والتكنولوجيا والهندسة والرياضيات.\nمصدر إضافي: https://financialfilings.com/filings/avio/annual-report/2024/2344004/",
     "acronym_fa": "آویو",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -6103,9 +6133,9 @@
       "Spectrum",
       "Aquila engine"
     ],
-    "en_d": "Best-funded European launch startup; its two-stage Spectrum rocket flies from Andøya Spaceport in Norway.",
-    "fa_d": "ایزار ایروسپیس پرتابگر دومرحله‌ای اسپکتروم را توسعه داده و از پایگاه آندویا پرواز آزمایشی انجام داده است؛ مرحله آزمایش از عملیات تجاری منظم جداست.",
-    "ar_d": "من أكبر الشركات الأوروبية الناشئة تمويلًا في مجال الإطلاق. تطير مركبتها Spectrum ذات المرحلتين من ميناء أندويا الفضائي في النرويج.",
+    "en_d": "Best-funded European launch startup; its two-stage Spectrum rocket flies from Andøya Spaceport in Norway.\n\nIsar’s funding announcement identifies Daniel Metzler, Josef Fleischmann and Markus Brandl as its founders, all educated at the Technical University of Munich with aerospace engineering backgrounds. This illustrates the link between university training and entrepreneurship, not university ownership of the company.\nAdditional source: https://isaraerospace.com/press/isar-aerospace-closes-17-million-series-a-funding-round",
+    "fa_d": "ایزار ایروسپیس پرتابگر دومرحله‌ای اسپکتروم را توسعه داده و از پایگاه آندویا پرواز آزمایشی انجام داده است؛ مرحله آزمایش از عملیات تجاری منظم جداست.\n\nبر اساس اعلام شرکت، سه بنیان‌گذار ایزار ایرواسپیس، دانیل متسلر، یوزف فلایشمان و مارکوس براندل، در دانشگاه فنی مونیخ تحصیل کرده و پیشینه مهندسی هوافضا داشته‌اند. این سابقه پیوند آموزش دانشگاهی و کارآفرینی را نشان می‌دهد و به معنای مالکیت دانشگاه بر شرکت نیست.\nمنبع تکمیلی: https://isaraerospace.com/press/isar-aerospace-closes-17-million-series-a-funding-round",
+    "ar_d": "من أكبر الشركات الأوروبية الناشئة تمويلًا في مجال الإطلاق. تطير مركبتها Spectrum ذات المرحلتين من ميناء أندويا الفضائي في النرويج.\n\nيذكر إعلان التمويل لشركة إيسار أسماء المؤسسين دانييل متسلر ويوزف فلايشمان وماركوس براندل، الذين درسوا في جامعة ميونخ التقنية ولهم خلفية في هندسة الطيران والفضاء. ويوضح ذلك الصلة بين التعليم الجامعي وريادة الأعمال، لا ملكية الجامعة للشركة.\nمصدر إضافي: https://isaraerospace.com/press/isar-aerospace-closes-17-million-series-a-funding-round",
     "acronym_fa": "ایزار ایروسپیس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -6316,7 +6346,7 @@
     "id": "rfa",
     "cat": "launch",
     "en": "Rocket Factory Augsburg (RFA)",
-    "fa": "راکت فکتوری آگسبورگ (RFA)",
+    "fa": "راکت فکتوری آگسبورگ",
     "ar": "مصنع روكيت فاكتوري أوغسبورغ (RFA)",
     "country": "Germany",
     "country_fa": "آلمان",
@@ -6330,9 +6360,9 @@
       "RFA ONE",
       "Helix staged-combustion engine"
     ],
-    "en_d": "Developing the RFA ONE small launcher with staged-combustion Helix engines, targeting SaxaVord Spaceport in Scotland.",
-    "fa_d": "راکت فکتوری آگسبورگ توسعه‌دهنده پرتابگر سبک RFA ONE و موتورهای هلیکس است؛ تحقق خدمت پرتاب عملیاتی نیازمند تأیید مستقل است.",
-    "ar_d": "تطوّر صاروخ الإطلاق الصغير RFA ONE بمحركات Helix ذات الاحتراق المرحلي، وتستهدف الإطلاق من ميناء ساكساڤورد الفضائي في اسكتلندا.",
+    "en_d": "Developing the RFA ONE small launcher with staged-combustion Helix engines, targeting SaxaVord Spaceport in Scotland.\n\nRFA’s company history records its establishment in 2018 as a corporate spin-off from OHB through MT Aerospace Holding, followed by conversion to a public limited company in 2019. These milestones describe its corporate origins.\nAdditional source: https://www.rfa.space/about/",
+    "fa_d": "راکت فکتوری آگسبورگ توسعه‌دهنده پرتابگر سبک RFA ONE و موتورهای هلیکس است؛ تحقق خدمت پرتاب عملیاتی نیازمند تأیید مستقل است.\n\nتاریخچه رسمی شرکت نشان می‌دهد RFA در سال ۲۰۱۸ به‌صورت یک شرکت منشعب از گروه OHB از طریق MT Aerospace Holding شکل گرفت و در سال ۲۰۱۹ به شرکت سهامی تبدیل شد. این رویدادها به تاریخچه حقوقی و کارآفرینی شرکت مربوط‌اند.\nمنبع تکمیلی: https://www.rfa.space/about/",
+    "ar_d": "تطوّر صاروخ الإطلاق الصغير RFA ONE بمحركات Helix ذات الاحتراق المرحلي، وتستهدف الإطلاق من ميناء ساكساڤورد الفضائي في اسكتلندا.\n\nيوضح تاريخ الشركة الرسمي أن RFA تأسست عام 2018 كشركة منبثقة عن مجموعة OHB عبر MT Aerospace Holding، ثم تحولت عام 2019 إلى شركة مساهمة. وتتعلق هذه المحطات بنشأتها المؤسسية.\nمصدر إضافي: https://www.rfa.space/about/",
     "acronym_fa": "راکت فکتوری آگسبورگ",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": "اشتفان بریشنک و یورن اشپورمان",
@@ -6644,9 +6674,9 @@
       "SL1 orbital",
       "hybrid paraffin/LOX engines"
     ],
-    "en_d": "Uses hybrid rocket motors burning paraffin and liquid oxygen; flew the SR75 suborbital vehicle from Australia.",
-    "fa_d": "های‌ایمپالس از پیشرانش هیبریدی با پارافین و اکسیژن مایع استفاده می‌کند و با راکت زیرمداری SR75 آزمایش پروازی داشته است.",
-    "ar_d": "تطوّر محركات هجينة تحرق البارافين مع الأكسجين السائل، وأطلقت المركبة شبه المدارية SR75 من أستراليا.",
+    "en_d": "Uses hybrid rocket motors burning paraffin and liquid oxygen; flew the SR75 suborbital vehicle from Australia.\n\nDLR’s research-transfer directory identifies HyImpulse as a privately financed spin-off established in March 2018 from its research environment. This describes the origin of the business, not current ownership by DLR.\nAdditional source: https://www.dlr.de/en/ra/research-transfer/spin-offs/hyimpulse-technologies-gmbh",
+    "fa_d": "های‌ایمپالس از پیشرانش هیبریدی با پارافین و اکسیژن مایع استفاده می‌کند و با راکت زیرمداری SR75 آزمایش پروازی داشته است.\n\nمرکز هوافضای آلمان (DLR) در فهرست انتقال پژوهش خود، HyImpulse را شرکت منشعب با تأمین مالی خصوصی معرفی می‌کند که در مارس ۲۰۱۸ از محیط پژوهشی این مرکز شکل گرفت. این انتساب به منشأ کارآفرینی پژوهشی مربوط است و نباید با مالکیت کنونی DLR یکی گرفته شود.\nمنبع تکمیلی: https://www.dlr.de/en/ra/research-transfer/spin-offs/hyimpulse-technologies-gmbh",
+    "ar_d": "تطوّر محركات هجينة تحرق البارافين مع الأكسجين السائل، وأطلقت المركبة شبه المدارية SR75 من أستراليا.\n\nيعرّف دليل نقل الأبحاث لدى مركز الطيران والفضاء الألماني DLR شركة HyImpulse بأنها شركة منبثقة بتمويل خاص تأسست في مارس 2018 من بيئته البحثية. ويصف ذلك منشأ الشركة وليس ملكيتها الحالية من قبل المركز.\nمصدر إضافي: https://www.dlr.de/en/ra/research-transfer/spin-offs/hyimpulse-technologies-gmbh",
     "acronym_fa": "های‌ایمپالس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": "کریستیان اشمیرر (از هم‌بنیان‌گذاران)",
@@ -6848,9 +6878,9 @@
       "Prime (bio-propane)",
       "Proxima"
     ],
-    "en_d": "Scottish launcher developer using renewable bio-propane fuel; plans launches from SaxaVord in Shetland.",
-    "fa_d": "اوربکس توسعه‌دهنده پرتابگر کوچک با طرح پیشرانش مبتنی بر زیست‌پروپان است؛ برنامه‌های پرتاب آن باید از پرتاب‌های انجام‌شده تفکیک شوند.",
-    "ar_d": "شركة اسكتلندية تطوّر مركبات الإطلاق وتستخدم وقودًا حيويًا متجددًا من البروبان. تخطط لإطلاق رحلاتها من ميناء ساكساڤورد في شتلاند.",
+    "en_d": "Scottish launcher developer using renewable bio-propane fuel; plans launches from SaxaVord in Shetland.\n\nOn 3 June 2025, the University of the Highlands and Islands reported that Orbex donated educational equipment to its Moray campus. The university described the donation as supporting engineering students and apprentices. This historical report does not establish the company’s present status.\nAdditional source: https://uhi.ac.uk/en/media/news/budding-moray-engineers-land-new-equipment-from-rocket-launch-neighbours.html",
+    "fa_d": "اوربکس توسعه‌دهنده پرتابگر کوچک با طرح پیشرانش مبتنی بر زیست‌پروپان است؛ برنامه‌های پرتاب آن باید از پرتاب‌های انجام‌شده تفکیک شوند.\n\nدانشگاه هایلندز و جزایر (UHI) در ۳ ژوئن ۲۰۲۵ اعلام کرد اوربکس تجهیزات آموزشی به پردیس موری اهدا کرده است. دانشگاه هدف این اقدام را حمایت از آموزش دانشجویان مهندسی و کارآموزان معرفی کرد. این خبر تاریخی، وضعیت فعلی شرکت را تأیید نمی‌کند.\nمنبع تکمیلی: https://uhi.ac.uk/en/media/news/budding-moray-engineers-land-new-equipment-from-rocket-launch-neighbours.html",
+    "ar_d": "شركة اسكتلندية تطوّر مركبات الإطلاق وتستخدم وقودًا حيويًا متجددًا من البروبان. تخطط لإطلاق رحلاتها من ميناء ساكساڤورد في شتلاند.\n\nفي 3 يونيو 2025 أفادت جامعة المرتفعات والجزر بأن أوربكس تبرعت بمعدات تعليمية لحرم موراي. ووصفت الجامعة التبرع بأنه دعم لطلاب الهندسة والمتدربين. ولا يثبت هذا الخبر التاريخي الوضع الحالي للشركة.\nمصدر إضافي: https://uhi.ac.uk/en/media/news/budding-moray-engineers-land-new-equipment-from-rocket-launch-neighbours.html",
     "acronym_fa": "اوربکس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -7049,9 +7079,9 @@
       "Skyrora XL",
       "Ecosene fuel"
     ],
-    "en_d": "UK launcher company known for suborbital Skylark vehicles and fuel refined from plastic waste.",
-    "fa_d": "اسکای‌رورا سازنده سامانه‌های پرتاب کوچک و راکت‌های زیرمداری خانواده اسکای‌لارک است؛ توسعه پرتابگر مداری را نباید معادل خدمت عملیاتی دانست.",
-    "ar_d": "شركة إطلاق بريطانية تشتهر بمركبات Skylark شبه المدارية وبوقود يُكرّر من النفايات البلاستيكية.",
+    "en_d": "UK launcher company known for suborbital Skylark vehicles and fuel refined from plastic waste.\n\nSkyrora’s education section lists a report dated 3 March 2025 on its representative’s participation in the UKSEDS National Student Space Conference. The section also offers general space-science articles and activities for learning at home.\nAdditional source: https://skyrora.com/blog/category/outreach/",
+    "fa_d": "اسکای‌رورا سازنده سامانه‌های پرتاب کوچک و راکت‌های زیرمداری خانواده اسکای‌لارک است؛ توسعه پرتابگر مداری را نباید معادل خدمت عملیاتی دانست.\n\nدر بخش آموزش و ترویج شرکت، گزارش حضور نماینده اسکای‌رورا در کنفرانس ملی دانشجویی UKSEDS در ۳ مارس ۲۰۲۵ منتشر شده است. این بخش همچنین مطالب عمومی علوم فضایی و فعالیت‌های آموزشی خانگی ارائه می‌کند.\nمنبع تکمیلی: https://skyrora.com/blog/category/outreach/",
+    "ar_d": "شركة إطلاق بريطانية تشتهر بمركبات Skylark شبه المدارية وبوقود يُكرّر من النفايات البلاستيكية.\n\nيتضمن قسم التعليم والتوعية لدى سكايرورا تقريراً مؤرخاً في 3 مارس 2025 عن مشاركة ممثلها في المؤتمر الوطني الطلابي لـ UKSEDS. ويقدم القسم أيضاً مقالات عامة عن علوم الفضاء وأنشطة للتعلم في المنزل.\nمصدر إضافي: https://skyrora.com/blog/category/outreach/",
     "acronym_fa": "اسکای‌رورا",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": "ولودیمیر لویکین",
@@ -7384,7 +7414,7 @@
     "id": "pldspace",
     "cat": "launch",
     "en": "PLD Space",
-    "fa": "PLD Space",
+    "fa": "پی‌ال‌دی اسپیس",
     "ar": "بي إل دي سبيس",
     "country": "Spain",
     "country_fa": "اسپانیا",
@@ -7399,9 +7429,9 @@
       "Miura 5",
       "TEPREL engines"
     ],
-    "en_d": "Spain's leading private launcher firm; flew the suborbital Miura 1 in 2023 and is preparing the orbital Miura 5 from Kourou.",
-    "fa_d": "پی‌ال‌دی اسپیس سازنده موشک زیرمداری میورا ۱ و توسعه‌دهنده پرتابگر مداری میورا ۵ است؛ پرواز میورا ۱ در سال ۲۰۲۳ انجام شد.",
-    "ar_d": "شركة الإطلاق الخاصة الأبرز في إسبانيا؛ أطلقت مركبة Miura 1 شبه المدارية عام 2023، وتستعد لإطلاق Miura 5 المداري من كورو.",
+    "en_d": "Spain's leading private launcher firm; flew the suborbital Miura 1 in 2023 and is preparing the orbital Miura 5 from Kourou.\n\nOn 28 April 2026, PLD Space announced the renewal of its partnership with the Space Camp Valencia summer education programme. The programme targets young people aged 10–17; the company reported funding a share of scholarships for participants in vulnerable circumstances.\nAdditional source: https://www.pldspace.com/en/news/pld-space-renews-role-primary-partner-space-camp-commitment-young-talent.html",
+    "fa_d": "پی‌ال‌دی اسپیس سازنده موشک زیرمداری میورا ۱ و توسعه‌دهنده پرتابگر مداری میورا ۵ است؛ پرواز میورا ۱ در سال ۲۰۲۳ انجام شد.\n\nدر ۲۸ آوریل ۲۰۲۶، پی‌ال‌دی اسپیس تمدید همکاری با برنامه تابستانی آموزشی Space Camp Valencia را اعلام کرد. برنامه برای نوجوانان ۱۰ تا ۱۷ سال طراحی شده و شرکت از تأمین بخشی از بورسیه‌های مشارکت نوجوانان دارای شرایط آسیب‌پذیر خبر داده است.\nمنبع تکمیلی: https://www.pldspace.com/en/news/pld-space-renews-role-primary-partner-space-camp-commitment-young-talent.html",
+    "ar_d": "شركة الإطلاق الخاصة الأبرز في إسبانيا؛ أطلقت مركبة Miura 1 شبه المدارية عام 2023، وتستعد لإطلاق Miura 5 المداري من كورو.\n\nفي 28 أبريل 2026 أعلنت بي إل دي سبيس تجديد شراكتها مع البرنامج التعليمي الصيفي Space Camp Valencia المخصص للفئة العمرية من 10 إلى 17 عاماً. وأفادت الشركة بتمويل جزء من المنح لتسهيل مشاركة الشباب في ظروف هشّة.\nمصدر إضافي: https://www.pldspace.com/en/news/pld-space-renews-role-primary-partner-space-camp-commitment-young-talent.html",
     "acronym_fa": "پی‌ال‌دی اسپیس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": "رائول تورس و رائول وردو",
@@ -7713,9 +7743,9 @@
       "Zephyr micro-launcher",
       "Navier engine"
     ],
-    "en_d": "French micro-launcher startup building the 1-tonne-class Zephyr rocket with 3D-printed Navier engines.",
-    "fa_d": "لتیتود در فرانسه روی پرتابگر سبک زفیر و موتورهای ناویه کار می‌کند؛ ظرفیت و وضعیت عملیاتی آن نیازمند منبع روزآمد است.",
-    "ar_d": "شركة فرنسية ناشئة للمركبات الدقيقة، تطوّر صاروخ Zephyr بفئة حمولة تبلغ نحو طن واحد ومحركات Navier المطبوعة ثلاثيًّا.",
+    "en_d": "French micro-launcher startup building the 1-tonne-class Zephyr rocket with 3D-printed Navier engines.\n\nIncubAlliance reports that Venture Orbital Systems went through its incubation program and announced a €10 million funding round and rebranding as Latitude in June 2022. This is a business-development milestone, not evidence of completed flights.\nAdditional source: https://www.incuballiance.fr/en/venture-orbital-systems-leve-10-millions-deuros-et-devient-latitude",
+    "fa_d": "لتیتود در فرانسه روی پرتابگر سبک زفیر و موتورهای ناویه کار می‌کند؛ ظرفیت و وضعیت عملیاتی آن نیازمند منبع روزآمد است.\n\nمرکز رشد IncubAlliance گزارش کرده است که شرکت Venture Orbital Systems پس از گذراندن برنامه رشد این مرکز، در ژوئن ۲۰۲۲ جذب ۱۰ میلیون یورو سرمایه و تغییر نام تجاری خود به Latitude را اعلام کرد. این رویداد مرحله‌ای از رشد کسب‌وکار است، نه اثبات تحقق برنامه پروازی.\nمنبع تکمیلی: https://www.incuballiance.fr/en/venture-orbital-systems-leve-10-millions-deuros-et-devient-latitude",
+    "ar_d": "شركة فرنسية ناشئة للمركبات الدقيقة، تطوّر صاروخ Zephyr بفئة حمولة تبلغ نحو طن واحد ومحركات Navier المطبوعة ثلاثيًّا.\n\nأفادت حاضنة IncubAlliance بأن Venture Orbital Systems شاركت في برنامج الاحتضان لديها وأعلنت في يونيو 2022 جولة تمويل بقيمة 10 ملايين يورو وتغيير علامتها إلى Latitude. وهي محطة في تطور الأعمال وليست دليلاً على تنفيذ رحلات.\nمصدر إضافي: https://www.incuballiance.fr/en/venture-orbital-systems-leve-10-millions-deuros-et-devient-latitude",
     "acronym_fa": "لتیتود",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -7864,9 +7894,9 @@
     "products": [
       "Maia reusable mini-launcher"
     ],
-    "en_d": "ArianeGroup subsidiary developing a partially reusable mini-launcher for 500 kg–1.5 t to LEO from Kourou.",
-    "fa_d": "مایااسپیس زیرمجموعه آریان‌گروپ و توسعه‌دهنده پرتابگر کوچک با طرح بازیابی بخشی از سامانه است؛ پرواز برنامه‌ریزی‌شده به معنی پرواز انجام‌شده نیست.",
-    "ar_d": "شركة تابعة لـArianeGroup تطوّر مركبة إطلاق صغيرة قابلة لإعادة الاستخدام جزئيًا، لنقل حمولات بين 500 كغ و1.5 طن إلى المدار الأرضي المنخفض من كورو.",
+    "en_d": "ArianeGroup subsidiary developing a partially reusable mini-launcher for 500 kg–1.5 t to LEO from Kourou.\n\nMaiaSpace’s official history traces its 2022 start to the experience of ArianeWorks, an initiative commissioned by CNES and ArianeGroup to change innovation practices in Europe’s space sector. That earlier program’s history is distinct from MaiaSpace’s own corporate record.\nAdditional source: https://www.maia-space.com/about-us/",
+    "fa_d": "مایااسپیس زیرمجموعه آریان‌گروپ و توسعه‌دهنده پرتابگر کوچک با طرح بازیابی بخشی از سامانه است؛ پرواز برنامه‌ریزی‌شده به معنی پرواز انجام‌شده نیست.\n\nطبق تاریخچه رسمی MaiaSpace، آغاز فعالیت در سال ۲۰۲۲ بر تجربه برنامه ArianeWorks تکیه داشت؛ برنامه‌ای که از سوی CNES و گروه آریان برای تغییر شیوه نوآوری صنعت فضایی اروپا شکل گرفته بود. سابقه این برنامه با فعالیت شخصیت حقوقی مستقل MaiaSpace یکسان نیست.\nمنبع تکمیلی: https://www.maia-space.com/about-us/",
+    "ar_d": "شركة تابعة لـArianeGroup تطوّر مركبة إطلاق صغيرة قابلة لإعادة الاستخدام جزئيًا، لنقل حمولات بين 500 كغ و1.5 طن إلى المدار الأرضي المنخفض من كورو.\n\nيربط التاريخ الرسمي لشركة MaiaSpace انطلاقتها عام 2022 بخبرة مبادرة ArianeWorks التي كلفها المركز الوطني الفرنسي لدراسات الفضاء ومجموعة أريان بتطوير أساليب الابتكار في قطاع الفضاء الأوروبي. ويختلف تاريخ المبادرة السابقة عن السجل المؤسسي للشركة نفسها.\nمصدر إضافي: https://www.maia-space.com/about-us/",
     "acronym_fa": "مایا اسپیس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -8094,9 +8124,9 @@
       "Soyuz-2 family",
       "Resurs / Bion satellites"
     ],
-    "en_d": "Manufacturer of the Soyuz-2 launch vehicle family and Russian remote-sensing satellites.",
-    "fa_d": "مرکز فضایی‌موشکی پراگرس از سازندگان اصلی پرتابگرهای سایوز و تجهیزات فضایی روسیه است؛ خدمات صنعتی و عملیات پرتاب دو نقش متفاوت‌اند.",
-    "ar_d": "يصنّع عائلة مركبات الإطلاق Soyuz-2 والأقمار الصناعية الروسية للاستشعار عن بُعد.",
+    "en_d": "Manufacturer of the Soyuz-2 launch vehicle family and Russian remote-sensing satellites.\n\nOn 24 April 2026 Samara University identified Progress Rocket Space Centre among the contributors of artifacts to the Cosmic Heritage exhibition. The public display at Samara railway station commemorated 65 years since the first human spaceflight. This documents a cultural contribution to preserving space history, not public access to industrial facilities or verification of the centre's operations.\nAdditional source: https://ssau.ru/english/news/25628-cosmic-heritage-exhibition-opened-at-samara-railway-station",
+    "fa_d": "مرکز فضایی‌موشکی پراگرس از سازندگان اصلی پرتابگرهای سایوز و تجهیزات فضایی روسیه است؛ خدمات صنعتی و عملیات پرتاب دو نقش متفاوت‌اند.\n\nدانشگاه سامارا در گزارش ۲۴ آوریل ۲۰۲۶، مرکز فضایی پروگرس را در شمار تأمین‌کنندگان آثار نمایشگاه «میراث کیهانی» معرفی کرد. نمایشگاه عمومی در ایستگاه راه‌آهن سامارا به مناسبت شصت‌وپنجمین سالگرد نخستین پرواز انسان به فضا برپا شد. این گزارش مشارکت فرهنگی در حفظ تاریخ فضایی را مستند می‌کند و به معنی دسترسی عمومی به تأسیسات یا تأیید فعالیت عملیاتی مرکز نیست.\nمنبع تکمیلی: https://ssau.ru/english/news/25628-cosmic-heritage-exhibition-opened-at-samara-railway-station",
+    "ar_d": "يصنّع عائلة مركبات الإطلاق Soyuz-2 والأقمار الصناعية الروسية للاستشعار عن بُعد.\n\nفي 24 أبريل 2026 ذكرت جامعة سامارا مركز بروغريس الفضائي ضمن الجهات التي قدمت معروضات لمعرض التراث الكوني. وأقيم المعرض العام في محطة قطارات سامارا احتفاء بالذكرى الخامسة والستين لأول رحلة بشرية إلى الفضاء. ويوثق ذلك إسهاما ثقافيا في حفظ تاريخ الفضاء، لا دخول الجمهور للمنشآت الصناعية أو التحقق من نشاط المركز التشغيلي.\nمصدر إضافي: https://ssau.ru/english/news/25628-cosmic-heritage-exhibition-opened-at-samara-railway-station",
     "acronym_fa": "مرکز فضایی-موشکی پراگرس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -8479,9 +8509,9 @@
       "Proton-M",
       "Briz-M upper stage"
     ],
-    "en_d": "Builder of the Proton-M and the modular Angara launch vehicle family and orbital modules.",
-    "fa_d": "مرکز خرونیچف سازنده خانواده پرتابگرهای پروتون و آنگارا و سازه‌های مداری است؛ نقش ساخت باید از نقش اپراتوری تفکیک شود.",
-    "ar_d": "يصنّع صاروخ Proton-M وعائلة مركبات Angara المعيارية، إضافة إلى وحدات مدارية.",
+    "en_d": "Builder of the Proton-M and the modular Angara launch vehicle family and orbital modules.\n\nKhrunichev built Zarya in Moscow. Launched on 20 November 1998 as the first element of the International Space Station, Zarya served as its temporary control module during early assembly.\nAdditional source: https://www.nasa.gov/history/20-years-ago-space-station-construction-begins/",
+    "fa_d": "مرکز خرونیچف سازنده خانواده پرتابگرهای پروتون و آنگارا و سازه‌های مداری است؛ نقش ساخت باید از نقش اپراتوری تفکیک شود.\n\nمرکز خرونیچف در مسکو ماژول زاریا را ساخت. زاریا در ۲۰ نوامبر ۱۹۹۸ به‌عنوان نخستین بخش ایستگاه فضایی بین‌المللی به فضا رفت و در آغاز ساخت ایستگاه نقش ماژول کنترل موقت را داشت.\nمنبع تکمیلی: https://www.nasa.gov/history/20-years-ago-space-station-construction-begins/",
+    "ar_d": "يصنّع صاروخ Proton-M وعائلة مركبات Angara المعيارية، إضافة إلى وحدات مدارية.\n\nبنى مركز خرونيتشيف في موسكو وحدة زاريا التي انطلقت في 20 نوفمبر 1998 بوصفها أول جزء من محطة الفضاء الدولية. وأدت دور وحدة التحكم المؤقتة في بداية تجميع المحطة.\nمصدر إضافي: https://www.nasa.gov/history/20-years-ago-space-station-construction-begins/",
     "acronym_fa": "مرکز خرونیچف",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -8928,7 +8958,7 @@
     "id": "energia",
     "cat": "launch",
     "en": "RSC Energia",
-    "fa": "RSC Energia",
+    "fa": "انرژیا",
     "ar": "شركة إنيرغيا للصواريخ والفضاء",
     "country": "Russia",
     "country_fa": "روسیه",
@@ -8944,9 +8974,9 @@
       "ROS modules",
       "Orel spacecraft"
     ],
-    "en_d": "Historic design bureau responsible for Soyuz and Progress spacecraft and the new Orel crew vehicle.",
-    "fa_d": "شرکت فضایی انرگیا در طراحی و تولید فضاپیماهای سایوز و پروگرس و برنامه‌های سرنشین‌دار روسیه نقش دارد و لزوماً اپراتور مستقل پرتاب نیست.",
-    "ar_d": "مكتب تصميم تاريخي مسؤول عن مركبتي Soyuz وProgress، ويطوّر مركبة الطاقم الجديدة Orel.",
+    "en_d": "Historic design bureau responsible for Soyuz and Progress spacecraft and the new Orel crew vehicle.\n\nNASA’s station guide credits Roscosmos and RSC Energia for the Zvezda service module, which provided living quarters for early International Space Station crews.\nAdditional source: https://www.nasa.gov/wp-content/uploads/2017/09/np-2015-05-022-jsc-iss-guide-2015-update-111015-508c.pdf?emrc=59b06a#page=42",
+    "fa_d": "شرکت فضایی انرگیا در طراحی و تولید فضاپیماهای سایوز و پروگرس و برنامه‌های سرنشین‌دار روسیه نقش دارد و لزوماً اپراتور مستقل پرتاب نیست.\n\nراهنمای ناسا از روسکاسموس و شرکت انرگیا در معرفی ماژول خدماتی زوزدا نام می‌برد. این ماژول در سال‌های نخست ایستگاه فضایی بین‌المللی محل زندگی خدمه را فراهم می‌کرد.\nمنبع تکمیلی: https://www.nasa.gov/wp-content/uploads/2017/09/np-2015-05-022-jsc-iss-guide-2015-update-111015-508c.pdf?emrc=59b06a#page=42",
+    "ar_d": "مكتب تصميم تاريخي مسؤول عن مركبتي Soyuz وProgress، ويطوّر مركبة الطاقم الجديدة Orel.\n\nينسب دليل ناسا وحدة الخدمة زفيزدا إلى روسكوسموس وشركة إنرغيا. ووفرت الوحدة أماكن إقامة لأطقم محطة الفضاء الدولية في سنواتها الأولى.\nمصدر إضافي: https://www.nasa.gov/wp-content/uploads/2017/09/np-2015-05-022-jsc-iss-guide-2015-update-111015-508c.pdf?emrc=59b06a#page=42",
     "acronym_fa": "انرژیا",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -9162,7 +9192,7 @@
     "id": "calt",
     "cat": "launch",
     "en": "CALT (China Academy of Launch Vehicle Technology)",
-    "fa": "آکادمی فناوری پرتابگر چین (CALT)",
+    "fa": "آکادمی فناوری پرتابگر چین",
     "ar": "أكاديمية الصين لتكنولوجيا مركبات الإطلاق (CALT)",
     "country": "China",
     "country_fa": "چین",
@@ -9178,9 +9208,9 @@
       "Long March 10",
       "YF-100 / YF-77 engines"
     ],
-    "en_d": "Designs and builds most Long March launchers, including the heavy LM-5 and the crewed lunar LM-10.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "تصمّم وتبني معظم صواريخ Long March، ومنها LM-5 الثقيل وLM-10 المخصّص لبرنامج الرحلات القمرية المأهولة.",
+    "en_d": "Designs and builds most Long March launchers, including the heavy LM-5 and the crewed lunar LM-10.\n\nThe China Academy of Launch Vehicle Technology developed Long March 8. In November 2024, the vehicle completed a full launch rehearsal at Pad 1 of the commercial spaceport in Wenchang.\nAdditional source: https://english.www.gov.cn/news/202411/09/content_WS672ea480c6d0868f4e8ecc2a.html",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.\n\nآکادمی فناوری ماهواره‌بر چین سازندهٔ لانگ مارچ ۸ است. در نوامبر ۲۰۲۴، تمرین کامل پرتاب این ماهواره‌بر روی سکوی شمارهٔ ۱ پایگاه تجاری ون‌چانگ انجام شد.\nمنبع تکمیلی: https://english.www.gov.cn/news/202411/09/content_WS672ea480c6d0868f4e8ecc2a.html",
+    "ar_d": "تصمّم وتبني معظم صواريخ Long March، ومنها LM-5 الثقيل وLM-10 المخصّص لبرنامج الرحلات القمرية المأهولة.\n\nطورت الأكاديمية الصينية لتكنولوجيا مركبات الإطلاق صاروخ لونغ مارش 8. وفي نوفمبر 2024 اكتملت تجربة محاكاة الإطلاق على المنصة الأولى في ميناء ونتشانغ الفضائي التجاري.\nمصدر إضافي: https://english.www.gov.cn/news/202411/09/content_WS672ea480c6d0868f4e8ecc2a.html",
     "acronym_fa": "آکادمی فناوری پرتابگر چین",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -9608,7 +9638,7 @@
     "id": "sast",
     "cat": "launch",
     "en": "SAST (Shanghai Academy of Spaceflight Technology)",
-    "fa": "آکادمی فناوری فضایی شانگهای (SAST)",
+    "fa": "آکادمی فناوری فضایی شانگهای",
     "ar": "أكاديمية شنغهاي لتكنولوجيا الفضاء (SAST)",
     "country": "China",
     "country_fa": "چین",
@@ -9622,9 +9652,9 @@
       "Long March 2D / 4B / 4C / 6",
       "Fengyun satellites"
     ],
-    "en_d": "Second major Long March design house; builds sun-synchronous workhorse rockets and meteorological satellites.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "إحدى الجهتين الرئيسيتين لتصميم صواريخ Long March؛ وتبني مركبات الإطلاق المستخدمة للمدارات المتزامنة مع الشمس والأقمار الجوية.",
+    "en_d": "Second major Long March design house; builds sun-synchronous workhorse rockets and meteorological satellites.\n\nThe Shanghai Academy of Spaceflight Technology developed the Fengyun-3F weather satellite. The China Meteorological Administration operates its ground application system for services including weather forecasting and disaster monitoring.\nAdditional source: https://english.www.gov.cn/news/202308/04/content_WS64cc4e61c6d0868f4e8de5a9.html",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.\n\nآکادمی فناوری پروازهای فضایی شانگهای ماهوارهٔ هواشناسی فنگ‌یون ۳اف را توسعه داد. سازمان هواشناسی چین بهره‌بردار سامانهٔ زمینی آن است و از کاربردهای این مأموریت می‌توان به پیش‌بینی هوا و پایش بلایای طبیعی اشاره کرد.\nمنبع تکمیلی: https://english.www.gov.cn/news/202308/04/content_WS64cc4e61c6d0868f4e8de5a9.html",
+    "ar_d": "إحدى الجهتين الرئيسيتين لتصميم صواريخ Long March؛ وتبني مركبات الإطلاق المستخدمة للمدارات المتزامنة مع الشمس والأقمار الجوية.\n\nطورت أكاديمية شنغهاي لتكنولوجيا رحلات الفضاء قمر الأرصاد الجوية فنغ يون 3 إف. وتشغّل إدارة الأرصاد الجوية الصينية منظومة تطبيقاته الأرضية لخدمات تشمل التنبؤ بالطقس ورصد الكوارث.\nمصدر إضافي: https://english.www.gov.cn/news/202308/04/content_WS64cc4e61c6d0868f4e8de5a9.html",
     "acronym_fa": "آکادمی فناوری فضایی شانگهای",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -10041,9 +10071,9 @@
       "Kuaizhou-1A",
       "Kuaizhou-11"
     ],
-    "en_d": "Commercial arm of CASIC operating the solid-fuel Kuaizhou quick-response launchers.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "الذراع التجارية لشركة CASIC، وتشغّل عائلة صواريخ Kuaizhou الصلبة المخصّصة للاستجابة السريعة.",
+    "en_d": "Commercial arm of CASIC operating the solid-fuel Kuaizhou quick-response launchers.\n\nOn 26 April 2024 Hubei Daily reported that a representative of China's CASIC Rocket Technology company (ExPace) participated in a secondary-school outreach activity associated with the China Space Conference. The event aimed to familiarise pupils with space science and culture. The report documents an outreach event, not measured learning outcomes or company performance.\nAdditional source: https://epaper.hubeidaily.net/pc/attachment/202404/26/e6fa5ce4-dbb4-47d8-afa3-f242509fe4dc.pdf#page=1",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.\n\nروزنامه هوبِی در گزارش ۲۶ آوریل ۲۰۲۴ از حضور یکی از نمایندگان شرکت فناوری راکتی هوافضای چین (ExPace) در فعالیت آموزشی کنفرانس فضایی چین در یک مدرسه متوسطه خبر داد. این برنامه با هدف گسترش آشنایی دانش‌آموزان با فرهنگ و علوم فضایی برگزار شده بود. گزارش صرفاً یک رویداد ترویجی را ثبت می‌کند و شاهدی درباره پیامدهای آموزشی اندازه‌گیری‌شده یا عملکرد شرکت نیست.\nمنبع تکمیلی: https://epaper.hubeidaily.net/pc/attachment/202404/26/e6fa5ce4-dbb4-47d8-afa3-f242509fe4dc.pdf#page=1",
+    "ar_d": "الذراع التجارية لشركة CASIC، وتشغّل عائلة صواريخ Kuaizhou الصلبة المخصّصة للاستجابة السريعة.\n\nأفادت صحيفة هوبي ديلي في 26 أبريل 2024 بمشاركة ممثل عن شركة تكنولوجيا الصواريخ التابعة لمجموعة CASIC (ExPace) في نشاط توعوي لطلاب مدرسة ثانوية ضمن فعاليات مؤتمر الفضاء الصيني. وكان الهدف تعريف الطلاب بثقافة الفضاء وعلومه. ويوثق الخبر نشاطا توعويا فحسب ولا يثبت نتائج تعليمية مقيسة أو أداء الشركة.\nمصدر إضافي: https://epaper.hubeidaily.net/pc/attachment/202404/26/e6fa5ce4-dbb4-47d8-afa3-f242509fe4dc.pdf#page=1",
     "acronym_fa": "اکس‌پیس (کاسیک)",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -10330,9 +10360,9 @@
       "Zhuque-2 (first methalox to orbit)",
       "Zhuque-3"
     ],
-    "en_d": "First company in the world to reach orbit with a methane–LOX rocket (Zhuque-2, July 2023); developing the reusable stainless-steel Zhuque-3.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "أول شركة تصل إلى المدار بصاروخ يعمل بالميثان والأكسجين السائل، عبر Zhuque-2 في يوليو 2023؛ وتطوّر Zhuque-3 الفولاذي القابل لإعادة الاستخدام.",
+    "en_d": "First company in the world to reach orbit with a methane–LOX rocket (Zhuque-2, July 2023); developing the reusable stainless-steel Zhuque-3.\n\nOn 9 December 2023, the Zhuque-2 Y-3 flight from Jiuquan placed three satellites in orbit, Honghu, Honghu-2 and TY-33.\nAdditional source: https://english.www.gov.cn/news/202312/10/content_WS6574feedc6d0868f4e8e2084.html",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.\n\nدر ۹ دسامبر ۲۰۲۳، ماهواره‌بر ژوچوئه ۲ در پرواز Y-3 از جیوچوان، سه ماهوارهٔ هونگ‌هو، هونگ‌هو ۲ و TY-33 را در مدار قرار داد.\nمنبع تکمیلی: https://english.www.gov.cn/news/202312/10/content_WS6574feedc6d0868f4e8e2084.html",
+    "ar_d": "أول شركة تصل إلى المدار بصاروخ يعمل بالميثان والأكسجين السائل، عبر Zhuque-2 في يوليو 2023؛ وتطوّر Zhuque-3 الفولاذي القابل لإعادة الاستخدام.\n\nفي 9 ديسمبر 2023 وضعت رحلة تشوتشويه 2 رقم Y-3 المنطلقة من جيوتشيوان ثلاثة أقمار في المدار هي هونغ هو وهونغ هو 2 وTY-33.\nمصدر إضافي: https://english.www.gov.cn/news/202312/10/content_WS6574feedc6d0868f4e8e2084.html",
     "acronym_fa": "لند اسپیس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": "ژانگ چانگ‌وو",
@@ -10809,9 +10839,9 @@
       "Hyperbola-1",
       "Hyperbola-3"
     ],
-    "en_d": "First Chinese private company to reach orbit (Hyperbola-1, 2019); developing the reusable Hyperbola-3.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "أول شركة صينية خاصة تصل إلى المدار عبر Hyperbola-1 عام 2019؛ وتطوّر صاروخ Hyperbola-3 القابل لإعادة الاستخدام.",
+    "en_d": "First Chinese private company to reach orbit (Hyperbola-1, 2019); developing the reusable Hyperbola-3.\n\nIn November 2023, Beijing-based i-Space reported a successful test flight of its SQX-2Y demonstrator at Jiuquan. The flight was part of its research into reusable launch vehicles.\nAdditional source: https://english.www.gov.cn/news/202311/03/content_WS6544b8dcc6d0868f4e8e0ecd.html",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.\n\nدر نوامبر ۲۰۲۳، شرکت چینی آی‌اسپیس مستقر در پکن از پرواز آزمایشی موفق نمونهٔ پژوهشی SQX-2Y در جیوچوان خبر داد. هدف پرواز، ارزیابی امکان استفادهٔ مجدد از ماهواره‌بر بود.\nمنبع تکمیلی: https://english.www.gov.cn/news/202311/03/content_WS6544b8dcc6d0868f4e8e0ecd.html",
+    "ar_d": "أول شركة صينية خاصة تصل إلى المدار عبر Hyperbola-1 عام 2019؛ وتطوّر صاروخ Hyperbola-3 القابل لإعادة الاستخدام.\n\nفي نوفمبر 2023 أعلنت شركة آي سبيس الصينية ومقرها بكين نجاح رحلة تجريبية لنموذجها البحثي SQX-2Y في جيوتشيوان ضمن أبحاثها في مركبات الإطلاق القابلة لإعادة الاستخدام.\nمصدر إضافي: https://english.www.gov.cn/news/202311/03/content_WS6544b8dcc6d0868f4e8e0ecd.html",
     "acronym_fa": "آی‌اسپیس چین",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -11043,9 +11073,9 @@
       "Ceres-1 (solid)",
       "Pallas-1 (reusable kerolox)"
     ],
-    "en_d": "Most commercially successful Chinese private launcher with the Ceres-1 solid rocket, including sea launches; developing reusable Pallas-1.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "من أنجح شركات الإطلاق الخاصة في الصين تجاريًا؛ تشغّل صاروخ Ceres-1 الصلب، بما في ذلك الإطلاقات البحرية، وتطوّر Pallas-1 القابل لإعادة الاستخدام.",
+    "en_d": "Most commercially successful Chinese private launcher with the Ceres-1 solid rocket, including sea launches; developing reusable Pallas-1.\n\nGalactic Energy identified the ninth CERES-1 flight as the series’ first sea launch. The mission placed four satellites in orbit from waters near Haiyang on 5 September 2023.\nAdditional source: https://english.www.gov.cn/news/202309/06/content_WS64f7bd37c6d0868f4e8df221.html",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.\n\nبه گفتهٔ گالکتیک انرژی، نهمین پرواز سری سرس ۱ نخستین پرتاب دریایی این خانواده بود. در این مأموریت در ۵ سپتامبر ۲۰۲۳، چهار ماهواره از آب‌های نزدیک های‌یانگ به مدار رفتند.\nمنبع تکمیلی: https://english.www.gov.cn/news/202309/06/content_WS64f7bd37c6d0868f4e8df221.html",
+    "ar_d": "من أنجح شركات الإطلاق الخاصة في الصين تجاريًا؛ تشغّل صاروخ Ceres-1 الصلب، بما في ذلك الإطلاقات البحرية، وتطوّر Pallas-1 القابل لإعادة الاستخدام.\n\nبحسب غالاكتيك إنرجي، كانت الرحلة التاسعة لسلسلة سيريس 1 أول إطلاق بحري لها. ووضعت المهمة أربعة أقمار صناعية في المدار من المياه القريبة من هايانغ في 5 سبتمبر 2023.\nمصدر إضافي: https://english.www.gov.cn/news/202309/06/content_WS64f7bd37c6d0868f4e8df221.html",
     "acronym_fa": "گلکتیک انرژی",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -11484,9 +11514,9 @@
       "Tianlong-2",
       "Tianlong-3"
     ],
-    "en_d": "First Chinese private firm to orbit with a liquid rocket (Tianlong-2); building the Falcon-9-class Tianlong-3.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "أول شركة صينية خاصة تصل إلى المدار بصاروخ يعمل بالوقود السائل، عبر Tianlong-2؛ وتطوّر Tianlong-3 من فئة Falcon 9.",
+    "en_d": "First Chinese private firm to orbit with a liquid rocket (Tianlong-2); building the Falcon-9-class Tianlong-3.\n\nOn 9 June 2026 Southeast University reported that its aerospace department collaborated with Space Pioneer on an undergraduate learning activity introducing students to industry history and the professional space sector. The university described it as an example of linking academic education to commercial space. This documents that activity, not verified employment outcomes, industrial performance or public access to company facilities.\nAdditional source: https://me.seu.edu.cn/2026/0609/c1347a570727/pagem.htm",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.\n\nدانشگاه جنوب‌شرقی چین در ۹ ژوئن ۲۰۲۶ گزارش کرد که بخش هوافضای آن با همکاری اسپیس پایونیر برنامه‌ای برای آشنایی دانشجویان کارشناسی با تاریخ صنعت و محیط حرفه‌ای فضایی ترتیب داده است. این رویداد به عنوان نمونه‌ای از ارتباط آموزش دانشگاهی با بخش تجاری فضایی معرفی شد. گزارش دانشگاه درباره همان برنامه آموزشی است، نه اثبات نتایج استخدامی، موفقیت صنعتی یا دسترسی عمومی به مراکز شرکت.\nمنبع تکمیلی: https://me.seu.edu.cn/2026/0609/c1347a570727/pagem.htm",
+    "ar_d": "أول شركة صينية خاصة تصل إلى المدار بصاروخ يعمل بالوقود السائل، عبر Tianlong-2؛ وتطوّر Tianlong-3 من فئة Falcon 9.\n\nذكرت جامعة جنوب شرق الصين في 9 يونيو 2026 أن قسم الطيران والفضاء تعاون مع Space Pioneer لتنظيم نشاط تعليمي لطلبة البكالوريوس للتعريف بتاريخ الصناعة والبيئة المهنية في قطاع الفضاء. ووصفته الجامعة بأنه مثال لربط التعليم الأكاديمي بالفضاء التجاري. ولا يثبت الخبر نتائج توظيف أو نجاحا صناعيا أو دخول الجمهور إلى مرافق الشركة.\nمصدر إضافي: https://me.seu.edu.cn/2026/0609/c1347a570727/pagem.htm",
     "acronym_fa": "اسپیس پایونیر",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -11802,9 +11832,9 @@
       "Gravity-1 (sea launch)",
       "Gravity-2"
     ],
-    "en_d": "Operates Gravity-1, the world's most powerful solid-fuel rocket, launched from a sea platform in the Yellow Sea.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "تشغّل صاروخ Gravity-1، أقوى صاروخ يعمل بالوقود الصلب في العالم، وقد أُطلق من منصة بحرية في البحر الأصفر.",
+    "en_d": "Operates Gravity-1, the world's most powerful solid-fuel rocket, launched from a sea platform in the Yellow Sea.\n\nOn 11 January 2024, the commercial Gravity-1 launcher made its debut flight from waters off Haiyang, placing three satellites in orbit.\nAdditional source: https://english.www.gov.cn/news/202401/12/content_WS65a0929cc6d0868f4e8e2fd4.html",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.\n\nدر ۱۱ ژانویهٔ ۲۰۲۴، نخستین پرواز ماهواره‌بر تجاری گراویتی ۱ از آب‌های مقابل های‌یانگ انجام شد. این پرواز سه ماهواره را در مدار قرار داد.\nمنبع تکمیلی: https://english.www.gov.cn/news/202401/12/content_WS65a0929cc6d0868f4e8e2fd4.html",
+    "ar_d": "تشغّل صاروخ Gravity-1، أقوى صاروخ يعمل بالوقود الصلب في العالم، وقد أُطلق من منصة بحرية في البحر الأصفر.\n\nفي 11 يناير 2024 انطلقت أول رحلة للصاروخ التجاري غرافيتي 1 من المياه المقابلة لهايانغ ووضعت ثلاثة أقمار صناعية في المدار.\nمصدر إضافي: https://english.www.gov.cn/news/202401/12/content_WS65a0929cc6d0868f4e8e2fd4.html",
     "acronym_fa": "اورین‌اسپیس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -11993,9 +12023,9 @@
       "Nebula-1 (reusable)",
       "Thunder engines"
     ],
-    "en_d": "Focused on vertical-landing reusability; conducts hop tests of the Nebula-1 first stage.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "تركّز على قابلية إعادة الاستخدام عبر الهبوط العمودي، وتجري اختبارات قفز للمرحلة الأولى من صاروخ Nebula-1.",
+    "en_d": "Focused on vertical-landing reusability; conducts hop tests of the Nebula-1 first stage.\n\nIn October 2024 the South China Morning Post reported that Deep Blue Aerospace offered and sold two tickets for a proposed space-tourism experience via an online sales event. The initiative illustrates an attempt to test a consumer market for space tourism in China. The reported sale does not establish that a flight occurred, that authorisation was granted, or that its announced schedule will be met.\nAdditional source: https://www.scmp.com/news/china/science/article/3283890/chinese-space-tourism-set-2027-take-aerospace-firm-offering-us210000-seats",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.\n\nدر اکتبر ۲۰۲۴ روزنامه South China Morning Post گزارش کرد که دیپ بلو ایرواسپیس از طریق یک برنامه فروش آنلاین دو بلیت سفر فضایی پیشنهادی خود را عرضه و فروخته است. این اقدام نمونه‌ای از آزمودن بازار مصرف‌کننده در گردشگری فضایی چین بود. گزارش درباره عرضه تجاری اعلام‌شده در آن زمان است و فروش بلیت به معنی انجام سفر، صدور مجوز یا تأیید زمان اجرای آن نیست.\nمنبع تکمیلی: https://www.scmp.com/news/china/science/article/3283890/chinese-space-tourism-set-2027-take-aerospace-firm-offering-us210000-seats",
+    "ar_d": "تركّز على قابلية إعادة الاستخدام عبر الهبوط العمودي، وتجري اختبارات قفز للمرحلة الأولى من صاروخ Nebula-1.\n\nفي أكتوبر 2024 أفادت صحيفة South China Morning Post بأن Deep Blue Aerospace عرضت وباعت تذكرتين لتجربة سياحة فضائية مقترحة عبر فعالية بيع إلكترونية. ويعكس ذلك محاولة لاختبار سوق استهلاكية للسياحة الفضائية في الصين، ولا يثبت بيع التذاكر تنفيذ رحلة أو صدور ترخيص أو الالتزام بالموعد المعلن.\nمصدر إضافي: https://www.scmp.com/news/china/science/article/3283890/chinese-space-tourism-set-2027-take-aerospace-firm-offering-us210000-seats",
     "acronym_fa": "دیپ بلو ایروسپیس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -12118,7 +12148,7 @@
     "id": "casspace",
     "cat": "launch",
     "en": "CAS Space",
-    "fa": "CAS Space",
+    "fa": "سی‌ای‌اس اسپیس",
     "ar": "كاس سبيس",
     "country": "China",
     "country_fa": "چین",
@@ -12132,9 +12162,9 @@
       "Lijian-1 (Kinetica-1)",
       "Kinetica-2"
     ],
-    "en_d": "Spin-off of the Chinese Academy of Sciences; the Lijian-1 solid rocket is among China's highest-capacity solid launchers.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "شركة منبثقة عن الأكاديمية الصينية للعلوم؛ ويُعدّ صاروخ Lijian-1 الصلب من أعلى صواريخ الإطلاق الصلبة قدرةً في الصين.",
+    "en_d": "Spin-off of the Chinese Academy of Sciences; the Lijian-1 solid rocket is among China's highest-capacity solid launchers.\n\nThe Institute of Mechanics of the Chinese Academy of Sciences founded CAS Space. On 14 April 2026, the company’s Lijian-1 Y12 flight placed eight satellites in orbit.\nAdditional source: https://english.cas.cn/newsroom/cas-in-media/202604/t20260415_1157372.shtml",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور چین؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.\n\nمؤسسهٔ مکانیک آکادمی علوم چین شرکت کاس اسپیس را بنیان گذاشت. در ۱۴ آوریل ۲۰۲۶، ماهواره‌بر لیجیان ۱ این شرکت در پرواز Y12 هشت ماهواره را به مدار رساند.\nمنبع تکمیلی: https://english.cas.cn/newsroom/cas-in-media/202604/t20260415_1157372.shtml",
+    "ar_d": "شركة منبثقة عن الأكاديمية الصينية للعلوم؛ ويُعدّ صاروخ Lijian-1 الصلب من أعلى صواريخ الإطلاق الصلبة قدرةً في الصين.\n\nأسس معهد الميكانيكا التابع للأكاديمية الصينية للعلوم شركة كاس سبيس. وفي 14 أبريل 2026 وضعت رحلة ليجيان 1 رقم Y12 التابعة للشركة ثمانية أقمار صناعية في المدار.\nمصدر إضافي: https://english.cas.cn/newsroom/cas-in-media/202604/t20260415_1157372.shtml",
     "acronym_fa": "سی‌ای‌اس اسپیس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -12462,9 +12492,9 @@
       "Vikram-S (flown)",
       "Vikram-1"
     ],
-    "en_d": "First Indian private company to launch a rocket (Vikram-S, 2022); preparing the orbital Vikram-1.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور هند؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "أول شركة هندية خاصة تطلق صاروخًا، عبر Vikram-S عام 2022؛ وتستعد لإطلاق Vikram-1 إلى المدار.",
+    "en_d": "First Indian private company to launch a rocket (Vikram-S, 2022); preparing the orbital Vikram-1.\n\nOn 12 February 2026, IIT Guwahati announced a memorandum of understanding with Skyroot. Student internships and academic curriculum development are among the stated educational goals; the signing does not establish that all courses have been implemented.\nAdditional source: https://jeeadv.iitg.ac.in/iitg_press_details?p=0215/iit-guwahati-collaborates-with-skyroot-aerospace-to-promote-space-innovation-and-research",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور هند؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.\n\nدر ۱۲ فوریه ۲۰۲۶، مؤسسه فناوری هند در گواهاتی از امضای تفاهم‌نامه با اسکای‌روت خبر داد. فرصت‌های کارآموزی دانشجویان و توسعه دوره‌های دانشگاهی از اهداف آموزشی اعلام‌شده‌اند؛ خبر امضا به معنی تحقق همه دوره‌ها نیست.\nمنبع تکمیلی: https://jeeadv.iitg.ac.in/iitg_press_details?p=0215/iit-guwahati-collaborates-with-skyroot-aerospace-to-promote-space-innovation-and-research",
+    "ar_d": "أول شركة هندية خاصة تطلق صاروخًا، عبر Vikram-S عام 2022؛ وتستعد لإطلاق Vikram-1 إلى المدار.\n\nفي 12 فبراير 2026 أعلن المعهد الهندي للتكنولوجيا في غواهاتي توقيع مذكرة تفاهم مع سكاي روت. ومن أهدافها التعليمية المعلنة إتاحة التدريب للطلاب وتطوير المناهج الجامعية؛ ولا يعني التوقيع تنفيذ جميع المقررات.\nمصدر إضافي: https://jeeadv.iitg.ac.in/iitg_press_details?p=0215/iit-guwahati-collaborates-with-skyroot-aerospace-to-promote-space-innovation-and-research",
     "acronym_fa": "اسکای‌روت ایروسپیس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": "پاوان کومار چاندانا و ناگا بهارات داکا",
@@ -12801,9 +12831,9 @@
       "Agnibaan SOrTeD",
       "single-piece 3D-printed Agnilet engine"
     ],
-    "en_d": "Builds Agnibaan with the world's first single-piece 3D-printed semi-cryogenic engine; has its own launchpad at Sriharikota.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور هند؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "تطوّر Agnibaan بمحرك شبه مبرد مطبوع ثلاثيًّا في قطعة واحدة، وتملك منصة إطلاق خاصة بها في سريهاريكوتا.",
+    "en_d": "Builds Agnibaan with the world's first single-piece 3D-printed semi-cryogenic engine; has its own launchpad at Sriharikota.\n\nAgnikul’s official history traces its beginnings to the research environment of IIT Madras and records its acceptance by the university’s incubation cell. It also mentions participation in the Airbus accelerator, illustrating its academic-to-commercial development path.\nAdditional source: https://agnikul.in/who-we-are/",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور هند؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.\n\nدر تاریخچه رسمی آگنیکول، آغاز فعالیت در محیط پژوهشی مؤسسه فناوری هند در مدرس (IIT Madras) و پذیرش در مرکز رشد همان دانشگاه ثبت شده است. شرکت همچنین از عضویت در برنامه شتاب‌دهی ایرباس یاد می‌کند؛ این سوابق نمونه‌ای از مسیر تجاری‌سازی دانشگاهی هستند.\nمنبع تکمیلی: https://agnikul.in/who-we-are/",
+    "ar_d": "تطوّر Agnibaan بمحرك شبه مبرد مطبوع ثلاثيًّا في قطعة واحدة، وتملك منصة إطلاق خاصة بها في سريهاريكوتا.\n\nيربط التاريخ الرسمي لأغنيكول بداياتها بالبيئة البحثية للمعهد الهندي للتكنولوجيا في مدراس، ويسجل قبولها في حاضنة المعهد. ويذكر أيضاً مشاركتها في مسرّعة إيرباص، في مثال على الانتقال من البيئة الجامعية إلى النشاط التجاري.\nمصدر إضافي: https://agnikul.in/who-we-are/",
     "acronym_fa": "آگنی‌کول کاسموس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -12971,9 +13001,9 @@
       "LE-9 / LE-5B engines",
       "HTV-X"
     ],
-    "en_d": "Industrial prime of the H3 launcher and manufacturer of the LE-9 expander-bleed cryogenic engine.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور ژاپن؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "المقاول الصناعي الرئيسي لصاروخ H3، ومصنّع محرك LE-9 المبرد العامل بنظام التمدد والنزف.",
+    "en_d": "Industrial prime of the H3 launcher and manufacturer of the LE-9 expander-bleed cryogenic engine.\n\nIn 2020 MHI reported an aerospace class at the Minatomirai Industrial Museum. Students learned about Kibo, Japan’s laboratory on the International Space Station, through an exhibit. This was a science outreach activity.\nAdditional source: https://www.mhi.com/news/csr200304.html",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور ژاپن؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.\n\nدر سال ۲۰۲۰ گروه صنایع سنگین میتسوبیشی برگزاری کلاس آموزشی هوافضا در موزه صنعتی میناتومیرای را گزارش کرد. آشنایی دانش‌آموزان با آزمایشگاه ژاپنی کیبو در ایستگاه فضایی بین‌المللی بخشی از این برنامه بود؛ این فعالیت از جنس ترویج علم است.\nمنبع تکمیلی: https://www.mhi.com/news/csr200304.html",
+    "ar_d": "المقاول الصناعي الرئيسي لصاروخ H3، ومصنّع محرك LE-9 المبرد العامل بنظام التمدد والنزف.\n\nفي عام 2020 أعلنت مجموعة ميتسوبيشي للصناعات الثقيلة عن درس تعليمي في مجال الفضاء بمتحف ميناتوميراي الصناعي. وتعرّف الطلاب عبر معرض على مختبر كيبو الياباني في محطة الفضاء الدولية. وكان النشاط للتثقيف العلمي.\nمصدر إضافي: https://www.mhi.com/news/csr200304.html",
     "acronym_fa": "صنایع سنگین میتسوبیشی",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -13390,9 +13420,9 @@
       "MOMO (suborbital)",
       "ZERO orbital rocket"
     ],
-    "en_d": "First Japanese private company to reach space with MOMO; developing the ZERO small orbital launcher.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور ژاپن؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "أول شركة يابانية خاصة تصل إلى الفضاء عبر مركبة MOMO؛ وتطوّر صاروخ ZERO المداري الصغير.",
+    "en_d": "First Japanese private company to reach space with MOMO; developing the ZERO small orbital launcher. On 1 December 2026 the company described ZERO development as entering its final stages; this is a development update rather than a successful launch record.",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور ژاپن؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی. شرکت در ۱ دسامبر ۲۰۲۶ توسعه ZERO را در مراحل پایانی توصیف کرد؛ این وضعیت یک گزارش توسعه است، نه سابقه پرتاب موفق.",
+    "ar_d": "أول شركة يابانية خاصة تصل إلى الفضاء عبر مركبة MOMO؛ وتطوّر صاروخ ZERO المداري الصغير. في 1 ديسمبر 2026 وصفت الشركة تطوير ZERO بأنه في مراحله النهائية؛ وهو تحديث تطوير وليس سجلاً لإطلاق ناجح.",
     "acronym_fa": "اینترستلار تکنولوجیز",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -13539,9 +13569,9 @@
     "products": [
       "KAIROS solid launcher"
     ],
-    "en_d": "Private Japanese operator of the KAIROS small solid rocket from its own Spaceport Kii in Wakayama.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور ژاپن؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "شركة يابانية خاصة تشغّل صاروخ KAIROS الصلب الصغير من ميناء كِي الفضائي الخاص بها في واكاياما.",
+    "en_d": "Private Japanese operator of the KAIROS small solid rocket from its own Spaceport Kii in Wakayama.\n\nThe 2 July 2018 announcement records Space One’s transition from a business-planning entity to a commercial operating company. Canon Electronics, IHI Aerospace, Shimizu and the Development Bank of Japan were named as the four initial shareholders. This is a historical record, not confirmation of present ownership.\nAdditional source: https://www.space-one.co.jp/news/news_201907020000_e.html",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور ژاپن؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.\n\nاعلامیه ۲ ژوئیه ۲۰۱۸ نشان می‌دهد Space One از تبدیل یک شرکت برنامه‌ریزی کسب‌وکار به شرکت عملیاتی تجاری شکل گرفت. چهار سهام‌دار اولیه در این اعلامیه کانن الکترونیکس، IHI Aerospace، شرکت شیمیزو و بانک توسعه ژاپن معرفی شده‌اند؛ این ترکیب تاریخی است و مالکیت امروز را اثبات نمی‌کند.\nمنبع تکمیلی: https://www.space-one.co.jp/news/news_201907020000_e.html",
+    "ar_d": "شركة يابانية خاصة تشغّل صاروخ KAIROS الصلب الصغير من ميناء كِي الفضائي الخاص بها في واكاياما.\n\nيوثق إعلان 2 يوليو 2018 تحول Space One من كيان لتخطيط الأعمال إلى شركة تشغيل تجارية. وذكر الإعلان أربعة مساهمين أوليين هم كانون إلكترونيكس وIHI Aerospace وشيميزو وبنك التنمية الياباني. وهذه معلومات تاريخية لا تثبت الملكية الحالية.\nمصدر إضافي: https://www.space-one.co.jp/news/news_201907020000_e.html",
     "acronym_fa": "اسپیس وان",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -13767,9 +13797,9 @@
       "HANBIT-Nano",
       "hybrid engines"
     ],
-    "en_d": "Korean startup using hybrid propulsion; flew the HANBIT-TLV suborbital test from Alcântara, Brazil.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور کره جنوبی؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "شركة كورية ناشئة تستخدم الدفع الهجين؛ وأطلقت مركبة الاختبار شبه المدارية HANBIT-TLV من ألكانتارا في البرازيل.",
+    "en_d": "Korean startup using hybrid propulsion; flew the HANBIT-TLV suborbital test from Alcântara, Brazil.\n\nIn June 2024, INNOSPACE announced launch service contracts with Italy’s CShark and Thailand’s EOS ORBIT to carry satellites on HANBIT vehicles.\nAdditional source: https://www.innospc.com/myboard/sub04_02/706156",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور کره جنوبی؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.\n\nدر ژوئن ۲۰۲۴، اینواسپیس از امضای قراردادهایی با شرکت ایتالیایی سی‌شارک و شرکت تایلندی ای‌اواس اوربیت خبر داد. موضوع قراردادها ارائهٔ خدمات پرتاب ماهواره با خانوادهٔ هانبیت بود.\nمنبع تکمیلی: https://www.innospc.com/myboard/sub04_02/706156",
+    "ar_d": "شركة كورية ناشئة تستخدم الدفع الهجين؛ وأطلقت مركبة الاختبار شبه المدارية HANBIT-TLV من ألكانتارا في البرازيل.\n\nفي يونيو 2024 أعلنت إنوسبيس توقيع عقود مع شركة CShark الإيطالية وشركة EOS ORBIT التايلاندية لتقديم خدمات إطلاق الأقمار الصناعية بمركبات هانبيت.\nمصدر إضافي: https://www.innospc.com/myboard/sub04_02/706156",
     "acronym_fa": "اینواسپیس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -14056,9 +14086,9 @@
       "hybrid Sirius engines",
       "G-class satellites"
     ],
-    "en_d": "Australia's leading launch company; Eris is the country's first locally built orbital rocket, flying from Bowen Orbital Spaceport.",
-    "fa_d": "گیلمور اسپیس سازنده پرتابگر اریس و توسعه‌دهنده زیرساخت پرتاب بوون در استرالیاست؛ انجام پرتاب آزمایشی معادل خدمات مداری منظم نیست.",
-    "ar_d": "شركة الإطلاق الأبرز في أستراليا؛ ويُعدّ صاروخ Eris أول صاروخ مداري يُصنع محليًا في البلاد، وينطلق من ميناء بوين الفضائي.",
+    "en_d": "Australia's leading launch company; Eris is the country's first locally built orbital rocket, flying from Bowen Orbital Spaceport.\n\nAn example of the company’s space-career outreach is the participation of its engineers in the 2021 World Science Festival Brisbane. Its education page also highlights student interviews prepared for the SpaceScape 2025 ebook.\nAdditional source: https://www.gspace.com/stem",
+    "fa_d": "گیلمور اسپیس سازنده پرتابگر اریس و توسعه‌دهنده زیرساخت پرتاب بوون در استرالیاست؛ انجام پرتاب آزمایشی معادل خدمات مداری منظم نیست.\n\nنمونه‌ای از ترویج حرفه‌های فضایی این شرکت، مشارکت مهندسان آن در برنامه جشنواره جهانی علوم بریزبن در سال ۲۰۲۱ است. صفحه آموزشی شرکت همچنین مصاحبه‌های دانشجویی برای کتاب الکترونیکی SpaceScape 2025 را معرفی می‌کند.\nمنبع تکمیلی: https://www.gspace.com/stem",
+    "ar_d": "شركة الإطلاق الأبرز في أستراليا؛ ويُعدّ صاروخ Eris أول صاروخ مداري يُصنع محليًا في البلاد، وينطلق من ميناء بوين الفضائي.\n\nمن أمثلة التوعية بالمهن الفضائية لدى الشركة مشاركة مهندسيها في مهرجان العلوم العالمي في بريزبن عام 2021. كما تعرض صفحتها التعليمية مقابلات طلابية أُعدت للكتاب الإلكتروني SpaceScape 2025.\nمصدر إضافي: https://www.gspace.com/stem",
     "acronym_fa": "گیلمور اسپیس",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -14212,9 +14242,9 @@
       "Amos satellites",
       "Beresheet lander"
     ],
-    "en_d": "Builder of the Shavit launcher (which launches westward over the Mediterranean) and Ofek reconnaissance satellites.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور اسرائیل؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "تصنع صاروخ Shavit الذي يطلق غربًا فوق البحر المتوسط، وأقمار Ofek للاستطلاع.",
+    "en_d": "Builder of the Shavit launcher (which launches westward over the Mediterranean) and Ofek reconnaissance satellites.\n\nThe Weizmann Institute of Science's public overview of the astronomical research project ULTRASAT identifies IAI as the planned spacecraft builder. Its scientific context includes dissemination of research data to the astronomical community. This documents the company's proposed role in a scientific initiative, not completion of construction, launch or final performance.\nAdditional source: https://www.weizmann.ac.il/ultrasat/project-&-technology/ultrasat-system-design/overview",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور اسرائیل؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.\n\nدر معرفی عمومی پروژه پژوهشی نجومی ULTRASAT توسط مؤسسه علوم وایزمن، شرکت IAI به‌عنوان سازنده پیش‌بینی‌شده فضاپیمای پروژه معرفی شده است. هدف علمی پروژه در این معرفی به جامعه پژوهشگران نجوم و انتشار داده‌های علمی مرتبط است. این منبع نقش برنامه‌ریزی‌شده شرکت در یک طرح علمی را مستند می‌کند و اثبات تکمیل ساخت، پرتاب یا عملکرد نهایی نیست.\nمنبع تکمیلی: https://www.weizmann.ac.il/ultrasat/project-&-technology/ultrasat-system-design/overview",
+    "ar_d": "تصنع صاروخ Shavit الذي يطلق غربًا فوق البحر المتوسط، وأقمار Ofek للاستطلاع.\n\nيعرّف العرض العام لمعهد وايزمان للعلوم لمشروع الأبحاث الفلكية ULTRASAT شركة IAI بأنها الجهة المخطط أن تبني المركبة الفضائية. ويشمل السياق العلمي للمشروع نشر بيانات البحث للمجتمع الفلكي. ويوثق المصدر الدور المخطط للشركة في مشروع علمي، ولا يثبت اكتمال البناء أو الإطلاق أو الأداء النهائي.\nمصدر إضافي: https://www.weizmann.ac.il/ultrasat/project-&-technology/ultrasat-system-design/overview",
     "acronym_fa": "صنایع هوافضای اسرائیل",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -14457,7 +14487,7 @@
     "id": "aio-iran",
     "cat": "launch",
     "en": "Aerospace Industries Organization (AIO)",
-    "fa": "سازمان صنایع هوافضا (AIO)",
+    "fa": "سازمان صنایع هوافضا",
     "ar": "منظمة الصناعات الجوية والفضائية الإيرانية (AIO)",
     "country": "Iran",
     "country_fa": "ایران",
@@ -14717,7 +14747,7 @@
     "id": "irgc-space",
     "cat": "launch",
     "en": "IRGC Aerospace Force – Space Division",
-    "fa": "بخش فضایی نیروی هوافضای سپاه (IRGC)",
+    "fa": "بخش فضایی نیروی هوافضای سپاه",
     "ar": "قوة الجوّفضاء التابعة للحرس الثوري — شعبة الفضاء",
     "country": "Iran",
     "country_fa": "ایران",
@@ -14990,9 +15020,9 @@
       "sounding rockets",
       "solid motors"
     ],
-    "en_d": "Turkey's rocket prime, developing a national micro-satellite launcher and solid propulsion, plus the probe that reached 136 km in 2021.",
-    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور ترکیه؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.",
-    "ar_d": "المقاول الصاروخي الرئيسي في تركيا؛ يطوّر مركبة وطنية لإطلاق الأقمار المصغرة وأنظمة دفع صلبة، إضافة إلى مسبار تجاوز ارتفاعه 136 كم عام 2021.",
+    "en_d": "Turkey's rocket prime, developing a national micro-satellite launcher and solid propulsion, plus the probe that reached 136 km in 2021.\n\nThe Erimtan Archaeology and Arts Museum lists Roketsan among supporters of its museum education initiative. Inaugurated in 2017, the programme facilitates free museum education for pupils with limited access through support from various individuals and institutions. The listing does not establish that the company funded the entire initiative or substantiate its industrial performance.\nAdditional source: https://erimtanmuseum.org/en/education/the-suspended-museum-education-project",
+    "fa_d": "شرکت پیشرو تجاری در حوزه طراحی، توسعه و اپراتوری پرتاب‌گرهای سبک و متوسط فضایی در کشور ترکیه؛ فعال در ارائه خدمات پرتاب مداری به سازمان‌ها و مشتریان بین‌المللی.\n\nموزه باستان‌شناسی و هنر اریمتان، روکِتسان را در فهرست حامیان طرح آموزشی موزه قرار داده است؛ این طرح در سال ۲۰۱۷ آغاز شد و با پشتیبانی اشخاص و نهادهای مختلف به دسترسی رایگان برخی دانش‌آموزان با فرصت‌های محدود به آموزش موزه‌ای کمک می‌کند. نام شرکت در فهرست حامیان به معنی تأمین کامل هزینه طرح توسط آن یا تأیید عملکرد صنعتی شرکت نیست.\nمنبع تکمیلی: https://erimtanmuseum.org/en/education/the-suspended-museum-education-project",
+    "ar_d": "المقاول الصاروخي الرئيسي في تركيا؛ يطوّر مركبة وطنية لإطلاق الأقمار المصغرة وأنظمة دفع صلبة، إضافة إلى مسبار تجاوز ارتفاعه 136 كم عام 2021.\n\nيدرج متحف إريمتان للآثار والفنون شركة روكيتسان ضمن داعمي مبادرته التعليمية المتحفية. وقد بدأت المبادرة عام 2017 لتيسير التعليم المتحفي المجاني لبعض التلاميذ ذوي فرص الوصول المحدودة بدعم من أفراد ومؤسسات متعددة. ولا يعني إدراج الشركة أنها مولت المبادرة بأكملها أو أنه يثبت أداءها الصناعي.\nمصدر إضافي: https://erimtanmuseum.org/en/education/the-suspended-museum-education-project",
     "acronym_fa": "روکتسان",
     "org_type_fa": "خصوصی / تجاری پیشرو",
     "founder_fa": null,
@@ -15146,9 +15176,9 @@
     "products": [
       "Rocket and space hardware manufacturing"
     ],
-    "en_d": "Dnipro-based industrial producer of rocket and space hardware. Pivdenmash/Yuzhmash is a manufacturing plant, separate from the Pivdenne/Yuzhnoye design bureau, and is not listed as a launch operator. No operator launch counts, fleet, or launch-site links are assigned.",
-    "fa_d": "تولیدکنندهٔ صنعتی تجهیزات موشکی و فضایی در دنیپرو است. پیودنماش/یوژماش کارخانهٔ تولیدی و نهادی جدا از دفتر طراحی پیودننه/یوژنویه است؛ اپراتور پرتاب معرفی نمی‌شود. آمار پرتابِ اپراتور، ناوگان یا پایگاه پرتابی به آن نسبت داده نشده است.",
-    "ar_d": "مصنع صناعي للمعدات الصاروخية والفضائية في دنيبرو. بيفدنماش/يوجماش جهة تصنيع منفصلة عن مكتب تصميم بيفدنّه/يوجنويه، ولا يُسجل هنا بوصفه مشغّل إطلاق. لم تُنسب إليه إحصاءات إطلاق أو أسطول تشغيلي أو مواقع إطلاق.",
+    "en_d": "Dnipro-based industrial producer of rocket and space hardware. Pivdenmash/Yuzhmash is a manufacturing plant, separate from the Pivdenne/Yuzhnoye design bureau, and is not listed as a launch operator. No operator launch counts, fleet, or launch-site links are assigned.\n\nPivdenmash's industrial history extends beyond space. The factory's June 2017 report describes electric trolleybuses supplied for Mariupol, with accessibility features for people with disabilities. This illustrates civilian industrial diversification and social applications, not present production or launch-service status.\nAdditional source: https://yuzhmash.com/en/the-diversification-of-production-in-action/",
+    "fa_d": "تولیدکنندهٔ صنعتی تجهیزات موشکی و فضایی در دنیپرو است. پیودنماش/یوژماش کارخانهٔ تولیدی و نهادی جدا از دفتر طراحی پیودننه/یوژنویه است؛ اپراتور پرتاب معرفی نمی‌شود. آمار پرتابِ اپراتور، ناوگان یا پایگاه پرتابی به آن نسبت داده نشده است.\n\nفعالیت تاریخی پیودنماش تنها به بخش فضایی محدود نبوده است. گزارش خود کارخانه در ژوئن ۲۰۱۷ از عرضه اتوبوس‌های برقی شهری برای ماریوپل و توجه به دسترسی افراد دارای معلولیت خبر می‌دهد. این نمونه تنوع تولید صنعتی و کاربرد اجتماعی محصولات غیرنظامی را نشان می‌دهد و دلالتی بر وضعیت تولید یا خدمات پرتاب کنونی ندارد.\nمنبع تکمیلی: https://yuzhmash.com/en/the-diversification-of-production-in-action/",
+    "ar_d": "مصنع صناعي للمعدات الصاروخية والفضائية في دنيبرو. بيفدنماش/يوجماش جهة تصنيع منفصلة عن مكتب تصميم بيفدنّه/يوجنويه، ولا يُسجل هنا بوصفه مشغّل إطلاق. لم تُنسب إليه إحصاءات إطلاق أو أسطول تشغيلي أو مواقع إطلاق.\n\nلا يقتصر التاريخ الصناعي لمصنع Pivdenmash على الفضاء. فقد ذكر تقرير المصنع في يونيو 2017 توريد حافلات ترولي كهربائية إلى ماريوبول مع مراعاة إمكانية الوصول لذوي الإعاقة. ويوضح ذلك التنوع الصناعي المدني والتطبيقات الاجتماعية، دون أن يحدد حالة الإنتاج أو خدمات الإطلاق الحالية.\nمصدر إضافي: https://yuzhmash.com/en/the-diversification-of-production-in-action/",
     "org_type_en": "Rocket & Space Hardware Manufacturer (not a launch operator)",
     "org_type_fa": "سازندهٔ تجهیزات موشکی و فضایی (نه اپراتور پرتاب)",
     "org_type_ar": "مصنّع لمعدات الصواريخ والفضاء (ليس مشغّل إطلاق)",
@@ -15415,9 +15445,9 @@
       "Launch-vehicle and space-systems design",
       "Cyclone-4M design programme"
     ],
-    "en_d": "Dnipro-based design bureau for launch vehicles and space systems, separate from the Pivdenmash production plant. Its official site describes engineering and design programmes including Cyclone-4M; designs and partner-operated flights are not treated as an operated fleet or as launches by the bureau.",
-    "fa_d": "دفتر طراحی موشک‌های پرتاب و سامانه‌های فضایی در دنیپرو است و از کارخانهٔ پیودنماش جداست. وبگاه رسمی از خدمات مهندسی و برنامه‌هایی مانند سایکلون‑۴اِم می‌گوید؛ طرح‌ها و پروازهای اپراتورهای همکار، ناوگان عملیاتی یا پرتاب‌های خود دفتر طراحی شمرده نمی‌شوند.",
-    "ar_d": "مكتب تصميم لمركبات الإطلاق والأنظمة الفضائية في دنيبرو، وهو منفصل عن مصنع بيفدنماش. يصف موقعه الرسمي خدمات هندسية وبرامج تصميم منها Cyclone-4M؛ ولا تُعامل التصاميم أو الرحلات التي يشغّلها شركاء بوصفها أسطولًا تشغيليًا أو إطلاقات للمكتب.",
+    "en_d": "Dnipro-based design bureau for launch vehicles and space systems, separate from the Pivdenmash production plant. Its official site describes engineering and design programmes including Cyclone-4M; designs and partner-operated flights are not treated as an operated fleet or as launches by the bureau.\n\nKyiv Polytechnic Institute reported that Pivdenne developed and assembled the Sich-2-30 satellite during 2017–2020, with final testing in 2021 and launch by SpaceX in January 2022. This documents the bureau's spacecraft development role, rather than operation of the launch.\nAdditional source: https://mmda.ipt.kpi.ua/en/2022/01/14/january-13-saw-the-launch-of-the-ukrainian-satellite-sich-2-30/",
+    "fa_d": "دفتر طراحی موشک‌های پرتاب و سامانه‌های فضایی در دنیپرو است و از کارخانهٔ پیودنماش جداست. وبگاه رسمی از خدمات مهندسی و برنامه‌هایی مانند سایکلون‑۴اِم می‌گوید؛ طرح‌ها و پروازهای اپراتورهای همکار، ناوگان عملیاتی یا پرتاب‌های خود دفتر طراحی شمرده نمی‌شوند.\n\nدانشگاه پلی‌تکنیک کی‌یف گزارش کرده است که دفتر طراحی پیودنه ماهوارهٔ سیچ ۲–۳۰ را طی سال‌های ۲۰۱۷ تا ۲۰۲۰ توسعه داد و مونتاژ کرد؛ مراحل نهایی آزمون در ۲۰۲۱ و پرتاب توسط اسپیس‌ایکس در ژانویهٔ ۲۰۲۲ انجام شد. این سابقه نقش دفتر را به‌عنوان توسعه‌دهندهٔ فضاپیما نشان می‌دهد، نه اپراتور پرتاب.\nمنبع تکمیلی: https://mmda.ipt.kpi.ua/en/2022/01/14/january-13-saw-the-launch-of-the-ukrainian-satellite-sich-2-30/",
+    "ar_d": "مكتب تصميم لمركبات الإطلاق والأنظمة الفضائية في دنيبرو، وهو منفصل عن مصنع بيفدنماش. يصف موقعه الرسمي خدمات هندسية وبرامج تصميم منها Cyclone-4M؛ ولا تُعامل التصاميم أو الرحلات التي يشغّلها شركاء بوصفها أسطولًا تشغيليًا أو إطلاقات للمكتب.\n\nأفاد معهد كييف للفنون التطبيقية بأن مكتب بيفدينيه طوّر وجمّع القمر Sich-2-30 بين عامي 2017 و2020، وأُجريت الاختبارات النهائية عام 2021 وأطلقته سبيس إكس في يناير 2022. ويوثق ذلك دور المكتب في تطوير المركبة الفضائية لا تشغيل الإطلاق.\nمصدر إضافي: https://mmda.ipt.kpi.ua/en/2022/01/14/january-13-saw-the-launch-of-the-ukrainian-satellite-sich-2-30/",
     "org_type_en": "Launch-Vehicle & Space-Systems Design Bureau (not a launch operator)",
     "org_type_fa": "دفتر طراحی موشک‌های پرتاب و سامانه‌های فضایی (نه اپراتور پرتاب)",
     "org_type_ar": "مكتب لتصميم مركبات الإطلاق والأنظمة الفضائية (ليس مشغّل إطلاق)",
@@ -15640,9 +15670,9 @@
       "KRE-075 engines",
       "Aircraft engines"
     ],
-    "en_d": "South Korea's largest aerospace company and prime contractor commercializing the national Nuri (KSLV-II) launch vehicle; also builds its engines.",
-    "fa_d": "بزرگ‌ترین شرکت هوافضای کرهٔ جنوبی. پیمانکار اصلی تجاری‌سازی موشک ملی نوری است. موتورهای این موشک را هم خودش می‌سازد.",
-    "ar_d": "أكبر شركة طيران وفضاء في كوريا الجنوبية، والمقاول الرئيسي لتسويق مركبة الإطلاق الوطنية Nuri (KSLV-II)؛ كما تصنع محركاتها.",
+    "en_d": "South Korea's largest aerospace company and prime contractor commercializing the national Nuri (KSLV-II) launch vehicle; also builds its engines.\n\nHanwha reports working with the Korea Aerospace Research Institute as a systems integrator for the Nuri programme, including its third launch in 2023 and fourth in 2025.\nAdditional source: https://www.hanwha.com/assets/download/Hanwha-Profile-2025.pdf#page=6",
+    "fa_d": "بزرگ‌ترین شرکت هوافضای کرهٔ جنوبی. پیمانکار اصلی تجاری‌سازی موشک ملی نوری است. موتورهای این موشک را هم خودش می‌سازد.\n\nهانوا در گزارشی از همکاری با مؤسسهٔ تحقیقات هوافضای کره، نقش خود را در یکپارچه‌سازی سامانه‌های ماهواره‌بر نوری شرح داده است. این همکاری پرتاب سوم نوری در ۲۰۲۳ و پرتاب چهارم آن در ۲۰۲۵ را در بر می‌گرفت.\nمنبع تکمیلی: https://www.hanwha.com/assets/download/Hanwha-Profile-2025.pdf#page=6",
+    "ar_d": "أكبر شركة طيران وفضاء في كوريا الجنوبية، والمقاول الرئيسي لتسويق مركبة الإطلاق الوطنية Nuri (KSLV-II)؛ كما تصنع محركاتها.\n\nأفادت هانوا بأنها تعاونت مع المعهد الكوري لأبحاث الفضاء الجوي في تكامل أنظمة برنامج نوري، بما في ذلك الإطلاق الثالث عام 2023 والرابع عام 2025.\nمصدر إضافي: https://www.hanwha.com/assets/download/Hanwha-Profile-2025.pdf#page=6",
     "acronym_fa": "هانوا",
     "org_type_fa": "خصوصی / پیمانکار بزرگ صنعتی",
     "founder_fa": "گروه هانوا",
@@ -15906,9 +15936,9 @@
       "Blue Whale 1 small launcher",
       "Blue Whale 0.4 test vehicle"
     ],
-    "en_d": "Korean startup developing the methane-fueled Blue Whale 1 small launcher; aiming for the first private orbital launch attempt from Korea.",
-    "fa_d": "نوپای کره‌ای برخاسته از دانشگاه کایست. موشک سبک نهنگ آبی ۱ با سوخت متان را می‌سازد. هدفش نخستین پرتاب مداری خصوصی کره است.",
-    "ar_d": "شركة كورية ناشئة تطوّر صاروخ Blue Whale 1 الصغير العامل بالميثان، وتسعى إلى أول محاولة إطلاق مداري خاصة من كوريا.",
+    "en_d": "Korean startup developing the methane-fueled Blue Whale 1 small launcher; aiming for the first private orbital launch attempt from Korea.\n\nIn an April 2022 interview published by KAIST Aerospace Engineering, Yoon Shin said he founded Perigee in 2018. He also described starting his master's studies at KAIST and the company's research partnership with the university.\nAdditional source: https://ae.kaist.ac.kr/boards/view/board_spotlight_en/12519",
+    "fa_d": "نوپای کره‌ای برخاسته از دانشگاه کایست. موشک سبک نهنگ آبی ۱ با سوخت متان را می‌سازد. هدفش نخستین پرتاب مداری خصوصی کره است.\n\nیون شین در مصاحبه‌ای که دانشکدهٔ مهندسی هوافضای کایست در آوریل ۲۰۲۲ منتشر کرد، گفت پریجی را در ۲۰۱۸ بنیان نهاده است. او در همان مصاحبه از آغاز دورهٔ کارشناسی ارشد خود در کایست و همکاری پژوهشی شرکت با دانشگاه خبر داد.\nمنبع تکمیلی: https://ae.kaist.ac.kr/boards/view/board_spotlight_en/12519",
+    "ar_d": "شركة كورية ناشئة تطوّر صاروخ Blue Whale 1 الصغير العامل بالميثان، وتسعى إلى أول محاولة إطلاق مداري خاصة من كوريا.\n\nقال يون شين في مقابلة نشرتها كلية هندسة الطيران والفضاء في KAIST في أبريل 2022 إنه أسس بيريجي عام 2018. وأشار أيضاً إلى بدء دراسته للماجستير في المعهد وإلى التعاون البحثي بين الشركة والجامعة.\nمصدر إضافي: https://ae.kaist.ac.kr/boards/view/board_spotlight_en/12519",
     "acronym_fa": "پریجی",
     "org_type_fa": "خصوصی / نوپا",
     "founder_fa": null,
@@ -16175,9 +16205,9 @@
       "Yuanxingzhe-1 reusable rocket",
       "Stainless-steel methalox stages"
     ],
-    "en_d": "Chinese startup building the stainless-steel, methane-fueled Yuanxingzhe-1 with sea launch and recovery; achieved China's first soft sea landing of a rocket stage.",
-    "fa_d": "نوپای چینی سازندهٔ موشک استیل ضدزنگ یوان‌شینگ‌ژه-۱ با سوخت متان. پرتاب و بازیابی آن از دریا انجام می‌شود. نخستین فرود نرم دریایی چین را همین شرکت انجام داد.",
-    "ar_d": "شركة صينية ناشئة تطوّر Yuanxingzhe-1 المصنوع من الفولاذ والمزوّد بوقود الميثان، مع الإطلاق والاستعادة البحرية؛ وحققت أول هبوط بحري لين لمرحلة صاروخ في الصين.",
+    "en_d": "Chinese startup building the stainless-steel, methane-fueled Yuanxingzhe-1 with sea launch and recovery; achieved China's first soft sea landing of a rocket stage.\n\nA corporate report republished by Future Phecda on 22 April 2025 describes Space Epoch (Jianyuan Technology) cooperating with an interactive AI education venue to present a space model to children. It is an example of space-science outreach, not an independent evaluation of educational effectiveness or evidence of flight success.\nAdditional source: https://www.futurephecda.com/news/10512",
+    "fa_d": "نوپای چینی سازندهٔ موشک استیل ضدزنگ یوان‌شینگ‌ژه-۱ با سوخت متان. پرتاب و بازیابی آن از دریا انجام می‌شود. نخستین فرود نرم دریایی چین را همین شرکت انجام داد.\n\nگزارش شرکتی بازنشرشده در Future Phecda در ۲۲ آوریل ۲۰۲۵ از همکاری اسپیس اپوک (Jianyuan Technology) با یک مجموعه آموزش تعاملی هوش مصنوعی برای نمایش مدل فضایی به کودکان خبر می‌دهد. این فعالیت نمونه‌ای از ترویج عمومی علوم فضایی است؛ نه ارزیابی مستقل اثربخشی آموزشی و نه مدرک موفقیت پروازی.\nمنبع تکمیلی: https://www.futurephecda.com/news/10512",
+    "ar_d": "شركة صينية ناشئة تطوّر Yuanxingzhe-1 المصنوع من الفولاذ والمزوّد بوقود الميثان، مع الإطلاق والاستعادة البحرية؛ وحققت أول هبوط بحري لين لمرحلة صاروخ في الصين.\n\nذكر تقرير مؤسسي أعاد Future Phecda نشره في 22 أبريل 2025 تعاون Space Epoch (Jianyuan Technology) مع مركز تعليم تفاعلي بالذكاء الاصطناعي لعرض نموذج فضائي للأطفال. ويمثل ذلك نشاطا للتوعية بعلوم الفضاء لا تقييما مستقلا لفعالية التعليم أو دليلا على نجاح الطيران.\nمصدر إضافي: https://www.futurephecda.com/news/10512",
     "acronym_fa": "اسپیس ایپاک",
     "org_type_fa": "خصوصی / نوپا",
     "founder_fa": null,
@@ -16342,9 +16372,9 @@
       "Tundra orbital launcher",
       "Atlantic Spaceport Complex"
     ],
-    "en_d": "Canadian startup building the Taiga suborbital and Tundra orbital rockets plus its own Atlantic Spaceport in Newfoundland — aiming for Canada's first domestic launch.",
-    "fa_d": "نوپای کانادایی. موشک زیرمداری تایگا و پرتابگر مداری تاندرا را می‌سازد. پایگاه پرتاب آتلانتیک در نیوفاندلند را هم خودش ساخته است. هدفش نخستین پرتاب تاریخ کاناداست.",
-    "ar_d": "شركة كندية ناشئة تطوّر صاروخي Taiga شبه المداري وTundra المداري، إضافة إلى ميناء الأطلسي الفضائي الخاص بها في نيوفاوندلاند؛ وتهدف إلى تنفيذ أول إطلاق محلي من كندا.",
+    "en_d": "Canadian startup building the Taiga suborbital and Tundra orbital rockets plus its own Atlantic Spaceport in Newfoundland — aiming for Canada's first domestic launch.\n\nThe University of Toronto reports that NordSpace founder Rahul Goel established the Dipika Goel PhD Scholarship in Aerospace Studies in 2025 and mentors student entrepreneurs. These are the founder’s personal educational contributions, not a corporate scholarship or a mission achievement.\nAdditional source: https://www.utias.utoronto.ca/news/reflections-on-giving-with-student-alumnus-entrepreneur-and-philanthropist-rahul-goel/",
+    "fa_d": "نوپای کانادایی. موشک زیرمداری تایگا و پرتابگر مداری تاندرا را می‌سازد. پایگاه پرتاب آتلانتیک در نیوفاندلند را هم خودش ساخته است. هدفش نخستین پرتاب تاریخ کاناداست.\n\nدانشگاه تورنتو در معرفی فعالیت‌های آموزشی راهول گوئل، بنیان‌گذار نورداسپیس، اعلام کرد که او در سال ۲۰۲۵ بورسیه دکتری مطالعات هوافضا به نام دیپیکا گوئل را بنیان گذاشت. این حمایت، در کنار راهنمایی دانشجویان کارآفرین، فعالیت شخصی بنیان‌گذار در حوزه آموزش است و نباید به‌عنوان بورسیه رسمی شرکت یا دستاورد مأموریتی آن ثبت شود.\nمنبع تکمیلی: https://www.utias.utoronto.ca/news/reflections-on-giving-with-student-alumnus-entrepreneur-and-philanthropist-rahul-goel/",
+    "ar_d": "شركة كندية ناشئة تطوّر صاروخي Taiga شبه المداري وTundra المداري، إضافة إلى ميناء الأطلسي الفضائي الخاص بها في نيوفاوندلاند؛ وتهدف إلى تنفيذ أول إطلاق محلي من كندا.\n\nأفادت جامعة تورونتو بأن راهول غويل، مؤسس NordSpace، أنشأ في عام 2025 منحة ديبيكا غويل للدكتوراه في دراسات الفضاء الجوي، ويقدم الإرشاد للطلاب رواد الأعمال. وهذه مساهمات تعليمية شخصية للمؤسس وليست منحة رسمية للشركة أو إنجازاً لمهمة فضائية.\nمصدر إضافي: https://www.utias.utoronto.ca/news/reflections-on-giving-with-student-alumnus-entrepreneur-and-philanthropist-rahul-goel/",
     "acronym_fa": "نوردسپیس",
     "org_type_fa": "خصوصی / نوپا",
     "founder_fa": "راهول گوئل",
@@ -16545,9 +16575,9 @@
       "Razor Crest Mk-1 reusable rocket",
       "Stallion & Pegasus engines"
     ],
-    "en_d": "Indian startup developing the fully reusable medium-lift Razor Crest Mk-1 with in-house Stallion and Pegasus engines; demo flight targeted for 2027.",
-    "fa_d": "نوپای هندی. موشک میان‌وزن کاملاً بازمصرف ریزر کرست را با موتورهای بومی استالیون و پگاسوس می‌سازد. پرواز نمایشی برای ۲۰۲۷ هدف‌گذاری شده است.",
-    "ar_d": "شركة هندية ناشئة تطوّر صاروخ Razor Crest Mk-1 متوسط الحمولة والقابل لإعادة الاستخدام بالكامل، مع محركي Stallion وPegasus من تصميمها؛ وتستهدف رحلة تجريبية عام 2027.",
+    "en_d": "Indian startup developing the fully reusable medium-lift Razor Crest Mk-1 with in-house Stallion and Pegasus engines; demo flight targeted for 2027.\n\nIn an August 2026 Business Today interview, EtherealX co-founder Manu J. Nair described how the startup emerged from an informal conversation with Shubhayu Sardar and Prashanth Sharma. He also recalled a brief period as a project associate at ISRO after college.\nAdditional source: https://www.businesstoday.in/magazine/deep-dive/story/how-four-cool-spacetech-start-ups-are-bringing-about-a-transformation-548567-2026-08-11",
+    "fa_d": "نوپای هندی. موشک میان‌وزن کاملاً بازمصرف ریزر کرست را با موتورهای بومی استالیون و پگاسوس می‌سازد. پرواز نمایشی برای ۲۰۲۷ هدف‌گذاری شده است.\n\nمانو جِی نایر، از بنیان‌گذاران اتریال‌ایکس، در گفت‌وگوی اوت ۲۰۲۶ با بیزنس تودی توضیح داد که ایدهٔ تأسیس شرکت در گفت‌وگویی غیررسمی میان او، شوبهایو سردار و پراشانت شارما شکل گرفت. او همچنین به سابقه کوتاه فعالیت پژوهشی خود پس از دانشگاه در سازمان فضایی هند اشاره کرد.\nمنبع تکمیلی: https://www.businesstoday.in/magazine/deep-dive/story/how-four-cool-spacetech-start-ups-are-bringing-about-a-transformation-548567-2026-08-11",
+    "ar_d": "شركة هندية ناشئة تطوّر صاروخ Razor Crest Mk-1 متوسط الحمولة والقابل لإعادة الاستخدام بالكامل، مع محركي Stallion وPegasus من تصميمها؛ وتستهدف رحلة تجريبية عام 2027.\n\nأوضح مانو جي نايير، الشريك المؤسس لشركة EtherealX، في مقابلة مع Business Today في أغسطس 2026 أن فكرة تأسيس الشركة نشأت من نقاش غير رسمي جمعه بشوبهايو ساردار وبراشانت شارما. كما أشار إلى فترة عمل قصيرة في مشروع لدى ISRO بعد تخرجه.\nمصدر إضافي: https://www.businesstoday.in/magazine/deep-dive/story/how-four-cool-spacetech-start-ups-are-bringing-about-a-transformation-548567-2026-08-11",
     "acronym_fa": "اتریال‌ایکس",
     "org_type_fa": "خصوصی / نوپا",
     "founder_fa": "مانو جی نایر و شوبهایو ساردار",
@@ -16711,9 +16741,9 @@
       "Daytona launch vehicle",
       "Satellite manufacturing"
     ],
-    "en_d": "US startup applying mass-manufacturing to rockets: the Daytona small launcher uses commercially supplied engines; also builds satellites.",
-    "fa_d": "نوپای آمریکایی با رویکرد تولید انبوه خودرویی برای موشک. پرتابگر سبک دیتونا را با موتورهای آمادهٔ تجاری می‌سازد. ماهواره هم تولید می‌کند.",
-    "ar_d": "شركة أمريكية ناشئة تطبّق التصنيع الكمي على الصواريخ؛ يستخدم صاروخ Daytona الصغير محركات مورّدة تجاريًا، كما تصنع الشركة أقمارًا صناعية.",
+    "en_d": "US startup applying mass-manufacturing to rockets: the Daytona small launcher uses commercially supplied engines; also builds satellites.\n\nPhantom Space of Tucson, Arizona, was one of 12 providers NASA selected for its VADR launch services contract. The programme aims to reduce launch costs for missions that can accept greater risk.\nAdditional source: https://public.ksc.nasa.gov/lspeducation/vadar-launch-services-contract/",
+    "fa_d": "نوپای آمریکایی با رویکرد تولید انبوه خودرویی برای موشک. پرتابگر سبک دیتونا را با موتورهای آمادهٔ تجاری می‌سازد. ماهواره هم تولید می‌کند.\n\nفانتوم اسپیس مستقر در توسان آریزونا یکی از ۱۲ شرکتی بود که ناسا برای ارائهٔ خدمات پرتاب در چارچوب قرارداد VADR انتخاب کرد. هدف این برنامه کاهش هزینهٔ پرتاب برای مأموریت‌هایی است که ریسک بیشتری می‌پذیرند.\nمنبع تکمیلی: https://public.ksc.nasa.gov/lspeducation/vadar-launch-services-contract/",
+    "ar_d": "شركة أمريكية ناشئة تطبّق التصنيع الكمي على الصواريخ؛ يستخدم صاروخ Daytona الصغير محركات مورّدة تجاريًا، كما تصنع الشركة أقمارًا صناعية.\n\nكانت فانتوم سبيس في توسان بولاية أريزونا إحدى 12 شركة اختارتها ناسا لعقد خدمات الإطلاق VADR. ويهدف البرنامج إلى خفض تكاليف الإطلاق للبعثات التي تستطيع تحمل مخاطر أكبر.\nمصدر إضافي: https://public.ksc.nasa.gov/lspeducation/vadar-launch-services-contract/",
     "acronym_fa": "فانتوم",
     "org_type_fa": "خصوصی / نوپا",
     "founder_fa": "جیم کنترل و مایکل دی‌آنجلو",
@@ -16882,9 +16912,9 @@
       "Reusable rocket R&D",
       "Hopper demonstrator"
     ],
-    "en_d": "The carmaker's space unit: flew a reusable-rocket hopper to 271 m with pinpoint landing in 2025, targeting a suborbital flight by 2029.",
-    "fa_d": "بخش فضایی خودروساز ژاپنی. نمونهٔ موشک بازمصرف آن در ۱۴۰۴ تا ۲۷۱ متر بالا رفت و با دقت چند ده سانتی‌متری فرود آمد. هدف بعدی پرواز زیرمداری تا ۲۰۲۹ است.",
-    "ar_d": "وحدة الفضاء التابعة لشركة السيارات Honda؛ أجرت عام 2025 رحلة اختبار لقافز صاروخي قابل لإعادة الاستخدام بلغ ارتفاع 271 مترًا وهبط بدقة، وتستهدف رحلة شبه مدارية بحلول 2029.",
+    "en_d": "The carmaker's space unit: flew a reusable-rocket hopper to 271 m with pinpoint landing in 2025, targeting a suborbital flight by 2029.\n\nHonda’s group-level space research also extends beyond transportation. On 19 January 2023 it announced a JAXA R&D contract to investigate a renewable energy system for lunar living spaces and exploration vehicles. The announcement concerns studies and early prototyping, not operation on the Moon.\nAdditional source: https://global.honda/en/topics/2023/c_2023-01-19eng.html",
+    "fa_d": "بخش فضایی خودروساز ژاپنی. نمونهٔ موشک بازمصرف آن در ۱۴۰۴ تا ۲۷۱ متر بالا رفت و با دقت چند ده سانتی‌متری فرود آمد. هدف بعدی پرواز زیرمداری تا ۲۰۲۹ است.\n\nفعالیت فضایی گروه هوندا به حمل‌ونقل فضایی محدود نیست. این شرکت در ۱۹ ژانویه ۲۰۲۳ از قرارداد تحقیق و توسعه با جاکسا برای بررسی سامانه انرژی تجدیدپذیرِ مورد نیاز زیستگاه و خودروهای اکتشافی ماه خبر داد. اعلام قرارداد مربوط به مطالعه و نمونه اولیه است، نه بهره‌برداری روی ماه.\nمنبع تکمیلی: https://global.honda/en/topics/2023/c_2023-01-19eng.html",
+    "ar_d": "وحدة الفضاء التابعة لشركة السيارات Honda؛ أجرت عام 2025 رحلة اختبار لقافز صاروخي قابل لإعادة الاستخدام بلغ ارتفاع 271 مترًا وهبط بدقة، وتستهدف رحلة شبه مدارية بحلول 2029.\n\nلا تقتصر أبحاث مجموعة هوندا الفضائية على النقل. ففي 19 يناير 2023 أعلنت عقد بحث وتطوير مع جاكسا لدراسة نظام للطاقة المتجددة لأماكن المعيشة ومركبات الاستكشاف القمرية. ويخص الإعلان الدراسات والنماذج الأولية لا التشغيل على القمر.\nمصدر إضافي: https://global.honda/en/topics/2023/c_2023-01-19eng.html",
     "acronym_fa": "هوندا",
     "org_type_fa": "خصوصی / شرکت بزرگ صنعتی",
     "founder_fa": "سوئیچیرو هوندا (شرکت مادر)",
@@ -17057,9 +17087,9 @@
     "founded": 2026,
     "site": "https://www.nakujaspace.com/",
     "products": [],
-    "en_d": "A Nairobi-based early-stage commercial launch and propulsion startup, separate from the JKUAT student Nakuja Project. Its public milestone is a US$500,000 pre-seed round for an engine hot-fire test, manufacturing facility and team growth. No vehicle flight, orbital payload capacity or launch service is verified.",
-    "fa_d": "شرکت نوپای تجاری توسعه پرتابگر و پیشران مستقر در نایروبی که از پروژه دانشجویی Nakuja در JKUAT جداست. مرحله بعدی اعلام‌شده آن جذب 500 هزار دلار پیش‌بذری برای آزمون آتش موتور، تأسیسات ساخت و گسترش تیم است. پرواز وسیله، ظرفیت مداری یا خدمت پرتاب تأیید نشده است.",
-    "ar_d": "شركة ناشئة في نيروبي لتطوير الإطلاق والدفع التجاري، منفصلة عن مشروع Nakuja الطلابي في JKUAT. وتتمثل مرحلتها المعلنة في جمع 500 ألف دولار تمويلاً أولياً لاختبار إشعال المحرك وإنشاء منشأة تصنيع وتوسيع الفريق. ولم يتم التحقق من رحلة مركبة أو حمولة مدارية أو خدمة إطلاق.",
+    "en_d": "A Nairobi-based early-stage commercial launch and propulsion startup, separate from the JKUAT student Nakuja Project. Its public milestone is a US$500,000 pre-seed round for an engine hot-fire test, manufacturing facility and team growth. No vehicle flight, orbital payload capacity or launch service is verified.\n\nIn its 27 March 2026 announcement, the organiser of the NewSpace Africa startup competition named Nakuja Space as one of four finalists. It also appears in the official exhibitor list for that year’s conference. These organiser documents establish public recognition of the commercial brand in an entrepreneurship event, not independent legal registration, an award, funds raised or operating services. The announcement presents the university spin-off description as the company’s own account, not independent proof of a legal relationship.\nAdditional source: https://spaceinafrica.com/2026/03/27/newspace-africa-pitch-competition-finalists/\nhttps://newspace.spaceinafrica.com/nsac-2026-sponsors-and-exhibitors/",
+    "fa_d": "شرکت نوپای تجاری توسعه پرتابگر و پیشران مستقر در نایروبی که از پروژه دانشجویی Nakuja در JKUAT جداست. مرحله بعدی اعلام‌شده آن جذب 500 هزار دلار پیش‌بذری برای آزمون آتش موتور، تأسیسات ساخت و گسترش تیم است. پرواز وسیله، ظرفیت مداری یا خدمت پرتاب تأیید نشده است.\n\nدر اطلاعیه ۲۷ مارس ۲۰۲۶، برگزارکننده مسابقه استارتاپی NewSpace Africa نام Nakuja Space را در میان چهار فینالیست اعلام کرد. نام آن در فهرست رسمی غرفه‌داران کنفرانس همان سال نیز درج شده است. این دو سند از برگزارکننده رویداد، معرفی عمومی برند تجاری در بستر کارآفرینی فضایی را تأیید می‌کنند، نه ثبت حقوقی مستقل، کسب جایزه، میزان سرمایه جذب‌شده یا ارائه خدمات عملیاتی. معرفی شرکت به‌عنوان انشعاب تجاری دانشگاه در همان اطلاعیه، توصیف منتسب به خود شرکت است و نباید اثبات مستقل رابطه حقوقی تلقی شود.\nمنبع تکمیلی: https://spaceinafrica.com/2026/03/27/newspace-africa-pitch-competition-finalists/\nhttps://newspace.spaceinafrica.com/nsac-2026-sponsors-and-exhibitors/",
+    "ar_d": "شركة ناشئة في نيروبي لتطوير الإطلاق والدفع التجاري، منفصلة عن مشروع Nakuja الطلابي في JKUAT. وتتمثل مرحلتها المعلنة في جمع 500 ألف دولار تمويلاً أولياً لاختبار إشعال المحرك وإنشاء منشأة تصنيع وتوسيع الفريق. ولم يتم التحقق من رحلة مركبة أو حمولة مدارية أو خدمة إطلاق.\n\nفي إعلان 27 مارس 2026 أدرج منظمو مسابقة الشركات الناشئة NewSpace Africa اسم Nakuja Space ضمن أربعة متأهلين للنهائيات. كما يظهر الاسم في القائمة الرسمية للعارضين في مؤتمر العام نفسه. وتوثق هاتان الوثيقتان الصادرتان عن المنظم الظهور العام للعلامة التجارية في فعالية لريادة الأعمال، ولا تثبتان التسجيل القانوني المستقل أو الفوز بجائزة أو الأموال المجموعة أو تقديم خدمات تشغيلية. ووصف الشركة بأنها منبثقة تجاريا عن الجامعة في الإعلان منسوب إلى الشركة نفسها وليس دليلا مستقلا على علاقة قانونية.\nمصدر إضافي: https://spaceinafrica.com/2026/03/27/newspace-africa-pitch-competition-finalists/\nhttps://newspace.spaceinafrica.com/nsac-2026-sponsors-and-exhibitors/",
     "org_type_en": "Early-stage Commercial Small-Satellite Launcher Developer",
     "org_type_fa": "توسعه‌دهنده نوپای پرتابگر تجاری ماهواره کوچک",
     "org_type_ar": "مطوّر ناشئ لمركبات إطلاق تجارية للأقمار الصغيرة",
@@ -17190,9 +17220,9 @@
     "founded": null,
     "site": "https://www.muraspace.co/",
     "products": [],
-    "en_d": "A South African aerospace and investment company focused on launch-sector infrastructure and commercial partnerships. In 2025, Mura Space and UKZN’s ASRI signed an exclusive agreement to commercialise the sounding-rocket facility at Overberg for authorised suborbital tests. Mura announced a pipeline of 2026 campaigns; public evidence reviewed by 6 November 2026 did not verify that those campaigns flew. No Mura orbital vehicle or operational orbital service is claimed.",
-    "fa_d": "شرکت هوافضا و سرمایه‌گذاری آفریقای جنوبی با تمرکز بر زیرساخت بخش پرتاب و مشارکت‌های تجاری. Mura Space و ASRI دانشگاه UKZN در 2025 برای تجاری‌سازی مرکز راکت کاوشی اووربرگ جهت آزمون‌های زیرمداری مجاز توافق انحصاری امضا کردند. Mura مجموعه‌ای از کمپین‌های 2026 را اعلام کرد؛ منابع عمومی بررسی‌شده تا 6 نوامبر 2026 انجام آن‌ها را تأیید نمی‌کنند. وسیله مداری یا خدمت مداری عملیاتی Mura ادعا نمی‌شود.",
-    "ar_d": "شركة جنوب أفريقية للطيران والفضاء والاستثمار تركز على بنية قطاع الإطلاق والشراكات التجارية. وقعت Mura Space وASRI التابعة لجامعة UKZN عام 2025 اتفاقاً حصرياً لتسويق منشأة صواريخ السبر في أوفربيرغ للاختبارات شبه المدارية المصرح بها. وأعلنت Mura حملات لعام 2026؛ ولم تتحقق المصادر العامة المراجعة حتى 6 نوفمبر 2026 من تنفيذها. ولا يُدّعى وجود مركبة مدارية أو خدمة مدارية تشغيلية للشركة.",
+    "en_d": "A South African aerospace and investment company focused on launch-sector infrastructure and commercial partnerships. In 2025, Mura Space and UKZN’s ASRI signed an exclusive agreement to commercialise the sounding-rocket facility at Overberg for authorised suborbital tests. Mura announced a pipeline of 2026 campaigns; public evidence reviewed by 6 November 2026 did not verify that those campaigns flew. No Mura orbital vehicle or operational orbital service is claimed.\n\nThe Aerospace Systems Research Institute at the University of KwaZulu-Natal announced a public discussion for 24 February 2026 with Roger Jardine, chairman and co-founder of Mura Space. Its theme included the history of South African science policy and opportunities in the space sector. The notice documents scheduling rather than confirmed attendance.\nAdditional source: https://notices.ukzn.ac.za/content/GetFile.aspx?id=91068#page=1",
+    "fa_d": "شرکت هوافضا و سرمایه‌گذاری آفریقای جنوبی با تمرکز بر زیرساخت بخش پرتاب و مشارکت‌های تجاری. Mura Space و ASRI دانشگاه UKZN در 2025 برای تجاری‌سازی مرکز راکت کاوشی اووربرگ جهت آزمون‌های زیرمداری مجاز توافق انحصاری امضا کردند. Mura مجموعه‌ای از کمپین‌های 2026 را اعلام کرد؛ منابع عمومی بررسی‌شده تا 6 نوامبر 2026 انجام آن‌ها را تأیید نمی‌کنند. وسیله مداری یا خدمت مداری عملیاتی Mura ادعا نمی‌شود.\n\nمؤسسه پژوهشی سامانه‌های هوافضای دانشگاه کوازولو ناتال برای ۲۴ فوریهٔ ۲۰۲۶ نشستی عمومی با راجر جاردین، رئیس و هم‌بنیان‌گذار مورا اسپیس، اعلام کرد. موضوع نشست تاریخ سیاست علم در آفریقای جنوبی و فرصت‌های بخش فضایی بود. اطلاعیه تنها برنامه‌ریزی این نشست را مستند می‌کند.\nمنبع تکمیلی: https://notices.ukzn.ac.za/content/GetFile.aspx?id=91068#page=1",
+    "ar_d": "شركة جنوب أفريقية للطيران والفضاء والاستثمار تركز على بنية قطاع الإطلاق والشراكات التجارية. وقعت Mura Space وASRI التابعة لجامعة UKZN عام 2025 اتفاقاً حصرياً لتسويق منشأة صواريخ السبر في أوفربيرغ للاختبارات شبه المدارية المصرح بها. وأعلنت Mura حملات لعام 2026؛ ولم تتحقق المصادر العامة المراجعة حتى 6 نوفمبر 2026 من تنفيذها. ولا يُدّعى وجود مركبة مدارية أو خدمة مدارية تشغيلية للشركة.\n\nأعلن معهد أبحاث أنظمة الطيران والفضاء بجامعة كوازولو ناتال عن لقاء عام مقرر في 24 فبراير 2026 مع روجر جاردين، رئيس شركة Mura Space وأحد مؤسسيها. وتناول موضوعه تاريخ سياسة العلوم في جنوب أفريقيا وفرص قطاع الفضاء. ويوثق الإعلان التخطيط للقاء لا انعقاده المؤكد.\nمصدر إضافي: https://notices.ukzn.ac.za/content/GetFile.aspx?id=91068#page=1",
     "org_type_en": "Commercial Launch Infrastructure & Investment Company",
     "org_type_fa": "شرکت تجاری سرمایه‌گذاری و زیرساخت پرتاب",
     "org_type_ar": "شركة تجارية للاستثمار في بنية الإطلاق الفضائي",
@@ -17311,17 +17341,17 @@
     "city": null,
     "city_fa": null,
     "city_ar": null,
-    "lat": 23.6284,
-    "lon": 58.26588,
+    "lat": null,
+    "lon": null,
     "founded": null,
     "site": "https://stellarkinetics.om/",
     "products": [
       "Kea-1 guided two-stage suborbital vehicle",
       "Suborbital launch operations and engineering/manufacturing support for partner missions"
     ],
-    "en_d": "Oman-based suborbital rocket developer and Etlaq launch partner. Etlaq lists Stellar Kinetics as the launcher of Kea-1 for Duqm-2; both July 2025 launch attempts were scrubbed before liftoff. For Karman X1 in October 2026, Oman-based Stellar Kinetics MCT operated and supported the AZAD rocket programme led by Singapore's OculloSpace; it was a roughly 10 km suborbital test, not an orbital launch. A 2025 report described the wider entity as international, with offices in New Zealand, Oman and Portugal.",
-    "fa_d": "توسعه‌دهندهٔ راکت زیرمداری و شریک پرتاب مستقر در عمان. اتلاق Stellar Kinetics را توسعه‌دهنده و پرتاب‌گر Kea-1 در کارزار Duqm-2 معرفی می‌کند؛ هر دو تلاش ژوئیهٔ ۲۰۲۵ پیش از برخاستن متوقف شدند. در Karman X1 در اکتبر ۲۰۲۶، Stellar Kinetics MCT اپراتور و شریک مهندسی/ساخت راکت AZAD متعلق به OculloSpace سنگاپور بود؛ این آزمونی زیرمداری تا حدود ۱۰ کیلومتر بود، نه پرتاب مداری. گزارشی در ۲۰۲۵ این مجموعه را بین‌المللی و دارای دفاتر در نیوزیلند، عمان و پرتغال توصیف کرده است.",
-    "ar_d": "شركة عُمانية لتطوير الصواريخ شبه المدارية وشريك إطلاق لدى Etlaq. يذكر Etlaq أن Stellar Kinetics طورت وشغّلت Kea-1 في حملة Duqm-2؛ لكن محاولتي الإطلاق في يوليو 2025 أُلغيتا قبل الإقلاع. وفي Karman X1 في أكتوبر 2026، تولت Stellar Kinetics MCT العُمانية تشغيل ودعم برنامج صاروخ AZAD الذي تقوده شركة OculloSpace السنغافورية؛ وكان اختبارًا شبه مداري إلى نحو 10 كيلومترات، لا إطلاقًا مداريًا. ووصف تقرير عام 2025 الكيان الأوسع بأنه دولي وله مكاتب في نيوزيلندا وعُمان والبرتغال.",
+    "en_d": "Oman-based suborbital rocket developer and Etlaq launch partner. Etlaq lists Stellar Kinetics as the launcher of Kea-1 for Duqm-2; both July 2025 launch attempts were scrubbed before liftoff. For Karman X1 in October 2026, Oman-based Stellar Kinetics MCT operated and supported the AZAD rocket programme led by Singapore's OculloSpace; it was a roughly 10 km suborbital test, not an orbital launch. A 2025 report described the wider entity as international, with offices in New Zealand, Oman and Portugal.\n\nThe University of Southampton describes the July 2025 Duqm-2 educational collaboration within JUPITER, a joint programme with Surrey and Portsmouth. Students prepared Jovian-O for flight on a vehicle made by Stellar Kinetics. Although the launch did not go ahead, payload development and integration provided practical training and international collaboration.\nAdditional source: https://www.southampton.ac.uk/engineering/news/2025/07/the-jupiter-programme.page",
+    "fa_d": "توسعه‌دهندهٔ راکت زیرمداری و شریک پرتاب مستقر در عمان. اتلاق Stellar Kinetics را توسعه‌دهنده و پرتاب‌گر Kea-1 در کارزار Duqm-2 معرفی می‌کند؛ هر دو تلاش ژوئیهٔ ۲۰۲۵ پیش از برخاستن متوقف شدند. در Karman X1 در اکتبر ۲۰۲۶، Stellar Kinetics MCT اپراتور و شریک مهندسی/ساخت راکت AZAD متعلق به OculloSpace سنگاپور بود؛ این آزمونی زیرمداری تا حدود ۱۰ کیلومتر بود، نه پرتاب مداری. گزارشی در ۲۰۲۵ این مجموعه را بین‌المللی و دارای دفاتر در نیوزیلند، عمان و پرتغال توصیف کرده است.\n\nدانشگاه ساوتهمپتون، همکاری آموزشی ماموریت Duqm-2 در ژوئیه ۲۰۲۵ را در چارچوب برنامه مشترک JUPITER با دانشگاه‌های ساری و پورتسموث شرح داده است. گروه دانشجویی محموله Jovian-O را برای پرواز با وسیله ساخت استلار کینتیکس آماده کرد؛ هرچند پرواز انجام نشد، طراحی و یکپارچه‌سازی محموله تجربه عملی و همکاری بین‌المللی برای دانشجویان فراهم کرد.\nمنبع تکمیلی: https://www.southampton.ac.uk/engineering/news/2025/07/the-jupiter-programme.page",
+    "ar_d": "شركة عُمانية لتطوير الصواريخ شبه المدارية وشريك إطلاق لدى Etlaq. يذكر Etlaq أن Stellar Kinetics طورت وشغّلت Kea-1 في حملة Duqm-2؛ لكن محاولتي الإطلاق في يوليو 2025 أُلغيتا قبل الإقلاع. وفي Karman X1 في أكتوبر 2026، تولت Stellar Kinetics MCT العُمانية تشغيل ودعم برنامج صاروخ AZAD الذي تقوده شركة OculloSpace السنغافورية؛ وكان اختبارًا شبه مداري إلى نحو 10 كيلومترات، لا إطلاقًا مداريًا. ووصف تقرير عام 2025 الكيان الأوسع بأنه دولي وله مكاتب في نيوزيلندا وعُمان والبرتغال.\n\nتصف جامعة ساوثهامبتون التعاون التعليمي في مهمة Duqm-2 خلال يوليو 2025 ضمن برنامج JUPITER المشترك مع جامعتي سري وبورتسموث. وأعد الطلاب حمولة Jovian-O للطيران على مركبة من صنع Stellar Kinetics. ورغم عدم تنفيذ الإطلاق، أتاح تطوير الحمولة ودمجها خبرة عملية وتعاونا دوليا للطلاب.\nمصدر إضافي: https://www.southampton.ac.uk/engineering/news/2025/07/the-jupiter-programme.page",
     "org_type_fa": "توسعه‌دهندهٔ راکت زیرمداری و شریک عملیات پرتاب عمانی",
     "org_type_en": "Oman-based Suborbital Rocket Developer & Launch Partner",
     "org_type_ar": "مطور صواريخ شبه مدارية وشريك في عمليات الإطلاق في عُمان",
@@ -17475,9 +17505,11 @@
     "coordinate_note_en": "Representative area reference; not a verified exact office, launch pad or construction site.",
     "coordinate_note_ar": "علامة جغرافية تمثيلية تقريبية؛ ليست إحداثيات مؤكدة للمكتب أو منصة الإطلاق أو موقع البناء.",
     "coordinate_uncertainty_km": 2,
-    "location_note_en": "Representative area reference; not a verified exact office, launch pad or construction site.",
+    "location_note_en": "Company coordinates are not independently verified; the Etlaq association is recorded through site_ids and does not establish a company headquarters pin.",
     "location_fa": "دفتر در الموج مسقط معرفی شده؛ نقطه مرکز محله است نه مختصات دقیق دفتر.",
-    "location_ar": "علامة جغرافية تمثيلية تقريبية؛ ليست إحداثيات مؤكدة للمكتب أو منصة الإطلاق أو موقع البناء."
+    "location_ar": "علامة جغرافية تمثيلية تقريبية؛ ليست إحداثيات مؤكدة للمكتب أو منصة الإطلاق أو موقع البناء.",
+    "location_note_fa": "مختصات مستقل شرکت تأیید نشده است؛ ارتباط با اَطلاق از طریق site_ids ثبت شده و به‌معنای تأیید نشانگر دفتر مرکزی شرکت نیست.",
+    "location_note_ar": "لم تُتحقق إحداثيات الشركة بصورة مستقلة؛ ويُسجَّل ارتباطها بموقع إتلاق عبر site_ids، ولا يثبت ذلك موقعًا لمقر الشركة."
   },
   {
     "id": "glavkosmos",
@@ -17503,9 +17535,9 @@
       "Rideshare launch services",
       "International space-project coordination"
     ],
-    "en_d": "Provides launch coordination and rideshare services using Roscosmos and partner launch vehicles. Glavkosmos is a mission-service and project-coordination provider, not an independent launch-vehicle operator or rocket manufacturer.",
-    "fa_d": "خدمات هماهنگی پرتاب و هم‌سفری محموله را با استفاده از موشک‌های روسکاسموس و شرکا ارائه می‌کند. گلاوکاسموس ارائه‌دهندهٔ خدمات مأموریت و هماهنگی پروژه است، نه اپراتور مستقل موشک یا سازندهٔ پرتابگر.",
-    "ar_d": "تقدم خدمات تنسيق الإطلاق والحمولات المرافقة باستخدام مركبات إطلاق روسكوسموس والشركاء. غلافكوسموس مزود لخدمات المهمات وتنسيق المشاريع، وليس مشغّلًا مستقلًا لمركبات الإطلاق ولا مصنعًا للصواريخ.",
+    "en_d": "Provides launch coordination and rideshare services using Roscosmos and partner launch vehicles. Glavkosmos is a mission-service and project-coordination provider, not an independent launch-vehicle operator or rocket manufacturer.\n\nGlavkosmos is the lead integrator for the Space-π education project. Two CubeSats from Peter the Great St Petersburg Polytechnic University were designed to study Earth’s electromagnetic radiation as part of the project.\nAdditional source: https://glavkosmos.com/en/satellites-for-schoolchildren-and-students-research-launched-into-orbit/",
+    "fa_d": "خدمات هماهنگی پرتاب و هم‌سفری محموله را با استفاده از موشک‌های روسکاسموس و شرکا ارائه می‌کند. گلاوکاسموس ارائه‌دهندهٔ خدمات مأموریت و هماهنگی پروژه است، نه اپراتور مستقل موشک یا سازندهٔ پرتابگر.\n\nگلاوکاسموس هماهنگی اصلی پروژهٔ آموزشی اسپیس‌ـ‌پی را بر عهده دارد. دو ماهوارهٔ مکعبی دانشگاه پلی‌تکنیک سن‌پترزبورگ در این پروژه برای مطالعهٔ تابش الکترومغناطیسی زمین طراحی شدند.\nمنبع تکمیلی: https://glavkosmos.com/en/satellites-for-schoolchildren-and-students-research-launched-into-orbit/",
+    "ar_d": "تقدم خدمات تنسيق الإطلاق والحمولات المرافقة باستخدام مركبات إطلاق روسكوسموس والشركاء. غلافكوسموس مزود لخدمات المهمات وتنسيق المشاريع، وليس مشغّلًا مستقلًا لمركبات الإطلاق ولا مصنعًا للصواريخ.\n\nتتولى غلافكوسموس تنسيق أعمال التكامل في مشروع Space-π التعليمي. وصممت جامعة بطرس الأكبر للفنون التطبيقية في سانت بطرسبرغ قمرين مكعبين ضمن المشروع لدراسة الإشعاع الكهرومغناطيسي للأرض.\nمصدر إضافي: https://glavkosmos.com/en/satellites-for-schoolchildren-and-students-research-launched-into-orbit/",
     "org_type_en": "Rideshare Launch Services & Mission Coordination (not a vehicle operator)",
     "org_type_fa": "خدمات پرتاب هم‌سفری و هماهنگی مأموریت (نه اپراتور موشک)",
     "org_type_ar": "خدمات إطلاق الحمولات المرافقة وتنسيق المهمات (ليست مشغّل مركبات إطلاق)",
@@ -17617,9 +17649,9 @@
       "Satellite separation and deployment systems",
       "Environmental testing"
     ],
-    "en_d": "Provides launch services, mission management, payload integration, deployment hardware, environmental testing, and logistics for small satellites. Orbital flights are carried out with partner launch-vehicle providers; Exolaunch is neither a rocket manufacturer nor an independent launch-vehicle operator.",
-    "fa_d": "برای ماهواره‌های کوچک خدمات پرتاب، مدیریت مأموریت، یکپارچه‌سازی محموله، سخت‌افزار استقرار، آزمون محیطی و لجستیک ارائه می‌کند. پروازهای مداری با موشک‌های اپراتورهای همکار انجام می‌شود؛ اکسولاونچ نه سازندهٔ موشک است و نه اپراتور مستقل پرتابگر.",
-    "ar_d": "تقدم خدمات الإطلاق وإدارة المهمات ودمج الحمولات ومعدات النشر والاختبارات البيئية والخدمات اللوجستية للأقمار الصغيرة. تنفذ الرحلات المدارية مع مشغلي مركبات إطلاق شركاء؛ وإكسولاونش ليست مصنع صواريخ ولا مشغّل مركبات إطلاق مستقلًا.",
+    "en_d": "Provides launch services, mission management, payload integration, deployment hardware, environmental testing, and logistics for small satellites. Orbital flights are carried out with partner launch-vehicle providers; Exolaunch is neither a rocket manufacturer nor an independent launch-vehicle operator.\n\nIn a video report dated 9 July 2024, ESA described the collaboration of the student teams behind university satellites 3Cat4 and ISTSat-1 with Exolaunch during preflight preparations. This is an example of support for educational projects, not satellite manufacture by Exolaunch.\nAdditional source: https://www.esa.int/ESA_Multimedia/Videos/2024/07/Satellites_in_a_box_students_prepare_for_launch/(lang)",
+    "fa_d": "برای ماهواره‌های کوچک خدمات پرتاب، مدیریت مأموریت، یکپارچه‌سازی محموله، سخت‌افزار استقرار، آزمون محیطی و لجستیک ارائه می‌کند. پروازهای مداری با موشک‌های اپراتورهای همکار انجام می‌شود؛ اکسولاونچ نه سازندهٔ موشک است و نه اپراتور مستقل پرتابگر.\n\nآژانس فضایی اروپا در گزارش تصویری ۹ ژوئیه ۲۰۲۴، همکاری تیم‌های دانشجویی ماهواره‌های دانشگاهی 3Cat4 و ISTSat-1 با اکسولانچ را در مرحله آماده‌سازی پیش از پرواز معرفی کرد. این نمونه به پشتیبانی از پروژه‌های آموزشی مربوط است و به معنای ساخت ماهواره‌ها توسط اکسولانچ نیست.\nمنبع تکمیلی: https://www.esa.int/ESA_Multimedia/Videos/2024/07/Satellites_in_a_box_students_prepare_for_launch/(lang)",
+    "ar_d": "تقدم خدمات الإطلاق وإدارة المهمات ودمج الحمولات ومعدات النشر والاختبارات البيئية والخدمات اللوجستية للأقمار الصغيرة. تنفذ الرحلات المدارية مع مشغلي مركبات إطلاق شركاء؛ وإكسولاونش ليست مصنع صواريخ ولا مشغّل مركبات إطلاق مستقلًا.\n\nفي تقرير مصور بتاريخ 9 يوليو 2024، عرضت وكالة الفضاء الأوروبية تعاون الفرق الطلابية للقمرين الجامعيين 3Cat4 وISTSat-1 مع إكسولونش في مرحلة التحضير قبل الرحلة. وهو مثال على دعم المشاريع التعليمية، وليس على تصنيع القمرين من جانب إكسولونش.\nمصدر إضافي: https://www.esa.int/ESA_Multimedia/Videos/2024/07/Satellites_in_a_box_students_prepare_for_launch/(lang)",
     "org_type_en": "Launch Integration, Mission Management & Deployment Services Provider",
     "org_type_fa": "ارائه‌دهندهٔ یکپارچه‌سازی پرتاب، مدیریت مأموریت و خدمات استقرار",
     "org_type_ar": "مزود خدمات دمج الإطلاق وإدارة المهمات ونشر الأقمار",
@@ -17728,9 +17760,9 @@
     "products": [
       "Sirius family of small-satellite launch vehicles (development)"
     ],
-    "en_d": "Develops a family of launch vehicles for small satellites. The company’s current About page lists 2027 as its first-launch target; the vehicles remain in development, so this target is not recorded as a completed flight or current operational service.",
-    "fa_d": "خانواده‌ای از موشک‌های پرتاب ماهوارهٔ کوچک را توسعه می‌دهد. صفحهٔ «دربارهٔ ما» هدف نخستین پرتاب را سال ۲۰۲۷ اعلام می‌کند؛ موشک‌ها هنوز در مرحلهٔ توسعه‌اند و این هدف، پرواز انجام‌شده یا خدمت عملیاتی محسوب نمی‌شود.",
-    "ar_d": "تطور عائلة من مركبات الإطلاق للأقمار الصغيرة. تذكر صفحة «من نحن» أن هدف أول إطلاق هو عام 2027؛ وما تزال المركبات قيد التطوير، لذا لا يُسجل هذا الموعد بوصفه رحلة منجزة أو خدمة تشغيلية حالية.",
+    "en_d": "Develops a family of launch vehicles for small satellites. The company’s current About page lists 2027 as its first-launch target; the vehicles remain in development, so this target is not recorded as a completed flight or current operational service.\n\nESA lists Sirius Space Services in its northern France business incubation centre in Plouzané for 2021–2023. This records entrepreneurial support and does not establish an operational launch service.\nAdditional source: https://commercialisation.esa.int/startups/sirius-space-services/",
+    "fa_d": "خانواده‌ای از موشک‌های پرتاب ماهوارهٔ کوچک را توسعه می‌دهد. صفحهٔ «دربارهٔ ما» هدف نخستین پرتاب را سال ۲۰۲۷ اعلام می‌کند؛ موشک‌ها هنوز در مرحلهٔ توسعه‌اند و این هدف، پرواز انجام‌شده یا خدمت عملیاتی محسوب نمی‌شود.\n\nآژانس فضایی اروپا نام سیریوس اسپیس سرویسز را در فهرست کسب‌وکارهای مرکز رشد شمال فرانسه در پلوزانه ثبت کرده و دورهٔ رشد آن را ۲۰۲۱ تا ۲۰۲۳ ذکر می‌کند. این سابقه مربوط به حمایت از کسب‌وکار نوپا است و به معنای تأیید عملیاتی خدمات پرتاب نیست.\nمنبع تکمیلی: https://commercialisation.esa.int/startups/sirius-space-services/",
+    "ar_d": "تطور عائلة من مركبات الإطلاق للأقمار الصغيرة. تذكر صفحة «من نحن» أن هدف أول إطلاق هو عام 2027؛ وما تزال المركبات قيد التطوير، لذا لا يُسجل هذا الموعد بوصفه رحلة منجزة أو خدمة تشغيلية حالية.\n\nأدرجت وكالة الفضاء الأوروبية شركة Sirius Space Services ضمن حاضنة أعمال شمال فرنسا في بلوزاني للفترة 2021–2023. ويوثق ذلك دعم الشركة الناشئة ولا يثبت تشغيل خدمة إطلاق مدارية.\nمصدر إضافي: https://commercialisation.esa.int/startups/sirius-space-services/",
     "org_type_en": "Orbital Small-Launch Vehicle Developer (pre-first flight)",
     "org_type_fa": "توسعه‌دهندهٔ موشک مداری سبک؛ پیش از نخستین پرواز",
     "org_type_ar": "مطوّر مركبات إطلاق مدارية صغيرة قبل أول رحلة",
@@ -17917,9 +17949,9 @@
       "Orbital Baguette One (OB1) — orbital launcher development",
       "Hybrid rocket propulsion systems"
     ],
-    "en_d": "French developer of hybrid rocket propulsion and launch vehicles. France’s DGA says the first flight of the Baguette One suborbital demonstrator is planned for 2027; Orbital Baguette One (OB1) is a future orbital launcher programme. Neither is an operational orbital launch service today.",
-    "fa_d": "توسعه‌دهندهٔ فرانسوی پیشرانش هیبریدی و موشک‌های پرتاب است. سازمان DGA فرانسه می‌گوید نخستین پرواز نمونهٔ زیرمداری Baguette One برای ۲۰۲۷ برنامه‌ریزی شده است؛ Orbital Baguette One (OB1) طرح آیندهٔ پرتابگر مداری است. هیچ‌کدام در حال حاضر خدمت عملیاتی مداری نیستند.",
-    "ar_d": "مطوّر فرنسي لأنظمة الدفع الصاروخي الهجينة ومركبات الإطلاق. تذكر DGA الفرنسية أن أول رحلة للنموذج شبه المداري Baguette One مخططة لعام 2027؛ أما Orbital Baguette One (OB1) فهو برنامج مستقبلي لمركبة مدارية. ولا يمثل أي منهما خدمة إطلاق مدارية تشغيلية حاليًا.",
+    "en_d": "French developer of hybrid rocket propulsion and launch vehicles. France’s DGA says the first flight of the Baguette One suborbital demonstrator is planned for 2027; Orbital Baguette One (OB1) is a future orbital launcher programme. Neither is an operational orbital launch service today.\n\nESA's commercialisation portal records HyPrSpace's incubation at its southern France business centre in Toulouse in 2020–2021. This institutional history documents business support, not a completed orbital flight.\nAdditional source: https://commercialisation.esa.int/startups/hyprspace/",
+    "fa_d": "توسعه‌دهندهٔ فرانسوی پیشرانش هیبریدی و موشک‌های پرتاب است. سازمان DGA فرانسه می‌گوید نخستین پرواز نمونهٔ زیرمداری Baguette One برای ۲۰۲۷ برنامه‌ریزی شده است؛ Orbital Baguette One (OB1) طرح آیندهٔ پرتابگر مداری است. هیچ‌کدام در حال حاضر خدمت عملیاتی مداری نیستند.\n\nدر پایگاه تجاری‌سازی آژانس فضایی اروپا، دورهٔ حضور های‌پر‌اسپیس در مرکز رشد کسب‌وکار جنوب فرانسه در تولوز سال‌های ۲۰۲۰ و ۲۰۲۱ ثبت شده است. این سابقهٔ نهادی مربوط به دورهٔ رشد شرکت است و نشان‌دهندهٔ انجام پرواز مداری نیست.\nمنبع تکمیلی: https://commercialisation.esa.int/startups/hyprspace/",
+    "ar_d": "مطوّر فرنسي لأنظمة الدفع الصاروخي الهجينة ومركبات الإطلاق. تذكر DGA الفرنسية أن أول رحلة للنموذج شبه المداري Baguette One مخططة لعام 2027؛ أما Orbital Baguette One (OB1) فهو برنامج مستقبلي لمركبة مدارية. ولا يمثل أي منهما خدمة إطلاق مدارية تشغيلية حاليًا.\n\nتسجل بوابة التسويق التجاري التابعة لوكالة الفضاء الأوروبية احتضان شركة HyPrSpace في مركز جنوب فرنسا بمدينة تولوز خلال عامي 2020 و2021. ويوثق ذلك الدعم المؤسسي للشركة، ولا يشير إلى إنجاز رحلة مدارية.\nمصدر إضافي: https://commercialisation.esa.int/startups/hyprspace/",
     "org_type_en": "Hybrid-Propulsion & Launcher Developer (suborbital demonstrator; orbital vehicle in development)",
     "org_type_fa": "توسعه‌دهندهٔ پیشرانش هیبریدی و پرتابگر؛ نمونهٔ زیرمداری و موشک مداری در دست توسعه",
     "org_type_ar": "مطوّر للدفع الهجين ومركبات الإطلاق؛ نموذج شبه مداري ومركبة مدارية قيد التطوير",
@@ -18219,9 +18251,9 @@
       "Commercial suborbital research and defence platforms",
       "Sounding-rocket engineering and launch services"
     ],
-    "en_d": "Developer and provider of commercial suborbital sounding-rocket platforms for research and defence. T-Minus reports successfully launching six rockets for two national CanSat competitions in 2021. Those were suborbital flights, not orbital launch operations.",
-    "fa_d": "توسعه‌دهنده و ارائه‌دهندهٔ سکوهای تجاری موشک‌های کاوشی زیرمداری برای پژوهش و دفاع است. T‑Minus از پرتاب موفق شش موشک در دو رقابت ملی CanSat در ۲۰۲۱ خبر داده است. این پروازها زیرمداری بودند، نه عملیات پرتاب مداری.",
-    "ar_d": "مطوّر ومقدم منصات تجارية لصواريخ السبر شبه المدارية لأغراض البحث والدفاع. تذكر T-Minus أنها أطلقت بنجاح ستة صواريخ في مسابقتين وطنيتين لـCanSat عام 2021. كانت هذه رحلات شبه مدارية وليست عمليات إطلاق مدارية.",
+    "en_d": "Developer and provider of commercial suborbital sounding-rocket platforms for research and defence. T-Minus reports successfully launching six rockets for two national CanSat competitions in 2021. Those were suborbital flights, not orbital launch operations.\n\nAt the third European CanSat competition in 2013, T-Minus Engineering specialists assisted student teams as partners of ESA. High school students from eight ESA member states took part.\nAdditional source: https://www.esa.int/Space_in_Member_States/United_Kingdom/2013_CanSat_campaign_successfully_concluded",
+    "fa_d": "توسعه‌دهنده و ارائه‌دهندهٔ سکوهای تجاری موشک‌های کاوشی زیرمداری برای پژوهش و دفاع است. T‑Minus از پرتاب موفق شش موشک در دو رقابت ملی CanSat در ۲۰۲۱ خبر داده است. این پروازها زیرمداری بودند، نه عملیات پرتاب مداری.\n\nدر سومین دورهٔ اروپایی مسابقات کن‌ست در سال ۲۰۱۳، کارشناسان تی‌ماینس به‌عنوان همکار آژانس فضایی اروپا به تیم‌های دانش‌آموزی مشاوره دادند. دانش‌آموزان دبیرستانی از هشت کشور عضو آژانس در این دوره حضور داشتند.\nمنبع تکمیلی: https://www.esa.int/Space_in_Member_States/United_Kingdom/2013_CanSat_campaign_successfully_concluded",
+    "ar_d": "مطوّر ومقدم منصات تجارية لصواريخ السبر شبه المدارية لأغراض البحث والدفاع. تذكر T-Minus أنها أطلقت بنجاح ستة صواريخ في مسابقتين وطنيتين لـCanSat عام 2021. كانت هذه رحلات شبه مدارية وليست عمليات إطلاق مدارية.\n\nفي الدورة الأوروبية الثالثة لمسابقة كانسات عام 2013 قدم خبراء تي ماينس الدعم للفرق الطلابية بالشراكة مع وكالة الفضاء الأوروبية. وشارك طلاب ثانويون من ثماني دول أعضاء في الوكالة.\nمصدر إضافي: https://www.esa.int/Space_in_Member_States/United_Kingdom/2013_CanSat_campaign_successfully_concluded",
     "org_type_en": "Suborbital Sounding-Rocket Developer & Launch-Service Provider",
     "org_type_fa": "توسعه‌دهنده و ارائه‌دهندهٔ خدمات پرتاب موشک‌های کاوشی زیرمداری",
     "org_type_ar": "مطوّر ومقدّم خدمات إطلاق صواريخ السبر شبه المدارية",
@@ -18357,9 +18389,9 @@
       "OTESting — suborbital launcher concept",
       "Czech Sparrow — reusable launcher development project"
     ],
-    "en_d": "Czech startup developing rocket-propulsion systems, engine-test services and launcher concepts. OteSpace describes OTESting as a reusable suborbital-launcher concept and Czech Sparrow as a reusable SSO/LEO launcher development project. Neither is listed as flown or operational.",
-    "fa_d": "شرکت نوپای چکی در حال توسعهٔ سامانه‌های پیشرانش موشکی، خدمات آزمون موتور و طرح‌های پرتابگر است. OteSpace، OTESting را مفهوم پرتابگر زیرمداریِ بازیافت‌پذیر و Czech Sparrow را پروژهٔ توسعهٔ پرتابگر بازیافت‌پذیر SSO/LEO معرفی می‌کند. هیچ‌کدام پروازکرده یا عملیاتی ثبت نشده‌اند.",
-    "ar_d": "شركة تشيكية ناشئة تطور أنظمة دفع صاروخي وخدمات اختبار المحركات ومفاهيم لمركبات الإطلاق. تصف OteSpace مركبة OTESting بأنها مفهوم شبه مداري قابل لإعادة الاستخدام، وتعرض Czech Sparrow كمشروع تطوير لمركبة SSO/LEO قابلة لإعادة الاستخدام. ولا يُسجل أي منهما بوصفه طائرًا أو تشغيليًا.",
+    "en_d": "Czech startup developing rocket-propulsion systems, engine-test services and launcher concepts. OteSpace describes OTESting as a reusable suborbital-launcher concept and Czech Sparrow as a reusable SSO/LEO launcher development project. Neither is listed as flown or operational.\n\nA June 2023 Brno Tech Region innovation roundup identified the Czech Sparrow project as an emerging regional space-industry initiative associated with the Otevřel brothers of OteSpace. It documents the public presentation of the project, not a completed orbital flight.\nAdditional source: https://brnotechregion.eu/en/archiv/brnoregion-letem-svetem-kveten-2023",
+    "fa_d": "شرکت نوپای چکی در حال توسعهٔ سامانه‌های پیشرانش موشکی، خدمات آزمون موتور و طرح‌های پرتابگر است. OteSpace، OTESting را مفهوم پرتابگر زیرمداریِ بازیافت‌پذیر و Czech Sparrow را پروژهٔ توسعهٔ پرتابگر بازیافت‌پذیر SSO/LEO معرفی می‌کند. هیچ‌کدام پروازکرده یا عملیاتی ثبت نشده‌اند.\n\nگزارش ژوئن ۲۰۲۳ شبکه نوآوری منطقه برنو، پروژه چک اسپارو را از فعالیت‌های نوظهور صنعت فضایی منطقه معرفی و آن را به برادران اوتِورل از شرکت OteSpace نسبت داد. این گزارش سابقه معرفی عمومی پروژه را مستند می‌کند، نه انجام پرواز مداری.\nمنبع تکمیلی: https://brnotechregion.eu/en/archiv/brnoregion-letem-svetem-kveten-2023",
+    "ar_d": "شركة تشيكية ناشئة تطور أنظمة دفع صاروخي وخدمات اختبار المحركات ومفاهيم لمركبات الإطلاق. تصف OteSpace مركبة OTESting بأنها مفهوم شبه مداري قابل لإعادة الاستخدام، وتعرض Czech Sparrow كمشروع تطوير لمركبة SSO/LEO قابلة لإعادة الاستخدام. ولا يُسجل أي منهما بوصفه طائرًا أو تشغيليًا.\n\nأدرج تقرير الابتكار الإقليمي في برنو الصادر في يونيو 2023 مشروع Czech Sparrow ضمن المبادرات الناشئة لصناعة الفضاء، ونسبه إلى الأخوين أوتيفريل من شركة OteSpace. ويوثق التقرير التعريف العام بالمشروع لا إنجاز رحلة مدارية.\nمصدر إضافي: https://brnotechregion.eu/en/archiv/brnoregion-letem-svetem-kveten-2023",
     "org_type_en": "Rocket-Propulsion Developer & Launcher-Concept Developer (not an operator)",
     "org_type_fa": "توسعه‌دهندهٔ پیشرانش موشکی و طرح پرتابگر (نه اپراتور)",
     "org_type_ar": "مطوّر لأنظمة الدفع الصاروخي ومفاهيم مركبات الإطلاق (ليس مشغّلًا)",
@@ -18588,9 +18620,9 @@
       "ARDEA suborbital rocket development project",
       "Hybrid rocket-engine test beds and testing systems"
     ],
-    "en_d": "Slovak developer of hybrid rocket-propulsion test systems and the ARDEA suborbital rocket project. Company pages describe engine-test facilities and demonstrator plans; the record does not treat ARDEA as an operational orbital launcher or attribute orbital launches to Borospace.",
-    "fa_d": "توسعه‌دهندهٔ اسلواکی سامانه‌های آزمون پیشرانش موشکی هیبریدی و پروژهٔ موشک زیرمداری ARDEA است. صفحات شرکت از تأسیسات آزمون موتور و برنامهٔ نمایشگر فناوری می‌گویند؛ ARDEA پرتابگر مداری عملیاتی محسوب نشده و پرتاب مداری به Borospace نسبت داده نمی‌شود.",
-    "ar_d": "مطوّر سلوفاكي لأنظمة اختبار الدفع الصاروخي الهجين ومشروع صاروخ ARDEA شبه المداري. تعرض صفحات الشركة مرافق لاختبار المحركات وخططًا لنماذج توضيحية؛ ولا يُعامل ARDEA بوصفه مركبة مدارية تشغيلية، ولا تُنسب إلى Borospace إطلاقات مدارية.",
+    "en_d": "Slovak developer of hybrid rocket-propulsion test systems and the ARDEA suborbital rocket project. Company pages describe engine-test facilities and demonstrator plans; the record does not treat ARDEA as an operational orbital launcher or attribute orbital launches to Borospace.\n\nAccording to the Vernadsky Challenge organiser, Slovakia's Borospace team took third place in the engineering startup competition in June 2021. The award documents entrepreneurial recognition, not an operational prototype or completed space mission.\nAdditional source: https://noosphereglobal.com/vernadsky-challenge-2021-winners-space-health-and-rock-n-roll/",
+    "fa_d": "توسعه‌دهندهٔ اسلواکی سامانه‌های آزمون پیشرانش موشکی هیبریدی و پروژهٔ موشک زیرمداری ARDEA است. صفحات شرکت از تأسیسات آزمون موتور و برنامهٔ نمایشگر فناوری می‌گویند؛ ARDEA پرتابگر مداری عملیاتی محسوب نشده و پرتاب مداری به Borospace نسبت داده نمی‌شود.\n\nبنا بر گزارش برگزارکننده مسابقهٔ نوآوری مهندسی ورنادسکی، تیم اسلواکی بورواسپیس در ژوئن ۲۰۲۱ رتبه سوم را به دست آورد. این جایزه بخشی از سابقه کارآفرینی شرکت است و تأیید نمونه عملیاتی یا انجام مأموریت فضایی محسوب نمی‌شود.\nمنبع تکمیلی: https://noosphereglobal.com/vernadsky-challenge-2021-winners-space-health-and-rock-n-roll/",
+    "ar_d": "مطوّر سلوفاكي لأنظمة اختبار الدفع الصاروخي الهجين ومشروع صاروخ ARDEA شبه المداري. تعرض صفحات الشركة مرافق لاختبار المحركات وخططًا لنماذج توضيحية؛ ولا يُعامل ARDEA بوصفه مركبة مدارية تشغيلية، ولا تُنسب إلى Borospace إطلاقات مدارية.\n\nوفقاً لمنظم مسابقة Vernadsky Challenge، حل فريق Borospace السلوفاكي ثالثاً في مسابقة الشركات الهندسية الناشئة في يونيو 2021. وتوثق الجائزة تقديراً لريادة الأعمال ولا تثبت وجود نموذج تشغيلي أو إتمام مهمة فضائية.\nمصدر إضافي: https://noosphereglobal.com/vernadsky-challenge-2021-winners-space-health-and-rock-n-roll/",
     "org_type_en": "Suborbital Rocket & Propulsion Test-System Developer (development-stage)",
     "org_type_fa": "توسعه‌دهندهٔ موشک زیرمداری و سامانه‌های آزمون پیشران (در مرحلهٔ توسعه)",
     "org_type_ar": "مطوّر صواريخ شبه مدارية وأنظمة اختبار الدفع (في مرحلة التطوير)",

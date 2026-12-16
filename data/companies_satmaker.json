@@ -21,9 +21,9 @@
       "Satellite bus platforms",
       "EOS SAT-1"
     ],
-    "en_d": "South African satellite and imaging-payload manufacturer. It builds high-performance cameras and payloads, small-satellite buses, and complete Earth-observation spacecraft; EOS SAT-1 was built in Stellenbosch and launched in 2023.",
-    "fa_d": "سازندهٔ ماهواره و محموله‌های تصویربرداری در آفریقای جنوبی؛ دوربین‌ها و محموله‌های پیشرفته، باس ماهواره‌های کوچک و فضاپیماهای کامل رصد زمین را می‌سازد. EOS SAT-1 در استلن‌بوش ساخته و در ۲۰۲۳ پرتاب شد.",
-    "ar_d": "شركة جنوب أفريقية لتصنيع الأقمار وحمولات التصوير؛ تنتج كاميرات وحمولات متقدمة ومنصات للأقمار الصغيرة ومركبات كاملة لرصد الأرض. صُنع القمر EOS SAT-1 في ستيلينبوش وأُطلق عام 2023.",
+    "en_d": "South African satellite and imaging-payload manufacturer. It builds high-performance cameras and payloads, small-satellite buses, and complete Earth-observation spacecraft; EOS SAT-1 was built in Stellenbosch and launched in 2023.\n\nIn a statement dated 9 January 2023, South Africa's government described intended applications for Dragonfly's EOS SAT-1 in agriculture and forestry: harvest monitoring, seasonal planning, soil-moisture assessment and crop-yield estimation. This illustrates the relevance of Earth-observation data to sustainable resource management; the announcement describes intended uses, not an independent evaluation of outcomes.\nAdditional source: https://www.gov.za/news/media-statements/minister-blade-nzimande-welcomes-successful-launch-eos-sat-1-satellite-09-jan",
+    "fa_d": "سازندهٔ ماهواره و محموله‌های تصویربرداری در آفریقای جنوبی؛ دوربین‌ها و محموله‌های پیشرفته، باس ماهواره‌های کوچک و فضاپیماهای کامل رصد زمین را می‌سازد. EOS SAT-1 در استلن‌بوش ساخته و در ۲۰۲۳ پرتاب شد.\n\nدولت آفریقای جنوبی در اطلاعیه ۹ ژانویه ۲۰۲۳ کاربردهای EOS SAT-1 ساخت دراگون‌فلای را در کشاورزی و جنگل‌داری شرح داد: پایش برداشت، برنامه‌ریزی فصلی، ارزیابی رطوبت خاک و برآورد عملکرد محصول. این نمونه، ارزش داده‌های سنجش از دور برای مدیریت پایدار منابع را نشان می‌دهد؛ اطلاعیه کاربردهای موردنظر را بیان می‌کند و به‌تنهایی سنجش مستقل نتایج نیست.\nمنبع تکمیلی: https://www.gov.za/news/media-statements/minister-blade-nzimande-welcomes-successful-launch-eos-sat-1-satellite-09-jan",
+    "ar_d": "شركة جنوب أفريقية لتصنيع الأقمار وحمولات التصوير؛ تنتج كاميرات وحمولات متقدمة ومنصات للأقمار الصغيرة ومركبات كاملة لرصد الأرض. صُنع القمر EOS SAT-1 في ستيلينبوش وأُطلق عام 2023.\n\nأوضح بيان حكومة جنوب أفريقيا في 9 يناير 2023 التطبيقات المستهدفة للقمر EOS SAT-1 الذي صنعته دراغون فلاي في الزراعة والغابات، ومنها متابعة الحصاد والتخطيط الموسمي وتقييم رطوبة التربة وتقدير غلة المحاصيل. ويوضح ذلك أهمية بيانات رصد الأرض للإدارة المستدامة للموارد، دون أن يكون البيان تقييما مستقلا للنتائج.\nمصدر إضافي: https://www.gov.za/news/media-statements/minister-blade-nzimande-welcomes-successful-launch-eos-sat-1-satellite-09-jan",
     "org_type_en": "Private satellite and payload manufacturer (South Africa)",
     "org_type_fa": "شرکت خصوصی سازندهٔ ماهواره و محموله (آفریقای جنوبی)",
     "location_en": "Stellenbosch, South Africa",
@@ -338,8 +338,8 @@
     "specialty_ar": "حمولات بصرية مجرّبة في الفضاء ومعالجة الصور وحلول رصد الأرض للأقمار الصغيرة",
     "history_en": "Simera Sense was founded in 2018 and develops end-to-end optical payloads and data-analysis solutions for satellite Earth observation. Its headquarters are in Leuven, Belgium; its South African production facility is in Somerset West, with additional offices in Toulouse and Glasgow. The company website reports more than 60 payloads launched and over 100 Earth-observation missions enabled.",
     "history_fa": "سیمرا سنس در سال ۲۰۱۸ تأسیس شد و محموله‌های اپتیکی یکپارچه و راهکارهای تحلیل داده برای رصد زمین ماهواره‌ای توسعه می‌دهد. دفتر مرکزی آن در لوون بلژیک است؛ کارخانهٔ تولید آفریقای جنوبی در سامرست وست قرار دارد و دفترهایی نیز در تولوز و گلاسگو دارد. وب‌سایت شرکت از پرتاب بیش از ۶۰ محموله و پشتیبانی از بیش از ۱۰۰ مأموریت رصد زمین خبر می‌دهد.",
-    "product_history_en": "The current portfolio includes the xScape50, xScape100 and xScape200 Dual-Use optical payloads, imager electronics and image-processing services.",
-    "product_history_fa": "سبد کنونی شامل محموله‌های اپتیکی xScape50 و xScape100 و xScape200 Dual-Use، الکترونیک تصویربردار و خدمات پردازش تصویر است.",
+    "product_history_en": "The current portfolio includes the xScape50, xScape100 and xScape200 Dual-Use optical payloads, imager electronics and image-processing services. The manufacturer identifies crop monitoring, yield forecasting and precision agriculture as applications of its imaging portfolio. These are vendor-stated use cases, not proof of a named mission for every product.",
+    "product_history_fa": "سبد کنونی شامل محموله‌های اپتیکی xScape50 و xScape100 و xScape200 Dual-Use، الکترونیک تصویربردار و خدمات پردازش تصویر است. شرکت پایش محصولات کشاورزی، پیش‌بینی عملکرد محصول و کشاورزی دقیق را از کاربردهای محصولات تصویربرداری خود معرفی می‌کند. این موارد کاربردهای اعلام‌شده سازنده هستند، نه اثبات اجرای یک مأموریت مشخص برای هر محصول.",
     "flagship_product_en": "xScape optical-payload family",
     "flagship_product_fa": "خانوادهٔ محموله‌های اپتیکی xScape",
     "flagship_product_status_en": "Flight heritage",
@@ -451,7 +451,7 @@
     "record_location_role_en": "South African production site (Somerset West); not company headquarters",
     "org_type_ar": "شركة خاصة لتصنيع الحمولات البصرية (مقرها بلجيكا؛ ومصنعها في جنوب أفريقيا)",
     "history_ar": "تأسست Simera Sense عام 2018، وتطور حمولات بصرية متكاملة وحلولًا لتحليل البيانات من أجل رصد الأرض بالأقمار الصناعية. يقع مقرها الرئيسي في لوفان ببلجيكا، ومصنعها الجنوب أفريقي في سومرست ويست، ولها مكاتب أيضًا في تولوز وغلاسكو. ويذكر موقع الشركة إطلاق أكثر من 60 حمولة ودعم أكثر من 100 مهمة لرصد الأرض.",
-    "product_history_ar": "تشمل المحفظة الحالية حمولات بصرية من طراز xScape50 وxScape100 وxScape200 Dual-Use، وإلكترونيات التصوير وخدمات معالجة الصور.",
+    "product_history_ar": "تشمل المحفظة الحالية حمولات بصرية من طراز xScape50 وxScape100 وxScape200 Dual-Use، وإلكترونيات التصوير وخدمات معالجة الصور. تذكر الشركة مراقبة المحاصيل والتنبؤ بالمردود والزراعة الدقيقة ضمن تطبيقات منتجات التصوير لديها. وهي استخدامات يعلنها المصنع وليست إثباتاً لمهمة محددة لكل منتج.",
     "flagship_product_status_ar": "له سجل طيران",
     "notable_missions_ar": [
       "بحسب الشركة: أُطلقت أكثر من 60 حمولة ومُكِّن أكثر من 100 مهمة لرصد الأرض؛ ولا تُفصّل هذه الصفحة ربط كل حمولة بمهمة بعينها"
@@ -511,19 +511,21 @@
     "org_type_fa": "شرکت خصوصی قطعه‌ساز فضایی (آفریقای جنوبی)",
     "org_type_en": "Private space component maker (South Africa)",
     "location_fa": "کیپ‌تاون، آفریقای جنوبی",
-    "history_fa": "نیواسپیس سیستمز در سال ۲۰۱۳ پایه‌گذاری شد. شرکت از پیوند گروه آفریقای جنوبی اس‌سی‌اس و گروه هلندی اس‌اس‌بی‌وی زاده شد. مقر آن در سامرست وست نزدیک کیپ‌تاون است. در سال ۲۰۲۰ نخستین سرمایه‌گذاری شرکتی را از شاونبورگ جذب کرد و رشدش شتاب گرفت. امروز بزرگ‌ترین سازندهٔ تجاری قطعات فضاپیما در قارهٔ آفریقاست. قطعاتش روی بیش از ۲۵۰۰ مأموریت فضایی پرواز کرده‌اند. در مارس ۲۰۲۶ کارخانهٔ ۵۲۰۰ متری تازه‌ای در سامرست وست گشود. برخی محصولاتش تا ماه و اعماق منظومهٔ شمسی رفته‌اند.",
+    "history_fa": "نیواسپیس سیستمز در سال ۲۰۱۳ پایه‌گذاری شد. شرکت از پیوند گروه آفریقای جنوبی اس‌سی‌اس و گروه هلندی اس‌اس‌بی‌وی زاده شد. مقر آن در سامرست وست نزدیک کیپ‌تاون است. در سال ۲۰۲۰ نخستین سرمایه‌گذاری شرکتی را از شاونبورگ جذب کرد و رشدش شتاب گرفت. امروز بزرگ‌ترین سازندهٔ تجاری قطعات فضاپیما در قارهٔ آفریقاست. قطعاتش روی بیش از ۲۵۰۰ مأموریت فضایی پرواز کرده‌اند. در مارس ۲۰۲۶ کارخانهٔ ۵۲۰۰ متری تازه‌ای در سامرست وست گشود. برخی محصولاتش تا ماه و اعماق منظومهٔ شمسی رفته‌اند. در صفحهٔ رسمی فعلی، شرکت بیش از ۳۰۰۰ فضاپیما را بهره‌مند از سخت‌افزار خود، بیش از ۱۳۰۰۰ واحد فروخته‌شده و بیش از ۴۰ سکوی تکرارشوندهٔ مشتری را گزارش می‌کند. کارخانهٔ ۵۲۰۰ مترمربعی و کلین‌روم دارای گواهی ایزو به مساحت ۱۲۶۰ مترمربع در سامرست‌وست قرار دارد؛ این آمار، اعلام خود شرکت است.",
     "product_history_fa": "از حسگرهای خورشیدی و مغناطیس‌سنج‌ها تا چرخ‌های عکس‌العملی و فرستنده‌ها. تولید انبوه میله‌های مگنتورکر آن را به یکی از بزرگ‌ترین تأمین‌کنندگان جهانی این قطعه بدل کرد.",
     "notable_missions_fa": [
       "بیش از ۱۰۰۰ میلهٔ مگنتورکر برای منظومهٔ وان‌وب",
       "قطعاتی که روی مأموریت‌های ماه و اعماق منظومهٔ شمسی پرواز کرده‌اند",
-      "پشتیبانی از آژانس‌های فضایی ملی و منظومه‌های تجاری"
+      "پشتیبانی از آژانس‌های فضایی ملی و منظومه‌های تجاری",
+      "طبق صفحهٔ رسمی شرکت، سخت‌افزار NewSpace Systems روی بیش از ۳۰۰۰ فضاپیما استفاده شده و خانوادهٔ چرخ‌های عکس‌العملی LIBRA از سال ۲۰۱۴ سابقهٔ پروازی دارد؛ ارقام فروش و نصب، آمار اعلامی سازنده‌اند."
     ],
-    "history_en": "NewSpace Systems was founded in 2013 as a joint venture of South Africa's SCS Aerospace Group and the Dutch SSBV Group. It is based in Somerset West near Cape Town. In 2020 it raised its first corporate investment from Schauenburg Ventures and growth accelerated. Today it is the largest commercial spacecraft component manufacturer in Africa. Its parts have flown on more than 2,500 space missions. In March 2026 it opened a new 5,200 m² factory in Somerset West. Some of its products have travelled to the Moon and deeper into the solar system.",
+    "history_en": "NewSpace Systems was founded in 2013 as a joint venture of South Africa's SCS Aerospace Group and the Dutch SSBV Group. It is based in Somerset West near Cape Town. In 2020 it raised its first corporate investment from Schauenburg Ventures and growth accelerated. Today it is the largest commercial spacecraft component manufacturer in Africa. Its parts have flown on more than 2,500 space missions. In March 2026 it opened a new 5,200 m² factory in Somerset West. Some of its products have travelled to the Moon and deeper into the solar system. Its current official page reports hardware used on 3,000+ spacecraft, 13,000+ units sold and 40+ recurrent platforms. The Somerset West manufacturing hub covers 5,200 m² and includes a 1,260 m² ISO-certified cleanroom; these are company-reported figures.",
     "product_history_en": "From sun sensors and magnetometers to reaction wheels and transmitters. High-volume magnetorquer-rod production made it one of the world's largest suppliers of that part.",
     "notable_missions_en": [
       "Over 1,000 magnetorquer rods for the OneWeb constellation",
       "Parts that have flown on lunar and deep-space missions",
-      "Supporting national space agencies and commercial constellations"
+      "Supporting national space agencies and commercial constellations",
+      "The company’s official page says NewSpace Systems hardware has been used on 3,000+ spacecraft; the LIBRA reaction-wheel family has flown since 2014. Deployment and sales figures are company-reported."
     ],
     "maker_class_fa": "قطعه‌ساز زیرسامانه",
     "maker_class_en": "Subsystem maker",
@@ -562,9 +564,15 @@
         "status_en": "Operational",
         "used_on_fa": "مأموریت‌های تجاری و علمی در ۶ قاره",
         "used_on_en": "Commercial and science missions on six continents",
-        "engineering_desc_fa": "چرخ‌های دقیق با الکترونیک داخلی برای پایدارسازی سه‌محوره.",
-        "engineering_desc_en": "Precision wheels with built-in electronics for three-axis stabilization.",
-        "customer_ids": []
+        "engineering_desc_fa": "خانوادهٔ LIBRA شامل مدل‌های LIBRA-065، LIBRA-4، LIBRA-6 وLIBRA-25 است. صفحهٔ محصول گشتاور نامی ۲۰ تا ۱۵۰ میلی‌نیوتن‌متر، تکانهٔ زاویه‌ای نامی ۰٫۶۵ تا ۲۵ نیوتن‌مترثانیه و تحمل تشعشعی ۱۰ تا ۳۰ krad را اعلام می‌کند؛ بیش از ۲۶۰ واحد در مدار و بیش از ۸۰۰ واحد فروخته‌شده گزارش شده است.",
+        "engineering_desc_en": "The LIBRA family includes LIBRA-065, LIBRA-4, LIBRA-6 and LIBRA-25. The product page lists nominal torque of 20–150 mN·m, nominal momentum of 0.65–25 N·m·s and radiation tolerance of 10–30 krad; it reports 260+ units in orbit and 800+ sold.",
+        "customer_ids": [],
+        "engineering_desc_ar": "تضم عائلة LIBRA طرازات LIBRA-065 وLIBRA-4 وLIBRA-6 وLIBRA-25. وتذكر صفحة المنتج عزماً اسمياً قدره 20–150 mN·m وزخماً اسمياً قدره 0.65–25 N·m·s وتحملًا إشعاعياً قدره 10–30 krad؛ كما تعلن وجود أكثر من 260 وحدة في المدار وبيع أكثر من 800 وحدة.",
+        "name_ar": "عجلات رد الفعل LIBRA",
+        "type_ar": "عجلة رد الفعل",
+        "class_ar": "أقمار صغيرة ومتوسطة الحجم",
+        "status_ar": "تشغيلي",
+        "used_on_ar": "مهمات تجارية وعلمية في ست قارات"
       },
       {
         "name_fa": "حسگر خورشیدی آکیلا",
@@ -692,7 +700,7 @@
     "verified_role_fa": "سازنده زیرسامانه‌های فضاپیما؛ نه سازنده مستقل ماهواره کامل",
     "country_ar": "جنوب أفريقيا",
     "org_type_ar": "شركة خاصة لتصنيع مكونات الفضاء (جنوب أفريقيا)",
-    "history_ar": "تأسست NewSpace Systems عام 2013 نتيجة الجمع بين مجموعة SCS الجنوب أفريقية ومجموعة SSBV الهولندية. يقع مقرها في سومرست ويست قرب كيب تاون. حصلت عام 2020 على أول استثمار مؤسسي من Schaumburg، ما سرّع نموها. وهي اليوم أكبر مصنّع تجاري لمكونات المركبات الفضائية في أفريقيا. حلقت مكوناتها في أكثر من 2500 مهمة فضائية. وفي مارس 2026 افتتحت مصنعًا جديدًا بمساحة 5200 متر مربع في سومرست ويست، وقد وصلت بعض منتجاتها إلى القمر وأعماق النظام الشمسي.",
+    "history_ar": "تأسست NewSpace Systems عام 2013 نتيجة الجمع بين مجموعة SCS الجنوب أفريقية ومجموعة SSBV الهولندية. يقع مقرها في سومرست ويست قرب كيب تاون. حصلت عام 2020 على أول استثمار مؤسسي من Schaumburg، ما سرّع نموها. وهي اليوم أكبر مصنّع تجاري لمكونات المركبات الفضائية في أفريقيا. حلقت مكوناتها في أكثر من 2500 مهمة فضائية. وفي مارس 2026 افتتحت مصنعًا جديدًا بمساحة 5200 متر مربع في سومرست ويست، وقد وصلت بعض منتجاتها إلى القمر وأعماق النظام الشمسي. تذكر الصفحة الرسمية الحالية استخدام معدات الشركة على أكثر من 3000 مركبة فضائية وبيع أكثر من 13000 وحدة ودعم أكثر من 40 منصة متكررة. ويضم مركز التصنيع في Somerset West منشأة بمساحة 5200 m² وغرفة نظيفة معتمدة وفق ISO بمساحة 1260 m²؛ وهذه أرقام معلنة من الشركة.",
     "product_history_ar": "تطورت المنتجات من مستشعرات الشمس ومقاييس المغناطيسية إلى عجلات رد الفعل وأجهزة الإرسال. وجعل الإنتاج الكمي لقضبان العزم المغناطيسي الشركة واحدة من أكبر الموردين العالميين لهذه القطعة.",
     "flagship_product_status_ar": "تشغيلي",
     "future_plans_ar": [
@@ -709,7 +717,8 @@
     "notable_missions_ar": [
       "أكثر من 1,000 قضيب عزم مغناطيسي لكوكبة وان ويب",
       "مكوّنات حلّقت على مهمات قمرية ومهمات إلى الفضاء العميق في المجموعة الشمسية",
-      "دعم وكالات الفضاء الوطنية والكوكبات التجارية"
+      "دعم وكالات الفضاء الوطنية والكوكبات التجارية",
+      "تذكر الصفحة الرسمية استخدام معدات NewSpace Systems على أكثر من 3000 مركبة فضائية، وأن عائلة عجلات رد الفعل LIBRA تطير منذ عام 2014؛ وأرقام البيع والتركيب معلنة من الشركة."
     ],
     "milestones_ar": [
       {
@@ -1060,6 +1069,13 @@
           "title": "Stellenbosch University — CubeSpace history",
           "url": "https://www.su.ac.za/en/students/node/22289",
           "checked_on": "2026-11-12"
+        },
+        {
+          "id": "H16-10-1",
+          "title": "Stellenbosch University — SU Enterprises CEO Awards 2026",
+          "url": "https://www.su.ac.za/en/about/governance/executive-management/operations-and-finance/responsibility-centre/news/su-celebrates-five-standout-companies-in-its-growing-spinout-portfolio",
+          "checked_on": "2026-12-15",
+          "review_scope": "indexed university excerpt; not full-page audit"
         }
       ],
       "sections": [
@@ -1148,6 +1164,21 @@
               "source_ids": [
                 "cs_su"
               ]
+            },
+            {
+              "fa": "در مراسم جوایز شرکت‌های منشعب از دانشگاه استلن‌بوش در ۱ سپتامبر ۲۰۲۶، کوب‌اسپیس در بخش تأثیر جهانی تقدیر شد. این جایزه نمونه‌ای از ارزیابی مسیر تجاری‌سازی پژوهش دانشگاهی است، نه گواه عملکرد فنی محصول.",
+              "en": "At Stellenbosch University’s spinout awards on 1 September 2026, CubeSpace received recognition for global impact. This is an example of university research commercialisation recognition, not a certification of product performance.",
+              "ar": "في حفل جوائز الشركات المنبثقة عن جامعة ستيلينبوش في 1 سبتمبر 2026، نالت كيوب سبيس تكريماً في فئة التأثير العالمي. وهو تقدير لمسار تحويل البحث الجامعي إلى نشاط تجاري، وليس شهادة لأداء المنتجات.",
+              "kind": "history",
+              "source_ids": [
+                "H16-10-1"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H16_PUBLIC_CIVIL_CONTEXT"
             }
           ]
         }
@@ -1200,14 +1231,14 @@
     "org_type_fa": "بخش فضایی گروه صنعتی کنگسبرگ (نروژ)",
     "org_type_en": "Space arm of the Kongsberg industrial group (Norway)",
     "location_fa": "کنگسبرگ، نروژ",
-    "history_fa": "کنگسبرگ کهن‌ترین شرکت صنعتی نروژ است و ریشه‌اش به سال ۱۸۱۴ می‌رسد. بخش فضا و پایش آن بزرگ‌ترین تأمین‌کنندهٔ تجهیزات فضایی اسکاندیناوی برای آژانس فضایی اروپاست. بیش از ۳۰ سال است سازوکارهای پرتابگر و ماهواره می‌سازد. سازوکار اتصال و رهاسازی بوسترهای آریان ۵ ساختهٔ همین شرکت بود. برای آریان ۶ نیز اتصال پیشین بوستر را می‌سازد. در سال ۲۰۲۴ سهم ۷۷ درصدی شرکت لیتوانیایی نانوآویونیکس را خرید و به ساخت ماهوارهٔ کامل رسید. نیمی از شرکت خدمات زمینی کی‌ست نیز از آن اوست. در سال ۲۰۲۵ نخستین منظومهٔ خودش به نام ان‌۳ایکس را در مدار کامل کرد.",
+    "history_fa": "کنگسبرگ کهن‌ترین شرکت صنعتی نروژ است و ریشه‌اش به سال ۱۸۱۴ می‌رسد. بخش فضا و پایش آن بزرگ‌ترین تأمین‌کنندهٔ تجهیزات فضایی اسکاندیناوی برای آژانس فضایی اروپاست. بیش از ۳۰ سال است سازوکارهای پرتابگر و ماهواره می‌سازد. سازوکار اتصال و رهاسازی بوسترهای آریان ۵ ساختهٔ همین شرکت بود. برای آریان ۶ نیز اتصال پیشین بوستر را می‌سازد. در سال ۲۰۲۴ سهم ۷۷ درصدی شرکت لیتوانیایی نانوآویونیکس را خرید و به ساخت ماهوارهٔ کامل رسید. نیمی از شرکت خدمات زمینی کی‌ست نیز از آن اوست. در سال ۲۰۲۵ نخستین منظومهٔ خودش به نام ان‌۳ایکس را در مدار کامل کرد. در ۱۹ نوامبر ۲۰۲۶، گروه کنگسبرگ از قرارداد مشارکت در مأموریت علمی LISA آژانس فضایی اروپا خبر داد. هدف این رصدخانه فضایی مطالعه امواج گرانشی است. این خبر نشان‌دهنده ورود به برنامه توسعه مأموریت است، نه تحویل نهایی تجهیزات یا سابقه پرواز.",
     "product_history_fa": "از قطعات دقیق آریان تا سازوکارهای ماهواره‌ای و سرانجام منظومهٔ ماهواره‌ای خودی. خرید نانوآویونیکس زنجیرهٔ ارزش را کامل کرد.",
     "notable_missions_fa": [
       "منظومهٔ ان‌۳ایکس: سه ریزماهوارهٔ آرواکر برای پایش دریایی نروژ و شکار شناورهای خاموش",
       "دهه‌ها سازوکار اتصال بوستر روی خانوادهٔ آریان",
       "سازوکارهای اشاره‌گری روی ماهواره‌های علمی و رصدی اروپا"
     ],
-    "history_en": "Kongsberg is Norway's oldest industrial company, with roots back to 1814. Its Space & Surveillance division is Scandinavia's largest supplier of space equipment to ESA. It has built launcher and satellite mechanisms for more than 30 years. The booster attach and release mechanisms of Ariane 5 were its work, and it builds the forward booster attachment for Ariane 6. In 2024 it bought a 77% stake in Lithuania's NanoAvionics, gaining full satellite manufacturing. It also owns half of the ground-station firm KSAT. In 2025 it completed its first own constellation, N3X, in orbit.",
+    "history_en": "Kongsberg is Norway's oldest industrial company, with roots back to 1814. Its Space & Surveillance division is Scandinavia's largest supplier of space equipment to ESA. It has built launcher and satellite mechanisms for more than 30 years. The booster attach and release mechanisms of Ariane 5 were its work, and it builds the forward booster attachment for Ariane 6. In 2024 it bought a 77% stake in Lithuania's NanoAvionics, gaining full satellite manufacturing. It also owns half of the ground-station firm KSAT. In 2025 it completed its first own constellation, N3X, in orbit. On 19 November 2026 Kongsberg announced a contract for participation in ESA’s LISA science mission, a space observatory intended to study gravitational waves. The announcement records a development commitment rather than completed equipment delivery or flight heritage.",
     "product_history_en": "From precision Ariane parts to satellite mechanisms and finally its own constellation. The NanoAvionics purchase completed the value chain.",
     "notable_missions_en": [
       "The N3X constellation: three ARVAKER microsats for Norwegian maritime surveillance and dark-vessel hunting",
@@ -1379,7 +1410,7 @@
     "parent_organization_en": "Kongsberg Gruppen ASA",
     "country_ar": "النرويج",
     "org_type_ar": "القسم الفضائي لمجموعة كونغسبيرغ الصناعية (النرويج)",
-    "history_ar": "تُعد Kongsberg أقدم شركة صناعية في النرويج، وتعود جذورها إلى عام 1814. يُعد قسمها للفضاء والمراقبة أكبر مورّد اسكندنافي للمعدات الفضائية إلى وكالة الفضاء الأوروبية. تنتج آليات لمركبات الإطلاق والأقمار الصناعية منذ أكثر من 30 عامًا. صنعت آلية تثبيت وفصل معززات Ariane 5، وتصنع كذلك آلية التوصيل الأمامية لمعززات Ariane 6. وفي عام 2024 اشترت حصة قدرها 77% في شركة NanoAvionics الليتوانية، ودخلت مجال تصنيع الأقمار الكاملة. وتمتلك أيضًا نصف شركة KSAT للخدمات الأرضية. وفي عام 2025 أكملت أول منظومة أقمار صناعية خاصة بها، N3X، في المدار.",
+    "history_ar": "تُعد Kongsberg أقدم شركة صناعية في النرويج، وتعود جذورها إلى عام 1814. يُعد قسمها للفضاء والمراقبة أكبر مورّد اسكندنافي للمعدات الفضائية إلى وكالة الفضاء الأوروبية. تنتج آليات لمركبات الإطلاق والأقمار الصناعية منذ أكثر من 30 عامًا. صنعت آلية تثبيت وفصل معززات Ariane 5، وتصنع كذلك آلية التوصيل الأمامية لمعززات Ariane 6. وفي عام 2024 اشترت حصة قدرها 77% في شركة NanoAvionics الليتوانية، ودخلت مجال تصنيع الأقمار الكاملة. وتمتلك أيضًا نصف شركة KSAT للخدمات الأرضية. وفي عام 2025 أكملت أول منظومة أقمار صناعية خاصة بها، N3X، في المدار. في 19 نوفمبر 2026 أعلنت مجموعة كونغسبرغ عقداً للمشاركة في مهمة LISA العلمية التابعة لوكالة الفضاء الأوروبية، وهي مرصد فضائي مخصص لدراسة الموجات الثقالية. يوثق الإعلان التزاماً بالتطوير لا تسليماً نهائياً للمعدات أو سجلاً للطيران.",
     "product_history_ar": "امتد مسار المنتجات من مكونات Ariane الدقيقة إلى آليات الأقمار الصناعية ثم منظومة أقمار تملكها الشركة. وأكمل الاستحواذ على NanoAvionics سلسلة القيمة.",
     "flagship_product_status_ar": "تشغيلي",
     "future_plans_ar": [
@@ -1462,8 +1493,8 @@
       "ISS Kibo Hardware & Space Robotics",
       "Reentry Systems"
     ],
-    "en_d": "Japan's only fairing maker. From the first H-II fairing in 1993 to the H3 fairing and the mechanism of the world's first autonomous docking.",
-    "fa_d": "تنها دماغه‌ساز ژاپن. از نخستین دماغهٔ اچ‑۲ در ۱۹۹۳ تا دماغهٔ اچ۳ و سازوکار نخستین داکینگ خودکار جهان.",
+    "en_d": "Japan's only fairing maker. From the first H-II fairing in 1993 to the H3 fairing and the mechanism of the world's first autonomous docking.\n\nKawasaki Heavy Industries Group opened its Good Times World museum in May 2006 to introduce industrial history and craftsmanship to the public. Its educational activities have included workshops for schoolchildren. This initiative belongs to the group as a whole, not specifically its space division.\nAdditional source: https://global.kawasaki.com/en/corp/sustainability/contribution/next_generation/corporate_museum.html?wovn=it",
+    "fa_d": "تنها دماغه‌ساز ژاپن. از نخستین دماغهٔ اچ‑۲ در ۱۹۹۳ تا دماغهٔ اچ۳ و سازوکار نخستین داکینگ خودکار جهان.\n\nگروه صنایع سنگین کاوازاکی در مه ۲۰۰۶ موزه Kawasaki Good Times World را با هدف آشنایی عمومی با تاریخ صنعت و اهمیت ساخت و تولید افتتاح کرد. کارگاه‌های دانش‌آموزی نیز بخشی از برنامه‌های آموزشی این موزه بوده‌اند. این فعالیت به کل گروه تعلق دارد، نه صرفاً بخش فضایی.\nمنبع تکمیلی: https://global.kawasaki.com/en/corp/sustainability/contribution/next_generation/corporate_museum.html?wovn=it",
     "future_plans_fa": [
       "تولید دماغه برای آهنگ پرواز فزایندهٔ اچ۳",
       "دماغهٔ پرتابگر جدید اپسیلون اس",
@@ -1666,7 +1697,7 @@
       }
     ],
     "ar": "كاواساكي للصناعات الثقيلة والفضاء",
-    "ar_d": "المصنّع الوحيد في اليابان لأغطية الحمولات. من أول غطاء لصاروخ H-II عام 1993 إلى غطاء H3 وآلية أول التحام ذاتي مستقل في العالم.",
+    "ar_d": "المصنّع الوحيد في اليابان لأغطية الحمولات. من أول غطاء لصاروخ H-II عام 1993 إلى غطاء H3 وآلية أول التحام ذاتي مستقل في العالم.\n\nافتتحت مجموعة كاواساكي للصناعات الثقيلة متحف Good Times World في مايو 2006 لتعريف الجمهور بتاريخ الصناعة وأهمية التصنيع. وشملت أنشطته التعليمية ورشاً لتلاميذ المدارس. وتخص المبادرة المجموعة بأكملها لا قطاع الفضاء وحده.\nمصدر إضافي: https://global.kawasaki.com/en/corp/sustainability/contribution/next_generation/corporate_museum.html?wovn=it",
     "specialty_ar": "أغطية الحمولات والهياكل الفضائية",
     "flagship_product_ar": "غطاء حمولة H3",
     "flagship_product_app_ar": "يحمي حمولات مركبات الإطلاق الوطنية اليابانية من الحرارة والأحمال الديناميكية الهوائية.",
@@ -1777,14 +1808,14 @@
     "org_type_en": "Private space component maker (France)",
     "location_fa": "فلورنس، فرانسه",
     "history_fa": "کومات در سال ۱۹۷۷ نزدیک تولوز پایه‌گذاری شد. کار را با تجهیزات پرواز انسانی و علم ریزگرانش آغاز کرد. چهار دهه برای سی‌ان‌ای‌اس، آژانس اروپا و پیمانکاران بزرگ سازوکار دقیق ساخته است. سخت‌افزار آن روی مریخ‌نورد کنجکاوی و ایستگاه فضایی بین‌المللی رفته است. حدود صد نفر کارمند دارد و عضو گروه صنعتی آگوراست. از اواخر دههٔ ۲۰۱۰ خط محصولات اختصاصی ماهواره‌های کوچک را راه انداخت. این خط چرخ عکس‌العملی، آنتن بازشو و پیشرانش برقی را در بر می‌گیرد. منظومهٔ فرانسوی کینئیس با چرخ‌ها و آنتن‌های کومات پرواز می‌کند.",
-    "product_history_fa": "از تجهیزات سفارشی برای مأموریت‌های علمی تا محصولات آمادهٔ قفسه‌ای برای منظومه‌ها. صد چرخ عکس‌العملی تنها برای کینئیس ساخته شد.",
+    "product_history_fa": "از تجهیزات سفارشی برای مأموریت‌های علمی تا محصولات آمادهٔ قفسه‌ای برای منظومه‌ها. صد چرخ عکس‌العملی تنها برای کینئیس ساخته شد. کاتالوگ جاری شرکت دو محصول را به‌صورت مشخص برجسته می‌کند: چرخ‌های عکس‌العملی و سازوکار محرک آرایهٔ خورشیدی (SADM). COMAT همچنین پشتیبانی صنعتی از نمونه‌سازی تا تولید سری و خدمات مهندسی، ساخت، مونتاژ، یکپارچه‌سازی و آزمون را عرضه می‌کند؛ صفحهٔ محصولِ بررسی‌شده مشخصات عملکردی عددی SADM را منتشر نمی‌کند. در همکاری اعلام‌شده با Dhruva Space در فوریه ۲۰۲۳، حوزه‌های چرخ عکس‌العملی و سامانه تولید توان خورشیدی (SADM و پنل خورشیدی) مطرح شده‌اند؛ شرکت COMAT استفاده از چرخ عکس‌العملی خود در سکوی P-30 مأموریت LEAP-TD را نیز گزارش می‌کند.",
     "notable_missions_fa": [
       "منظومهٔ کینئیس: صد چرخ و ۲۵ آنتن بازشو برای نخستین شبکهٔ اینترنت اشیای اروپا",
       "سخت‌افزار روی مریخ‌نورد کنجکاوی و ایستگاه فضایی بین‌المللی",
       "رادیاتور باتری بیش از ۶۴۸ ماهوارهٔ وان‌وب"
     ],
     "history_en": "Comat was founded in 1977 near Toulouse. It began with human spaceflight equipment and microgravity science hardware. For four decades it has built precision mechanisms for CNES, ESA and the big primes. Its hardware has flown on the Curiosity rover and the International Space Station. It employs about one hundred people and belongs to the Agora industrial group. In the late 2010s it launched its own smallsat product line. That line spans reaction wheels, deployable antennas and electric propulsion. France's Kinéis constellation flies with Comat wheels and antennas.",
-    "product_history_en": "From custom gear for science missions to off-the-shelf constellation products. One hundred reaction wheels were built for Kinéis alone.",
+    "product_history_en": "From custom gear for science missions to off-the-shelf constellation products. One hundred reaction wheels were built for Kinéis alone. The current catalogue explicitly highlights reaction wheels and solar-array drive mechanisms (SADM). COMAT also offers industrial support from prototyping to serial production, including engineering, manufacturing, assembly, integration and testing; the reviewed product page does not publish numerical SADM performance specifications. A February 2023 agreement with Dhruva Space covers reaction wheels and solar-power systems (SADM and solar arrays); COMAT also reports use of its reaction wheel on Dhruva’s P-30 platform during LEAP-TD.",
     "notable_missions_en": [
       "Kinéis: one hundred wheels and 25 deployable antennas for Europe's first IoT constellation",
       "Hardware on the Curiosity rover and the International Space Station",
@@ -1878,6 +1909,27 @@
         "engineering_desc_fa": "رادیاتور باتری خط تولید سری ایرباس تولوز. نمونهٔ توان کومات در تولید انبوه پروازی.",
         "engineering_desc_en": "The battery radiator of Airbus's Toulouse series line. Proof of Comat's high-volume flight production.",
         "customer_ids": []
+      },
+      {
+        "name_fa": "سازوکار محرک آرایهٔ خورشیدی (SADM)",
+        "name_en": "Solar Array Drive Mechanism (SADM)",
+        "name_ar": "آلية قيادة المصفوفة الشمسية (SADM)",
+        "type_fa": "سازوکار مکانیکی فضایی",
+        "type_en": "Space mechanism",
+        "type_ar": "آلية فضائية",
+        "class_fa": "تجهیزات زیرسامانهٔ ماهواره",
+        "class_en": "Satellite subsystem equipment",
+        "class_ar": "معدات الأنظمة الفرعية للأقمار",
+        "status_fa": "در کاتالوگ جاری شرکت فهرست شده؛ مشخصات عملکردی عمومی در صفحهٔ بررسی‌شده درج نشده است",
+        "status_en": "Listed in the current company catalogue; public performance specifications are not stated on the reviewed page",
+        "status_ar": "مدرج في الكتالوج الحالي للشركة؛ ولا تذكر الصفحة التي تمت مراجعتها مواصفات أداء عامة",
+        "used_on_fa": "مأموریت مشخصی در صفحهٔ محصول بررسی‌شده ذکر نشده است.",
+        "used_on_en": "No specific mission is identified on the reviewed product page.",
+        "used_on_ar": "لم تُذكر مهمة محددة في صفحة المنتج التي تمت مراجعتها.",
+        "engineering_desc_fa": "وجود SADM در کاتالوگ جاری COMAT تأیید می‌شود؛ تا زمان دسترسی به برگهٔ فنی، از درج گشتاور، جرم، عمر یا سابقهٔ پروازیِ تأییدنشده خودداری می‌شود.",
+        "engineering_desc_en": "The current COMAT catalogue confirms SADM as a product; torque, mass, lifetime and flight heritage are not added without a supporting datasheet.",
+        "engineering_desc_ar": "يؤكد كتالوج COMAT الحالي إدراج SADM كمنتج؛ ولا تضاف قيم العزم أو الكتلة أو العمر أو سجل الطيران دون ورقة بيانات داعمة.",
+        "customer_ids": []
       }
     ],
     "satellites_built_fa": "ماهواره نمی‌سازد؛ تجهیزاتش روی کینئیس، وان‌وب، مریخ‌نورد کنجکاوی و ایستگاه فضایی پرواز کرده است.",
@@ -1970,7 +2022,7 @@
     "country_ar": "فرنسا",
     "org_type_ar": "شركة خاصة لتصنيع مكونات الفضاء (فرنسا)",
     "history_ar": "تأسست Comat عام 1977 قرب تولوز. بدأت بمعدات الرحلات الفضائية المأهولة وعلوم الجاذبية الصغرى. صنعت على مدى أربعة عقود آليات دقيقة لصالح CNES ووكالة الفضاء الأوروبية وكبار المقاولين. وصلت معداتها إلى المريخ على متن العربة Curiosity، وإلى محطة الفضاء الدولية. يعمل لديها نحو 100 موظف وهي عضو في مجموعة Agora الصناعية. ومنذ أواخر العقد الثاني من القرن الحادي والعشرين دشنت خط منتجات خاصة بالأقمار الصغيرة، تشمل عجلات رد الفعل والهوائيات القابلة للنشر والدفع الكهربائي. وتعمل منظومة Kinéis الفرنسية بعجلات وهوائيات تصنعها Comat.",
-    "product_history_ar": "تحولت الشركة من معدات مخصصة للمهمات العلمية إلى منتجات قياسية جاهزة للمنظومات المدارية، وصنعت 100 عجلة رد فعل لمجموعة Kinéis وحدها.",
+    "product_history_ar": "تحولت الشركة من معدات مخصصة للمهمات العلمية إلى منتجات قياسية جاهزة للمنظومات المدارية، وصنعت 100 عجلة رد فعل لمجموعة Kinéis وحدها. يبرز الكتالوج الحالي للشركة عجلات رد الفعل وآليات قيادة المصفوفات الشمسية (SADM). كما تقدم COMAT دعماً صناعياً من النمذجة الأولية إلى الإنتاج التسلسلي، بما يشمل الهندسة والتصنيع والتجميع والتكامل والاختبار؛ ولا تنشر صفحة المنتج التي تمت مراجعتها مواصفات أداء رقمية لـSADM. يشمل اتفاق فبراير 2023 مع Dhruva Space عجلات رد الفعل وأنظمة الطاقة الشمسية (SADM والألواح الشمسية)؛ وتذكر COMAT أيضاً استخدام إحدى عجلاتها على منصة P-30 التابعة لـDhruva في مهمة LEAP-TD.",
     "flagship_product_status_ar": "تشغيلي",
     "future_plans_ar": [
       "توسيع مبيعات عجلات التوجيه والهوائيات للأسواق الدفاعية والتصديرية",
@@ -2057,12 +2109,14 @@
     "future_plans_fa": [
       "مخازن کامپوزیتی فیبوس برای بلاک ۲ آریان ۶",
       "تولید سری قطعات ۲۷ موشک تا پرواز ۴۲",
-      "مخازن فشار بالا برای پرتابگرهای سبک متانی"
+      "مخازن فشار بالا برای پرتابگرهای سبک متانی",
+      "InSPoC-2: با مأموریت‌دهی ESA، شرکت MT Aerospace به‌همراه OHB System و SENER در حال تدوین مفهوم و نقشهٔ راه برای نمایش ذخیره‌سازی و انتقال پیشرانهٔ برودتی در مدار از ۲۰۲۸ به بعد است؛ این پروژه هنوز خدمت عملیاتی سوخت‌گیری مداری نیست."
     ],
     "future_plans_en": [
       "PHOEBUS composite tanks for Ariane 6 Block 2",
       "Series production for 27 rockets through flight 42",
-      "High-pressure tanks for light methane launchers"
+      "High-pressure tanks for light methane launchers",
+      "InSPoC-2: under an ESA assignment, MT Aerospace, OHB System and SENER are developing a concept and roadmap for an in-orbit cryogenic propellant storage and transfer demonstration from 2028 onward; this is not yet an operational refuelling service."
     ],
     "linkedin": "https://www.linkedin.com/company/mt-aerospace-ag",
     "org_type_fa": "زیرمجموعهٔ کامل گروه او‌اچ‌بی (آلمان)",
@@ -2225,6 +2279,11 @@
         "year": "۲۰۲۵",
         "title": "سری ۲۷ موشک",
         "desc": "قرارداد تولید سری پروازهای ۱۶ تا ۴۲ امضا شد؛ او‌اچ‌بی مالک صددرصد شرکت شد."
+      },
+      {
+        "year": "۲۰۲۸+",
+        "title": "نقشهٔ راه InSPoC-2",
+        "desc": "مفهوم و نمایش فناوری ذخیره‌سازی و انتقال پیشرانهٔ برودتی در مدار با مشارکت OHB System و SENER؛ برنامهٔ آتی تحت مأموریت ESA."
       }
     ],
     "milestones_en": [
@@ -2257,6 +2316,11 @@
         "year": "2025",
         "title": "27-rocket series",
         "desc": "A series contract for flights 16–42 was signed; OHB became sole owner."
+      },
+      {
+        "year": "2028+",
+        "title": "InSPoC-2 roadmap",
+        "desc": "Concept and planned demonstration of in-orbit cryogenic propellant storage and transfer with OHB System and SENER under an ESA assignment."
       }
     ],
     "ar": "إم تي إيروسبيس (MT Aerospace)",
@@ -2277,7 +2341,8 @@
     "future_plans_ar": [
       "خزانات Phoebus المركّبة للنسخة الثانية من أريان 6",
       "الإنتاج المتسلسل لمكونات 27 صاروخاً حتى الرحلة 42",
-      "خزانات عالية الضغط لمركبات الإطلاق الخفيفة العاملة بالميثان"
+      "خزانات عالية الضغط لمركبات الإطلاق الخفيفة العاملة بالميثان",
+      "InSPoC-2: بتكليف من ESA، تطور MT Aerospace مع OHB System وSENER مفهوماً وخارطة طريق لعرض تخزين ونقل الوقود الدافع المبرد في المدار ابتداءً من 2028؛ ولا تمثل هذه المبادرة خدمة تزويد وقود مدارية تشغيلية حالياً."
     ],
     "customers_ar": [
       "أريان غروب",
@@ -2320,6 +2385,11 @@
         "year": "۲۰۲۵",
         "title_ar": "سلسلة من 27 صاروخاً",
         "desc_ar": "توقيع عقد إنتاج متسلسل للرحلات 16–42؛ وأصبحت OHB المالك الوحيد."
+      },
+      {
+        "year": "2028+",
+        "title": "خارطة طريق InSPoC-2",
+        "desc": "مفهوم وعرض مخطط لتخزين ونقل الوقود الدافع المبرد في المدار بالتعاون مع OHB System وSENER وبتكليف من ESA."
       }
     ],
     "location_en": "Augsburg, Germany",
@@ -2354,8 +2424,8 @@
       "Satellite Positioning Electronics",
       "Defense Platform Electronics"
     ],
-    "en_d": "US maker of radiation-hardened microelectronics and RF technology for satellites. Part of Honeywell since August 2024.",
-    "fa_d": "سازندهٔ آمریکایی ریزالکترونیک مقاوم به تشعشع و فناوری رادیویی برای ماهواره‌ها. از اوت ۲۰۲۴ بخشی از هانی‌ول است.",
+    "en_d": "US maker of radiation-hardened microelectronics and RF technology for satellites. Part of Honeywell since August 2024.\n\nCorporate identity clarification: Frontgrade's January 2023 announcement documents Veritas Capital's completed purchase of CAES Space Systems from CAES and the unit's renaming as Frontgrade Technologies. The divested space unit's legacy and products should therefore not be attributed automatically to post-separation CAES or the later Honeywell transaction without separate evidence.\nAdditional source: https://www.frontgrade.com/news/veritas-capital-rebrands-caes-space-systems-frontgrade-technologies",
+    "fa_d": "سازندهٔ آمریکایی ریزالکترونیک مقاوم به تشعشع و فناوری رادیویی برای ماهواره‌ها. از اوت ۲۰۲۴ بخشی از هانی‌ول است.\n\nتفکیک هویت سازمانی: اطلاعیه ژانویه ۲۰۲۳ که در وب‌سایت Frontgrade منتشر شده، تکمیل خرید واحد CAES Space Systems از CAES توسط Veritas Capital و تغییر نام آن به Frontgrade Technologies را ثبت کرده است. بنابراین سابقه و محصولات واحد فضایی واگذارشده نباید بدون شاهد مجزا به CAES پس از این تفکیک یا معامله بعدی Honeywell نسبت داده شوند.\nمنبع تکمیلی: https://www.frontgrade.com/news/veritas-capital-rebrands-caes-space-systems-frontgrade-technologies",
     "future_plans_fa": [
       "ادغام کامل در سبد فضایی و دفاعی هانی‌ول",
       "گسترش مدارهای مقاوم به تشعشع برای فضای تجاری جدید",
@@ -2523,7 +2593,7 @@
       }
     ],
     "ar": "CAES للإلكترونيات المتقدمة",
-    "ar_d": "شركة أمريكية تصنع الإلكترونيات الدقيقة المقاومة للإشعاع وتقنيات الترددات الراديوية للأقمار. أصبحت جزءاً من Honeywell منذ أغسطس 2024.",
+    "ar_d": "شركة أمريكية تصنع الإلكترونيات الدقيقة المقاومة للإشعاع وتقنيات الترددات الراديوية للأقمار. أصبحت جزءاً من Honeywell منذ أغسطس 2024.\n\nتوضيح الهوية المؤسسية: يوثق إعلان Frontgrade في يناير 2023 إتمام شراء Veritas Capital لوحدة CAES Space Systems من CAES وتغيير اسمها إلى Frontgrade Technologies. لذا لا ينبغي نسبة إرث ومنتجات الوحدة الفضائية المبيعة تلقائيا إلى CAES بعد الفصل أو إلى صفقة Honeywell اللاحقة دون دليل مستقل.\nمصدر إضافي: https://www.frontgrade.com/news/veritas-capital-rebrands-caes-space-systems-frontgrade-technologies",
     "specialty_ar": "إلكترونيات دقيقة مقاومة للإشعاع وتقنيات ترددات راديوية للأقمار",
     "flagship_product_ar": "دوائر دقيقة مقاومة للإشعاع",
     "flagship_product_app_ar": "للمعالجة والتحكم على الأقمار الحكومية والتجارية الأمريكية.",
@@ -2628,18 +2698,20 @@
     "org_type_en": "Family-owned private space company (Switzerland)",
     "location_fa": "اگله، سوئیس",
     "history_fa": "آپکو را آندره پوژن در سال ۱۹۹۲ در شهر ووهٔ سوئیس بنیان گذاشت. در سال ۱۹۹۷ دفتری در کورو گشود و نخستین شرکت سوئیسی با کارکنان دائمی در پایگاه فضایی اروپا شد. در سال ۲۰۰۸ به تأسیسات تازه‌ساز شهر اگل کوچ کرد. سالن هفتم تولید در سال ۲۰۱۸ ویژهٔ آریان ۶ راه افتاد. امروز نزدیک ۱۲ هزار متر مربع کارگاه با اتاق‌های تمیز دارد و همهٔ تولیدش در سوئیس است. بیش از ۴۰۰ نفر در سوئیس، فرانسه و گویان فرانسه برایش کار می‌کنند. شرکت خانوادگی مانده است و از سال ۲۰۱۷ اود پوژن از نسل دوم خانواده مدیرعامل آن است.",
-    "product_history_fa": "از تجهیزات زمینی پرتابگرها آغاز کرد و پله‌پله به سازه‌های پروازی رسید. امروز هم روی پرتابگر پرواز می‌کند و هم روی ماهواره‌های علمی اروپا.",
+    "product_history_fa": "از تجهیزات زمینی پرتابگرها آغاز کرد و پله‌پله به سازه‌های پروازی رسید. امروز هم روی پرتابگر پرواز می‌کند و هم روی ماهواره‌های علمی اروپا. دامنهٔ فضایی APCO سه بخش متمایز دارد: سخت‌افزار پروازی شامل سازه‌ها و زیرسامانه‌های حرارتی ماهواره و پرتابگر؛ تجهیزات پشتیبانی مکانیکی زمینی (MGSE) برای مونتاژ، جابه‌جایی، آزمون و انتقال؛ و خدمات میدانی در پایگاه کورو، از جمله نگهداری و بهره‌برداری از ساختمان‌های آماده‌سازی محموله. شرکت بیش از ۲۰۰۰ تجهیز MGSE تحویل‌شده در سراسر جهان گزارش می‌کند.",
     "notable_missions_fa": [
       "اتصالات بالایی و پایینی بوسترهای آریان ۶ و کلاهک دماغه در هر پرواز",
       "سازهٔ ماهواره‌های بایومس و نسل سوم هواشناسی اروپا",
-      "سازوکار درِ دوربین اقلید و طیف‌سنج مدارگرد خورشیدی"
+      "سازوکار درِ دوربین اقلید و طیف‌سنج مدارگرد خورشیدی",
+      "در برنامهٔ آریان ۶، APCO مسئول توسعه و تحویل مجموعه‌های اتصال بالایی و پایینی بوسترهای جامد است؛ این نقش با تجهیزات MGSE و خدمات آماده‌سازی محموله در کورو متفاوت است."
     ],
     "history_en": "André Pugin founded APCO in 1992 in Vevey, Switzerland. In 1997 it opened an office in Kourou, becoming the first Swiss company with permanent staff at Europe's spaceport. In 2008 it moved to purpose-built facilities in Aigle. A seventh production hall dedicated to Ariane 6 opened in 2018. Today it runs nearly 12,000 m² of workshops with cleanrooms, all production based in Switzerland. More than 400 people work for it in Switzerland, France and French Guiana. It remains family-owned; since 2017 second-generation Aude Pugin has been CEO.",
-    "product_history_en": "It began with launcher ground equipment and climbed step by step to flight structures. Today it flies on both launchers and Europe's science satellites.",
+    "product_history_en": "It began with launcher ground equipment and climbed step by step to flight structures. Today it flies on both launchers and Europe's science satellites. APCO’s space activity spans three distinct areas: flight hardware (satellite and launcher structures and thermal subsystems); mechanical ground support equipment (MGSE) for assembly, handling, testing and transport; and on-site services at Kourou, including maintenance and operation of payload-preparation buildings. The company reports more than 2,000 MGSE items delivered worldwide.",
     "notable_missions_en": [
       "Ariane 6 upper and lower booster attachments and nose caps on every flight",
       "Structures for Biomass and Meteosat Third Generation",
-      "Door mechanisms for Euclid's camera and Solar Orbiter's SPICE"
+      "Door mechanisms for Euclid's camera and Solar Orbiter's SPICE",
+      "For Ariane 6, APCO is responsible for developing and delivering the upper and lower equipped-solid-rocket attachment subsystems; this flight-hardware role is distinct from its MGSE and Kourou payload-preparation services."
     ],
     "maker_class_fa": "قطعه‌ساز زیرسامانه",
     "maker_class_en": "Subsystem maker",
@@ -2826,7 +2898,7 @@
     "country_ar": "سويسرا",
     "org_type_ar": "شركة فضائية خاصة مملوكة لعائلة (سويسرا)",
     "history_ar": "أسس أندريه بوجون شركة APCO Technologies عام 1992 في مدينة فيفي السويسرية. وافتتحت عام 1997 مكتبًا في كورو، فأصبحت أول شركة سويسرية لها موظفون دائمون في الميناء الفضائي الأوروبي. وانتقلت عام 2008 إلى منشآت جديدة في إيغل. وفي عام 2018 افتتحت صالة الإنتاج السابعة المخصصة لـAriane 6. وتضم اليوم ورشًا وغرفًا نظيفة على مساحة تقارب 12 ألف متر مربع، ويجري إنتاجها كله في سويسرا. يعمل لديها أكثر من 400 شخص في سويسرا وفرنسا وغويانا الفرنسية. وظلت شركة عائلية، وتتولى أود بوجون من الجيل الثاني إدارتها التنفيذية منذ عام 2017.",
-    "product_history_ar": "بدأت الشركة بمعدات البنية الأرضية لمركبات الإطلاق، ثم انتقلت تدريجيًا إلى الهياكل المستخدمة في الطيران. وتُستخدم منتجاتها اليوم في مركبات الإطلاق والأقمار العلمية الأوروبية.",
+    "product_history_ar": "بدأت الشركة بمعدات البنية الأرضية لمركبات الإطلاق، ثم انتقلت تدريجيًا إلى الهياكل المستخدمة في الطيران. وتُستخدم منتجاتها اليوم في مركبات الإطلاق والأقمار العلمية الأوروبية. يشمل نشاط APCO الفضائي ثلاثة مجالات منفصلة: معدات الطيران، ومنها هياكل الأقمار وأنظمة الحرارة الفرعية وهياكل الصواريخ؛ ومعدات الدعم الأرضي الميكانيكية (MGSE) للتجميع والمناولة والاختبار والنقل؛ والخدمات الميدانية في كورو، بما فيها صيانة وتشغيل مباني إعداد الحمولات. وتعلن الشركة تسليم أكثر من 2000 قطعة MGSE حول العالم.",
     "flagship_product_status_ar": "تشغيلي",
     "future_plans_ar": [
       "الإنتاج المتسلسل لوصلات المعزّز مع تزايد وتيرة رحلات أريان 6",
@@ -2842,7 +2914,8 @@
     "notable_missions_ar": [
       "وصلات المعزّز العلوية والسفلية وأغطية المقدمة لأريان 6 في كل رحلة",
       "هيكل قمري Biomass والجيل الثالث من أقمار الأرصاد الجوية الأوروبية",
-      "آلية باب كاميرا إقليدس ومطياف مسبار Solar Orbiter"
+      "آلية باب كاميرا إقليدس ومطياف مسبار Solar Orbiter",
+      "في برنامج Ariane 6، تتولى APCO تطوير وتسليم أنظمة تثبيت المعزز الصلب العلوية والسفلية؛ وهذا دور في معدات الطيران يختلف عن معدات MGSE وخدمات إعداد الحمولات في كورو."
     ],
     "milestones_ar": [
       {
@@ -3090,12 +3163,14 @@
     "notable_missions_fa": [
       "ساخت کل ناوگان نسل اول وان‌وب؛ بیش از ۶۰۰ ماهواره",
       "پیمانکاری اصلی چند ماهوارهٔ سنتینل برنامهٔ کوپرنیک",
-      "یورواستار نئو در پروژهٔ مشارکتی نئوست آژانس اروپا"
+      "یورواستار نئو در پروژهٔ مشارکتی نئوست آژانس اروپا",
+      "EarthCARE (۲۰۲۴): ایرباس پیمانکار اصلی کنسرسیومی با بیش از ۷۵ شرکت برای ساخت ماهواره مشترک ESA و JAXA بود؛ هدف علمی آن بررسی اثر ابرها و ذرات معلق بر اقلیم زمین است."
     ],
     "notable_missions_en": [
       "Building the entire first OneWeb generation; 600+ satellites",
       "Prime contractor on several Copernicus Sentinel satellites",
-      "Eurostar Neo under ESA's Neosat partnership project"
+      "Eurostar Neo under ESA's Neosat partnership project",
+      "EarthCARE (2024): Airbus led the manufacturing consortium of more than 75 companies for the joint ESA–JAXA mission investigating how clouds and aerosols affect Earth’s climate."
     ],
     "future_plans_fa": [
       "تحویل ۴۴۰ ماهوارهٔ نسل جدید وان‌وب از پایان ۲۰۲۶",
@@ -3134,7 +3209,8 @@
     "notable_missions_ar": [
       "تصنيع كامل أسطول الجيل الأول من وان ويب؛ أكثر من 600 قمر",
       "المقاول الرئيسي لعدة أقمار Sentinel في برنامج كوبرنيكوس",
-      "Eurostar Neo ضمن مشروع Neosat المشترك مع وكالة الفضاء الأوروبية"
+      "Eurostar Neo ضمن مشروع Neosat المشترك مع وكالة الفضاء الأوروبية",
+      "EarthCARE (2024): قادت إيرباص اتحاد التصنيع الذي ضم أكثر من 75 شركة في مهمة مشتركة بين ESA وJAXA لدراسة تأثير السحب والهباء الجوي في مناخ الأرض."
     ],
     "milestones_ar": [
       {
@@ -3386,12 +3462,14 @@
     "notable_missions_fa": [
       "گنبد کوپولا و ماژول‌های هارمونی، ترنکوئیلیتی و کلمبوس ایستگاه فضایی",
       "هفده ماهوارهٔ متئوست از ۱۹۷۷ تاکنون",
-      "ماهوارهٔ سوات برای انقلابی در اقیانوس‌شناسی با ناسا و سی‌ان‌ای‌اس"
+      "ماهوارهٔ سوات برای انقلابی در اقیانوس‌شناسی با ناسا و سی‌ان‌ای‌اس",
+      "نسل بعدی Sentinel-1: در ژوئن ۲۰۲۶، ESA قرارداد توسعه و ساخت دو ماهواره جدید کوپرنیک را به تالس آلنیا اسپیس ایتالیا به‌عنوان پیمانکار اصلی واگذار کرد. این یک قرارداد توسعه است، نه سابقه پرواز ماهواره‌های جدید."
     ],
     "notable_missions_en": [
       "The ISS Cupola plus Harmony, Tranquility and Columbus",
       "Seventeen Meteosat satellites since 1977",
-      "The SWOT satellite revolutionizing oceanography with NASA and CNES"
+      "The SWOT satellite revolutionizing oceanography with NASA and CNES",
+      "Sentinel-1 Next Generation: in June 2026 ESA awarded Thales Alenia Space Italy the prime contract to develop and build two new Copernicus satellites. This is a development contract, not flight heritage for the new spacecraft."
     ],
     "future_plans_fa": [
       "تحویل محموله‌های ۳۳۰ ماهوارهٔ ایریس۲",
@@ -3430,7 +3508,8 @@
     "notable_missions_ar": [
       "قبة Cupola ووحدات Harmony وTranquility وColumbus في محطة الفضاء الدولية",
       "سبعة عشر قمراً من Meteosat منذ 1977",
-      "قمر SWOT لدراسة المحيطات بالتعاون مع ناسا وCNES"
+      "قمر SWOT لدراسة المحيطات بالتعاون مع ناسا وCNES",
+      "الجيل التالي من Sentinel-1: في يونيو 2026 منحت ESA شركة تاليس ألينيا سبيس في إيطاليا العقد الرئيسي لتطوير وبناء قمرين جديدين لكوبرنيكوس. وهو عقد تطوير لا سجل طيران للقمرين الجديدين."
     ],
     "milestones_ar": [
       {
@@ -3681,12 +3760,14 @@
     "notable_missions_fa": [
       "هر ۳۴ ماهوارهٔ عملیاتی نسل نخست گالیله",
       "سکوهای ماهواره‌های هواشناسی نسل سوم اروپا",
-      "سامانهٔ شناسایی راداری سارا برای ارتش آلمان"
+      "سامانهٔ شناسایی راداری سارا برای ارتش آلمان",
+      "PLATO: شرکت OHB System AG پیمانکار اصلی ساخت رصدخانه فضایی ESA برای مطالعه سیارات فراخورشیدی است. دامنه قرارداد، تحویل و آزمون ماهواره و پشتیبانی از کارزار پرتاب و راه‌اندازی اولیه در مدار را نیز شامل می‌شود."
     ],
     "notable_missions_en": [
       "All 34 first-generation operational Galileo satellites",
       "The platforms of Europe's third-generation weather satellites",
-      "The SARah radar reconnaissance system for the German military"
+      "The SARah radar reconnaissance system for the German military",
+      "PLATO: OHB System AG is the prime contractor for ESA’s exoplanet observatory. The contract covers spacecraft delivery and testing, launch-campaign support and in-orbit commissioning support."
     ],
     "future_plans_fa": [
       "تکمیل استقرار شش ماهوارهٔ نسل سوم متئوست",
@@ -3726,7 +3807,8 @@
     "notable_missions_ar": [
       "جميع الأقمار التشغيلية الـ34 للجيل الأول من Galileo",
       "منصات أقمار الأرصاد الجوية الأوروبية من الجيل الثالث",
-      "نظام الاستطلاع الراداري SARah للجيش الألماني"
+      "نظام الاستطلاع الراداري SARah للجيش الألماني",
+      "PLATO: شركة OHB System AG هي المقاول الرئيسي لمرصد ESA لدراسة الكواكب خارج المجموعة الشمسية. يشمل العقد تسليم المركبة واختبارها ودعم حملة الإطلاق ودعم تشغيلها الأولي في المدار."
     ],
     "milestones_ar": [
       {
@@ -3955,12 +4037,14 @@
     "notable_missions_fa": [
       "عنصر توان و پیشرانش گیت‌وی؛ نخستین پارهٔ ایستگاه ماه‌گرد",
       "منظومهٔ وردویو لیجن با تفکیک ۳۰ سانتی‌متر",
-      "ده‌ها ماهوارهٔ سری ۱۳۰۰ در ناوگان اپراتورهای جهان"
+      "ده‌ها ماهوارهٔ سری ۱۳۰۰ در ناوگان اپراتورهای جهان",
+      "Psyche: مجموعه‌ای که هنگام اجرای پروژه با نام Maxar شناخته می‌شد، بدنه اصلی و بخش عمده سخت‌افزار مهندسی فضاپیما را بر اساس نسخه اصلاح‌شده پلتفرم 1300 تأمین کرد؛ رایانه اصلی و نرم‌افزار پروازی از JPL بود. این سابقه به واحد ساخت فضاپیما مربوط است، نه کسب‌وکار تصاویر ماهواره‌ای."
     ],
     "notable_missions_en": [
       "The Gateway Power and Propulsion Element; the lunar station's first piece",
       "The 30 cm WorldView Legion constellation",
-      "Dozens of 1300-series satellites in global fleets"
+      "Dozens of 1300-series satellites in global fleets",
+      "Psyche: the then-Maxar spacecraft business supplied the main spacecraft body and most engineering hardware using a modified 1300 platform; JPL supplied the main computer and flight software. This heritage belongs to spacecraft manufacturing, not the imagery business."
     ],
     "future_plans_fa": [
       "تحویل و پرتاب عنصر توان و پیشرانش گیت‌وی",
@@ -4000,7 +4084,8 @@
     "notable_missions_ar": [
       "عنصر الطاقة والدفع لمحطة Gateway؛ أول جزء من المحطة القمرية",
       "كوكبة WorldView Legion بدقة تمييز 30 سم",
-      "عشرات الأقمار من سلسلة 1300 ضمن أساطيل المشغّلين حول العالم"
+      "عشرات الأقمار من سلسلة 1300 ضمن أساطيل المشغّلين حول العالم",
+      "Psyche: قدم نشاط تصنيع المركبات المعروف آنذاك باسم Maxar الجسم الرئيسي ومعظم العتاد الهندسي اعتماداً على منصة 1300 معدلة، فيما قدم JPL الحاسوب الرئيسي وبرمجيات الطيران. يتعلق هذا السجل بتصنيع المركبات لا بنشاط الصور الفضائية."
     ],
     "milestones_ar": [
       {
@@ -4065,8 +4150,8 @@
       "Lunar Pathfinder",
       "Earth Observation Constellations"
     ],
-    "fa_d": "پدر ماهواره‌های کوچک جهان. بیش از ۷۰ ماهواره برای ۲۲ کشور و ۳۴ محمولهٔ ناوبری گالیله از دل دانشگاه سوری.",
-    "en_d": "The world's small-satellite pioneer. Over 70 satellites for 22 countries and 34 Galileo navigation payloads, born of the University of Surrey.",
+    "fa_d": "پدر ماهواره‌های کوچک جهان. بیش از ۷۰ ماهواره برای ۲۲ کشور و ۳۴ محمولهٔ ناوبری گالیله از دل دانشگاه سوری. زنجیره خدمات SSTL از طراحی ماهواره و محموله تا ساخت، آزمون و خدمات عملیاتی پس از پرتاب را دربرمی‌گیرد؛ بنابراین نقش شرکت محدود به تولید یک زیرسامانه نیست.",
+    "en_d": "The world's small-satellite pioneer. Over 70 satellites for 22 countries and 34 Galileo navigation payloads, born of the University of Surrey. SSTL’s service chain spans spacecraft and payload design, manufacturing, testing and post-launch operations; its role extends beyond supplying a single subsystem.",
     "org_type_fa": "زیرمجموعهٔ ایرباس (بریتانیا)",
     "org_type_en": "An Airbus subsidiary (United Kingdom)",
     "location_fa": "گیلدفورد، بریتانیا",
@@ -4250,7 +4335,7 @@
       "Eight spacecraft in build for global customers"
     ],
     "ar": "ساري لتقنيات الأقمار الصناعية (SSTL)",
-    "ar_d": "رائدة عالمياً في الأقمار الصغيرة. صنعت أكثر من 70 قمراً لـ22 دولة و34 حمولة ملاحية لـGalileo، وانطلقت من جامعة Surrey.",
+    "ar_d": "رائدة عالمياً في الأقمار الصغيرة. صنعت أكثر من 70 قمراً لـ22 دولة و34 حمولة ملاحية لـGalileo، وانطلقت من جامعة Surrey. تشمل سلسلة خدمات SSTL تصميم الأقمار والحمولات والتصنيع والاختبار والعمليات بعد الإطلاق؛ ولا يقتصر دورها على توريد نظام فرعي واحد.",
     "specialty_ar": "أقمار صغيرة منخفضة التكلفة بمكوّنات تجارية",
     "flagship_product_ar": "حمولات الملاحة لنظام Galileo",
     "flagship_product_app_ar": "تمثل القلب الملاحي لـ34 قمراً من الجيل الأول في Galileo.",
@@ -4341,8 +4426,8 @@
       "Gonets Store-and-forward",
       "Ekspress-1000/2000 Platforms"
     ],
-    "fa_d": "ماهواره‌ساز اصلی روسیه از ۱۹۵۹ در شهر بستهٔ سیبری. بیش از ۱۳۰۰ ماهواره ساخته؛ از گلوناس تا ناوگان اکسپرس.",
-    "en_d": "Russia's main satellite maker since 1959 in a closed Siberian city. Over 1,300 satellites built; from GLONASS to the Ekspress fleet.",
+    "fa_d": "ماهواره‌ساز اصلی روسیه از ۱۹۵۹ در شهر بستهٔ سیبری. بیش از ۱۳۰۰ ماهواره ساخته؛ از گلوناس تا ناوگان اکسپرس.\n\nدر سپتامبر ۲۰۲۵، شرکت رشتنف از پروژه‌ای مشترک با دانشگاه فنی دولتی بالتیک D. F. اوستینوف وُئنمِه برای توسعهٔ ماژول‌های مکاترونیکی مورد استفاده در سامانه‌های بازشدن و نشانه‌روی ماهواره خبر داد. بنا بر اعلام شرکت، توسعهٔ سخت‌افزار در دانشگاه انجام شده و پروژه از وزارت علوم و آموزش عالی روسیه تأمین مالی می‌شود. این نمونه‌ای از همکاری صنعت و دانشگاه در توسعهٔ زیرسامانه‌های فضایی است؛ خبر، اجرای پروژهٔ توسعه‌ای را ثبت می‌کند، نه پرواز مداری محصول.\nمنبع تکمیلی: https://www.reshetnev.com/media/news/mechatronics-made-universal",
+    "en_d": "Russia's main satellite maker since 1959 in a closed Siberian city. Over 1,300 satellites built; from GLONASS to the Ekspress fleet.\n\nIn September 2025, Reshetnev announced a joint project with D. F. Ustinov Baltic State Technical University to develop mechatronic modules for satellite deployment and pointing systems. The company said the university carried out the hardware development and that the project was funded by Russia’s Ministry of Science and Higher Education. This is an example of industry–university cooperation on space subsystems; the announcement documents a development project, not an orbital flight of the hardware.\nAdditional source: https://www.reshetnev.com/media/news/mechatronics-made-universal",
     "org_type_fa": "شرکت دولتی زیر روس‌کاسموس (روسیه)",
     "org_type_en": "State company under Roscosmos (Russia)",
     "location_fa": "ژلزنوگورسک، سیبری روسیه",
@@ -4527,7 +4612,7 @@
       "Continued renewal of the Ekspress fleet"
     ],
     "ar": "مركز ريشيتنيف لأنظمة الأقمار (ISS Reshetnev)",
-    "ar_d": "المصنّع الرئيس للأقمار الروسية منذ 1959 في مدينة سيبيرية مغلقة. بنى أكثر من 1,300 قمر، من GLONASS إلى أسطول Ekspress.",
+    "ar_d": "المصنّع الرئيس للأقمار الروسية منذ 1959 في مدينة سيبيرية مغلقة. بنى أكثر من 1,300 قمر، من GLONASS إلى أسطول Ekspress.\n\nفي سبتمبر 2025، أعلنت Reshetnev مشروعاً مشتركاً مع جامعة البلطيق التقنية الحكومية D. F. Ustinov لتطوير وحدات ميكاترونية لأنظمة نشر الهوائيات وتوجيه الأقمار الصناعية. وذكرت الشركة أن تطوير العتاد أُنجز في الجامعة وأن المشروع ممول من وزارة العلوم والتعليم العالي الروسية. ويمثل ذلك تعاوناً بين الصناعة والجامعة في تطوير الأنظمة الفرعية الفضائية؛ ويثبت الإعلان وجود مشروع تطوير، لا رحلة مدارية للعتاد.\nمصدر إضافي: https://www.reshetnev.com/media/news/mechatronics-made-universal",
     "specialty_ar": "أقمار الملاحة والاتصالات",
     "flagship_product_ar": "أقمار GLONASS",
     "flagship_product_app_ar": "منظومة الملاحة العالمية الروسية، مع 24 قمراً نشطاً.",
@@ -4617,8 +4702,8 @@
       "Pelican Next-gen Imaging",
       "Tanager Hyperspectral"
     ],
-    "fa_d": "عکاس روزانهٔ کل خشکی‌های زمین. بیش از ۷۰۰ ماهواره با ۴۳ موشک پرتاب کرده و نخستین شرکت فضای نو بود که به سوددهی رسید.",
-    "en_d": "The daily photographer of Earth's entire landmass. Over 700 satellites launched on 43 rockets, and the first New Space company to turn profitable.",
+    "fa_d": "عکاس روزانهٔ کل خشکی‌های زمین. بیش از ۷۰۰ ماهواره با ۴۳ موشک پرتاب کرده و نخستین شرکت فضای نو بود که به سوددهی رسید. برنامه آموزشی و پژوهشی شرکت به متقاضیان دانشگاهی واجد شرایط دسترسی محدود و غیرتجاری به داده می‌دهد.",
+    "en_d": "The daily photographer of Earth's entire landmass. Over 700 satellites launched on 43 rockets, and the first New Space company to turn profitable. Planet’s education and research programme offers eligible university applicants limited noncommercial data access.",
     "org_type_fa": "شرکت سهامی عام (ایالات متحده)",
     "org_type_en": "Public company (United States)",
     "location_fa": "سان‌فرانسیسکو، ایالات متحده",
@@ -4799,7 +4884,7 @@
       "The next-gen Owl constellation on the 2027-2028 horizon"
     ],
     "ar": "بلانت لابس",
-    "ar_d": "تصوّر كامل اليابسة على الأرض يومياً. أطلقت أكثر من 700 قمر عبر 43 صاروخاً، وكانت أول شركة فضائية ناشئة تحقق الربحية.",
+    "ar_d": "تصوّر كامل اليابسة على الأرض يومياً. أطلقت أكثر من 700 قمر عبر 43 صاروخاً، وكانت أول شركة فضائية ناشئة تحقق الربحية. يتيح برنامج التعليم والبحث لدى Planet للمتقدمين الجامعيين المؤهلين وصولا محدودا وغير تجاري إلى البيانات.",
     "specialty_ar": "رصد يومي للأرض باستخدام كوكبات كبيرة من الأقمار",
     "flagship_product_ar": "كوكبة SuperDove",
     "flagship_product_app_ar": "توفر صوراً يومية لليابسة على الأرض باستخدام نحو 200 قمر.",
@@ -4890,8 +4975,8 @@
       "SDA Transport Layer Satellites",
       "Mission Operations Services"
     ],
-    "fa_d": "ماهواره‌ساز سری‌ساز دنور و از سه پیمانکار اصلی منظومهٔ نظامی مدار پایین آمریکا. سازندهٔ ۱۳۶ ماهوارهٔ لایهٔ انتقال داده.",
-    "en_d": "Denver's series satellite maker and one of three primes of America's LEO military constellation. Building 136 data transport satellites.",
+    "fa_d": "ماهواره‌ساز سری‌ساز دنور و از سه پیمانکار اصلی منظومهٔ نظامی مدار پایین آمریکا. سازندهٔ ۱۳۶ ماهوارهٔ لایهٔ انتقال داده.\n\nدانشگاه ایالتی متروپولیتن دنور در مارس ۲۰۱۸ همکاری دانشگاه و York Space Systems را در چارچوب مشارکت عمومی و خصوصی معرفی کرد. بر اساس گزارش دانشگاه، این همکاری فرصت کارآموزی و یادگیری عملی برای دانشجویان ایجاد می‌کرد و نمونه‌ای از پیوند آموزش دانشگاهی و صنعت فضا بود. این گزارش تاریخی، محل یا شرایط فعلی فعالیت شرکت را تأیید نمی‌کند.\nمنبع تکمیلی: https://red.msudenver.edu/2018/students-contribute-to-next-generation-satellite-manufacturing-and-operation/",
+    "en_d": "Denver's series satellite maker and one of three primes of America's LEO military constellation. Building 136 data transport satellites.\n\nIn March 2018, Metropolitan State University of Denver described a public-private partnership with York Space Systems. The university reported that the arrangement offered internships and experiential learning, illustrating the link between higher education and the space sector. This historical account does not establish the firm's present location or operating circumstances.\nAdditional source: https://red.msudenver.edu/2018/students-contribute-to-next-generation-satellite-manufacturing-and-operation/",
     "org_type_fa": "شرکت سهامی عام دفاعی-فضایی (ایالات متحده)",
     "org_type_en": "Public defense-space company (United States)",
     "location_fa": "دنور، کلرادو",
@@ -5072,7 +5157,7 @@
       "The Tranche 2 launch campaign from 2026 onward"
     ],
     "ar": "يورك لأنظمة الفضاء",
-    "ar_d": "مصنّع تسلسلي للأقمار في دنفر وأحد المقاولين الرئيسيين الثلاثة لكوكبة عسكرية أمريكية في المدار الأرضي المنخفض. يبني 136 قمراً لنقل البيانات.",
+    "ar_d": "مصنّع تسلسلي للأقمار في دنفر وأحد المقاولين الرئيسيين الثلاثة لكوكبة عسكرية أمريكية في المدار الأرضي المنخفض. يبني 136 قمراً لنقل البيانات.\n\nفي مارس 2018 وصفت جامعة ولاية متروبوليتان في دنفر شراكة بين القطاعين العام والخاص مع York Space Systems. وأفادت الجامعة بأن التعاون أتاح فرص التدريب والتعلم العملي للطلاب، موضحا العلاقة بين التعليم العالي وقطاع الفضاء. ولا يثبت هذا السجل التاريخي موقع الشركة أو ظروف عملها الحالية.\nمصدر إضافي: https://red.msudenver.edu/2018/students-contribute-to-next-generation-satellite-manufacturing-and-operation/",
     "specialty_ar": "منصات معيارية منخفضة التكلفة لكوكبات الدفاع",
     "flagship_product_ar": "منصة S-CLASS",
     "flagship_product_app_ar": "الركيزة الأساسية لأقمار طبقة النقل وعشرات المهمات الحكومية.",
@@ -5325,22 +5410,30 @@
     "notable_missions_fa": [
       "آرکتروس: نخستین زمین‌ایستای کوچک اختصاصی برای آلاسکا",
       "چهار ماهواره با یک پرتاب اختصاصی در ۲۰۲۴",
-      "نامزدی نکسوس در معماری جی‌پی‌اس مقاوم آمریکا"
+      "نامزدی نکسوس در معماری جی‌پی‌اس مقاوم آمریکا",
+      "THAICOM-9: شرکت Thaicom، Astranis را برای ساخت و بهره‌برداری از ماهوارهٔ MicroGEO بعدی خود انتخاب کرده است.",
+      "مکزیک: همکاری Astranis و APCO Networks برای دو ماهوارهٔ MicroGEO با هدف پشتیبانی از ارتباطات سلولی و پوشش سازمانی در ۳۲ ایالت مکزیک اعلام شده است.",
+      "فیلیپین: Astranis ارائهٔ خدمت ارتباطی انتها‌به‌انتها برای Orbits Corp را اعلام کرده است؛ این خدمت شامل بخش فضایی و زیرساخت دروازه‌ای زمینی است."
     ],
     "notable_missions_en": [
       "Arcturus: the first dedicated small GEO for Alaska",
       "Four satellites on one dedicated launch in 2024",
-      "Nexus as a candidate in America's Resilient GPS architecture"
+      "Nexus as a candidate in America's Resilient GPS architecture",
+      "THAICOM-9: Thaicom selected Astranis to build and operate its next MicroGEO satellite.",
+      "Mexico: Astranis and APCO Networks announced two MicroGEO satellites for cellular backhaul and enterprise coverage across all 32 Mexican states.",
+      "Philippines: Astranis announced an end-to-end connectivity service for Orbits Corp, combining the space segment with gateway and network-hub operations."
     ],
     "future_plans_fa": [
       "پرتاب نخستین امگاها از ۲۰۲۶ و رشد تا ۲۴ فروند در سال",
       "مأموریت ۲۰۲۷ با ایمپالس اسپیس برای رساندن ماهواره از مدار پایین به زمین‌ایستا",
-      "رقابت در برنامهٔ جی‌پی‌اس مقاوم"
+      "رقابت در برنامهٔ جی‌پی‌اس مقاوم",
+      "گسترش خدمات تجاری MicroGEO در تایلند، مکزیک و فیلیپین: اعلام قرارداد یا خدمت به‌تنهایی وضعیت پرتاب هر ماهواره را مشخص نمی‌کند. شرکت جداگانه پرتاب چهار ماهواره MicroGEO برای مشتریان فیلیپین، مکزیک و آمریکا در ۳۰ دسامبر ۲۰۲۴ را گزارش کرده است."
     ],
     "future_plans_en": [
       "First Omegas from 2026, scaling toward 24 a year",
       "A 2027 Impulse Space mission lifting satellites from LEO to GEO",
-      "Competing in the Resilient GPS program"
+      "Competing in the Resilient GPS program",
+      "Commercial MicroGEO expansion in Thailand, Mexico and the Philippines: an announced contract or service alone does not establish an individual satellite’s launch status. Separately, Astranis reported launching four MicroGEO satellites for customers in the Philippines, Mexico and the US on 30 December 2024."
     ],
     "ar": "أسترانيز",
     "ar_d": "مصنّع لأقمار GEO صغيرة في حوض سفن قديم بسان فرانسيسكو. يستطيع قمر MicroGEO واحد توفير إنترنت فضائي لبلد كامل.",
@@ -5358,7 +5451,8 @@
     "future_plans_ar": [
       "بدء إطلاق أقمار Omega الأولى في 2026 وزيادة الإنتاج إلى 24 قمراً سنوياً",
       "مهمة في 2027 مع Impulse Space لنقل قمر من المدار الأرضي المنخفض إلى المدار الثابت",
-      "المنافسة في برنامج GPS المعزّز للمقاومة"
+      "المنافسة في برنامج GPS المعزّز للمقاومة",
+      "توسيع خدمات MicroGEO التجارية في تايلاند والمكسيك والفلبين: إعلان عقد أو خدمة لا يحدد وحده حالة إطلاق كل قمر. وأعلنت Astranis بصورة منفصلة إطلاق أربعة أقمار MicroGEO لعملاء في الفلبين والمكسيك والولايات المتحدة في 30 ديسمبر 2024."
     ],
     "customers_ar": [
       "مشغّلو الاتصالات في ألاسكا وبيرو والفلبين",
@@ -5369,7 +5463,10 @@
     "notable_missions_ar": [
       "Arcturus: أول قمر صغير مخصص لولاية ألاسكا في المدار الثابت بالنسبة للأرض",
       "أربعة أقمار في إطلاق مخصص واحد عام 2024",
-      "ترشيح منصة Nexus ضمن بنية GPS الأمريكية الأكثر مقاومة"
+      "ترشيح منصة Nexus ضمن بنية GPS الأمريكية الأكثر مقاومة",
+      "THAICOM-9: اختارت Thaicom شركة Astranis لبناء وتشغيل قمر MicroGEO التالي.",
+      "المكسيك: أعلنت Astranis وAPCO Networks عن قمرين من نوع MicroGEO لدعم الربط الخلوي وتغطية المؤسسات في الولايات المكسيكية الـ32.",
+      "الفلبين: أعلنت Astranis خدمة اتصال متكاملة لصالح Orbits Corp تشمل الجزء الفضائي وتشغيل بوابات ومحاور الشبكة الأرضية."
     ],
     "milestones_ar": [
       {
@@ -5443,8 +5540,8 @@
     "maker_class_en": "SAR constellation builder and operator",
     "specialty_fa": "ریزماهواره‌های راداری همه‌هوا",
     "specialty_en": "All-weather radar microsatellites",
-    "history_fa": "دو دانشجوی دانشگاه آلتو در سال ۲۰۱۴ شرکت را بنیان گذاشتند. صنعت می‌گفت رادار دهانه‌ترکیبی در ماهوارهٔ زیر ۱۰۰ کیلوگرم ناممکن است. آیس‌آی-ایکس۱ در ژانویهٔ ۲۰۱۸ خلافش را ثابت کرد؛ این نخستین ماهوارهٔ تجاری فنلاند هم بود. در ۲۰۱۹ به تفکیک زیر یک متر رسید و در ۲۰۲۰ نخستین ویدیوی راداری را ساخت. رادار شب و ابر نمی‌شناسد؛ همین آن را برای پایش سیل و جنگ بی‌همتا کرد. در ۲۰۲۱ به برنامهٔ کوپرنیک اروپا پیوست. نسل چهارم به تفکیک ۱۶ سانتی‌متر می‌رسد. در پایان ۲۰۲۵ با ارزش‌گذاری ۲.۴ میلیارد یورو سرمایه جذب کرد و داده‌رسان رسمی ناتو شد. تولید به یک ماهواره در هفته رسیده است.",
-    "history_en": "Two Aalto University students founded the company in 2014. The industry said SAR in a sub-100 kg satellite was impossible. ICEYE-X1 proved otherwise in January 2018, and was Finland's first commercial satellite too. In 2019 it passed sub-meter resolution and in 2020 made the first SAR video. Radar ignores night and cloud, making it unmatched for flood and war monitoring. In 2021 it joined Europe's Copernicus program. Generation 4 reaches 16 cm resolution. In late 2025 it raised funding at a €2.4 billion valuation and became a NATO data provider. Production has hit one satellite a week.",
+    "history_fa": "دو دانشجوی دانشگاه آلتو در سال ۲۰۱۴ شرکت را بنیان گذاشتند. صنعت می‌گفت رادار دهانه‌ترکیبی در ماهوارهٔ زیر ۱۰۰ کیلوگرم ناممکن است. آیس‌آی-ایکس۱ در ژانویهٔ ۲۰۱۸ خلافش را ثابت کرد؛ این نخستین ماهوارهٔ تجاری فنلاند هم بود. در ۲۰۱۹ به تفکیک زیر یک متر رسید و در ۲۰۲۰ نخستین ویدیوی راداری را ساخت. رادار شب و ابر نمی‌شناسد؛ همین آن را برای پایش سیل و جنگ بی‌همتا کرد. در ۲۰۲۱ به برنامهٔ کوپرنیک اروپا پیوست. نسل چهارم به تفکیک ۱۶ سانتی‌متر می‌رسد. در پایان ۲۰۲۵ با ارزش‌گذاری ۲.۴ میلیارد یورو سرمایه جذب کرد و داده‌رسان رسمی ناتو شد. تولید به یک ماهواره در هفته رسیده است.\n\nدر معرفی فعالیت‌های آموزشی پروژه SpacEconomy در سال ۲۰۲۶، برگزاری یک درس پروژه‌محور در دانشگاه آلتو با همکاری ICEYE برای ترم پاییز اعلام شده است. این خبر نشان‌دهنده برنامه همکاری آموزشی است؛ تکمیل درس یا تحویل نتیجه پروژه در منبع بررسی‌شده تأیید نشده است.\nمنبع تکمیلی: https://www.spaceconomy.fi/index.php/updates-education-activities-spaceconomy-project",
+    "history_en": "Two Aalto University students founded the company in 2014. The industry said SAR in a sub-100 kg satellite was impossible. ICEYE-X1 proved otherwise in January 2018, and was Finland's first commercial satellite too. In 2019 it passed sub-meter resolution and in 2020 made the first SAR video. Radar ignores night and cloud, making it unmatched for flood and war monitoring. In 2021 it joined Europe's Copernicus program. Generation 4 reaches 16 cm resolution. In late 2025 it raised funding at a €2.4 billion valuation and became a NATO data provider. Production has hit one satellite a week.\n\nA 2026 SpacEconomy education update announced a project-based autumn-term course at Aalto University in collaboration with ICEYE. This is a planned educational collaboration; the reviewed source does not confirm course completion or project delivery.\nAdditional source: https://www.spaceconomy.fi/index.php/updates-education-activities-spaceconomy-project",
     "product_history_fa": "از ایکس۱ با تفکیک ده متر تا نسل چهارم ۱۶ سانتی‌متری؛ هشت سال و چهار نسل.",
     "product_history_en": "From X1 at ten meters to the 16 cm Generation 4; eight years, four generations.",
     "flagship_product_fa": "ریزماهوارهٔ راداری نسل چهار",
@@ -5625,7 +5722,7 @@
     "satellite_industry_role": "complete_spacecraft_or_constellation_builder",
     "country_ar": "فنلندا",
     "org_type_ar": "شركة خاصة (فنلندا)",
-    "history_ar": "أسس طالبان من جامعة آلتو شركة ICEYE عام 2014. وكان الاعتقاد السائد في الصناعة أن رادار الفتحة الاصطناعية على قمر أقل من 100 كغ أمر مستحيل. أثبت ICEYE-X1 عكس ذلك في يناير 2018، وكان أيضًا أول قمر تجاري فنلندي. وصلت دقة الصور إلى أقل من متر عام 2019، وأنتجت الشركة أول فيديو راداري عام 2020. يستطيع الرادار التصوير ليلًا ومن خلال السحب، ما جعله مهمًا لرصد الفيضانات والحروب. انضمت الشركة إلى برنامج Copernicus الأوروبي عام 2021، ويصل الجيل الرابع إلى دقة 16 سم. وفي نهاية 2025 جمعت تمويلًا بتقييم 2.4 مليار يورو وأصبحت مزودًا رسميًا للبيانات لحلف الناتو. ووصل الإنتاج إلى قمر واحد أسبوعيًا.",
+    "history_ar": "أسس طالبان من جامعة آلتو شركة ICEYE عام 2014. وكان الاعتقاد السائد في الصناعة أن رادار الفتحة الاصطناعية على قمر أقل من 100 كغ أمر مستحيل. أثبت ICEYE-X1 عكس ذلك في يناير 2018، وكان أيضًا أول قمر تجاري فنلندي. وصلت دقة الصور إلى أقل من متر عام 2019، وأنتجت الشركة أول فيديو راداري عام 2020. يستطيع الرادار التصوير ليلًا ومن خلال السحب، ما جعله مهمًا لرصد الفيضانات والحروب. انضمت الشركة إلى برنامج Copernicus الأوروبي عام 2021، ويصل الجيل الرابع إلى دقة 16 سم. وفي نهاية 2025 جمعت تمويلًا بتقييم 2.4 مليار يورو وأصبحت مزودًا رسميًا للبيانات لحلف الناتو. ووصل الإنتاج إلى قمر واحد أسبوعيًا.\n\nأعلن تحديث الأنشطة التعليمية لمشروع SpacEconomy عام 2026 عن مقرر قائم على المشاريع في جامعة آلتو بالتعاون مع ICEYE للفصل الخريفي. وهذا تعاون تعليمي مخطط له؛ ولا يؤكد المصدر المتاح اكتمال المقرر أو تسليم نتائج المشروع.\nمصدر إضافي: https://www.spaceconomy.fi/index.php/updates-education-activities-spaceconomy-project",
     "product_history_ar": "تدرجت الأنظمة من X1 بدقة 10 أمتار إلى الجيل الرابع بدقة 16 سنتيمترًا، عبر ثماني سنوات وأربعة أجيال.",
     "flagship_product_status_ar": "تشغيلي",
     "future_plans_ar": [
@@ -5869,12 +5966,14 @@
     "notable_missions_fa": [
       "آلبانی-۱ و ۲: نخستین منظومهٔ اختصاصی کشوری جهان",
       "بیش از ۵۰ نیوست با پرتابگرهای سه قاره",
-      "تحویل ماهوارهٔ در مدار به مشتری دفاعی در ۲۰۲۶"
+      "تحویل ماهوارهٔ در مدار به مشتری دفاعی در ۲۰۲۶",
+      "ارزیابی مستقل برنامه CSDA ناسا در سال ۲۰۲۶، استفاده علمی از داده‌های منظومه NewSat شامل نسل‌های حسگر Mark IV و Mark V را تأیید کرد. این ارزیابی ناظر به داده‌های مورد مطالعه است، نه تأیید تمام ادعاهای تجاری سازنده."
     ],
     "notable_missions_en": [
       "Albania-1 and 2: the world's first national dedicated constellation",
       "Over 50 NewSats on launchers from three continents",
-      "An in-orbit satellite handover to a defense customer in 2026"
+      "An in-orbit satellite handover to a defense customer in 2026",
+      "NASA’s 2026 CSDA quality assessment approved scientific use of NewSat constellation data including Mark IV and Mark V sensor generations. The finding applies to the evaluated data, not all commercial claims by the manufacturer."
     ],
     "future_plans_fa": [
       "ساخت منظومهٔ دفاعی مرلین",
@@ -5915,7 +6014,8 @@
     "notable_missions_ar": [
       "Albania-1 وAlbania-2: أول كوكبة وطنية مخصصة في العالم",
       "أكثر من 50 قمراً من سلسلة NewSat أُطلقت بصواريخ من ثلاث قارات",
-      "تسليم قمر موجود في المدار لعميل دفاعي في 2026"
+      "تسليم قمر موجود في المدار لعميل دفاعي في 2026",
+      "أقر تقييم الجودة لعام 2026 ضمن برنامج CSDA التابع لناسا الاستخدام العلمي لبيانات كوكبة NewSat، بما يشمل جيلي المستشعرات Mark IV وMark V. ويتعلق التقييم بالبيانات المدروسة لا بجميع ادعاءات الشركة التجارية."
     ],
     "milestones_ar": [
       {
@@ -5982,8 +6082,8 @@
       "Lunar & Planetary Probes",
       "Beidou Navigation Satellites"
     ],
-    "fa_d": "قلب ماهواره‌سازی چین از ۱۹۶۸. سازندهٔ نخستین ماهوارهٔ چین، فضاپیمای سرنشین‌دار شنژو و ماژول‌های ایستگاه تیان‌گونگ.",
-    "en_d": "The heart of China's satellite making since 1968. Builder of China's first satellite, the crewed Shenzhou and the Tiangong station modules.",
+    "fa_d": "قلب ماهواره‌سازی چین از ۱۹۶۸. سازندهٔ نخستین ماهوارهٔ چین، فضاپیمای سرنشین‌دار شنژو و ماژول‌های ایستگاه تیان‌گونگ.\n\nدر ۲۶ ژوئن ۲۰۲۴، آکادمی فناوری فضایی چین در پکن میزبان مراسم گشودن کپسول بازگشتی چانگ‌ئه ۶ بود. این کپسول نمونه‌های سمت پنهان ماه را به زمین آورده بود.\nمنبع تکمیلی: https://english.www.gov.cn/news/202406/26/content_WS667c1b57c6d0868f4e8e8994.html",
+    "en_d": "The heart of China's satellite making since 1968. Builder of China's first satellite, the crewed Shenzhou and the Tiangong station modules.\n\nOn 26 June 2024, the China Academy of Space Technology in Beijing hosted the opening of the Chang’e-6 return capsule, which had brought samples from the far side of the Moon to Earth.\nAdditional source: https://english.www.gov.cn/news/202406/26/content_WS667c1b57c6d0868f4e8e8994.html",
     "org_type_fa": "پژوهشکدهٔ دولتی زیر گروه کسک (چین)",
     "org_type_en": "State institute under the CASC group (China)",
     "location_fa": "های‌دیان، پکن",
@@ -6189,7 +6289,7 @@
       "Future Chang'e probes toward the lunar south pole"
     ],
     "ar": "أكاديمية الصين لتكنولوجيا الفضاء (CAST)",
-    "ar_d": "مركز صناعة الأقمار الصينية منذ 1968. صنع أول قمر صيني ومركبة Shenzhou المأهولة ووحدات محطة Tiangong.",
+    "ar_d": "مركز صناعة الأقمار الصينية منذ 1968. صنع أول قمر صيني ومركبة Shenzhou المأهولة ووحدات محطة Tiangong.\n\nفي 26 يونيو 2024 استضافت الأكاديمية الصينية لتكنولوجيا الفضاء في بكين مراسم فتح كبسولة العودة لمهمة تشانغ آه 6 التي حملت إلى الأرض عينات من الجانب البعيد للقمر.\nمصدر إضافي: https://english.www.gov.cn/news/202406/26/content_WS667c1b57c6d0868f4e8e8994.html",
     "specialty_ar": "الأقمار الصناعية والمركبات المأهولة والمسابر الفضائية",
     "flagship_product_ar": "مركبة Shenzhou الفضائية",
     "flagship_product_app_ar": "مركبة الصين الوحيدة المأهولة؛ تنقل الطواقم إلى محطة Tiangong.",
@@ -6280,8 +6380,8 @@
       "Reaction Wheels & Star Trackers",
       "Control Moment Gyroscopes"
     ],
-    "fa_d": "سکوساز و قطعه‌ساز کلرادویی با بیش از ۹۰ فضاپیمای پرتاب‌شده. چرخ‌های عکس‌العملی و ردیاب‌های ستاره‌اش در صدها مأموریت پرواز کرده‌اند.",
-    "en_d": "Colorado bus and component maker with 90+ spacecraft launched. Its reaction wheels and star trackers have flown on hundreds of missions.",
+    "fa_d": "سکوساز و قطعه‌ساز کلرادویی با بیش از ۹۰ فضاپیمای پرتاب‌شده. چرخ‌های عکس‌العملی و ردیاب‌های ستاره‌اش در صدها مأموریت پرواز کرده‌اند.\n\nناسا در ۱۴ دسامبر ۲۰۲۶ از یکپارچه‌سازی ابزارهای علمی دو ماهواره مأموریت PolSIR با همکاری بلو کنیون، که در گزارش بخشی از MDA Space معرفی شده، خبر داد. این ماهواره‌ها برای مطالعه ابرهای یخی ارتفاع بالا و نقش آنها در آب‌وهوا و توازن انرژی زمین طراحی شده‌اند. خبر مربوط به مرحله یکپارچه‌سازی پیش از پرتاب است، نه آغاز عملیات مداری.\nمنبع تکمیلی: https://science.nasa.gov/blogs/polsir/2026/12/14/nasas-mission-to-study-ice-clouds-undergoes-integration/",
+    "en_d": "Colorado bus and component maker with 90+ spacecraft launched. Its reaction wheels and star trackers have flown on hundreds of missions.\n\nNASA reported on 14 December 2026 that Blue Canyon, identified as part of MDA Space, was integrating scientific instruments into the two PolSIR spacecraft. The mission is intended to investigate high-altitude ice clouds and their influence on weather and Earth's energy balance. The report concerns prelaunch integration, not orbital operations.\nAdditional source: https://science.nasa.gov/blogs/polsir/2026/12/14/nasas-mission-to-study-ice-clouds-undergoes-integration/",
     "org_type_fa": "سازنده آمریکایی ماهواره و قطعات؛ زیرمجموعه ام‌دی‌ای اسپیس از ۶ آذر ۱۴۰۵ (۲۷ نوامبر ۲۰۲۶)",
     "org_type_en": "U.S. spacecraft and component manufacturer; acquired by MDA Space on 27 November 2026",
     "location_fa": "لافایت، کلرادو، آمریکا",
@@ -6437,7 +6537,7 @@
       "Larger buses for defense constellations"
     ],
     "ar": "بلو كانيون للتقنيات",
-    "ar_d": "مصنّع لمنصات الأقمار ومكوّناتها في كولورادو؛ أطلق أكثر من 90 مركبة. حلّقت عجلات رد الفعل ومتعقبات النجوم التي يصنعها في مئات المهمات.",
+    "ar_d": "مصنّع لمنصات الأقمار ومكوّناتها في كولورادو؛ أطلق أكثر من 90 مركبة. حلّقت عجلات رد الفعل ومتعقبات النجوم التي يصنعها في مئات المهمات.\n\nأفادت ناسا في 14 ديسمبر 2026 بأن بلو كانيون، التي يصفها التقرير بأنها جزء من MDA Space، تعاونت في دمج الأدوات العلمية في مركبتي PolSIR. تهدف المهمة إلى دراسة السحب الجليدية العالية وتأثيرها في الطقس وتوازن طاقة الأرض. ويتعلق الخبر بمرحلة الدمج قبل الإطلاق لا بالتشغيل المداري.\nمصدر إضافي: https://science.nasa.gov/blogs/polsir/2026/12/14/nasas-mission-to-study-ice-clouds-undergoes-integration/",
     "specialty_ar": "منصات أقمار صغيرة دقيقة ومكوّنات التحكم بالوضع",
     "flagship_product_ar": "منصة Saturn-200",
     "flagship_product_app_ar": "منصة علمية ودفاعية للأقمار المصغّرة؛ حملت مهمة NASA Pandora.",
@@ -6810,12 +6910,14 @@
     "notable_missions_fa": [
       "منظومهٔ پایش کشتیرانی آنسین‌لبز از ۲۰۲۲",
       "مشارکت در طرح اوئیسیس بلو اوریجین",
-      "کیوب‌ست فرودگر سیارک آپوفیس برای ۲۰۲۹"
+      "کیوب‌ست فرودگر سیارک آپوفیس برای ۲۰۲۹",
+      "GOMX-5: پرتاب در ۱ اکتبر ۲۰۲۶، ماهواره نمایش فناوری توسعه‌یافته با همکاری GomSpace در چارچوب برنامه GSTP آژانس فضایی اروپا؛ پرتاب موفق به‌تنهایی پایان آزمون‌های مداری نیست."
     ],
     "notable_missions_en": [
       "Unseenlabs ship-tracking constellation since 2022",
       "Participant in Blue Origin's project Oasis",
-      "Apophis asteroid lander CubeSat for 2029"
+      "Apophis asteroid lander CubeSat for 2029",
+      "GOMX-5: launched on 1 October 2026, a technology-demonstration satellite developed with GomSpace under ESA’s GSTP; launch success does not establish completion of its in-orbit tests."
     ],
     "future_plans_fa": [
       "تحویل خوشهٔ پایش رادیویی تا نیمهٔ ۲۰۲۸",
@@ -6854,7 +6956,8 @@
     "notable_missions_ar": [
       "كوكبة Unseenlabs لمراقبة الملاحة البحرية منذ 2022",
       "المشاركة في مشروع Orbital Reef التابع لبلو أوريجين",
-      "قمر مكعبات لمركبة هبوط على الكويكب أبوفيس في 2029"
+      "قمر مكعبات لمركبة هبوط على الكويكب أبوفيس في 2029",
+      "GOMX-5: أُطلق في 1 أكتوبر 2026، وهو قمر لعرض التقنيات طُوّر مع GomSpace ضمن برنامج GSTP التابع لـ ESA؛ ولا يثبت نجاح الإطلاق اكتمال اختباراته المدارية."
     ],
     "milestones_ar": [
       {
@@ -7058,12 +7161,14 @@
     "notable_missions_fa": [
       "منظومهٔ پایش دریایی نروژ از ۲۰۲۵",
       "تلسکوپ فروسرخ حرارتی سوپرشارپ روی نسل دوم",
-      "منظومهٔ ۲۸۰ فروندی مریدین در دست ساخت"
+      "منظومهٔ ۲۸۰ فروندی مریدین در دست ساخت",
+      "ACS3 ناسا: ماهواره آزمایشی بادبان خورشیدی که در آوریل ۲۰۲۴ از پرتابگر جدا شد؛ ناسا NanoAvionics را تأمین‌کننده باس فضاپیما معرفی کرده است. تأمین باس با طراحی کل بادبان یا مدیریت مأموریت ناسا یکسان نیست."
     ],
     "notable_missions_en": [
       "Norway's maritime surveillance constellation since 2025",
       "SuperSharp's thermal infrared telescope on Gen-2",
-      "The 280-satellite Meridian constellation in work"
+      "The 280-satellite Meridian constellation in work",
+      "NASA ACS3: the solar-sail technology spacecraft deployed from its launcher in April 2024; NASA identifies NanoAvionics as the spacecraft-bus provider, distinct from the sail design and NASA mission management."
     ],
     "future_plans_fa": [
       "پرتاب نخستین سکوهای نسل دوم از پایان ۲۰۲۶",
@@ -7104,7 +7209,8 @@
     "notable_missions_ar": [
       "كوكبة المراقبة البحرية النرويجية منذ 2025",
       "تلسكوب SuperSharp الحراري بالأشعة تحت الحمراء على الجيل الثاني",
-      "كوكبة Meridian المكوّنة من 280 قمراً قيد البناء"
+      "كوكبة Meridian المكوّنة من 280 قمراً قيد البناء",
+      "ACS3 التابعة لـ NASA: مركبة تجريبية للشراع الشمسي انفصلت عن صاروخها في أبريل 2024؛ وتحدد NASA شركة NanoAvionics كمورّد لمنصة المركبة، وهو دور مختلف عن تصميم الشراع وإدارة المهمة."
     ],
     "milestones_ar": [
       {
@@ -7300,12 +7406,14 @@
     "notable_missions_fa": [
       "اندوروست-یک: نخستین کیوب‌ست بلغارستان در ۲۰۱۸",
       "بیش از صد ماهوارهٔ مشتریان در مدار",
-      "خط فریم با هدف دو ماهواره در روز"
+      "خط فریم با هدف دو ماهواره در روز",
+      "SPARTAN: شرکت این مأموریت را نخستین پرواز خدمات ماهواره اشتراکی خود معرفی می‌کند؛ مدل خدمات اشتراکی به مشتریان اجازه می‌دهد به‌جای توسعه مستقل تمام ماهواره، از یک پلتفرم مشترک برای محموله خود استفاده کنند."
     ],
     "notable_missions_en": [
       "EnduroSat One: Bulgaria's first CubeSat in 2018",
       "Over one hundred customer satellites in orbit",
-      "The FRAME line targeting two satellites a day"
+      "The FRAME line targeting two satellites a day",
+      "SPARTAN: the company identifies this mission as the first flight of its shared-satellite service, a model allowing customers to use a common platform for payloads rather than develop an entire spacecraft independently."
     ],
     "future_plans_fa": [
       "کارخانهٔ تولید انبوه در آمریکا",
@@ -7345,7 +7453,8 @@
     "notable_missions_ar": [
       "EnduroSat One: أول قمر مكعبات بلغاري في 2018",
       "أكثر من مئة قمر صناعي تابع للعملاء في المدار",
-      "خط إنتاج Frame بهدف تصنيع قمرين صناعيين يومياً"
+      "خط إنتاج Frame بهدف تصنيع قمرين صناعيين يومياً",
+      "SPARTAN: تصف الشركة هذه المهمة بأنها الرحلة الأولى لخدمة الأقمار المشتركة، وهو نموذج يتيح للعملاء استخدام منصة مشتركة للحمولات بدلاً من تطوير مركبة كاملة بصورة مستقلة."
     ],
     "milestones_ar": [
       {
@@ -7553,12 +7662,14 @@
     "notable_missions_fa": [
       "یمیر-۱: پیشگام استاندارد نوین دادهٔ دریایی در ۲۰۲۵",
       "محموله‌های هواشناسی قطبی اروپا تا ۲۰۳۵",
-      "ناوگان دادهٔ دریایی سدنا و ویریون"
+      "ناوگان دادهٔ دریایی سدنا و ویریون",
+      "در مأموریت آزمایشی Arctic Weather Satellite، شرکت AAC Omnisys از گروه AAC Clyde Space ابزار رادیومتری هواشناسی را تأمین کرد و این ابزار در پلتفرم InnoSat ساخت OHB Sweden یکپارچه شد. این مأموریت نمونه همکاری سازنده محموله علمی و سازنده باس ماهواره است."
     ],
     "notable_missions_en": [
       "YMIR-1: pioneer of the new maritime data standard in 2025",
       "Europe's polar weather payloads into 2035",
-      "The Sedna and VIREON maritime data fleet"
+      "The Sedna and VIREON maritime data fleet",
+      "For the Arctic Weather Satellite prototype, AAC Omnisys, part of AAC Clyde Space, supplied the meteorological radiometer integrated into OHB Sweden’s InnoSat platform. The mission illustrates the distinction between scientific payload supply and spacecraft-bus manufacture."
     ],
     "future_plans_fa": [
       "تحویل شش سنجندهٔ نخست استرنا تا پایان ۲۰۲۸",
@@ -7597,7 +7708,8 @@
     "notable_missions_ar": [
       "Ymir-1: رائد معيار جديد للبيانات البحرية في 2025",
       "حمولات أرصاد جوية قطبية أوروبية حتى 2035",
-      "أسطول البيانات البحرية Sedna وVireon"
+      "أسطول البيانات البحرية Sedna وVireon",
+      "في النموذج التجريبي Arctic Weather Satellite، قدمت AAC Omnisys التابعة لمجموعة AAC Clyde Space مقياس الإشعاع للأرصاد الجوية الذي دُمج في منصة InnoSat التابعة لـOHB Sweden. توضح المهمة الفرق بين توريد الحمولة العلمية وتصنيع منصة القمر."
     ],
     "milestones_ar": [
       {
@@ -7804,12 +7916,14 @@
     "notable_missions_fa": [
       "آرایه‌های رزا: تقویت برق ایستگاه فضایی بین‌المللی",
       "مکانیزم اتصال زیستگاه ماهی آی-هب",
-      "ده‌ها آزمایش داروسازی در بی‌وزنی"
+      "ده‌ها آزمایش داروسازی در بی‌وزنی",
+      "در برنامه افزایش توان ایستگاه فضایی بین‌المللی، رد‌وایر تحت قرارداد بوئینگ وظیفه طراحی، ساخت و آزمون آرایه‌های خورشیدی بازشونده IROSA را بر عهده داشت. این آرایه‌ها مکمل آرایه‌های اصلی ایستگاه‌اند."
     ],
     "notable_missions_en": [
       "ROSA arrays boosting the ISS's power",
       "The docking mechanism for the lunar I-Hab",
-      "Dozens of microgravity pharma experiments"
+      "Dozens of microgravity pharma experiments",
+      "For the ISS power augmentation, Redwire designed, manufactured and tested IROSA roll-out solar arrays under a Boeing contract. The arrays supplement the station’s original solar arrays."
     ],
     "future_plans_fa": [
       "آرایه‌های رزا برای ایستگاه تجاری اکسیوم",
@@ -7848,7 +7962,8 @@
     "notable_missions_ar": [
       "صفائف ROSA: تعزيز القدرة الكهربائية لمحطة الفضاء الدولية",
       "آلية وصل الموئل القمري I-Hab",
-      "عشرات التجارب الدوائية في انعدام الوزن"
+      "عشرات التجارب الدوائية في انعدام الوزن",
+      "في برنامج تعزيز الطاقة بمحطة الفضاء الدولية، تولت Redwire تصميم وتصنيع واختبار المصفوفات الشمسية القابلة للفرد IROSA بموجب عقد مع بوينغ. وتكمل هذه المصفوفات الألواح الأصلية للمحطة."
     ],
     "milestones_ar": [
       {
@@ -7916,9 +8031,9 @@
     "specialty_en": "Space mechanisms and optomechanics",
     "specialty_fa": "مکانیزم و اپتومکانیک فضایی",
     "specialty_ar": "الآليات والأنظمة البصرية الميكانيكية الفضائية",
-    "history_en": "UK subsidiary of the AVS group; its space activities include mechanisms, optomechanics and related engineering. The point represents the AVS UK Westcott address, not a separate URA Thrusters entity.",
-    "history_fa": "شعبهٔ بریتانیایی گروه AVS در مهندسی فضایی از جمله مکانیزم‌ها و اپتومکانیک فعالیت دارد. نشانگر به محل AVS UK در وستکات اشاره دارد، نه به شرکت مستقل URA Thrusters.",
-    "history_ar": "شركة بريطانية تابعة لمجموعة AVS تعمل في الهندسة الفضائية، ومنها الآليات والأنظمة البصرية الميكانيكية. تشير العلامة إلى موقع AVS UK في ويستكوت لا إلى شركة URA المستقلة.",
+    "history_en": "UK subsidiary of the AVS group; its space activities include mechanisms, optomechanics and related engineering. The point represents the AVS UK Westcott address, not a separate URA Thrusters entity. The UK STFC space-facilities directory attributes the subsidiary’s growth to parent-company investment, commercial customers and grants involving UK Space Agency, ESA and Innovate UK. This supports a development-funding history, not delivery of a specific scientific mission product.",
+    "history_fa": "شعبهٔ بریتانیایی گروه AVS در مهندسی فضایی از جمله مکانیزم‌ها و اپتومکانیک فعالیت دارد. نشانگر به محل AVS UK در وستکات اشاره دارد، نه به شرکت مستقل URA Thrusters. بر اساس معرفی منتشرشده در پایگاه تسهیلات فضایی STFC بریتانیا، رشد شعبه بریتانیایی با حمایت مالی شرکت مادر، مشتریان صنعتی و کمک‌هزینه‌های UK Space Agency، ESA و Innovate UK همراه بوده است. این شواهد از حمایت توسعه فناوری حکایت دارند، نه تحویل محصول مشخص به یک مأموریت علمی.",
+    "history_ar": "شركة بريطانية تابعة لمجموعة AVS تعمل في الهندسة الفضائية، ومنها الآليات والأنظمة البصرية الميكانيكية. تشير العلامة إلى موقع AVS UK في ويستكوت لا إلى شركة URA المستقلة. ينسب دليل المرافق الفضائية البريطاني التابع لـ STFC نمو الفرع إلى استثمار الشركة الأم والعملاء الصناعيين ومنح مرتبطة بوكالة الفضاء البريطانية وESA وInnovate UK. ويثبت ذلك سياق تمويل التطوير لا تسليم منتج محدد لمهمة علمية.",
     "location_note_en": "UK contact and registered address: Building 9002, Westcott Venture Park, Aylesbury HP18 0XB. GPS is published by AVS; entrance position is not specified.",
     "location_note_fa": "نشانی تماس و ثبت‌شدهٔ بریتانیا: ساختمان ۹۰۰۲، Westcott Venture Park. مختصات را خود AVS منتشر کرده؛ محل دقیق ورودی مشخص نشده است.",
     "location_note_ar": "عنوان الاتصال والتسجيل في المملكة المتحدة: المبنى 9002 في Westcott Venture Park. نشرت AVS الإحداثيات، ولم تحدد موقع المدخل بدقة.",
@@ -7972,6 +8087,10 @@
       {
         "label_en": "UK subsidiary and scope",
         "url": "https://www.ukspace.org/sme-member/avs/"
+      },
+      {
+        "label_en": "STFC — AVS-UK directory entry",
+        "url": "https://www.ukspacefacilities.stfc.ac.uk/Pages/AVS-UK.aspx"
       }
     ],
     "future_plans_en": [
@@ -8038,9 +8157,9 @@
     "specialty_en": "Space computing development boards",
     "specialty_fa": "بردهای توسعهٔ پردازش فضایی",
     "specialty_ar": "لوحات تطوير المعالجة الفضائية",
-    "history_en": "UK company supplying FPGA-based processing boards and development tools. Not every development platform is flight-qualified.",
-    "history_fa": "شرکت بریتانیایی تأمین‌کنندهٔ بردهای پردازشی FPGA و ابزار توسعه است؛ همهٔ کیت‌های توسعه الزاماً قطعهٔ پروازیِ تأییدشده نیستند.",
-    "history_ar": "شركة بريطانية توفر لوحات معالجة قائمة على FPGA وأدوات تطوير؛ ليست كل منصات التطوير مؤهلة للطيران.",
+    "history_en": "UK company supplying FPGA-based processing boards and development tools. Not every development platform is flight-qualified.\n\nThe company supported the University of Edinburgh electronics and electrical engineering summer school on 8–11 June 2026. It reported participation by 19 pupils from 10 UK schools. This is an educational activity, not equipment flight heritage.",
+    "history_fa": "شرکت بریتانیایی تأمین‌کنندهٔ بردهای پردازشی FPGA و ابزار توسعه است؛ همهٔ کیت‌های توسعه الزاماً قطعهٔ پروازیِ تأییدشده نیستند.\n\nشرکت در حمایت از تربیت نیروی انسانی، حامی مدرسه تابستانی مهندسی برق و الکترونیک دانشگاه ادینبرو در ۸ تا ۱۱ ژوئن ۲۰۲۶ بود. طبق گزارش شرکت، ۱۹ دانش‌آموز از ۱۰ مدرسه بریتانیا در آن شرکت کردند. این فعالیت آموزشی است، نه سابقه پرواز تجهیزات.",
+    "history_ar": "شركة بريطانية توفر لوحات معالجة قائمة على FPGA وأدوات تطوير؛ ليست كل منصات التطوير مؤهلة للطيران.\n\nدعمت الشركة المدرسة الصيفية للهندسة الكهربائية والإلكترونية في جامعة إدنبرة من 8 إلى 11 يونيو 2026. وأفادت بمشاركة 19 طالباً من 10 مدارس بريطانية. وهذا نشاط تعليمي وليس سجلاً لطيران المعدات.",
     "location_note_en": "UK office, Suite L4A, 160 Dundee Street, Edinburgh EH11 1DQ. OpenStreetMap identifies Alpha Data at the same address; the point marks the mapped office, not a surveyed entrance.",
     "location_note_fa": "دفتر بریتانیا در Suite L4A، 160 Dundee Street، ادینبرو. OpenStreetMap خود شرکت را در همین نشانی ثبت کرده؛ نقطه، ورودی نقشه‌برداری‌شدهٔ دقیق نیست.",
     "location_note_ar": "مكتب المملكة المتحدة في Suite L4A، 160 Dundee Street، إدنبرة. تسجل OpenStreetMap الشركة في العنوان نفسه؛ العلامة لا تحدد مدخلاً ممسوحاً بدقة.",
@@ -8094,6 +8213,10 @@
       {
         "label_en": "ADM-VB630 product",
         "url": "https://alpha-data.com/product/adm-vb630/"
+      },
+      {
+        "label_en": "Alpha Data — Edinburgh summer school, June 2026",
+        "url": "https://alpha-data.com/alpha-data-supports-scotlands-next-generation-of-engineers/"
       }
     ],
     "future_plans_en": [
@@ -8144,9 +8267,9 @@
     "specialty_en": "Flight and ground software",
     "specialty_fa": "نرم‌افزار پروازی و زمینی",
     "specialty_ar": "برمجيات الطيران والأرض",
-    "history_en": "Scottish developer of modular spacecraft flight and ground software; it is not represented here as a satellite-hardware manufacturer.",
-    "history_fa": "توسعه‌دهندهٔ اسکاتلندی نرم‌افزار ماژولار پروازی و زمینی ماهواره؛ در این پرونده سازندهٔ سخت‌افزار ماهواره معرفی نشده است.",
-    "history_ar": "شركة اسكتلندية تطور برمجيات معيارية للطيران والأرض للأقمار الصناعية، ولا تعرض هنا باعتبارها مصنعة لعتاد الأقمار.",
+    "history_en": "Scottish developer of modular spacecraft flight and ground software; it is not represented here as a satellite-hardware manufacturer. The HELIX family pairs Flightkit, a mission-specific flight software development kit, with Ops, a mission-control environment. Together they support development, testing and operations; this is a software offering rather than satellite hardware manufacture.",
+    "history_fa": "توسعه‌دهندهٔ اسکاتلندی نرم‌افزار ماژولار پروازی و زمینی ماهواره؛ در این پرونده سازندهٔ سخت‌افزار ماهواره معرفی نشده است. خانواده HELIX دو بخش مکمل دارد: Flightkit برای توسعه نرم‌افزار پروازی متناسب با مأموریت و Ops برای محیط کنترل مأموریت. این ترکیب خدمات نرم‌افزاری توسعه، آزمون و عملیات را پوشش می‌دهد و به معنی تولید سخت‌افزار ماهواره نیست.",
+    "history_ar": "شركة اسكتلندية تطور برمجيات معيارية للطيران والأرض للأقمار الصناعية، ولا تعرض هنا باعتبارها مصنعة لعتاد الأقمار. تجمع عائلة HELIX بين Flightkit لتطوير برمجيات الطيران الخاصة بالمهمة وOps كبيئة للتحكم في المهمة. يدعمان التطوير والاختبار والتشغيل، وهو عرض برمجي لا تصنيع لعتاد الأقمار الصناعية.",
     "location_note_en": "Dundee office: 1 Laurel Bank, DD3 6JA. Point is the mapped building centre, not proof of a particular suite or entrance; the company also lists other offices.",
     "location_note_fa": "دفتر داندی: 1 Laurel Bank. نقطه مرکز ساختمان در نقشه است، نه ورودی یا واحد دقیق؛ شرکت دفترهای دیگری هم معرفی کرده است.",
     "location_note_ar": "مكتب دندي: 1 Laurel Bank. النقطة مركز المبنى المرسوم، وليست مدخلاً أو جناحاً محدداً؛ وتذكر الشركة مكاتب أخرى.",
@@ -8265,9 +8388,9 @@
     "specialty_en": "Deployable antennas and booms",
     "specialty_fa": "آنتن و بوم بازشونده",
     "specialty_ar": "هوائيات وأذرع قابلة للنشر",
-    "history_en": "UK designer of deployable satellite antennas and structures.",
-    "history_fa": "طراح بریتانیایی آنتن‌ها و سازه‌های بازشوندهٔ ماهواره.",
-    "history_ar": "شركة بريطانية تصمم الهوائيات والهياكل القابلة للنشر للأقمار الصناعية.",
+    "history_en": "UK designer of deployable satellite antennas and structures. ESA reports an in-orbit deployment demonstration by Oxford Space Systems. The company and Lacuna Space also announced deployment of two further antennas for Lacuna’s satellite IoT constellation, illustrating Oxford Space Systems’ role as an antenna supplier.",
+    "history_fa": "طراح بریتانیایی آنتن‌ها و سازه‌های بازشوندهٔ ماهواره. ESA از نمایش موفق آنتن بازشونده Oxford Space Systems در مدار گزارش داده است. این شرکت همچنین همراه Lacuna Space استقرار دو آنتن دیگر برای منظومه ارتباطات اینترنت اشیای ماهواره‌ای Lacuna را اعلام کرده است؛ این نمونه، نقش شرکت به‌عنوان تأمین‌کننده آنتن را نشان می‌دهد.",
+    "history_ar": "شركة بريطانية تصمم الهوائيات والهياكل القابلة للنشر للأقمار الصناعية. أفادت ESA بعرض ناجح لنشر هوائي من Oxford Space Systems في المدار. كما أعلنت الشركة مع Lacuna Space نشر هوائيين إضافيين لكوكبة إنترنت الأشياء الفضائية التابعة لـLacuna، مما يوضح دورها كمورد للهوائيات.",
     "location_note_en": "Zephyr Building, Harwell Space Cluster OX11 0RL, as listed by the company. The point is the mapped Oxford Space Systems building section, not an entrance survey.",
     "location_note_fa": "ساختمان Zephyr در خوشهٔ فضایی Harwell، مطابق نشانی شرکت. نقطه مرکز بخش ساختمانی ثبت‌شده در نقشه است، نه محل دقیق ورودی.",
     "location_note_ar": "مبنى Zephyr في تجمع Harwell الفضائي وفق عنوان الشركة. النقطة مركز الجزء المرسوم للمبنى وليست مسحاً لموقع المدخل.",
@@ -8386,9 +8509,9 @@
     "specialty_en": "Variable-emissivity graphene radiator",
     "specialty_fa": "رادیاتور گرافنی با گسیلندگی متغیر",
     "specialty_ar": "مشعاع غرافيني متغير الانبعاثية",
-    "history_en": "UK developer of graphene-based variable-emissivity thermal-control technology for spacecraft, also active in defence optics.",
-    "history_fa": "توسعه‌دهندهٔ بریتانیایی سامانهٔ کنترل حرارتی گرافنی با گسیلندگی متغیر برای فضاپیما؛ در فناوری‌های اپتیکی دفاعی نیز فعال است.",
-    "history_ar": "شركة بريطانية تطور تقنية التحكم الحراري بالغرافين ذي الانبعاثية المتغيرة للمركبات الفضائية، وتنشط أيضاً في البصريات الدفاعية.",
+    "history_en": "UK developer of graphene-based variable-emissivity thermal-control technology for spacecraft, also active in defence optics. In January 2025 the University of Manchester described collaboration involving its Graphene Engineering Innovation Centre (GEIC), SmartIR, Hydra Space Systems and Alba Orbital on a thermal-control demonstration. The project aimed to evaluate performance in the space environment; the announcement does not report final orbital test results.",
+    "history_fa": "توسعه‌دهندهٔ بریتانیایی سامانهٔ کنترل حرارتی گرافنی با گسیلندگی متغیر برای فضاپیما؛ در فناوری‌های اپتیکی دفاعی نیز فعال است. در ژانویه ۲۰۲۵، دانشگاه منچستر همکاری این شرکت با مرکز نوآوری مهندسی گرافن (GEIC)، Hydra Space Systems و Alba Orbital در برنامه نمایش فناوری کنترل حرارتی را تشریح کرد. هدف پروژه ارزیابی عملکرد در محیط فضایی بود؛ این اعلامیه نتیجه نهایی آزمون مداری را گزارش نمی‌کند.",
+    "history_ar": "شركة بريطانية تطور تقنية التحكم الحراري بالغرافين ذي الانبعاثية المتغيرة للمركبات الفضائية، وتنشط أيضاً في البصريات الدفاعية. في يناير 2025 وصفت جامعة مانشستر تعاون مركز الابتكار الهندسي للغرافين (GEIC) مع SmartIR وHydra Space Systems وAlba Orbital في مشروع لإثبات تقنية التحكم الحراري. هدف المشروع تقييم الأداء في بيئة الفضاء، ولا يورد الإعلان النتائج النهائية للاختبار المداري.",
     "location_note_en": "Contact address: Graphene Engineering Innovation Centre, Sackville Street, Manchester M1 3BB. Point is the named centre’s mapped building centre; the company’s suite is not identified.",
     "location_note_fa": "نشانی تماس: مرکز نوآوری مهندسی گرافن در Sackville Street منچستر. نقطه مرکز ساختمان مرکز است؛ واحد اختصاصی شرکت مشخص نشده است.",
     "location_note_ar": "عنوان الاتصال هو مركز ابتكار هندسة الغرافين في Sackville Street بمانشستر. النقطة مركز مبنى المركز، ولا تحدد جناح الشركة.",
@@ -8442,6 +8565,10 @@
       {
         "label_en": "University of Manchester: 2025 launch",
         "url": "https://www.uominnovationfactory.com/news/smartirs-graphene-smart-radiator-launches-on-spacex-falcon-9/"
+      },
+      {
+        "label_en": "University of Manchester — Graphene in Space, January 2025",
+        "url": "https://www.manchester.ac.uk/about/news/graphene-in-space-a-new-milestone-for-smartir-and-graphene-commercialisation/"
       }
     ],
     "future_plans_en": [
@@ -8499,7 +8626,7 @@
     "legal_registration": "10043949",
     "founded": 2016,
     "en_d": "AccelerComm Ltd develops licensable 5G signal-processing and error-correction IP, including non-terrestrial networks. It is a technology developer, not a satellite manufacturer.",
-    "history_en": "AccelerComm Ltd develops licensable 5G signal-processing and error-correction IP, including non-terrestrial networks. It is a technology developer, not a satellite manufacturer.",
+    "history_en": "AccelerComm Ltd develops licensable 5G signal-processing and error-correction IP, including non-terrestrial networks. It is a technology developer, not a satellite manufacturer.\n\nThe company originated in research at the University of Southampton’s Electronics and Computer Science department. A university report dated 28 February 2017 notes that a 2016 Innovate UK grant and support from the Future Worlds incubator helped commercialise the research. This documents academic commercialisation rather than satellite manufacture.",
     "maker_class_en": "5G satellite communications IP developer",
     "specialty_en": "5G NTN physical-layer processing",
     "location_note_en": "UK contact and registered office: 5 Benham Road, Southampton Science Park. The point represents the mapped building, not a specific office suite or entrance.",
@@ -8522,7 +8649,7 @@
       }
     ],
     "fa_d": "شرکت بریتانیایی AccelerComm مالک فناوری و توسعه‌دهندهٔ اجزای پردازش سیگنال و تصحیح خطای ۵جی، از جمله شبکه‌های ماهواره‌ای است؛ سازندهٔ کامل ماهواره نیست.",
-    "history_fa": "شرکت بریتانیایی AccelerComm مالک فناوری و توسعه‌دهندهٔ اجزای پردازش سیگنال و تصحیح خطای ۵جی، از جمله شبکه‌های ماهواره‌ای است؛ سازندهٔ کامل ماهواره نیست.",
+    "history_fa": "شرکت بریتانیایی AccelerComm مالک فناوری و توسعه‌دهندهٔ اجزای پردازش سیگنال و تصحیح خطای ۵جی، از جمله شبکه‌های ماهواره‌ای است؛ سازندهٔ کامل ماهواره نیست.\n\nریشه دانشگاهی شرکت به پژوهش‌های گروه الکترونیک و علوم رایانه دانشگاه ساوتهمپتون بازمی‌گردد. طبق گزارش دانشگاه در ۲۸ فوریه ۲۰۱۷، کمک‌هزینه Innovate UK در سال ۲۰۱۶ و حمایت مرکز رشد Future Worlds به تجاری‌سازی پژوهش کمک کردند. این سابقه تجاری‌سازی دانشگاهی است، نه ساخت ماهواره.",
     "maker_class_fa": "توسعه‌دهندهٔ فناوری مخابرات ماهواره‌ای ۵جی",
     "specialty_fa": "پردازش لایهٔ فیزیکی شبکهٔ ماهواره‌ای ۵جی",
     "location_note_fa": "نشانی تماس و دفتر ثبت‌شده: 5 Benham Road، پارک علمی ساوتهمپتون. نقطه نمایندهٔ ساختمان است، نه واحد داخلی یا ورودی دقیق.",
@@ -8545,7 +8672,7 @@
       }
     ],
     "ar_d": "تطور AccelerComm البريطانية تقنيات قابلة للترخيص لمعالجة إشارات الجيل الخامس وتصحيح الأخطاء، بما فيها الشبكات الساتلية؛ ولا تعرض هنا كمصنّع للأقمار.",
-    "history_ar": "تطور AccelerComm البريطانية تقنيات قابلة للترخيص لمعالجة إشارات الجيل الخامس وتصحيح الأخطاء، بما فيها الشبكات الساتلية؛ ولا تعرض هنا كمصنّع للأقمار.",
+    "history_ar": "تطور AccelerComm البريطانية تقنيات قابلة للترخيص لمعالجة إشارات الجيل الخامس وتصحيح الأخطاء، بما فيها الشبكات الساتلية؛ ولا تعرض هنا كمصنّع للأقمار.\n\nنشأت الشركة من أبحاث قسم الإلكترونيات وعلوم الحاسوب بجامعة ساوثهامبتون. ويشير تقرير الجامعة المؤرخ 28 فبراير 2017 إلى أن منحة Innovate UK في 2016 ودعم حاضنة Future Worlds ساهما في تحويل الأبحاث إلى نشاط تجاري. وهذا يوثق تسويق البحث الجامعي لا تصنيع الأقمار الصناعية.",
     "maker_class_ar": "مطوّر تقنيات اتصالات ساتلية للجيل الخامس",
     "specialty_ar": "معالجة الطبقة الفيزيائية للشبكات الساتلية",
     "location_note_ar": "عنوان الاتصال والمكتب المسجل: 5 Benham Road في متنزه ساوثهامبتون العلمي. النقطة تمثل المبنى لا المكتب الداخلي أو المدخل المحدد.",
@@ -8609,6 +8736,10 @@
       {
         "label_en": "LDPC product",
         "url": "https://www.accelercomm.com/solutions/accelercomm-ldpc"
+      },
+      {
+        "label_en": "University of Southampton — spinout, 28 February 2017",
+        "url": "https://www.ecs.soton.ac.uk/news/5005"
       }
     ],
     "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fwww.accelercomm.com%2F&sz=256",
@@ -8637,7 +8768,7 @@
     "cat": "satmaker",
     "legal_registration": "08706503",
     "founded": 2013,
-    "en_d": "ALL.SPACE Networks Limited designs electronically steered, multi-link satellite communications terminals. Formerly Isotropic Systems; its products are ground/mobile user equipment, not spacecraft buses.",
+    "en_d": "ALL.SPACE Networks Limited designs electronically steered, multi-link satellite communications terminals. Formerly Isotropic Systems; its products are ground/mobile user equipment, not spacecraft buses.\n\nThe UK Electronics Skills Foundation (UKESF) lists the company in its scholarship and placement programme for penultimate-year university students. The listing does not indicate that applications are currently open. This is educational workforce development, not satellite manufacture.\nAdditional source: https://www.ukesf.org/company/all-space/",
     "history_en": "ALL.SPACE Networks Limited designs electronically steered, multi-link satellite communications terminals. Formerly Isotropic Systems; its products are ground/mobile user equipment, not spacecraft buses.",
     "maker_class_en": "Satellite ground terminal developer",
     "specialty_en": "Multi-orbit ground terminals",
@@ -8664,7 +8795,7 @@
         "title": "Company reported Hydra MAX demonstration"
       }
     ],
-    "fa_d": "شرکت ALL.SPACE Networks طراح پایانه‌های مخابرات ماهواره‌ای چندپیوندی با هدایت الکترونیکی است. نام پیشین آن Isotropic Systems بود؛ محصول یادشده پایانهٔ زمینی یا متحرک است، نه ماهواره.",
+    "fa_d": "شرکت ALL.SPACE Networks طراح پایانه‌های مخابرات ماهواره‌ای چندپیوندی با هدایت الکترونیکی است. نام پیشین آن Isotropic Systems بود؛ محصول یادشده پایانهٔ زمینی یا متحرک است، نه ماهواره.\n\nبنیاد مهارت‌های الکترونیک بریتانیا (UKESF) این شرکت را در فهرست برنامه بورسیه و کارآموزی دانشجویان سال ماقبل آخر دانشگاه معرفی کرده است. صفحه برنامه در زمان بررسی پذیرش درخواست جدید را تأیید نمی‌کند. این سابقه به پرورش نیروی انسانی مربوط است، نه ساخت ماهواره.\nمنبع تکمیلی: https://www.ukesf.org/company/all-space/",
     "history_fa": "شرکت ALL.SPACE Networks طراح پایانه‌های مخابرات ماهواره‌ای چندپیوندی با هدایت الکترونیکی است. نام پیشین آن Isotropic Systems بود؛ محصول یادشده پایانهٔ زمینی یا متحرک است، نه ماهواره.",
     "maker_class_fa": "طراح پایانهٔ زمینی ارتباط ماهواره‌ای",
     "specialty_fa": "پایانه‌های زمینی چندمداره",
@@ -8691,7 +8822,7 @@
         "title": "شرکت نمایش Hydra MAX را گزارش کرد"
       }
     ],
-    "ar_d": "تصمم ALL.SPACE Networks محطات اتصالات ساتلية متعددة الوصلات موجهة إلكترونياً. كان اسمها Isotropic Systems؛ ومنتجاتها معدات أرضية أو متنقلة وليست منصات أقمار.",
+    "ar_d": "تصمم ALL.SPACE Networks محطات اتصالات ساتلية متعددة الوصلات موجهة إلكترونياً. كان اسمها Isotropic Systems؛ ومنتجاتها معدات أرضية أو متنقلة وليست منصات أقمار.\n\nتدرج مؤسسة مهارات الإلكترونيات البريطانية (UKESF) الشركة ضمن برنامج المنح والتدريب لطلاب السنة الجامعية قبل الأخيرة. ولا تشير الصفحة إلى فتح باب التقديم حالياً. يتعلق ذلك بتنمية الكفاءات التعليمية لا بتصنيع الأقمار الصناعية.\nمصدر إضافي: https://www.ukesf.org/company/all-space/",
     "history_ar": "تصمم ALL.SPACE Networks محطات اتصالات ساتلية متعددة الوصلات موجهة إلكترونياً. كان اسمها Isotropic Systems؛ ومنتجاتها معدات أرضية أو متنقلة وليست منصات أقمار.",
     "maker_class_ar": "مطوّر محطات أرضية للاتصالات الساتلية",
     "specialty_ar": "محطات أرضية متعددة المدارات",
@@ -8800,7 +8931,7 @@
     "org_type_en": "Space technology company",
     "flagship_product_en": "Simcenter 3D Space Systems Thermal",
     "flagship_product_status_en": "Engineering software, not flight hardware",
-    "flagship_product_app_en": "A Maya HTT-authored Simcenter tool for orbital thermal modelling and spacecraft analysis; software for ground-based engineering, not flight hardware.",
+    "flagship_product_app_en": "A Maya HTT-authored Simcenter tool for orbital thermal modelling and spacecraft analysis; software for ground-based engineering, not flight hardware. The group’s learning documentation includes a CubeSat thermal-analysis exercise and a related instructional video. This is an example of educational use in spacecraft engineering; it does not establish a UK product-development site or UK-office participation in a flight project.",
     "satellites_built_en": "No satellite build count recorded; see sources.",
     "future_plans_en": [
       "The group describes improving spacecraft thermal analysis and model integration; no dated, UK-specific roadmap is established."
@@ -8819,7 +8950,7 @@
     "org_type_fa": "شرکت فناوری فضایی",
     "flagship_product_fa": "سیم‌سنتر تحلیل حرارتی سامانه‌های فضایی",
     "flagship_product_status_fa": "نرم‌افزار مهندسی؛ نه سخت‌افزار پروازی",
-    "flagship_product_app_fa": "ابزار Simcenter نوشته‌شده توسط گروه Maya HTT برای مدل‌سازی حرارتی مدار و تحلیل فضاپیما؛ نرم‌افزار مهندسی زمینی است، نه سخت‌افزار پروازی.",
+    "flagship_product_app_fa": "ابزار Simcenter نوشته‌شده توسط گروه Maya HTT برای مدل‌سازی حرارتی مدار و تحلیل فضاپیما؛ نرم‌افزار مهندسی زمینی است، نه سخت‌افزار پروازی. در مستندات آموزشی گروه، تمرین‌های تحلیل حرارتی کیوب‌ست و ویدئوی آموزشی مرتبط ارائه شده‌اند. این نمونه برای آموزش کاربرد نرم‌افزار در مهندسی فضاپیماست؛ محل تولید نرم‌افزار یا مشارکت دفتر بریتانیا در پروژه پروازی خاص از آن نتیجه نمی‌شود.",
     "satellites_built_fa": "شمار ساخت ماهواره ثبت نشده؛ منابع را ببینید.",
     "future_plans_fa": [
       "گروه به بهبود تحلیل حرارتی و یکپارچه‌سازی مدل‌ها می‌پردازد؛ برنامهٔ زمان‌دار مشخصی برای دفتر بریتانیا ثبت نشده است."
@@ -8838,7 +8969,7 @@
     "org_type_ar": "شركة تقنية فضائية",
     "flagship_product_ar": "سيمسنتر للتحليل الحراري للأنظمة الفضائية",
     "flagship_product_status_ar": "برمجيات هندسية وليست عتاد طيران",
-    "flagship_product_app_ar": "أداة Simcenter طورتها مجموعة Maya HTT للنمذجة الحرارية المدارية وتحليل المركبات؛ هي برمجيات هندسية أرضية وليست عتاد طيران.",
+    "flagship_product_app_ar": "أداة Simcenter طورتها مجموعة Maya HTT للنمذجة الحرارية المدارية وتحليل المركبات؛ هي برمجيات هندسية أرضية وليست عتاد طيران. تتضمن وثائق التعلم للمجموعة تمريناً لتحليل الحرارة في CubeSat وفيديو تعليمياً مرتبطاً به. وهذا مثال على الاستخدام التعليمي في هندسة المركبات، ولا يثبت أن التطوير تم في بريطانيا أو أن المكتب البريطاني شارك في مهمة طيران محددة.",
     "satellites_built_ar": "لم يسجل عدد الأقمار المصنعة؛ راجع المصادر.",
     "future_plans_ar": [
       "تصف المجموعة تحسين التحليل الحراري وتكامل النماذج؛ ولا توجد خارطة طريق مؤرخة خاصة بالمكتب البريطاني."
@@ -8891,6 +9022,10 @@
       {
         "label_en": "Cubesat engineering demonstration",
         "url": "https://www.mayahtt.com/blog/cubesat-design-thermal-modelling-and-system-power-budget-analysis/"
+      },
+      {
+        "label_en": "Maya HTT — scenario-based exercises",
+        "url": "https://help.mayahtt.com/kb/topics/apply_your_knowledge_with_scenario_based_excercises.html"
       }
     ],
     "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fwww.mayahtt.com%2F&sz=256",
@@ -8919,7 +9054,7 @@
     "cat": "satmaker",
     "legal_registration": "DK 65724618",
     "en_d": "Cobham Satcom is the trading name of Denmark-registered Thrane & Thrane A/S for this record. It supplies satellite ground and mobile communications terminals; it is distinct from CAES Advanced Electronics.",
-    "history_en": "Cobham Satcom is the trading name of Denmark-registered Thrane & Thrane A/S for this record. It supplies satellite ground and mobile communications terminals; it is distinct from CAES Advanced Electronics.",
+    "history_en": "Cobham Satcom is the trading name of Denmark-registered Thrane & Thrane A/S for this record. It supplies satellite ground and mobile communications terminals; it is distinct from CAES Advanced Electronics. The SAILOR and Sea Tel maritime portfolio includes Ku- and Ka-band VSAT antennas, and the company describes selected product families as ready for GEO, MEO and LEO networks. These are user/ground-segment terminals and antennas, not satellites or spacecraft manufacturing.",
     "maker_class_en": "Satellite communications ground equipment",
     "specialty_en": "Ground gateways and satellite tracking",
     "location_note_en": "Denmark contact and registered office: Lundtoftevej 160, Kongens Lyngby. The point is the mapped address node, not a surveyed entrance or an identified manufacturing building.",
@@ -8938,7 +9073,7 @@
       }
     ],
     "fa_d": "Cobham Satcom در این پرونده نام تجاری شرکت دانمارکی Thrane & Thrane A/S است و پایانه‌های ارتباط ماهواره‌ای زمینی و متحرک عرضه می‌کند؛ با شرکت موجود CAES یکی نیست.",
-    "history_fa": "Cobham Satcom در این پرونده نام تجاری شرکت دانمارکی Thrane & Thrane A/S است و پایانه‌های ارتباط ماهواره‌ای زمینی و متحرک عرضه می‌کند؛ با شرکت موجود CAES یکی نیست.",
+    "history_fa": "Cobham Satcom در این پرونده نام تجاری شرکت دانمارکی Thrane & Thrane A/S است و پایانه‌های ارتباط ماهواره‌ای زمینی و متحرک عرضه می‌کند؛ با شرکت موجود CAES یکی نیست. سبد دریایی SAILOR و Sea Tel شامل آنتن‌های VSAT در باندهای Ku و Ka است و شرکت آمادگی کار با شبکه‌های GEO، MEO و LEO را برای برخی خانواده‌های محصول اعلام می‌کند. این محصولات پایانه و آنتن بخش زمینی/کاربری‌اند و نباید با ماهواره یا سازندهٔ فضاپیما اشتباه گرفته شوند.",
     "maker_class_fa": "تجهیزات زمینی ارتباط ماهواره‌ای",
     "specialty_fa": "دروازه‌های زمینی و رهگیری ماهواره",
     "location_note_fa": "دفتر تماس و ثبت دانمارک: Lundtoftevej 160، کونگنس لینگبی. نقطه گره نشانی روی نقشه است، نه ورودی نقشه‌برداری‌شده یا ساختمان تولیدی مشخص.",
@@ -8957,7 +9092,7 @@
       }
     ],
     "ar_d": "Cobham Satcom في هذا السجل هو الاسم التجاري للشركة الدنماركية Thrane & Thrane A/S، ويوفر محطات اتصالات ساتلية أرضية ومتنقلة؛ وهو كيان مختلف عن CAES.",
-    "history_ar": "Cobham Satcom في هذا السجل هو الاسم التجاري للشركة الدنماركية Thrane & Thrane A/S، ويوفر محطات اتصالات ساتلية أرضية ومتنقلة؛ وهو كيان مختلف عن CAES.",
+    "history_ar": "Cobham Satcom في هذا السجل هو الاسم التجاري للشركة الدنماركية Thrane & Thrane A/S، ويوفر محطات اتصالات ساتلية أرضية ومتنقلة؛ وهو كيان مختلف عن CAES. تضم محفظة SAILOR وSea Tel البحرية هوائيات VSAT بنطاقي Ku وKa، وتصف الشركة بعض عائلات المنتجات بأنها جاهزة لشبكات GEO وMEO وLEO. وهذه محطات وهوائيات للمستخدم والقطاع الأرضي وليست أقماراً أو تصنيعاً للمركبات الفضائية.",
     "maker_class_ar": "معدات أرضية للاتصالات الساتلية",
     "specialty_ar": "البوابات الأرضية وتتبع الأقمار الصناعية",
     "location_note_ar": "مكتب الاتصال والتسجيل في الدنمارك: Lundtoftevej 160 في كونغنس لينغبي. النقطة لعقدة العنوان في الخريطة، وليست مدخلاً ممسوحاً أو مبنى تصنيع محدداً.",
@@ -9003,6 +9138,27 @@
         "used_on_ar": "بوابات الاتصالات الساتلية الأرضية وفق الشركة.",
         "status_ar": "أعلنته الشركة؛ لم يثبت التأهيل بصورة مستقلة",
         "customer_ids": []
+      },
+      {
+        "name_fa": "پایانهٔ دریایی SAILOR 7200 GMDSS",
+        "name_en": "SAILOR 7200 GMDSS",
+        "name_ar": "محطة SAILOR 7200 GMDSS البحرية",
+        "type_fa": "پایانهٔ ارتباط و ایمنی دریایی ماهواره‌ای",
+        "type_en": "Maritime satellite safety and communications terminal",
+        "type_ar": "محطة اتصالات وسلامة بحرية عبر الأقمار",
+        "class_fa": "تجهیزات ارتباط ماهواره‌ای دریایی",
+        "class_en": "Maritime satellite communications equipment",
+        "class_ar": "معدات اتصالات ساتلية بحرية",
+        "status_fa": "محصول معرفی‌شده در سبد جاری شرکت",
+        "status_en": "Listed in the current company portfolio",
+        "status_ar": "مدرج ضمن محفظة الشركة الحالية",
+        "used_on_fa": "ارتباطات و ایمنی دریایی با پوشش ماهواره‌ای جهانی، از جمله مناطق قطبی، طبق معرفی شرکت",
+        "used_on_en": "Maritime safety and communications with global satellite coverage, including polar regions, according to the company",
+        "used_on_ar": "السلامة والاتصالات البحرية بتغطية ساتلية عالمية تشمل المناطق القطبية وفقاً للشركة",
+        "engineering_desc_fa": "صفحهٔ رسمی محصول SAILOR 7200 را در سبد GMDSS معرفی می‌کند؛ این رکورد به پایانهٔ ارتباطی اشاره دارد، نه ساخت ماهواره.",
+        "engineering_desc_en": "The official product page lists SAILOR 7200 in the GMDSS portfolio; this record concerns a communications terminal, not satellite manufacturing.",
+        "engineering_desc_ar": "تدرج صفحة المنتج الرسمية SAILOR 7200 ضمن محفظة GMDSS؛ ويتعلق هذا السجل بمحطة اتصالات لا بتصنيع الأقمار.",
+        "customer_ids": []
       }
     ],
     "evidence_sources": [
@@ -9017,6 +9173,14 @@
       {
         "label_en": "Corporate portfolio announcement 2025",
         "url": "https://www.cobham-satcom.com/news/satellite-communications-leader-announces-partnership-with-hollywood-blockbuster-sci-fi-movie-helios"
+      },
+      {
+        "title": "Cobham Satcom — Official product portfolio",
+        "url": "https://www.cobhamsatcom.com/"
+      },
+      {
+        "title": "Cobham Satcom — Maritime connectivity terminals",
+        "url": "https://www.cobham-satcom.com/product-category/maritime-connectivity"
       }
     ],
     "aliases": [

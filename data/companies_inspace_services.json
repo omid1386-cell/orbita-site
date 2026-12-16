@@ -17,7 +17,7 @@
     "fa_d": "شرکت ایتالیایی لجستیک فضایی و انتقال مداری؛ توسعه‌دهنده و بهره‌بردار حامل مداری ION.",
     "en_d": "Italian space-logistics and orbital-transportation company developing and operating ION Satellite Carrier.",
     "ar_d": "شركة إيطالية للوجستيات الفضائية والنقل المداري تطوّر وتشغّل مركبة ION Satellite Carrier.",
-    "logo": "assets/logos/orbita/d-orbit.svg",
+    "logo": "assets/img/orbita-logo/d-orbit.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "DO",
     "coordinate_precision": "city_center_approximation",
@@ -60,6 +60,13 @@
           "title": "D-Orbit — ION transportation and hosted payload service brochure",
           "url": "https://www.dorbit.space/media/4/37.pdf",
           "checked_on": "2026-11-13"
+        },
+        {
+          "id": "h1-0f1d32296fdc",
+          "title": "ESA — Boost! to D-Orbit industrial ramp-up plans",
+          "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Boost/ESA_gives_a_Boost%21_to_D-Orbit_industrial_ramp-up_plans",
+          "checked_on": "2026-12-15",
+          "provenance": "selected evidence; see H1 source ledger"
         }
       ],
       "sections": [
@@ -229,6 +236,14 @@
               "source_ids": [
                 "do_brochure"
               ]
+            },
+            {
+              "fa": "در ژوئن ۲۰۲۲، ESA از حمایت برنامه Boost! برای صنعتی‌سازی خدمات تحویل مداری D-Orbit خبر داد. این برنامه همچنین توسعه تأسیسات مونتاژ، یکپارچه‌سازی و آزمون ماهواره در بریتانیا را از طریق زیرمجموعه بریتانیایی شرکت دنبال می‌کرد؛ اعلام برنامه معادل اثبات بهره‌برداری فعلی از تأسیسات نیست.",
+              "en": "In June 2022, ESA described Boost! support for industrializing D-Orbit’s last-mile orbital delivery service. The programme also involved plans for a satellite assembly, integration and test facility through its UK subsidiary; the announcement does not establish current facility operation.",
+              "ar": "في يونيو 2022 أعلنت ESA دعم برنامج Boost! لتوسيع الإنتاج الصناعي لخدمات D-Orbit للتوصيل المداري. وشمل البرنامج خططاً لمنشأة تجميع ودمج واختبار الأقمار عبر فرع الشركة البريطاني؛ ولا يثبت الإعلان تشغيل المنشأة حالياً.",
+              "source_ids": [
+                "h1-0f1d32296fdc"
+              ]
             }
           ]
         }
@@ -301,7 +316,7 @@
     "org_type_en": "In-space services",
     "org_type_ar": "شركة خدمات فضائية ومدارية",
     "parent_institution": "Intuitive Machines, Inc.",
-    "logo": "assets/logos/orbita/orbita-intuitive-machines.svg",
+    "logo": "assets/img/orbita-logo/orbita-intuitive-machines.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "IM",
     "orbita_verified_profile": {
@@ -367,6 +382,13 @@
           "title": "investors.intuitivemachines.com | -release-details/intuitive-machines-executes-southernmost-lunar-landing-and",
           "url": "https://investors.intuitivemachines.com/news-releases/news-release-details/intuitive-machines-executes-southernmost-lunar-landing-and",
           "evidence_status": "PRIMARY_OFFICIAL_SITE_RESEARCHED_2026_11_13"
+        },
+        {
+          "id": "h1-9bdcb62b4351",
+          "title": "NASA — Transfers Management of Lunar Science Instruments",
+          "url": "https://science.nasa.gov/blogs/science-news/2026/05/18/nasa-transfers-management-of-lunar-science-instruments/",
+          "checked_on": "2026-12-15",
+          "provenance": "selected evidence; see H1 source ledger"
         }
       ],
       "sections": [
@@ -514,6 +536,14 @@
                 "fa"
               ],
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+            },
+            {
+              "fa": "ناسا در ۱۸ مه ۲۰۲۶ اعلام کرد مدیریت دوربین LROC روی مدارگرد شناسایی ماه (LRO) و ابزار ShadowCam روی مدارگرد دانوری کره جنوبی به Intuitive Machines منتقل شده است. انتقال مدیریت ابزارهای علمی با ساخت یا مالکیت مدارگردهای میزبان یکسان نیست.",
+              "en": "On 18 May 2026, NASA announced that Intuitive Machines assumed management of LROC on the Lunar Reconnaissance Orbiter and ShadowCam on South Korea’s Danuri orbiter. Instrument management is distinct from manufacturing or owning either host spacecraft.",
+              "ar": "في 18 مايو 2026 أعلنت NASA انتقال إدارة كاميرا LROC على مدار المسبار LRO وأداة ShadowCam على المدار الكوري الجنوبي دانوري إلى Intuitive Machines. ولا تعني إدارة الأداتين تصنيع المركبتين المضيفتين أو امتلاكهما.",
+              "source_ids": [
+                "h1-9bdcb62b4351"
+              ]
             }
           ]
         },
@@ -673,7 +703,7 @@
     "org_type_en": "In-space services",
     "org_type_ar": "شركة خدمات فضائية ومدارية",
     "parent_institution": "Astroscale Holdings Inc.",
-    "logo": "assets/logos/orbita/orbita-astroscale.svg",
+    "logo": "assets/img/orbita-logo/orbita-astroscale.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "AS",
     "orbita_verified_profile": {
@@ -759,6 +789,13 @@
           "title": "www.astroscale.com | /en/news/astroscales-adras-j-mission-completes-operations-begins-deorbit",
           "url": "https://www.astroscale.com/en/news/astroscales-adras-j-mission-completes-operations-begins-deorbit",
           "evidence_status": "PRIMARY_OFFICIAL_SITE_RESEARCHED_2026_11_13"
+        },
+        {
+          "id": "h1-bb0ccf8ff17b",
+          "title": "Astroscale ELSA-M In-Orbit Demonstration",
+          "url": "https://www.astroscale.com/en/news/astroscale-selects-isar-aerospace-to-launch-elsa-m-in-orbit-demonstration",
+          "checked_on": "2026-12-15",
+          "provenance": "selected evidence; see H1 source ledger"
         }
       ],
       "sections": [
@@ -1046,6 +1083,14 @@
                 "fa"
               ],
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+            },
+            {
+              "fa": "مأموریت ELSA-M آستروسکیل برای خدمات پایان‌عمر ماهواره طراحی شده و قرار است یک ماهواره OneWeb را در مدار نزدیک زمین بگیرد و خارج کند؛ ایسار به‌عنوان ارائه‌دهنده پرتاب انتخاب شده است.",
+              "en": "Astroscale’s ELSA-M is designed for satellite end-of-life services, capturing and removing a OneWeb satellite in low Earth orbit; Isar Aerospace was selected as the launch provider.",
+              "ar": "صُممت مهمة ELSA-M التابعة لـAstroscale لخدمات نهاية عمر الأقمار، عبر التقاط وإزالة قمر OneWeb في مدار أرضي منخفض؛ واختيرت Isar Aerospace مزوداً للإطلاق.",
+              "source_ids": [
+                "h1-bb0ccf8ff17b"
+              ]
             }
           ]
         }
@@ -1090,9 +1135,9 @@
     "address": "1762 Automation Parkway, San Jose, CA 95131, USA",
     "address_evidence_url": "https://www.sec.gov/Archives/edgar/data/1781162/000114036126015951/ny20070923x1_s3.htm",
     "site": "https://www.momentus.space/",
-    "fa_d": "Momentus Inc. شرکت آمریکایی فعال در خدمات انتقال مداری، استقرار محموله و میزبانی آزمایش‌هاست. وسیله Vigoride-7 در مارس ۲۰۲۶ پرتاب شد؛ برنامه Vigoride-8 برای ۲۰۲۷، مأموریت انجام‌شده نیست.",
-    "en_d": "Momentus Inc. is a US company providing in-space transportation, payload hosting and technology demonstrations. Vigoride-7 launched in March 2026, whereas Vigoride-8 remains a planned 2027 mission.",
-    "ar_d": "Momentus Inc. شركة أمريكية لخدمات النقل داخل المدار واستضافة الحمولات وعروض التقنية. أُطلقت Vigoride-7 في مارس 2026، في حين تبقى Vigoride-8 مهمة مخططاً لها لعام 2027.",
+    "fa_d": "Momentus Inc. شرکت آمریکایی فعال در خدمات انتقال مداری، استقرار محموله و میزبانی آزمایش‌هاست. وسیله Vigoride-7 در مارس ۲۰۲۶ پرتاب شد؛ برنامه Vigoride-8 برای ۲۰۲۷، مأموریت انجام‌شده نیست.\n\nدر اوت ۲۰۲۱ شرکت از توافق با برنامه دانشجویی DISCO دانمارک خبر داد. این برنامه با مشارکت دانشگاه‌ها و نهادهای آموزشی دانمارکی برای فراهم کردن تجربه عملی علوم فضایی برای دانشجویان شکل گرفت. اعلام توافق در آن تاریخ به‌تنهایی اثبات تکمیل مأموریت نیست.\nمنبع تکمیلی: https://investors.momentus.space/news-releases/news-release-details/momentus-announces-2022-launch-services-agreement-danish",
+    "en_d": "Momentus Inc. is a US company providing in-space transportation, payload hosting and technology demonstrations. Vigoride-7 launched in March 2026, whereas Vigoride-8 remains a planned 2027 mission.\n\nIn August 2021 the company announced an agreement with Denmark’s DISCO student programme. Danish universities and educational organisations established DISCO to give students practical experience in space science. The announcement alone does not establish completion of the mission.\nAdditional source: https://investors.momentus.space/news-releases/news-release-details/momentus-announces-2022-launch-services-agreement-danish",
+    "ar_d": "Momentus Inc. شركة أمريكية لخدمات النقل داخل المدار واستضافة الحمولات وعروض التقنية. أُطلقت Vigoride-7 في مارس 2026، في حين تبقى Vigoride-8 مهمة مخططاً لها لعام 2027.\n\nأعلنت الشركة في أغسطس 2021 اتفاقاً مع برنامج DISCO الطلابي الدنماركي، الذي تشارك فيه جامعات ومؤسسات تعليمية دنماركية لإتاحة خبرة عملية في علوم الفضاء للطلاب. ولا يثبت إعلان الاتفاق وحده اكتمال المهمة.\nمصدر إضافي: https://investors.momentus.space/news-releases/news-release-details/momentus-announces-2022-launch-services-agreement-danish",
     "org_type_fa": "شرکت خدمات مداری",
     "org_type_en": "In-space services",
     "org_type_ar": "خدمات فضائية مدارية",

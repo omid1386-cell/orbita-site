@@ -3,7 +3,7 @@
     "id": "ksat-ground-services",
     "cat": "ground_services",
     "en": "Kongsberg Satellite Services (KSAT)",
-    "fa": "کُنگسبرگ ستلایت سرویسز (KSAT)",
+    "fa": "کُنگسبرگ ستلایت سرویسز (کی‌ست)",
     "ar": "خدمات كونغسبيرغ للأقمار الصناعية (KSAT)",
     "country": "Norway",
     "country_fa": "نروژ",
@@ -71,6 +71,13 @@
           "title": "KSAT — Global Ground Station Network and polar network update, November 2026",
           "url": "https://www.ksat.no/news/news-archive/2026/new-era-of-satellite-connectivity-on-troll/",
           "checked_on": "2026-11-28"
+        },
+        {
+          "id": "H2-d4a992212863",
+          "title": "KSAT — NASA NSN selection",
+          "url": "https://www.ksat.no/news/news-archive/2024/ksat-selected-as-a-provider-to-nasa/",
+          "checked_on": "2026-12-15",
+          "provenance": "official_web_index_2026-12-15"
         }
       ],
       "sections": [
@@ -218,6 +225,14 @@
               },
               "source_ids": [
                 "ks_nasa"
+              ]
+            },
+            {
+              "fa": "در دسامبر ۲۰۲۴، کِی‌ست از انتخاب خود به‌عنوان تأمین‌کننده خدمات ارتباط فضایی-زمینی شبکه Near Space Network ناسا، از جمله ارتباط مستقیم ماه با زمین، خبر داد. این انتخاب با اجرای موفق همه سفارش‌های احتمالی یکسان نیست.",
+              "en": "In December 2024 KSAT reported its selection as a NASA Near Space Network provider, including direct-to-Earth lunar communications. Selection does not establish completion of every potential task order.",
+              "ar": "في ديسمبر 2024 أعلنت KSAT اختيارها لتقديم خدمات الاتصال الفضائي الأرضي لشبكة NASA Near Space Network، بما فيها اتصالات القمر المباشرة مع الأرض. ولا يثبت الاختيار إنجاز جميع أوامر العمل المحتملة.",
+              "source_ids": [
+                "H2-d4a992212863"
               ]
             }
           ]
@@ -425,6 +440,13 @@
           "provenance_types": [
             "STAGE3_PRIMARY_SOURCE_IDENTITY_RECHECK"
           ]
+        },
+        {
+          "id": "H2-26f640eceee2",
+          "title": "Leaf Space — Argotec IRIDE first contact",
+          "url": "https://leaf.space/argotec-satellites-for-iride-constellation-make-first-contact-via-leaf-space-ground-stations-igniting-a-new-era-of-earth-observation-for-italy-and-europe/",
+          "checked_on": "2026-12-15",
+          "provenance": "official_web_index_2026-12-15"
         }
       ],
       "sections": [
@@ -539,6 +561,14 @@
                 "STAGE3-a1e2625d95d5"
               ],
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "در سال ۲۰۲۵، لیف اسپیس اعلام کرد نخستین ارتباط ماهواره‌های ساخت Argotec برای منظومه رصد زمین IRIDE از طریق شبکه زمینی این شرکت برقرار شد. این نمونه، نقش لیف اسپیس را در آغاز عملیات ماهواره‌های رصد زمین نشان می‌دهد.",
+              "en": "In 2025 Leaf Space reported first contact with Argotec-built satellites for the IRIDE Earth-observation constellation through its ground network. This illustrates its role in early spacecraft operations.",
+              "ar": "في 2025 أعلنت Leaf Space إقامة أول اتصال بأقمار Argotec التابعة لكوكبة IRIDE لرصد الأرض عبر شبكتها الأرضية. ويوضح ذلك دورها في بدء العمليات الفضائية.",
+              "source_ids": [
+                "H2-26f640eceee2"
+              ]
             }
           ]
         }
@@ -711,6 +741,13 @@
           "title": "Infostellar — Mitsubishi Electric acquisition announcement, 2 July 2026",
           "url": "https://www.infostellar.net/news/melco-acquires-infostellar",
           "checked_on": "2026-11-28"
+        },
+        {
+          "id": "H15-09-1",
+          "title": "University of Tokyo — academic origins of Infostellar, 22 October 2020",
+          "url": "https://www.u-tokyo.ac.jp/focus/en/features/z1304_00092.html",
+          "checked_on": "2026-12-15",
+          "review_scope": "university page text"
         }
       ],
       "sections": [
@@ -730,6 +767,21 @@
                 "NEW24-1cf55a8ecfc1"
               ],
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "در گزارش ۲۲ اکتبر ۲۰۲۰ دانشگاه توکیو، منشأ ایده شرکت به تجربه پژوهشی نائومی کوراهارا در دانشکده مهندسی این دانشگاه پیش از تأسیس شرکت نسبت داده شده است. او پیش‌تر در مؤسسه فناوری کیوشو در مقطع دکتری تحصیل کرده بود. این سابقه فردی با مالکیت دانشگاه بر شرکت یا قرارداد جاری آن تفاوت دارد.",
+              "en": "A University of Tokyo feature dated 22 October 2020 traces the business idea to Naomi Kurahara’s pre-incorporation research experience in the university’s engineering graduate school. She previously undertook doctoral studies at Kyushu Institute of Technology. This personal history does not establish university ownership or a current contract.",
+              "ar": "يرجع تقرير جامعة طوكيو المؤرخ 22 أكتوبر 2020 فكرة الشركة إلى خبرة ناومي كوراهارا البحثية في كلية الدراسات العليا للهندسة قبل تأسيسها. وكانت قد درست الدكتوراه في معهد كيوشو للتكنولوجيا. ولا يثبت هذا التاريخ الشخصي ملكية الجامعة للشركة أو وجود عقد حالي.",
+              "kind": "history",
+              "source_ids": [
+                "H15-09-1"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H15_PUBLIC_CIVIL_CONTEXT"
             }
           ]
         },
@@ -854,7 +906,7 @@
   {
     "id": "raspehr-gs-atlas-space-operations",
     "en": "ATLAS Space Operations",
-    "fa": "ATLAS Space Operations",
+    "fa": "اطلس اسپیس آپریشنز",
     "ar": "أطلس لعمليات الفضاء",
     "country": "United States",
     "country_fa": "ایالات متحده آمریکا",
@@ -1122,16 +1174,16 @@
         "ar": "ملف ثلاثي اللغة يستند إلى المصادر الرسمية المرتبطة. يمثل هذا السجل مزود الخدمة، لا ملكية جميع محطات الشبكة؛ وإحداثيات الشركة تقريبية على مستوى المقر أو الموقع المعلن."
       }
     },
-    "fa_d": "اطلس اسپیس آپریشنز ارائه‌دهنده آمریکایی نرم‌افزار مدیریت شبکه زمینی و خدمات ارتباطی ماهواره است. پلتفرم Freedom امکان دسترسی یکپارچه به شبکه‌ای فدره‌شده از آنتن‌های متعلق به ATLAS و شرکای ثالث را فراهم می‌کند. این شرکت را باید به‌عنوان ارائه‌دهنده خدمات و نرم‌افزار ثبت کرد، نه مالک تمام ایستگاه‌هایی که از طریق شبکه آن قابل دسترسی‌اند.",
-    "en_d": "ATLAS Space Operations is a US provider of ground-network software and managed satellite communications. Its Freedom platform gives customers unified access to a federated network of ATLAS-operated and third-party antennas. The provider record must not imply ownership of every station reachable through the network.",
-    "ar_d": "تُعد ATLAS Space Operations مزوداً أمريكياً لبرمجيات إدارة الشبكات الأرضية وخدمات اتصالات الأقمار. وتتيح منصة Freedom وصولاً موحداً إلى شبكة اتحادية تضم هوائيات تشغلها الشركة وشركاء من أطراف ثالثة. ولا ينبغي أن يوحي سجل المزود بملكية جميع المحطات المتاحة عبر الشبكة.",
+    "fa_d": "اطلس اسپیس آپریشنز ارائه‌دهنده آمریکایی نرم‌افزار مدیریت شبکه زمینی و خدمات ارتباطی ماهواره است. پلتفرم Freedom امکان دسترسی یکپارچه به شبکه‌ای فدره‌شده از آنتن‌های متعلق به ATLAS و شرکای ثالث را فراهم می‌کند. این شرکت را باید به‌عنوان ارائه‌دهنده خدمات و نرم‌افزار ثبت کرد، نه مالک تمام ایستگاه‌هایی که از طریق شبکه آن قابل دسترسی‌اند.\n\nطبق گزارش نهاد توسعه اقتصادی میشیگان، این شرکت در سال ۲۰۱۷ از مشاوره کسب‌وکار مرکز توسعه بنگاه‌های کوچک بهره گرفت. برنامه First Customer نیز پژوهش بازار را با مشارکت مدرسه کسب‌وکار دانشگاه میشیگان پشتیبانی کرد. این سابقه نمونه‌ای از حمایت از کارآفرینی است، نه تأیید توانمندی فنی.\nمنبع تکمیلی: https://www.michiganbusiness.org/reports-data/success-stories/atlas-space-operations/",
+    "en_d": "ATLAS Space Operations is a US provider of ground-network software and managed satellite communications. Its Freedom platform gives customers unified access to a federated network of ATLAS-operated and third-party antennas. The provider record must not imply ownership of every station reachable through the network.\n\nMichigan’s economic development agency reports that the company received small-business development advice in 2017. Its First Customer programme also supported market research with the University of Michigan business school. This illustrates entrepreneurship support rather than verification of technical capabilities.\nAdditional source: https://www.michiganbusiness.org/reports-data/success-stories/atlas-space-operations/",
+    "ar_d": "تُعد ATLAS Space Operations مزوداً أمريكياً لبرمجيات إدارة الشبكات الأرضية وخدمات اتصالات الأقمار. وتتيح منصة Freedom وصولاً موحداً إلى شبكة اتحادية تضم هوائيات تشغلها الشركة وشركاء من أطراف ثالثة. ولا ينبغي أن يوحي سجل المزود بملكية جميع المحطات المتاحة عبر الشبكة.\n\nتفيد هيئة التنمية الاقتصادية في ميشيغان بأن الشركة حصلت عام 2017 على استشارات لتطوير الأعمال الصغيرة. كما دعم برنامج First Customer أبحاث السوق بمشاركة كلية إدارة الأعمال بجامعة ميشيغان. ويبين ذلك دعم ريادة الأعمال لا إثبات القدرات التقنية.\nمصدر إضافي: https://www.michiganbusiness.org/reports-data/success-stories/atlas-space-operations/",
     "logo": "assets/img/orbita-logo/raspehr-gs-atlas-space-operations-mark.svg",
     "logo_kind": "orbita_editorial_nonofficial"
   },
   {
     "id": "raspehr-gs-rbc-signals",
     "en": "RBC Signals",
-    "fa": "RBC Signals",
+    "fa": "آر‌بی‌سی سیگنالز",
     "ar": "آر بي سي سيغنلز",
     "country": "United States",
     "country_fa": "ایالات متحده آمریکا",
@@ -1387,9 +1439,9 @@
         "ar": "ملف ثلاثي اللغة يستند إلى المصادر الرسمية المرتبطة. يمثل هذا السجل مزود الخدمة، لا ملكية جميع محطات الشبكة؛ وإحداثيات الشركة تقريبية على مستوى المقر أو الموقع المعلن."
       }
     },
-    "fa_d": "آر‌بی‌سی سیگنالز ارائه‌دهنده خدمات ایستگاه زمینی به‌صورت خدمت و تجمیع‌کننده ظرفیت شبکه‌های زمینی در سطح جهان است. این شرکت با ترکیب ایستگاه‌های متعلق به خود و اپراتورهای شریک، امکان زمان‌بندی گذر، تله‌متری و فرمان و دریافت داده محموله را عرضه می‌کند. فهرست مکان‌های شبکه نباید به‌عنوان فهرست دارایی‌های ملکی شرکت تفسیر شود.",
-    "en_d": "RBC Signals provides Ground Station as a Service and aggregates ground-network capacity worldwide. It combines company-owned stations with partner-operator infrastructure to provide pass scheduling, TT&C and payload downlink. Its network-location list must not be interpreted as a list of wholly owned assets.",
-    "ar_d": "تقدم RBC Signals خدمة المحطات الأرضية كخدمة وتجمع سعة الشبكات الأرضية عالمياً. وتمزج بين محطاتها والبنية التحتية لمشغلين شركاء لتوفير جدولة المرور والقياس والتحكم وتنزيل بيانات الحمولات. ولا ينبغي تفسير قائمة مواقع الشبكة على أنها قائمة أصول مملوكة بالكامل.",
+    "fa_d": "آر‌بی‌سی سیگنالز ارائه‌دهنده خدمات ایستگاه زمینی به‌صورت خدمت و تجمیع‌کننده ظرفیت شبکه‌های زمینی در سطح جهان است. این شرکت با ترکیب ایستگاه‌های متعلق به خود و اپراتورهای شریک، امکان زمان‌بندی گذر، تله‌متری و فرمان و دریافت داده محموله را عرضه می‌کند. فهرست مکان‌های شبکه نباید به‌عنوان فهرست دارایی‌های ملکی شرکت تفسیر شود.\n\nمعرفی رسمی RBC Signals نشان می‌دهد کریستوفر ریچینز، بنیان‌گذار آن، در رشته مهندسی برق در دانشگاه بریگم یانگ، فضانوردی در دانشگاه کالیفرنیای جنوبی و مدیریت کسب‌وکار در دانشگاه ویرجینیا تحصیل کرده است. این پیشینه چندرشته‌ای به شناخت منشأ کارآفرینی مجموعه کمک می‌کند؛ به خودی خود نشان‌دهنده توان عملیاتی یا مالکیت تجهیزات نیست.\nمنبع تکمیلی: https://rbcsignals.com/about/",
+    "en_d": "RBC Signals provides Ground Station as a Service and aggregates ground-network capacity worldwide. It combines company-owned stations with partner-operator infrastructure to provide pass scheduling, TT&C and payload downlink. Its network-location list must not be interpreted as a list of wholly owned assets.\n\nRBC Signals’ corporate biography identifies founder Christopher Richins’s education in electrical engineering at Brigham Young University, astronautics at the University of Southern California and business administration at the University of Virginia. This interdisciplinary background contextualises the company’s entrepreneurship; it does not establish operational capability or equipment ownership.\nAdditional source: https://rbcsignals.com/about/",
+    "ar_d": "تقدم RBC Signals خدمة المحطات الأرضية كخدمة وتجمع سعة الشبكات الأرضية عالمياً. وتمزج بين محطاتها والبنية التحتية لمشغلين شركاء لتوفير جدولة المرور والقياس والتحكم وتنزيل بيانات الحمولات. ولا ينبغي تفسير قائمة مواقع الشبكة على أنها قائمة أصول مملوكة بالكامل.\n\nتشير السيرة الرسمية لشركة RBC Signals إلى أن مؤسسها كريستوفر ريتشينز درس الهندسة الكهربائية في جامعة بريغهام يونغ، والملاحة الفضائية في جامعة جنوب كاليفورنيا، وإدارة الأعمال في جامعة فيرجينيا. توضح هذه الخلفية متعددة التخصصات سياق ريادة الأعمال لدى الشركة، ولا تثبت قدرتها التشغيلية أو ملكية المعدات.\nمصدر إضافي: https://rbcsignals.com/about/",
     "logo": "assets/img/orbita-logo/raspehr-gs-rbc-signals-mark.svg",
     "logo_kind": "orbita_editorial_nonofficial"
   },
@@ -1447,6 +1499,13 @@
           "title": "AWS Ground Station API ListGroundStation",
           "url": "https://docs.aws.amazon.com/ground-station/latest/APIReference/API_ListGroundStations.html",
           "checked_on": "2026-11-28"
+        },
+        {
+          "id": "H2-8ec58ee13a76",
+          "title": "AWS — Ground Station data processing",
+          "url": "https://docs.aws.amazon.com/ground-station/latest/ug/getting-started.next-steps.html",
+          "checked_on": "2026-12-15",
+          "provenance": "official_web_index_2026-12-15"
         }
       ],
       "sections": [
@@ -1505,6 +1564,14 @@
                 "aws_locations"
               ],
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "در زنجیره پردازش داده، سرویس می‌تواند داده فرکانس میانی دیجیتال یا داده دمدوله و رمزگشایی‌شده را در اختیار مشتری بگذارد؛ پردازش نهایی به کاربرد مأموریت وابسته است. مستندات AWS نمونه پردازش خودکار داده رصد زمین با تحویل داده به S3 را معرفی می‌کنند.",
+              "en": "The service can deliver digital intermediate-frequency data or demodulated and decoded data, with downstream processing determined by the mission application. AWS documents an automated Earth-observation example using S3 delivery.",
+              "ar": "يمكن للخدمة تسليم بيانات التردد الوسيط الرقمية أو البيانات بعد إزالة التضمين وفك الترميز، فيما تعتمد المعالجة اللاحقة على تطبيق المهمة. وتوثق AWS مثالاً لمعالجة رصد الأرض آلياً باستخدام التسليم إلى S3.",
+              "source_ids": [
+                "H2-8ec58ee13a76"
+              ]
             }
           ]
         },
@@ -1904,16 +1971,16 @@
         "ar": "ملف ثلاثي اللغة يستند إلى المصادر الرسمية المرتبطة. يمثل هذا السجل مزود الخدمة، لا ملكية جميع محطات الشبكة؛ وإحداثيات الشركة تقريبية على مستوى المقر أو الموقع المعلن."
       }
     },
-    "fa_d": "Viasat Real-Time Earth خدمت شبکه زمینی مدیریت‌شده ویاسات برای ارتباط با ماهواره‌های مدار پایین، میانی و زمین‌آهنگ است. صفحه رسمی ده موقعیت آنتنی را با اندازه آنتن، مختصات و باندهای فرکانسی معرفی می‌کند. انتشار یک موقعیت توسط ویاسات به‌تنهایی مالکیت اختصاصی آن سایت را ثابت نمی‌کند و چند محل نیازمند تطبیق با اپراتور میزبان هستند.",
-    "en_d": "Viasat Real-Time Earth is Viasat’s managed ground-network service for LEO, MEO and GEO satellite communications. Its official page lists ten antenna locations with sizes, coordinates and frequency bands. A site being listed by Viasat does not by itself prove exclusive ownership; several locations require host-operator reconciliation.",
-    "ar_d": "Viasat Real-Time Earth خدمة الشبكة الأرضية المُدارة من Viasat للاتصال بأقمار LEO وMEO وGEO. وتعرض الصفحة الرسمية عشرة مواقع للهوائيات مع أحجامها وإحداثياتها ونطاقاتها الترددية. ولا يثبت إدراج موقع بواسطة Viasat ملكيته الحصرية؛ إذ تتطلب عدة مواقع مطابقة مع المشغل المضيف.",
+    "fa_d": "Viasat Real-Time Earth خدمت شبکه زمینی مدیریت‌شده ویاسات برای ارتباط با ماهواره‌های مدار پایین، میانی و زمین‌آهنگ است. صفحه رسمی ده موقعیت آنتنی را با اندازه آنتن، مختصات و باندهای فرکانسی معرفی می‌کند. انتشار یک موقعیت توسط ویاسات به‌تنهایی مالکیت اختصاصی آن سایت را ثابت نمی‌کند و چند محل نیازمند تطبیق با اپراتور میزبان هستند.\n\nبرنامه آموزشی Space for Good شرکت ویاسات در سال ۲۰۲۵ دامنه بین‌المللی خود را گسترش داد و از طریق تعامل با مدارس و متخصصان به آشنایی دانش‌آموزان با فرصت‌های شغلی علوم و فناوری کمک کرد. این برنامه متعلق به شرکت مادر است و فعالیت اختصاصی سرویس Real-Time Earth محسوب نمی‌شود.\nمنبع تکمیلی: https://www.viasat.com/about/sustainability-impact/corporate-giving/stem/",
+    "en_d": "Viasat Real-Time Earth is Viasat’s managed ground-network service for LEO, MEO and GEO satellite communications. Its official page lists ten antenna locations with sizes, coordinates and frequency bands. A site being listed by Viasat does not by itself prove exclusive ownership; several locations require host-operator reconciliation.\n\nViasat expanded its Space for Good education programme internationally in 2025, engaging schools and industry professionals to introduce students to science and technology careers. This is a parent-company initiative, not an activity specific to Real-Time Earth.\nAdditional source: https://www.viasat.com/about/sustainability-impact/corporate-giving/stem/",
+    "ar_d": "Viasat Real-Time Earth خدمة الشبكة الأرضية المُدارة من Viasat للاتصال بأقمار LEO وMEO وGEO. وتعرض الصفحة الرسمية عشرة مواقع للهوائيات مع أحجامها وإحداثياتها ونطاقاتها الترددية. ولا يثبت إدراج موقع بواسطة Viasat ملكيته الحصرية؛ إذ تتطلب عدة مواقع مطابقة مع المشغل المضيف.\n\nوسعت فياسات برنامجها التعليمي Space for Good دولياً عام 2025، وتواصلت مع المدارس والمتخصصين لتعريف الطلاب بالمهن العلمية والتقنية. وتخص المبادرة الشركة الأم وليست نشاطاً خاصاً بخدمة Real-Time Earth.\nمصدر إضافي: https://www.viasat.com/about/sustainability-impact/corporate-giving/stem/",
     "logo": "assets/img/orbita-logo/raspehr-gs-viasat-real-time-earth-mark.svg",
     "logo_kind": "orbita_editorial_nonofficial"
   },
   {
     "id": "raspehr-gs-ssc-space",
     "en": "SSC Space AB",
-    "fa": "SSC Space AB",
+    "fa": "شرکت فضایی اس‌اس‌سی",
     "ar": "شركة SSC Space",
     "country": "Sweden",
     "country_fa": "سوئد",
@@ -1964,6 +2031,13 @@
           "title": "SSC Space — Company overview",
           "url": "https://sscspace.com/about/the-company/ssc-space-at-a-glance/",
           "checked_on": "2026-11-28"
+        },
+        {
+          "id": "H4-127a50c67e69",
+          "title": "NASA Near Space Network Complexes",
+          "url": "https://www.nasa.gov/technology/space-comms/near-space-network-complexes/",
+          "checked_on": "2026-12-15",
+          "provenance": "inherited FAST-F-033; prior indexed review; not independently rechecked in H4"
         }
       ],
       "sections": [
@@ -2085,6 +2159,14 @@
                 "ssc_contact"
               ],
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "ناسا شبکه SSC را در فهرست ایستگاه‌های تجاری همکار Near Space Network معرفی می‌کند و سایت‌هایی در کیرونا، سانتیاگو، دونگارا و ساوت پوینت را نام می‌برد.",
+              "en": "NASA lists SSC within the commercial ground stations supporting the Near Space Network and names sites at Kiruna, Santiago, Dongara and South Point.",
+              "ar": "تدرج ناسا شبكة SSC ضمن المحطات الأرضية التجارية الداعمة لشبكة Near Space Network، وتذكر مواقع في كيرونا وسانتياغو ودونغارا وساوث بوينت.",
+              "source_ids": [
+                "H4-127a50c67e69"
+              ]
             }
           ]
         }
@@ -2227,6 +2309,20 @@
           "title": "Spaceit — Services and MCS",
           "url": "https://spaceit.eu/",
           "checked_on": "2026-11-28"
+        },
+        {
+          "id": "H6-11-1",
+          "title": "ESA OPS-SAT Space Lab — ORIOLE",
+          "url": "https://tmviewer.opssat.esa.int/missions/oriole",
+          "checked_on": "2026-12-15",
+          "review_scope": "official web search excerpt"
+        },
+        {
+          "id": "H6-11-2",
+          "title": "Official supporting reference — www.sim-ops.opssat.esa.int",
+          "url": "https://www.sim-ops.opssat.esa.int/missions",
+          "checked_on": "2026-12-15",
+          "review_scope": "official web search excerpt"
         }
       ],
       "sections": [
@@ -2350,6 +2446,22 @@
                 "spaceit_company"
               ],
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "ESA در معرفی OPS-SAT ORIOLE، شرکت Spaceit را در کنار C3S مجارستان و Golbriak Space استونی به‌عنوان همکار پروژه معرفی می‌کند. پروژه برای نمایش فناوری ارتباط نوری و تصویربرداری فروسرخ تعریف شده و در فهرست مأموریت‌های در حال توسعه قرار دارد؛ سابقه پرواز موفق از آن استنباط نمی‌شود.",
+              "en": "ESA identifies Spaceit, Hungary's C3S and Estonia's Golbriak Space as collaborators in OPS-SAT ORIOLE, a project for optical communications and thermal infrared imaging demonstration. It is listed as in development; this does not establish successful flight heritage.",
+              "ar": "تعرّف وكالة الفضاء الأوروبية Spaceit وشركة C3S المجرية وGolbriak Space الإستونية كشركاء في OPS-SAT ORIOLE، وهو مشروع لعرض تقنيات الاتصالات البصرية والتصوير الحراري بالأشعة تحت الحمراء. ويُدرج ضمن المهام قيد التطوير، لا كسابقة طيران ناجح.",
+              "source_ids": [
+                "H6-11-1",
+                "H6-11-2"
+              ],
+              "kind": "technical",
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "localization": "H6_FACTUAL_FA_EN_AR"
             }
           ]
         }
@@ -2486,6 +2598,13 @@
           "title": "Italian Ministry of Foreign Affairs — Fucino visit",
           "url": "https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2025/07/il-vice-ministro-cirielli-visita-il-centro-spaziale-del-fucino/",
           "checked_on": "2026-11-28"
+        },
+        {
+          "id": "H6-10-1",
+          "title": "ESA — Moonlight programme kicks off",
+          "url": "https://resilience.esa.int/archives/news/esas-moonlight-programme-kicks-off-its-journey-moon",
+          "checked_on": "2026-12-15",
+          "review_scope": "official web search excerpt"
         }
       ],
       "sections": [
@@ -2609,6 +2728,21 @@
                 "telespazio_gov"
               ],
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "در قرارداد ۱۵ اکتبر ۲۰۲۴ برنامه Moonlight آژانس فضایی اروپا، Telespazio مسئول کنسرسیوم سامانه ارتباط و ناوبری قمری شد؛ کنسرسیوم Lunar Pathfinder به رهبری SSTL جداگانه است. قرارداد توسعه با شروع بهره‌برداری تجاری کامل یکسان نیست.",
+              "en": "Under ESA's Moonlight contract signed on 15 October 2024, Telespazio leads the lunar communications and navigation system consortium, distinct from the SSTL-led Lunar Pathfinder consortium. A development contract does not establish full commercial operation.",
+              "ar": "بموجب عقد برنامج Moonlight التابع لوكالة الفضاء الأوروبية والموقع في 15 أكتوبر 2024، تقود Telespazio ائتلاف نظام الاتصالات والملاحة القمرية، وهو منفصل عن ائتلاف Lunar Pathfinder بقيادة SSTL. ولا يعني عقد التطوير بدء التشغيل التجاري الكامل.",
+              "source_ids": [
+                "H6-10-1"
+              ],
+              "kind": "technical",
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "localization": "H6_FACTUAL_FA_EN_AR"
             }
           ]
         }
@@ -2760,6 +2894,13 @@
           "title": "Intuitive Machines 8-K — Goonhilly acquisition completed 3 August 2026",
           "url": "https://www.sec.gov/Archives/edgar/data/1844452/000119312526330778/d323986d8k.htm",
           "checked_on": "2026-11-28"
+        },
+        {
+          "id": "H2-c14d0db5db97",
+          "title": "Goonhilly — Deep Space Missions",
+          "url": "https://www.goonhilly.org/missions",
+          "checked_on": "2026-12-15",
+          "provenance": "official_web_index_2026-12-15"
         }
       ],
       "sections": [
@@ -2896,6 +3037,14 @@
                 "go_deep"
               ],
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "به گزارش شرکت، گون‌هیْلی در مسیر سفر فرودگر RESILIENCE شرکت ispace به ماه، به‌عنوان بخشی از شبکه گسترش‌یافته ESTRACK آژانس فضایی اروپا خدمات ارتباطی ارائه کرد. پشتیبانی ارتباطی به‌معنی موفقیت فرودگر در فرود نیست.",
+              "en": "Goonhilly reports providing communications support during ispace’s RESILIENCE lander journey to the Moon as part of ESA’s extended ESTRACK network. Communications support does not establish a successful landing.",
+              "ar": "تذكر Goonhilly أنها قدمت دعماً للاتصالات خلال رحلة مركبة RESILIENCE التابعة لـ ispace إلى القمر ضمن شبكة ESTRACK الموسعة التابعة لـ ESA. ولا يعني دعم الاتصالات نجاح الهبوط.",
+              "source_ids": [
+                "H2-c14d0db5db97"
+              ]
             }
           ]
         }
@@ -3035,6 +3184,13 @@
           "title": "Spaceopal — Imprint",
           "url": "https://spaceopal.com/imprint/",
           "checked_on": "2026-11-28"
+        },
+        {
+          "id": "H6-09-1",
+          "title": "Spaceopal — Galileo High Accuracy Service launch",
+          "url": "https://spaceopal.com/has_launch-2/",
+          "checked_on": "2026-12-15",
+          "review_scope": "official web search excerpt"
         }
       ],
       "sections": [
@@ -3157,6 +3313,21 @@
                 "spaceopal_about"
               ],
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "در اعلام آغاز سرویس دقت بالای گالیله در ۲۴ ژانویه ۲۰۲۳، Spaceopal نقش خود را در آماده‌سازی عملیات مرکز خدمات گالیله، بازبینی سامانه و اعتبارسنجی گیرنده کاربر گزارش کرد. این نقش نمونه مشارکت در ارائه خدمت ناوبری غیرنظامی است، نه ساخت ماهواره‌های گالیله.",
+              "en": "For the Galileo High Accuracy Service declaration on 24 January 2023, Spaceopal reported preparing Galileo Service Centre operations and contributing to system reviews and user-terminal validation. This is a civil navigation-service contribution, not manufacture of Galileo satellites.",
+              "ar": "عند إعلان بدء خدمة غاليليو عالية الدقة في 24 يناير 2023، أفادت Spaceopal بمساهمتها في إعداد عمليات مركز خدمات غاليليو ومراجعة النظام والتحقق من طرفية المستخدم. ويمثل ذلك مساهمة في خدمة الملاحة المدنية، لا تصنيع أقمار غاليليو.",
+              "source_ids": [
+                "H6-09-1"
+              ],
+              "kind": "technical",
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "localization": "H6_FACTUAL_FA_EN_AR"
             }
           ]
         }

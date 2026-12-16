@@ -19,8 +19,8 @@
       "CubeStar Star Tracker",
       "CubeTorquer Magnetorquers"
     ],
-    "en_d": "World-leading maker of attitude determination and control systems for small satellites. A Stellenbosch University spin-off with 470+ missions and 6,500+ components in orbit.",
-    "fa_d": "پیشتاز جهانی سامانه‌های تعیین و کنترل وضعیت برای ماهواره‌های کوچک. زادهٔ دانشگاه استلن‌بوش. بیش از ۴۷۰ مأموریت و ۶۵۰۰ قطعه در مدار.",
+    "en_d": "World-leading maker of attitude determination and control systems for small satellites. A Stellenbosch University spin-off with 470+ missions and 6,500+ components in orbit.\n\nStellenbosch University reported on 21 March 2024, citing CubeSpace's founder, that the firm's products contributed to the control system of a UAE lunar rover. The lander carrying it crashed; the case illustrates participation in the project's hardware supply chain, not successful rover operations on the Moon.\nAdditional source: https://www.su.ac.za/en/innovus/node/22354",
+    "fa_d": "پیشتاز جهانی سامانه‌های تعیین و کنترل وضعیت برای ماهواره‌های کوچک. زادهٔ دانشگاه استلن‌بوش. بیش از ۴۷۰ مأموریت و ۶۵۰۰ قطعه در مدار.\n\nدانشگاه استلنبوش در ۲۱ مارس ۲۰۲۴ به نقل از بنیان‌گذار کیوب‌اسپیس گزارش داد که محصولات شرکت در توسعه سامانه کنترلی ماه‌نورد امارات متحده عربی به‌کار رفته بودند. فرودگر حامل ماه‌نورد سقوط کرد؛ بنابراین این نمونه نشان‌دهنده مشارکت در زنجیره تأمین سخت‌افزار پروژه است، نه مأموریت موفق ماه‌نورد روی سطح ماه.\nمنبع تکمیلی: https://www.su.ac.za/en/innovus/node/22354",
     "future_plans_fa": [
       "ادغام ردیاب ستارهٔ آریگای سدرن در بسته‌ها برای دقت اشاره‌گری بالاتر",
       "گسترش دامنه به ماهواره‌های تا حدود ۱ تن",
@@ -215,7 +215,7 @@
       }
     ],
     "ar": "أنظمة الأقمار الصناعية CubeSpace",
-    "ar_d": "شركة رائدة عالمياً في تصنيع أنظمة تحديد الوضع والتحكم فيه للأقمار الصغيرة. انبثقت عن جامعة ستيلينبوش، وشملت تجهيزاتها أكثر من 470 مهمة وأكثر من 6,500 مكوّن في المدار.",
+    "ar_d": "شركة رائدة عالمياً في تصنيع أنظمة تحديد الوضع والتحكم فيه للأقمار الصغيرة. انبثقت عن جامعة ستيلينبوش، وشملت تجهيزاتها أكثر من 470 مهمة وأكثر من 6,500 مكوّن في المدار.\n\nذكرت جامعة ستيلينبوش في 21 مارس 2024 نقلا عن مؤسس كيوب سبيس أن منتجات الشركة ساهمت في منظومة التحكم لمركبة جوالة قمرية إماراتية. وتحطمت مركبة الهبوط الحاملة لها؛ لذا يوضح المثال المشاركة في سلسلة توريد العتاد للمشروع، وليس نجاح تشغيل الجوالة على سطح القمر.\nمصدر إضافي: https://www.su.ac.za/en/innovus/node/22354",
     "specialty_ar": "أنظمة تحديد الوضع والتحكم فيه للأقمار من كتلة 1 kg إلى نحو 1 ton",
     "flagship_product_ar": "نظام CubeADCS للتحكم بالوضع، الجيل الثاني",
     "flagship_product_app_ar": "تحكم كامل بوضع القمر في وحدة واحدة؛ سُلّم أكثر من 500 نظام للأقمار النانوية والمصغّرة.",
@@ -905,6 +905,14 @@
               "source_ids": [
                 "bct_products"
               ]
+            },
+            {
+              "fa": "در کنار ردیاب ستاره‌ای و چرخ عکس‌العملی، سبد قطعات فضایی این شرکت شامل ژیروسکوپ کنترل گشتاور (CMG) و راهکارهای سامانه توان نیز هست؛ این دسته‌ها باید از باس کامل ماهواره متمایز شوند.",
+              "en": "Beyond star trackers and reaction wheels, its component portfolio includes control-moment gyroscopes (CMGs) and spacecraft power capabilities; these product classes are distinct from complete satellite buses.",
+              "ar": "إلى جانب متتبعات النجوم وعجلات رد الفعل، تشمل محفظة المكونات جيروسكوبات عزم التحكم (CMG) وحلول القدرة للمركبات الفضائية؛ وهي فئات مختلفة عن منصات الأقمار الكاملة.",
+              "source_ids": [
+                "bct_products"
+              ]
             }
           ]
         },
@@ -1134,6 +1142,13 @@
           "title": "NASA 2026 State of the Art: Small Satellite Power Systems",
           "url": "https://www.nasa.gov/wp-content/uploads/2026/05/3-soa-power-2026-final.pdf?emrc=6acb83430f0d8",
           "checked_on": "2026-11-13"
+        },
+        {
+          "id": "H3-896c2952dd32",
+          "title": "DHV — Kyutech VERTECS collaboration",
+          "url": "https://dhvtechnology.com/news/dhv-technology-kyutech-jaxa/",
+          "checked_on": "2026-12-15",
+          "provenance": "official public page indexed excerpt reviewed 2026-12-15"
         }
       ],
       "sections": [
@@ -1242,6 +1257,14 @@
               },
               "source_ids": [
                 "dhv_nasa_power"
+              ]
+            },
+            {
+              "fa": "سازنده از همکاری مستقیم با مؤسسه فناوری کیوشو (Kyutech) در مأموریت VERTECS و تأمین آرایه خورشیدی بازشونده آن خبر داده است. همکاری پیشین در AOBA-VELOX IV نیز با تأمین آرایه‌ها برای دانشگاه NTU سنگاپور انجام شد؛ این دو نمونه به مأموریت‌های مشخص دانشگاهی مربوط‌اند.",
+              "en": "DHV reports direct collaboration with Kyushu Institute of Technology (Kyutech) on VERTECS and supply of its deployable solar array. It also records earlier array supply to Singapore’s NTU for AOBA-VELOX IV; these are named university mission examples.",
+              "ar": "أعلنت DHV تعاونها المباشر مع معهد كيوشو للتكنولوجيا (Kyutech) في مهمة VERTECS وتوريد مصفوفة شمسية قابلة للنشر لها. كما سجلت توريد مصفوفات سابقاً إلى NTU في سنغافورة لمهمة AOBA-VELOX IV؛ وهما مثالان لمهمات جامعية محددة.",
+              "source_ids": [
+                "H3-896c2952dd32"
               ]
             }
           ]
@@ -1379,9 +1402,9 @@
     "lon": 139.3158,
     "coordinate_precision": "approximate_city_center",
     "site": "https://addnics.co.jp/",
-    "en_d": "Founded in March 1998 and based in Hachioji, Tokyo, ADDNICS develops digitally processed radio and TT&C equipment for small satellites. Its inclusion in the 2025 Japanese space-parts catalogue does not establish flight heritage for every model; it is not a complete satellite-bus manufacturer.",
-    "fa_d": "شرکت ژاپنی ADDNICS با نام حقوقی ژاپنی «株式会社アドニクス» در مارس ۱۹۹۸ تأسیس شده و دفتر آن در هاچی‌اوجی توکیو است. طبق معرفی رسمی، حوزه اصلی فعالیت، طراحی سامانه‌های رادیویی با پردازش سیگنال دیجیتال برای ماهواره‌های کوچک است؛ نه ساخت یک باس ماهواره کامل.",
-    "ar_d": "تأسست ADDNICS في مارس 1998 ويقع مقرها في هاتشيوجي بطوكيو، وهي تطور معدات الراديو والقياس والتحكم والاتصالات للأقمار الصغيرة باستخدام معالجة الإشارات الرقمية. إن إدراجها في دليل المكونات الفضائية الياباني لعام 2025 لا يثبت التراث المداري لجميع طرازاتها، وليست مصنّعاً لحافلة قمر صناعي متكاملة.",
+    "en_d": "Founded in March 1998 and based in Hachioji, Tokyo, ADDNICS develops digitally processed radio and TT&C equipment for small satellites. Its inclusion in the 2025 Japanese space-parts catalogue does not establish flight heritage for every model; it is not a complete satellite-bus manufacturer.\n\nThe Nihon University NEXUS student project acknowledges ADDNICS among its development collaborators. The page does not specify the company’s exact contribution or establish delivery of a particular product.\nAdditional source: https://stage.tksc.jaxa.jp/taurus/students/nexus/E4_SpecialThanks.html",
+    "fa_d": "شرکت ژاپنی ADDNICS با نام حقوقی ژاپنی «株式会社アドニクス» در مارس ۱۹۹۸ تأسیس شده و دفتر آن در هاچی‌اوجی توکیو است. طبق معرفی رسمی، حوزه اصلی فعالیت، طراحی سامانه‌های رادیویی با پردازش سیگنال دیجیتال برای ماهواره‌های کوچک است؛ نه ساخت یک باس ماهواره کامل.\n\nصفحه قدردانی پروژه دانشجویی NEXUS دانشگاه نیهون، نام ADDNICS را در میان همکاران توسعه پروژه ثبت کرده است. نوع دقیق مشارکت شرکت در این صفحه مشخص نشده و نباید آن را به عنوان تأیید تحویل محصول معین تلقی کرد.\nمنبع تکمیلی: https://stage.tksc.jaxa.jp/taurus/students/nexus/E4_SpecialThanks.html",
+    "ar_d": "تأسست ADDNICS في مارس 1998 ويقع مقرها في هاتشيوجي بطوكيو، وهي تطور معدات الراديو والقياس والتحكم والاتصالات للأقمار الصغيرة باستخدام معالجة الإشارات الرقمية. إن إدراجها في دليل المكونات الفضائية الياباني لعام 2025 لا يثبت التراث المداري لجميع طرازاتها، وليست مصنّعاً لحافلة قمر صناعي متكاملة.\n\nتذكر صفحة الشكر الخاصة بمشروع NEXUS الطلابي في جامعة نيهون شركة ADDNICS ضمن الجهات المتعاونة في تطوير المشروع، دون تحديد مساهمتها الدقيقة أو إثبات تسليم منتج بعينه.\nمصدر إضافي: https://stage.tksc.jaxa.jp/taurus/students/nexus/E4_SpecialThanks.html",
     "org_type_fa": "سازنده قطعات و زیرسامانه‌های فضایی",
     "org_type_en": "Space components and subsystems",
     "org_type_ar": "مصنّع مكونات وأنظمة فرعية فضائية",
@@ -1807,9 +1830,9 @@
     "lon": 139.559,
     "coordinate_precision": "approximate_city_center",
     "site": "https://altek.jp/",
-    "en_d": "Alouette Technology Inc. was founded on 29 June 2007 and is based in Mitaka, Tokyo. It designs synthetic-aperture radar, radar image processing and microwave subsystems for airborne and proposed space applications; manufacturer-reported in-house design percentages are not independently audited.",
-    "fa_d": "نام رسمی انگلیسی شرکت «Alouette Technology Inc.» است؛ دفتر آن در میتاکا توکیو قرار دارد و طبق صفحه رسمی در ۲۹ ژوئن ۲۰۰۷ تأسیس شده است. این شرکت بر طراحی رادار دهانه ترکیبی SAR، پردازش تصویر و زیرسامانه‌های مایکروویو متمرکز است.",
-    "ar_d": "تأسست Alouette Technology Inc. في 29 يونيو 2007 ومقرها ميتاكا بطوكيو. تصمم الرادار ذي الفتحة الاصطناعية ومعالجة الصور الرادارية والأنظمة الفرعية للموجات الدقيقة للتطبيقات الجوية والفضائية المقترحة؛ ونسب التصميم الداخلي التي تذكرها الشركة غير مدققة بصورة مستقلة.",
+    "en_d": "Alouette Technology Inc. was founded on 29 June 2007 and is based in Mitaka, Tokyo. It designs synthetic-aperture radar, radar image processing and microwave subsystems for airborne and proposed space applications; manufacturer-reported in-house design percentages are not independently audited.\n\nThe corporate profile records a Tokyo venture technology encouragement award in 2013. This is an example of recognition for technological entrepreneurship, not evidence of successful orbital performance.\nAdditional source: https://altek.jp/profile/",
+    "fa_d": "نام رسمی انگلیسی شرکت «Alouette Technology Inc.» است؛ دفتر آن در میتاکا توکیو قرار دارد و طبق صفحه رسمی در ۲۹ ژوئن ۲۰۰۷ تأسیس شده است. این شرکت بر طراحی رادار دهانه ترکیبی SAR، پردازش تصویر و زیرسامانه‌های مایکروویو متمرکز است.\n\nدر تاریخچه رسمی شرکت، دریافت جایزه تشویقی فناوری نوآورانه توکیو در سال ۲۰۱۳ ثبت شده است. این تقدیر نمونه‌ای از سابقه کارآفرینی فناورانه شرکت است و به‌تنهایی سابقه موفقیت مداری محصولات آن را اثبات نمی‌کند.\nمنبع تکمیلی: https://altek.jp/profile/",
+    "ar_d": "تأسست Alouette Technology Inc. في 29 يونيو 2007 ومقرها ميتاكا بطوكيو. تصمم الرادار ذي الفتحة الاصطناعية ومعالجة الصور الرادارية والأنظمة الفرعية للموجات الدقيقة للتطبيقات الجوية والفضائية المقترحة؛ ونسب التصميم الداخلي التي تذكرها الشركة غير مدققة بصورة مستقلة.\n\nيسجل التعريف الرسمي بالشركة حصولها على جائزة تشجيعية لتكنولوجيا الشركات الناشئة في طوكيو عام 2013. ويعكس ذلك تقديراً لريادة الأعمال التقنية، ولا يثبت نجاح منتجاتها في المدار.\nمصدر إضافي: https://altek.jp/profile/",
     "org_type_fa": "سازنده قطعات و زیرسامانه‌های فضایی",
     "org_type_en": "Space components and subsystems",
     "org_type_ar": "مصنّع مكونات وأنظمة فرعية فضائية",
@@ -2251,6 +2274,13 @@
           ],
           "id": "SRC-a378677cfcc4",
           "title": "arkedgespace.com — en/products-services"
+        },
+        {
+          "id": "H10-01-1",
+          "title": "ArkEdge Space — Ryukoku University agreement",
+          "url": "https://arkedgespace.com/en/news/2026-04-08_ryukoku",
+          "checked_on": "2026-12-15",
+          "review_scope": "official indexed excerpt"
         }
       ],
       "sections": [
@@ -2503,6 +2533,21 @@
                 "fa"
               ],
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+            },
+            {
+              "fa": "در ۸ آوریل ۲۰۲۶، شرکت از امضای توافق جامع همکاری با دانشگاه ریوکوکو خبر داد. هدف اعلام‌شده، آموزش، پرورش نیروی انسانی و همکاری دانشگاه و صنعت در حوزه فناوری ماهواره‌ای است؛ توافق به‌تنهایی گواه اجرای پروژه مشترک مشخص نیست.",
+              "en": "On 8 April 2026 the company announced a comprehensive agreement with Ryukoku University for education, talent development and university–industry cooperation in satellite technology. The agreement does not itself establish completion of a specific joint project.",
+              "ar": "في 8 أبريل 2026 أعلنت الشركة اتفاق تعاون شامل مع جامعة ريوكوكو للتعليم وتنمية الكفاءات والتعاون بين الجامعة والصناعة في تكنولوجيا الأقمار الصناعية. ولا يثبت الاتفاق وحده إنجاز مشروع مشترك محدد.",
+              "kind": "operations",
+              "source_ids": [
+                "H10-01-1"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H10_PUBLIC_CIVIL_SCIENCE"
             }
           ]
         },
@@ -2605,9 +2650,9 @@
     "lon": 135.7681,
     "coordinate_precision": "approximate_city_center",
     "site": "https://arumotech.co.jp/",
-    "en_d": "ArumoTech is presented at a 2025 Japanese microwave-industry exhibition with a Kyoto address. Its work covers RF and millimetre-wave components, design and testing; incorporation year and current registered legal form are not independently established.",
-    "fa_d": "شرکت ArumoTech با نشانی نمایشگاهی در شهر کیوتو ژاپن در فهرست نمایشگاه تخصصی Microwave Workshops and Exhibition سال ۲۰۲۵ معرفی شده است. حوزه فعالیت معرفی‌شده شامل اجزای مایکروویو و میلی‌متری، ماژول‌های RF و خدمات طراحی و آزمون فرکانس بالا است؛ برای سال تأسیس و شکل حقوقی هنوز سند رسمی مستقیم بررسی نشده است.",
-    "ar_d": "تظهر ArumoTech في معرض ياباني متخصص بالموجات الدقيقة لعام 2025 بعنوان في كيوتو. يشمل نشاطها مكونات الترددات الراديوية والموجات المليمترية والتصميم والاختبار؛ ولم يُثبت بصورة مستقلة تاريخ تأسيسها وشكلها القانوني المسجل الحالي.",
+    "en_d": "ArumoTech is presented at a 2025 Japanese microwave-industry exhibition with a Kyoto address. Its work covers RF and millimetre-wave components, design and testing; incorporation year and current registered legal form are not independently established.\n\nArumotech also appears in the official MWE 2026 exhibitor directory. This provides a new record of the name on the event's exhibitor list following the 2025 edition, but does not by itself prove physical attendance, legal registration or product sales.\nAdditional source: https://apmc-mwe.org/mwe2026/kigyo/en_index.html",
+    "fa_d": "شرکت ArumoTech با نشانی نمایشگاهی در شهر کیوتو ژاپن در فهرست نمایشگاه تخصصی Microwave Workshops and Exhibition سال ۲۰۲۵ معرفی شده است. حوزه فعالیت معرفی‌شده شامل اجزای مایکروویو و میلی‌متری، ماژول‌های RF و خدمات طراحی و آزمون فرکانس بالا است؛ برای سال تأسیس و شکل حقوقی هنوز سند رسمی مستقیم بررسی نشده است.\n\nنام Arumotech در فهرست رسمی غرفه‌داران نمایشگاه تخصصی MWE 2026 نیز درج شده است. این شاهد تازه، تداوم حضور نام تجاری در فهرست این رویداد پس از دوره ۲۰۲۵ را مستند می‌کند، اما به‌تنهایی حضور فیزیکی، ثبت حقوقی شرکت یا فروش محصول را اثبات نمی‌کند.\nمنبع تکمیلی: https://apmc-mwe.org/mwe2026/kigyo/en_index.html",
+    "ar_d": "تظهر ArumoTech في معرض ياباني متخصص بالموجات الدقيقة لعام 2025 بعنوان في كيوتو. يشمل نشاطها مكونات الترددات الراديوية والموجات المليمترية والتصميم والاختبار؛ ولم يُثبت بصورة مستقلة تاريخ تأسيسها وشكلها القانوني المسجل الحالي.\n\nورد اسم Arumotech أيضا في الدليل الرسمي للعارضين في MWE 2026. وهذا يوثق استمرار ورود الاسم في قائمة المعرض بعد دورة 2025، لكنه لا يثبت وحده الحضور الفعلي أو التسجيل القانوني أو بيع المنتجات.\nمصدر إضافي: https://apmc-mwe.org/mwe2026/kigyo/en_index.html",
     "org_type_fa": "سازنده قطعات و زیرسامانه‌های فضایی",
     "org_type_en": "Space components and subsystems",
     "org_type_ar": "مصنّع مكونات وأنظمة فرعية فضائية",
@@ -2921,9 +2966,9 @@
     "lon": 135.1955,
     "coordinate_precision": "approximate_city_center",
     "site": "https://www.astrex-space.com/en/",
-    "en_d": "AstreX Inc. is a Kobe-based Japanese company founded in October 2024, reporting capital of ¥30 million. It develops satellite battery assemblies, power-control/distribution electronics and mechanical design; its team's technical roots from 2009 are distinct from the legal company's history.",
-    "fa_d": "AstreX Inc. یک شرکت ژاپنی با مقر کوبه است که طبق مشخصات رسمی در اکتبر ۲۰۲۴ تشکیل شد و سرمایه ثبت‌شده اعلامی آن ۳۰ میلیون ین است. حوزه تخصصی آن طراحی واحدهای کنترل توان، بسته‌های باتری فضایی، الکترونیک کنترلی و طراحی سازه است.",
-    "ar_d": "AstreX Inc. شركة يابانية مقرها كوبي، تأسست في أكتوبر 2024 وتذكر رأسمال قدره 30 مليون ين. تطور بطاريات الأقمار ووحدات إدارة وتوزيع الطاقة والتصميم الميكانيكي؛ وتختلف جذور خبرة فريقها منذ 2009 عن تاريخ تأسيس الشركة قانونياً.",
+    "en_d": "AstreX Inc. is a Kobe-based Japanese company founded in October 2024, reporting capital of ¥30 million. It develops satellite battery assemblies, power-control/distribution electronics and mechanical design; its team's technical roots from 2009 are distinct from the legal company's history.\n\nAstreX’s published project list includes the university projects PROITERES (2012) and OPUSAT (2014). These dates predate the company’s October 2024 incorporation, so the list should be treated as historical experience reported by the organisation, not evidence of contracts or deliveries by the present legal entity.\nAdditional source: https://www.astrex-space.com/en/projects/",
+    "fa_d": "AstreX Inc. یک شرکت ژاپنی با مقر کوبه است که طبق مشخصات رسمی در اکتبر ۲۰۲۴ تشکیل شد و سرمایه ثبت‌شده اعلامی آن ۳۰ میلیون ین است. حوزه تخصصی آن طراحی واحدهای کنترل توان، بسته‌های باتری فضایی، الکترونیک کنترلی و طراحی سازه است.\n\nفهرست پروژه‌های معرفی‌شده در وب‌سایت آسترکس شامل پروژه‌های دانشگاهی PROITERES (۲۰۱۲) و OPUSAT (۲۰۱۴) است. این تاریخ‌ها پیش از ثبت شرکت در اکتبر ۲۰۲۴ هستند؛ بنابراین فهرست را باید سابقه تاریخی معرفی‌شده توسط مجموعه دانست، نه مدرک قرارداد یا تحویل محصول توسط شخصیت حقوقی فعلی.\nمنبع تکمیلی: https://www.astrex-space.com/en/projects/",
+    "ar_d": "AstreX Inc. شركة يابانية مقرها كوبي، تأسست في أكتوبر 2024 وتذكر رأسمال قدره 30 مليون ين. تطور بطاريات الأقمار ووحدات إدارة وتوزيع الطاقة والتصميم الميكانيكي؛ وتختلف جذور خبرة فريقها منذ 2009 عن تاريخ تأسيس الشركة قانونياً.\n\nتتضمن قائمة المشاريع المنشورة لدى أستريكس المشروعين الجامعيين PROITERES (2012) وOPUSAT (2014). وتسبق هذه التواريخ تأسيس الشركة في أكتوبر 2024؛ لذا ينبغي اعتبار القائمة خبرة تاريخية تعرضها المؤسسة، لا دليلاً على عقود أو تسليمات من جانب الكيان القانوني الحالي.\nمصدر إضافي: https://www.astrex-space.com/en/projects/",
     "org_type_fa": "سازنده قطعات و زیرسامانه‌های فضایی",
     "org_type_en": "Space components and subsystems",
     "org_type_ar": "مصنّع مكونات وأنظمة فرعية فضائية",
@@ -3652,6 +3697,21 @@
                 "fa"
               ],
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+            },
+            {
+              "fa": "شرکت در صفحه نقشه راه خود از همکاری پژوهشی با دانشگاه اهیمه برای توسعه آینه‌های سبک تلسکوپ فضایی خبر می‌دهد. این همکاری در مرحله توسعه توصیف شده است و نباید به عنوان تحویل ابزار پروازی یا موفقیت آزمون مداری ثبت شود.",
+              "en": "The company’s roadmap describes research with Ehime University to develop lightweight mirrors for space telescopes. This is development cooperation, not evidence of a delivered flight instrument or successful orbital test.",
+              "ar": "تصف خارطة طريق الشركة تعاوناً بحثياً مع جامعة إهيمه لتطوير مرايا خفيفة للتلسكوبات الفضائية. وهذا تعاون في التطوير، لا دليل على تسليم أداة طيران أو نجاح اختبار مداري.",
+              "kind": "operations",
+              "source_ids": [
+                "SRC-7ce920ad53be"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H10_PUBLIC_CIVIL_SCIENCE"
             }
           ]
         },
@@ -3753,7 +3813,7 @@
       "schema_version": 3,
       "profile_type": "components",
       "summary": {
-        "fa": "فهرست تأمین‌کنندگان قطعات ماهواره در کاتالوگ رسمی ژاپن (نسخه ۲۰۲۵)؛ حضور در فهرست به‌خودی‌خود سابقه پرواز هر محصول را ثابت نمی‌کند.",
+        "fa": "شرکت ژاپنی cosmobloom در ۲۴ آوریل ۲۰۲۳ تأسیس شد و در توسعه سازه‌های فضایی انعطاف‌پذیر و بازشونده و فناوری کاهش زباله فضایی فعالیت دارد. پیشینه پژوهشی تحلیل سازه NEDA از گروه دانشگاه نیهون سرچشمه می‌گیرد؛ این سابقه به معنای پرواز محصولات تجاری شرکت تازه‌تأسیس نیست.",
         "en": "Founded on 24 April 2023, Japan's cosmobloom develops flexible/deployable space structures, membrane antennas and debris-mitigation devices. Its NEDA structural-analysis heritage originates in Nihon University research, not in commercial hardware flown by the later-incorporated firm.",
         "ar": "تأسست cosmobloom اليابانية في 24 أبريل 2023، وتطور هياكل فضائية مرنة وقابلة للنشر وهوائيات غشائية وأجهزة للحد من الحطام الفضائي. يعود إرث تحليل الهياكل ببرنامج NEDA إلى أبحاث جامعة نيهون، وليس إلى معدات تجارية طارت باسم الشركة التي تأسست لاحقاً."
       },
@@ -3828,6 +3888,27 @@
           ],
           "id": "SRC-e85ed78d8cae",
           "title": "cosmo-bloom.com — en"
+        },
+        {
+          "id": "H10-03-1",
+          "title": "cosmobloom — Team",
+          "url": "https://cosmo-bloom.com/en/team",
+          "checked_on": "2026-12-15",
+          "review_scope": "official indexed excerpt"
+        },
+        {
+          "id": "H10-03-2",
+          "title": "cosmobloom — Company",
+          "url": "https://cosmo-bloom.com/en/company",
+          "checked_on": "2026-12-15",
+          "review_scope": "official indexed excerpt"
+        },
+        {
+          "id": "H10-03-3",
+          "title": "Nihon University — alumni startup profile",
+          "url": "https://aero.cst.nihon-u.ac.jp/news/activeg/news2733",
+          "checked_on": "2026-12-15",
+          "review_scope": "official indexed excerpt"
         }
       ],
       "sections": [
@@ -4085,6 +4166,23 @@
                 "fa"
               ],
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+            },
+            {
+              "fa": "صفحه معرفی تیم شرکت، سابقه آموزش و پژوهش دانشگاهی در پروژه ماهواره‌های کوچک Hodoyoshi را ثبت می‌کند. این سابقه به اعضای تیم پیش از تأسیس شرکت تعلق دارد، نه به قرارداد تجاری یا مأموریت انجام‌شده با نام cosmobloom.",
+              "en": "The company team page records prior university education and research through the Hodoyoshi small-satellite programme. That heritage belongs to team members before incorporation, not to a commercial contract or mission carried out under the cosmobloom name.",
+              "ar": "توثق صفحة فريق الشركة خبرة سابقة في التعليم والبحث الجامعي ضمن برنامج الأقمار الصغيرة Hodoyoshi. ويعود هذا الإرث إلى أعضاء الفريق قبل تأسيس الشركة، لا إلى عقد تجاري أو مهمة باسم cosmobloom.",
+              "kind": "operations",
+              "source_ids": [
+                "H10-03-1",
+                "H10-03-2",
+                "H10-03-3"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H10_PUBLIC_CIVIL_SCIENCE"
             }
           ]
         },
@@ -4238,6 +4336,13 @@
           ],
           "id": "SRC-bc61297c4ff4",
           "title": "ekk.nokgrp.com — en/business_product/aerospace"
+        },
+        {
+          "id": "H14-02-1",
+          "title": "EAGLE Industry — investor relations notice, holding structure",
+          "url": "https://ekk.nokgrp.com/en/sustainability/",
+          "checked_on": "2026-12-15",
+          "review_scope": "official page text"
         }
       ],
       "sections": [
@@ -4473,6 +4578,21 @@
                 "fa"
               ],
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+            },
+            {
+              "fa": "وب‌سایت رسمی ایگل اینداستری اعلام می‌کند که از ۱ اکتبر ۲۰۲۶ ساختار هلدینگی برقرار شده و اطلاعات جاری سرمایه‌گذاران از طریق NOK Group Corporation و سوابق قبلی از مسیر آرشیو ایگل ارائه می‌شود. این تغییر در ساختار گزارش‌دهی شرکتی است؛ به‌تنهایی تغییر مالکیت هر زیرمجموعه یا انتقال قراردادهای فضایی را اثبات نمی‌کند.",
+              "en": "EAGLE Industry’s official website states that a holding-company structure took effect on 1 October 2026; current investor information is linked through NOK Group Corporation while earlier EAGLE materials remain archived. This is a corporate reporting change, not evidence of changes to each subsidiary’s ownership or transfer of space contracts.",
+              "ar": "يذكر الموقع الرسمي لشركة إيغل إندستري أن هيكل الشركة القابضة دخل حيز التنفيذ في 1 أكتوبر 2026، وأن معلومات المستثمرين الحالية متاحة عبر NOK Group Corporation مع أرشفة مواد إيغل السابقة. وهذا تغير في الإبلاغ المؤسسي ولا يثبت تغير ملكية كل شركة تابعة أو نقل العقود الفضائية.",
+              "kind": "history",
+              "source_ids": [
+                "H14-02-1"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H14_PUBLIC_CIVIL_CONTEXT"
             }
           ]
         }
@@ -4572,6 +4692,13 @@
           ],
           "id": "SRC-f69ab2c0280d",
           "title": "www.genesia.com — home"
+        },
+        {
+          "id": "H8-12-1",
+          "title": "GENESIA — published optical project list",
+          "url": "https://genesia.co.jp/study/index.html",
+          "checked_on": "2026-12-15",
+          "review_scope": "indexed Japanese project descriptions; direct open failed"
         }
       ],
       "sections": [
@@ -4772,6 +4899,21 @@
                 "fa"
               ],
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+            },
+            {
+              "fa": "طبق فهرست پروژه‌های شرکت، در ماهواره نجومی فروسرخ AKARI از طراحی اپتیکی ابزارهای فروسرخ نزدیک و میانی پشتیبانی کرد؛ در ماهواره شفق قطبی Reimei مسئول توسعه اپتیک تصویربرداری و در رصدخانه خورشیدی Hinode مسئول توسعه واحد کولیماتور تلسکوپ مغناطیسی مرئی بود. این‌ها نمونه نقش اپتیکی هستند، نه ساخت کل ماهواره.",
+              "en": "The company’s project list identifies support for near- and mid-infrared optical design on the AKARI astronomy satellite, development of imaging optics for the Reimei auroral satellite, and the collimator unit of Hinode’s visible magnetic-field telescope. These are optical contributions, not complete spacecraft builds.",
+              "ar": "تحدد قائمة مشاريع الشركة دعم التصميم البصري للأشعة تحت الحمراء القريبة والمتوسطة في القمر الفلكي AKARI، وتطوير بصريات التصوير للقمر Reimei المخصص للشفق القطبي، ووحدة الموازاة لتلسكوب المجال المغناطيسي المرئي في Hinode. وهذه مساهمات بصرية لا تصنيع كامل للأقمار.",
+              "kind": "missions",
+              "source_ids": [
+                "H8-12-1"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H8_PUBLIC_CIVIL_SCIENCE"
             }
           ]
         },
@@ -4970,6 +5112,13 @@
           "title": "nanobridgesemi.com | /",
           "url": "https://nanobridgesemi.com/?page_id=170",
           "evidence_status": "PRIMARY_OFFICIAL_SITE_RESEARCHED_2026_11_13"
+        },
+        {
+          "id": "H14-01-1",
+          "title": "NEC — NanoBridge spin-off financing, 1 December 2020",
+          "url": "https://www.nec.com/en/press/202012/global_20201201_01.html",
+          "checked_on": "2026-12-15",
+          "review_scope": "official page text"
         }
       ],
       "sections": [
@@ -5228,6 +5377,21 @@
                 "fa"
               ],
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+            },
+            {
+              "fa": "در ۱ دسامبر ۲۰۲۰، NEC اعلام کرد شرکت نانو بریج در دور نخست جذب سرمایه (Series A) حدود ۱۳۰ میلیون ین از Japan Industrial Partners، NEC و سایر سرمایه‌گذاران جذب کرده است. گزارش انتقال مالکیت فکری مرتبط از NEC را نیز شرح می‌دهد. این رویداد به تجاری‌سازی پژوهش مربوط است و مالکیت کنونی شرکت یا تحقق اهداف فروش بعدی را اثبات نمی‌کند.",
+              "en": "On 1 December 2020, NEC reported that NanoBridge raised approximately JPY 130 million in Series A funding from Japan Industrial Partners, NEC and other investors. The announcement also describes the transfer of related intellectual property from NEC. This is a research commercialisation milestone, not proof of current ownership or later sales targets.",
+              "ar": "في 1 ديسمبر 2020 أعلنت NEC أن نانو بريدج جمعت نحو 130 مليون ين في جولة تمويل من الفئة A من Japan Industrial Partners وNEC ومستثمرين آخرين. ويشرح الإعلان أيضاً نقل الملكية الفكرية ذات الصلة من NEC. وهذه محطة لتسويق الأبحاث لا دليل على الملكية الحالية أو تحقيق أهداف المبيعات اللاحقة.",
+              "kind": "history",
+              "source_ids": [
+                "H14-01-1"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H14_PUBLIC_CIVIL_CONTEXT"
             }
           ]
         }
@@ -5349,6 +5513,13 @@
           "title": "group.nec | /space-technologies/en/about/business/achievement",
           "url": "https://group.nec/space-technologies/en/about/business/achievement",
           "evidence_status": "PRIMARY_OFFICIAL_SITE_RESEARCHED_2026_11_13"
+        },
+        {
+          "id": "H12-03-1",
+          "title": "NEC Space Technologies — STEAM education agreement, 11 September 2026",
+          "url": "https://www.necspace.co.jp/press/2026/0911.html",
+          "checked_on": "2026-12-15",
+          "review_scope": "official page or indexed excerpt"
         }
       ],
       "sections": [
@@ -5622,6 +5793,21 @@
                 "fa"
               ],
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+            },
+            {
+              "fa": "در ۱۱ سپتامبر ۲۰۲۶، NEC Space Technologies و شرکت Nippon Travel Agency توافقی برای توسعه آموزش STEAM با موضوع صنعت فضایی اعلام کردند. برنامه مدارس قرار بود از اکتبر ۲۰۲۶ ارائه شود و شامل آشنایی با کاربردهای ماهواره و فعالیت‌های آموزشی مهندسی باشد. این خبر درباره آموزش است، نه سابقه مأموریت پروازی.",
+              "en": "On 11 September 2026 NEC Space Technologies and Nippon Travel Agency announced an agreement for space-industry STEAM education. The school programme was scheduled to start in October 2026 and introduce satellite applications and engineering through learning activities. This announcement concerns education, not spacecraft flight heritage.",
+              "ar": "في 11 سبتمبر 2026 أعلنت NEC Space Technologies وشركة Nippon Travel Agency اتفاقاً للتعليم في مجالات STEAM حول صناعة الفضاء. وكان من المقرر تقديم البرنامج المدرسي من أكتوبر 2026 للتعريف بتطبيقات الأقمار الصناعية والهندسة عبر أنشطة تعليمية. ويتعلق الإعلان بالتعليم لا بسجل المهمات الفضائية.",
+              "kind": "operations",
+              "source_ids": [
+                "H12-03-1"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H12_PUBLIC_CIVIL_SCIENCE"
             }
           ]
         }
@@ -5742,6 +5928,13 @@
           "title": "www.arcsec.space | /sagitta/",
           "url": "https://www.arcsec.space/sagitta/",
           "evidence_status": "PRIMARY_OFFICIAL_SITE_RESEARCHED_2026_11_13"
+        },
+        {
+          "id": "H3-e4debcbf1a59",
+          "title": "ESA — CubeSpec consortium",
+          "url": "https://www.esa.int/sl/missions/about-us/directorates/technology-engineering-and-quality/cubespec",
+          "checked_on": "2026-12-15",
+          "provenance": "official public page indexed excerpt reviewed 2026-12-15"
         }
       ],
       "sections": [
@@ -5978,6 +6171,14 @@
                 "fa"
               ],
               "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
+            },
+            {
+              "fa": "در معرفی مأموریت علمی CubeSpec، ESA از KU Leuven، Amos و arcsec به‌عنوان اعضای کنسرسیوم بلژیکی نام می‌برد. هدف مأموریت طیف‌سنجی ستارگان تپنده است؛ عضویت در کنسرسیوم به‌تنهایی اثبات پرواز یک مدل مشخص از محصول arcsec نیست.",
+              "en": "ESA lists KU Leuven, Amos and arcsec in the Belgian CubeSpec consortium. The scientific mission targets spectroscopy of pulsating stars; consortium participation alone does not establish flight heritage for a specific arcsec product model.",
+              "ar": "تدرج ESA كلاً من KU Leuven وAmos وarcsec ضمن اتحاد CubeSpec البلجيكي. تستهدف المهمة العلمية التحليل الطيفي للنجوم النابضة؛ والمشاركة في الاتحاد وحدها لا تثبت سجل طيران طراز معين من منتجات arcsec.",
+              "source_ids": [
+                "H3-e4debcbf1a59"
+              ]
             }
           ]
         },
@@ -6127,6 +6328,13 @@
           "provenance_types": [
             "STEP2_24_INDEPENDENT_OFFICIAL_WEB_VERIFICATION_2026_11_13"
           ]
+        },
+        {
+          "id": "H11-01-2",
+          "title": "Idemitsu — October 2025 announcement index",
+          "url": "https://www.idemitsu.com/en/news/index.html",
+          "checked_on": "2026-12-15",
+          "review_scope": "official page or indexed excerpt"
         }
       ],
       "sections": [
@@ -6184,6 +6392,22 @@
                 "NEW24-ed1ecc4c8884"
               ],
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "در اکتبر ۲۰۲۵، ایدمیتسو اعلام کرد ماهواره کوچک BOTAN متعلق به مؤسسه فناوری چیبا، مجهز به سلول خورشیدی CIGS این شرکت، مرحله اولیه مأموریت خود را تکمیل کرده است. این گزارش مربوط به مرحله اولیه مأموریت است و عملکرد بلندمدت سلول را اثبات نمی‌کند.",
+              "en": "In October 2025 Idemitsu reported that Chiba Institute of Technology’s BOTAN nanosatellite, carrying its CIGS solar cells, had completed its initial mission. This reported milestone does not establish long-term cell performance.",
+              "ar": "في أكتوبر 2025 أعلنت إيديميتسو أن القمر النانوي BOTAN التابع لمعهد تشيبا للتكنولوجيا والمزود بخلاياها الشمسية CIGS أكمل المرحلة الأولية من مهمته. ولا يثبت هذا الإنجاز المعلن أداء الخلايا على المدى الطويل.",
+              "kind": "operations",
+              "source_ids": [
+                "SRC-ed1ecc4c8884",
+                "H11-01-2"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H11_PUBLIC_CIVIL_SCIENCE"
             }
           ]
         },
@@ -6352,6 +6576,13 @@
           "provenance_types": [
             "STAGE3_PRIMARY_SOURCE_IDENTITY_RECHECK"
           ]
+        },
+        {
+          "id": "H8-13-1",
+          "title": "Meisei — MCD-10 CO2 Sonde",
+          "url": "https://www.meisei.co.jp/english/products/meteorology/upper-air/p843",
+          "checked_on": "2026-12-15",
+          "review_scope": "opened article, application description"
         }
       ],
       "sections": [
@@ -6398,6 +6629,21 @@
                 "STAGE3-35e4262f83b5"
               ],
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "ابزار بالنی MCD-10 برای اندازه‌گیری دی‌اکسید کربن جو توسعه یافته است. سازنده از کاربرد آن برای اعتبارسنجی مشاهدات ماهواره‌ای مانند GOSAT و بررسی تبادل کربن جنگل‌ها یاد می‌کند. این ابزار مکمل داده‌های فضایی است، نه محموله نصب‌شده روی GOSAT.",
+              "en": "The balloon-borne MCD-10 instrument measures atmospheric carbon dioxide. Meisei describes its use in cross-validation of satellite observations such as GOSAT and in studies of forest carbon exchange. It complements space-derived data; it is not a payload installed on GOSAT.",
+              "ar": "طُور جهاز MCD-10 المحمول على بالون لقياس ثاني أكسيد الكربون في الغلاف الجوي. وتذكر Meisei استخدامه للتحقق المقارن من رصد أقمار مثل GOSAT ودراسة تبادل الكربون في الغابات. وهو مكمل للبيانات الفضائية وليس حمولة مثبتة على GOSAT.",
+              "kind": "technical",
+              "source_ids": [
+                "H8-13-1"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H8_PUBLIC_CIVIL_SCIENCE"
             }
           ]
         },
@@ -6574,6 +6820,13 @@
           "provenance_types": [
             "STAGE3_PRIMARY_SOURCE_IDENTITY_RECHECK"
           ]
+        },
+        {
+          "id": "H12-02-1",
+          "title": "Mitsubishi Electric — observation satellite mission catalogue, GOSAT-2",
+          "url": "https://www.mitsubishielectric.com/bu/space/satellite/observation/",
+          "checked_on": "2026-12-15",
+          "review_scope": "official page or indexed excerpt"
         }
       ],
       "sections": [
@@ -6635,6 +6888,21 @@
                 "STAGE3-e35705f577e6"
               ],
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "نمونه مشخص سابقه علمی شرکت، ماهواره GOSAT-2 برای مطالعه گازهای گلخانه‌ای است که در ۲۹ اکتبر ۲۰۱۸ پرتاب شد. میتسوبیشی الکتریک در معرفی رسمی مأموریت، نقش خود را پیمانکار اصلی اعلام کرده است. هدف مأموریت به پایش اقلیمی مربوط است.",
+              "en": "A specific scientific heritage example is GOSAT-2, a greenhouse-gas observation satellite launched on 29 October 2018. Mitsubishi Electric identifies itself as prime contractor in its mission catalogue. The mission supports climate monitoring.",
+              "ar": "من الأمثلة المحددة على الخبرة العلمية القمر GOSAT-2 لرصد غازات الدفيئة، الذي أطلق في 29 أكتوبر 2018. وتعرّف ميتسوبيشي إلكتريك نفسها في دليل المهمات بأنها المقاول الرئيسي. وتدعم المهمة رصد المناخ.",
+              "kind": "operations",
+              "source_ids": [
+                "H12-02-1"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H12_PUBLIC_CIVIL_SCIENCE"
             }
           ]
         },
@@ -6788,6 +7056,13 @@
           "provenance_types": [
             "STAGE3_PRIMARY_SOURCE_IDENTITY_RECHECK"
           ]
+        },
+        {
+          "id": "H2-617c048320b7",
+          "title": "3D PLUS — SDRAM flight heritage",
+          "url": "https://www.3d-plus.com/news/whats-new-in-the-sdram-space-memory/",
+          "checked_on": "2026-12-15",
+          "provenance": "official_web_index_2026-12-15"
         }
       ],
       "sections": [
@@ -6849,6 +7124,14 @@
                 "STAGE3-cbd67ae7020d"
               ],
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "شرکت در معرفی حافظه‌های SDRAM فضایی خود، مأموریت‌های علمی Juno و BepiColombo و مأموریت Chandrayaan-3 را نمونه کاربرد اعلام کرده است. این سوابق به خانواده SDRAM مربوط‌اند و نباید به تمام محصولات حافظه شرکت تعمیم داده شوند.",
+              "en": "The manufacturer identifies Juno, BepiColombo and Chandrayaan-3 as applications of its space SDRAM family. These company-reported mission examples must not be generalized to every memory product.",
+              "ar": "تذكر الشركة Juno وBepiColombo وChandrayaan-3 ضمن تطبيقات عائلة SDRAM الفضائية الخاصة بها. ولا ينبغي تعميم هذه الأمثلة المعلنة من المصنّع على جميع منتجات الذاكرة.",
+              "source_ids": [
+                "H2-617c048320b7"
+              ]
             }
           ]
         },

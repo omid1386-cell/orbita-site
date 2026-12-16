@@ -24,9 +24,9 @@
       "Falcon Heavy",
       "Starship (planned)"
     ],
-    "en_d": "Historic pad that launched Apollo 11 and most Space Shuttle missions; now SpaceX's premier crew and Falcon Heavy pad.",
-    "fa_d": "سکوی تاریخی پرتاب آپولو ۱۱ و بیشتر مأموریت‌های شاتل؛ اکنون سکوی اصلی اسپیس‌ایکس برای پروازهای سرنشین‌دار و فالکون هوی.",
-    "ar_d": "منصة تاريخية انطلقت منها أبولو 11 ومعظم رحلات مكوك الفضاء؛ وهي اليوم منصة SpaceX الرئيسية للرحلات المأهولة ومركبة Falcon Heavy.",
+    "en_d": "Historic pad that launched Apollo 11 and most Space Shuttle missions; now SpaceX's premier crew and Falcon Heavy pad.\n\nApollo 8 in December 1968 is part of this site’s historical heritage. NASA records six television broadcasts during the mission, including the Christmas Eve broadcast from lunar orbit, illustrating the public-facing dimension of human lunar exploration.\nAdditional source: https://www.nasa.gov/missions/apollo/apollo-8-mission-details/",
+    "fa_d": "سکوی تاریخی پرتاب آپولو ۱۱ و بیشتر مأموریت‌های شاتل؛ اکنون سکوی اصلی اسپیس‌ایکس برای پروازهای سرنشین‌دار و فالکون هوی.\n\nاز سوابق تاریخی این شناسنامه، مأموریت آپولو ۸ در دسامبر ۱۹۶۸ است. گزارش ناسا از شش پخش تلویزیونی در جریان مأموریت، از جمله برنامه شب کریسمس در مدار ماه، یاد می‌کند؛ این بخش نمونه‌ای از پیوند کاوش انسانی ماه و ارتباط علمی با عموم مردم است.\nمنبع تکمیلی: https://www.nasa.gov/missions/apollo/apollo-8-mission-details/",
+    "ar_d": "منصة تاريخية انطلقت منها أبولو 11 ومعظم رحلات مكوك الفضاء؛ وهي اليوم منصة SpaceX الرئيسية للرحلات المأهولة ومركبة Falcon Heavy.\n\nتندرج مهمة أبولو 8 في ديسمبر 1968 ضمن الإرث التاريخي لهذا الموقع. وتوثق ناسا ستة برامج بث تلفزيوني خلال المهمة، منها بث ليلة عيد الميلاد من مدار القمر، في مثال على التواصل مع الجمهور في سياق استكشاف القمر البشري.\nمصدر إضافي: https://www.nasa.gov/missions/apollo/apollo-8-mission-details/",
     "alt": "3 m",
     "equator_dist": "3,177 km (28.6° N)",
     "launches": [
@@ -383,14 +383,7 @@
     "stats_fail": 2,
     "stats_asof": "2026-10-21",
     "country_ar": "الولايات المتحدة",
-    "photo_caption_ar": "منظر جوي للمنصة 39A مع صاروخ ساتورن 5 (حقبة أبولو)",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=87&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=87&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "منظر جوي للمنصة 39A مع صاروخ ساتورن 5 (حقبة أبولو)"
   },
   {
     "id": "ksc39b",
@@ -410,9 +403,9 @@
       "Space Shuttle",
       "SLS (Artemis)"
     ],
-    "en_d": "NASA's Artemis pad, configured for the Space Launch System and future multi-user vehicles.",
-    "fa_d": "سکوی برنامهٔ آرتمیس ناسا، پیکربندی‌شده برای موشک SLS و پرتابگرهای چندکاربره در آینده.",
-    "ar_d": "منصة NASA لبرنامج Artemis، مجهّزة لنظام الإطلاق الفضائي SLS ومركبات الإطلاق المستقبلية متعددة المستخدمين.",
+    "en_d": "NASA's Artemis pad, configured for the Space Launch System and future multi-user vehicles.\n\nApollo 10 in May 1969 forms part of the historical record of the Apollo exploration programme. NASA describes it as the rehearsal preceding the first human Moon landing; the mission itself did not land on the Moon.\nAdditional source: https://www.nasa.gov/history/55-years-ago-two-months-before-the-moon-landing/",
+    "fa_d": "سکوی برنامهٔ آرتمیس ناسا، پیکربندی‌شده برای موشک SLS و پرتابگرهای چندکاربره در آینده.\n\nمأموریت آپولو ۱۰ در مه ۱۹۶۹، بخشی از تاریخچه برنامه علمی و اکتشافی آپولو است. ناسا آن را تمرین پیش از نخستین فرود انسان بر ماه معرفی می‌کند؛ این مأموریت به خودی خود فرود بر ماه نبود.\nمنبع تکمیلی: https://www.nasa.gov/history/55-years-ago-two-months-before-the-moon-landing/",
+    "ar_d": "منصة NASA لبرنامج Artemis، مجهّزة لنظام الإطلاق الفضائي SLS ومركبات الإطلاق المستقبلية متعددة المستخدمين.\n\nتشكل مهمة أبولو 10 في مايو 1969 جزءاً من السجل التاريخي لبرنامج أبولو الاستكشافي. وتصفها ناسا بأنها بروفة سبقت أول هبوط بشري على القمر؛ ولم تتضمن المهمة نفسها هبوطاً على سطحه.\nمصدر إضافي: https://www.nasa.gov/history/55-years-ago-two-months-before-the-moon-landing/",
     "alt": "3 m",
     "equator_dist": "3,179 km (28.6° N)",
     "launches": [
@@ -744,14 +737,7 @@
     "stats_fail": 1,
     "stats_asof": "2026-10-21",
     "country_ar": "الولايات المتحدة",
-    "photo_caption_ar": "صاروخ مهمة أرتميس 1 على المنصة 39B عند شروق الشمس",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=4&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=4&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "صاروخ مهمة أرتميس 1 على المنصة 39B عند شروق الشمس"
   },
   {
     "id": "ccsfs",
@@ -772,9 +758,9 @@
       "Atlas V",
       "New Glenn"
     ],
-    "en_d": "The world's busiest launch range, hosting SpaceX SLC-40, ULA SLC-41 and Blue Origin LC-36.",
-    "fa_d": "پرترددترین محدودهٔ پرتاب جهان؛ میزبان SLC-40 اسپیس‌ایکس، SLC-41 یو‌ال‌ای و LC-36 بلواوریجین.",
-    "ar_d": "أكثر ميادين الإطلاق ازدحامًا في العالم، وتضم SLC-40 التابعة لـSpaceX وSLC-41 التابعة لـULA وLC-36 التابعة لـBlue Origin.",
+    "en_d": "The world's busiest launch range, hosting SpaceX SLC-40, ULA SLC-41 and Blue Origin LC-36.\n\nThe station’s historical and educational heritage is documented by the Cape Canaveral Space Force Museum, open since 1966 and preserving spaceflight artifacts at Launch Complexes 26 and 5/6. Launch Complex 26 hosted Explorer I in 1958, the first successful U.S. satellite launch. The station was designated a U.S. National Historic Landmark on 16 April 1984. Most exhibits inside the installation require an authorized tour; the Sands Space History Center outside the gate is free and open to the public.\nAdditional source: https://ccspacemuseum.org/about/",
+    "fa_d": "پرترددترین محدودهٔ پرتاب جهان؛ میزبان SLC-40 اسپیس‌ایکس، SLC-41 یو‌ال‌ای و LC-36 بلواوریجین.\n\nسابقه تاریخی و آموزشی این پایگاه با موزه نیروی فضایی کیپ کاناورال پیوند دارد؛ موزه از ۱۹۶۶ فعالیت می‌کند و مجموعه‌های آن در مجتمع‌های پرتاب ۲۶ و ۵/۶، تجهیزات و یادگارهای برنامه موشکی و فضایی آمریکا را نگهداری می‌کنند. مجتمع ۲۶ محل پرتاب اکسپلورر ۱ در ۱۹۵۸ بود؛ نخستین ماهواره موفق ایالات متحده. خود پایگاه در ۱۶ آوریل ۱۹۸۴ در فهرست نشان‌های تاریخی ملی آمریکا ثبت شد. بیشتر نمایشگاه‌های داخل پایگاه فقط با تور مجاز قابل بازدیدند، اما مرکز تاریخ فضایی Sands بیرون ورودی دسترسی عمومی رایگان دارد.\nمنبع تکمیلی: https://ccspacemuseum.org/about/",
+    "ar_d": "أكثر ميادين الإطلاق ازدحامًا في العالم، وتضم SLC-40 التابعة لـSpaceX وSLC-41 التابعة لـULA وLC-36 التابعة لـBlue Origin.\n\nيرتبط الإرث التاريخي والتعليمي للمحطة بمتحف قوة الفضاء في كيب كانافيرال، المفتوح منذ عام 1966، والذي يحفظ معدات وتذكارات برامج الفضاء والصواريخ في مجمعي الإطلاق 26 و5/6. شهد مجمع الإطلاق 26 إطلاق Explorer I عام 1958، وهو أول إطلاق ناجح لقمر صناعي أمريكي. وأُدرجت المحطة ضمن المعالم التاريخية الوطنية الأمريكية في 16 أبريل 1984. وتتطلب زيارة معظم المعروضات داخل المنشأة جولة مصرحاً بها، بينما يتيح مركز Sands لتاريخ الفضاء خارج البوابة دخولاً عاماً مجانياً.\nمصدر إضافي: https://ccspacemuseum.org/about/",
     "alt": "3 m",
     "equator_dist": "3,164 km (28.5° N)",
     "launches": [
@@ -1131,14 +1117,7 @@
     "stats_fail": 81,
     "stats_asof": "2026-10-21",
     "country_ar": "الولايات المتحدة",
-    "photo_caption_ar": "منظر جوي لمجمع الإطلاق 40 في كيب كانافيرال",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=12&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=12&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "منظر جوي لمجمع الإطلاق 40 في كيب كانافيرال"
   },
   {
     "id": "vandenberg",
@@ -1159,9 +1138,9 @@
       "Firefly Alpha",
       "Minotaur"
     ],
-    "en_d": "Primary US west-coast range for polar and sun-synchronous orbits, launching over the Pacific.",
-    "fa_d": "محدودهٔ اصلی ساحل غربی آمریکا برای مدارهای قطبی و خورشیدآهنگ، با پرتاب روی اقیانوس آرام.",
-    "ar_d": "ميدان الإطلاق الرئيسي على الساحل الغربي للولايات المتحدة للمدارات القطبية والمتزامنة مع الشمس، مع مسارات إطلاق فوق المحيط الهادئ.",
+    "en_d": "Primary US west-coast range for polar and sun-synchronous orbits, launching over the Pacific.\n\nLandsat 9 launched from Vandenberg on 27 September 2021. The joint NASA and US Geological Survey mission monitors changes across Earth’s land surface.\nAdditional source: https://www.nasa.gov/news-release/nasa-launches-new-mission-to-monitor-earths-landscapes/",
+    "fa_d": "محدودهٔ اصلی ساحل غربی آمریکا برای مدارهای قطبی و خورشیدآهنگ، با پرتاب روی اقیانوس آرام.\n\nدر ۲۷ سپتامبر ۲۰۲۱، ماهوارهٔ لندست ۹ از وندنبرگ به فضا رفت. این مأموریت مشترک ناسا و سازمان زمین‌شناسی آمریکا به پایش تغییرات سطح خشکی‌های زمین اختصاص دارد.\nمنبع تکمیلی: https://www.nasa.gov/news-release/nasa-launches-new-mission-to-monitor-earths-landscapes/",
+    "ar_d": "ميدان الإطلاق الرئيسي على الساحل الغربي للولايات المتحدة للمدارات القطبية والمتزامنة مع الشمس، مع مسارات إطلاق فوق المحيط الهادئ.\n\nانطلق لاندسات 9 من فاندنبرغ في 27 سبتمبر 2021. وترصد هذه المهمة المشتركة بين ناسا وهيئة المسح الجيولوجي الأمريكية تغيرات سطح اليابسة.\nمصدر إضافي: https://www.nasa.gov/news-release/nasa-launches-new-mission-to-monitor-earths-landscapes/",
     "alt": "110 m",
     "equator_dist": "3,858 km (34.7° N)",
     "launches": [
@@ -1493,14 +1472,7 @@
     "stats_fail": 71,
     "stats_asof": "2026-10-24",
     "country_ar": "الولايات المتحدة",
-    "photo_caption_ar": "منظر لمنشآت مجمع الإطلاق 4 ومنطقة الهبوط في فاندنبرغ",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=11&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=11&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "منظر لمنشآت مجمع الإطلاق 4 ومنطقة الهبوط في فاندنبرغ"
   },
   {
     "id": "starbase",
@@ -1518,9 +1490,9 @@
     "rockets": [
       "Starship / Super Heavy"
     ],
-    "en_d": "SpaceX's Starship development and launch site in south Texas, with tower-catch booster recovery.",
-    "fa_d": "پایگاه توسعه و پرتاب استارشیپ اسپیس‌ایکس در جنوب تگزاس، با بازیابی بوستر توسط بازوهای برج.",
-    "ar_d": "موقع SpaceX لتطوير Starship وإطلاقها في جنوب تكساس، ويضم برجًا لالتقاط المعزّز عند عودته.",
+    "en_d": "SpaceX's Starship development and launch site in south Texas, with tower-catch booster recovery.\n\nOn 3 May 2025, voters approved municipal incorporation of Starbase. Cameron County's official election report records 212 votes in favor and six against. The name Starbase therefore also has a municipal meaning, distinct from the space facility described in this dossier.\nAdditional source: https://www.cameroncountytx.gov/elections/wp-content/uploads/2025/05/City-of-Starbase-Summary.pdf#page=1",
+    "fa_d": "پایگاه توسعه و پرتاب استارشیپ اسپیس‌ایکس در جنوب تگزاس، با بازیابی بوستر توسط بازوهای برج.\n\nدر ۳ مه ۲۰۲۵، رأی‌دهندگان در انتخابات تشکیل شهر استاربیس به ایجاد شهرداری مستقل رأی مثبت دادند. گزارش رسمی شهرستان کامرون ۲۱۲ رأی موافق و ۶ رأی مخالف را ثبت کرده است. بنابراین نام استاربیس علاوه بر مجموعه فضایی، یک مفهوم مدیریت شهری نیز دارد و این دو نباید در شناسنامه با یکدیگر یکی فرض شوند.\nمنبع تکمیلی: https://www.cameroncountytx.gov/elections/wp-content/uploads/2025/05/City-of-Starbase-Summary.pdf#page=1",
+    "ar_d": "موقع SpaceX لتطوير Starship وإطلاقها في جنوب تكساس، ويضم برجًا لالتقاط المعزّز عند عودته.\n\nفي 3 مايو 2025 وافق الناخبون على تأسيس بلدية ستاربيس. وسجل تقرير الانتخابات الرسمي لمقاطعة كاميرون 212 صوتا مؤيدا وستة أصوات معارضة. لذا يحمل اسم ستاربيس معنى إداريا بلديا إلى جانب المنشأة الفضائية، ولا ينبغي الخلط بينهما.\nمصدر إضافي: https://www.cameroncountytx.gov/elections/wp-content/uploads/2025/05/City-of-Starbase-Summary.pdf#page=1",
     "alt": "2 m",
     "equator_dist": "2,887 km (26.0° N)",
     "launches": [
@@ -1877,19 +1849,12 @@
     "stats_fail": 8,
     "stats_asof": "2026-10-21",
     "country_ar": "الولايات المتحدة",
-    "photo_caption_ar": "منشآت الإطلاق في ستاربيس ببوكا تشيكا، تكساس",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=143&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=143&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "منشآت الإطلاق في ستاربيس ببوكا تشيكا، تكساس"
   },
   {
     "id": "wallops",
     "en": "Wallops Flight Facility / MARS",
-    "fa": "پایگاه پروازی والوپس (MARS)",
+    "fa": "پایگاه پروازی والوپس",
     "ar": "مرفق والوبس للرحلات الفضائية / MARS",
     "country": "United States",
     "country_fa": "ایالات متحده",
@@ -1904,9 +1869,9 @@
       "Minotaur",
       "Rocket Lab Electron"
     ],
-    "en_d": "East-coast range for medium and small launchers plus sounding rockets; home of Rocket Lab's US pad.",
-    "fa_d": "محدودهٔ ساحل شرقی برای پرتابگرهای متوسط و سبک و راکت‌های کاوشی؛ محل سکوی آمریکایی راکت‌لب.",
-    "ar_d": "ميدان على الساحل الشرقي لإطلاق المركبات المتوسطة والصغيرة والصواريخ السبرية؛ ويضم منصة Rocket Lab الأمريكية.",
+    "en_d": "East-coast range for medium and small launchers plus sounding rockets; home of Rocket Lab's US pad.\n\nNASA’s historical account records that Wallops became part of Goddard Space Flight Center and adopted its present facility name in 1981. This institutional change concerns NASA’s centre, not the founding dates of all associated organisations.\nAdditional source: https://www.nasa.gov/wallops-history/",
+    "fa_d": "محدودهٔ ساحل شرقی برای پرتابگرهای متوسط و سبک و راکت‌های کاوشی؛ محل سکوی آمریکایی راکت‌لب.\n\nدر تاریخچه رسمی ناسا، پیوستن مرکز والپس به مرکز پرواز فضایی گادرد و تغییر نام آن به Wallops Flight Facility در سال ۱۹۸۱ ثبت شده است. این تغییر بخشی از تاریخ تحول سازمانی مرکز ناسا است و به معنی تأسیس همان‌زمان همه مجموعه‌های همکار آن نیست.\nمنبع تکمیلی: https://www.nasa.gov/wallops-history/",
+    "ar_d": "ميدان على الساحل الشرقي لإطلاق المركبات المتوسطة والصغيرة والصواريخ السبرية؛ ويضم منصة Rocket Lab الأمريكية.\n\nيسجل التاريخ الرسمي لناسا انضمام والوبس إلى مركز غودارد لرحلات الفضاء واعتماد اسمه الحالي عام 1981. ويخص هذا التحول المؤسسي مركز ناسا، وليس تواريخ تأسيس جميع الجهات المرتبطة به.\nمصدر إضافي: https://www.nasa.gov/wallops-history/",
     "alt": "2 m",
     "equator_dist": "4,213 km (37.9° N)",
     "launches": [
@@ -2113,14 +2078,7 @@
     "stats_fail": 10,
     "stats_asof": "2026-10-21",
     "country_ar": "الولايات المتحدة",
-    "photo_caption_ar": "صاروخ أنتاريس على منصة الإطلاق في والوبس",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=21&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=21&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "صاروخ أنتاريس على منصة الإطلاق في والوبس"
   },
   {
     "id": "kodiak",
@@ -2140,9 +2098,9 @@
       "Minotaur IV",
       "ABL RS1"
     ],
-    "en_d": "High-latitude commercial spaceport on Kodiak Island, ideal for polar orbits.",
-    "fa_d": "پایگاه تجاری در عرض جغرافیایی بالا روی جزیرهٔ کودیاک؛ ایده‌آل برای مدارهای قطبی.",
-    "ar_d": "ميناء فضائي تجاري مرتفع العرض الجغرافي في جزيرة كودياك، ملائم للإطلاق إلى المدارات القطبية.",
+    "en_d": "High-latitude commercial spaceport on Kodiak Island, ideal for polar orbits.\n\nAlaska Aerospace lends hands-on education kits in Kodiak and Anchorage. One set serves kindergarten through grade eight and another serves grades nine through twelve.\nAdditional source: https://akaerospace.com/beyond-launch/",
+    "fa_d": "پایگاه تجاری در عرض جغرافیایی بالا روی جزیرهٔ کودیاک؛ ایده‌آل برای مدارهای قطبی.\n\nآلاسکا ایرواسپیس در کودیاک و انکوریج بسته‌های آموزشی عملی به امانت می‌دهد. یک مجموعه برای کودکستان تا پایهٔ هشتم و مجموعه‌ای دیگر برای پایه‌های نهم تا دوازدهم طراحی شده است.\nمنبع تکمیلی: https://akaerospace.com/beyond-launch/",
+    "ar_d": "ميناء فضائي تجاري مرتفع العرض الجغرافي في جزيرة كودياك، ملائم للإطلاق إلى المدارات القطبية.\n\nتتيح ألاسكا إيروسبيس استعارة حقائب تعليمية عملية في كودياك وأنكوريج. وتخصص مجموعة منها للطلاب من الروضة إلى الصف الثامن وأخرى للصفوف من التاسع إلى الثاني عشر.\nمصدر إضافي: https://akaerospace.com/beyond-launch/",
     "alt": "45 m",
     "equator_dist": "6,378 km (57.4° N)",
     "launches": [
@@ -2374,14 +2332,7 @@
     "stats_fail": 4,
     "stats_asof": "2026-10-21",
     "country_ar": "الولايات المتحدة",
-    "photo_caption_ar": "مبنى المعالجة والتجميع في مجمع المحيط الهادئ الفضائي، جزيرة كودياك",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=25&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=25&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "مبنى المعالجة والتجميع في مجمع المحيط الهادئ الفضائي، جزيرة كودياك"
   },
   {
     "id": "spaceportamerica",
@@ -2400,9 +2351,9 @@
       "SpaceShipTwo",
       "suborbital vehicles"
     ],
-    "en_d": "World's first purpose-built commercial spaceport; base of Virgin Galactic's suborbital flights.",
-    "fa_d": "نخستین فرودگاه فضایی تجاری اختصاصی جهان؛ پایگاه پروازهای زیرمداری ویرجین گلکتیک.",
-    "ar_d": "أول ميناء فضائي تجاري صُمّم لهذا الغرض في العالم؛ وهو قاعدة رحلات Virgin Galactic شبه المدارية.",
+    "en_d": "World's first purpose-built commercial spaceport; base of Virgin Galactic's suborbital flights. Its stated mission combines spaceport infrastructure development with economic development in New Mexico. Current flight activity must be assessed separately for each customer.",
+    "fa_d": "نخستین فرودگاه فضایی تجاری اختصاصی جهان؛ پایگاه پروازهای زیرمداری ویرجین گلکتیک. مأموریت اعلامی فضابندر، توسعه زیرساخت فضایی و کمک به توسعه اقتصادی نیومکزیکو است. وضعیت جاری پروازهای هر مشتری باید مستقل و تاریخ‌دار بررسی شود.",
+    "ar_d": "أول ميناء فضائي تجاري صُمّم لهذا الغرض في العالم؛ وهو قاعدة رحلات Virgin Galactic شبه المدارية. تجمع مهمته المعلنة بين تطوير البنية التحتية الفضائية والتنمية الاقتصادية في نيو مكسيكو. ويجب تقييم نشاط الرحلات الحالي لكل عميل على حدة.",
     "alt": "1,400 m",
     "equator_dist": "3,663 km (33.0° N)",
     "launches": [
@@ -2609,14 +2560,7 @@
     "stats_fail": 4,
     "stats_asof": "2026-10-21",
     "country_ar": "الولايات المتحدة",
-    "photo_caption_ar": "المحطة الرئيسية لميناء سبيسبورت أمريكا الفضائي ليلاً",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=31&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=31&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "المحطة الرئيسية لميناء سبيسبورت أمريكا الفضائي ليلاً"
   },
   {
     "id": "kwajalein",
@@ -2634,9 +2578,9 @@
     "rockets": [
       "Falcon 1"
     ],
-    "en_d": "Equatorial Pacific site where SpaceX's Falcon 1 achieved the first privately developed liquid rocket orbital flight in 2008.",
-    "fa_d": "پایگاه استوایی در اقیانوس آرام؛ محل نخستین پرواز مداری موشک مایع کاملاً خصوصی جهان (فالکون ۱ در ۲۰۰۸).",
-    "ar_d": "موقع استوائي في المحيط الهادئ حقق فيه Falcon 1 التابع لـSpaceX عام 2008 أول رحلة مدارية لصاروخ سائل طُوّر بتمويل خاص.",
+    "en_d": "Equatorial Pacific site where SpaceX's Falcon 1 achieved the first privately developed liquid rocket orbital flight in 2008.\n\nCelestis describes a commemorative payload on the historical Explorers Flight from Kwajalein in August 2008. The payload did not achieve orbit and the memorial service was rescheduled. This case illustrates a human and cultural aspect of commercial spaceflight, rather than a successful orbital payload deployment.\nAdditional source: https://www.celestis.com/launch-schedule/explorers-flight/",
+    "fa_d": "پایگاه استوایی در اقیانوس آرام؛ محل نخستین پرواز مداری موشک مایع کاملاً خصوصی جهان (فالکون ۱ در ۲۰۰۸).\n\nشرکت خدمات یادبود فضایی سلستیس در شرح مأموریت تاریخی Explorers Flight در اوت ۲۰۰۸، از محموله یادبود خانوادگی پرواز کواجالین نام برده است. محموله به مدار نرسید و خدمت یادبود برای مأموریتی دیگر برنامه‌ریزی شد. این نمونه بعد فرهنگی و انسانی فعالیت‌های فضایی تجاری را نشان می‌دهد و نباید در شمار محموله‌های مداری موفق ثبت شود.\nمنبع تکمیلی: https://www.celestis.com/launch-schedule/explorers-flight/",
+    "ar_d": "موقع استوائي في المحيط الهادئ حقق فيه Falcon 1 التابع لـSpaceX عام 2008 أول رحلة مدارية لصاروخ سائل طُوّر بتمويل خاص.\n\nتصف شركة Celestis حمولة تذكارية في رحلة Explorers Flight التاريخية من كواجالين في أغسطس 2008. لم تصل الحمولة إلى المدار وأعيدت جدولة خدمة التخليد. ويوضح المثال البعد الإنساني والثقافي للرحلات الفضائية التجارية، وليس نجاح إيصال حمولة إلى المدار.\nمصدر إضافي: https://www.celestis.com/launch-schedule/explorers-flight/",
     "alt": "2 m",
     "equator_dist": "1,005 km (9.0° N)",
     "launches": [
@@ -2868,14 +2812,7 @@
     "stats_fail": 3,
     "stats_asof": "2026-10-21",
     "country_ar": "جزر مارشال",
-    "photo_caption_ar": "إطلاق فالكون 1 من جزيرة أومليك (2009)",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=142&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=142&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "إطلاق فالكون 1 من جزيرة أومليك (2009)"
   },
   {
     "id": "mahia",
@@ -2894,9 +2831,9 @@
       "Electron",
       "HASTE"
     ],
-    "en_d": "The world's only private orbital launch range, on New Zealand's Māhia Peninsula, licensed for very high launch cadence.",
-    "fa_d": "تنها محدودهٔ پرتاب مداری کاملاً خصوصی جهان در شبه‌جزیرهٔ ماهیا نیوزیلند، با مجوز تواتر پرتاب بسیار بالا.",
-    "ar_d": "موقع الإطلاق المداري الخاص الوحيد في العالم، على شبه جزيرة ماهيا النيوزيلندية، ومرخّص بوتيرة إطلاق عالية جدًا.",
+    "en_d": "Rocket Lab’s private orbital launch range on the Māhia Peninsula has two pads, A and B. The company’s payload guide lists a licensed capability of up to 120 launches per year for LC-1; this is a stated capacity, not an actual annual launch count. Its command-and-control facility is about 2.5 km from the launch pad.",
+    "fa_d": "محدودهٔ پرتاب مداری خصوصی راکت‌لب در شبه‌جزیرهٔ ماهیا است و دو سکوی A و B دارد. راهنمای فنی سازنده برای مجتمع LC-1 ظرفیت مجاز تا ۱۲۰ پرتاب در سال را ذکر می‌کند؛ این رقم ظرفیت اعلامی و مجاز است، نه شمار پرتاب‌های انجام‌شده. مرکز فرماندهی و کنترل پرواز حدود ۲٫۵ کیلومتر از سکوی پرتاب فاصله دارد.",
+    "ar_d": "يضم ميدان Rocket Lab المداري الخاص في شبه جزيرة ماهيا منصتي A وB. ويذكر دليل الشركة للحمولات قدرة مرخّصة تصل إلى 120 عملية إطلاق سنوياً لمجمع LC-1؛ وهذا حدّ قدرة معلن وليس عدد الإطلاقات المنفذة فعلياً. ويقع مرفق القيادة والتحكم على بُعد نحو 2.5 كم من منصة الإطلاق.",
     "alt": "105 m",
     "equator_dist": "4,360 km (39.3° S)",
     "launches": [
@@ -3155,19 +3092,12 @@
     "stats_fail": 4,
     "stats_asof": "2026-10-24",
     "country_ar": "نيوزيلندا",
-    "photo_caption_ar": "منظر جوي لمجمع الإطلاق 1 التابع لروكيت لاب في شبه جزيرة ماهيا",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=10&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=10&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "منظر جوي لمجمع الإطلاق 1 التابع لروكيت لاب في شبه جزيرة ماهيا"
   },
   {
     "id": "kourou",
     "en": "Guiana Space Centre (CSG) – Kourou",
-    "fa": "مرکز فضایی گویان (CSG)، کورو",
+    "fa": "پایگاه فضایی گویان، کورو",
     "ar": "مركز غيانا الفضائي (CSG) – كورو",
     "country": "French Guiana",
     "country_fa": "گویان فرانسه",
@@ -3182,9 +3112,9 @@
       "Vega C",
       "Soyuz (ended)"
     ],
-    "en_d": "Europe's spaceport, only 5° from the equator — the best-placed major site for geostationary launches.",
-    "fa_d": "فرودگاه فضایی اروپا، تنها ۵ درجه از خط استوا فاصله دارد؛ بهترین موقعیت جغرافیایی برای پرتاب به مدار زمین‌ثابت.",
-    "ar_d": "ميناء أوروبا الفضائي، على بُعد 5 درجات فقط من خط الاستواء؛ ومن أفضل المواقع الكبرى لإطلاق الحمولات إلى المدار الثابت بالنسبة إلى الأرض.",
+    "en_d": "Europe's spaceport, only 5° from the equator — the best-placed major site for geostationary launches. Europe’s Spaceport supports independent European access to space and is financed and run by ESA and CNES.",
+    "fa_d": "فرودگاه فضایی اروپا، تنها ۵ درجه از خط استوا فاصله دارد؛ بهترین موقعیت جغرافیایی برای پرتاب به مدار زمین‌ثابت. مرکز فضایی گویان بستر دسترسی مستقل اروپا به فضا است و تحت تأمین مالی و مدیریت ESA و CNES قرار دارد.",
+    "ar_d": "ميناء أوروبا الفضائي، على بُعد 5 درجات فقط من خط الاستواء؛ ومن أفضل المواقع الكبرى لإطلاق الحمولات إلى المدار الثابت بالنسبة إلى الأرض. يدعم ميناء أوروبا الفضائي الوصول الأوروبي المستقل إلى الفضاء بتمويل وإدارة الوكالة الأوروبية للفضاء وCNES.",
     "alt": "15 m",
     "equator_dist": "581 km (5.2° N)",
     "launches": [
@@ -3566,14 +3496,7 @@
     "stats_fail": 19,
     "stats_asof": "2026-10-22",
     "country_ar": "غويانا الفرنسية",
-    "photo_caption_ar": "نقل صاروخ أريان 5 إلى منصة الإطلاق ELA-3 في كورو",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=13&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=13&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "نقل صاروخ أريان 5 إلى منصة الإطلاق ELA-3 في كورو"
   },
   {
     "id": "andoya",
@@ -3592,9 +3515,9 @@
       "Isar Spectrum",
       "sounding rockets"
     ],
-    "en_d": "Arctic spaceport hosting Isar Aerospace's Spectrum — the first orbital launch attempt from continental Europe (2025).",
-    "fa_d": "پایگاه قطبی میزبان موشک اسپکتروم ایزار ایروسپیس — نخستین تلاش پرتاب مداری از خاک اصلی اروپا (۲۰۲۵).",
-    "ar_d": "ميناء فضائي قطبي يستضيف مركبة Spectrum التابعة لـIsar Aerospace، في أول محاولة إطلاق مداري من أوروبا القارية (2025).",
+    "en_d": "Arctic spaceport hosting Isar Aerospace's Spectrum — the first orbital launch attempt from continental Europe (2025). The spaceport formally opened on 2 November 2023; that milestone is distinct from a successful first orbital launch.",
+    "fa_d": "پایگاه قطبی میزبان موشک اسپکتروم ایزار ایروسپیس — نخستین تلاش پرتاب مداری از خاک اصلی اروپا (۲۰۲۵). فضابندر در ۲ نوامبر ۲۰۲۳ به‌طور رسمی افتتاح شد؛ این رویداد با موفقیت نخستین پرتاب مداری یکسان نیست.",
+    "ar_d": "ميناء فضائي قطبي يستضيف مركبة Spectrum التابعة لـIsar Aerospace، في أول محاولة إطلاق مداري من أوروبا القارية (2025). افتتح الميناء الفضائي رسمياً في 2 نوفمبر 2023؛ ويختلف هذا الإنجاز عن نجاح أول إطلاق مداري.",
     "alt": "10 m",
     "equator_dist": "7,695 km (69.3° N)",
     "launches": [
@@ -3801,14 +3724,7 @@
     "stats_fail": 1,
     "stats_asof": "2026-10-22",
     "country_ar": "النرويج",
-    "photo_caption_ar": "منظر جوي لمنشآت ميناء أندويا الفضائي",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=161&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=161&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "منظر جوي لمنشآت ميناء أندويا الفضائي"
   },
   {
     "id": "esrange",
@@ -3827,9 +3743,9 @@
       "sounding rockets",
       "future orbital"
     ],
-    "en_d": "Swedish Arctic range for sounding rockets and balloons, upgraded for future orbital small launchers.",
-    "fa_d": "محدودهٔ قطبی سوئد برای راکت‌های کاوشی و بالن‌ها، ارتقایافته برای پرتابگرهای کوچک مداری.",
-    "ar_d": "ميدان سويدي في القطب الشمالي للصواريخ السبرية والبالونات، جرى تحديثه استعدادًا لمركبات الإطلاق المدارية الصغيرة.",
+    "en_d": "Esrange has more than six decades of sounding-rocket and balloon heritage. Its Spaceport Esrange orbital complex was inaugurated in January 2023. SSC’s technical brochure lists three orbital launch pads, a launch-vehicle integration building, fuel management, laboratories, payload integration, tracking and launch-and-early-orbit-phase (LEOP) support. Infrastructure inauguration and service readiness do not by themselves establish that an orbital launch has occurred.",
+    "fa_d": "مرکز فضایی اسرنج بیش از شش دهه سابقهٔ فعالیت در راکت‌های کاوشی و بالن‌ها دارد. مجموعهٔ مداری Spaceport Esrange در ژانویهٔ ۲۰۲۳ افتتاح شد؛ بروشور فنی SSC سه سکوی پرتاب مداری، ساختمان یکپارچه‌سازی پرتابگر، مدیریت سوخت، آزمایشگاه، ادغام محموله، رهگیری و پشتیبانی مرحلهٔ آغازین عملیات مداری (LEOP) را فهرست می‌کند. افتتاح زیرساخت و آمادگی خدمات، به‌تنهایی اثبات‌کنندهٔ انجام پرتاب مداری نیست.",
+    "ar_d": "يمتلك مركز إسرانج أكثر من ستة عقود من الخبرة في الصواريخ السبرية والبالونات. وافتُتح مجمع Spaceport Esrange المداري في يناير 2023. ويذكر الكتيب الفني لـSSC ثلاث منصات إطلاق مدارية ومبنى لدمج مركبات الإطلاق وإدارة الوقود والمختبرات ودمج الحمولات والتتبع ودعم مرحلة الإطلاق والعمليات المدارية المبكرة (LEOP). ولا يعني افتتاح البنية التحتية أو جاهزية الخدمات بحد ذاته أن إطلاقاً مدارياً قد نُفذ.",
     "alt": "320 m",
     "equator_dist": "7,539 km (67.9° N)",
     "launches": [
@@ -4036,14 +3952,7 @@
     "stats_fail": 0,
     "stats_asof": "2026-10-22",
     "country_ar": "السويد",
-    "photo_caption_ar": "صاروخ سبر على برج الإطلاق في إسرانج",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=178&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=178&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "صاروخ سبر على برج الإطلاق في إسرانج"
   },
   {
     "id": "saxavord",
@@ -4063,9 +3972,9 @@
       "Skyrora XL",
       "Orbex Prime"
     ],
-    "en_d": "UK's licensed vertical launch site on Unst, Shetland — the northernmost spaceport in Britain.",
-    "fa_d": "پایگاه پرتاب عمودی دارای مجوز بریتانیا در جزیرهٔ آنست شتلند؛ شمالی‌ترین فرودگاه فضایی بریتانیا.",
-    "ar_d": "موقع الإطلاق العمودي المرخّص في المملكة المتحدة على جزيرة أونست، شتلاند؛ وهو الأقصى شمالًا في بريطانيا.",
+    "en_d": "UK's licensed vertical launch site on Unst, Shetland — the northernmost spaceport in Britain.\n\nOn 28 June 2024 SaxaVord reported its first school outreach day, attended by 50 pupils from two Shetland schools. It formed part of local science and engineering education.\nAdditional source: https://saxavord.com/stem-milestone-as-saxavord-hosts-first-schools-open-day/",
+    "fa_d": "پایگاه پرتاب عمودی دارای مجوز بریتانیا در جزیرهٔ آنست شتلند؛ شمالی‌ترین فرودگاه فضایی بریتانیا.\n\nساکساورد در ۲۸ ژوئن ۲۰۲۴ گزارش داد نخستین روز آموزشی ویژه مدارس را با حضور ۵۰ دانش‌آموز از دو مدرسه شتلند برگزار کرده است. این فعالیت بخشی از برنامه ترویج علوم و مهندسی در جامعه محلی بود.\nمنبع تکمیلی: https://saxavord.com/stem-milestone-as-saxavord-hosts-first-schools-open-day/",
+    "ar_d": "موقع الإطلاق العمودي المرخّص في المملكة المتحدة على جزيرة أونست، شتلاند؛ وهو الأقصى شمالًا في بريطانيا.\n\nفي 28 يونيو 2024 أعلن ساكساڤورد عن أول يوم تعليمي للمدارس بمشاركة 50 طالبًا من مدرستين في شتلاند ضمن جهود نشر العلوم والهندسة محليًا.\nمصدر إضافي: https://saxavord.com/stem-milestone-as-saxavord-hosts-first-schools-open-day/",
     "alt": "35 m",
     "equator_dist": "6,754 km (60.8° N)",
     "launches": [
@@ -4197,14 +4106,7 @@
     "stats_fail": 0,
     "stats_asof": "2026-10-22",
     "country_ar": "المملكة المتحدة",
-    "photo_caption_ar": "مدخل موقع ميناء ساكسافورد الفضائي قيد الإنشاء في جزيرة أونست",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=157&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=157&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "مدخل موقع ميناء ساكسافورد الفضائي قيد الإنشاء في جزيرة أونست"
   },
   {
     "id": "sutherland",
@@ -4222,9 +4124,9 @@
     "rockets": [
       "Orbex Prime"
     ],
-    "en_d": "Proposed vertical launch spaceport on the A’ Mhòine peninsula. Construction was paused in December 2024. Orbex entered administration in February 2026, Sutherland Spaceport Ltd was liquidated in June, and Highlands and Islands Enterprise acquired the project assets in August 2026. No operational orbital launch from the site has been verified; future use remains subject to decisions by HIE.",
-    "fa_d": "طرح پایگاه پرتاب عمودی در شبه‌جزیره آموین اسکاتلند. ساخت آن در دسامبر ۲۰۲۴ متوقف شد؛ شرکت اوربکس در فوریه ۲۰۲۶ وارد فرایند ورشکستگی و شرکت پروژه ساترلند در ژوئن منحل شد. مؤسسه هایلندز و آیلندز در اوت ۲۰۲۶ دارایی‌های پروژه را خرید. هیچ پرتاب مداری عملیاتی از این مکان تأیید نشده و آینده طرح هنوز مشخص نیست.",
-    "ar_d": "مشروع ميناء فضائي للإطلاق العمودي في شبه جزيرة أموين باسكتلندا. توقف البناء في ديسمبر 2024، ودخلت Orbex إجراءات الإدارة في فبراير 2026 وصُفّيت شركة Sutherland Spaceport Ltd في يونيو. اشترت مؤسسة Highlands and Islands Enterprise أصول المشروع في أغسطس 2026. لم يُتحقق من إطلاق مداري تشغيلي من الموقع، ولا يزال مستقبله قيد المراجعة.",
+    "en_d": "Proposed vertical launch spaceport on the A’ Mhòine peninsula. Construction was paused in December 2024. Orbex entered administration in February 2026, Sutherland Spaceport Ltd was liquidated in June, and Highlands and Islands Enterprise acquired the project assets in August 2026. No operational orbital launch from the site has been verified; future use remains subject to decisions by HIE.\n\nIn a 25 August 2026 Highlands and Islands Enterprise report, the chair of Melness Crofters’ Estate said project rental income had helped start an affordable community housing project and supported the community centre and a community-owned church. This reported social benefit is distinct from completion or operation of the spaceport.\nAdditional source: https://www.hie.co.uk/news-and-blogs/news/2026/august/25/hie-acquires-assets-of-sutherland-spaceport-ltd/",
+    "fa_d": "طرح پایگاه پرتاب عمودی در شبه‌جزیره آموین اسکاتلند. ساخت آن در دسامبر ۲۰۲۴ متوقف شد؛ شرکت اوربکس در فوریه ۲۰۲۶ وارد فرایند ورشکستگی و شرکت پروژه ساترلند در ژوئن منحل شد. مؤسسه هایلندز و آیلندز در اوت ۲۰۲۶ دارایی‌های پروژه را خرید. هیچ پرتاب مداری عملیاتی از این مکان تأیید نشده و آینده طرح هنوز مشخص نیست.\n\nدر گزارش ۲۵ اوت ۲۰۲۶ مؤسسه توسعه هایلندز و جزایر اسکاتلند، رئیس مجموعه محلی Melness Crofters’ Estate اعلام کرد درآمد اجاره پروژه به آغاز طرح مسکن مقرون‌به‌صرفه و حمایت مالی از مرکز اجتماعی و کلیسای متعلق به جامعه محلی کمک کرده است. این اثر اجتماعی گزارش‌شده مستقل از تکمیل یا بهره‌برداری پایگاه است.\nمنبع تکمیلی: https://www.hie.co.uk/news-and-blogs/news/2026/august/25/hie-acquires-assets-of-sutherland-spaceport-ltd/",
+    "ar_d": "مشروع ميناء فضائي للإطلاق العمودي في شبه جزيرة أموين باسكتلندا. توقف البناء في ديسمبر 2024، ودخلت Orbex إجراءات الإدارة في فبراير 2026 وصُفّيت شركة Sutherland Spaceport Ltd في يونيو. اشترت مؤسسة Highlands and Islands Enterprise أصول المشروع في أغسطس 2026. لم يُتحقق من إطلاق مداري تشغيلي من الموقع، ولا يزال مستقبله قيد المراجعة.\n\nفي تقرير مؤسسة تنمية المرتفعات والجزر الاسكتلندية بتاريخ 25 أغسطس 2026، ذكرت رئيسة هيئة Melness Crofters’ Estate المحلية أن دخل إيجار المشروع ساعد على بدء مشروع إسكان مجتمعي ميسور التكلفة ودعم المركز المجتمعي وكنيسة يملكها المجتمع المحلي. وتختلف هذه الفائدة الاجتماعية المبلغ عنها عن اكتمال الميناء الفضائي أو تشغيله.\nمصدر إضافي: https://www.hie.co.uk/news-and-blogs/news/2026/august/25/hie-acquires-assets-of-sutherland-spaceport-ltd/",
     "alt": "40 m",
     "equator_dist": "6,497 km (58.5° N)",
     "launches": [
@@ -4363,19 +4265,12 @@
     ],
     "country_ar": "المملكة المتحدة",
     "photo_caption_ar": "موقع منصة الإطلاق في ساذرلاند في سهل آ مهوان (قبل الإنشاء)",
-    "coordinate_note_ar": "استُخرجت الإحداثيات من دليل الموانئ الفضائية الرسمي الصادر عن حكومة المملكة المتحدة (نسخة 2023)؛ ويمثل المؤشر الموقع العام للمشروع لا منصة إطلاق تشغيلية مؤكدة.",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=159&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=159&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "coordinate_note_ar": "استُخرجت الإحداثيات من دليل الموانئ الفضائية الرسمي الصادر عن حكومة المملكة المتحدة (نسخة 2023)؛ ويمثل المؤشر الموقع العام للمشروع لا منصة إطلاق تشغيلية مؤكدة."
   },
   {
     "id": "elarenosillo",
     "en": "El Arenosillo (CEDEA)",
-    "fa": "ال آرنوسیو (CEDEA)",
+    "fa": "ال آرنوسیو (سدآ)",
     "ar": "إل أرينوسيو (CEDEA)",
     "country": "Spain",
     "country_fa": "اسپانیا",
@@ -4389,9 +4284,9 @@
       "Miura 1",
       "sounding rockets"
     ],
-    "en_d": "Spanish test range on the Atlantic coast where PLD Space flew Miura 1.",
-    "fa_d": "محدودهٔ آزمون اسپانیا در ساحل اقیانوس اطلس؛ محل پرواز میورا ۱ شرکت PLD.",
-    "ar_d": "ميدان اختبار إسباني على ساحل الأطلسي، أطلقت منه PLD Space مركبتها Miura 1.",
+    "en_d": "Spanish test range on the Atlantic coast where PLD Space flew Miura 1.\n\nINTA created the El Arenosillo Experimentation Centre in 1966 after NASA asked Spain for a site to launch meteorological rockets and study wind and temperature variations in the first 100 km of the atmosphere. NASA supplied radar and meteorological equipment and rocket ramps, and the site became an international sounding-rocket range for atmospheric research. INTA prototypes including INTA 100, INTA 250 and INTA 300 were also launched there; the programme helped train engineers who later worked on satellite projects. Sounding-rocket operations ended in 1994, but the facility continued as CEDEA, supporting atmospheric studies and remotely piloted aircraft testing.\nAdditional source: https://www.inta.es/INTA/en/quienes-somos/historia/",
+    "fa_d": "محدودهٔ آزمون اسپانیا در ساحل اقیانوس اطلس؛ محل پرواز میورا ۱ شرکت PLD.\n\nINTA مرکز آزمایش ال آرنوسیو را در ۱۹۶۶، در پی درخواست ناسا برای پرتاب راکت‌های هواشناسی و مطالعه تغییرات باد و دما در ۱۰۰ کیلومتر نخست جو ایجاد کرد. ناسا تجهیزات راداری و هواشناسی و سکوی راکت در اختیار این مرکز گذاشت و ال آرنوسیو به پایگاه بین‌المللی پرتاب راکت‌های کاوشی برای پژوهش لایه‌های مختلف جو تبدیل شد. نمونه‌های راکتی INTA 100، INTA 250 و INTA 300 نیز از این محل پرتاب شدند؛ فعالیتی که به آموزش مهندسانی کمک کرد که بعدها در پروژه‌های ماهواره‌ای مشارکت داشتند. پرتاب راکت‌های کاوشی در ۱۹۹۴ پایان یافت، اما مجموعه با نام CEDEA در مطالعات جوی و آزمون هواگردهای بدون سرنشین ادامه فعالیت داد.\nمنبع تکمیلی: https://www.inta.es/INTA/en/quienes-somos/historia/",
+    "ar_d": "ميدان اختبار إسباني على ساحل الأطلسي، أطلقت منه PLD Space مركبتها Miura 1.\n\nأنشأ المعهد الوطني لتقنيات الفضاء والطيران الإسباني INTA مركز التجارب في إل أرينوسيو عام 1966، استجابة لطلب ناسا توفير موقع لإطلاق صواريخ الأرصاد ودراسة تغيرات الرياح ودرجات الحرارة في أول 100 كيلومتر من الغلاف الجوي. وقدمت ناسا معدات رادارية وأرصادية ومنصات للصواريخ، فتحول الموقع إلى ميدان دولي لإطلاق الصواريخ السبرية لأبحاث الغلاف الجوي. كما أُطلقت منه نماذج INTA 100 وINTA 250 وINTA 300، وأسهم البرنامج في تدريب مهندسين شاركوا لاحقاً في مشاريع الأقمار الصناعية. وانتهت عمليات الصواريخ السبرية عام 1994، لكن المنشأة واصلت العمل باسم CEDEA في الدراسات الجوية واختبارات الطائرات غير المأهولة.\nمصدر إضافي: https://www.inta.es/INTA/en/quienes-somos/historia/",
     "alt": "15 m",
     "equator_dist": "4,120 km (37.1° N)",
     "launches": [
@@ -4548,14 +4443,7 @@
     "stats_fail": 0,
     "stats_asof": "2026-10-22",
     "country_ar": "إسبانيا",
-    "photo_caption_ar": "إطلاق ليلي لصاروخ ميورا 1 من إل أرينوسيو",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=163&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=163&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "إطلاق ليلي لصاروخ ميورا 1 من إل أرينوسيو"
   },
   {
     "id": "malbusca",
@@ -4586,9 +4474,9 @@
     "rockets_ar": [
       "GAMA (صاروخ جوي تجريبي)"
     ],
-    "en_d": "Licensed launch centre on Santa Maria, Azores, operated by ASC. ANACOM’s five-year centre-operation licence (August 2025) does not authorize any individual vehicle or launch; each operation requires separate approval. ASC reports two GAMA atmospheric rocket tests on 27–28 September 2024; they remained in the troposphere and were not suborbital or orbital flights. ASC also reports four rockets in the first commercial Starlight campaign, but its public mission page gives no altitude or orbital details. No orbital launch is verified in the reviewed sources. “Active” refers to the licensed, operating centre—not to an operational orbital launch service.",
-    "fa_d": "مرکز پرتاب دارای مجوز در جزیرهٔ سانتا ماریا، آزور، تحت بهره‌برداری ASC است. مجوز پنج‌سالهٔ ANACOM برای بهره‌برداری از خودِ مرکز (اوت ۲۰۲۵)، مجوز هیچ وسیله یا پرتاب مشخصی نیست و هر عملیات به تأیید جداگانه نیاز دارد. ASC از دو آزمون راکت جوی GAMA در ۲۷ و ۲۸ سپتامبر ۲۰۲۴ خبر می‌دهد؛ راکت‌ها در تروپوسفر ماندند و پرواز زیرمداری یا مداری نبودند. ASC همچنین از پرتاب چهار راکت در کارزار تجاری نخست Starlight خبر داده، اما صفحهٔ عمومی مأموریت ارتفاع یا مدار را مشخص نمی‌کند. در منابع بررسی‌شده پرتاب مداری تأیید نشده است. «فعال» به مرکز دارای مجوز و تحت بهره‌برداری اشاره دارد، نه خدمت عملیاتی پرتاب مداری.",
-    "ar_d": "مركز إطلاق مرخص في جزيرة سانتا ماريا بجزر الأزور، تديره ASC. ولا يمنح ترخيص ANACOM لمدة خمس سنوات لتشغيل المركز (أغسطس 2025) إذناً لأي مركبة أو عملية إطلاق بعينها؛ فكل عملية تتطلب موافقة منفصلة. وتذكر ASC اختبارَي صاروخ GAMA الجويين في 27 و28 سبتمبر 2024؛ وقد بقيا في طبقة التروبوسفير، ولم يكونا رحلتين شبه مداريتين أو مداريتين. كما تذكر ASC إطلاق أربعة صواريخ في أول حملة تجارية Starlight، لكن صفحة المهمة العامة لا تحدد الارتفاع أو المدار. لم يتم التحقق من إطلاق مداري في المصادر التي تمت مراجعتها. وتعني حالة «نشط» أن المركز المرخص قيد التشغيل، لا أن خدمة إطلاق مدارية تشغيلية متاحة.",
+    "en_d": "Licensed launch centre on Santa Maria, Azores, operated by ASC. ANACOM’s five-year centre-operation licence (August 2025) does not authorize any individual vehicle or launch; each operation requires separate approval. ASC reports two GAMA atmospheric rocket tests on 27–28 September 2024; they remained in the troposphere and were not suborbital or orbital flights. ASC also reports four rockets in the first commercial Starlight campaign, but its public mission page gives no altitude or orbital details. No orbital launch is verified in the reviewed sources. “Active” refers to the licensed, operating centre—not to an operational orbital launch service.\n\nAn Azores regional government report on its science and innovation programme in Santa Maria mentions space education initiatives involving the Bento Rodrigues school. This is regional educational context, not evidence of a programme operated by Malbusca itself.\nAdditional source: https://portal.azores.gov.pt/en/web/comunicacao/news-detail?id=21162291",
+    "fa_d": "مرکز پرتاب دارای مجوز در جزیرهٔ سانتا ماریا، آزور، تحت بهره‌برداری ASC است. مجوز پنج‌سالهٔ ANACOM برای بهره‌برداری از خودِ مرکز (اوت ۲۰۲۵)، مجوز هیچ وسیله یا پرتاب مشخصی نیست و هر عملیات به تأیید جداگانه نیاز دارد. ASC از دو آزمون راکت جوی GAMA در ۲۷ و ۲۸ سپتامبر ۲۰۲۴ خبر می‌دهد؛ راکت‌ها در تروپوسفر ماندند و پرواز زیرمداری یا مداری نبودند. ASC همچنین از پرتاب چهار راکت در کارزار تجاری نخست Starlight خبر داده، اما صفحهٔ عمومی مأموریت ارتفاع یا مدار را مشخص نمی‌کند. در منابع بررسی‌شده پرتاب مداری تأیید نشده است. «فعال» به مرکز دارای مجوز و تحت بهره‌برداری اشاره دارد، نه خدمت عملیاتی پرتاب مداری.\n\nدر گزارش دولت منطقه‌ای آزور درباره برنامه علم و نوآوری در جزیره سانتا ماریا، در کنار برنامه‌های مربوط به حوزه فضایی، به طرح‌های آموزشی مرتبط با فضا با مشارکت مدرسه بنتو رودریگش اشاره شده است. این فعالیت آموزشی در سطح منطقه گزارش شده و نباید به‌عنوان برنامه اختصاصی مرکز مالبوسکا تلقی شود.\nمنبع تکمیلی: https://portal.azores.gov.pt/en/web/comunicacao/news-detail?id=21162291",
+    "ar_d": "مركز إطلاق مرخص في جزيرة سانتا ماريا بجزر الأزور، تديره ASC. ولا يمنح ترخيص ANACOM لمدة خمس سنوات لتشغيل المركز (أغسطس 2025) إذناً لأي مركبة أو عملية إطلاق بعينها؛ فكل عملية تتطلب موافقة منفصلة. وتذكر ASC اختبارَي صاروخ GAMA الجويين في 27 و28 سبتمبر 2024؛ وقد بقيا في طبقة التروبوسفير، ولم يكونا رحلتين شبه مداريتين أو مداريتين. كما تذكر ASC إطلاق أربعة صواريخ في أول حملة تجارية Starlight، لكن صفحة المهمة العامة لا تحدد الارتفاع أو المدار. لم يتم التحقق من إطلاق مداري في المصادر التي تمت مراجعتها. وتعني حالة «نشط» أن المركز المرخص قيد التشغيل، لا أن خدمة إطلاق مدارية تشغيلية متاحة.\n\nيشير تقرير حكومة الأزور الإقليمية عن برنامج العلوم والابتكار في سانتا ماريا إلى مبادرات تعليمية فضائية بمشاركة مدرسة بينتو رودريغيش. وهذا سياق تعليمي إقليمي وليس دليلاً على برنامج يديره مركز مالبوسكا نفسه.\nمصدر إضافي: https://portal.azores.gov.pt/en/web/comunicacao/news-detail?id=21162291",
     "alt": "—",
     "equator_dist": "≈4,100 km (36.93° N)",
     "launches": [
@@ -4705,9 +4593,9 @@
       "Angara A5",
       "Rokot"
     ],
-    "en_d": "Russia's military cosmodrome in the far north, historically the world's most-used launch site.",
-    "fa_d": "پایگاه فضایی نظامی روسیه در شمال دور؛ از نظر تاریخی پُراستفاده‌ترین پایگاه پرتاب جهان.",
-    "ar_d": "ميناء فضائي عسكري روسي في أقصى الشمال، وكان تاريخيًا أكثر مواقع الإطلاق استخدامًا في العالم.",
+    "en_d": "Russia's military cosmodrome in the far north, historically the world's most-used launch site.\n\nESA’s GOCE satellite launched from Plesetsk on 17 March 2009 to measure subtle variations in Earth’s gravity field across the planet.\nAdditional source: https://kids.esa.int/esa_launches_goce/",
+    "fa_d": "پایگاه فضایی نظامی روسیه در شمال دور؛ از نظر تاریخی پُراستفاده‌ترین پایگاه پرتاب جهان.\n\nدر ۱۷ مارس ۲۰۰۹، ماهوارهٔ علمی GOCE متعلق به آژانس فضایی اروپا از پلستسک به فضا رفت. هدف این مأموریت اندازه‌گیری تفاوت‌های کوچک میدان گرانش زمین در نقاط مختلف سیاره بود.\nمنبع تکمیلی: https://kids.esa.int/esa_launches_goce/",
+    "ar_d": "ميناء فضائي عسكري روسي في أقصى الشمال، وكان تاريخيًا أكثر مواقع الإطلاق استخدامًا في العالم.\n\nانطلق القمر العلمي الأوروبي GOCE من بليسيتسك في 17 مارس 2009 لقياس الفروق الدقيقة في مجال جاذبية الأرض حول العالم.\nمصدر إضافي: https://kids.esa.int/esa_launches_goce/",
     "alt": "100 m",
     "equator_dist": "6,988 km (62.9° N)",
     "launches": [
@@ -5039,14 +4927,7 @@
     "stats_fail": 70,
     "stats_asof": "2026-10-22",
     "country_ar": "روسيا",
-    "photo_caption_ar": "صاروخ أنغارا-1.2 على منصة الإطلاق في بليسيتسك",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=6&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=6&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "صاروخ أنغارا-1.2 على منصة الإطلاق في بليسيتسك"
   },
   {
     "id": "baikonur",
@@ -5066,9 +4947,9 @@
       "Proton-M",
       "Soyuz-MS crewed"
     ],
-    "en_d": "The world's first and largest operational spaceport; launch site of Sputnik 1 and Yuri Gagarin.",
-    "fa_d": "نخستین و بزرگ‌ترین فرودگاه فضایی فعال جهان؛ محل پرتاب اسپوتنیک ۱ و یوری گاگارین.",
-    "ar_d": "أول وأكبر ميناء فضائي تشغيلي في العالم؛ انطلق منه Sputnik 1 ورحلة يوري غاغارين.",
+    "en_d": "The world's first and largest operational spaceport; launch site of Sputnik 1 and Yuri Gagarin.\n\nThe Baikonur space history museum collection is dedicated to the heritage of the Soviet and Russian space programmes. Kazakhstan’s tourism portal identifies spacesuits and cosmonauts’ personal belongings among its exhibits. This describes the cultural and historical heritage only.\nAdditional source: https://kazakhstan.travel/en/attractions/283",
+    "fa_d": "نخستین و بزرگ‌ترین فرودگاه فضایی فعال جهان؛ محل پرتاب اسپوتنیک ۱ و یوری گاگارین.\n\nمجموعه موزه تاریخ فضانوردی بایکونور به میراث برنامه‌های فضایی شوروی و روسیه اختصاص دارد. بنا بر معرفی گردشگری قزاقستان، لباس‌های فضانوردی و وسایل شخصی فضانوردان از آثار این مجموعه‌اند. این بخش صرفاً جنبه تاریخی و فرهنگی مجموعه را توضیح می‌دهد.\nمنبع تکمیلی: https://kazakhstan.travel/en/attractions/283",
+    "ar_d": "أول وأكبر ميناء فضائي تشغيلي في العالم؛ انطلق منه Sputnik 1 ورحلة يوري غاغارين.\n\nتخصص مجموعة متحف تاريخ الفضاء في بايكونور لتراث البرنامجين الفضائيين السوفيتي والروسي. وتذكر بوابة السياحة الكازاخستانية أن بدلات الفضاء والمقتنيات الشخصية لرواد الفضاء من معروضاته. ويتعلق ذلك بالتراث الثقافي والتاريخي فقط.\nمصدر إضافي: https://kazakhstan.travel/en/attractions/283",
     "alt": "90 m",
     "equator_dist": "5,104 km (46.0° N)",
     "launches": [
@@ -5450,14 +5331,7 @@
     "stats_fail": 127,
     "stats_asof": "2026-10-22",
     "country_ar": "كازاخستان (مستأجر من روسيا)",
-    "photo_caption_ar": "نصب صاروخ سويوز على منصة الإطلاق في بايكونور",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=15&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=15&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "نصب صاروخ سويوز على منصة الإطلاق في بايكونور"
   },
   {
     "id": "vostochny",
@@ -5476,9 +5350,9 @@
       "Soyuz-2",
       "Angara A5"
     ],
-    "en_d": "Russia's newest cosmodrome in the Amur region, built to reduce dependence on Baikonur.",
-    "fa_d": "جدیدترین پایگاه فضایی روسیه در منطقهٔ آمور، برای کاهش وابستگی به بایکونور ساخته شده است.",
-    "ar_d": "أحدث ميناء فضائي روسي في إقليم آمور، بُني لتقليل الاعتماد على بايكونور.",
+    "en_d": "Russia's newest cosmodrome in the Amur region, built to reduce dependence on Baikonur.\n\nThe 2021 ST31 mission brief named Vostochny as the launch site for 36 OneWeb satellites and identified Arianespace and its affiliate Starsem as the launch providers.\nAdditional source: https://assets.oneweb.net/s3fs-public/2022-02/ST31-launchkit-EN.pdf?VersionId=DNErsuT3bIpXqRW8oXqYUdTiKRGDWa.q#page=2",
+    "fa_d": "جدیدترین پایگاه فضایی روسیه در منطقهٔ آمور، برای کاهش وابستگی به بایکونور ساخته شده است.\n\nدر برنامهٔ پرواز ST31 سال ۲۰۲۱، وستوچنی برای پرتاب ۳۶ ماهوارهٔ وان‌وب انتخاب شد. این سند آریان‌اسپیس و شرکت وابسته‌اش استارسم را به‌عنوان ارائه‌دهندگان خدمات پرتاب معرفی می‌کند.\nمنبع تکمیلی: https://assets.oneweb.net/s3fs-public/2022-02/ST31-launchkit-EN.pdf?VersionId=DNErsuT3bIpXqRW8oXqYUdTiKRGDWa.q#page=2",
+    "ar_d": "أحدث ميناء فضائي روسي في إقليم آمور، بُني لتقليل الاعتماد على بايكونور.\n\nحددت وثيقة رحلة ST31 لعام 2021 فوستوتشني موقعا لإطلاق 36 قمرا صناعيا لشركة وان ويب، وسمّت أريان سبيس وشركتها التابعة ستارسيم مقدمتي خدمة الإطلاق.\nمصدر إضافي: https://assets.oneweb.net/s3fs-public/2022-02/ST31-launchkit-EN.pdf?VersionId=DNErsuT3bIpXqRW8oXqYUdTiKRGDWa.q#page=2",
     "alt": "250 m",
     "equator_dist": "5,761 km (51.9° N)",
     "launches": [
@@ -5685,14 +5559,7 @@
     "stats_fail": 1,
     "stats_asof": "2026-10-23",
     "country_ar": "روسيا",
-    "photo_caption_ar": "إطلاق سويوز-2.1A من فوستوتشني (1395 هـ.ش / 2016 م)",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=18&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=18&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "إطلاق سويوز-2.1A من فوستوتشني (1395 هـ.ش / 2016 م)"
   },
   {
     "id": "kapyar",
@@ -5920,14 +5787,7 @@
     "stats_fail": 16,
     "stats_asof": "2026-10-23",
     "country_ar": "روسيا",
-    "photo_caption_ar": "إطلاق تجريبي من ميدان كابوستين يار كما شوهد من محطة الفضاء الدولية",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=30&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=30&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "إطلاق تجريبي من ميدان كابوستين يار كما شوهد من محطة الفضاء الدولية"
   },
   {
     "id": "jiuquan",
@@ -5947,9 +5807,9 @@
       "Zhuque-2",
       "Ceres-1"
     ],
-    "en_d": "China's oldest and only crewed launch site in the Gobi Desert; also hosts commercial launch pads.",
-    "fa_d": "قدیمی‌ترین و تنها پایگاه پرتاب سرنشین‌دار چین در صحرای گبی؛ میزبان سکوهای تجاری نیز هست.",
-    "ar_d": "أقدم موقع إطلاق صيني والوحيد المخصص للرحلات المأهولة، في صحراء غوبي؛ ويضم أيضًا منصات إطلاق تجارية.",
+    "en_d": "China's oldest and only crewed launch site in the Gobi Desert; also hosts commercial launch pads.\n\nOn 12 October 2005, Fei Junlong and Nie Haisheng left Jiuquan aboard Shenzhou 6 on China’s second crewed space mission.\nAdditional source: https://www.esa.int/Space_in_Member_States/Belgium_-_Nederlands/Frank_De_Winne_wenst_China_succes",
+    "fa_d": "قدیمی‌ترین و تنها پایگاه پرتاب سرنشین‌دار چین در صحرای گبی؛ میزبان سکوهای تجاری نیز هست.\n\nدر ۱۲ اکتبر ۲۰۰۵، فِی جون‌لونگ و نیه های‌شنگ با فضاپیمای شنژو ۶ از جیوچوان راهی فضا شدند. این دومین مأموریت سرنشین‌دار چین بود.\nمنبع تکمیلی: https://www.esa.int/Space_in_Member_States/Belgium_-_Nederlands/Frank_De_Winne_wenst_China_succes",
+    "ar_d": "أقدم موقع إطلاق صيني والوحيد المخصص للرحلات المأهولة، في صحراء غوبي؛ ويضم أيضًا منصات إطلاق تجارية.\n\nفي 12 أكتوبر 2005 انطلق في جون لونغ ونيه هاي شنغ من جيوتشيوان على متن شنتشو 6 في ثاني رحلة فضائية صينية مأهولة.\nمصدر إضافي: https://www.esa.int/Space_in_Member_States/Belgium_-_Nederlands/Frank_De_Winne_wenst_China_succes",
     "alt": "1,000 m",
     "equator_dist": "4,548 km (41.0° N)",
     "launches": [
@@ -6306,14 +6166,7 @@
     "stats_fail": 23,
     "stats_asof": "2026-10-24",
     "country_ar": "الصين",
-    "photo_caption_ar": "مبنى التجميع العمودي في مركز جيوتشيوان للإطلاق",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=17&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=17&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "مبنى التجميع العمودي في مركز جيوتشيوان للإطلاق"
   },
   {
     "id": "taiyuan",
@@ -6333,9 +6186,9 @@
       "Long March 6",
       "Long March 2C"
     ],
-    "en_d": "Northern Chinese site dedicated to sun-synchronous and polar orbits.",
-    "fa_d": "پایگاه شمالی چین، اختصاص‌یافته به مدارهای خورشیدآهنگ و قطبی.",
-    "ar_d": "موقع في شمال الصين مخصص للإطلاق إلى المدارات المتزامنة مع الشمس والمدارات القطبية.",
+    "en_d": "Northern Chinese site dedicated to sun-synchronous and polar orbits.\n\nTaiyuan hosted successive launches in the China–Brazil Earth Resources Satellite programme. CBERS-1 lifted off on 14 October 1999 and CBERS-2 followed on 21 October 2003.\nAdditional source: https://www.gov.br/inpe/pt-br/acesso-a-informacao/perguntas-frequentes/cbers/qual-a-data-e-local",
+    "fa_d": "پایگاه شمالی چین، اختصاص‌یافته به مدارهای خورشیدآهنگ و قطبی.\n\nتای‌یوان میزبان پرتاب‌های پیاپی برنامهٔ ماهواره‌ای مشترک چین و برزیل بود. نخستین ماهوارهٔ این برنامه، CBERS-1، در ۱۴ اکتبر ۱۹۹۹ و دومین ماهواره در ۲۱ اکتبر ۲۰۰۳ از این مرکز پرتاب شدند.\nمنبع تکمیلی: https://www.gov.br/inpe/pt-br/acesso-a-informacao/perguntas-frequentes/cbers/qual-a-data-e-local",
+    "ar_d": "موقع في شمال الصين مخصص للإطلاق إلى المدارات المتزامنة مع الشمس والمدارات القطبية.\n\nاستضاف مركز تاييوان عمليات إطلاق متتالية ضمن البرنامج الصيني البرازيلي لأقمار موارد الأرض. انطلق CBERS-1 في 14 أكتوبر 1999 وتبعه CBERS-2 في 21 أكتوبر 2003.\nمصدر إضافي: https://www.gov.br/inpe/pt-br/acesso-a-informacao/perguntas-frequentes/cbers/qual-a-data-e-local",
     "alt": "1,500 m",
     "equator_dist": "4,314 km (38.8° N)",
     "launches": [
@@ -6569,14 +6422,7 @@
     "stats_fail": 7,
     "stats_asof": "2026-10-24",
     "country_ar": "الصين",
-    "photo_caption_ar": "صورة رادارية ساتلية لمنشآت مركز تاييوان للإطلاق",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=19&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=19&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "صورة رادارية ساتلية لمنشآت مركز تاييوان للإطلاق"
   },
   {
     "id": "xichang",
@@ -6595,9 +6441,9 @@
       "Long March 3B",
       "Long March 2C"
     ],
-    "en_d": "Low-latitude inland site used mainly for geostationary and Beidou navigation satellites.",
-    "fa_d": "پایگاه داخلی در عرض پایین، عمدتاً برای ماهواره‌های زمین‌ثابت و ناوبری بی‌دو.",
-    "ar_d": "موقع داخلي منخفض العرض الجغرافي يُستخدم أساسًا لإطلاق الأقمار إلى المدار الثابت بالنسبة إلى الأرض وأقمار الملاحة BeiDou.",
+    "en_d": "Low-latitude inland site used mainly for geostationary and Beidou navigation satellites.\n\nIn May 2018, Xichang hosted the launch of Queqiao, meaning Magpie Bridge. The relay satellite was intended to link Earth with the Chang’e-4 mission on the Moon’s far side.\nAdditional source: https://www.cnsa.gov.cn/english/n6465652/n6465653/c6801574/content.html",
+    "fa_d": "پایگاه داخلی در عرض پایین، عمدتاً برای ماهواره‌های زمین‌ثابت و ناوبری بی‌دو.\n\nدر مه ۲۰۱۸، ماهوارهٔ مخابراتی چویه‌چیائو به معنی «پل زاغی‌ها» از شیچانگ به فضا رفت. هدف آن برقراری ارتباط میان زمین و کاوشگر چانگ‌ئه ۴ در سمت پنهان ماه بود.\nمنبع تکمیلی: https://www.cnsa.gov.cn/english/n6465652/n6465653/c6801574/content.html",
+    "ar_d": "موقع داخلي منخفض العرض الجغرافي يُستخدم أساسًا لإطلاق الأقمار إلى المدار الثابت بالنسبة إلى الأرض وأقمار الملاحة BeiDou.\n\nفي مايو 2018 انطلق من شيتشانغ قمر الاتصالات تشويه تشياو، ويعني اسمه جسر طيور العقعق. وكان الهدف منه ربط الأرض بمهمة تشانغ آه 4 على الجانب البعيد من القمر.\nمصدر إضافي: https://www.cnsa.gov.cn/english/n6465652/n6465653/c6801574/content.html",
     "alt": "1,800 m",
     "equator_dist": "3,137 km (28.2° N)",
     "launches": [
@@ -6829,14 +6675,7 @@
     "stats_fail": 11,
     "stats_asof": "2026-10-23",
     "country_ar": "الصين",
-    "photo_caption_ar": "إطلاق ليلي لصاروخ لونغ مارش 3B من شيتشانغ",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=16&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=16&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "إطلاق ليلي لصاروخ لونغ مارش 3B من شيتشانغ"
   },
   {
     "id": "wenchang",
@@ -6856,9 +6695,9 @@
       "Long March 7",
       "Long March 8"
     ],
-    "en_d": "State-operated Wenchang pads 101 and 201 on Hainan Island, used for major Long March missions. Hainan Commercial Spacecraft Launch Site is separately listed and excluded from these statistics.",
-    "fa_d": "پدهای دولتی ۱۰۱ و ۲۰۱ ون‌چانگ در جزیره هاینان، محل مأموریت‌های لانگ مارچ. پایگاه تجاری هاینان جدا ثبت شده و در این آمار نیست.",
-    "ar_d": "منصتا ونتشانغ الحكوميتان 101 و201 في جزيرة هاينان، وتستخدمان لمهمات Long March. يُدرج موقع هاينان التجاري منفصلاً ولا يدخل في هذه الإحصاءات.",
+    "en_d": "State-operated Wenchang pads 101 and 201 on Hainan Island, used for major Long March missions. Hainan Commercial Spacecraft Launch Site is separately listed and excluded from these statistics.\n\nIn October 2025, Xinhua reported that the renovation of Wenchang’s aerospace science and education centre was nearing completion. A Chang’e-6 model and exhibits about space history and future exploration illustrate the city’s public science outreach. The educational centre is distinct from launch infrastructure.\nAdditional source: https://english.www.gov.cn/news/202510/08/content_WS68e5b72ac6d00ca5f9a069b7.html",
+    "fa_d": "پدهای دولتی ۱۰۱ و ۲۰۱ ون‌چانگ در جزیره هاینان، محل مأموریت‌های لانگ مارچ. پایگاه تجاری هاینان جدا ثبت شده و در این آمار نیست.\n\nدر اکتبر ۲۰۲۵، شین‌هوا از نزدیک شدن بازسازی مرکز علوم و آموزش هوافضای ونچانگ به پایان خبر داد. نمایش ماکت کاوشگر چانگ‌ئه ۶ و بخش‌های آموزشی تاریخ فضانوردی و اکتشافات آینده، نمونه‌ای از ترویج علوم در شهر ونچانگ است. این مرکز آموزشی با تأسیسات پرتاب تفاوت دارد.\nمنبع تکمیلی: https://english.www.gov.cn/news/202510/08/content_WS68e5b72ac6d00ca5f9a069b7.html",
+    "ar_d": "منصتا ونتشانغ الحكوميتان 101 و201 في جزيرة هاينان، وتستخدمان لمهمات Long March. يُدرج موقع هاينان التجاري منفصلاً ولا يدخل في هذه الإحصاءات.\n\nأفادت شينخوا في أكتوبر 2025 بأن تجديد مركز علوم الفضاء والتعليم في ونشانغ اقترب من الاكتمال. ويجسد نموذج تشانغ آه-6 والمعارض المتعلقة بتاريخ الفضاء والاستكشاف المستقبلي أنشطة نشر العلوم في المدينة. ويختلف المركز التعليمي عن منشآت الإطلاق.\nمصدر إضافي: https://english.www.gov.cn/news/202510/08/content_WS68e5b72ac6d00ca5f9a069b7.html",
     "alt": "10 m",
     "equator_dist": "2,178 km (19.6° N)",
     "launches": [
@@ -7220,18 +7059,7 @@
     "stats_scope_fa": "فقط پدهای دولتی ۱۰۱ و ۲۰۱ (پدهای ۱۷۵ و ۱۷۶ در LL2)؛ پایگاه تجاری LC-1/LC-2 جداست. برش: ۶ نوامبر ۲۰۲۶.",
     "stats_scope_ar": "المنصتان الحكوميتان 101 و201 فقط (وسادتا LL2 رقم 175 و176)؛ ويُستبعد موقع LC-1/LC-2 التجاري المنفصل. حتى 6 نوفمبر 2026.",
     "country_ar": "الصين",
-    "photo_caption_ar": "نقل صاروخ لونغ مارش 5 إلى منصة الإطلاق في ونتشانغ",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=175&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=175&status__ids=3&limit=1&format=json"
-      },
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=176&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=176&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "نقل صاروخ لونغ مارش 5 إلى منصة الإطلاق في ونتشانغ"
   },
   {
     "id": "haiyang",
@@ -7252,9 +7080,9 @@
       "Gravity-1",
       "Ceres-1S"
     ],
-    "en_d": "China's sea-launch base of operations, allowing flexible low-inclination trajectories from mobile platforms.",
-    "fa_d": "پایگاه عملیات پرتاب دریایی چین؛ امکان مسیرهای انعطاف‌پذیر با شیب کم از سکوهای متحرک.",
-    "ar_d": "قاعدة عمليات الإطلاق البحري الصينية، تتيح مسارات مرنة ذات ميل مداري منخفض من منصات متحركة.",
+    "en_d": "China's sea-launch base of operations, allowing flexible low-inclination trajectories from mobile platforms.\n\nOn 24 September 2024, Smart Dragon-3 carried eight satellites into orbit from waters near Haiyang. The Taiyuan Satellite Launch Center conducted the offshore mission.\nAdditional source: https://english.www.gov.cn/news/202409/24/content_WS66f25e40c6d0868f4e8eb32c.html",
+    "fa_d": "پایگاه عملیات پرتاب دریایی چین؛ امکان مسیرهای انعطاف‌پذیر با شیب کم از سکوهای متحرک.\n\nدر ۲۴ سپتامبر ۲۰۲۴، هشت ماهواره از آب‌های نزدیک های‌یانگ با ماهواره‌بر اسمارت دراگون ۳ به مدار رفتند. مرکز پرتاب تای‌یوان مسئول اجرای این پرتاب دریایی بود.\nمنبع تکمیلی: https://english.www.gov.cn/news/202409/24/content_WS66f25e40c6d0868f4e8eb32c.html",
+    "ar_d": "قاعدة عمليات الإطلاق البحري الصينية، تتيح مسارات مرنة ذات ميل مداري منخفض من منصات متحركة.\n\nفي 24 سبتمبر 2024 حمل صاروخ سمارت دراغون 3 ثمانية أقمار صناعية إلى المدار من المياه القريبة من هايانغ. وتولى مركز تاييوان تنفيذ هذه المهمة البحرية.\nمصدر إضافي: https://english.www.gov.cn/news/202409/24/content_WS66f25e40c6d0868f4e8eb32c.html",
     "alt": "50 m",
     "equator_dist": "4,083 km (36.8° N)",
     "launches": [
@@ -7411,19 +7239,12 @@
     "stats_fail": 0,
     "stats_asof": "2026-10-23",
     "country_ar": "الصين",
-    "photo_caption_ar": "إطلاق بحري لصاروخ جييلونغ-3 من منصة عائمة في البحر الأصفر",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=185&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=185&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "إطلاق بحري لصاروخ جييلونغ-3 من منصة عائمة في البحر الأصفر"
   },
   {
     "id": "sriharikota",
     "en": "Satish Dhawan Space Centre (SHAR)",
-    "fa": "مرکز فضایی ساتیش دهاوان (SHAR)",
+    "fa": "مرکز فضایی ساتیش دهاوان (شار)",
     "ar": "مركز ساتيش داوان الفضائي (SHAR)",
     "country": "India",
     "country_fa": "هند",
@@ -7444,9 +7265,9 @@
       "LVM3",
       "SSLV"
     ],
-    "en_d": "India's only orbital spaceport, on Sriharikota Island; launched Chandrayaan-3 and Mangalyaan.",
-    "fa_d": "تنها فرودگاه فضایی مداری هند در جزیرهٔ سری‌هاریکوتا؛ محل پرتاب چاندرایان-۳ و منگل‌یان.",
-    "ar_d": "ميناء الهند المداري الوحيد في جزيرة سريهاريكوتا؛ انطلقت منه Chandrayaan-3 وMangalyaan.",
+    "en_d": "Satish Dhawan Space Centre at Sriharikota is India’s principal orbital launch site. ISRO identifies two existing operational complexes: FLP, which supports PSLV and SSLV, and SLP, developed for GSLV and LVM3. On 16 January 2025, India’s Cabinet approved a Third Launch Pad project for the Next Generation Launch Vehicle and as a standby for SLP. Its announced implementation target is four years, so the project must not be represented as an already operational pad.",
+    "fa_d": "مرکز فضایی ساتیش دهاوان در سری‌هاریکوتا، پایگاه اصلی پرتاب مداری هند است. ISRO دو مجتمع عملیاتی موجود را FLP و SLP معرفی می‌کند: FLP عمدتاً از PSLV و SSLV پشتیبانی می‌کند و SLP برای GSLV و LVM3 توسعه یافته است. دولت هند در ۱۶ ژانویهٔ ۲۰۲۵ ایجاد سکوی سوم را برای پرتابگر نسل بعدی و به‌عنوان سکوی پشتیبان SLP تصویب کرد؛ برنامهٔ اعلام‌شده چهار سال زمان‌بندی دارد، بنابراین این پروژه نباید با سکوی عملیاتی موجود یکی گرفته شود.",
+    "ar_d": "يُعد مركز ساتيش داوان الفضائي في سريهاريكوتا موقع الإطلاق المداري الرئيسي للهند. وتحدد ISRO مجمعين تشغيليين قائمين: FLP الذي يدعم PSLV وSSLV، وSLP المطوّر لمركبتي GSLV وLVM3. وفي 16 يناير 2025 وافق مجلس الوزراء الهندي على مشروع منصة إطلاق ثالثة لمركبة الإطلاق من الجيل التالي ولتكون منصة احتياطية لـSLP. والمدة المستهدفة المعلنة للتنفيذ أربع سنوات؛ لذلك لا ينبغي عرض المشروع على أنه منصة تشغيلية قائمة بالفعل.",
     "alt": "6 m",
     "equator_dist": "1,524 km (13.7° N)",
     "launches": [
@@ -7803,14 +7624,7 @@
     "stats_fail": 15,
     "stats_asof": "2026-10-23",
     "country_ar": "الهند",
-    "photo_caption_ar": "منصة الإطلاق الثانية في سريهاريكوتا مع صاروخ GSLV Mk III",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=14&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=14&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "منصة الإطلاق الثانية في سريهاريكوتا مع صاروخ GSLV Mk III"
   },
   {
     "id": "kulasekarapattinam",
@@ -7829,9 +7643,9 @@
       "SSLV",
       "private small launchers"
     ],
-    "en_d": "India's second spaceport in Tamil Nadu, optimised for small polar launches with a direct southern trajectory.",
-    "fa_d": "دومین فرودگاه فضایی هند در تامیل‌نادو؛ بهینه‌شده برای پرتاب‌های سبک قطبی با مسیر مستقیم جنوبی.",
-    "ar_d": "ميناء الهند الفضائي الثاني في تاميل نادو، مُهيأ لإطلاق المركبات الصغيرة إلى المدارات القطبية عبر مسار مباشر نحو الجنوب.",
+    "en_d": "India's second spaceport in Tamil Nadu, optimised for small polar launches with a direct southern trajectory.\n\nThe SSLV Launch Complex at Kulasekarapattinam is being developed as India’s second launch site, intended primarily for Small Satellite Launch Vehicle missions and launch activities by non-government space entities. ISRO reported on 29 August 2025 that construction was progressing on 32 of 33 major facilities and that the launch-pad foundation had been laid on 27 August. The complex includes stage-preparation and vehicle-integration buildings, a launch pad and rail system, range systems, telemetry and telecommand, safety facilities and civic amenities. ISRO’s 29 January 2026 achievements report targeted readiness by August 2026 and an orbital launch by year-end; however, a Department of Space reply on 23 July 2026 still described development as ongoing. On 2 November 2026, DTNext reported ISRO Chairman V. Narayanan’s statement that the first rocket launch was expected in March or April 2027. This is the latest located schedule attributed to the Chairman, not a completed launch.\nAdditional source: https://www.isro.gov.in/Foundation_Stone_Laid_for_Launch_Pad_at_SSLV_Launch_Complex.html",
+    "fa_d": "دومین فرودگاه فضایی هند در تامیل‌نادو؛ بهینه‌شده برای پرتاب‌های سبک قطبی با مسیر مستقیم جنوبی.\n\nمجتمع پرتاب SSLV در کولاسکاراپاتینام به‌عنوان دومین محل پرتاب هند برای پشتیبانی از پرتاب‌های ماهواره‌بر کوچک SSLV و فعالیت شرکت‌های غیردولتی فضایی تعریف شده است. طبق اطلاعیه ISRO در ۲۹ اوت ۲۰۲۵، ساخت ۳۲ مورد از ۳۳ تأسیسات اصلی در جریان بود و سنگ‌بنای سکوی پرتاب در ۲۷ اوت گذاشته شد؛ طرح شامل ساختمان‌های آماده‌سازی مرحله و یکپارچه‌سازی، سکوی پرتاب و ریل، سامانه‌های برد، تله‌متری و فرمان‌دهی، ایمنی و خدمات عمومی است. گزارش دستاوردهای ISRO در ۲۹ ژانویه ۲۰۲۶ آماده‌سازی مجموعه تا اوت ۲۰۲۶ و پرتاب مداری تا پایان همان سال را هدف‌گذاری کرده بود؛ بااین‌حال، پاسخ وزارت فضا در ۲۳ ژوئیه ۲۰۲۶ هنوز از ادامه توسعه مجموعه خبر می‌داد. سپس در ۲ نوامبر ۲۰۲۶، روزنامه DTNext به نقل از رئیس ISRO اعلام کرد نخستین پرتاب از این مجموعه برای مارس یا آوریل ۲۰۲۷ انتظار می‌رود. این آخرین زمان‌بندیِ در دسترس، نقل‌قول گزارش‌شده از رئیس ISRO است و نباید به‌عنوان پرتاب انجام‌شده تلقی شود.\nمنبع تکمیلی: https://www.isro.gov.in/Foundation_Stone_Laid_for_Launch_Pad_at_SSLV_Launch_Complex.html",
+    "ar_d": "ميناء الهند الفضائي الثاني في تاميل نادو، مُهيأ لإطلاق المركبات الصغيرة إلى المدارات القطبية عبر مسار مباشر نحو الجنوب.\n\nيجري تطوير مجمع إطلاق SSLV في كولاسيكاراباتينام ليكون موقع الإطلاق الثاني في الهند، ومخصصاً أساساً لمهمات المركبة الصغيرة وأنشطة الإطلاق للجهات الفضائية غير الحكومية. وذكرت ISRO في 29 أغسطس 2025 أن أعمال البناء كانت جارية في 32 من أصل 33 منشأة رئيسية، وأن حجر أساس منصة الإطلاق وُضع في 27 أغسطس. ويشمل المجمع مباني إعداد المراحل ودمج المركبة، ومنصة الإطلاق ومسارها، وأنظمة المدى والقياس عن بُعد والقيادة ومرافق السلامة والخدمات العامة. واستهدف تقرير إنجازات ISRO الصادر في 29 يناير 2026 الجاهزية بحلول أغسطس 2026 وإطلاقاً مدارياً قبل نهاية العام؛ إلا أن رد وزارة الفضاء في 23 يوليو 2026 ذكر أن أعمال التطوير ما زالت مستمرة. وفي 2 نوفمبر 2026، نقلت صحيفة DTNext عن رئيس ISRO ف. نارايانان توقعه إطلاق أول صاروخ في مارس أو أبريل 2027. وهذا أحدث جدول زمني عُثر عليه منسوباً إلى رئيس ISRO، وليس إطلاقاً تم بالفعل.\nمصدر إضافي: https://www.isro.gov.in/Foundation_Stone_Laid_for_Launch_Pad_at_SSLV_Launch_Complex.html",
     "alt": "5 m",
     "equator_dist": "931 km (8.4° N)",
     "launches": [
@@ -7938,14 +7752,7 @@
     "stats_fail": 0,
     "stats_asof": "2026-10-23",
     "country_ar": "الهند",
-    "photo_caption_ar": "ساحل تيروتشيندور قرب موقع إنشاء ميناء كولاسيكاراباتينام الفضائي",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=187&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=187&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "ساحل تيروتشيندور قرب موقع إنشاء ميناء كولاسيكاراباتينام الفضائي"
   },
   {
     "id": "tanegashima",
@@ -7965,9 +7772,9 @@
       "H-IIA",
       "H-IIB"
     ],
-    "en_d": "Japan's main orbital launch site, often called the most beautiful spaceport in the world.",
-    "fa_d": "پایگاه اصلی پرتاب مداری ژاپن؛ اغلب زیباترین فرودگاه فضایی جهان خوانده می‌شود.",
-    "ar_d": "موقع اليابان الرئيسي للإطلاق المداري، ويُوصف كثيرًا بأنه أجمل ميناء فضائي في العالم.",
+    "en_d": "Tanegashima is Japan’s principal large-rocket launch complex, covering about 9.7 million m². The Yoshinobu Launch Complex has two pads for large launch vehicles. Spacecraft test and assembly buildings, a spacecraft-and-fairing assembly building, the Vehicle Assembly Building and the Takesaki Range Control Center support the chain from vehicle and spacecraft preparation through launch and post-liftoff tracking.",
+    "fa_d": "مرکز فضایی تانگاشیما، مجتمع اصلی پرتاب موشک‌های ژاپن با مساحت حدود ۹٫۷ میلیون مترمربع است. مجموعهٔ یوشینوبو دو سکوی پرتاب برای پرتابگرهای بزرگ دارد. ساختمان‌های آزمون و مونتاژ فضاپیما، ساختمان مونتاژ محموله و پوشش، ساختمان مونتاژ موشک و مرکز کنترل محدودهٔ تاکه‌ساکی، زنجیرهٔ آماده‌سازی، بازرسی، بارگذاری، پرتاب و رهگیری پس از برخاست را در یک مجموعه پشتیبانی می‌کنند.",
+    "ar_d": "مركز تانغاشيما هو مجمع اليابان الرئيسي لإطلاق الصواريخ الكبيرة، وتبلغ مساحته نحو 9.7 ملايين متر مربع. ويضم مجمع يوشينوبو منصتين لمركبات الإطلاق الكبيرة. وتدعم مباني اختبار وتجميع المركبات الفضائية ومبنى تجميع المركبة والغطاء ومبنى تجميع الصاروخ ومركز تاكيساكي للتحكم في المدى سلسلة الإعداد والفحص والتحميل والإطلاق والتتبع بعد الإقلاع.",
     "alt": "60 m",
     "equator_dist": "3,376 km (30.4° N)",
     "launches": [
@@ -8324,14 +8131,7 @@
     "stats_fail": 5,
     "stats_asof": "2026-10-24",
     "country_ar": "اليابان",
-    "photo_caption_ar": "منصات الإطلاق في تانيغاشيما على ساحل المحيط الهادئ",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=26&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=26&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "منصات الإطلاق في تانيغاشيما على ساحل المحيط الهادئ"
   },
   {
     "id": "uchinoura",
@@ -8350,9 +8150,9 @@
       "Epsilon",
       "M-V (retired)"
     ],
-    "en_d": "Solid-rocket site that launched Hayabusa and many Japanese science missions.",
-    "fa_d": "پایگاه موشک‌های جامد؛ محل پرتاب هایابوسا و بسیاری از مأموریت‌های علمی ژاپن.",
-    "ar_d": "موقع مخصص للصواريخ الصلبة، أطلق مهمات Hayabusa والعديد من المهمات العلمية اليابانية.",
+    "en_d": "Solid-rocket site that launched Hayabusa and many Japanese science missions.\n\nUchinoura’s space science museum exhibits developmental models of scientific satellites and research instruments. Its OHSUMI memorial commemorates Japan’s first artificial satellite in 1970.\nAdditional source: https://www.isas.jaxa.jp/en/about/facilities/uchinoura.html",
+    "fa_d": "پایگاه موشک‌های جامد؛ محل پرتاب هایابوسا و بسیاری از مأموریت‌های علمی ژاپن.\n\nموزه علوم فضایی اوچینورا نمونه‌هایی از مدل‌های آزمایشی ماهواره‌های علمی و ابزارهای پژوهشی را نمایش می‌دهد. یادمان ماهواره اوسومی نیز به تاریخ نخستین ماهواره مصنوعی ژاپن در سال ۱۹۷۰ اختصاص دارد.\nمنبع تکمیلی: https://www.isas.jaxa.jp/en/about/facilities/uchinoura.html",
+    "ar_d": "موقع مخصص للصواريخ الصلبة، أطلق مهمات Hayabusa والعديد من المهمات العلمية اليابانية.\n\nيعرض متحف علوم الفضاء في أوتشينورا نماذج تطويرية لأقمار علمية وأدوات بحثية. ويخلّد نصب OHSUMI ذكرى أول قمر صناعي ياباني عام 1970.\nمصدر إضافي: https://www.isas.jaxa.jp/en/about/facilities/uchinoura.html",
     "alt": "50 m",
     "equator_dist": "3,470 km (31.3° N)",
     "launches": [
@@ -8559,14 +8359,7 @@
     "stats_fail": 10,
     "stats_asof": "2026-10-24",
     "country_ar": "اليابان",
-    "photo_caption_ar": "منظر لمنشآت مركز أوتشينورا الفضائي فوق التلال الساحلية",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=24&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=24&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "منظر لمنشآت مركز أوتشينورا الفضائي فوق التلال الساحلية"
   },
   {
     "id": "kii",
@@ -8584,9 +8377,9 @@
     "rockets": [
       "KAIROS"
     ],
-    "en_d": "Japan's first fully private orbital launch site, in Kushimoto, Wakayama.",
-    "fa_d": "نخستین پایگاه پرتاب مداری کاملاً خصوصی ژاپن در کوشیموتو، واکایاما.",
-    "ar_d": "أول موقع إطلاق مداري ياباني خاص بالكامل، في كوشيموتو بمحافظة واكاياما.",
+    "en_d": "Japan's first fully private orbital launch site, in Kushimoto, Wakayama.\n\nIn April 2025 the interactive Sora-Miru education centre opened in Kushimoto, with exhibitions and space-themed audiovisual experiences. It is a regional educational venue, not operational spaceport infrastructure.\nAdditional source: https://www.wakayama-kanko.or.jp/spots/detail_3612.html",
+    "fa_d": "نخستین پایگاه پرتاب مداری کاملاً خصوصی ژاپن در کوشیموتو، واکایاما.\n\nدر آوریل ۲۰۲۵ مرکز آموزشی تعاملی Sora-Miru در شهر کوشیموتو افتتاح شد. این مجموعه شامل نمایشگاه و سالن نمایش محتوای فضایی است و به‌عنوان فعالیت آموزشی منطقه معرفی می‌شود، نه بخشی از زیرساخت عملیاتی پایگاه.\nمنبع تکمیلی: https://www.wakayama-kanko.or.jp/spots/detail_3612.html",
+    "ar_d": "أول موقع إطلاق مداري ياباني خاص بالكامل، في كوشيموتو بمحافظة واكاياما.\n\nافتُتح مركز Sora-Miru التعليمي التفاعلي في كوشيموتو في أبريل 2025، ويضم معارض وعروضًا سمعية بصرية عن الفضاء. وهو مرفق تعليمي محلي لا جزء من البنية التشغيلية للميناء الفضائي.\nمصدر إضافي: https://www.wakayama-kanko.or.jp/spots/detail_3612.html",
     "alt": "50 m",
     "equator_dist": "3,722 km (33.5° N)",
     "launches": [
@@ -8718,14 +8511,7 @@
     "stats_fail": 3,
     "stats_asof": "2026-10-24",
     "country_ar": "اليابان",
-    "photo_caption_ar": "منظر جوي مشروح لميناء كي الفضائي قيد الإنشاء؛ موضع الإطلاق محدّد",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=166&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=166&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "منظر جوي مشروح لميناء كي الفضائي قيد الإنشاء؛ موضع الإطلاق محدّد"
   },
   {
     "id": "taiki",
@@ -8744,9 +8530,9 @@
       "MOMO",
       "ZERO (planned)"
     ],
-    "en_d": "Commercial spaceport in Hokkaido used by Interstellar Technologies and others.",
-    "fa_d": "فرودگاه فضایی تجاری در هوکایدو، مورد استفادهٔ اینترستلار تکنولوجیز و دیگران.",
-    "ar_d": "ميناء فضائي تجاري في هوكايدو تستخدمه Interstellar Technologies وجهات أخرى.",
+    "en_d": "Commercial spaceport in Hokkaido used by Interstellar Technologies and others.\n\nThe SORA exhibition centre interprets Taiki’s aerospace history. Its science displays include equipment and documentation from Japanese atmospheric-balloon and aviation research.\nAdditional source: https://hokkaidospaceport.com/en/sora/",
+    "fa_d": "فرودگاه فضایی تجاری در هوکایدو، مورد استفادهٔ اینترستلار تکنولوجیز و دیگران.\n\nمرکز نمایشگاهی SORA به معرفی تاریخچه فعالیت‌های هوافضایی شهر تایکی می‌پردازد. نمایش تجهیزات و مستندات پژوهش‌های بالن‌های جوی و آزمایش‌های هوانوردی ژاپن بخشی از محتوای علمی آن است.\nمنبع تکمیلی: https://hokkaidospaceport.com/en/sora/",
+    "ar_d": "ميناء فضائي تجاري في هوكايدو تستخدمه Interstellar Technologies وجهات أخرى.\n\nيعرّف مركز SORA للمعارض بتاريخ أنشطة الفضاء والطيران في تايكي. وتشمل معروضاته العلمية معدات ووثائق من أبحاث المناطيد الجوية والطيران اليابانية.\nمصدر إضافي: https://hokkaidospaceport.com/en/sora/",
     "alt": "50 m",
     "equator_dist": "4,720 km (42.5° N)",
     "launches": [
@@ -8957,14 +8743,7 @@
     "stats_scope_fa": "فقط تلاش‌های پرواز زیرمداری MOMO؛ پرتاب مداری نیستند.",
     "stats_scope_ar": "محاولات طيران MOMO شبه المدارية فقط؛ وليست إطلاقات مدارية.",
     "country_ar": "اليابان",
-    "photo_caption_ar": "منظر جوي للمدرج ومنشآت ميناء تايكي الفضائي في هوكايدو",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=32&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=32&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "منظر جوي للمدرج ومنشآت ميناء تايكي الفضائي في هوكايدو"
   },
   {
     "id": "naro",
@@ -8983,9 +8762,9 @@
       "Nuri (KSLV-II)",
       "Naro-1 (retired)"
     ],
-    "en_d": "South Korea's only spaceport, on Outer Naro Island; site of the indigenous Nuri launches.",
-    "fa_d": "تنها فرودگاه فضایی کره جنوبی در جزیرهٔ نارو؛ محل پرتاب موشک بومی «نوری».",
-    "ar_d": "ميناء كوريا الجنوبية الفضائي الوحيد، على جزيرة نارو الخارجية؛ وهو موقع إطلاق مركبات Nuri المحلية.",
+    "en_d": "South Korea's only spaceport, on Outer Naro Island; site of the indigenous Nuri launches.\n\nNaro’s space science museum presents fundamental space science, satellites and lunar exploration. KARI also describes student experience classes and science education for teachers.\nAdditional source: https://www.kari.re.kr/eng/contents/188",
+    "fa_d": "تنها فرودگاه فضایی کره جنوبی در جزیرهٔ نارو؛ محل پرتاب موشک بومی «نوری».\n\nموزه علوم فضایی نارو نمایشگاه‌هایی درباره اصول علوم فضایی، ماهواره‌ها و اکتشاف ماه دارد. مؤسسه KARI همچنین از کلاس‌های تجربه علوم فضایی برای دانش‌آموزان و دوره‌های آموزشی معلمان خبر می‌دهد.\nمنبع تکمیلی: https://www.kari.re.kr/eng/contents/188",
+    "ar_d": "ميناء كوريا الجنوبية الفضائي الوحيد، على جزيرة نارو الخارجية؛ وهو موقع إطلاق مركبات Nuri المحلية.\n\nيعرض متحف علوم الفضاء في نارو مبادئ علوم الفضاء والأقمار الصناعية واستكشاف القمر. ويذكر معهد KARI أيضًا حصصًا تطبيقية للطلاب وبرامج تعليمية للمعلمين.\nمصدر إضافي: https://www.kari.re.kr/eng/contents/188",
     "alt": "50 m",
     "equator_dist": "3,823 km (34.4° N)",
     "launches": [
@@ -9522,14 +9301,7 @@
     "stats_fail": 4,
     "stats_asof": "2026-10-24",
     "country_ar": "كوريا الشمالية",
-    "photo_caption_ar": "صاروخ أونها-3 على برج الإطلاق في سوهاي",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=7&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=7&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "صاروخ أونها-3 على برج الإطلاق في سوهاي"
   },
   {
     "id": "palmachim",
@@ -9781,14 +9553,7 @@
     "stats_fail": 2,
     "stats_asof": "2026-10-24",
     "country_ar": "إسرائيل",
-    "photo_caption_ar": "إطلاق ليلي لصاروخ شافيت (مهمة أوفيك 7) من بلماحيم",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=4&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=4&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "إطلاق ليلي لصاروخ شافيت (مهمة أوفيك 7) من بلماحيم"
   },
   {
     "id": "imam-khomeini",
@@ -10192,14 +9957,7 @@
     "stats_fail": 9,
     "stats_asof": "2026-10-24",
     "country_ar": "إيران",
-    "photo_caption_ar": "صاروخ سيمرغ في ميناء الإمام الخميني الفضائي الوطني، سمنان",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=2&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=2&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "صاروخ سيمرغ في ميناء الإمام الخميني الفضائي الوطني، سمنان"
   },
   {
     "id": "shahroud",
@@ -10478,14 +10236,7 @@
     "stats_fail": 1,
     "stats_asof": "2026-10-24",
     "country_ar": "إيران",
-    "photo_caption_ar": "الإطلاق الأول لصاروخ قاصد من ميناء شاهرود الفضائي",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=145&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=145&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "photo_caption_ar": "الإطلاق الأول لصاروخ قاصد من ميناء شاهرود الفضائي"
   },
   {
     "id": "chabahar",
@@ -10901,9 +10652,9 @@
       "HANBIT-TLV",
       "sounding rockets"
     ],
-    "en_d": "Brazil's equatorial spaceport at 2.3° S — one of the most energy-efficient launch locations on Earth; now open to commercial partners.",
-    "fa_d": "فرودگاه فضایی استوایی برزیل در عرض ۲٫۳ درجهٔ جنوبی — از کم‌هزینه‌ترین موقعیت‌های پرتاب روی زمین؛ اکنون میزبان شرکای تجاری.",
-    "ar_d": "ميناء فضائي برازيلي استوائي عند 2.3° جنوبًا، من أكثر مواقع الإطلاق كفاءةً في استهلاك الطاقة؛ وهو متاح الآن للشركاء التجاريين.",
+    "en_d": "Brazil's equatorial spaceport at 2.3° S — one of the most energy-efficient launch locations on Earth; now open to commercial partners.\n\nThrough the Circuito Espacial programme, students from Maranhão state schools visited the Alcântara Launch Center to learn about Brazil’s space programme and the origins of the centre.\nAdditional source: https://www.educacao.ma.gov.br/projeto-circuito-espacial-leva-alunos-da-rede-estadual-para-conhecerem-o-centro-de-lancamento-de-alcantara/",
+    "fa_d": "فرودگاه فضایی استوایی برزیل در عرض ۲٫۳ درجهٔ جنوبی — از کم‌هزینه‌ترین موقعیت‌های پرتاب روی زمین؛ اکنون میزبان شرکای تجاری.\n\nدر برنامهٔ آموزشی «مدار فضایی»، دانش‌آموزان مدارس دولتی مارانیائو از مرکز پرتاب آلکانتارا بازدید کردند و با تاریخچهٔ برنامهٔ فضایی برزیل و چگونگی تأسیس مرکز آشنا شدند.\nمنبع تکمیلی: https://www.educacao.ma.gov.br/projeto-circuito-espacial-leva-alunos-da-rede-estadual-para-conhecerem-o-centro-de-lancamento-de-alcantara/",
+    "ar_d": "ميناء فضائي برازيلي استوائي عند 2.3° جنوبًا، من أكثر مواقع الإطلاق كفاءةً في استهلاك الطاقة؛ وهو متاح الآن للشركاء التجاريين.\n\nزار طلاب المدارس الحكومية في ولاية مارانهاو مركز إطلاق ألكانتارا ضمن برنامج Circuito Espacial للتعرف إلى تاريخ برنامج الفضاء البرازيلي ونشأة المركز.\nمصدر إضافي: https://www.educacao.ma.gov.br/projeto-circuito-espacial-leva-alunos-da-rede-estadual-para-conhecerem-o-centro-de-lancamento-de-alcantara/",
     "alt": "45 m",
     "equator_dist": "264 km (2.4° S)",
     "launches": [
@@ -11110,14 +10861,7 @@
     "stats_total": 4,
     "stats_success": 1,
     "stats_fail": 3,
-    "stats_asof": "2026-11-14",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=150&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=150&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "stats_asof": "2026-11-14"
   },
   {
     "id": "woomera",
@@ -11137,9 +10881,9 @@
       "sounding rockets",
       "HyImpulse SR75"
     ],
-    "en_d": "Vast inland test range where Australia's first satellite WRESAT launched in 1967.",
-    "fa_d": "محدودهٔ آزمون وسیع داخلی؛ محل پرتاب نخستین ماهوارهٔ استرالیا (WRESAT) در ۱۹۶۷.",
-    "ar_d": "ميدان اختبار داخلي واسع أُطلق منه أول قمر صناعي أسترالي WRESAT عام 1967.",
+    "en_d": "Vast inland test range where Australia's first satellite WRESAT launched in 1967.\n\nThe University of Adelaide helped develop WRESAT. Launched from Woomera on 29 November 1967, the satellite operated for five days.\nAdditional source: https://www.space.gov.au/sites/default/files/media-documents/2024-01/australian-space-milestones.2024.pdf.pdf#page=4",
+    "fa_d": "محدودهٔ آزمون وسیع داخلی؛ محل پرتاب نخستین ماهوارهٔ استرالیا (WRESAT) در ۱۹۶۷.\n\nدانشگاه آدلاید در ساخت ماهوارهٔ ورست (WRESAT) مشارکت داشت. این ماهواره در ۲۹ نوامبر ۱۹۶۷ از وومرا به فضا رفت و پنج روز کار کرد.\nمنبع تکمیلی: https://www.space.gov.au/sites/default/files/media-documents/2024-01/australian-space-milestones.2024.pdf.pdf#page=4",
+    "ar_d": "ميدان اختبار داخلي واسع أُطلق منه أول قمر صناعي أسترالي WRESAT عام 1967.\n\nشاركت جامعة أديلايد في تطوير القمر الصناعي WRESAT الذي انطلق من ووميرا في 29 نوفمبر 1967 وعمل خمسة أيام.\nمصدر إضافي: https://www.space.gov.au/sites/default/files/media-documents/2024-01/australian-space-milestones.2024.pdf.pdf#page=4",
     "alt": "160 m",
     "equator_dist": "3,437 km (30.9° S)",
     "launches": [
@@ -11346,14 +11090,7 @@
     "stats_total": 6,
     "stats_success": 2,
     "stats_fail": 4,
-    "stats_asof": "2026-11-15",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=152&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=152&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "stats_asof": "2026-11-15"
   },
   {
     "id": "bowen",
@@ -11371,9 +11108,9 @@
     "rockets": [
       "Eris"
     ],
-    "en_d": "Australia's first licensed commercial orbital launch site, in northern Queensland.",
-    "fa_d": "نخستین پایگاه پرتاب مداری تجاری دارای مجوز استرالیا در شمال کوئینزلند.",
-    "ar_d": "أول موقع إطلاق مداري تجاري مرخّص في أستراليا، في شمال كوينزلاند.",
+    "en_d": "Australia's first licensed commercial orbital launch site, in northern Queensland.\n\nGilmour Space owns and operates the spaceport. It lists the Queensland Government, the Juru people and the wider Bowen community as project partners.\nAdditional source: https://www.gspace.com/launch",
+    "fa_d": "نخستین پایگاه پرتاب مداری تجاری دارای مجوز استرالیا در شمال کوئینزلند.\n\nشرکت گیلمور اسپیس مالک و بهره‌بردار پایگاه بوئن است. این شرکت از دولت کوئینزلند، بومیان جورو و جامعهٔ محلی بوئن به‌عنوان همکاران پروژه یاد می‌کند.\nمنبع تکمیلی: https://www.gspace.com/launch",
+    "ar_d": "أول موقع إطلاق مداري تجاري مرخّص في أستراليا، في شمال كوينزلاند.\n\nتملك شركة غيلمور سبيس ميناء بوين الفضائي وتتولى تشغيله. وتذكر الشركة ضمن شركائها حكومة كوينزلاند وشعب جورو والمجتمع المحلي في بوين.\nمصدر إضافي: https://www.gspace.com/launch",
     "alt": "10 m",
     "equator_dist": "2,219 km (20.0° S)",
     "launches": [
@@ -11505,14 +11242,7 @@
     "stats_total": 1,
     "stats_success": 0,
     "stats_fail": 1,
-    "stats_asof": "2026-11-15",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=181&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=181&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "stats_asof": "2026-11-15"
   },
   {
     "id": "arnhem",
@@ -11530,9 +11260,9 @@
     "rockets": [
       "NASA Black Brant sounding rockets"
     ],
-    "en_d": "Near-equatorial commercial site in the Northern Territory; hosted NASA's first launches from a commercial site outside the US.",
-    "fa_d": "پایگاه تجاری نزدیک به استوا در قلمرو شمالی؛ میزبان نخستین پرتاب‌های ناسا از یک پایگاه تجاری خارج از آمریکا.",
-    "ar_d": "موقع تجاري قريب من خط الاستواء في الإقليم الشمالي؛ استضاف أول عمليات إطلاق لناسا من موقع تجاري خارج الولايات المتحدة.",
+    "en_d": "Near-equatorial commercial site in the Northern Territory; hosted NASA's first launches from a commercial site outside the US.\n\nThe Northern Territory government records the Arnhem Space Centre proposal in 2017, when development was planned in partnership with Gumatj Corporation, owned by an East Arnhem Indigenous Traditional Owner group. This establishes the social context of the project’s origin, not the current status of any agreement.\nAdditional source: https://dtbar.nt.gov.au/industries/space-industry/history-of-space-in-the-territory/2017",
+    "fa_d": "پایگاه تجاری نزدیک به استوا در قلمرو شمالی؛ میزبان نخستین پرتاب‌های ناسا از یک پایگاه تجاری خارج از آمریکا.\n\nدر تاریخچه رسمی دولت قلمرو شمالی استرالیا، پیشنهاد ایجاد مرکز فضایی آرنهم در سال ۲۰۱۷ ثبت شده است. در آن طرح، توسعه مرکز با مشارکت شرکت گوماتج (Gumatj Corporation)، متعلق به یکی از گروه‌های مالکان سنتی بومی شرق آرنهم، پیش‌بینی شده بود. این سابقه به شناخت زمینه اجتماعی شکل‌گیری پروژه کمک می‌کند و به معنای تأیید وضعیت قراردادهای کنونی نیست.\nمنبع تکمیلی: https://dtbar.nt.gov.au/industries/space-industry/history-of-space-in-the-territory/2017",
+    "ar_d": "موقع تجاري قريب من خط الاستواء في الإقليم الشمالي؛ استضاف أول عمليات إطلاق لناسا من موقع تجاري خارج الولايات المتحدة.\n\nيوثّق تاريخ حكومة الإقليم الشمالي الأسترالي اقتراح إنشاء مركز أرنهيم الفضائي في عام 2017، عندما كان من المقرر تطويره بالشراكة مع مؤسسة Gumatj المملوكة لإحدى مجموعات الملاك التقليديين من السكان الأصليين في شرق أرنهيم. يوضح ذلك السياق الاجتماعي لنشأة المشروع ولا يؤكد الوضع الحالي للاتفاقيات.\nمصدر إضافي: https://dtbar.nt.gov.au/industries/space-industry/history-of-space-in-the-territory/2017",
     "alt": "30 m",
     "equator_dist": "1,375 km (12.4° S)",
     "launches": [
@@ -11689,14 +11419,7 @@
     "stats_total": 3,
     "stats_success": 3,
     "stats_fail": 0,
-    "stats_asof": "2026-11-16",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=160&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=160&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "stats_asof": "2026-11-16"
   },
   {
     "id": "koonibba",
@@ -11714,9 +11437,9 @@
     "rockets": [
       "suborbital vehicles"
     ],
-    "en_d": "Suborbital range in South Australia operated by Southern Launch with the Koonibba Community.",
-    "fa_d": "محدودهٔ زیرمداری در جنوب استرالیا با بهره‌برداری Southern Launch و جامعهٔ محلی کونیبا.",
-    "ar_d": "ميدان إطلاق شبه مداري في جنوب أستراليا تديره Southern Launch بالتعاون مع مجتمع كونيبا.",
+    "en_d": "Suborbital range in South Australia operated by Southern Launch with the Koonibba Community.\n\nIn 2026 the Australian Space Agency reported that astronaut Katherine Bennell-Pegg met pupils at Koonibba Aboriginal School and other regional schools during a national science outreach programme. This illustrates educational engagement with the local community, rather than facility operations.\nAdditional source: https://www.space.gov.au/news-and-media/australian-astronaut-katherine-bennell-pegg-national-stem-and-space-outreach-program-2026",
+    "fa_d": "محدودهٔ زیرمداری در جنوب استرالیا با بهره‌برداری Southern Launch و جامعهٔ محلی کونیبا.\n\nدر سال ۲۰۲۶، آژانس فضایی استرالیا گزارش داد که کاترین بنل‌پگ، فضانورد استرالیایی، در چارچوب برنامه ملی ترویج علوم و فناوری با دانش‌آموزان مدرسه بومیان کونوبا و مدارس دیگر منطقه دیدار کرده است. این نمونه‌ای از ارتباط آموزشی با جامعه محلی است، نه فعالیت عملیاتی مرکز.\nمنبع تکمیلی: https://www.space.gov.au/news-and-media/australian-astronaut-katherine-bennell-pegg-national-stem-and-space-outreach-program-2026",
+    "ar_d": "ميدان إطلاق شبه مداري في جنوب أستراليا تديره Southern Launch بالتعاون مع مجتمع كونيبا.\n\nأفادت وكالة الفضاء الأسترالية عام 2026 بأن رائدة الفضاء كاثرين بينيل بيغ التقت تلاميذ مدرسة كونيبّا للسكان الأصليين ومدارس إقليمية أخرى ضمن برنامج وطني لنشر العلوم. ويجسد ذلك التواصل التعليمي مع المجتمع المحلي لا أنشطة تشغيل المنشأة.\nمصدر إضافي: https://www.space.gov.au/news-and-media/australian-astronaut-katherine-bennell-pegg-national-stem-and-space-outreach-program-2026",
     "alt": "80 m",
     "equator_dist": "3,540 km (31.9° S)",
     "launches": [
@@ -11848,14 +11571,7 @@
     "stats_total": 1,
     "stats_success": 1,
     "stats_fail": 0,
-    "stats_asof": "2026-11-16",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=164&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=164&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "stats_asof": "2026-11-16"
   },
   {
     "id": "whalersway",
@@ -11873,9 +11589,9 @@
     "rockets": [
       "small polar launchers"
     ],
-    "en_d": "Polar-trajectory launch complex on the Eyre Peninsula, South Australia.",
-    "fa_d": "مجتمع پرتاب با مسیر قطبی در شبه‌جزیرهٔ آیر، جنوب استرالیا.",
-    "ar_d": "مجمع إطلاق بمسار قطبي على شبه جزيرة إير في جنوب أستراليا.",
+    "en_d": "Polar-trajectory launch complex on the Eyre Peninsula, South Australia.\n\nSouthern Launch’s environmental commitments for Whalers Way include cleaning up land in and around the site and improving habitat for native species.\nAdditional source: https://www.southernlaunch.space/environment",
+    "fa_d": "مجتمع پرتاب با مسیر قطبی در شبه‌جزیرهٔ آیر، جنوب استرالیا.\n\nشرکت ساوترن لانچ در برنامهٔ زیست‌محیطی ویلرز وی متعهد شده است زمین‌های داخل و اطراف پایگاه را پاک‌سازی کند و زیستگاه گونه‌های بومی را بهبود دهد.\nمنبع تکمیلی: https://www.southernlaunch.space/environment",
+    "ar_d": "مجمع إطلاق بمسار قطبي على شبه جزيرة إير في جنوب أستراليا.\n\nتشمل تعهدات ساوثرن لانش البيئية في ويلرز واي تنظيف الأراضي داخل الموقع وحوله وتحسين موائل الأنواع المحلية.\nمصدر إضافي: https://www.southernlaunch.space/environment",
     "alt": "40 m",
     "equator_dist": "3,881 km (35.0° S)",
     "launches": [
@@ -12007,14 +11723,7 @@
     "stats_total": 1,
     "stats_success": 0,
     "stats_fail": 1,
-    "stats_asof": "2026-11-17",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=156&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=156&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "stats_asof": "2026-11-17"
   },
   {
     "id": "sanmarco",
@@ -12032,9 +11741,9 @@
     "rockets": [
       "Scout"
     ],
-    "en_d": "Historic Italian offshore equatorial launch platform off Malindi, Kenya. Orbital launches took place from 1967 to 1988; the sea platform is inactive. The mainland Broglio Centre continues ground-segment tracking operations under ASI; Sapienza’s management role was historical.",
-    "fa_d": "سکوی پرتاب فراساحلی تاریخی ایتالیا نزدیک مالیندی کنیا؛ پرتاب‌های مداری از این سکو بین ۱۹۶۷ تا ۱۹۸۸ انجام شد و سکوی دریایی اکنون غیرفعال است. بخش زمینی بروگلیو هنوز برای ردیابی ماهواره‌ها فعال است و مدیریت کنونی با ASI است؛ نقش مدیریتی ساپینزا تاریخی بود.",
-    "ar_d": "منصة إطلاق بحرية استوائية إيطالية تاريخية قبالة ماليندي في كينيا. أُجريت الإطلاقات المدارية بين 1967 و1988، والمنصة البحرية غير نشطة الآن. ويواصل مركز بروغليو على اليابسة تشغيل خدمات التتبع الأرضية تحت إدارة ASI؛ أما دور جامعة سابينزا الإداري فكان تاريخياً.",
+    "en_d": "Historic Italian offshore equatorial launch platform off Malindi, Kenya. Orbital launches took place from 1967 to 1988; the sea platform is inactive. The mainland Broglio Centre continues ground-segment tracking operations under ASI; Sapienza’s management role was historical.\n\nThe Italian Space Agency’s description of the Broglio Centre includes research and training activities and a plan for an international space-education centre in Africa. This is part of Italian–Kenyan scientific cooperation; the description does not establish the completion or operation of that education centre.\nAdditional source: https://www.asi.it/en/the-agency/the-space-centers/luigi-broglio-space-center/",
+    "fa_d": "سکوی پرتاب فراساحلی تاریخی ایتالیا نزدیک مالیندی کنیا؛ پرتاب‌های مداری از این سکو بین ۱۹۶۷ تا ۱۹۸۸ انجام شد و سکوی دریایی اکنون غیرفعال است. بخش زمینی بروگلیو هنوز برای ردیابی ماهواره‌ها فعال است و مدیریت کنونی با ASI است؛ نقش مدیریتی ساپینزا تاریخی بود.\n\nآژانس فضایی ایتالیا در معرفی مرکز بروگلیو از فعالیت‌های پژوهشی و آموزشی و طرح ایجاد مرکز بین‌المللی آموزش فضایی در آفریقا یاد می‌کند. این برنامه به همکاری علمی ایتالیا و کنیا مربوط است؛ معرفی طرح، تأیید تکمیل یا بهره‌برداری آموزشی آن نیست.\nمنبع تکمیلی: https://www.asi.it/en/the-agency/the-space-centers/luigi-broglio-space-center/",
+    "ar_d": "منصة إطلاق بحرية استوائية إيطالية تاريخية قبالة ماليندي في كينيا. أُجريت الإطلاقات المدارية بين 1967 و1988، والمنصة البحرية غير نشطة الآن. ويواصل مركز بروغليو على اليابسة تشغيل خدمات التتبع الأرضية تحت إدارة ASI؛ أما دور جامعة سابينزا الإداري فكان تاريخياً.\n\nتذكر وكالة الفضاء الإيطالية في تعريفها بمركز بروغليو أنشطة البحث والتدريب وخطة إنشاء مركز دولي للتعليم الفضائي في أفريقيا. وتندرج الخطة ضمن التعاون العلمي الإيطالي الكيني؛ ولا يثبت ذكرها اكتمال المركز التعليمي أو تشغيله.\nمصدر إضافي: https://www.asi.it/en/the-agency/the-space-centers/luigi-broglio-space-center/",
     "alt": "0 m (سکوی دریایی)",
     "equator_dist": "326 km (2.9° S)",
     "launches": [
@@ -12249,14 +11958,7 @@
     "stats_total": 9,
     "stats_success": 9,
     "stats_fail": 0,
-    "stats_asof": "2026-11-17",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=151&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=151&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "stats_asof": "2026-11-17"
   },
   {
     "id": "hammaguir",
@@ -12275,9 +11977,9 @@
       "Véronique sounding rockets (historic)",
       "Diamant A"
     ],
-    "en_d": "France’s historic CIEES rocket test range in the Algerian Sahara, active from 1952 to 1967. It hosted suborbital tests and four Diamant A orbital launches from 1965 to 1967, all to low Earth orbit. France abandoned and transferred the site in July 1967; it is inactive.",
-    "fa_d": "میدان تاریخی آزمون راکت CIEES فرانسه در صحرای الجزایر که از ۱۹۵۲ تا ۱۹۶۷ فعال بود. در کنار آزمون‌های زیرمداری، چهار پرتاب مداری Diamant A بین ۱۹۶۵ تا ۱۹۶۷ از آن انجام شد؛ همگی به مدار پایین زمین رسیدند. فرانسه در ژوئیهٔ ۱۹۶۷ پایگاه را ترک و واگذار کرد؛ سایت اکنون غیرفعال است.",
-    "ar_d": "ميدان CIEES الفرنسي التاريخي لاختبار الصواريخ في الصحراء الجزائرية، عمل بين 1952 و1967. استضاف اختبارات شبه مدارية وأربعة إطلاقات مدارية لصاروخ Diamant A بين 1965 و1967، وجميعها إلى مدار أرضي منخفض. تركت فرنسا الموقع وسلمته في يوليو 1967؛ وهو غير نشط الآن.",
+    "en_d": "France’s historic CIEES rocket test range in the Algerian Sahara, active from 1952 to 1967. It hosted suborbital tests and four Diamant A orbital launches from 1965 to 1967, all to low Earth orbit. France abandoned and transferred the site in July 1967; it is inactive.\n\nOn 26 November 1965, the first flight of France’s Diamant launcher from Hammaguir in Algeria placed Astérix, the first French satellite, in orbit.\nAdditional source: https://cnes.fr/en/history",
+    "fa_d": "میدان تاریخی آزمون راکت CIEES فرانسه در صحرای الجزایر که از ۱۹۵۲ تا ۱۹۶۷ فعال بود. در کنار آزمون‌های زیرمداری، چهار پرتاب مداری Diamant A بین ۱۹۶۵ تا ۱۹۶۷ از آن انجام شد؛ همگی به مدار پایین زمین رسیدند. فرانسه در ژوئیهٔ ۱۹۶۷ پایگاه را ترک و واگذار کرد؛ سایت اکنون غیرفعال است.\n\nدر ۲۶ نوامبر ۱۹۶۵، نخستین پرواز ماهواره‌بر فرانسوی دیامان از حماقیر در الجزایر، آستریکس را در مدار قرار داد. آستریکس نخستین ماهوارهٔ فرانسه بود.\nمنبع تکمیلی: https://cnes.fr/en/history",
+    "ar_d": "ميدان CIEES الفرنسي التاريخي لاختبار الصواريخ في الصحراء الجزائرية، عمل بين 1952 و1967. استضاف اختبارات شبه مدارية وأربعة إطلاقات مدارية لصاروخ Diamant A بين 1965 و1967، وجميعها إلى مدار أرضي منخفض. تركت فرنسا الموقع وسلمته في يوليو 1967؛ وهو غير نشط الآن.\n\nفي 26 نوفمبر 1965 وضعت الرحلة الأولى للصاروخ الفرنسي ديامان من حماقير في الجزائر أستريكس، أول قمر صناعي فرنسي، في المدار.\nمصدر إضافي: https://cnes.fr/en/history",
     "alt": "700 m",
     "equator_dist": "3,428 km (30.9° N)",
     "launches": [
@@ -12465,14 +12167,7 @@
     "stats_total": 4,
     "stats_success": 4,
     "stats_fail": 0,
-    "stats_asof": "2026-11-18",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=147&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=147&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "stats_asof": "2026-11-18"
   },
   {
     "id": "sea-launch",
@@ -12490,9 +12185,9 @@
     "rockets": [
       "Zenit-3SL"
     ],
-    "en_d": "Converted oil platform that launched Zenit rockets from the equatorial Pacific, maximising payload to GTO.",
-    "fa_d": "سکوی نفتی بازسازی‌شده که موشک‌های زنیت را از استوای اقیانوس آرام پرتاب می‌کرد و ظرفیت محموله به GTO را به حداکثر می‌رساند.",
-    "ar_d": "منصة إطلاق حُوّلت من منصة نفطية، أطلقت صواريخ Zenit من خط الاستواء في المحيط الهادئ لزيادة الحمولة المتجهة إلى GTO.",
+    "en_d": "Converted oil platform that launched Zenit rockets from the equatorial Pacific, maximising payload to GTO.\n\nAt the European Centre for Space Law (ECSL) summer course in Brest in 1998, Sea Launch was discussed as a case of multinational maritime launch activity. The educational discussion addressed state liability for launches from international waters and jurisdiction over spacecraft.\nAdditional source: https://www.esa.int/esapub/ecsl/ecsl18.pdf#page=13",
+    "fa_d": "سکوی نفتی بازسازی‌شده که موشک‌های زنیت را از استوای اقیانوس آرام پرتاب می‌کرد و ظرفیت محموله به GTO را به حداکثر می‌رساند.\n\nدر دورهٔ تابستانی حقوق فضایی مرکز اروپایی حقوق فضا (ECSL) در برست فرانسه در سال ۱۹۹۸، سی‌لانچ به‌عنوان نمونه‌ای از همکاری چندملیتی در پرتاب دریایی بررسی شد. بحث آموزشی بر مسئولیت حقوقی دولت‌ها در پرتاب از آب‌های آزاد و صلاحیت نسبت به فضاپیما متمرکز بود.\nمنبع تکمیلی: https://www.esa.int/esapub/ecsl/ecsl18.pdf#page=13",
+    "ar_d": "منصة إطلاق حُوّلت من منصة نفطية، أطلقت صواريخ Zenit من خط الاستواء في المحيط الهادئ لزيادة الحمولة المتجهة إلى GTO.\n\nتناولت الدورة الصيفية للمركز الأوروبي لقانون الفضاء (ECSL) في بريست عام 1998 مشروع Sea Launch بوصفه مثالاً للتعاون متعدد الدول في الإطلاق البحري. وناقش المشاركون مسؤولية الدول القانونية عن الإطلاق من أعالي البحار والاختصاص المتعلق بالمركبات الفضائية.\nمصدر إضافي: https://www.esa.int/esapub/ecsl/ecsl18.pdf#page=13",
     "alt": "0 m (اقیانوس)",
     "equator_dist": "0 km (0.0° N)",
     "launches": [
@@ -12724,14 +12419,7 @@
     "stats_total": 40,
     "stats_success": 36,
     "stats_fail": 4,
-    "stats_asof": "2026-11-18",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=3&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=3&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "stats_asof": "2026-11-18"
   },
   {
     "id": "vostochny-angara",
@@ -12749,9 +12437,9 @@
     "rockets": [
       "Start-1"
     ],
-    "en_d": "Former missile base turned cosmodrome in the Amur region; closed in 2007 and superseded by Vostochny.",
-    "fa_d": "پایگاه موشکی سابق که به پایگاه فضایی تبدیل شد؛ در ۲۰۰۷ تعطیل و جای خود را به واستوچنی داد.",
-    "ar_d": "قاعدة صواريخ سابقة حُوّلت إلى ميناء فضائي في إقليم آمور؛ أُغلقت عام 2007 وحلّ محلها ميناء فوستوتشني.",
+    "en_d": "Former missile base turned cosmodrome in the Amur region; closed in 2007 and superseded by Vostochny.\n\nThe Odin space observatory, launched in February 2001, is part of the scientific legacy of historical Svobodny. Chalmers University's October 2026 update describes the first discovery of interstellar molecular oxygen and research on Earth's atmosphere and ozone layer, with spacecraft operations ending in August 2026. This history concerns the former Svobodny site, not today's Vostochny cosmodrome.\nAdditional source: https://www.chalmers.se/en/research/infrastructure/oso/telescopes-and-instruments/radio-astronomy-facilities/odin/",
+    "fa_d": "پایگاه موشکی سابق که به پایگاه فضایی تبدیل شد؛ در ۲۰۰۷ تعطیل و جای خود را به واستوچنی داد.\n\nیکی از نمونه‌های میراث علمی پایگاه تاریخی سووبودنی، رصدخانه فضایی اودین است که در فوریه ۲۰۰۱ به فضا رفت. دانشگاه چالمرز در به‌روزرسانی اکتبر ۲۰۲۶، کشف نخستین اکسیژن مولکولی میان‌ستاره‌ای و پژوهش درباره جو و لایه اُزن زمین را از دستاوردهای علمی مأموریت معرفی کرده و پایان فعالیت ماهواره را اوت ۲۰۲۶ ذکر کرده است. این سابقه به پایگاه تاریخی سووبودنی مربوط است، نه پایگاه وُستوچنی امروزی.\nمنبع تکمیلی: https://www.chalmers.se/en/research/infrastructure/oso/telescopes-and-instruments/radio-astronomy-facilities/odin/",
+    "ar_d": "قاعدة صواريخ سابقة حُوّلت إلى ميناء فضائي في إقليم آمور؛ أُغلقت عام 2007 وحلّ محلها ميناء فوستوتشني.\n\nيشكل المرصد الفضائي Odin، الذي أطلق في فبراير 2001، جزءا من الإرث العلمي لموقع سفوبودني التاريخي. ويذكر تحديث جامعة تشالمرز في أكتوبر 2026 أول اكتشاف للأكسجين الجزيئي بين النجوم وأبحاث الغلاف الجوي للأرض وطبقة الأوزون، وانتهاء تشغيل القمر في أغسطس 2026. وتتعلق هذه الخلفية بموقع سفوبودني السابق لا بميناء فوستوتشني الحالي.\nمصدر إضافي: https://www.chalmers.se/en/research/infrastructure/oso/telescopes-and-instruments/radio-astronomy-facilities/odin/",
     "alt": "240 m",
     "equator_dist": "5,754 km (51.8° N)",
     "launches": [
@@ -12883,14 +12571,7 @@
     "stats_total": 5,
     "stats_success": 5,
     "stats_fail": 0,
-    "stats_asof": "2026-11-19",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=146&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=146&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "stats_asof": "2026-11-19"
   },
   {
     "id": "jeju",
@@ -13032,9 +12713,9 @@
       "Delta IV Heavy (retired)",
       "Falcon 9 / Heavy (converting)"
     ],
-    "en_d": "Pad originally built for west-coast Space Shuttle launches; now being converted for Falcon Heavy.",
-    "fa_d": "سکویی که در اصل برای پرتاب شاتل از ساحل غربی ساخته شد؛ اکنون برای فالکون هوی بازسازی می‌شود.",
-    "ar_d": "منصة أُنشئت أصلًا لإطلاق مكوك الفضاء من الساحل الغربي؛ ويجري تحويلها الآن لتناسب Falcon Heavy.",
+    "en_d": "Pad originally built for west-coast Space Shuttle launches; now being converted for Falcon Heavy.\n\nThe Smithsonian National Air and Space Museum catalogs a Space Shuttle-era item associated with SLC-6 as A20120085000, donated in September 2011 by shuttle-program consulting engineer Dennis Jenkins. It preserves an aspect of the working lives of space-program personnel, not evidence of the complex's present facilities or status. The catalog text was retrieved from its public search index.\nAdditional source: https://www.si.edu/object/pass-vehicle-slc-6%3Anasm_A20120085000",
+    "fa_d": "سکویی که در اصل برای پرتاب شاتل از ساحل غربی ساخته شد؛ اکنون برای فالکون هوی بازسازی می‌شود.\n\nدر فهرست موزه ملی هوا و فضای اسمیتسونین، یک یادگار مرتبط با برنامه شاتل و مجموعه SLC-6 با شماره A20120085000 ثبت شده است که دنیس جنکینز، مهندس مشاور برنامه شاتل، در سپتامبر ۲۰۱۱ به موزه اهدا کرد. این شیء نمونه‌ای از حفظ میراث زندگی حرفه‌ای کارکنان برنامه فضایی است و شاهدی درباره وضعیت یا امکانات کنونی مجموعه نیست. متن فهرست موزه از نمایه عمومی بازیابی شد.\nمنبع تکمیلی: https://www.si.edu/object/pass-vehicle-slc-6%3Anasm_A20120085000",
+    "ar_d": "منصة أُنشئت أصلًا لإطلاق مكوك الفضاء من الساحل الغربي؛ ويجري تحويلها الآن لتناسب Falcon Heavy.\n\nيفهرس المتحف الوطني للطيران والفضاء التابع لسميثسونيان قطعة تذكارية مرتبطة بعصر المكوك الفضائي ومجمع SLC-6 تحت الرقم A20120085000، تبرع بها المهندس الاستشاري لبرنامج المكوك دينيس جنكينز في سبتمبر 2011. وتوثق القطعة جانبا من الحياة المهنية للعاملين في البرنامج، لا وضع المجمع أو مرافقه الحالية. استرجع نص الفهرس من الفهرسة العامة للبحث.\nمصدر إضافي: https://www.si.edu/object/pass-vehicle-slc-6%3Anasm_A20120085000",
     "alt": "110 m",
     "equator_dist": "3,840 km (34.6° N)",
     "launches": [
@@ -13280,9 +12961,9 @@
     "rockets": [
       "New Glenn"
     ],
-    "en_d": "Blue Origin's orbital pad at Cape Canaveral, from which New Glenn flies.",
-    "fa_d": "سکوی مداری بلواوریجین در کیپ کاناورال؛ محل پرتاب نیو گلن.",
-    "ar_d": "منصة الإطلاق المدارية التابعة لـBlue Origin في كيب كانافيرال، ومنها تنطلق New Glenn.",
+    "en_d": "Blue Origin's orbital pad at Cape Canaveral, from which New Glenn flies.\n\nAll seven Surveyor spacecraft left Launch Complex 36 for the Moon between 1966 and 1968. Five landed successfully, providing lunar surface data for the Apollo programme.\nAdditional source: https://tdglobal.ksc.nasa.gov/servlet/sm.web.Fetch/HABS-Solar.pdf?did=941694&rhid=1000&type=released#page=7",
+    "fa_d": "سکوی مداری بلواوریجین در کیپ کاناورال؛ محل پرتاب نیو گلن.\n\nبین سال‌های ۱۹۶۶ و ۱۹۶۸، هر هفت کاوشگر سرویور از مجتمع ۳۶ راهی ماه شدند. پنج کاوشگر با موفقیت فرود آمدند و داده‌هایی برای آماده‌سازی مأموریت‌های آپولو فراهم کردند.\nمنبع تکمیلی: https://tdglobal.ksc.nasa.gov/servlet/sm.web.Fetch/HABS-Solar.pdf?did=941694&rhid=1000&type=released#page=7",
+    "ar_d": "منصة الإطلاق المدارية التابعة لـBlue Origin في كيب كانافيرال، ومنها تنطلق New Glenn.\n\nانطلقت مركبات سيرفيور السبع من مجمع الإطلاق 36 نحو القمر بين عامي 1966 و1968. ونجحت خمس منها في الهبوط وجمعت بيانات عن سطح القمر تمهيدا لبعثات أبولو.\nمصدر إضافي: https://tdglobal.ksc.nasa.gov/servlet/sm.web.Fetch/HABS-Solar.pdf?did=941694&rhid=1000&type=released#page=7",
     "alt": "3 m",
     "equator_dist": "3,162 km (28.5° N)",
     "launches": [
@@ -13528,9 +13209,9 @@
     "rockets": [
       "New Shepard"
     ],
-    "en_d": "Blue Origin's private suborbital site in West Texas for New Shepard crew and research flights.",
-    "fa_d": "پایگاه خصوصی زیرمداری بلواوریجین در غرب تگزاس برای پروازهای سرنشین‌دار و پژوهشی نیو شپرد.",
-    "ar_d": "موقع Blue Origin الخاص شبه المداري في غرب تكساس لإطلاق New Shepard بطواقمه والرحلات البحثية.",
+    "en_d": "Blue Origin's private suborbital site in West Texas for New Shepard crew and research flights.\n\nBlue Origin founded its nonprofit Club for the Future in 2019. In March 2020, as remote schooling expanded, the club invited students to illustrate ideas for using space to benefit Earth on postcards. This is an operator-led education initiative, not an independent programme of the Corn Ranch site.\nAdditional source: https://www.blueorigin.com/news/club-for-the-future-at-home-activity",
+    "fa_d": "پایگاه خصوصی زیرمداری بلواوریجین در غرب تگزاس برای پروازهای سرنشین‌دار و پژوهشی نیو شپرد.\n\nمؤسسه غیرانتفاعی Club for the Future وابسته به بلو اوریجین در سال ۲۰۱۹ تأسیس شد. در مارس ۲۰۲۰، هم‌زمان با گسترش آموزش از راه دور، از دانش‌آموزان خواست ایده‌های خود را درباره کمک فناوری فضایی به زمین به صورت کارت‌پستال ترسیم کنند. این برنامه آموزشی به اپراتور تعلق دارد و برنامه مستقل مرکز کورن رنچ نیست.\nمنبع تکمیلی: https://www.blueorigin.com/news/club-for-the-future-at-home-activity",
+    "ar_d": "موقع Blue Origin الخاص شبه المداري في غرب تكساس لإطلاق New Shepard بطواقمه والرحلات البحثية.\n\nأسست بلو أوريجن مؤسستها غير الربحية Club for the Future عام 2019. وفي مارس 2020، مع توسع التعليم عن بعد، دعت المؤسسة الطلاب إلى رسم أفكار عن استفادة الأرض من الفضاء على بطاقات بريدية. وهذه مبادرة تعليمية للجهة المشغلة وليست برنامجاً مستقلاً لموقع كورن رانش.\nمصدر إضافي: https://www.blueorigin.com/news/club-for-the-future-at-home-activity",
     "alt": "1,120 m",
     "equator_dist": "3,489 km (31.4° N)",
     "launches": [
@@ -13762,14 +13443,7 @@
     "stats_total": 38,
     "stats_success": 37,
     "stats_fail": 1,
-    "stats_asof": "2026-11-20",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=29&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=29&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "stats_asof": "2026-11-20"
   },
   {
     "id": "mcgregor",
@@ -13787,9 +13461,9 @@
     "rockets": [
       "Merlin / Raptor acceptance testing"
     ],
-    "en_d": "Every SpaceX engine and most stages are hot-fire tested here before flight.",
-    "fa_d": "همهٔ موتورهای اسپیس‌ایکس و بیشتر مراحل، پیش از پرواز در اینجا آزمون آتش‌گرم می‌شوند.",
-    "ar_d": "تُختبر هنا محركات SpaceX وجميع مراحلها تقريبًا بإشعال ثابت قبل الرحلات.",
+    "en_d": "Every SpaceX engine and most stages are hot-fire tested here before flight.\n\nLocal broadcaster KWTX documented SpaceX's participation in McGregor's annual Founder's Day celebration in September 2025. The presentation of space-industry artifacts alongside local cultural festivities illustrates engagement with the surrounding community. The historical report does not establish public access to industrial facilities or their current status.\nAdditional source: https://www.kwtx.com/2025/09/23/spacex-parades-rockets-during-founders-day-mcgregor-texas/",
+    "fa_d": "همهٔ موتورهای اسپیس‌ایکس و بیشتر مراحل، پیش از پرواز در اینجا آزمون آتش‌گرم می‌شوند.\n\nگزارش محلی KWTX در سپتامبر ۲۰۲۵ مشارکت اسپیس‌ایکس در جشن سالانه روز بنیان‌گذاری مک‌گرگور را ثبت کرده است. نمایش عمومی آثار مرتبط با صنعت فضایی در کنار برنامه‌های فرهنگی شهر، نمونه‌ای از ارتباط این صنعت با جامعه محلی است. این گزارش مربوط به یک رویداد گذشته است و دسترسی عمومی به تأسیسات صنعتی یا وضعیت فعلی آن را اثبات نمی‌کند.\nمنبع تکمیلی: https://www.kwtx.com/2025/09/23/spacex-parades-rockets-during-founders-day-mcgregor-texas/",
+    "ar_d": "تُختبر هنا محركات SpaceX وجميع مراحلها تقريبًا بإشعال ثابت قبل الرحلات.\n\nوثقت محطة KWTX المحلية في سبتمبر 2025 مشاركة SpaceX في الاحتفال السنوي بيوم تأسيس ماكغريغور. ويوضح عرض قطع مرتبطة بصناعة الفضاء ضمن الاحتفالات الثقافية المحلية صلة الصناعة بالمجتمع. ولا يثبت هذا التقرير التاريخي إمكانية دخول الجمهور إلى المنشآت الصناعية أو وضعها الحالي.\nمصدر إضافي: https://www.kwtx.com/2025/09/23/spacex-parades-rockets-during-founders-day-mcgregor-texas/",
     "alt": "210 m",
     "equator_dist": "3,487 km (31.4° N)",
     "launches": [
@@ -13947,7 +13621,7 @@
   {
     "id": "stennis",
     "en": "NASA Stennis Space Center",
-    "fa": "مرکز فضایی استنیس (NASA)",
+    "fa": "مرکز فضایی استنیس ناسا",
     "ar": "مركز ستينيس الفضائي التابع لناسا",
     "country": "United States",
     "country_fa": "ایالات متحده",
@@ -13961,9 +13635,9 @@
       "SLS core stage green run",
       "RS-25 tests"
     ],
-    "en_d": "America's largest rocket propulsion test site, in Mississippi.",
-    "fa_d": "بزرگ‌ترین مرکز آزمون پیشران موشکی آمریکا در می‌سی‌سی‌پی.",
-    "ar_d": "أكبر موقع أمريكي لاختبار أنظمة الدفع الصاروخي، في ولاية ميسيسيبي.",
+    "en_d": "America's largest rocket propulsion test site, in Mississippi.\n\nINFINITY Science Center is Stennis’s official visitor centre. NASA describes exhibits including the Apollo 4 command module flown in 1967 and a replica of the ISS Destiny laboratory.\nAdditional source: https://www.nasa.gov/news-release/infinity-science-center-marks-10-years-as-nasa-visitor-center-gulf-coast-attraction/",
+    "fa_d": "بزرگ‌ترین مرکز آزمون پیشران موشکی آمریکا در می‌سی‌سی‌پی.\n\nمرکز علمی INFINITY مرکز رسمی بازدیدکنندگان استنیس است. گزارش ناسا از نمایش کپسول فرماندهی آپولو ۴ که در سال ۱۹۶۷ به فضا رفت و ماکت بخش دستینی ایستگاه فضایی بین‌المللی در این مرکز یاد می‌کند.\nمنبع تکمیلی: https://www.nasa.gov/news-release/infinity-science-center-marks-10-years-as-nasa-visitor-center-gulf-coast-attraction/",
+    "ar_d": "أكبر موقع أمريكي لاختبار أنظمة الدفع الصاروخي، في ولاية ميسيسيبي.\n\nمركز INFINITY العلمي هو مركز الزوار الرسمي لستينيس. وتشير ناسا إلى معروضات تشمل وحدة قيادة أبولو 4 التي حلقت عام 1967 ونموذجًا لمختبر ديستني في محطة الفضاء الدولية.\nمصدر إضافي: https://www.nasa.gov/news-release/infinity-science-center-marks-10-years-as-nasa-visitor-center-gulf-coast-attraction/",
     "alt": "8 m",
     "equator_dist": "3,372 km (30.4° N)",
     "launches": [
@@ -14146,7 +13820,7 @@
   {
     "id": "pad0a",
     "en": "MARS Pad 0A – Wallops",
-    "fa": "سکوی 0A والوپس (MARS)",
+    "fa": "سکوی 0A والوپس",
     "ar": "MARS، منصة 0A – والوبس",
     "country": "United States",
     "country_fa": "ایالات متحده",
@@ -14160,9 +13834,9 @@
       "Antares 230+",
       "Antares 330 (planned)"
     ],
-    "en_d": "Pad used by Antares for Cygnus ISS resupply missions.",
-    "fa_d": "سکوی مورد استفادهٔ آنتارس برای مأموریت‌های باری سیگنوس به ایستگاه فضایی.",
-    "ar_d": "منصة استُخدمت لإطلاق Antares في مهام إمداد محطة الفضاء الدولية بمركبة Cygnus.",
+    "en_d": "Pad used by Antares for Cygnus ISS resupply missions.\n\nOn 18 September 2013, a Cygnus cargo spacecraft left Wallops Pad 0A on a demonstration flight. It was the first spacecraft launched from Virginia bound for the International Space Station.\nAdditional source: https://www.nasa.gov/news-release/nasa-partner-orbital-sciences-launches-demonstration-mission-to-space-station/",
+    "fa_d": "سکوی مورد استفادهٔ آنتارس برای مأموریت‌های باری سیگنوس به ایستگاه فضایی.\n\nدر ۱۸ سپتامبر ۲۰۱۳، فضاپیمای باری سیگنوس در پروازی آزمایشی از سکوی ۰اِی والوپس راهی ایستگاه فضایی بین‌المللی شد. این نخستین بار بود که فضاپیمایی از ایالت ویرجینیا به مقصد این ایستگاه پرتاب می‌شد.\nمنبع تکمیلی: https://www.nasa.gov/news-release/nasa-partner-orbital-sciences-launches-demonstration-mission-to-space-station/",
+    "ar_d": "منصة استُخدمت لإطلاق Antares في مهام إمداد محطة الفضاء الدولية بمركبة Cygnus.\n\nفي 18 سبتمبر 2013 انطلقت مركبة الشحن سيغنوس من المنصة 0A في والوبس في رحلة تجريبية. وكانت أول مركبة تنطلق من ولاية فرجينيا باتجاه محطة الفضاء الدولية.\nمصدر إضافي: https://www.nasa.gov/news-release/nasa-partner-orbital-sciences-launches-demonstration-mission-to-space-station/",
     "alt": "2 m",
     "equator_dist": "4,201 km (37.8° N)",
     "launches": [
@@ -14384,9 +14058,9 @@
       "RSA-3 (historic test flights)",
       "Phoenix hybrid sounding rockets (suborbital)"
     ],
-    "en_d": "Active rocket and missile test range near Arniston, South Africa. It has hosted Phoenix suborbital sounding-rocket flights and ground engine tests; the highest published Phoenix altitude is 17.9 km. No orbital launch from Overberg is verified. Mura Space’s announced 2026 suborbital campaigns had not been reported as flown in the latest source reviewed; orbital launch capability remains a future development goal.",
-    "fa_d": "میدان فعال آزمون موشک و راکت نزدیک آرنیستون آفریقای جنوبی است. پروازهای زیرمداری راکت‌های پژوهشی Phoenix و آزمون‌های زمینی موتور در آن انجام شده؛ بیشترین ارتفاع منتشرشدهٔ Phoenix برابر ۱۷٫۹ کیلومتر است. هیچ پرتاب مداری از اووربرگ تأیید نشده است. در آخرین منبع بررسی‌شده، کمپین‌های زیرمداری اعلام‌شدهٔ Mura Space برای ۲۰۲۶ هنوز به‌عنوان پرواز انجام‌شده گزارش نشده‌اند؛ توان پرتاب مداری هدف توسعه‌ای آینده است.",
-    "ar_d": "ميدان نشط لاختبار الصواريخ قرب أرنيستون في جنوب أفريقيا. استضاف رحلات صاروخية بحثية شبه مدارية من سلسلة Phoenix واختبارات أرضية للمحركات؛ وأعلى ارتفاع منشور لرحلات Phoenix هو 17.9 كم. لم يتم التحقق من أي إطلاق مداري من أوفربيرغ. ولم يذكر أحدث مصدر تمت مراجعته أن الحملات شبه المدارية التي أعلنتها Mura Space لعام 2026 قد نُفذت؛ وتظل القدرة المدارية هدفاً تطويرياً مستقبلياً.",
+    "en_d": "Active rocket and missile test range near Arniston, South Africa. It has hosted Phoenix suborbital sounding-rocket flights and ground engine tests; the highest published Phoenix altitude is 17.9 km. No orbital launch from Overberg is verified. Mura Space’s announced 2026 suborbital campaigns had not been reported as flown in the latest source reviewed; orbital launch capability remains a future development goal.\n\nWestern Cape Government's Klipdrifsfontein estuary management plan describes the Overberg Review Committee as a mechanism for monitoring sustainable management of the De Hoop conservation area. It notes participation by independent scientific experts and local communities and review of environmental reports associated with Overberg. This documents an environmental governance mechanism at the time of the plan, not independently demonstrated conservation outcomes or the facility's operational status.\nAdditional source: https://d7.westerncape.gov.za/eadp/sites/eadp.westerncape.gov.za/files/atoms/files/A_Klipdrifsfontein%20EMP_Final_Janaury%202023_PdeV1.pdf#page=61",
+    "fa_d": "میدان فعال آزمون موشک و راکت نزدیک آرنیستون آفریقای جنوبی است. پروازهای زیرمداری راکت‌های پژوهشی Phoenix و آزمون‌های زمینی موتور در آن انجام شده؛ بیشترین ارتفاع منتشرشدهٔ Phoenix برابر ۱۷٫۹ کیلومتر است. هیچ پرتاب مداری از اووربرگ تأیید نشده است. در آخرین منبع بررسی‌شده، کمپین‌های زیرمداری اعلام‌شدهٔ Mura Space برای ۲۰۲۶ هنوز به‌عنوان پرواز انجام‌شده گزارش نشده‌اند؛ توان پرتاب مداری هدف توسعه‌ای آینده است.\n\nدر طرح مدیریت زیست‌محیطی خور کلیپ‌دریفتس‌فونتین منتشرشده از سوی دولت کیپ غربی، کمیته بررسی اوربرگ به‌عنوان سازوکاری برای نظارت بر مدیریت پایدار منطقه حفاظت‌شده دی‌هوپ معرفی شده است. سند از حضور کارشناسان علمی مستقل و نمایندگان جوامع محلی و بررسی گزارش‌های زیست‌محیطی مرتبط با اوربرگ سخن می‌گوید. این شاهد درباره سازوکار حکمرانی محیط‌زیست در زمان تدوین سند است، نه اثبات موفقیت اقدامات حفاظتی یا وضعیت عملیاتی مجموعه.\nمنبع تکمیلی: https://d7.westerncape.gov.za/eadp/sites/eadp.westerncape.gov.za/files/atoms/files/A_Klipdrifsfontein%20EMP_Final_Janaury%202023_PdeV1.pdf#page=61",
+    "ar_d": "ميدان نشط لاختبار الصواريخ قرب أرنيستون في جنوب أفريقيا. استضاف رحلات صاروخية بحثية شبه مدارية من سلسلة Phoenix واختبارات أرضية للمحركات؛ وأعلى ارتفاع منشور لرحلات Phoenix هو 17.9 كم. لم يتم التحقق من أي إطلاق مداري من أوفربيرغ. ولم يذكر أحدث مصدر تمت مراجعته أن الحملات شبه المدارية التي أعلنتها Mura Space لعام 2026 قد نُفذت؛ وتظل القدرة المدارية هدفاً تطويرياً مستقبلياً.\n\nتصف خطة حكومة كيب الغربية لإدارة مصب كليب دريفتس فونتين لجنة مراجعة أوفربرغ بأنها آلية لمتابعة الإدارة المستدامة لمنطقة دي هوب المحمية. وتشير إلى مشاركة خبراء علميين مستقلين وممثلين عن المجتمعات المحلية ومراجعة تقارير بيئية مرتبطة بأوفربرغ. ويوثق ذلك آلية الحوكمة البيئية وقت إعداد الخطة، لا نجاح إجراءات الحماية بصورة مستقلة أو الحالة التشغيلية للمنشأة.\nمصدر إضافي: https://d7.westerncape.gov.za/eadp/sites/eadp.westerncape.gov.za/files/atoms/files/A_Klipdrifsfontein%20EMP_Final_Janaury%202023_PdeV1.pdf#page=61",
     "alt": "20 m",
     "equator_dist": "3,842 km (34.6° S)",
     "launches": [
@@ -14581,9 +14255,9 @@
     "first": null,
     "pads": "No verified pads; seven were proposed in the expired 2023 MoU",
     "rockets": [],
-    "en_d": "A proposed commercial spaceport project in the Obock region. Djibouti signed a 2023 memorandum with HKATG and Touchroad, but the MoU lapsed without a formal construction contract. No physical construction or operational launch facilities have been verified. The map pin is approximate and marks the proposed region, not a surveyed launch site.",
-    "fa_d": "طرح پیشنهادی پایگاه فضایی تجاری در منطقهٔ اوبوک است. جیبوتی در ۲۰۲۳ با HKATG و Touchroad تفاهم‌نامه امضا کرد، اما تفاهم‌نامه بدون قرارداد رسمی ساخت منقضی شد. ساخت‌وساز یا تأسیسات عملیاتی پرتاب تأیید نشده است. نشان نقشه تقریبی است و منطقهٔ پیشنهادی را نشان می‌دهد، نه محل مساحی‌شدهٔ سکوی پرتاب.",
-    "ar_d": "مشروع ميناء فضائي تجاري مقترح في منطقة أوبوك. وقعت جيبوتي مذكرة تفاهم مع HKATG وTouchroad عام 2023، لكنها انتهت دون عقد إنشاء رسمي. لم يتم التحقق من أعمال بناء فعلية أو مرافق إطلاق تشغيلية. دبوس الخريطة تقريبي ويدل على المنطقة المقترحة، لا على موقع إطلاق ممسوح.",
+    "en_d": "A proposed commercial spaceport project in the Obock region. Djibouti signed a 2023 memorandum with HKATG and Touchroad, but the MoU lapsed without a formal construction contract. No physical construction or operational launch facilities have been verified. The map pin is approximate and marks the proposed region, not a surveyed launch site.\n\nA corporate disclosure published through the Hong Kong Exchanges in January 2023 specified that the memorandum for the proposed commercial spaceport in Djibouti was to run for three months and that the corporate parties intended to establish a project company to enter a formal contract. The historical disclosure clarifies the preliminary nature of the arrangement and the distinction between a memorandum and a formal contract, not evidence of a subsequent contract, construction or operation.\nAdditional source: https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0110/2023011000005.pdf#page=2",
+    "fa_d": "طرح پیشنهادی پایگاه فضایی تجاری در منطقهٔ اوبوک است. جیبوتی در ۲۰۲۳ با HKATG و Touchroad تفاهم‌نامه امضا کرد، اما تفاهم‌نامه بدون قرارداد رسمی ساخت منقضی شد. ساخت‌وساز یا تأسیسات عملیاتی پرتاب تأیید نشده است. نشان نقشه تقریبی است و منطقهٔ پیشنهادی را نشان می‌دهد، نه محل مساحی‌شدهٔ سکوی پرتاب.\n\nاطلاعیه شرکتی منتشرشده از طریق بورس هنگ‌کنگ در ژانویه ۲۰۲۳ تصریح می‌کرد که تفاهم‌نامه پروژه تجاری فضایی جیبوتی برای یک دوره سه‌ماهه تنظیم شده بود و طرف‌های شرکتی قصد داشتند برای انعقاد قرارداد رسمی، شرکت پروژه‌ای تشکیل دهند. این سند تاریخی، ماهیت مقدماتی توافق و تمایز حقوقی تفاهم‌نامه با قرارداد رسمی را روشن می‌کند؛ به معنی تأیید انعقاد قرارداد بعدی، ساخت یا بهره‌برداری نیست.\nمنبع تکمیلی: https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0110/2023011000005.pdf#page=2",
+    "ar_d": "مشروع ميناء فضائي تجاري مقترح في منطقة أوبوك. وقعت جيبوتي مذكرة تفاهم مع HKATG وTouchroad عام 2023، لكنها انتهت دون عقد إنشاء رسمي. لم يتم التحقق من أعمال بناء فعلية أو مرافق إطلاق تشغيلية. دبوس الخريطة تقريبي ويدل على المنطقة المقترحة، لا على موقع إطلاق ممسوح.\n\nأوضح إفصاح مؤسسي نشر عبر بورصة هونغ كونغ في يناير 2023 أن مذكرة التفاهم الخاصة بمشروع الميناء الفضائي التجاري المقترح في جيبوتي حددت مدة ثلاثة أشهر، وأن الأطراف المؤسسية كانت تعتزم تأسيس شركة للمشروع لإبرام عقد رسمي. ويوضح ذلك الطبيعة التمهيدية للاتفاق والتمييز بين المذكرة والعقد الرسمي، ولا يثبت إبرام عقد لاحق أو البناء أو التشغيل.\nمصدر إضافي: https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0110/2023011000005.pdf#page=2",
     "alt": "—",
     "equator_dist": "Approx. 1,327 km (approximate regional pin)",
     "launches": [],
@@ -14678,9 +14352,9 @@
     "fa": "بندر هوافضایی موهاوی",
     "ar": "ميناء موهافي الجوي والفضائي",
     "en": "Mojave Air and Space Port",
-    "fa_d": "نخستین بندر فضایی داخلی دارای مجوز آمریکا (۲۰۰۴)؛ زادگاه نخستین پرواز فضایی خصوصی سرنشین‌دار جهان با اسپیس‌شیپ‌وان.",
-    "ar_d": "أول ميناء فضائي داخلي مرخّص في أمريكا (2004)؛ وهو مهد أول رحلة فضائية مأهولة خاصة في العالم بواسطة SpaceShipOne.",
-    "en_d": "America's first licensed inland spaceport (2004); birthplace of the world's first private crewed spaceflight with SpaceShipOne.",
+    "fa_d": "نخستین بندر فضایی داخلی دارای مجوز آمریکا (۲۰۰۴)؛ زادگاه نخستین پرواز فضایی خصوصی سرنشین‌دار جهان با اسپیس‌شیپ‌وان.\n\nدر معرفی میراث هوانوردی موهاوی، مجموعه عمومی Legacy Park شامل ماکت اسپیس‌شیپ‌وان و ماکت هواپیمای وویجر است. نمایشگاه‌های دوره‌ای هواپیماهای تاریخی نیز بخشی از برنامه ترویج تاریخ هوانوردی معرفی شده‌اند.\nمنبع تکمیلی: https://tour.mojaveairport.com/index.php/point6",
+    "ar_d": "أول ميناء فضائي داخلي مرخّص في أمريكا (2004)؛ وهو مهد أول رحلة فضائية مأهولة خاصة في العالم بواسطة SpaceShipOne.\n\nتضم حديقة Legacy Park العامة في موهافي نموذجًا لمركبة SpaceShipOne وآخر لطائرة Voyager. وتندرج عروض الطائرات التاريخية الدورية ضمن أنشطة التثقيف بتاريخ الطيران.\nمصدر إضافي: https://tour.mojaveairport.com/index.php/point6",
+    "en_d": "America's first licensed inland spaceport (2004); birthplace of the world's first private crewed spaceflight with SpaceShipOne.\n\nMojave’s public Legacy Park displays a SpaceShipOne replica and a model of the Voyager aircraft. Periodic historic-aircraft exhibitions are also described as aviation education.\nAdditional source: https://tour.mojaveairport.com/index.php/point6",
     "country": "USA",
     "country_fa": "آمریکا",
     "lat": 35.0594,
@@ -14818,9 +14492,9 @@
     "fa": "بندر فضایی کورنوال",
     "ar": "ميناء كورنوال الفضائي",
     "en": "Spaceport Cornwall",
-    "fa_d": "نخستین مکان تلاش پرتاب مداری از خاک بریتانیا (۲۰۲۳) با پرتاب افقی ویرجین اوربیت از فرودگاه نیوکی.",
-    "ar_d": "موقع أول محاولة إطلاق مداري من الأراضي البريطانية (2023)، عبر الإطلاق الجوي الأفقي لـVirgin Orbit من مطار نيوكواي.",
-    "en_d": "Site of the first orbital launch attempt from British soil (2023), via Virgin Orbit's horizontal launch from Newquay Airport.",
+    "fa_d": "نخستین مکان تلاش پرتاب مداری از خاک بریتانیا (۲۰۲۳) با پرتاب افقی ویرجین اوربیت از فرودگاه نیوکی.\n\nدر تابستان ۲۰۲۱ نمایشگاهی با عنوان «داستان یک ماهواره» برگزار شد و معرفی تور مجازی آن در وب‌سایت اسپیس‌پورت کورنوال منتشر شده است. این رویداد نمونه‌ای از فعالیت ترویج علم است، نه یک مأموریت فضایی.\nمنبع تکمیلی: https://spaceportcornwall.com/virtual-tour/",
+    "ar_d": "موقع أول محاولة إطلاق مداري من الأراضي البريطانية (2023)، عبر الإطلاق الجوي الأفقي لـVirgin Orbit من مطار نيوكواي.\n\nتصف صفحة الجولة الافتراضية لميناء كورنوال معرضًا بعنوان «قصة قمر صناعي» أقيم صيف 2021. وهو مثال على نشر العلوم للجمهور وليس مهمة فضائية.\nمصدر إضافي: https://spaceportcornwall.com/virtual-tour/",
+    "en_d": "Site of the first orbital launch attempt from British soil (2023), via Virgin Orbit's horizontal launch from Newquay Airport.\n\nA summer 2021 exhibition called Story of a Satellite is described on Spaceport Cornwall’s virtual-tour page. It is an example of public science outreach rather than a space mission.\nAdditional source: https://spaceportcornwall.com/virtual-tour/",
     "country": "UK",
     "country_fa": "بریتانیا",
     "lat": 50.4406,
@@ -14898,12 +14572,12 @@
   },
   {
     "id": "thumba",
-    "fa": "پایگاه پرتاب راکت استوایی تومبا (TERLS)",
+    "fa": "پایگاه پرتاب راکت استوایی تومبا",
     "ar": "محطة ثمبا الاستوائية لإطلاق الصواريخ (TERLS)",
     "en": "Thumba Equatorial Rocket Launching Station (TERLS)",
-    "fa_d": "زادگاه برنامهٔ فضایی هند (۱۹۶۳)؛ پایگاه بین‌المللی راکت‌های کاوشی زیر نظر سازمان ملل، درست روی استوای مغناطیسی.",
-    "ar_d": "مهد برنامج الهند الفضائي (1963)؛ ميدان دولي للصواريخ السبرية برعاية الأمم المتحدة، يقع على خط الاستواء المغناطيسي.",
-    "en_d": "Birthplace of India's space program (1963); a UN-sponsored international sounding-rocket range sitting on the magnetic equator.",
+    "fa_d": "زادگاه برنامهٔ فضایی هند (۱۹۶۳)؛ پایگاه بین‌المللی راکت‌های کاوشی زیر نظر سازمان ملل، درست روی استوای مغناطیسی.\n\nساختمان کلیسای تاریخی سنت مری مگدالن که در آغاز برنامه فضایی هند کاربرد علمی و اداری داشت، در سال ۱۹۸۵ به موزه فضایی VSSC تبدیل شد. نمایش کپسول بازیابی‌شده آزمایش SRE-1 از نمونه‌های آثار تاریخی موزه است.\nمنبع تکمیلی: https://spacemuseum.vssc.gov.in/about.html",
+    "ar_d": "مهد برنامج الهند الفضائي (1963)؛ ميدان دولي للصواريخ السبرية برعاية الأمم المتحدة، يقع على خط الاستواء المغناطيسي.\n\nتحولت كنيسة القديسة مريم المجدلية السابقة، التي استُخدمت للأعمال العلمية والإدارية المبكرة في البرنامج الفضائي الهندي، إلى متحف VSSC الفضائي عام 1985. ومن معروضاته التاريخية كبسولة SRE-1 المستعادة.\nمصدر إضافي: https://spacemuseum.vssc.gov.in/about.html",
+    "en_d": "Birthplace of India's space program (1963); a UN-sponsored international sounding-rocket range sitting on the magnetic equator.\n\nThe former St Mary Magdalene church, used for early scientific and administrative work in India’s space programme, became the VSSC space museum in 1985. Its historic exhibits include the recovered SRE-1 capsule.\nAdditional source: https://spacemuseum.vssc.gov.in/about.html",
     "country": "India",
     "country_fa": "هند",
     "lat": 8.5316,
@@ -15169,23 +14843,16 @@
     "stats_total": 2,
     "stats_success": 0,
     "stats_fail": 2,
-    "stats_asof": "2026-11-20",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=153&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=153&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "stats_asof": "2026-11-20"
   },
   {
     "id": "yasny",
     "fa": "پایگاه پرتاب یاسنی (دومباروفسکی)",
     "ar": "قاعدة ياسني للإطلاق (دومباروفسكي)",
     "en": "Yasny Launch Base (Dombarovsky)",
-    "fa_d": "پایگاه سیلوهای موشکی اورنبورگ که ۲۰۰۶ تا ۲۰۱۵ با راکت تبدیلی دنپر میزبان ۱۰ پرتاب مداری تجاری بود.",
-    "ar_d": "قاعدة صوامع لصواريخ ICBM في أورينبورغ، استضافت عشرة إطلاقات مدارية تجارية بصاروخ Dnepr المحوّل بين 2006 و2015.",
-    "en_d": "An Orenburg ICBM silo base that hosted ten commercial orbital launches with the converted Dnepr rocket from 2006 to 2015.",
+    "fa_d": "پایگاه سیلوهای موشکی اورنبورگ که ۲۰۰۶ تا ۲۰۱۵ با راکت تبدیلی دنپر میزبان ۱۰ پرتاب مداری تجاری بود.\n\nثبت رسمی شیء فضایی لهستان در سند سازمان ملل مورخ ژانویه ۲۰۱۴، ماهواره نجومی BRITE-PL-1 با نام «لم» را در پیشینه علمی یاسنی ثبت می‌کند. هدف علمی اعلام‌شده، مشاهده ستارگان پرنور و پرجرم بود و مالک یا بهره‌بردار ماهواره مرکز تحقیقات فضایی آکادمی علوم لهستان معرفی شده است. این سابقه علمی درباره مأموریت گذشته است و بیانگر وضعیت عملیاتی امروز نیست.\nمنبع تکمیلی: https://www.unoosa.org/pdf/reports/regdocs/ser695E.pdf#page=2",
+    "ar_d": "قاعدة صوامع لصواريخ ICBM في أورينبورغ، استضافت عشرة إطلاقات مدارية تجارية بصاروخ Dnepr المحوّل بين 2006 و2015.\n\nيوثق تسجيل جسم فضائي بولندي نشرته الأمم المتحدة في يناير 2014 القمر الفلكي BRITE-PL-1 المسمى Lem ضمن التاريخ العلمي لياسني. وكان هدفه المعلن دراسة النجوم الساطعة عالية الكتلة، وحدد مركز أبحاث الفضاء التابع للأكاديمية البولندية للعلوم بصفته المالك أو المشغل. وتتعلق هذه السابقة بمهمة علمية قديمة لا بحالة التشغيل الحالية.\nمصدر إضافي: https://www.unoosa.org/pdf/reports/regdocs/ser695E.pdf#page=2",
+    "en_d": "An Orenburg ICBM silo base that hosted ten commercial orbital launches with the converted Dnepr rocket from 2006 to 2015.\n\nA Polish space-object registration published by the United Nations in January 2014 identifies the astronomical satellite BRITE-PL-1, named Lem, in Yasny's scientific history. Its stated purpose was the study of luminous massive stars, and its owner or operator was identified as the Space Research Centre of the Polish Academy of Sciences. This concerns a past scientific mission, not present operating status.\nAdditional source: https://www.unoosa.org/pdf/reports/regdocs/ser695E.pdf#page=2",
     "country": "Russia",
     "country_fa": "روسیه",
     "lat": 51.094,
@@ -15313,23 +14980,16 @@
     "stats_total": 10,
     "stats_success": 10,
     "stats_fail": 0,
-    "stats_asof": "2026-11-21",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=5&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=5&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "stats_asof": "2026-11-21"
   },
   {
     "id": "white-sands",
     "fa": "بُرد موشکی وایت سندز",
     "ar": "ميدان وايت ساندز لاختبار الصواريخ",
     "en": "White Sands Missile Range",
-    "fa_d": "کهن‌ترین بُرد آزمایش آمریکا (۱۹۴۵)؛ خانهٔ وی-۲های اسیری، تنها فرود شاتل در نیومکزیکو و آزمون فرار اوریون.",
-    "ar_d": "أقدم ميدان اختبار في أمريكا (1945)؛ شهد اختبارات صواريخ V-2 المستولى عليها، والهبوط الوحيد للمكوك في نيو مكسيكو، واختبار الإجهاض لـOrion.",
-    "en_d": "America's oldest test range (1945); home of the captured V-2s, the only shuttle landing in New Mexico, and Orion's abort test.",
+    "fa_d": "کهن‌ترین بُرد آزمایش آمریکا (۱۹۴۵)؛ خانهٔ وی-۲های اسیری، تنها فرود شاتل در نیومکزیکو و آزمون فرار اوریون.\n\nدر ۳۰ مارس ۱۹۸۲، جک لوسما و گوردون فولرتون شاتل کلمبیا را در پایان مأموریت STS-3 در وایت سندز فرود آوردند. محمولهٔ اصلی این پرواز هشت‌روزه OSS-1 بود.\nمنبع تکمیلی: https://www.nasa.gov/wp-content/uploads/2023/04/flights-columbia-03.pdf#page=2",
+    "ar_d": "أقدم ميدان اختبار في أمريكا (1945)؛ شهد اختبارات صواريخ V-2 المستولى عليها، والهبوط الوحيد للمكوك في نيو مكسيكو، واختبار الإجهاض لـOrion.\n\nفي 30 مارس 1982 هبط جاك لوسما وغوردون فولرتون بالمكوك كولومبيا في وايت ساندز في ختام مهمة STS-3. وكانت OSS-1 الحمولة الرئيسية لهذه الرحلة التي استمرت ثمانية أيام.\nمصدر إضافي: https://www.nasa.gov/wp-content/uploads/2023/04/flights-columbia-03.pdf#page=2",
+    "en_d": "America's oldest test range (1945); home of the captured V-2s, the only shuttle landing in New Mexico, and Orion's abort test.\n\nOn 30 March 1982, Jack Lousma and Gordon Fullerton landed Columbia at White Sands to conclude STS-3. The primary payload of the eight-day flight was OSS-1.\nAdditional source: https://www.nasa.gov/wp-content/uploads/2023/04/flights-columbia-03.pdf#page=2",
     "country": "USA",
     "country_fa": "آمریکا",
     "lat": 32.3996,
@@ -15455,18 +15115,11 @@
     "photo_license": "Public domain",
     "photo_source_url": "https://commons.wikimedia.org/wiki/File:V-2_GANTRY,_LAUNCH_COMPLEX_33-_LOOKING_NORTH_-_White_Sands_Missile_Range,_V-2_Gantry_Crane,_White_Sands,_Dona_Ana_County,_NM_HAER_NM,7-WHSA,1A-1.tif",
     "country_ar": "الولايات المتحدة",
-    "photo_caption_ar": "برج الإطلاق التاريخي لصاروخ V-2 في المجمع 33 بوایت ساندز",
+    "photo_caption_ar": "برج الإطلاق التاريخي لصاروخ V-2 في مجمع وايت ساندز 33",
     "stats_total": 5,
     "stats_success": 4,
     "stats_fail": 1,
-    "stats_asof": "2026-11-21",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=155&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=155&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "stats_asof": "2026-11-21"
   },
   {
     "id": "etlaq",
@@ -15486,9 +15139,9 @@
       "AZAD",
       "Latitude launcher (planned)"
     ],
-    "en_d": "Oman's commercial spaceport near Duqm, run by Etlaq under NASCOM. Hosted the region's first experimental suborbital launch in December 2024 and targets orbital operations from late 2027.",
-    "fa_d": "بندر فضایی تجاری عمان در نزدیکی دقم، زیر مدیریت شرکت اتلاق از زیرمجموعه‌های ناسکوم. دسامبر ۲۰۲۴ میزبان نخستین پرتاب آزمایشی زیرمداری منطقه بود و هدفش آغاز پرتاب مداری از اواخر ۲۰۲۷ است.",
-    "ar_d": "ميناء عُمان التجاري قرب الدقم، تديره Etlaq تحت إشراف NASCOM. استضاف أول إطلاق تجريبي شبه مداري في المنطقة في ديسمبر 2024، ويستهدف بدء العمليات المدارية في أواخر 2027.",
+    "en_d": "Oman's commercial spaceport near Duqm, run by Etlaq under NASCOM. Hosted the region's first experimental suborbital launch in December 2024 and targets orbital operations from late 2027.\n\nOn 1 October 2026, Oman's Ministry of Transport, Communications and Information Technology reported completion of a training course under Etlaq's Formation programme. It combined classroom learning with practical experience to develop the country's space-sector workforce.\nAdditional source: https://mtcit.gov.om/media-4/news-announcements-11/news-85/specialized-training-program-in-launch-operations-1577",
+    "fa_d": "بندر فضایی تجاری عمان در نزدیکی دقم، زیر مدیریت شرکت اتلاق از زیرمجموعه‌های ناسکوم. دسامبر ۲۰۲۴ میزبان نخستین پرتاب آزمایشی زیرمداری منطقه بود و هدفش آغاز پرتاب مداری از اواخر ۲۰۲۷ است.\n\nوزارت حمل‌ونقل، ارتباطات و فناوری اطلاعات عمان در اول اکتبر ۲۰۲۶ از پایان دورهٔ آموزشی برنامهٔ Formation در همکاری با اطلاق خبر داد. این برنامه آموزش نظری و تجربهٔ عملی را برای توسعه نیروی انسانی صنعت فضایی عمان ترکیب می‌کرد.\nمنبع تکمیلی: https://mtcit.gov.om/media-4/news-announcements-11/news-85/specialized-training-program-in-launch-operations-1577",
+    "ar_d": "ميناء عُمان التجاري قرب الدقم، تديره Etlaq تحت إشراف NASCOM. استضاف أول إطلاق تجريبي شبه مداري في المنطقة في ديسمبر 2024، ويستهدف بدء العمليات المدارية في أواخر 2027.\n\nأعلنت وزارة النقل والاتصالات وتقنية المعلومات العُمانية في 1 أكتوبر 2026 اختتام دورة تدريبية ضمن برنامج Formation بالتعاون مع إطْلاق. وجمعت الدورة بين التعلم النظري والخبرة العملية لتنمية الكفاءات الوطنية في قطاع الفضاء.\nمصدر إضافي: https://mtcit.gov.om/media-4/news-announcements-11/news-85/specialized-training-program-in-launch-operations-1577",
     "alt": "17 m",
     "equator_dist": "2,091 km (18.8° N)",
     "launches": [
@@ -15584,14 +15237,7 @@
     "stats_total": 0,
     "stats_success": 0,
     "stats_fail": 0,
-    "stats_asof": "2026-11-25",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=186&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?location__ids=186&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "stats_asof": "2026-11-25"
   },
   {
     "id": "somalia-spaceport",
@@ -15617,9 +15263,9 @@
     "pads_ar": "لا توجد إحداثيات موثقة لمنصة أو قطعة أرض؛ أُعلن بدء مرحلة البناء",
     "rockets": [],
     "rockets_ar": [],
-    "en_d": "A planned spaceport project in Somalia. Türkiye’s President publicly described construction as underway in October 2026. Public sources do not establish a completed facility, licensed launch operations, a confirmed vehicle, capacity or opening date. The map pin is an approximate Warsheikh-area marker, not a surveyed project boundary; the exact parcel and pad are unverified.",
-    "fa_d": "طرح پایگاه فضایی در سومالی. رئیس‌جمهور ترکیه در اکتبر 2026 ساخت‌وساز را در جریان توصیف کرد. منابع عمومی تکمیل تأسیسات، مجوز عملیات پرتاب، وسیله، ظرفیت یا تاریخ بهره‌برداری را ثابت نمی‌کنند. نشان نقشه فقط تقریبی و در محدوده ورشیخ است؛ قطعه زمین و سکوی دقیق تأیید نشده‌اند.",
-    "ar_d": "مشروع ميناء فضائي مخطط له في الصومال. ووصف الرئيس التركي أعمال البناء بأنها جارية في أكتوبر 2026. ولا تثبت المصادر العامة اكتمال المنشأة أو ترخيص عمليات الإطلاق أو مركبة أو سعة أو موعد افتتاح. دبوس الخريطة تقريبي في منطقة ورشيخ وليس حدوداً ممسوحة للمشروع؛ ولم يتم التحقق من قطعة الأرض أو منصة الإطلاق.",
+    "en_d": "A planned spaceport project in Somalia. Türkiye’s President publicly described construction as underway in October 2026. Public sources do not establish a completed facility, licensed launch operations, a confirmed vehicle, capacity or opening date. The map pin is an approximate Warsheikh-area marker, not a surveyed project boundary; the exact parcel and pad are unverified.\n\nA July 2025 academic study in European Journal of Futures Research on funding Türkiye's space programme discussed the Somali project, reporting that an agreement detailing its legal and institutional terms was not publicly available at the time. This describes the study's historical evidence boundary, not proof that no agreement existed or that later developments did not occur.\nAdditional source: https://link.springer.com/article/10.1186/s40309-025-00255-7",
+    "fa_d": "طرح پایگاه فضایی در سومالی. رئیس‌جمهور ترکیه در اکتبر 2026 ساخت‌وساز را در جریان توصیف کرد. منابع عمومی تکمیل تأسیسات، مجوز عملیات پرتاب، وسیله، ظرفیت یا تاریخ بهره‌برداری را ثابت نمی‌کنند. نشان نقشه فقط تقریبی و در محدوده ورشیخ است؛ قطعه زمین و سکوی دقیق تأیید نشده‌اند.\n\nپژوهشی دانشگاهی منتشرشده در European Journal of Futures Research در ژوئیه ۲۰۲۵ درباره تأمین مالی برنامه فضایی ترکیه، به پروژه سومالی نیز پرداخته و گزارش کرده که در آن مقطع، متن توافق رسمی مشخص‌کننده شرایط حقوقی و نهادی پروژه در دسترس عموم نبود. این نکته فقط وضعیت دسترسی عمومی به اسناد در زمان پژوهش را نشان می‌دهد و به معنی نبود توافق یا نفی تحولات بعدی نیست.\nمنبع تکمیلی: https://link.springer.com/article/10.1186/s40309-025-00255-7",
+    "ar_d": "مشروع ميناء فضائي مخطط له في الصومال. ووصف الرئيس التركي أعمال البناء بأنها جارية في أكتوبر 2026. ولا تثبت المصادر العامة اكتمال المنشأة أو ترخيص عمليات الإطلاق أو مركبة أو سعة أو موعد افتتاح. دبوس الخريطة تقريبي في منطقة ورشيخ وليس حدوداً ممسوحة للمشروع؛ ولم يتم التحقق من قطعة الأرض أو منصة الإطلاق.\n\nتناولت دراسة أكاديمية نشرت في European Journal of Futures Research في يوليو 2025 بشأن تمويل برنامج الفضاء التركي مشروع الصومال، وأفادت بأن اتفاقا يفصل الشروط القانونية والمؤسسية للمشروع لم يكن متاحا للجمهور آنذاك. ويحدد ذلك حدود الأدلة العامة وقت الدراسة ولا يثبت عدم وجود اتفاق أو ينفي التطورات اللاحقة.\nمصدر إضافي: https://link.springer.com/article/10.1186/s40309-025-00255-7",
     "alt": "—",
     "equator_dist": "Approx. 255 km (Warsheikh area pin; not a surveyed site)",
     "launches": [],
@@ -15677,9 +15323,9 @@
     "pads_ar": "لم تُحدّد قطعة أرض أو منصة؛ منطقة دراسة فقط",
     "rockets": [],
     "rockets_ar": [],
-    "en_d": "A proposed coastal commercial spaceport in the Kipini area. In October 2026, Kenya advanced a feasibility and transaction-advisory study to assess whether and how to proceed. Construction has not been confirmed, and no final parcel, pad, operator, vehicle or launch date is established. The map pin is an approximate town-area marker.",
-    "fa_d": "پایگاه تجاری پیشنهادی در ساحل محدوده کیپینی. در اکتبر 2026 مطالعه امکان‌سنجی و مشاوره معامله برای بررسی امکان ادامه طرح پیش رفت. ساخت‌وساز تأیید نشده و قطعه زمین، سکو، بهره‌بردار، وسیله یا تاریخ پرتاب نهایی تعیین نشده است. نشان نقشه تقریبی و در محدوده شهر است.",
-    "ar_d": "ميناء تجاري ساحلي مقترح في منطقة كيبيني. وفي أكتوبر 2026 تقدمت دراسة الجدوى والاستشارات لتقييم إمكانية المضي في المشروع وكيفيته. لم يتم تأكيد البناء أو تحديد قطعة أرض أو منصة أو مشغل أو مركبة أو موعد إطلاق نهائي. دبوس الخريطة تقريبي في نطاق البلدة.",
+    "en_d": "A proposed coastal commercial spaceport in the Kipini area. In October 2026, Kenya advanced a feasibility and transaction-advisory study to assess whether and how to proceed. Construction has not been confirmed, and no final parcel, pad, operator, vehicle or launch date is established. The map pin is an approximate town-area marker.\n\nThe Kenya Space Agency's December 2025 terms of reference require economic, financial, social and environmental feasibility work as well as a value-for-money assessment. This documents the project's wider decision-making process; issuing these terms alone does not establish construction approval or commencement.\nAdditional source: https://ksa.go.ke/assets/files/TERMS-OF-REFERENCE-TRANSACTIONADVISORYSERVICESFORDEVELOPMENTOFACOMMERCIALSPACEPORT-DECEMBER2025.pdf#page=3",
+    "fa_d": "پایگاه تجاری پیشنهادی در ساحل محدوده کیپینی. در اکتبر 2026 مطالعه امکان‌سنجی و مشاوره معامله برای بررسی امکان ادامه طرح پیش رفت. ساخت‌وساز تأیید نشده و قطعه زمین، سکو، بهره‌بردار، وسیله یا تاریخ پرتاب نهایی تعیین نشده است. نشان نقشه تقریبی و در محدوده شهر است.\n\nشرح خدمات منتشرشده آژانس فضایی کنیا در دسامبر ۲۰۲۵، ارزیابی اقتصادی، مالی، اجتماعی و محیط‌زیستی و بررسی ارزش در برابر هزینه را جزو مطالعات امکان‌سنجی پروژه قرار داده است. این سند نشان می‌دهد تصمیم درباره پروژه صرفاً فنی نیست؛ انتشار شرح خدمات به‌تنهایی مجوز ساخت یا آغاز عملیات محسوب نمی‌شود.\nمنبع تکمیلی: https://ksa.go.ke/assets/files/TERMS-OF-REFERENCE-TRANSACTIONADVISORYSERVICESFORDEVELOPMENTOFACOMMERCIALSPACEPORT-DECEMBER2025.pdf#page=3",
+    "ar_d": "ميناء تجاري ساحلي مقترح في منطقة كيبيني. وفي أكتوبر 2026 تقدمت دراسة الجدوى والاستشارات لتقييم إمكانية المضي في المشروع وكيفيته. لم يتم تأكيد البناء أو تحديد قطعة أرض أو منصة أو مشغل أو مركبة أو موعد إطلاق نهائي. دبوس الخريطة تقريبي في نطاق البلدة.\n\nتتضمن وثيقة نطاق العمل التي نشرتها وكالة الفضاء الكينية في ديسمبر 2025 دراسة الجدوى الاقتصادية والمالية والاجتماعية والبيئية وتقييم القيمة مقابل التكلفة. وهذا يوضح أن القرار ليس تقنيا فقط؛ ولا يعني نشر الوثيقة وحده الموافقة على البناء أو بدء التنفيذ.\nمصدر إضافي: https://ksa.go.ke/assets/files/TERMS-OF-REFERENCE-TRANSACTIONADVISORYSERVICESFORDEVELOPMENTOFACOMMERCIALSPACEPORT-DECEMBER2025.pdf#page=3",
     "alt": "—",
     "equator_dist": "Approx. 281 km (Kipini town pin; not a surveyed parcel)",
     "launches": [],
@@ -15828,9 +15474,9 @@
     "rockets_ar": [
       "صاروخ Nakuja 3.5 شبه المداري"
     ],
-    "en_d": "KSA and JKUAT reported a Nakuja 3.5 field test at the Isiolo School of Infantry Range in May 2024. The rocket reached its highest recorded apogee in the series and was recovered by parachute. This is a temporary suborbital test area, not a permanent launch site.",
-    "fa_d": "KSA و JKUAT آزمون میدانی Nakuja 3.5 را در میدان مدرسه پیاده‌نظام ایزیولو در مه 2024 گزارش کردند. راکت به بیشترین اوج ثبت‌شده در سری رسید و با چتر بازیابی شد. این محل آزمون زیرمداری موقت است، نه سایت پرتاب دائمی.",
-    "ar_d": "أعلنت KSA وJKUAT اختبار Nakuja 3.5 ميدانياً في مدرسة المشاة بإيسيولو في مايو 2024. وبلغ الصاروخ أعلى ارتفاع أوج مسجل في السلسلة واستعيد بالمظلة. هذه منطقة اختبار شبه مداري مؤقتة وليست موقع إطلاق دائم.",
+    "en_d": "KSA and JKUAT reported a Nakuja 3.5 field test at the Isiolo School of Infantry Range in May 2024. The rocket reached its highest recorded apogee in the series and was recovered by parachute. This is a temporary suborbital test area, not a permanent launch site.\n\nA May 2024 report by Space in Africa, citing the Kenya Space Agency, describes cooperation between JKUAT, the Kenya Space Agency and the Japan International Cooperation Agency (JICA) in the university Nakuja project. This secondary report documents institutional participation in the historical academic programme; it does not establish each party's precise duties, attribution to a similarly named commercial company or permanent operation of the range.\nAdditional source: https://spaceinafrica.com/2024/05/10/ksa-jkuat-and-jica-achieve-milestone-in-nakuja-3-5-rocket-field-tests/",
+    "fa_d": "KSA و JKUAT آزمون میدانی Nakuja 3.5 را در میدان مدرسه پیاده‌نظام ایزیولو در مه 2024 گزارش کردند. راکت به بیشترین اوج ثبت‌شده در سری رسید و با چتر بازیابی شد. این محل آزمون زیرمداری موقت است، نه سایت پرتاب دائمی.\n\nگزارش رسانه Space in Africa در مه ۲۰۲۴، با استناد به سازمان فضایی کنیا، از همکاری دانشگاه JKUAT، سازمان فضایی کنیا و آژانس همکاری بین‌المللی ژاپن (JICA) در چارچوب پروژه دانشگاهی Nakuja خبر داده است. این شاهد ثانویه، مشارکت نهادی در برنامه آموزشی تاریخی را مستند می‌کند؛ نقش دقیق هر نهاد، انتساب به شرکت تجاری هم‌نام یا فعالیت دائمی میدان از آن نتیجه نمی‌شود.\nمنبع تکمیلی: https://spaceinafrica.com/2024/05/10/ksa-jkuat-and-jica-achieve-milestone-in-nakuja-3-5-rocket-field-tests/",
+    "ar_d": "أعلنت KSA وJKUAT اختبار Nakuja 3.5 ميدانياً في مدرسة المشاة بإيسيولو في مايو 2024. وبلغ الصاروخ أعلى ارتفاع أوج مسجل في السلسلة واستعيد بالمظلة. هذه منطقة اختبار شبه مداري مؤقتة وليست موقع إطلاق دائم.\n\nيصف تقرير نشره موقع Space in Africa في مايو 2024، نقلا عن وكالة الفضاء الكينية، التعاون بين جامعة JKUAT ووكالة الفضاء الكينية والوكالة اليابانية للتعاون الدولي (JICA) في إطار مشروع Nakuja الجامعي. ويوثق هذا التقرير الثانوي المشاركة المؤسسية في البرنامج الأكاديمي التاريخي، ولا يثبت الواجبات المحددة لكل طرف أو النسبة إلى شركة تجارية تحمل اسما مماثلا أو التشغيل الدائم للميدان.\nمصدر إضافي: https://spaceinafrica.com/2024/05/10/ksa-jkuat-and-jica-achieve-milestone-in-nakuja-3-5-rocket-field-tests/",
     "alt": "—",
     "equator_dist": "Approx. 39 km (Isiolo town-area pin)",
     "launches": [
@@ -15916,9 +15562,9 @@
     "rockets_ar": [
       "صواريخ السبر Centaure وVéronique (تاريخية)"
     ],
-    "en_d": "A historic French sounding-rocket range near Reggane, active from 1961 to 1965. A public launch-site analysis describes ten rocket attempts; the Astronautix chronology includes sounding-rocket flights and a documented 1962 failure. No present operations or orbital capability are claimed.",
-    "fa_d": "محدوده تاریخی راکت کاوشی فرانسه نزدیک رقان که از 1961 تا 1965 فعال بود. تحلیل عمومی سایت‌های پرتاب از ده تلاش راکتی می‌گوید؛ جدول زمانی Astronautix پروازهای کاوشی و شکست ثبت‌شده در 1962 را نشان می‌دهد. عملیات کنونی یا توان مداری ادعا نمی‌شود.",
-    "ar_d": "ميدان فرنسي تاريخي لصواريخ السبر قرب رقان، عمل بين 1961 و1965. يذكر تحليل عام لمواقع الإطلاق عشر محاولات صاروخية؛ ويتضمن تسلسل Astronautix رحلات سبر وإخفاقاً موثقاً عام 1962. ولا يُدّعى نشاط حالي أو قدرة مدارية.",
+    "en_d": "A historic French sounding-rocket range near Reggane, active from 1961 to 1965. A public launch-site analysis describes ten rocket attempts; the Astronautix chronology includes sounding-rocket flights and a documented 1962 failure. No present operations or orbital capability are claimed.\n\nRegional scientific context: a 2025 Science Advances study combined citizen collection of Saharan dust samples and satellite observations to investigate the southern Algerian origin, including the Reggane region, of a March 2022 dust event. It illustrates remote sensing in regional environmental research, not a study specifically of Reggane's historical sounding-rocket range or evidence of activity there.\nAdditional source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11784833/",
+    "fa_d": "محدوده تاریخی راکت کاوشی فرانسه نزدیک رقان که از 1961 تا 1965 فعال بود. تحلیل عمومی سایت‌های پرتاب از ده تلاش راکتی می‌گوید؛ جدول زمانی Astronautix پروازهای کاوشی و شکست ثبت‌شده در 1962 را نشان می‌دهد. عملیات کنونی یا توان مداری ادعا نمی‌شود.\n\nزمینه علمی منطقه: پژوهشی در نشریه Science Advances در سال ۲۰۲۵، با مشارکت شهروندان در نمونه‌برداری از گردوغبار صحرای آفریقا و بهره‌گیری از مشاهدات ماهواره‌ای، منشأ گردوغبار رویداد مارس ۲۰۲۲ را در جنوب الجزایر از جمله منطقه رقان بررسی کرده است. این مطالعه نمونه‌ای از کاربرد سنجش‌ازدور در پژوهش محیط‌زیستی منطقه است، نه مطالعه اختصاصی میدان تاریخی راکت‌های پژوهشی رقان یا شاهدی درباره فعالیت آن.\nمنبع تکمیلی: https://pmc.ncbi.nlm.nih.gov/articles/PMC11784833/",
+    "ar_d": "ميدان فرنسي تاريخي لصواريخ السبر قرب رقان، عمل بين 1961 و1965. يذكر تحليل عام لمواقع الإطلاق عشر محاولات صاروخية؛ ويتضمن تسلسل Astronautix رحلات سبر وإخفاقاً موثقاً عام 1962. ولا يُدّعى نشاط حالي أو قدرة مدارية.\n\nسياق علمي إقليمي: جمعت دراسة نشرت عام 2025 في Science Advances بين عينات غبار الصحراء التي جمعها مواطنون والرصد بالأقمار الصناعية لدراسة منشأ عاصفة غبار في مارس 2022 في جنوب الجزائر، بما في ذلك منطقة رقان. وتبرز هذه الدراسة تطبيق الاستشعار عن بعد في البحوث البيئية الإقليمية، ولا تخص ميدان صواريخ الأبحاث التاريخي في رقان ولا تثبت نشاطه.\nمصدر إضافي: https://pmc.ncbi.nlm.nih.gov/articles/PMC11784833/",
     "alt": "—",
     "equator_dist": "Approx. 2,970 km (Reggane town pin)",
     "launches": [
@@ -16003,9 +15649,9 @@
     "rockets_ar": [
       "مركبات اختبار OTRAG شبه المدارية"
     ],
-    "en_d": "OTRAG established a remote rocket-test range in Shaba (then Zaire) and flew three suborbital test vehicles between 1977 and 1978. The range was closed after the government withdrew permission in 1979. No orbital satellite launch is recorded.",
-    "fa_d": "OTRAG محدوده‌ای دورافتاده برای آزمون راکت در شابا (زئیر وقت) ایجاد کرد و بین 1977 تا 1978 سه وسیله آزمایشی زیرمداری پرواز داد. پس از لغو مجوز دولت در 1979 محدوده تعطیل شد. پرتاب مداری ماهواره ثبت نشده است.",
-    "ar_d": "أنشأت OTRAG ميدان اختبار صاروخي نائياً في شابا (زائير آنذاك) وأطلقت ثلاث مركبات اختبار شبه مدارية بين 1977 و1978. وأُغلق الميدان بعد سحب الحكومة الإذن عام 1979. ولا يُسجل إطلاق مداري لقمر صناعي.",
+    "en_d": "OTRAG established a remote rocket-test range in Shaba (then Zaire) and flew three suborbital test vehicles between 1977 and 1978. The range was closed after the government withdrew permission in 1979. No orbital satellite launch is recorded.\n\nHistorical and legal context: a 1979 study by Charles Kalamiya in the Review of African Political Economy examined the legal character of the agreement between the then-Zairian government and OTRAG and its political implications for sovereignty and local resources. Based on the abstract catalogued by AfricaBib, the historical project was also an issue of international relations and resource governance. The source does not establish the range's precise location or status.\nAdditional source: https://www.africabib.org/rec.php?RID=183261364",
+    "fa_d": "OTRAG محدوده‌ای دورافتاده برای آزمون راکت در شابا (زئیر وقت) ایجاد کرد و بین 1977 تا 1978 سه وسیله آزمایشی زیرمداری پرواز داد. پس از لغو مجوز دولت در 1979 محدوده تعطیل شد. پرتاب مداری ماهواره ثبت نشده است.\n\nزمینه تاریخی و حقوقی: مقاله‌ای از چارلز کالامیا در سال ۱۹۷۹ در نشریه Review of African Political Economy به تحلیل حقوقی قرارداد میان دولت زئیر وقت و شرکت OTRAG و پیامدهای سیاسی آن برای حاکمیت و منابع محلی پرداخت. این مرور، بر اساس چکیده ثبت‌شده در AfricaBib، نشان می‌دهد که پروژه تاریخی علاوه بر موضوع فضایی، مسئله‌ای در روابط بین‌الملل و حکمرانی منابع نیز بود؛ سندی درباره جزئیات مکانی یا وضعیت این میدان نیست.\nمنبع تکمیلی: https://www.africabib.org/rec.php?RID=183261364",
+    "ar_d": "أنشأت OTRAG ميدان اختبار صاروخي نائياً في شابا (زائير آنذاك) وأطلقت ثلاث مركبات اختبار شبه مدارية بين 1977 و1978. وأُغلق الميدان بعد سحب الحكومة الإذن عام 1979. ولا يُسجل إطلاق مداري لقمر صناعي.\n\nسياق تاريخي وقانوني: تناولت دراسة لتشارلز كالاميا نشرت عام 1979 في مجلة Review of African Political Economy الطابع القانوني للاتفاق بين حكومة زائير آنذاك وشركة OTRAG وآثاره السياسية على السيادة والموارد المحلية. ويوضح الملخص المفهرس في AfricaBib أن المشروع التاريخي كان أيضا قضية علاقات دولية وحوكمة للموارد، ولا يثبت الموقع الدقيق للميدان أو حالته.\nمصدر إضافي: https://www.africabib.org/rec.php?RID=183261364",
     "alt": "—",
     "equator_dist": "Approx. 882 km (regional marker; not a surveyed pad)",
     "launches": [
@@ -16116,9 +15762,9 @@
     "rockets_ar": [
       "مركبات اختبار OTRAG شبه المدارية"
     ],
-    "en_d": "A remote Libyan range used by OTRAG for 14 low-cost rocket-system tests from 1981 to 1982. Astronautix records a series of suborbital propulsion and control experiments, including a 150 km apogee test and a later early-cutoff/destruct event. The site is inactive.",
-    "fa_d": "محدوده‌ای دورافتاده در لیبی که OTRAG برای 14 آزمون سامانه راکتی کم‌هزینه از 1981 تا 1982 به کار برد. Astronautix آزمایش‌های پیشران و کنترل زیرمداری، از جمله آزمونی با اوج 150 کیلومتر و رویداد قطع زودهنگام/انهدام را ثبت می‌کند. سایت غیرفعال است.",
-    "ar_d": "ميدان ليبي ناء استخدمته OTRAG لإجراء 14 اختباراً لأنظمة صاروخية منخفضة التكلفة بين 1981 و1982. ويسجل Astronautix تجارب دفع وتحكم شبه مدارية، منها اختبار بلغ أوجاً قدره 150 كم وحدث قطع مبكر وتدمير لاحق. الموقع غير نشط.",
+    "en_d": "A remote Libyan range used by OTRAG for 14 low-cost rocket-system tests from 1981 to 1982. Astronautix records a series of suborbital propulsion and control experiments, including a 150 km apogee test and a later early-cutoff/destruct event. The site is inactive.\n\nA legal article published in the McGill Law Journal in 1981, discussing outer-space law and drawing on contemporary press reports, refers to the historical relocation of the OTRAG project from Zaire to Libya. This secondary reference illustrates the project's international legal context and is not independent proof of the range's precise location or present status.\nAdditional source: https://lawjournal.mcgill.ca/article/disarmament-decade-outer-space-and-international-law/",
+    "fa_d": "محدوده‌ای دورافتاده در لیبی که OTRAG برای 14 آزمون سامانه راکتی کم‌هزینه از 1981 تا 1982 به کار برد. Astronautix آزمایش‌های پیشران و کنترل زیرمداری، از جمله آزمونی با اوج 150 کیلومتر و رویداد قطع زودهنگام/انهدام را ثبت می‌کند. سایت غیرفعال است.\n\nمقاله حقوقی منتشرشده در سال ۱۹۸۱ در مجله حقوقی دانشگاه مک‌گیل، در بحث حقوق فضای ماورای جو و با ارجاع به گزارش‌های مطبوعاتی هم‌دوره، موضوع انتقال پروژه تاریخی OTRAG از زئیر به لیبی را مطرح کرده است. این استناد ثانویه، زمینه حقوقی و بین‌المللی پروژه تاریخی را نشان می‌دهد و شاهد مستقلی برای تعیین محل دقیق میدان یا وضعیت کنونی آن نیست.\nمنبع تکمیلی: https://lawjournal.mcgill.ca/article/disarmament-decade-outer-space-and-international-law/",
+    "ar_d": "ميدان ليبي ناء استخدمته OTRAG لإجراء 14 اختباراً لأنظمة صاروخية منخفضة التكلفة بين 1981 و1982. ويسجل Astronautix تجارب دفع وتحكم شبه مدارية، منها اختبار بلغ أوجاً قدره 150 كم وحدث قطع مبكر وتدمير لاحق. الموقع غير نشط.\n\nتشير مقالة قانونية نشرت عام 1981 في مجلة القانون بجامعة ماكغيل، في سياق مناقشة قانون الفضاء الخارجي وبالاستناد إلى تقارير صحفية معاصرة، إلى انتقال مشروع OTRAG التاريخي من زائير إلى ليبيا. ويوضح هذا المرجع الثانوي السياق القانوني الدولي للمشروع، ولا يثبت بصورة مستقلة الموقع الدقيق للميدان أو حالته الراهنة.\nمصدر إضافي: https://lawjournal.mcgill.ca/article/disarmament-decade-outer-space-and-international-law/",
     "alt": "—",
     "equator_dist": "Approx. 3,003 km (Sebha-area pin)",
     "launches": [
@@ -16229,9 +15875,9 @@
     "rockets_ar": [
       "صاروخ Aerobee 170 السابر (تاريخي)"
     ],
-    "en_d": "A sounding-rocket launch from the Nouadhibou area is recorded on 30 June 1973: an Aerobee 170 carried a solar-ultraviolet/coronal spectrograph for eclipse research, reaching a reported 180 km apogee. This was suborbital research, not an orbital satellite launch.",
-    "fa_d": "پرتاب راکت کاوشی از محدوده نواذیبو در 30 ژوئن 1973 ثبت شده است: راکت Aerobee 170 طیف‌سنج فرابنفش خورشیدی/تاج خورشیدی را برای پژوهش خورشیدگرفتگی حمل کرد و به اوج گزارش‌شده 180 کیلومتر رسید. این پژوهش زیرمداری بود، نه پرتاب ماهواره مداری.",
-    "ar_d": "سُجل إطلاق صاروخ سبر من منطقة نواذيبو في 30 يونيو 1973: حمل Aerobee 170 مطيافاً للأشعة فوق البنفسجية الشمسية والهالة لدراسة الكسوف، وبلغ أوجاً مُبلغاً عنه قدره 180 كم. كان ذلك بحثاً شبه مداري لا إطلاق قمر إلى المدار.",
+    "en_d": "A sounding-rocket launch from the Nouadhibou area is recorded on 30 June 1973: an Aerobee 170 carried a solar-ultraviolet/coronal spectrograph for eclipse research, reaching a reported 180 km apogee. This was suborbital research, not an orbital satellite launch.\n\nA contemporary West Africa report dated 9 July 1973, preserved in Nigeria's national library repository, places Nouadhibou within the broader African total-eclipse observation effort and mentions observers aboard vessels nearby. This situates the recorded mission within an international scientific event; the article alone does not establish the scientific outcome of the particular sounding-rocket mission.\nAdditional source: https://nigeriareposit.nln.gov.ng/server/api/core/bitstreams/69e7761e-63a0-446f-b020-540580ded406/content#page=3",
+    "fa_d": "پرتاب راکت کاوشی از محدوده نواذیبو در 30 ژوئن 1973 ثبت شده است: راکت Aerobee 170 طیف‌سنج فرابنفش خورشیدی/تاج خورشیدی را برای پژوهش خورشیدگرفتگی حمل کرد و به اوج گزارش‌شده 180 کیلومتر رسید. این پژوهش زیرمداری بود، نه پرتاب ماهواره مداری.\n\nگزارش معاصر نشریه West Africa مورخ ۹ ژوئیه ۱۹۷۳، که در آرشیو کتابخانه ملی نیجریه نگهداری شده است، نوادیبو را بخشی از شبکه گسترده رصد خورشیدگرفتگی کامل آفریقا معرفی می‌کند و از حضور گروه‌های رصدی در آب‌های نزدیک آن یاد می‌کند. این زمینه تاریخی، مأموریت ثبت‌شده را در بستر یک رویداد علمی بین‌المللی قرار می‌دهد؛ گزارش مزبور به‌تنهایی نتیجه علمی مأموریت خاص موشک کاوش را تعیین نمی‌کند.\nمنبع تکمیلی: https://nigeriareposit.nln.gov.ng/server/api/core/bitstreams/69e7761e-63a0-446f-b020-540580ded406/content#page=3",
+    "ar_d": "سُجل إطلاق صاروخ سبر من منطقة نواذيبو في 30 يونيو 1973: حمل Aerobee 170 مطيافاً للأشعة فوق البنفسجية الشمسية والهالة لدراسة الكسوف، وبلغ أوجاً مُبلغاً عنه قدره 180 كم. كان ذلك بحثاً شبه مداري لا إطلاق قمر إلى المدار.\n\nيضع تقرير معاصر لمجلة West Africa بتاريخ 9 يوليو 1973، محفوظ في مستودع المكتبة الوطنية النيجيرية، نواذيبو ضمن جهود رصد الكسوف الكلي عبر أفريقيا ويشير إلى مراقبين على متن سفن قريبة. ويضع ذلك المهمة المسجلة في سياق حدث علمي دولي، دون أن يحدد التقرير وحده النتائج العلمية للمهمة الصاروخية المعنية.\nمصدر إضافي: https://nigeriareposit.nln.gov.ng/server/api/core/bitstreams/69e7761e-63a0-446f-b020-540580ded406/content#page=3",
     "alt": "—",
     "equator_dist": "Approx. 2,327 km (Nouadhibou city pin)",
     "launches": [
@@ -16319,9 +15965,9 @@
       "Long March 12",
       "Long March 8A"
     ],
-    "en_d": "Separate commercial complex at Wenchang. LL2 identifies LC-1 and LC-2 as pads within location 8; their counts are split from state-operated pads 101/201. Long March 12’s 2024-11-30 flight was the site’s first mission.",
-    "fa_d": "مجتمع تجاری جداگانه در ون‌چانگ. LL2، LC-1 و LC-2 را پدهای مکان ۸ می‌شمارد؛ آمار آن‌ها از پدهای دولتی ۱۰۱/۲۰۱ جداست. پرواز Long March 12 در ۳۰ نوامبر ۲۰۲۴ نخستین مأموریت سایت بود.",
-    "ar_d": "مجمع تجاري منفصل في ونتشانغ. يعرّف LL2 المنصتين LC-1 وLC-2 ضمن الموقع 8؛ وتُفصل إحصاءاتهما عن المنصتين الحكوميتين 101 و201. وكانت مهمة Long March 12 في 30 نوفمبر 2024 أول مهمة للموقع.",
+    "en_d": "Separate commercial complex at Wenchang. LL2 identifies LC-1 and LC-2 as pads within location 8; their counts are split from state-operated pads 101/201. Long March 12’s 2024-11-30 flight was the site’s first mission.\n\nPad 2 hosted its first launch on 30 November 2024. Pad 1 followed on 12 March 2025 with a flight carrying 18 satellites to low Earth orbit.\nAdditional source: https://english.www.gov.cn/news/202503/12/content_WS67d0c17bc6d0868f4e8f0bc4.html",
+    "fa_d": "مجتمع تجاری جداگانه در ون‌چانگ. LL2، LC-1 و LC-2 را پدهای مکان ۸ می‌شمارد؛ آمار آن‌ها از پدهای دولتی ۱۰۱/۲۰۱ جداست. پرواز Long March 12 در ۳۰ نوامبر ۲۰۲۴ نخستین مأموریت سایت بود.\n\nنخستین پرتاب سکوی شمارهٔ ۲ این پایگاه تجاری در ۳۰ نوامبر ۲۰۲۴ انجام شد. سکوی شمارهٔ ۱ در ۱۲ مارس ۲۰۲۵ با پرتاب ۱۸ ماهواره به مدار پایین زمین آغاز به کار کرد.\nمنبع تکمیلی: https://english.www.gov.cn/news/202503/12/content_WS67d0c17bc6d0868f4e8f0bc4.html",
+    "ar_d": "مجمع تجاري منفصل في ونتشانغ. يعرّف LL2 المنصتين LC-1 وLC-2 ضمن الموقع 8؛ وتُفصل إحصاءاتهما عن المنصتين الحكوميتين 101 و201. وكانت مهمة Long March 12 في 30 نوفمبر 2024 أول مهمة للموقع.\n\nشهدت المنصة الثانية أول إطلاق لها في 30 نوفمبر 2024. وتبعتها المنصة الأولى في 12 مارس 2025 برحلة حملت 18 قمرا صناعيا إلى مدار أرضي منخفض.\nمصدر إضافي: https://english.www.gov.cn/news/202503/12/content_WS67d0c17bc6d0868f4e8f0bc4.html",
     "alt": null,
     "equator_dist": null,
     "azimuth": null,
@@ -16389,18 +16035,7 @@
     "stats_kind": "orbital",
     "stats_scope_en": "LL2 Commercial LC-1 (pad 218: 15) plus LC-2 (pad 219: 10); 25/25/0 through 2026-11-06.",
     "stats_scope_fa": "جمع دو پد LL2: LC-1 (پد ۲۱۸: ۱۵) و LC-2 (پد ۲۱۹: ۱۰)؛ تا ۶ نوامبر ۲۰۲۶، ۲۵/۲۵/۰.",
-    "stats_scope_ar": "مجموع منصتي LL2: ‏LC-1 (الوسادة 218: 15) وLC-2 (الوسادة 219: 10)؛ حتى 6 نوفمبر 2026: ‏25/25/0.",
-    "stats_count_query_sources": [
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=218&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=218&status__ids=3&limit=1&format=json"
-      },
-      {
-        "total_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=219&limit=1&format=json",
-        "successful_query_url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?pad=219&status__ids=3&limit=1&format=json"
-      }
-    ],
-    "stats_count_source_note_fa": "پیوندهای پرس‌وجو برای بازیابی شمارهای منبع ثبت شده‌اند؛ تطابق شمار فعلی با پاسخ روز منبع باید مستقلاً بررسی شود."
+    "stats_scope_ar": "مجموع منصتي LL2: ‏LC-1 (الوسادة 218: 15) وLC-2 (الوسادة 219: 10)؛ حتى 6 نوفمبر 2026: ‏25/25/0."
   },
   {
     "id": "xuhai",
@@ -16427,9 +16062,9 @@
     "rockets_ar": [
       "صواريخ TASA الاستطلاعية"
     ],
-    "en_d": "Taiwan research range for sounding rockets. TASA reported 10 research missions hosted through 2025-10-18; individual outcomes and a complete flight log are not reconciled here.",
-    "fa_d": "میدان پژوهشی تایوان برای راکت‌های کاوشی. TASA گزارش کرد تا ۱۸ اکتبر ۲۰۲۵ ده مأموریت پژوهشی میزبانی شده؛ نتایج تک‌تک و فهرست کامل تطبیق نشده است.",
-    "ar_d": "ميدان أبحاث تايواني للصواريخ الاستطلاعية. أفادت TASA باستضافة 10 مهمات بحثية حتى 18 أكتوبر 2025؛ ولم تُطابق نتائج كل رحلة أو قائمة تاريخية كاملة.",
+    "en_d": "Taiwan research range for sounding rockets. TASA reported 10 research missions hosted through 2025-10-18; individual outcomes and a complete flight log are not reconciled here.\n\nFeng Chia University launched its second research rocket from Xuhai on 11 November 2024. The project brought together faculty and 23 students at undergraduate, master’s and doctoral levels.\nAdditional source: https://www.tasa.org.tw/zh-TW/announcements/detail/64c30f34-8678-475b-a501-7c8f33900c85",
+    "fa_d": "میدان پژوهشی تایوان برای راکت‌های کاوشی. TASA گزارش کرد تا ۱۸ اکتبر ۲۰۲۵ ده مأموریت پژوهشی میزبانی شده؛ نتایج تک‌تک و فهرست کامل تطبیق نشده است.\n\nدر ۱۱ نوامبر ۲۰۲۴، دانشگاه فنگ چیا دومین راکت پژوهشی خود را از شوهای پرتاب کرد. در این پروژه ۲۳ دانشجو از مقاطع کارشناسی، کارشناسی ارشد و دکتری با استادان دانشگاه همکاری داشتند.\nمنبع تکمیلی: https://www.tasa.org.tw/zh-TW/announcements/detail/64c30f34-8678-475b-a501-7c8f33900c85",
+    "ar_d": "ميدان أبحاث تايواني للصواريخ الاستطلاعية. أفادت TASA باستضافة 10 مهمات بحثية حتى 18 أكتوبر 2025؛ ولم تُطابق نتائج كل رحلة أو قائمة تاريخية كاملة.\n\nأطلقت جامعة فنغ شيا صاروخها البحثي الثاني من شوهاي في 11 نوفمبر 2024. وشارك في المشروع مع أساتذة الجامعة 23 طالبا من مراحل البكالوريوس والماجستير والدكتوراه.\nمصدر إضافي: https://www.tasa.org.tw/zh-TW/announcements/detail/64c30f34-8678-475b-a501-7c8f33900c85",
     "alt": null,
     "equator_dist": null,
     "azimuth": null,
@@ -16532,9 +16167,9 @@
       "Rehbar-I",
       "Rehbar-II"
     ],
-    "en_d": "SUPARCO’s historical account confirms Rehbar-I and Rehbar-II sounding-rocket flights from Sonmiani in 1962. This is a documented minimum, not a complete site history; current status is not assigned.",
-    "fa_d": "تاریخچه SUPARCO پروازهای راکت کاوشی Rehbar-I و II از سونمیانی در ۱۹۶۲ را تأیید می‌کند. این حداقل مستند است، نه تاریخچه کامل؛ وضعیت کنونی سایت تعیین نشده است.",
-    "ar_d": "يؤكد سجل SUPARCO التاريخي رحلتي Rehbar-I وRehbar-II الاستطلاعيتين من سونمياني عام 1962. وهذا حد موثق أدنى لا تاريخ كامل للموقع؛ ولم تُحدد حالته الحالية.",
+    "en_d": "SUPARCO’s historical account confirms Rehbar-I and Rehbar-II sounding-rocket flights from Sonmiani in 1962. This is a documented minimum, not a complete site history; current status is not assigned.\n\nNASA's technical-report archive records a March 1972 study by Pakistan's Space and Upper Atmosphere Research Committee examining upper-atmosphere winds and temperatures at Sonmiani during 1965–1967. This demonstrates the site's historical relevance to geophysics and atmospheric circulation research, without implying its present status.\nAdditional source: https://ntrs.nasa.gov/citations/19730018604",
+    "fa_d": "تاریخچه SUPARCO پروازهای راکت کاوشی Rehbar-I و II از سونمیانی در ۱۹۶۲ را تأیید می‌کند. این حداقل مستند است، نه تاریخچه کامل؛ وضعیت کنونی سایت تعیین نشده است.\n\nآرشیو گزارش‌های فنی ناسا، پژوهشی از کمیته پژوهش‌های فضایی و جو بالای پاکستان منتشرشده در مارس ۱۹۷۲ را ثبت کرده که به بررسی ساختار باد و دمای جو بالا در سونمیانی در سال‌های ۱۹۶۵ تا ۱۹۶۷ اختصاص دارد. این شاهد، اهمیت تاریخی محل برای پژوهش ژئوفیزیک و شناخت گردش جو را نشان می‌دهد؛ وضعیت فعلی مرکز از این گزارش استنباط نمی‌شود.\nمنبع تکمیلی: https://ntrs.nasa.gov/citations/19730018604",
+    "ar_d": "يؤكد سجل SUPARCO التاريخي رحلتي Rehbar-I وRehbar-II الاستطلاعيتين من سونمياني عام 1962. وهذا حد موثق أدنى لا تاريخ كامل للموقع؛ ولم تُحدد حالته الحالية.\n\nيسجل أرشيف التقارير الفنية لناسا دراسة صدرت في مارس 1972 عن لجنة أبحاث الفضاء والغلاف الجوي العلوي في باكستان تناولت رياح ودرجات حرارة الغلاف الجوي العلوي في سونمياني خلال 1965–1967. ويوضح ذلك الأهمية التاريخية للموقع في الجيوفيزياء وبحوث دوران الغلاف الجوي دون استنتاج وضعه الراهن.\nمصدر إضافي: https://ntrs.nasa.gov/citations/19730018604",
     "alt": null,
     "equator_dist": null,
     "azimuth": null,
@@ -16644,9 +16279,9 @@
     "rockets_ar": [
       "صواريخ RX الاستطلاعية"
     ],
-    "en_d": "Indonesian coastal range associated with LAPAN (now within BRIN) and RX-series sounding-rocket tests. Public papers document tests, but a complete flight total is not established.",
-    "fa_d": "میدان ساحلی اندونزی مرتبط با LAPAN (اکنون در BRIN) و آزمون راکت‌های کاوشی سری RX. مقالات عمومی آزمون را مستند می‌کنند، اما شمار کامل پروازها مشخص نیست.",
-    "ar_d": "ميدان ساحلي إندونيسي مرتبط بـLAPAN (ضمن BRIN حالياً) واختبارات صواريخ RX الاستطلاعية. توثق أوراق عامة الاختبارات، لكن إجمالي الرحلات غير محدد.",
+    "en_d": "Indonesian coastal range associated with LAPAN (now within BRIN) and RX-series sounding-rocket tests. Public papers document tests, but a complete flight total is not established.\n\nA 2023 Alinea report, citing the former head of the Pameungpeuk centre, describes educational visits by school and university students and remote learning through its Eduhub application during the COVID-19 pandemic. This documents historical local space-science outreach, not the current availability of visits or operating status.\nAdditional source: https://www.alinea.id/nasional/pengalihan-pameungpeuk-jadi-kebun-raya-oleh-brin-tak-tepat-b2hLU9K4q",
+    "fa_d": "میدان ساحلی اندونزی مرتبط با LAPAN (اکنون در BRIN) و آزمون راکت‌های کاوشی سری RX. مقالات عمومی آزمون را مستند می‌کنند، اما شمار کامل پروازها مشخص نیست.\n\nبر اساس گزارش آلینئا در سال ۲۰۲۳ به نقل از مدیر پیشین مرکز پامئونگ‌پوئوک، این مرکز میزبان بازدیدهای آموزشی دانش‌آموزان و دانشجویان بود و در دوران همه‌گیری کرونا نیز آموزش غیرحضوری را از طریق برنامه Eduhub پی گرفت. این شاهد به سابقه ترویج علوم فضایی در جامعه محلی مربوط است، نه تأیید برنامه بازدید یا وضعیت عملیاتی کنونی.\nمنبع تکمیلی: https://www.alinea.id/nasional/pengalihan-pameungpeuk-jadi-kebun-raya-oleh-brin-tak-tepat-b2hLU9K4q",
+    "ar_d": "ميدان ساحلي إندونيسي مرتبط بـLAPAN (ضمن BRIN حالياً) واختبارات صواريخ RX الاستطلاعية. توثق أوراق عامة الاختبارات، لكن إجمالي الرحلات غير محدد.\n\nذكر تقرير Alinea عام 2023 نقلا عن الرئيس السابق لمركز باميونغبيوك أنه استقبل زيارات تعليمية من طلاب المدارس والجامعات، وواصل التعليم عن بعد عبر تطبيق Eduhub خلال جائحة كوفيد-19. ويوثق ذلك تاريخ نشر علوم الفضاء محليا، ولا يؤكد توفر الزيارات أو حالة التشغيل حاليا.\nمصدر إضافي: https://www.alinea.id/nasional/pengalihan-pameungpeuk-jadi-kebun-raya-oleh-brin-tak-tepat-b2hLU9K4q",
     "alt": null,
     "equator_dist": null,
     "azimuth": null,
@@ -16687,9 +16322,9 @@
     "pads_ar": "موقع مقترح؛ لم تتحقق منصة تشغيلية",
     "rockets": [],
     "rockets_ar": [],
-    "en_d": "Biak has been discussed as a proposed Indonesian spaceport, but reviewed reporting describes a plan rather than an operating launch facility. No launch is recorded as of 2026-11-06.",
-    "fa_d": "بایک به‌عنوان پایگاه فضایی پیشنهادی اندونزی مطرح شده، اما گزارش‌های بررسی‌شده از طرح می‌گویند نه تأسیسات فعال. تا ۶ نوامبر ۲۰۲۶ پرتابی ثبت نشده است.",
-    "ar_d": "طُرحت بياك ميناء فضائياً إندونيسياً مقترحاً، لكن التقارير المراجعة تصف خطة لا منشأة عاملة. ولا يُسجل إطلاق حتى 6 نوفمبر 2026.",
+    "en_d": "Biak has been discussed as a proposed Indonesian spaceport, but reviewed reporting describes a plan rather than an operating launch facility. No launch is recorded as of 2026-11-06.\n\nHuman Rights Monitor reported on 29 June 2026 that representatives of Indigenous Byak communities opposed the proposed spaceport and called for meaningful consultation over customary land rights. The report distinguishes community and government positions; the objections do not establish either cancellation or confirmed construction.\nAdditional source: https://humanrightsmonitor.org/case/indigenous-byak-communities-protest-planned-national-spaceport-over-alleged-violations-of-customary-land-rights/",
+    "fa_d": "بایک به‌عنوان پایگاه فضایی پیشنهادی اندونزی مطرح شده، اما گزارش‌های بررسی‌شده از طرح می‌گویند نه تأسیسات فعال. تا ۶ نوامبر ۲۰۲۶ پرتابی ثبت نشده است.\n\nبنا بر گزارش دیده‌بان حقوق بشر در ۲۹ ژوئن ۲۰۲۶، نمایندگان جوامع بومی بیاک نسبت به طرح فضابندر اعتراض و بر ضرورت مشورت معنادار درباره حقوق عرفی زمین تأکید کردند. این گزارش مواضع جوامع و دولت را از هم تفکیک می‌کند؛ اعتراض‌ها به معنی لغو قطعی طرح یا تأیید ساخت آن نیست.\nمنبع تکمیلی: https://humanrightsmonitor.org/case/indigenous-byak-communities-protest-planned-national-spaceport-over-alleged-violations-of-customary-land-rights/",
+    "ar_d": "طُرحت بياك ميناء فضائياً إندونيسياً مقترحاً، لكن التقارير المراجعة تصف خطة لا منشأة عاملة. ولا يُسجل إطلاق حتى 6 نوفمبر 2026.\n\nأفاد مرصد حقوق الإنسان في 29 يونيو 2026 بأن ممثلي مجتمعات بياك الأصلية عارضوا مشروع الميناء الفضائي وطالبوا بمشاورات جادة بشأن حقوق الأراضي العرفية. ويميز التقرير بين مواقف المجتمعات والحكومة؛ ولا تثبت الاعتراضات إلغاء المشروع أو بدء بنائه المؤكد.\nمصدر إضافي: https://humanrightsmonitor.org/case/indigenous-byak-communities-protest-planned-national-spaceport-over-alleged-violations-of-customary-land-rights/",
     "alt": null,
     "equator_dist": null,
     "azimuth": null,

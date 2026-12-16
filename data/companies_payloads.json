@@ -167,8 +167,8 @@
     "secondary_categories": [
       "payloads"
     ],
-    "logo": "assets/logos/orbita/dragonfly-space.svg",
-    "logo_kind": "orbita_editorial_nonofficial",
+    "logo": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fdragonflyaerospace.com%2F&sz=256",
+    "logo_kind": "official_site_favicon",
     "orbita_marker_code": "DF",
     "coordinate_precision": "city_approximation_existing",
     "orbita_verified_profile": {
@@ -209,6 +209,13 @@
           "title": "Dragonfly Aerospace — DragonEye detailed technical specification",
           "url": "https://dragonflyaerospace.com/smallsat-cameras/dragoneye/",
           "checked_on": "2026-11-13"
+        },
+        {
+          "id": "h1-937752f12482",
+          "title": "Dragonfly Aerospace - Optical Payloads and Cameras",
+          "url": "https://dragonflyaerospace.com/",
+          "checked_on": "2026-12-15",
+          "provenance": "selected evidence; see H1 source ledger"
         }
       ],
       "sections": [
@@ -287,6 +294,14 @@
               },
               "source_ids": [
                 "df_detail"
+              ]
+            },
+            {
+              "fa": "Dragonfly دوربین‌های RGB، چندطیفی و ابرطیفی برای پلتفرم‌های CubeSat و ماهواره‌های کوچک عرضه می‌کند؛ این فعالیت، نقش محموله تصویربرداری آن را از ساخت باس ماهواره جدا می‌کند.",
+              "en": "Dragonfly offers RGB, multispectral and hyperspectral imagers for CubeSat and small-satellite platforms; this payload role is distinct from its satellite-bus manufacturing activity.",
+              "ar": "تقدم Dragonfly كاميرات RGB ومتعددة الأطياف وفائقة الأطياف لمنصات CubeSat والأقمار الصغيرة؛ وهذا الدور في الحمولات منفصل عن نشاط تصنيع حافلات الأقمار.",
+              "source_ids": [
+                "h1-937752f12482"
               ]
             }
           ]
@@ -424,13 +439,19 @@
           ]
         }
       ]
-    }
+    },
+    "logo_source_type": "official_website_favicon_via_google_s2",
+    "logo_source_url": "https://dragonflyaerospace.com/",
+    "logo_bg": "light",
+    "logo_resolution_note_en": "Official website favicon/brand icon; source resolution varies (requested up to 256 px). It is not guaranteed to be a full-resolution wordmark.",
+    "logo_resolution_note_fa": "نشان یا فاوآیکون وب‌سایت رسمی؛ وضوح واقعی به فایل منتشرشده در وب‌سایت وابسته است و لزوماً نسخه کامل و وضوح‌بالای لوگوتایپ نیست.",
+    "logo_domain_reviewed_on": "2026-11-14"
   },
   {
     "id": "raspehr-0043-satlantis",
     "cat": "payloads",
     "en": "SATLANTIS",
-    "fa": "SATLANTIS",
+    "fa": "ستلنتیس",
     "ar": "ساتلانتيس",
     "country": "Spain",
     "country_fa": "اسپانیا",
@@ -527,6 +548,13 @@
           "provenance_types": [
             "STAGE3_PRIMARY_SOURCE_IDENTITY_RECHECK"
           ]
+        },
+        {
+          "id": "h1-9b8a1f87d14a",
+          "title": "SATLANTIS",
+          "url": "https://satlantis.com/",
+          "checked_on": "2026-12-15",
+          "provenance": "selected evidence; see H1 source ledger"
         }
       ],
       "sections": [
@@ -572,6 +600,14 @@
                 "STAGE3-c62be3a1e2e2"
               ],
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "در کنار دوربین‌های اپتیکی خانواده iSIM، شرکت محموله‌های حرارتی و راهکارهای یکپارچه رصد زمین را نیز معرفی می‌کند؛ سابقه پروازی هر خانواده باید جداگانه بررسی شود.",
+              "en": "Alongside the iSIM optical family, the company markets thermal payloads and integrated Earth-observation solutions; flight heritage remains product-specific.",
+              "ar": "إلى جانب عائلة iSIM البصرية، تعرض الشركة حمولات حرارية وحلولاً متكاملة لرصد الأرض؛ ويظل سجل الطيران خاصاً بكل منتج.",
+              "source_ids": [
+                "h1-9b8a1f87d14a"
+              ]
             }
           ]
         },
@@ -835,6 +871,14 @@
                 "STAGE4-aec5bac08644"
               ],
               "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
+            },
+            {
+              "fa": "علاوه بر محموله‌های SOP و سامانه‌های دوربین SCS، سبد خدمات شرکت نرم‌افزار تحلیل تصویر را نیز دربرمی‌گیرد؛ این بخش از سخت‌افزار اپتیکی و ساخت باس ماهواره متمایز است.",
+              "en": "In addition to SOP payloads and SCS camera systems, Scanway offers image-analysis software, a service distinct from optical hardware or satellite-bus manufacturing.",
+              "ar": "إضافة إلى حمولات SOP وأنظمة كاميرات SCS، تقدم Scanway برمجيات لتحليل الصور، وهي خدمة متميزة عن العتاد البصري وتصنيع منصات الأقمار.",
+              "source_ids": [
+                "SRC-852fe44d8ba6"
+              ]
             }
           ]
         },

@@ -3,7 +3,7 @@
     "id": "esa-cebreros-dsa2",
     "cat": "ground_station",
     "en": "ESA Cebreros Deep Space Antenna (DSA 2)",
-    "fa": "آنتن اعماق فضا سبروس (DSA 2)، آژانس فضایی اروپا (ESA)",
+    "fa": "ایستگاه فضای دور سبروس (DSA 2)",
     "ar": "محطة ثيبريروس للفضاء العميق (DSA 2)",
     "country": "Spain",
     "country_fa": "اسپانیا",
@@ -77,6 +77,13 @@
           "title": "ESA OPS — Cebreros ground station",
           "url": "https://esoc.esa.int/cebreros",
           "checked_on": "2026-11-13"
+        },
+        {
+          "id": "H17-01-1",
+          "title": "Cebreros municipal tourism — Sala Universo",
+          "url": "https://visitacebreros.es/puntos-de-interes/sala-universo/",
+          "checked_on": "2026-12-15",
+          "review_scope": "official local tourism page text"
         }
       ],
       "sections": [
@@ -250,6 +257,21 @@
                 "ce_detail",
                 "ce_open"
               ]
+            },
+            {
+              "fa": "در دسامبر ۲۰۱۸، نمایشگاه آموزشی «سالا اونیورسو» با همکاری بنیاد آویلا، آژانس فضایی اروپا و شهرداری سبرروس افتتاح شد. این مجموعه تاریخ مأموریت‌های ESA و کاربردهای روزمره فناوری فضایی را با محتوای دیجیتال به بازدیدکنندگان معرفی می‌کند. نمایشگاه با ایستگاه فنی یکی نیست.",
+              "en": "In December 2018, the Sala Universo educational exhibition opened through cooperation between Fundación Ávila, ESA and Cebreros municipality. Digital exhibits introduce ESA mission history and everyday applications of space technology. The exhibition is distinct from the technical station.",
+              "ar": "في ديسمبر 2018 افتُتح معرض سالا أونيفرسو التعليمي بتعاون مؤسسة أفيلا ووكالة الفضاء الأوروبية وبلدية ثيبريروس. ويعرّف الجمهور بتاريخ بعثات الوكالة وتطبيقات الفضاء اليومية عبر وسائل رقمية. والمعرض منفصل عن المحطة التقنية.",
+              "kind": "history",
+              "source_ids": [
+                "H17-01-1"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H17_PUBLIC_CIVIL_CONTEXT"
             }
           ]
         }
@@ -307,7 +329,7 @@
     "id": "orbita-ksat-svalbard",
     "cat": "ground_station",
     "en": "KSAT Svalbard",
-    "fa": "ایستگاه سوالبارد KSAT",
+    "fa": "ایستگاه سوالبارد کی‌ست",
     "ar": "محطة سفالبارد KSAT",
     "country": "Norway",
     "country_fa": "نروژ",
@@ -319,9 +341,9 @@
     "lon": 15.41,
     "coordinate_precision": "approximate_site_area",
     "site": "https://www.ksat.no/",
-    "en_d": "SvalSat is KSAT's ground-station site on Svalbard, not an independent space agency. NASA's Near Space Network and ESA's complementary service references indicate purchased communications services, not ownership by those agencies.",
-    "fa_d": "در فهرست رسمی ایستگاه‌های تجاری و دولتی شبکه Near Space Network ناسا معرفی شده است.",
-    "ar_d": "SvalSat موقع محطة أرضية تشغله KSAT في سفالبارد، وليس وكالة فضاء مستقلة. وتشير قوائم شبكة ناسا للفضاء القريب وخدمات ESA المكملة إلى شراء خدمات اتصال، وليس إلى امتلاك الوكالتين للمحطة.",
+    "en_d": "SvalSat is KSAT's ground-station site on Svalbard, not an independent space agency. NASA's Near Space Network and ESA's complementary service references indicate purchased communications services, not ownership by those agencies.\n\nESA reports that SvalSat has supported Earth-observation missions including Aeolus, Swarm, CryoSat and all Copernicus Sentinel satellites, and is also important to the Galileo navigation system. Sentinel data are used to monitor changes at Earth’s surface and the effects of climate change in remote environments such as the Arctic. This clarifies the station’s role in the ground segment for scientific Earth-observation data.\nAdditional source: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/earth-from-space-svalbard",
+    "fa_d": "در فهرست رسمی ایستگاه‌های تجاری و دولتی شبکه Near Space Network ناسا معرفی شده است.\n\nآژانس فضایی اروپا گزارش می‌کند که SvalSat در پشتیبانی از مأموریت‌های رصد زمین، از جمله Aeolus، Swarm، CryoSat و همهٔ ماهواره‌های Sentinel برنامهٔ کوپرنیک مشارکت داشته و برای سامانهٔ ناوبری Galileo نیز اهمیت دارد. داده‌های Sentinel برای پایش تغییرات سطح زمین و آثار تغییر اقلیم در محیط‌های دوردست قطبی، از جمله منطقهٔ شمالگان، استفاده می‌شوند. این اطلاعات نقش ایستگاه را در زنجیرهٔ دریافت داده‌های علمی زمین‌نگر روشن می‌کند.\nمنبع تکمیلی: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/earth-from-space-svalbard",
+    "ar_d": "SvalSat موقع محطة أرضية تشغله KSAT في سفالبارد، وليس وكالة فضاء مستقلة. وتشير قوائم شبكة ناسا للفضاء القريب وخدمات ESA المكملة إلى شراء خدمات اتصال، وليس إلى امتلاك الوكالتين للمحطة.\n\nتفيد وكالة الفضاء الأوروبية بأن SvalSat دعمت مهمات لرصد الأرض تشمل Aeolus وSwarm وCryoSat وجميع أقمار Sentinel التابعة لبرنامج Copernicus، كما تؤدي دوراً مهماً في نظام الملاحة Galileo. وتُستخدم بيانات Sentinel لمراقبة التغيرات على سطح الأرض وآثار تغير المناخ في البيئات النائية مثل القطب الشمالي. وتوضح هذه المعلومات دور المحطة ضمن القطاع الأرضي لاستقبال بيانات رصد الأرض العلمية.\nمصدر إضافي: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/earth-from-space-svalbard",
     "org_type_fa": "ایستگاه زمینی ارتباط ماهواره‌ای",
     "org_type_en": "Satellite ground station",
     "org_type_ar": "محطة أرضية للاتصالات الفضائية",
@@ -754,7 +776,7 @@
     "id": "orbita-ksat-trollsat",
     "cat": "ground_station",
     "en": "KSAT TrollSat",
-    "fa": "ایستگاه TrollSat شرکت KSAT",
+    "fa": "ایستگاه ترول‌ست کی‌ست",
     "ar": "محطة ترول سات KSAT",
     "country": "Antarctica",
     "country_fa": "جنوبگان",
@@ -766,9 +788,9 @@
     "lon": 2.536,
     "coordinate_precision": "approximate_site_area",
     "site": "https://www.ksat.no/",
-    "en_d": "TrollSat is KSAT's Antarctic ground station. Provision of services to NASA's Near Space Network or ESA's supplementary network is an operator/customer relationship rather than evidence that either agency owns the Antarctic facility.",
-    "fa_d": "در فهرست رسمی ایستگاه‌های تجاری و دولتی شبکه Near Space Network ناسا معرفی شده است.",
-    "ar_d": "TrollSat محطة أرضية تابعة لشركة KSAT في القارة القطبية الجنوبية. وتقديم الخدمات لشبكة ناسا للفضاء القريب أو الشبكة التكميلية لـESA يمثل علاقة تشغيل وعميل، لا دليلاً على امتلاك أي وكالة للمنشأة.",
+    "en_d": "TrollSat is KSAT's Antarctic ground station. Provision of services to NASA's Near Space Network or ESA's supplementary network is an operator/customer relationship rather than evidence that either agency owns the Antarctic facility.\n\nIn the wider scientific context of Troll in Antarctica, the Norwegian Polar Institute opened its Troll research station for year-round science in 2005. It hosts atmospheric and glaciological research and international collaboration. This describes the regional science setting: the Institute’s research station and KSAT’s TrollSat satellite ground station are distinct entities.\nAdditional source: https://npolar.no/en/history/",
+    "fa_d": "در فهرست رسمی ایستگاه‌های تجاری و دولتی شبکه Near Space Network ناسا معرفی شده است.\n\nدر زمینه علمی منطقه ترول در جنوبگان، مؤسسه قطبی نروژ ایستگاه پژوهشی ترول را در سال ۲۰۰۵ به یک مرکز پژوهشی تمام‌سال تبدیل کرد. این ایستگاه میزبان فعالیت‌های پژوهشی درباره جو و یخچال‌ها و همکاری‌های بین‌المللی است. این اطلاعات صرفاً زمینه علمی منطقه را توضیح می‌دهد؛ ایستگاه پژوهشی مؤسسه قطبی و ایستگاه ماهواره‌ای TrollSat شرکت KSAT دو موجودیت متمایز هستند.\nمنبع تکمیلی: https://npolar.no/en/history/",
+    "ar_d": "TrollSat محطة أرضية تابعة لشركة KSAT في القارة القطبية الجنوبية. وتقديم الخدمات لشبكة ناسا للفضاء القريب أو الشبكة التكميلية لـESA يمثل علاقة تشغيل وعميل، لا دليلاً على امتلاك أي وكالة للمنشأة.\n\nفي السياق العلمي الأوسع لمنطقة ترول في القارة القطبية الجنوبية، افتتح المعهد القطبي النرويجي محطة ترول البحثية للعمل طوال العام في 2005. وتستضيف المحطة أبحاث الغلاف الجوي والجليد وتعاوناً دولياً. يوضح ذلك البيئة العلمية للمنطقة؛ فمحطة المعهد البحثية ومحطة TrollSat الأرضية التابعة لشركة KSAT كيانان منفصلان.\nمصدر إضافي: https://npolar.no/en/history/",
     "org_type_fa": "ایستگاه زمینی ارتباط ماهواره‌ای",
     "org_type_en": "Satellite ground station",
     "org_type_ar": "محطة أرضية للاتصالات الفضائية",
@@ -1247,7 +1269,7 @@
     "id": "orbita-ssc-kiruna",
     "cat": "ground_station",
     "en": "SSC Esrange Ground Station (Kiruna)",
-    "fa": "ایستگاه زمینی اسرنگ (SSC)، کیرونا",
+    "fa": "ایستگاه زمینی اسرنگ (کی‌رونا)",
     "ar": "محطة إسرانج الأرضية (كيرونا)",
     "country": "Sweden",
     "country_fa": "سوئد",
@@ -1259,9 +1281,9 @@
     "lon": 21.07,
     "coordinate_precision": "operator_published_site_coordinates",
     "site": "https://sscspace.com/",
-    "en_d": "SSC ground station at Esrange Space Center, Sweden, supporting TT&C, data reception and early-orbit operations.",
-    "fa_d": "ایستگاه زمینی شرکت اس‌اس‌سی در مرکز فضایی اسرنگ سوئد؛ پشتیبان تله‌متری، رهگیری و فرمان‌دهی، دریافت داده و مراحل اولیه مأموریت‌های مداری.",
-    "ar_d": "محطة أرضية تابعة لشركة SSC في مركز إسرانج الفضائي بالسويد، تدعم القياس عن بعد والتتبع وإرسال الأوامر واستقبال البيانات وعمليات المدار الأولية.",
+    "en_d": "SSC ground station at Esrange Space Center, Sweden, supporting TT&C, data reception and early-orbit operations.\n\nSSC describes the Esrange visitor centre as a public introduction to the region’s space activities. This outreach facility is distinct from operational infrastructure and does not imply public access to the ground station.\nAdditional source: https://sscspace.com/esrange/visitor-center/",
+    "fa_d": "ایستگاه زمینی شرکت اس‌اس‌سی در مرکز فضایی اسرنگ سوئد؛ پشتیبان تله‌متری، رهگیری و فرمان‌دهی، دریافت داده و مراحل اولیه مأموریت‌های مداری.\n\nشرکت SSC مرکز بازدیدکنندگان اس‌رنج را برای آشنایی عمومی با فعالیت‌های فضایی منطقه معرفی کرده است. این مرکز ترویجی با تأسیسات عملیاتی تفاوت دارد و وجود آن به معنای دسترسی عمومی به ایستگاه زمینی نیست.\nمنبع تکمیلی: https://sscspace.com/esrange/visitor-center/",
+    "ar_d": "محطة أرضية تابعة لشركة SSC في مركز إسرانج الفضائي بالسويد، تدعم القياس عن بعد والتتبع وإرسال الأوامر واستقبال البيانات وعمليات المدار الأولية.\n\nتعرف شركة SSC مركز زوار إسرانج بأنه وسيلة لتعريف الجمهور بالأنشطة الفضائية في المنطقة. ويختلف هذا المرفق التوعوي عن البنية التشغيلية، ولا يعني وجوده إتاحة المحطة الأرضية للجمهور.\nمصدر إضافي: https://sscspace.com/esrange/visitor-center/",
     "org_type_fa": "ایستگاه زمینی ارتباط ماهواره‌ای",
     "org_type_en": "Satellite ground station",
     "org_type_ar": "محطة أرضية للاتصالات الفضائية",
@@ -1667,7 +1689,7 @@
     "id": "orbita-ssc-santiago",
     "cat": "ground_station",
     "en": "SSC Santiago",
-    "fa": "ایستگاه سانتیاگو (SSC)",
+    "fa": "ایستگاه سانتیاگوی اس‌اس‌سی",
     "ar": "محطة سانتياغو SSC",
     "country": "Chile",
     "country_fa": "شیلی",
@@ -1679,9 +1701,9 @@
     "lon": -70.66,
     "coordinate_precision": "operator_published_site_coordinates",
     "site": "https://sscspace.com/",
-    "en_d": "SSC Santiago is a Chilean ground-station site operated within the SSC group. It must not be conflated with the parent corporation or a differently operated historical NASA Santiago facility.",
-    "fa_d": "در فهرست رسمی ایستگاه‌های تجاری و دولتی شبکه Near Space Network ناسا معرفی شده است.",
-    "ar_d": "SSC Santiago موقع محطة أرضية في تشيلي تديره جهة ضمن مجموعة SSC. ولا يجوز الخلط بينه وبين الشركة الأم أو منشأة ناسا التاريخية الأخرى في سانتياغو.",
+    "en_d": "SSC Santiago is a Chilean ground-station site operated within the SSC group. It must not be conflated with the parent corporation or a differently operated historical NASA Santiago facility.\n\nESA's profile of the Santiago station identifies SSC Chile as its operator and lists support for the XMM-Newton X-ray observatory among its roles. This illustrates the station's scientific collaboration with ESA missions.\nAdditional source: https://www.esa.int/Enabling_Support/Operations/Santiago_station",
+    "fa_d": "در فهرست رسمی ایستگاه‌های تجاری و دولتی شبکه Near Space Network ناسا معرفی شده است.\n\nآژانس فضایی اروپا در معرفی ایستگاه سانتیاگو، شرکت SSC Chile را بهره‌بردار آن معرفی کرده و پشتیبانی از رصدخانهٔ پرتو ایکس ایکس‌ام‌ام-نیوتن (XMM-Newton) را از نقش‌های آن برشمرده است. این سابقه به همکاری علمی ایستگاه با مأموریت‌های ESA مربوط است.\nمنبع تکمیلی: https://www.esa.int/Enabling_Support/Operations/Santiago_station",
+    "ar_d": "SSC Santiago موقع محطة أرضية في تشيلي تديره جهة ضمن مجموعة SSC. ولا يجوز الخلط بينه وبين الشركة الأم أو منشأة ناسا التاريخية الأخرى في سانتياغو.\n\nيعرّف ملف وكالة الفضاء الأوروبية لمحطة سانتياغو شركة SSC Chile بأنها المشغلة، ويذكر دعم مرصد الأشعة السينية XMM-Newton ضمن أدوارها. ويبين ذلك التعاون العلمي للمحطة مع بعثات الوكالة.\nمصدر إضافي: https://www.esa.int/Enabling_Support/Operations/Santiago_station",
     "org_type_fa": "ایستگاه زمینی ارتباط ماهواره‌ای",
     "org_type_en": "Satellite ground station",
     "org_type_ar": "محطة أرضية للاتصالات الفضائية",
@@ -2131,7 +2153,7 @@
     "id": "orbita-ssc-dongara",
     "cat": "ground_station",
     "en": "SSC Western Australia Space Centre (WASC)",
-    "fa": "مرکز فضایی استرالیای غربی (SSC، WASC)",
+    "fa": "مرکز فضایی استرالیای غربی اس‌اس‌سی (WASC)",
     "ar": "مركز غرب أستراليا الفضائي التابع لـSSC (WASC)",
     "country": "Australia",
     "country_fa": "استرالیا",
@@ -2143,9 +2165,9 @@
     "lon": 115.3487,
     "coordinate_precision": "nasa_nenug_and_operator_site_reference",
     "site": "https://sscspace.com/",
-    "en_d": "SSC-operated Western Australia Space Center near Dongara, with multiple full-motion antennas for TT&C, data reception and satellite and lunar mission support.",
-    "fa_d": "مرکز فضایی استرالیای غربی اس‌اس‌سی در شمال‌غرب پرت؛ دارای چند آنتن متحرک برای تله‌متری، رهگیری و فرمان‌دهی، دریافت داده و پشتیبانی مأموریت‌های ماهواره‌ای و قمری.",
-    "ar_d": "مركز غرب أستراليا الفضائي الذي تديره SSC قرب دونغارا، ويضم هوائيات متحركة متعددة لدعم TT&C واستقبال البيانات ومهمات الأقمار والمهام القمرية.",
+    "en_d": "SSC-operated Western Australia Space Center near Dongara, with multiple full-motion antennas for TT&C, data reception and satellite and lunar mission support.\n\nIn its historical report of 15 January 2016, ESA identified SSC Australia, operator of the Western Australia Space Centre, among its commercial service providers. The document illustrates ESA's institutional cooperation with the private sector, not a register of currently active contracts.\nAdditional source: https://www.esa.int/sl/articles/about-us/directorates/operations/esa-ground-stations/auld-lang-tracking-syne",
+    "fa_d": "مرکز فضایی استرالیای غربی اس‌اس‌سی در شمال‌غرب پرت؛ دارای چند آنتن متحرک برای تله‌متری، رهگیری و فرمان‌دهی، دریافت داده و پشتیبانی مأموریت‌های ماهواره‌ای و قمری.\n\nگزارش تاریخی آژانس فضایی اروپا در ۱۵ ژانویه ۲۰۱۶، SSC استرالیا، اداره‌کننده مرکز فضایی استرالیای غربی، را در شمار ارائه‌دهندگان خدمات تجاری این سازمان یاد کرده است. این سند نمونه‌ای از همکاری نهادی آژانس فضایی اروپا با بخش خصوصی است و نباید به‌عنوان فهرست قراردادهای فعال امروز تفسیر شود.\nمنبع تکمیلی: https://www.esa.int/sl/articles/about-us/directorates/operations/esa-ground-stations/auld-lang-tracking-syne",
+    "ar_d": "مركز غرب أستراليا الفضائي الذي تديره SSC قرب دونغارا، ويضم هوائيات متحركة متعددة لدعم TT&C واستقبال البيانات ومهمات الأقمار والمهام القمرية.\n\nذكر تقرير تاريخي لوكالة الفضاء الأوروبية في 15 يناير 2016 شركة SSC أستراليا، المشغلة لمركز فضاء غرب أستراليا، ضمن مقدمي الخدمات التجارية للوكالة. ويوضح التقرير مثالا على التعاون المؤسسي مع القطاع الخاص، وليس سجلا للعقود السارية حاليا.\nمصدر إضافي: https://www.esa.int/sl/articles/about-us/directorates/operations/esa-ground-stations/auld-lang-tracking-syne",
     "org_type_fa": "ایستگاه زمینی ارتباط ماهواره‌ای",
     "org_type_en": "Satellite ground station",
     "org_type_ar": "محطة أرضية للاتصالات الفضائية",
@@ -2588,7 +2610,7 @@
     "id": "orbita-ssc-south-point",
     "cat": "ground_station",
     "en": "SSC South Point (Hawaii)",
-    "fa": "ایستگاه ساوث پوینت (SSC)، هاوایی",
+    "fa": "ایستگاه ساوث پوینت اس‌اس‌سی",
     "ar": "محطة ساوث بوينت SSC",
     "country": "United States",
     "country_fa": "ایالات متحده",
@@ -3060,7 +3082,7 @@
     "id": "orbita-nasa-wallops-ground",
     "cat": "ground_station",
     "en": "NASA Wallops Ground Station",
-    "fa": "ایستگاه زمینی والوپس (NASA)",
+    "fa": "ایستگاه زمینی والوپس ناسا",
     "ar": "محطة والوبس الأرضية التابعة لناسا",
     "country": "United States",
     "country_fa": "ایالات متحده",
@@ -3142,6 +3164,13 @@
           "url": "https://www.nasa.gov/centers-and-facilities/wallops/wallops-missions-programs-and-projects/",
           "checked_on": "2026-12-11",
           "evidence_status": "operator_public_statement"
+        },
+        {
+          "id": "H17-06-1",
+          "title": "NASA — Wallops Field Trip Opportunities",
+          "url": "https://www.nasa.gov/wallops/visitor-center/field-trips/",
+          "checked_on": "2026-12-15",
+          "review_scope": "official page text"
         }
       ],
       "sections": [
@@ -3410,6 +3439,21 @@
                 "ar"
               ],
               "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
+            },
+            {
+              "fa": "در سطح مجموعه پروازی والاپس، ناسا برنامه‌های آموزش حضوری و مجازی برای مدارس معرفی کرده است. موضوعات شامل آشنایی با منظومه شمسی و نمایشگاه کاوش سطح ماه است. این برنامه به مرکز بازدیدکنندگان مجموعه تعلق دارد، نه به ایستگاه زمینی به‌عنوان واحد مستقل.",
+              "en": "At the broader Wallops Flight Facility, NASA describes in-person and virtual school learning programmes, including Solar System science and lunar surface exploration exhibits. These activities belong to the facility’s visitor centre, not to the ground station as a separate unit.",
+              "ar": "على مستوى منشأة والوبس الأوسع، تعرض ناسا برامج تعليمية حضورية وافتراضية للمدارس، منها علوم النظام الشمسي ومعرض استكشاف سطح القمر. وتتبع هذه الأنشطة مركز زوار المنشأة، لا المحطة الأرضية كوحدة مستقلة.",
+              "kind": "history",
+              "source_ids": [
+                "H17-06-1"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H17_PUBLIC_CIVIL_CONTEXT"
             }
           ]
         }
@@ -3467,7 +3511,7 @@
     "id": "orbita-esa-new-norcia",
     "cat": "ground_station",
     "en": "ESA New Norcia Deep Space Station",
-    "fa": "ایستگاه اعماق فضا نیو نورسیا (ESA)",
+    "fa": "ایستگاه فضای دور نیو نورسیا",
     "ar": "محطة نيو نورسيا للفضاء العميق",
     "country": "Australia",
     "country_fa": "استرالیا",
@@ -3564,6 +3608,13 @@
           "url": "https://www.esa.int/articles/about-us/directorates/operations/esa-ground-stations/two-birds-with-one-antenna-esa-s-deep-space-antenna-4-uplinks-to-two-deep-space-missions",
           "checked_on": "2026-12-11",
           "evidence_status": "operator_public_statement"
+        },
+        {
+          "id": "H6-13-1",
+          "title": "ESA — Ground stations’ last week with Rosetta",
+          "url": "https://blogs.esa.int/rosetta/2016/09/28/ground-stations-last-week-with-rosetta/",
+          "checked_on": "2026-12-15",
+          "review_scope": "official web search excerpt"
         }
       ],
       "sections": [
@@ -3759,6 +3810,21 @@
               "source_ids": [
                 "esa_new_norcia_dsa4_dual_uplink"
               ]
+            },
+            {
+              "fa": "ایستگاه نیونورسیا ایستگاه اصلی پشتیبان مأموریت علمی روزتا بود و در مراحل سفر میان‌سیاره‌ای، گذر از اجرام و بررسی دنباله‌دار 67P نقش داشت. این سابقه تاریخی در گزارش پایان مأموریت سال ۲۰۱۶ مستند شده است و بیانگر برنامه عملیاتی روز ایستگاه نیست.",
+              "en": "New Norcia was the primary supporting station for the Rosetta scientific mission during its interplanetary cruise, flybys and exploration of comet 67P. This heritage is documented in ESA's 2016 end-of-mission account and does not describe the station's current schedule.",
+              "ar": "كانت نيو نورسيا المحطة الرئيسية الداعمة لمهمة روزيتا العلمية خلال رحلتها بين الكواكب وعمليات التحليق قرب الأجرام واستكشاف المذنب 67P. وتوثق وكالة الفضاء الأوروبية هذا الدور في تقرير نهاية المهمة عام 2016، ولا يصف جدول تشغيل المحطة الحالي.",
+              "source_ids": [
+                "H6-13-1"
+              ],
+              "kind": "technical",
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "localization": "H6_FACTUAL_FA_EN_AR"
             }
           ]
         },
@@ -3991,7 +4057,7 @@
     "id": "orbita-esa-malargue",
     "cat": "ground_station",
     "en": "ESA Malargüe Deep Space Station",
-    "fa": "ایستگاه اعماق فضا مالارگوئه (ESA)",
+    "fa": "ایستگاه فضای دور مالارگوئه",
     "ar": "محطة مالارغويه للفضاء العميق",
     "country": "Argentina",
     "country_fa": "آرژانتین",
@@ -4075,6 +4141,13 @@
           "title": "www.esa.int | Operations/ESA_Ground_Stations/Giant_tracking_station_readies_for_operation",
           "url": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Giant_tracking_station_readies_for_operation",
           "evidence_status": "PRIMARY_OFFICIAL_SITE_RESEARCHED_2026_11_13"
+        },
+        {
+          "id": "H17-02-1",
+          "title": "ESA — Malargüe tenth anniversary, 1 November 2022",
+          "url": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Join_us_to_celebrate_the_10th_anniversary_of_ESA_s_Malarguee_station_in_Argentina",
+          "checked_on": "2026-12-15",
+          "review_scope": "official page text"
         }
       ],
       "sections": [
@@ -4376,6 +4449,21 @@
                 "ar"
               ],
               "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
+            },
+            {
+              "fa": "در نوامبر ۲۰۲۲، ESA و شهرداری مالارگوئه به مناسبت دهمین سال فعالیت ایستگاه، برنامه‌ای علمی و هنری برای جامعه محلی اعلام کردند. برنامه شامل نمایشگاه مأموریت رزتا در آسمان‌نما و مسابقه‌های علمی و هنری مدارس بود؛ اعلام برنامه به معنای تأیید تعداد شرکت‌کنندگان نیست.",
+              "en": "In November 2022, ESA and the municipality announced a community science and arts programme marking ten years of station activity. Plans included the Rosetta exhibition at the planetarium and school science and art competitions; the announcement does not establish attendance.",
+              "ar": "في نوفمبر 2022 أعلنت الوكالة الأوروبية والبلدية برنامجاً علمياً وفنياً للمجتمع المحلي بمناسبة مرور عشر سنوات على نشاط المحطة. وشملت الخطط معرض روزيتا في القبة السماوية ومسابقات علمية وفنية للمدارس؛ ولا يثبت الإعلان أعداد المشاركين.",
+              "kind": "history",
+              "source_ids": [
+                "H17-02-1"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H17_PUBLIC_CIVIL_CONTEXT"
             }
           ]
         }
@@ -4433,7 +4521,7 @@
     "id": "orbita-esa-kiruna",
     "cat": "ground_station",
     "en": "ESA Kiruna Ground Station",
-    "fa": "ایستگاه زمینی کیرونا (ESA)",
+    "fa": "ایستگاه کیرونای آژانس فضایی اروپا",
     "ar": "محطة كيرونا التابعة لوكالة الفضاء الأوروبية",
     "country": "Sweden",
     "country_fa": "سوئد",
@@ -4445,9 +4533,9 @@
     "lon": 20.964325,
     "coordinate_precision": "esa_published_station_coordinate",
     "site": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Kiruna_station",
-    "en_d": "ESA Kiruna is an ESTRACK near-Earth station at Salmijärvi, approximately 38 km east of Kiruna, Sweden. It is distinct from SSC's Esrange/Kiruna commercial station, which has a different operator and location.",
-    "fa_d": "در فهرست رسمی ایستگاه‌ها و شبکه Estrack سازمان فضایی اروپا معرفی شده است؛ نقش هر ایستگاه متفاوت است.",
-    "ar_d": "محطة ESA Kiruna ضمن ESTRACK للفضاء القريب تقع في Salmijärvi على بعد نحو 38 كم شرق كيرونا في السويد. وهي منفصلة عن محطة SSC التجارية في Esrange/Kiruna ذات المشغل والموقع المختلفين.",
+    "en_d": "ESA Kiruna is an ESTRACK near-Earth station at Salmijärvi, approximately 38 km east of Kiruna, Sweden. It is distinct from SSC's Esrange/Kiruna commercial station, which has a different operator and location.\n\nIn 2020 ESA published an anniversary video marking thirty years of the station and explaining the importance of space-derived data to ocean, atmospheric and climate research. The film is an example of public communication about the scientific role of space infrastructure.\nAdditional source: https://www.esa.int/ESA_Multimedia/Videos/2020/10/Kiruna_Ground_Station_Celebrating_30_years_of_space_excellence",
+    "fa_d": "در فهرست رسمی ایستگاه‌ها و شبکه Estrack سازمان فضایی اروپا معرفی شده است؛ نقش هر ایستگاه متفاوت است.\n\nآژانس فضایی اروپا به مناسبت سی‌امین سالگرد ایستگاه در سال ۲۰۲۰، فیلمی معرفی کرد که اهمیت داده‌های فضایی برای شناخت اقیانوس‌ها، جو و تغییرات اقلیمی را توضیح می‌دهد. این فیلم نمونه‌ای از معرفی عمومی نقش علمی زیرساخت فضایی است.\nمنبع تکمیلی: https://www.esa.int/ESA_Multimedia/Videos/2020/10/Kiruna_Ground_Station_Celebrating_30_years_of_space_excellence",
+    "ar_d": "محطة ESA Kiruna ضمن ESTRACK للفضاء القريب تقع في Salmijärvi على بعد نحو 38 كم شرق كيرونا في السويد. وهي منفصلة عن محطة SSC التجارية في Esrange/Kiruna ذات المشغل والموقع المختلفين.\n\nنشرت وكالة الفضاء الأوروبية عام 2020 فيلماً بمناسبة مرور ثلاثين عاماً على المحطة، يشرح أهمية البيانات الفضائية لدراسة المحيطات والغلاف الجوي والمناخ. ويمثل الفيلم مثالاً للتواصل العلمي مع الجمهور.\nمصدر إضافي: https://www.esa.int/ESA_Multimedia/Videos/2020/10/Kiruna_Ground_Station_Celebrating_30_years_of_space_excellence",
     "org_type_fa": "ایستگاه زمینی ارتباط ماهواره‌ای",
     "org_type_en": "Satellite ground station",
     "org_type_ar": "محطة أرضية للاتصالات الفضائية",
@@ -4898,7 +4986,7 @@
     "id": "orbita-esa-santa-maria",
     "cat": "ground_station",
     "en": "ESA Santa Maria Ground Station",
-    "fa": "ایستگاه زمینی سانتا ماریا (ESA)",
+    "fa": "ایستگاه سانتا ماریای آژانس فضایی اروپا",
     "ar": "محطة سانتا ماريا التابعة لوكالة الفضاء الأوروبية",
     "country": "Portugal",
     "country_fa": "پرتغال",
@@ -4970,6 +5058,13 @@
           "title": "www.esa.int | /Operations/ESA_Ground_Stations/Estrack_ESA_s_global_ground_station_network",
           "url": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Estrack_ESA_s_global_ground_station_network",
           "evidence_status": "PRIMARY_OFFICIAL_SITE_RESEARCHED_2026_11_13"
+        },
+        {
+          "id": "H2-b4b63f6623dd",
+          "title": "ESA — First images at Santa Maria",
+          "url": "https://www.esa.int/Enabling_Support/Operations/First_images_received_at_Azore_s_Santa_Maria_station",
+          "checked_on": "2026-12-15",
+          "provenance": "official_web_index_2026-12-15"
         }
       ],
       "sections": [
@@ -5147,6 +5242,14 @@
                 "ar"
               ],
               "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
+            },
+            {
+              "fa": "در سال ۲۰۰۸ این ایستگاه علاوه بر نقش ردیابی پرتابگر، تصاویر ماهواره Envisat را دریافت کرد؛ داده‌ها توسط EdiSoft برای تشخیص لکه‌های نفتی پردازش شدند. این نمونه، کارکرد مکمل دریافت داده رصد زمین را نشان می‌دهد.",
+              "en": "In 2008 Santa Maria also received Envisat imagery that EdiSoft processed for oil-spill detection. This documents a complementary Earth-observation data role alongside its launcher-tracking function.",
+              "ar": "في 2008 استقبلت سانتا ماريا أيضاً صور Envisat التي عالجتها EdiSoft لرصد البقع النفطية. ويوثق ذلك دوراً مكملاً في استقبال بيانات رصد الأرض إلى جانب تتبع الإطلاق.",
+              "source_ids": [
+                "H2-b4b63f6623dd"
+              ]
             }
           ]
         },
@@ -5310,7 +5413,7 @@
     "id": "orbita-nasa-goldstone",
     "cat": "ground_station",
     "en": "NASA Goldstone Deep Space Communications Complex",
-    "fa": "مجموعه ارتباطات اعماق فضا گلدستون (NASA)",
+    "fa": "مجموعه ارتباطات اعماق فضای گلدستون",
     "ar": "مجمع غولدستون لاتصالات الفضاء العميق",
     "country": "United States",
     "country_fa": "ایالات متحده",
@@ -5382,6 +5485,13 @@
           "url": "https://www.nasa.gov/technology/space-comms/deep-space-network/new-next-gen-dish-adds-muscle-to-nasas-deep-space-network/",
           "checked_on": "2026-12-11",
           "evidence_status": "operator_public_statement"
+        },
+        {
+          "id": "H17-05-1",
+          "title": "City of Barstow — Museums",
+          "url": "https://www.barstowca.org/residents/museums",
+          "checked_on": "2026-12-15",
+          "review_scope": "indexed municipal excerpt; full page inaccessible"
         }
       ],
       "sections": [
@@ -5711,6 +5821,21 @@
                 "ar"
               ],
               "editorial_scope": "FA_EN_AR_FULL_TEXT_TRANSLATED_2026-11-28"
+            },
+            {
+              "fa": "شهرداری بارستو در معرفی موزه‌های شهر، مرکز بازدیدکنندگان گلدستون را به‌عنوان فضایی برای آشنایی مدارس و گروه‌های عمومی با فعالیت‌های علمی ناسا و آزمایشگاه پیشرانش جت معرفی می‌کند. این مرکز آموزشی را نباید با تأسیسات عملیاتی یا امکان بازدید از آنها یکی دانست.",
+              "en": "Barstow’s municipal museum directory describes the Goldstone visitor centre as an educational resource for school and public groups interested in NASA and JPL science. This public education venue is not the operational facility or evidence of access to it.",
+              "ar": "يعرّف دليل متاحف بلدية بارستو مركز زوار غولدستون مورداً تعليمياً للمدارس والجمهور للتعرف على أعمال ناسا ومختبر الدفع النفاث العلمية. ولا يمثل هذا المركز التعليمي المنشأة التشغيلية أو دليلاً على إمكانية دخولها.",
+              "kind": "history",
+              "source_ids": [
+                "H17-05-1"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H17_PUBLIC_CIVIL_CONTEXT"
             }
           ]
         }
@@ -5765,7 +5890,7 @@
     "id": "orbita-nasa-madrid",
     "cat": "ground_station",
     "en": "NASA Madrid Deep Space Communications Complex",
-    "fa": "مجموعه ارتباطات اعماق فضا مادرید (NASA)",
+    "fa": "مجموعه ارتباطات اعماق فضای مادرید",
     "ar": "مجمع مدريد لاتصالات الفضاء العميق",
     "country": "Spain",
     "country_fa": "اسپانیا",
@@ -5844,6 +5969,13 @@
           "url": "https://www.nasa.gov/centers-and-facilities/jpl/nasas-deep-space-network-welcomes-a-new-dish-to-the-family/",
           "checked_on": "2026-12-11",
           "evidence_status": "operator_public_statement"
+        },
+        {
+          "id": "H17-03-1",
+          "title": "MDSCC — Centro de Visitantes",
+          "url": "https://www.mdscc.nasa.gov/index.php/centro-de-entrenamiento-y-visitantes/centro-de-visitantes/",
+          "checked_on": "2026-12-15",
+          "review_scope": "official page text"
         }
       ],
       "sections": [
@@ -6157,6 +6289,21 @@
                 "ar"
               ],
               "editorial_scope": "P2B_2026-12-11_TRANSLATED_SOURCE_BOUNDED"
+            },
+            {
+              "fa": "مرکز آموزش و بازدیدکنندگان مادرید در ۵ نوامبر ۲۰۰۲ با مشارکت ناسا، INTA و شرکت وابسته وقت آن INSA افتتاح شد تا به نیاز آموزشی مدارس و علاقه‌مندان پاسخ دهد. نمایشگاه‌ها و محتوای چندرسانه‌ای آن به معرفی کاوش فضایی می‌پردازند. صفحه رسمی در زمان بررسی از تعطیلی تا اطلاع ثانوی خبر می‌دهد.",
+              "en": "Madrid’s training and visitor centre opened on 5 November 2002 through NASA, INTA and its then subsidiary INSA to respond to educational demand. Its exhibits and multimedia explain space exploration. The official page reviewed carries a closure notice until further notice.",
+              "ar": "افتُتح مركز التدريب والزوار في مدريد في 5 نوفمبر 2002 بتعاون ناسا والمعهد الوطني لتقنيات الفضاء الجوي INTA وشركته التابعة آنذاك INSA لتلبية الاحتياجات التعليمية. وتعرض مواده ومعارضه موضوعات استكشاف الفضاء. وتشير الصفحة الرسمية المراجعة إلى إغلاقه حتى إشعار آخر.",
+              "kind": "history",
+              "source_ids": [
+                "H17-03-1"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H17_PUBLIC_CIVIL_CONTEXT"
             }
           ]
         }
@@ -6211,7 +6358,7 @@
     "id": "orbita-nasa-canberra",
     "cat": "ground_station",
     "en": "NASA Canberra Deep Space Communication Complex",
-    "fa": "مجموعه ارتباطات اعماق فضا کانبرا (NASA)",
+    "fa": "مجموعه ارتباطات اعماق فضای کانبرا",
     "ar": "مجمع كانبيرا لاتصالات الفضاء العميق",
     "country": "Australia",
     "country_fa": "استرالیا",
@@ -6296,6 +6443,13 @@
           "url": "https://www.nasa.gov/technology/space-comms/deep-space-network/new-next-gen-dish-adds-muscle-to-nasas-deep-space-network/",
           "checked_on": "2026-12-11",
           "evidence_status": "operator_public_statement"
+        },
+        {
+          "id": "H17-04-1",
+          "title": "CSIRO — Things to see and do at CDSCC",
+          "url": "https://www.csiro.au/en/about/facilities-collections/international-facilities/cdscc/canberra-to-do",
+          "checked_on": "2026-12-15",
+          "review_scope": "official page text"
         }
       ],
       "sections": [
@@ -6625,6 +6779,21 @@
                 "ar"
               ],
               "editorial_scope": "P2B_2026-12-11_TRANSLATED_SOURCE_BOUNDED"
+            },
+            {
+              "fa": "در معرفی آموزشی مرکز کانبرا، سازمان پژوهش‌های علمی و صنعتی استرالیا (CSIRO) از نمایش نمونه‌ای از سنگ ماه با قدمت بیش از ۳٫۸ میلیارد سال، ماکت‌های فضاپیما و فیلم‌های تاریخ کاوش فضایی نام می‌برد. این مجموعه برای آموزش عمومی و گروه‌های دانش‌آموزی معرفی شده است.",
+              "en": "CSIRO describes Canberra’s educational exhibits as including a lunar rock older than 3.8 billion years, spacecraft models and films about exploration history. The collection is presented as a public learning resource, including for school groups.",
+              "ar": "تذكر منظمة البحوث العلمية والصناعية الأسترالية CSIRO أن المعارض التعليمية في كانبرا تشمل صخرة قمرية يزيد عمرها على 3.8 مليار سنة ونماذج مركبات فضائية وأفلاماً عن تاريخ الاستكشاف. وتُعرض المجموعة مورداً تعليمياً للجمهور وطلاب المدارس.",
+              "kind": "history",
+              "source_ids": [
+                "H17-04-1"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H17_PUBLIC_CIVIL_CONTEXT"
             }
           ]
         }
@@ -6680,7 +6849,7 @@
     "id": "raspehr-0131-noaa-fairbanks-command-and-data-acq",
     "cat": "ground_station",
     "en": "NOAA Fairbanks Command and Data Acquisition Station",
-    "fa": "ایستگاه دریافت و فرمان فربنکس (NOAA)",
+    "fa": "ایستگاه دریافت و فرمان فربنکس نوآ",
     "ar": "محطة فيربانكس لاستقبال البيانات والأوامر التابعة لـ NOAA",
     "country": "United States",
     "country_fa": "ایالات متحده آمریکا",
@@ -6695,9 +6864,9 @@
     "address": "Fairbanks Command and Data Acquisition Station, 1300 Eisele Road, Fairbanks AK 99712, USA",
     "address_evidence_url": "https://www.nesdis.noaa.gov/about/our-offices/office-of-satellite-and-product-operations-ospo/fairbanks-command-and-data-acquisition-station-fcdas",
     "site": "https://www.nesdis.noaa.gov/about/our-offices/office-of-satellite-and-product-operations-ospo/fairbanks-command-and-data-acquisition-station-fcdas",
-    "fa_d": "ایستگاه دولتی Fairbanks CDAS تابع NOAA/NESDIS در آلاسکا، مرکز مهم دریافت داده و ارسال فرمان به ماهواره‌های مدار قطبی است. این ایستگاه یک تأسیسات فیزیکی است و مالکیت آن با نقش پشتیبانی از مأموریت‌های ناسا نباید اشتباه شود.",
-    "en_d": "NOAA/NESDIS’s Fairbanks Command and Data Acquisition Station in Alaska is a major ground facility for polar-orbiting satellite data reception and commanding. It is a physical government station, not a NASA-owned facility simply because it supports NASA missions.",
-    "ar_d": "محطة Fairbanks لجمع البيانات والقيادة في ألاسكا منشأة حكومية تابعة لـNOAA/NESDIS لاستقبال بيانات الأقمار القطبية وإرسال الأوامر. وهي محطة فعلية لا تصبح ملكاً لناسا لمجرد دعمها مهمات ناسا.",
+    "fa_d": "ایستگاه دولتی Fairbanks CDAS تابع NOAA/NESDIS در آلاسکا، مرکز مهم دریافت داده و ارسال فرمان به ماهواره‌های مدار قطبی است. این ایستگاه یک تأسیسات فیزیکی است و مالکیت آن با نقش پشتیبانی از مأموریت‌های ناسا نباید اشتباه شود.\n\nآرشیو تاریخی ناسا انتقال مدیریت ایستگاه فیربنکس از ناسا به سازمان ملی اقیانوسی و جوی آمریکا (NOAA) را در اکتبر ۱۹۸۴ ثبت کرده است. این رویداد به روشن‌تر شدن پیشینه سازمانی ایستگاه کمک می‌کند.\nمنبع تکمیلی: https://www.nasa.gov/image-article/october-1984-alaska-station-transferred/",
+    "en_d": "NOAA/NESDIS’s Fairbanks Command and Data Acquisition Station in Alaska is a major ground facility for polar-orbiting satellite data reception and commanding. It is a physical government station, not a NASA-owned facility simply because it supports NASA missions.\n\nNASA’s historical archive records the transfer of the Fairbanks station from NASA to NOAA in October 1984. This event clarifies the station’s institutional history.\nAdditional source: https://www.nasa.gov/image-article/october-1984-alaska-station-transferred/",
+    "ar_d": "محطة Fairbanks لجمع البيانات والقيادة في ألاسكا منشأة حكومية تابعة لـNOAA/NESDIS لاستقبال بيانات الأقمار القطبية وإرسال الأوامر. وهي محطة فعلية لا تصبح ملكاً لناسا لمجرد دعمها مهمات ناسا.\n\nيسجل الأرشيف التاريخي لناسا انتقال محطة فيربانكس من ناسا إلى الإدارة الوطنية الأمريكية للمحيطات والغلاف الجوي (NOAA) في أكتوبر 1984. ويوضح هذا الحدث التاريخ المؤسسي للمحطة.\nمصدر إضافي: https://www.nasa.gov/image-article/october-1984-alaska-station-transferred/",
     "org_type_fa": "ایستگاه زمینی فضایی",
     "org_type_en": "Satellite ground station",
     "org_type_ar": "محطة أرضية فضائية",
@@ -7014,7 +7183,7 @@
     "id": "raspehr-gs-esa-kourou",
     "cat": "ground_station",
     "en": "ESA Kourou Station",
-    "fa": "ایستگاه زمینی کورو (ESA)",
+    "fa": "ایستگاه زمینی کورو آژانس فضایی اروپا",
     "ar": "محطة كورو الأرضية التابعة لوكالة الفضاء الأوروبية",
     "country": "French Guiana",
     "country_fa": "گویان فرانسه",
@@ -7069,6 +7238,13 @@
           "url": "https://esoc.esa.int/kourou",
           "checked_on": "2026-12-11",
           "evidence_status": "primary_operator_or_agency_page"
+        },
+        {
+          "id": "H2-114c431fb5e8",
+          "title": "ESA ESOC — Kourou",
+          "url": "https://esoc.esa.int/kourou",
+          "checked_on": "2026-12-15",
+          "provenance": "official_web_index_2026-12-15"
         }
       ],
       "sections": [
@@ -7125,15 +7301,6 @@
           "ar": "المهمات والدعم",
           "items": [
             {
-              "fa": "منابع بررسی‌شده، نقش عملیاتی سایت را مشخص می‌کنند؛ اما فهرست کامل مشتریان و مأموریت‌های پشتیبانی‌شده عمومی نیست. نام مأموریت تأییدنشده به شناسنامه افزوده نشده است.",
-              "en": "The reviewed sources describe the site’s operational role, but do not provide a complete public customer or mission list. No unverified mission names are added.",
-              "ar": "توضح المصادر التي روجعت الدور التشغيلي للموقع، لكنها لا تقدم قائمة عامة كاملة بالعملاء أو المهمات المدعومة. ولم تُضف أسماء مهمات غير مؤكدة.",
-              "kind": "caution",
-              "source_ids": [
-                "primary_raspehr-gs-esa-kourou"
-              ]
-            },
-            {
               "fa": "ESA رهگیری معمول مأموریت XMM-Newton و پشتیبانی مرحله پرتاب و آغاز مدار یا حالت پشتیبان را از وظایف کورو معرفی می‌کند؛ این به معنای ارتباط دائمی با همه مأموریت‌ها نیست.",
               "en": "ESA identifies routine XMM-Newton tracking and launch/early-orbit or backup support as functions of Kourou; this does not imply permanent contact with every mission.",
               "ar": "تذكر ESA تتبع XMM-Newton الروتيني ودعم الإطلاق والمدار المبكر والاحتياط؛ ولا يعني ذلك اتصالاً دائماً بكل مهمة.",
@@ -7158,6 +7325,14 @@
                 "ar"
               ],
               "editorial_scope": "P2C_2026-12-11_TRANSLATED_SOURCE_BOUNDED"
+            },
+            {
+              "fa": "ایستگاه کورو علاوه بر پشتیبانی مراحل اولیه مأموریت‌ها، برای ارتباطات معمول تلسکوپ پرتو ایکس XMM-Newton نیز به کار رفته است. این نمونه، کاربرد ایستگاه زمینی در عملیات علمی را جدا از نقش پایگاه پرتاب کورو نشان می‌دهد.",
+              "en": "ESA identifies routine communications for the X-ray observatory XMM-Newton among Kourou station’s roles, in addition to early-orbit support. This illustrates scientific spacecraft operations distinct from the launch site.",
+              "ar": "تذكر ESA الاتصالات الاعتيادية مع مرصد الأشعة السينية XMM-Newton ضمن أدوار محطة كورو، إلى جانب دعم المراحل المدارية المبكرة. ويوضح ذلك دور المحطة في تشغيل المركبات العلمية المتميز عن موقع الإطلاق.",
+              "source_ids": [
+                "H2-114c431fb5e8"
+              ]
             }
           ]
         },
@@ -7282,7 +7457,7 @@
     "id": "raspehr-gs-esa-redu",
     "cat": "ground_station",
     "en": "ESA Redu Station",
-    "fa": "ایستگاه زمینی ردو (ESA)",
+    "fa": "ایستگاه زمینی ردو آژانس فضایی اروپا",
     "ar": "محطة ريدو الأرضية التابعة لوكالة الفضاء الأوروبية",
     "country": "Belgium",
     "country_fa": "بلژیک",
@@ -7337,6 +7512,13 @@
           "url": "https://esoc.esa.int/redu",
           "checked_on": "2026-12-11",
           "evidence_status": "primary_operator_or_agency_page"
+        },
+        {
+          "id": "H2-522d83508868",
+          "title": "ESA — Proba-2 operations",
+          "url": "https://www.esa.int/Enabling_Support/Operations/Proba-2_operations2",
+          "checked_on": "2026-12-15",
+          "provenance": "official_web_index_2026-12-15"
         }
       ],
       "sections": [
@@ -7408,15 +7590,6 @@
           "ar": "المهمات والدعم",
           "items": [
             {
-              "fa": "منابع بررسی‌شده، نقش عملیاتی سایت را مشخص می‌کنند؛ اما فهرست کامل مشتریان و مأموریت‌های پشتیبانی‌شده عمومی نیست. نام مأموریت تأییدنشده به شناسنامه افزوده نشده است.",
-              "en": "The reviewed sources describe the site’s operational role, but do not provide a complete public customer or mission list. No unverified mission names are added.",
-              "ar": "توضح المصادر التي روجعت الدور التشغيلي للموقع، لكنها لا تقدم قائمة عامة كاملة بالعملاء أو المهمات المدعومة. ولم تُضف أسماء مهمات غير مؤكدة.",
-              "kind": "caution",
-              "source_ids": [
-                "primary_raspehr-gs-esa-redu"
-              ]
-            },
-            {
               "fa": "ESA بخشی از مأموریت ردو را آزمون ماهواره‌های مخابراتی پس از استقرار در مدار معرفی می‌کند؛ این کار با ناوبری کاوشگرهای اعماق فضا تفاوت دارد.",
               "en": "ESA associates Redu with in-orbit testing of telecommunications satellites, which is distinct from deep-space probe navigation.",
               "ar": "تربط ESA ريدو باختبار أقمار الاتصالات في المدار؛ وهو نشاط يختلف عن ملاحة المسابير في الفضاء العميق.",
@@ -7441,6 +7614,14 @@
                 "ar"
               ],
               "editorial_scope": "P2C_2026-12-11_TRANSLATED_SOURCE_BOUNDED"
+            },
+            {
+              "fa": "مرکز ردو میزبان سامانه خودکار کنترل مأموریت و پایانه اختصاصی ردیابی ماهواره Proba-2 است. این مأموریت برای نمایش فناوری فضایی و مشاهده خورشید طراحی شد؛ مرکز ردو در عملیات ماهواره‌های علمی کوچک نیز نقش دارد.",
+              "en": "Redu hosts the automated mission-control system and dedicated tracking terminal established for Proba-2, a spacecraft designed for technology demonstration and solar observations. The centre thus supports small scientific spacecraft operations.",
+              "ar": "يستضيف مركز ريدو نظام التحكم الآلي بالمهمة ومحطة التتبع المخصصة للقمر Proba-2، المصمم لعرض التقنيات ورصد الشمس. وبذلك يدعم المركز تشغيل المركبات العلمية الصغيرة.",
+              "source_ids": [
+                "H2-522d83508868"
+              ]
             }
           ]
         },
@@ -7550,7 +7731,7 @@
     "id": "raspehr-gs-jaxa-katsuura",
     "cat": "ground_station",
     "en": "JAXA Katsuura Tracking and Communications Station",
-    "fa": "ایستگاه رهگیری و ارتباطات کاتسورا (JAXA)",
+    "fa": "ایستگاه رهگیری و ارتباطات کاتسورا جاکسا",
     "ar": "محطة كاتسورا للتتبع والاتصالات التابعة لـJAXA",
     "country": "Japan",
     "country_fa": "ژاپن",
@@ -7728,13 +7909,6 @@
           "ar": "التاريخ وحالة البيانات",
           "items": [
             {
-              "fa": "در منابعی که برای این پرونده بررسی شده‌اند، تاریخ آغاز بهره‌برداری مستقل با قطعیت کافی ثبت نشده است؛ بنابراین از درج سال حدسی خودداری شده است.",
-              "en": "The sources reviewed for this dossier do not establish a sufficiently reliable commissioning date; no estimated year is inserted.",
-              "ar": "لا تحدد المصادر التي روجعت لهذا الملف تاريخ تشغيل أولياً بدرجة موثوقية كافية؛ لذلك لم يُدرج عام تقديري.",
-              "kind": "caution",
-              "source_ids": []
-            },
-            {
               "fa": "ایستگاه رهگیری رادیویی کاتسورا در فوریه ۱۹۶۸ تأسیس شد و بعدها به ناسدا، سازمان پیشین جاکسا، پیوست.",
               "en": "The Katsuura Radio Tracking Station was established in February 1968 and was later incorporated into NASDA, the predecessor organisation of JAXA.",
               "ar": "تأسست محطة كاتسورا للتتبع الراديوي في فبراير 1968، ثم انضمت إلى ناسدا، إحدى الجهات السابقة لجاكسا.",
@@ -7759,6 +7933,14 @@
                 "ar"
               ],
               "editorial_scope": "P2C_2026-12-11_TRANSLATED_SOURCE_BOUNDED"
+            },
+            {
+              "fa": "این مرکز در فوریه ۱۹۶۸ با نام ایستگاه ردیابی رادیویی کاتسورا و زیر نظر ساختار دولتی توسعه فضایی ژاپن تأسیس شد؛ سپس به سازمان پیشین NASDA پیوست. این سابقه، تاریخ تأسیس مرکز را از تاریخ تشکیل JAXA متمایز می‌کند.",
+              "en": "Katsuura was established in February 1968 as a radio-tracking station under Japan’s governmental space-development organisation and subsequently became a NASDA facility. The site predates the creation of JAXA.",
+              "ar": "تأسست كاتسورا في فبراير 1968 كمحطة تتبع لاسلكي ضمن الهيئة الحكومية اليابانية لتطوير الفضاء، وأصبحت لاحقاً منشأة تابعة لـ NASDA. ويسبق تاريخ الموقع إنشاء JAXA.",
+              "source_ids": [
+                "primary_raspehr-gs-jaxa-katsuura"
+              ]
             }
           ]
         }
@@ -7825,7 +8007,7 @@
     "id": "raspehr-gs-jaxa-usuda",
     "cat": "ground_station",
     "en": "JAXA Usuda Deep Space Center",
-    "fa": "مرکز اعماق فضا اوسودا (JAXA)",
+    "fa": "مرکز اعماق فضای اوسودا جاکسا",
     "ar": "مركز أوسودا للفضاء العميق التابع لـJAXA",
     "country": "Japan",
     "country_fa": "ژاپن",
@@ -8003,13 +8185,6 @@
           "ar": "التاريخ وحالة البيانات",
           "items": [
             {
-              "fa": "در منابعی که برای این پرونده بررسی شده‌اند، تاریخ آغاز بهره‌برداری مستقل با قطعیت کافی ثبت نشده است؛ بنابراین از درج سال حدسی خودداری شده است.",
-              "en": "The sources reviewed for this dossier do not establish a sufficiently reliable commissioning date; no estimated year is inserted.",
-              "ar": "لا تحدد المصادر التي روجعت لهذا الملف تاريخ تشغيل أولياً بدرجة موثوقية كافية؛ لذلك لم يُدرج عام تقديري.",
-              "kind": "caution",
-              "source_ids": []
-            },
-            {
               "fa": "به گفته جاکسا، مرکز اعماق فضای اوسودا در اکتبر ۱۹۸۴ آغاز به کار کرد؛ محیط کم‌تداخل رادیویی برای دریافت سیگنال ضعیف فضاپیماهای دوردست انتخاب شد.",
               "en": "JAXA states that Usuda Deep Space Center opened in October 1984 to receive weak signals from distant spacecraft in a low-radio-interference environment.",
               "ar": "تقول جاكسا إن مركز أوسودا افتتح في أكتوبر 1984 في منطقة منخفضة التداخل الراديوي لاستقبال الإشارات الضعيفة من المركبات البعيدة.",
@@ -8034,6 +8209,14 @@
                 "ar"
               ],
               "editorial_scope": "P2C_2026-12-11_TRANSLATED_SOURCE_BOUNDED"
+            },
+            {
+              "fa": "مرکز اوسودا در اکتبر ۱۹۸۴ افتتاح شد. آژانس فضایی ژاپن همچنین سابقه دریافت داده‌های تداخل‌سنجی با خط پایه بسیار بلند (VLBI) از ماهواره رادیواخترشناسی HALCA را در این مجموعه ثبت کرده است.",
+              "en": "Usuda opened in October 1984. JAXA also documents the facility’s historical reception of very-long-baseline interferometry (VLBI) observations from the HALCA radio-astronomy satellite.",
+              "ar": "افتتح مركز أوسودا في أكتوبر 1984. وتوثق JAXA أيضاً استقبال المنشأة تاريخياً بيانات قياس التداخل ذي القاعدة الطويلة جداً (VLBI) من قمر الفلك الراديوي HALCA.",
+              "source_ids": [
+                "primary_raspehr-gs-jaxa-usuda"
+              ]
             }
           ]
         }
@@ -8100,7 +8283,7 @@
     "id": "raspehr-gs-jaxa-misasa",
     "cat": "ground_station",
     "en": "JAXA Misasa Deep Space Station",
-    "fa": "ایستگاه اعماق فضا میساسا (JAXA)",
+    "fa": "ایستگاه اعماق فضای میساسا جاکسا",
     "ar": "محطة ميساسا للفضاء العميق التابعة لـJAXA",
     "country": "Japan",
     "country_fa": "ژاپن",
@@ -8278,13 +8461,6 @@
           "ar": "التاريخ وحالة البيانات",
           "items": [
             {
-              "fa": "در منابعی که برای این پرونده بررسی شده‌اند، تاریخ آغاز بهره‌برداری مستقل با قطعیت کافی ثبت نشده است؛ بنابراین از درج سال حدسی خودداری شده است.",
-              "en": "The sources reviewed for this dossier do not establish a sufficiently reliable commissioning date; no estimated year is inserted.",
-              "ar": "لا تحدد المصادر التي روجعت لهذا الملف تاريخ تشغيل أولياً بدرجة موثوقية كافية؛ لذلك لم يُدرج عام تقديري.",
-              "kind": "caution",
-              "source_ids": []
-            },
-            {
               "fa": "جاکسا تکمیل میساسا را مارس ۲۰۲۱ و بهسازی‌های قابلیت اطمینان و انعطاف عملیاتی آن را تا مارس ۲۰۲۴ ثبت کرده است؛ این تاریخ‌ها وضعیت روشن/خاموش کنونی آنتن را نشان نمی‌دهند.",
               "en": "JAXA dates Misasa’s completion to March 2021 and describes reliability and flexibility upgrades completed by March 2024. These are milestones, not evidence of a live antenna status.",
               "ar": "تؤرخ جاكسا اكتمال ميساسا في مارس 2021 وترقيات الموثوقية والمرونة بحلول مارس 2024؛ ولا تحدد هذه التواريخ حالة الهوائي اللحظية.",
@@ -8309,6 +8485,14 @@
                 "ar"
               ],
               "editorial_scope": "P2C_2026-12-11_TRANSLATED_SOURCE_BOUNDED"
+            },
+            {
+              "fa": "ایستگاه میساسا به‌عنوان بخشی از برنامه توسعه مرکز ارتباطات فضای دوردست اوسودا ساخته شد. ساخت آن در مارس ۲۰۲۱ پایان یافت و از آوریل همان سال وارد بهره‌برداری کامل شد؛ این تاریخ با افتتاح مرکز قدیمی اوسودا متفاوت است.",
+              "en": "Misasa was constructed as part of the Usuda Deep Space Center programme. It was completed in March 2021 and entered full-scale operations in April 2021, distinct from the original Usuda centre’s opening.",
+              "ar": "أُنشئت ميساسا ضمن برنامج مركز أوسودا للفضاء العميق. اكتمل بناؤها في مارس 2021 وبدأ التشغيل الكامل في أبريل من العام نفسه، وهو تاريخ مختلف عن افتتاح مركز أوسودا الأصلي.",
+              "source_ids": [
+                "primary_raspehr-gs-jaxa-misasa"
+              ]
             }
           ]
         }
@@ -8375,7 +8559,7 @@
     "id": "raspehr-gs-jaxa-okinawa",
     "cat": "ground_station",
     "en": "JAXA Okinawa Tracking and Communications Station",
-    "fa": "ایستگاه رهگیری و ارتباطات اوکیناوا (JAXA)",
+    "fa": "ایستگاه رهگیری و ارتباطات اوکیناوا جاکسا",
     "ar": "محطة أوكيناوا للتتبع والاتصالات التابعة لـJAXA",
     "country": "Japan",
     "country_fa": "ژاپن",
@@ -8581,13 +8765,6 @@
           "ar": "التاريخ وحالة البيانات",
           "items": [
             {
-              "fa": "در منابعی که برای این پرونده بررسی شده‌اند، تاریخ آغاز بهره‌برداری مستقل با قطعیت کافی ثبت نشده است؛ بنابراین از درج سال حدسی خودداری شده است.",
-              "en": "The sources reviewed for this dossier do not establish a sufficiently reliable commissioning date; no estimated year is inserted.",
-              "ar": "لا تحدد المصادر التي روجعت لهذا الملف تاريخ تشغيل أولياً بدرجة موثوقية كافية؛ لذلك لم يُدرج عام تقديري.",
-              "kind": "caution",
-              "source_ids": []
-            },
-            {
               "fa": "طبق صفحه رسمی جاکسا، ایستگاه رهگیری اوکیناوا در فوریه ۱۹۶۸ شکل گرفت و در اکتبر ۲۰۰۳ به مجموعه جاکسا پیوست.",
               "en": "The Okinawa tracking station originated in February 1968 and was incorporated into JAXA in October 2003, according to its official facility page.",
               "ar": "بحسب الصفحة الرسمية لجاكسا، تأسست محطة تتبع أوكيناوا في فبراير 1968 وأصبحت جزءاً من جاكسا في أكتوبر 2003.",
@@ -8612,6 +8789,14 @@
                 "ar"
               ],
               "editorial_scope": "P2C_2026-12-11_TRANSLATED_SOURCE_BOUNDED"
+            },
+            {
+              "fa": "ایستگاه ردیابی رادیویی اوکیناوا در فوریه ۱۹۶۸ آغاز به کار کرد و پس از تشکیل NASDA به زیرساخت آن سازمان منتقل شد. بنابراین پیشینه مرکز قدیمی‌تر از ساختار کنونی JAXA است.",
+              "en": "Okinawa began in February 1968 as a radio-tracking station and later became part of NASDA’s infrastructure. Its institutional history predates present-day JAXA.",
+              "ar": "بدأت أوكيناوا في فبراير 1968 كمحطة تتبع لاسلكي، ثم أصبحت جزءاً من البنية التحتية لـ NASDA. ويسبق تاريخها المؤسسي إنشاء JAXA الحالية.",
+              "source_ids": [
+                "primary_raspehr-gs-jaxa-okinawa"
+              ]
             }
           ]
         }
@@ -8678,7 +8863,7 @@
     "id": "raspehr-gs-inpe-cuiaba",
     "cat": "ground_station",
     "en": "INPE Cuiabá Earth Station (ETC)",
-    "fa": "ایستگاه زمینی کویابا (INPE، ETC)",
+    "fa": "ایستگاه زمینی کویابا مؤسسه پژوهش‌های فضایی برزیل",
     "ar": "محطة كويابا الأرضية التابعة لمعهد أبحاث الفضاء البرازيلي",
     "country": "Brazil",
     "country_fa": "برزیل",
@@ -8689,9 +8874,9 @@
     "lat": -15.55,
     "lon": -56.0666667,
     "site": "https://www.inpe.br/crc/estacoes/cuiaba/",
-    "fa_d": "کویابا یکی از ایستگاه‌های رهگیری و کنترل ماهواره INPE است و از طریق شبکه اختصاصی داده با مرکز کنترل ماهواره در سائو ژوزه دوس کامپوس ارتباط دارد.",
-    "en_d": "Cuiabá is an INPE satellite tracking and control station connected by a dedicated data network to the Satellite Control Center in São José dos Campos.",
-    "ar_d": "كويابا محطة لتتبع الأقمار والتحكم بها لدى INPE، وترتبط عبر شبكة بيانات مخصصة بمركز التحكم في ساو جوزيه دوس كامبوس.",
+    "fa_d": "کویابا یکی از ایستگاه‌های رهگیری و کنترل ماهواره INPE است و از طریق شبکه اختصاصی داده با مرکز کنترل ماهواره در سائو ژوزه دوس کامپوس ارتباط دارد.\n\nطبق معرفی رسمی مؤسسه ملی پژوهش‌های فضایی برزیل (INPE)، ایستگاه زمینی کویابا در سال ۱۹۹۲ در پردیس این مؤسسه نصب شد؛ در همان محل از پیش ایستگاه دریافت و ضبط تصاویر ماهوارهٔ Landsat وجود داشت. ساختمان اصلی ایستگاه همچنین میزبان ایستگاه‌های دریافت محمولهٔ ماهواره‌های NOAA و Aqua است؛ INPE تصریح می‌کند این ماهواره‌ها تحت کنترل مرکز رهگیری و کنترل ماهوارهٔ این مؤسسه نیستند. این تفکیک، نقش ایستگاه را هم در کنترل ماهواره‌های INPE و هم در میزبانی دریافت دادهٔ محمولهٔ ماهواره‌های دیگر روشن می‌کند.\nمنبع تکمیلی: https://www.inpe.br/crc/estacoes/cuiaba/",
+    "en_d": "Cuiabá is an INPE satellite tracking and control station connected by a dedicated data network to the Satellite Control Center in São José dos Campos.\n\nAccording to Brazil’s National Institute for Space Research (INPE), the Cuiabá Earth Station was installed on the institute’s campus in 1992, where a Landsat image-reception and recording station already existed. Its main building also hosts payload-reception stations for NOAA and Aqua satellites; INPE explicitly notes that those spacecraft are not operated by its Satellite Tracking and Control Centre. This distinguishes INPE spacecraft control from the co-located reception of payload data from other missions.\nAdditional source: https://www.inpe.br/crc/estacoes/cuiaba/",
+    "ar_d": "كويابا محطة لتتبع الأقمار والتحكم بها لدى INPE، وترتبط عبر شبكة بيانات مخصصة بمركز التحكم في ساو جوزيه دوس كامبوس.\n\nوفقاً للمعهد الوطني البرازيلي لأبحاث الفضاء (INPE)، أُنشئت محطة كويابا الأرضية في حرم المعهد عام 1992، حيث كانت توجد بالفعل محطة لاستقبال صور Landsat وتسجيلها. ويضم المبنى الرئيسي أيضاً محطات لاستقبال حمولات أقمار NOAA وAqua؛ ويؤكد INPE أن هذه الأقمار لا يديرها مركز تتبع الأقمار والتحكم بها التابع للمعهد. ويوضح ذلك الفرق بين التحكم بأقمار INPE واستضافة استقبال بيانات حمولات مهمات أخرى.\nمصدر إضافي: https://www.inpe.br/crc/estacoes/cuiaba/",
     "coordinate_precision": "inpe_published_station_coordinate_rounded",
     "orbita_marker_code": "CUI",
     "orbita_verified_profile": {
@@ -8971,7 +9156,7 @@
     "id": "raspehr-gs-inpe-alcantara",
     "cat": "ground_station",
     "en": "INPE Alcântara Earth Station (ETA)",
-    "fa": "ایستگاه زمینی آلکانتارا (INPE، ETA)",
+    "fa": "ایستگاه زمینی آلکانتارا مؤسسه پژوهش‌های فضایی برزیل",
     "ar": "محطة ألكانتارا الأرضية التابعة لمعهد أبحاث الفضاء البرازيلي",
     "country": "Brazil",
     "country_fa": "برزیل",
@@ -8982,9 +9167,9 @@
     "lat": -2.3333333,
     "lon": -44.4,
     "site": "https://www.inpe.br/crc/estacoes/alcantara/",
-    "fa_d": "آلکانتارا یکی از ایستگاه‌های زمینی INPE برای رهگیری و کنترل ماهواره است و از طریق شبکه ارتباطی اختصاصی به مرکز کنترل سائو ژوزه دوس کامپوس متصل می‌شود.",
-    "en_d": "Alcântara is an INPE ground station for satellite tracking and control, linked to the São José dos Campos control centre through a dedicated communications network.",
-    "ar_d": "ألكانتارا محطة أرضية لـINPE لتتبع الأقمار والتحكم بها، وترتبط بمركز التحكم في ساو جوزيه دوس كامبوس عبر شبكة اتصالات مخصصة.",
+    "fa_d": "آلکانتارا یکی از ایستگاه‌های زمینی INPE برای رهگیری و کنترل ماهواره است و از طریق شبکه ارتباطی اختصاصی به مرکز کنترل سائو ژوزه دوس کامپوس متصل می‌شود.\n\nآلکانتارا و کویابا از ایستگاه‌های دریافت داده در سامانهٔ محیط‌زیستی سیندای برزیل هستند. ماهواره‌های سری SCD مشاهدات گردآوری‌شده در خشکی و دریا را به این ایستگاه‌ها می‌رسانند.\nمنبع تکمیلی: https://www.gov.br/inpe/pt-br/area-conhecimento/unidade-nordeste/sinda-sistema-integrado-de-dados-ambientais",
+    "en_d": "Alcântara is an INPE ground station for satellite tracking and control, linked to the São José dos Campos control centre through a dedicated communications network.\n\nAlcântara and Cuiabá are among the receiving stations in Brazil’s SINDA environmental data system. Satellites in the SCD series relay observations from platforms on land and at sea to these stations.\nAdditional source: https://www.gov.br/inpe/pt-br/area-conhecimento/unidade-nordeste/sinda-sistema-integrado-de-dados-ambientais",
+    "ar_d": "ألكانتارا محطة أرضية لـINPE لتتبع الأقمار والتحكم بها، وترتبط بمركز التحكم في ساو جوزيه دوس كامبوس عبر شبكة اتصالات مخصصة.\n\nتندرج ألكانتارا وكويابا ضمن محطات الاستقبال في منظومة سيندا البرازيلية للبيانات البيئية. وتنقل أقمار سلسلة SCD إلى هذه المحطات أرصادا تجمعها منصات برية وبحرية.\nمصدر إضافي: https://www.gov.br/inpe/pt-br/area-conhecimento/unidade-nordeste/sinda-sistema-integrado-de-dados-ambientais",
     "coordinate_precision": "inpe_published_station_coordinate_rounded",
     "orbita_marker_code": "ALC",
     "orbita_verified_profile": {
@@ -9271,7 +9456,7 @@
     "id": "raspehr-gs-sansa-hartebeesthoek",
     "cat": "ground_station",
     "en": "SANSA Hartebeesthoek Ground Station",
-    "fa": "ایستگاه زمینی هارتبستهوک (SANSA)",
+    "fa": "ایستگاه زمینی هارتبستهوک سازمان فضایی آفریقای جنوبی",
     "ar": "محطة هارتبيستهوك الأرضية التابعة لوكالة الفضاء الوطنية لجنوب أفريقيا",
     "country": "South Africa",
     "country_fa": "آفریقای جنوبی",
@@ -9345,6 +9530,13 @@
           "url": "https://www.sansa.org.za/2025/02/sansa-hartebeesthoek-ground-station-to-provide-critical-ttc-support-for-im-2-lunar-mission/",
           "checked_on": "2026-12-11",
           "evidence_status": "primary_operator_or_agency_page"
+        },
+        {
+          "id": "H17-08-1",
+          "title": "SARAO — DARA training programme, September 2026",
+          "url": "https://events.sarao.ac.za/event/13/contributions/481/",
+          "checked_on": "2026-12-15",
+          "review_scope": "official programme page text"
         }
       ],
       "sections": [
@@ -9497,6 +9689,21 @@
               "ar": "لا تحدد المصادر التي روجعت لهذا الملف تاريخ تشغيل أولياً بدرجة موثوقية كافية؛ لذلك لم يُدرج عام تقديري.",
               "kind": "caution",
               "source_ids": []
+            },
+            {
+              "fa": "در برنامه آموزشی DARA در سپتامبر ۲۰۲۶ که رصدخانه رادیونجومی آفریقای جنوبی (SARAO) منتشر کرده، یک بازدید آموزشی مرتبط با SANSA Space Operations برای ۱۷ سپتامبر پیش‌بینی شده بود. این سند نشان‌دهنده پیوند آموزشی است و برگزاری قطعی بازدید یا نتایج آن را تأیید نمی‌کند.",
+              "en": "The September 2026 DARA training programme published by the South African Radio Astronomy Observatory (SARAO) listed an educational visit associated with SANSA Space Operations for 17 September. This records a planned educational link, not confirmation that the visit took place or achieved particular outcomes.",
+              "ar": "أدرج برنامج تدريب DARA لشهر سبتمبر 2026، المنشور لدى مرصد علم الفلك الراديوي في جنوب أفريقيا SARAO، زيارة تعليمية مرتبطة ببرنامج عمليات الفضاء لدى SANSA في 17 سبتمبر. ويوثق ذلك نشاطاً تعليمياً مخططاً له دون إثبات تنفيذه أو نتائجه.",
+              "kind": "history",
+              "source_ids": [
+                "H17-08-1"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H17_PUBLIC_CIVIL_CONTEXT"
             }
           ]
         }
@@ -9563,7 +9770,7 @@
     "id": "raspehr-gs-ssc-clewiston",
     "cat": "ground_station",
     "en": "SSC Clewiston Ground Station",
-    "fa": "ایستگاه زمینی کلیویستون (SSC)",
+    "fa": "ایستگاه زمینی کلیویستون اس‌اس‌سی",
     "ar": "محطة كليويستون الأرضية التابعة لـSSC",
     "country": "United States",
     "country_fa": "ایالات متحده آمریکا",
@@ -9852,7 +10059,7 @@
     "id": "raspehr-gs-ssc-irbene",
     "cat": "ground_station",
     "en": "SSC Irbene Ground Station",
-    "fa": "ایستگاه زمینی ایربنه (SSC)",
+    "fa": "ایستگاه زمینی ایربنه اس‌اس‌سی",
     "ar": "محطة إيربيني الأرضية التابعة لـSSC",
     "country": "Latvia",
     "country_fa": "لتونی",
@@ -9863,9 +10070,9 @@
     "lat": 57.56,
     "lon": 21.86,
     "site": "https://sscspace.com/services/satellite-ground-stations/our-stations/",
-    "fa_d": "ایربنه یکی از سایت‌های زمینی SSC در لتونی است. جزئیات عمومی اپراتور آن را در فهرست شبکه جهانی قرار می‌دهد؛ مشخصات کامل هر آنتن باید جداگانه از اپراتور دریافت شود.",
-    "en_d": "Irbene is an SSC ground site in Latvia. The operator lists it in its global network; detailed specifications for each antenna require separate confirmation from the operator.",
-    "ar_d": "إيربيني موقع أرضي لـSSC في لاتفيا. يدرجه المشغل ضمن شبكته العالمية؛ وتتطلب المواصفات التفصيلية لكل هوائي تأكيداً منفصلاً من المشغل.",
+    "fa_d": "ایربنه یکی از سایت‌های زمینی SSC در لتونی است. جزئیات عمومی اپراتور آن را در فهرست شبکه جهانی قرار می‌دهد؛ مشخصات کامل هر آنتن باید جداگانه از اپراتور دریافت شود.\n\nمجتمع آنتن رادیویی ایربنه در ۱۰ ژوئن ۱۹۶۷ به‌عنوان مرکز محرمانه ارتباطی و نجومی شوروی ایجاد شد. پس از انتقال مجموعه در ۱۹۹۴، مرکز بین‌المللی رادیو اخترشناسی ونتسپیلس (VIRAC) شکل گرفت و در دسامبر ۲۰۰۴ به‌عنوان مؤسسه علمی به دانشگاه ونتسپیلس پیوست. تلسکوپ‌های RT-32 و RT-16 و ایستگاه LOFAR-Latvia اکنون در اخترشناسی رادیویی، اخترفیزیک و پژوهش‌های فناوری فضایی به کار می‌روند. پس از بازسازی و نوسازی تجهیزات در سال‌های ۲۰۱۴ تا ۲۰۱۹، تلسکوپ‌های ایربنه از اکتبر ۲۰۱۵ به‌طور منظم در نشست‌های بین‌المللی تداخل‌سنجی خط پایه بسیار بلند (VLBI) مشارکت کرده‌اند. این تاریخچه به تبدیل یک زیرساخت نظامی سابق به مرکز علمی دانشگاهی مربوط است، نه تاریخچه شرکت SSC.\nمنبع تکمیلی: https://en.virac.eu/about",
+    "en_d": "Irbene is an SSC ground site in Latvia. The operator lists it in its global network; detailed specifications for each antenna require separate confirmation from the operator.\n\nThe Irbene radio-antenna complex was established on 10 June 1967 as a secret Soviet communications and astronomy facility. After the transfer of the site in 1994, the Ventspils International Radio Astronomy Centre (VIRAC) was founded; in December 2004 it became a scientific institute within Ventspils University. Its RT-32 and RT-16 telescopes and the LOFAR-Latvia station now support radio astronomy, astrophysics and space-technology research. Following reconstruction and instrument refurbishment in 2014–2019, the Irbene telescopes have participated regularly in international Very Long Baseline Interferometry (VLBI) sessions since October 2015. This is the scientific conversion history of the former site, not the corporate history of SSC.\nAdditional source: https://en.virac.eu/about",
+    "ar_d": "إيربيني موقع أرضي لـSSC في لاتفيا. يدرجه المشغل ضمن شبكته العالمية؛ وتتطلب المواصفات التفصيلية لكل هوائي تأكيداً منفصلاً من المشغل.\n\nأُنشئ مجمع الهوائيات الراديوية في إيربيني في 10 يونيو 1967 بوصفه منشأة سوفيتية سرية للاتصالات وعلم الفلك. وبعد انتقال الموقع عام 1994، تأسس مركز فنتسبيلس الدولي لعلم الفلك الراديوي (VIRAC)، ثم أصبح في ديسمبر 2004 معهداً علمياً تابعاً لجامعة فنتسبيلس. وتُستخدم تلسكوبات RT-32 وRT-16 ومحطة LOFAR-Latvia حالياً في علم الفلك الراديوي والفيزياء الفلكية وأبحاث تقنيات الفضاء. وبعد إعادة البناء وتحديث الأجهزة خلال 2014–2019، شاركت تلسكوبات إيربيني بانتظام في جلسات قياس التداخل ذي خط الأساس الطويل جداً (VLBI) الدولية منذ أكتوبر 2015. ويتعلق هذا التاريخ بتحويل الموقع العسكري السابق إلى مركز علمي جامعي، وليس بتاريخ شركة SSC.\nمصدر إضافي: https://en.virac.eu/about",
     "coordinate_precision": "SSC_operator_published_rounded_site_coordinates",
     "orbita_marker_code": "IRB",
     "orbita_verified_profile": {
@@ -10147,7 +10354,7 @@
     "id": "raspehr-gs-ssc-north-pole",
     "cat": "ground_station",
     "en": "SSC North Pole Ground Station",
-    "fa": "ایستگاه زمینی نورث‌پل (SSC)",
+    "fa": "ایستگاه زمینی نورث‌پل اس‌اس‌سی",
     "ar": "محطة نورث بول الأرضية التابعة لـSSC",
     "country": "United States",
     "country_fa": "ایالات متحده آمریکا",
@@ -10457,7 +10664,7 @@
     "id": "raspehr-gs-ssc-siracha",
     "cat": "ground_station",
     "en": "SSC Siracha Ground Station",
-    "fa": "ایستگاه زمینی سیراچا (SSC)",
+    "fa": "ایستگاه زمینی سیراچا اس‌اس‌سی",
     "ar": "محطة سيراتشا الأرضية التابعة لـSSC",
     "country": "Thailand",
     "country_fa": "تایلند",
@@ -10746,7 +10953,7 @@
     "id": "raspehr-gs-kari-yeoju",
     "cat": "ground_station",
     "en": "KARI Yeoju 35 m Deep Space Ground Antenna",
-    "fa": "آنتن ۳۵متری اعماق فضا یوجو (KARI)",
+    "fa": "آنتن ۳۵متری اعماق فضای یوجو مؤسسه پژوهش هوافضای کره",
     "ar": "هوائي يوجو للفضاء العميق بقطر 35 متراً التابع لمعهد أبحاث الفضاء الكوري",
     "country": "South Korea",
     "country_fa": "کره جنوبی",
@@ -10757,9 +10964,9 @@
     "lat": 37.207,
     "lon": 127.662,
     "site": "https://www.kari.re.kr/eng/contents/189",
-    "fa_d": "آنتن ۳۵متری یوجو برای پشتیبانی ارتباطی مأموریت دانوری و پژوهش ارتباطات ماه و اعماق فضا به کار می‌رود.",
-    "en_d": "The 35 m Yeoju antenna supports communications for the Danuri mission and research into lunar and deep-space communications.",
-    "ar_d": "يدعم هوائي يوجو بقطر 35 متراً اتصالات مهمة دانوري وأبحاث الاتصالات القمرية واتصالات الفضاء العميق.",
+    "fa_d": "آنتن ۳۵متری یوجو برای پشتیبانی ارتباطی مأموریت دانوری و پژوهش ارتباطات ماه و اعماق فضا به کار می‌رود.\n\nKARI توضیح می‌دهد که مدارگرد دانوری در دورترین فاصله خود حدود ۱٫۵۶ میلیون کیلومتر از زمین فاصله می‌گیرد؛ ازاین‌رو سامانه زمینی فضای دوردست و آنتن ۳۵ متری یوجو برای ارتباط و پشتیبانی مأموریت ضروری‌اند. در همکاری با ناسا، KARI مسئول سامانه کلی و عملیات زمینی است و ناسا ابزارهای علمی و پشتیبانی رهگیری، ارتباط و ناوبری فضای دوردست را فراهم کرده است. قابلیت‌های اعلام‌شده آنتن یوجو شامل نشانه‌روی و رهگیری خودکار دقیق، تقویت کم‌نویز در شرایط برودتی، تقویت توان تا ۱۰ کیلووات، سازگاری با استانداردهای بین‌المللی ارتباطی و پایش از راه دور همراه با زمان‌بندی مبتنی بر وب است.\nمنبع تکمیلی: https://www.kari.re.kr/eng/contents/197",
+    "en_d": "The 35 m Yeoju antenna supports communications for the Danuri mission and research into lunar and deep-space communications.\n\nKARI states that Danuri reaches about 1.56 million km from Earth at its farthest point, making a dedicated deep-space ground system and the 35 m Yeoju antenna essential to mission communications. Under the international partnership, KARI leads the overall system and ground operations, while NASA supplies scientific instruments and supports tracking, communications and deep-space navigation. KARI lists the antenna’s capabilities as high-precision pointing and automatic tracking, cryogenic low-noise amplification, high-power amplification up to 10 kW, compatibility with international connectivity standards, and remote status monitoring with web-based scheduling.\nAdditional source: https://www.kari.re.kr/eng/contents/197",
+    "ar_d": "يدعم هوائي يوجو بقطر 35 متراً اتصالات مهمة دانوري وأبحاث الاتصالات القمرية واتصالات الفضاء العميق.\n\nتوضح KARI أن المسبار القمري Danuri يصل في أبعد نقطة له إلى نحو 1.56 مليون كيلومتر عن الأرض؛ ولذلك يُعد نظام الاتصالات الأرضي للفضاء العميق وهوائي يوجو البالغ قطره 35 متراً ضروريين لدعم المهمة. وفي إطار التعاون الدولي، تقود KARI النظام العام والعمليات الأرضية، بينما توفر NASA الأجهزة العلمية وتدعم التتبع والاتصالات والملاحة في الفضاء العميق. وتشمل القدرات التي تذكرها KARI للهوائي التوجيه الدقيق والتتبع الآلي، والتضخيم منخفض الضجيج في الظروف المبردة، والتضخيم عالي القدرة حتى 10 كيلوواط، والتوافق مع معايير الاتصال الدولية، ومراقبة الحالة عن بُعد والجدولة عبر الويب.\nمصدر إضافي: https://www.kari.re.kr/eng/contents/197",
     "coordinate_precision": "peer_reviewed_site_approximation",
     "orbita_marker_code": "YEO",
     "orbita_verified_profile": {
@@ -11049,7 +11256,7 @@
     "id": "raspehr-gs-nasa-asf-fairbanks",
     "cat": "ground_station",
     "en": "NASA Alaska Satellite Facility — Fairbanks Main Site",
-    "fa": "سایت اصلی مرکز ماهواره‌ای آلاسکا، فربنکس (NASA)",
+    "fa": "سایت اصلی مرکز ماهواره‌ای آلاسکا در فربنکس",
     "ar": "الموقع الرئيسي لمرفق ألاسكا للأقمار الصناعية في فيربانكس",
     "country": "United States",
     "country_fa": "ایالات متحده آمریکا",
@@ -11117,6 +11324,13 @@
           "url": "https://asf.alaska.edu/museum-groundstation/",
           "checked_on": "2026-12-11",
           "evidence_status": "verified_public_official_source"
+        },
+        {
+          "id": "H17-07-1",
+          "title": "University of Alaska Fairbanks — ASF Services",
+          "url": "https://asf.alaska.edu/services/",
+          "checked_on": "2026-12-15",
+          "review_scope": "official page text"
         }
       ],
       "sections": [
@@ -11134,6 +11348,21 @@
               "source_ids": [
                 "primary_raspehr-gs-nasa-asf-fairbanks"
               ]
+            },
+            {
+              "fa": "در سطح مؤسسه ASF، دانشگاه آلاسکا فیربنکس از خدمات آموزشی و همکاری پژوهشی برای استفاده علمی از داده‌های سنجش از دور در مطالعه فرایندها و تغییرات زمین یاد می‌کند. این نقش مربوط به مجموعه علمی و آموزشی ASF است و نباید به یک آنتن یا ایستگاه خاص نسبت داده شود.",
+              "en": "At the institutional level, the University of Alaska Fairbanks describes ASF’s training and research collaboration for scientific use of remote-sensing data to study Earth processes and changes. This educational and research role belongs to ASF as a whole, not to a particular antenna or station.",
+              "ar": "على المستوى المؤسسي، تصف جامعة ألاسكا فيربانكس خدمات التدريب والتعاون البحثي لدى ASF للاستخدام العلمي لبيانات الاستشعار عن بعد في دراسة عمليات الأرض وتغيراتها. ويخص هذا الدور المؤسسة ككل، لا هوائياً أو محطة بعينها.",
+              "kind": "history",
+              "source_ids": [
+                "H17-07-1"
+              ],
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "editorial_scope": "H17_PUBLIC_CIVIL_CONTEXT"
             }
           ]
         },
@@ -11349,7 +11578,7 @@
     "id": "raspehr-gs-nasa-asf-richardson-as4",
     "cat": "ground_station",
     "en": "NASA Alaska Satellite Facility — Richardson AS4 Site",
-    "fa": "سایت ریچاردسون، آنتن AS4 مرکز ماهواره‌ای آلاسکا (NASA)",
+    "fa": "سایت ریچاردسون آنتن AS4 مرکز ماهواره‌ای آلاسکا",
     "ar": "موقع ريتشاردسون للهوائي AS4 التابع لمرفق ألاسكا للأقمار الصناعية",
     "country": "United States",
     "country_fa": "ایالات متحده آمریکا",
@@ -11360,9 +11589,9 @@
     "lat": 64.7936,
     "lon": -147.5381,
     "site": "https://asf.alaska.edu/museum-groundstation/",
-    "fa_d": "آنتن AS4 در سایت جداگانه‌ای در بزرگراه ریچاردسون، حدود ۱۲ مایل دورتر از پردیس فربنکس قرار دارد. این آنتن ۱۱٫۳متری در باندهای S، X و Ka پشتیبانی ارتباطی ارائه می‌کند.",
-    "en_d": "AS4 is at a separate Richardson Highway site about 12 miles from the Fairbanks campus. The 11.3 m antenna supports communications in S, X and Ka bands.",
-    "ar_d": "يقع AS4 في موقع منفصل على طريق ريتشاردسون على بُعد نحو 12 ميلاً من حرم فيربانكس. ويدعم الهوائي البالغ قطره 11.3 متراً الاتصالات في النطاقات S وX وKa.",
+    "fa_d": "آنتن AS4 در سایت جداگانه‌ای در بزرگراه ریچاردسون، حدود ۱۲ مایل دورتر از پردیس فربنکس قرار دارد. این آنتن ۱۱٫۳متری در باندهای S، X و Ka پشتیبانی ارتباطی ارائه می‌کند.\n\nدانشگاه آلاسکا فربنکس در تاریخچه خود آغاز فعالیت مجموعه آلاسکا ستلایت فسیلیتی (ASF) را سال ۱۹۹۱ با دریافت داده‌های ماهواره ERS-1 آژانس فضایی اروپا شرح می‌دهد. این پیشینه مربوط به مجموعه مادر ASF و پژوهش‌های زمین‌شناختی و محیط‌زیستی آن است، نه تاریخ آغاز فعالیت آنتن AS4.\nمنبع تکمیلی: https://www.uaf.edu/news/archives/timeline/chapter3.html",
+    "en_d": "AS4 is at a separate Richardson Highway site about 12 miles from the Fairbanks campus. The 11.3 m antenna supports communications in S, X and Ka bands.\n\nThe University of Alaska Fairbanks traces the institutional start of the Alaska Satellite Facility (ASF) to 1991 and reception of ESA's ERS-1 satellite data. This is the history of the parent ASF facility and its Earth and environmental research, not the commissioning date of AS4.\nAdditional source: https://www.uaf.edu/news/archives/timeline/chapter3.html",
+    "ar_d": "يقع AS4 في موقع منفصل على طريق ريتشاردسون على بُعد نحو 12 ميلاً من حرم فيربانكس. ويدعم الهوائي البالغ قطره 11.3 متراً الاتصالات في النطاقات S وX وKa.\n\nتؤرخ جامعة ألاسكا في فيربانكس لبداية منشأة ألاسكا للأقمار الصناعية ASF عام 1991 باستقبال بيانات القمر ERS-1 لوكالة الفضاء الأوروبية. ويخص هذا التاريخ المؤسسة الأم وأبحاث الأرض والبيئة، وليس تاريخ بدء تشغيل هوائي AS4.\nمصدر إضافي: https://www.uaf.edu/news/archives/timeline/chapter3.html",
     "coordinate_precision": "nasa_nenug_AS4_antenna_coordinate",
     "orbita_marker_code": "AS4",
     "orbita_verified_profile": {
@@ -11656,7 +11885,7 @@
     "id": "raspehr-gs-nasa-kennedy-uplink",
     "cat": "ground_station",
     "en": "NASA Kennedy Uplink Station",
-    "fa": "ایستگاه ارسال فرمان کندی (NASA)",
+    "fa": "ایستگاه ارسال فرمان کندی ناسا",
     "ar": "محطة الإرسال الصاعد في كينيدي التابعة لناسا",
     "country": "United States",
     "country_fa": "ایالات متحده آمریکا",
@@ -11667,9 +11896,9 @@
     "lat": 28.542064,
     "lon": -80.642953,
     "site": "https://www.nasa.gov/technology/space-comms/near-space-network-complexes/",
-    "fa_d": "ایستگاه KUS بخشی از شبکه Near Earth ناساست و برای ارتباطات و پشتیبانی زمینی مأموریت‌های فضایی در محدوده مرکز فضایی کندی استفاده می‌شود.",
-    "en_d": "KUS is part of NASA’s Near Earth Network and supports ground communications for space missions in the Kennedy Space Center area.",
-    "ar_d": "تُعد KUS جزءاً من شبكة Near Earth التابعة لناسا وتدعم الاتصالات الأرضية للمهمات الفضائية في منطقة مركز كينيدي للفضاء.",
+    "fa_d": "ایستگاه KUS بخشی از شبکه Near Earth ناساست و برای ارتباطات و پشتیبانی زمینی مأموریت‌های فضایی در محدوده مرکز فضایی کندی استفاده می‌شود.\n\nناسا در گزارش ۲۷ نوامبر ۲۰۱۹ از مراسم افتتاح مرکز Kennedy Uplink و همکاری مراکز گادرد و کندی به‌عنوان بخشی از آماده‌سازی برنامه سرنشین‌دار آرتمیس یاد کرده است. این سابقه نشان‌دهنده همکاری میان مراکز ناسا در برنامه بازگشت انسان به ماه است؛ گزارش تاریخی جایگزین تأیید وضعیت جاری نیست.\nمنبع تکمیلی: https://www.nasa.gov/missions/artemis/new-launch-communications-segment-empowers-artemis/",
+    "en_d": "KUS is part of NASA’s Near Earth Network and supports ground communications for space missions in the Kennedy Space Center area.\n\nNASA's 27 November 2019 report documents the Kennedy Uplink inauguration and cooperation between Goddard and Kennedy in preparations for the crewed Artemis program. The record illustrates institutional collaboration in the return-to-the-Moon program; it does not independently establish present operating status.\nAdditional source: https://www.nasa.gov/missions/artemis/new-launch-communications-segment-empowers-artemis/",
+    "ar_d": "تُعد KUS جزءاً من شبكة Near Earth التابعة لناسا وتدعم الاتصالات الأرضية للمهمات الفضائية في منطقة مركز كينيدي للفضاء.\n\nوثق تقرير ناسا في 27 نوفمبر 2019 افتتاح مركز Kennedy Uplink والتعاون بين غودارد وكينيدي ضمن التحضير لبرنامج أرتميس المأهول. ويوضح السجل التعاون المؤسسي في برنامج العودة إلى القمر، ولا يثبت بصورة مستقلة حالة التشغيل الحالية.\nمصدر إضافي: https://www.nasa.gov/missions/artemis/new-launch-communications-segment-empowers-artemis/",
     "coordinate_precision": "nasa_nenug_KUS_antenna_coordinate",
     "orbita_marker_code": "UPL",
     "orbita_verified_profile": {
@@ -11966,7 +12195,7 @@
     "id": "raspehr-gs-nasa-ponce-de-leon",
     "cat": "ground_station",
     "en": "NASA Ponce de Leon Station",
-    "fa": "ایستگاه پونس د لئون (NASA)",
+    "fa": "ایستگاه پونس د لئون ناسا",
     "ar": "محطة بونس دي ليون التابعة لناسا",
     "country": "United States",
     "country_fa": "ایالات متحده آمریکا",
@@ -11977,9 +12206,9 @@
     "lat": 29.066647,
     "lon": -80.913022,
     "site": "https://www.nasa.gov/technology/space-comms/near-space-network-complexes/",
-    "fa_d": "پونس د لئون یکی از سایت‌های شبکه Near Earth ناساست و برای پشتیبانی ارتباطی مأموریت‌های ماهواره‌ای به کار می‌رود.",
-    "en_d": "Ponce de Leon is one of NASA’s Near Earth Network sites supporting communications for satellite missions.",
-    "ar_d": "بونس دي ليون أحد مواقع شبكة Near Earth التابعة لناسا، ويدعم اتصالات مهمات الأقمار الصناعية.",
+    "fa_d": "پونس د لئون یکی از سایت‌های شبکه Near Earth ناساست و برای پشتیبانی ارتباطی مأموریت‌های ماهواره‌ای به کار می‌رود.\n\nکتاب تاریخ ارتباطات فضایی ناسا با عنوان Read You Loud and Clear! به نام پونس د لئون در روایت برنامه شاتل فضایی اشاره کرده است. بنابراین پیشینه این مرکز فقط به مأموریت‌های ماهواره‌ای معاصر محدود نمی‌شود و بخشی از تاریخ ارتباطات مأموریت‌های سرنشین‌دار آمریکاست. این مرجع تاریخی وضعیت فعلی مرکز را تعیین نمی‌کند.\nمنبع تکمیلی: https://www.nasa.gov/wp-content/uploads/2023/03/sp-4233.pdf#page=349",
+    "en_d": "Ponce de Leon is one of NASA’s Near Earth Network sites supporting communications for satellite missions.\n\nNASA's communications history Read You Loud and Clear! documents Ponce de Leon in its account of the Space Shuttle program. Its heritage therefore extends beyond contemporary satellite missions to the history of US crewed spaceflight communications. The historical volume does not determine the site's current status.\nAdditional source: https://www.nasa.gov/wp-content/uploads/2023/03/sp-4233.pdf#page=349",
+    "ar_d": "بونس دي ليون أحد مواقع شبكة Near Earth التابعة لناسا، ويدعم اتصالات مهمات الأقمار الصناعية.\n\nيوثق كتاب تاريخ الاتصالات الفضائية لناسا Read You Loud and Clear! اسم بونس دي ليون في سياق برنامج مكوك الفضاء. ومن ثم يمتد إرثه من المهمات الساتلية المعاصرة إلى تاريخ اتصالات رحلات الفضاء الأمريكية المأهولة. ولا يحدد المرجع التاريخي حالة المركز الراهنة.\nمصدر إضافي: https://www.nasa.gov/wp-content/uploads/2023/03/sp-4233.pdf#page=349",
     "coordinate_precision": "nasa_nenug_PDL_antenna_coordinate",
     "orbita_marker_code": "LEO",
     "orbita_verified_profile": {
@@ -12275,7 +12504,7 @@
     "id": "raspehr-gs-nasa-white-sands-complex",
     "cat": "ground_station",
     "en": "NASA White Sands Complex",
-    "fa": "مجموعه وایت سندز (NASA)",
+    "fa": "مجموعه وایت سندز ناسا",
     "ar": "مجمع وايت ساندز التابع لناسا",
     "country": "United States",
     "country_fa": "ایالات متحده آمریکا",
@@ -12286,9 +12515,9 @@
     "lat": 32.5048,
     "lon": -106.6108,
     "site": "https://www.nasa.gov/centers-and-facilities/white-sands/enabling-vital-data-transfers/",
-    "fa_d": "مجموعه وایت سندز میزبان آنتن ۱۸٫۳متری WS1 در باندهای S و Ka است. ماهواره مدارگرد شناسایی ماه (LRO) مأموریت اصلی پشتیبانی‌شده این آنتن است و سایت در پشتیبانی ارتباطی مأموریت‌های ناسا نقش دارد.",
-    "en_d": "White Sands Complex hosts the 18.3 m WS1 S/Ka-band antenna. Lunar Reconnaissance Orbiter (LRO) is the primary mission supported by WS1, which also contributes to NASA mission communications.",
-    "ar_d": "يستضيف مجمع وايت ساندز الهوائي WS1 بقطر 18.3 متراً في النطاقين S وKa. ويُعد مدار القمر الاستطلاعي LRO المهمة الرئيسية التي يدعمها الهوائي، كما يساهم الموقع في اتصالات مهمات ناسا.",
+    "fa_d": "مجموعه وایت سندز میزبان آنتن ۱۸٫۳متری WS1 در باندهای S و Ka است. ماهواره مدارگرد شناسایی ماه (LRO) مأموریت اصلی پشتیبانی‌شده این آنتن است و سایت در پشتیبانی ارتباطی مأموریت‌های ناسا نقش دارد.\n\nتاریخچهٔ شبکه‌های ارتباطی ناسا، مجتمع وایت سندز را با شکل‌گیری سامانهٔ ماهواره‌های رلهٔ داده و رهگیری (TDRS) در دههٔ ۱۹۸۰ مرتبط می‌داند. نخستین ماهوارهٔ این خانواده در سال ۱۹۸۳ با شاتل چلنجر به فضا رفت و این شبکه در پشتیبانی از مأموریت‌های علمی نزدیک زمین و سفرهای سرنشین‌دار نقش داشت.\nمنبع تکمیلی: https://www.nasa.gov/communicating-with-missions/history-of-the-networks/",
+    "en_d": "White Sands Complex hosts the 18.3 m WS1 S/Ka-band antenna. Lunar Reconnaissance Orbiter (LRO) is the primary mission supported by WS1, which also contributes to NASA mission communications.\n\nNASA's communications history links the White Sands Complex to the emergence of the Tracking and Data Relay Satellite (TDRS) system in the 1980s. Its first satellite launched aboard Space Shuttle Challenger in 1983, and the network supported near-Earth science and crewed spaceflight.\nAdditional source: https://www.nasa.gov/communicating-with-missions/history-of-the-networks/",
+    "ar_d": "يستضيف مجمع وايت ساندز الهوائي WS1 بقطر 18.3 متراً في النطاقين S وKa. ويُعد مدار القمر الاستطلاعي LRO المهمة الرئيسية التي يدعمها الهوائي، كما يساهم الموقع في اتصالات مهمات ناسا.\n\nيربط سجل ناسا التاريخي لشبكات الاتصالات مجمع وايت ساندز بنشأة منظومة أقمار التتبع وترحيل البيانات TDRS في ثمانينيات القرن العشرين. وأُطلق أول أقمارها على متن مكوك تشالنجر عام 1983، وأسهمت الشبكة في دعم العلوم قرب الأرض والرحلات المأهولة.\nمصدر إضافي: https://www.nasa.gov/communicating-with-missions/history-of-the-networks/",
     "coordinate_precision": "nasa_nenug_WS1_antenna_coordinate",
     "orbita_marker_code": "COM",
     "orbita_verified_profile": {
@@ -12618,7 +12847,7 @@
     "id": "raspehr-gs-nasa-mcmurdo",
     "cat": "ground_station",
     "en": "NASA McMurdo Ground Station",
-    "fa": "ایستگاه زمینی مک‌موردو (NASA)",
+    "fa": "ایستگاه زمینی مک‌موردو ناسا",
     "ar": "محطة ماكموردو الأرضية التابعة لناسا",
     "country": "Antarctica",
     "country_fa": "جنوبگان",
@@ -12629,9 +12858,9 @@
     "lat": -77.839167,
     "lon": 166.666944,
     "site": "https://www.nasa.gov/technology/space-comms/near-space-network-complexes/",
-    "fa_d": "مک‌موردو یکی از سایت‌های دورافتاده شبکه Near Space ناساست و در پشتیبانی ارتباطی و دریافت داده ماهواره‌ها در جنوبگان نقش دارد.",
-    "en_d": "McMurdo is a remote NASA Near Space Network site supporting satellite communications and data reception in Antarctica.",
-    "ar_d": "ماكموردو موقع بعيد ضمن شبكة Near Space التابعة لناسا، ويدعم اتصالات الأقمار واستقبال البيانات في القارة القطبية الجنوبية.",
+    "fa_d": "مک‌موردو یکی از سایت‌های دورافتاده شبکه Near Space ناساست و در پشتیبانی ارتباطی و دریافت داده ماهواره‌ها در جنوبگان نقش دارد.\n\nبرنامه قطب جنوب آمریکا برای دانش‌آموزان پایه‌های ششم تا دوازدهم منابع آموزشی منتشر کرده است. یکی از نمونه‌ها فیلم توضیح پژوهش زیست‌شناسی دریایی گروه ایمی موران در مک‌موردو است. این فعالیت متعلق به جامعه علمی ایستگاه پژوهشی مک‌موردو است، نه ایستگاه ارتباطات ماهواره‌ای ناسا.\nمنبع تکمیلی: https://www.usap.gov/4728",
+    "en_d": "McMurdo is a remote NASA Near Space Network site supporting satellite communications and data reception in Antarctica.\n\nThe US Antarctic Program publishes educational resources for grades six through twelve, including a video in which Amy Moran’s marine biology team explains its research at McMurdo. This activity belongs to the scientific community of the research station, not NASA’s satellite communications site.\nAdditional source: https://www.usap.gov/4728",
+    "ar_d": "ماكموردو موقع بعيد ضمن شبكة Near Space التابعة لناسا، ويدعم اتصالات الأقمار واستقبال البيانات في القارة القطبية الجنوبية.\n\nينشر البرنامج الأمريكي لأنتاركتيكا موارد تعليمية للصفوف من السادس إلى الثاني عشر، منها فيديو يشرح فيه فريق إيمي موران لأحياء البحار أبحاثه في ماكموردو. ويخص النشاط المجتمع العلمي للمحطة البحثية لا موقع الاتصالات الساتلية التابع لناسا.\nمصدر إضافي: https://www.usap.gov/4728",
     "coordinate_precision": "nasa_nenug_antenna_coordinate",
     "orbita_marker_code": "MCM",
     "orbita_verified_profile": {
@@ -12921,7 +13150,7 @@
     "id": "raspehr-gs-ksat-singapore",
     "cat": "ground_station",
     "en": "KSAT Singapore Satellite Ground Station",
-    "fa": "ایستگاه زمینی ماهواره‌ای سنگاپور (KSAT)",
+    "fa": "ایستگاه زمینی ماهواره‌ای کی‌ست در سنگاپور",
     "ar": "محطة KSAT الأرضية للأقمار الصناعية في سنغافورة",
     "country": "Singapore",
     "country_fa": "سنگاپور",
@@ -13217,7 +13446,7 @@
     "id": "raspehr-gs-noaa-wcdas",
     "cat": "ground_station",
     "en": "NOAA Wallops Command and Data Acquisition Station (WCDAS)",
-    "fa": "ایستگاه فرمان‌دهی و دریافت داده والاپس (NOAA، WCDAS)",
+    "fa": "ایستگاه فرمان‌دهی و دریافت داده والاپس NOAA",
     "ar": "محطة والوبس للقيادة واستقبال البيانات التابعة لـNOAA",
     "country": "United States",
     "country_fa": "ایالات متحده آمریکا",
@@ -13324,15 +13553,6 @@
           "ar": "المهمات والدعم",
           "items": [
             {
-              "fa": "منابع بررسی‌شده، نقش عملیاتی سایت را مشخص می‌کنند؛ اما فهرست کامل مشتریان و مأموریت‌های پشتیبانی‌شده عمومی نیست. نام مأموریت تأییدنشده به شناسنامه افزوده نشده است.",
-              "en": "The reviewed sources describe the site’s operational role, but do not provide a complete public customer or mission list. No unverified mission names are added.",
-              "ar": "توضح المصادر التي روجعت الدور التشغيلي للموقع، لكنها لا تقدم قائمة عامة كاملة بالعملاء أو المهمات المدعومة. ولم تُضف أسماء مهمات غير مؤكدة.",
-              "kind": "caution",
-              "source_ids": [
-                "primary_raspehr-gs-noaa-wcdas"
-              ]
-            },
-            {
               "fa": "به گفته NOAA، ایستگاه WCDAS والوپس بیشتر بر ماهواره‌های محیط‌زیستی زمین‌آهنگ تمرکز دارد، درحالی‌که ایستگاه فربنکس عمدتاً ماهواره‌های قطبی را پشتیبانی می‌کند؛ این دو مستقل‌اند.",
               "en": "NOAA describes Wallops CDAS as focusing primarily on geostationary environmental satellites, unlike Fairbanks CDAS which focuses on polar-orbiting systems; the facilities are separate.",
               "ar": "توضح NOAA أن محطة والوپس تركز غالباً على الأقمار البيئية الثابتة جغرافياً، بينما تركز فيربانكس على الأقمار القطبية؛ وهما منشأتان منفصلتان.",
@@ -13357,6 +13577,36 @@
                 "ar"
               ],
               "editorial_scope": "P2C_2026-12-11_TRANSLATED_SOURCE_BOUNDED"
+            },
+            {
+              "fa": "NOAA می‌گوید WCDAS عمدتاً بر ارتباطات و عملیات ماهواره‌های زمین‌آهنگ تمرکز دارد و در کنار آن، ماهواره‌های محیطی قطبی NOAA، رصدخانهٔ اقلیم اعماق فضا (DSCOVR)، کاوشگر ACE، عملیات ایستگاه زمینی دوردست برای نیروی فضایی آمریکا و سامانهٔ گردآوری دادهٔ GOES را پشتیبانی می‌کند. این نقش با ایستگاه Fairbanks یکسان نیست؛ Fairbanks عمدتاً بر ماهواره‌های مدار پایین زمین تمرکز دارد.",
+              "en": "NOAA states that WCDAS primarily focuses on geostationary satellite operations and communications. It also operates NOAA’s Polar-orbiting Environmental Satellites, supports DSCOVR and ACE, remote ground-station operations for the U.S. Space Force, and the GOES Data Collection System. Its role differs from Fairbanks CDAS, which primarily focuses on low-Earth-orbit satellites.",
+              "ar": "توضح NOAA أن WCDAS يركز أساساً على اتصالات وتشغيل الأقمار الثابتة بالنسبة إلى الأرض. كما يشغّل أقمار NOAA البيئية القطبية ويدعم DSCOVR وACE وعمليات المحطات الأرضية البعيدة لقوة الفضاء الأمريكية ونظام جمع بيانات GOES. ويختلف دوره عن محطة Fairbanks التي تركز أساساً على أقمار المدار الأرضي المنخفض.",
+              "kind": "technical",
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "localization": "H7_FACTUAL_FA_EN_AR",
+              "source_ids": [
+                "primary_raspehr-gs-noaa-wcdas"
+              ]
+            },
+            {
+              "fa": "WCDAS جریان دادهٔ ماهواره‌های محیطی را به‌صورت پیوسته و شبانه‌روزی دریافت، نگهداری و توزیع می‌کند و فرمان‌های فضاپیما را نیز اجرا می‌کند. NOAA می‌گوید این مرکز در صورت ازکارافتادن مرکز عملیات ماهواره‌ای در Suitland می‌تواند برنامه‌های اضطراری را مستقلاً اجرا کند و بیش از ۷ ترابایت داده در روز تولید می‌کند. این ظرفیت، نقش WCDAS را فراتر از یک آنتن دریافت ساده نشان می‌دهد.",
+              "en": "WCDAS continuously acquires, maintains and distributes environmental-satellite data and executes spacecraft commands 24/7. NOAA says the station can independently execute emergency plans if the Satellite Operations Control Center in Suitland becomes unavailable, and helps produce more than 7 terabytes of data per day. This makes WCDAS more than a passive receive antenna site.",
+              "ar": "يتولى WCDAS استقبال بيانات الأقمار البيئية وحفظها وتوزيعها بصورة متواصلة على مدار الساعة، كما ينفذ أوامر المركبات الفضائية. وتذكر NOAA أن المحطة تستطيع تنفيذ خطط الطوارئ بصورة مستقلة إذا تعذر عمل مركز عمليات الأقمار في Suitland، وتسهم في إنتاج أكثر من 7 تيرابايت من البيانات يومياً. وهذا يوضح أن دورها يتجاوز محطة استقبال سلبية.",
+              "kind": "technical",
+              "show_langs": [
+                "fa",
+                "en",
+                "ar"
+              ],
+              "localization": "H7_FACTUAL_FA_EN_AR",
+              "source_ids": [
+                "primary_raspehr-gs-noaa-wcdas"
+              ]
             }
           ]
         },
@@ -13515,9 +13765,9 @@
     "lat": 71.3234722,
     "lon": -156.6115486,
     "site": "https://www.nesdis.noaa.gov/about/our-offices/office-of-satellite-and-product-operations-ospo/fairbanks-command-and-data-acquisition-station-fcdas",
-    "fa_d": "اوتکیگاویک محل دو آنتن دوردست NOAA است که از راه دور توسط مرکز فرمان‌دهی و دریافت داده فربنکس اداره می‌شوند؛ بنابراین سایت فیزیکی مستقل است، اما مرکز کنترل محلی جداگانه‌ای نیست.",
-    "en_d": "Utqiagvik hosts two remote NOAA antennas operated from Fairbanks CDAS. It is a separate physical site, but not a separate local control centre.",
-    "ar_d": "تضم أوتكياجفيك هوائيين بعيدين تابعين لـNOAA وتتم إدارتهما عن بُعد من مركز فيربانكس؛ لذا فهو موقع مادي مستقل، وليس مركز تحكم محلياً منفصلاً.",
+    "fa_d": "اوتکیگاویک محل دو آنتن دوردست NOAA است که از راه دور توسط مرکز فرمان‌دهی و دریافت داده فربنکس اداره می‌شوند؛ بنابراین سایت فیزیکی مستقل است، اما مرکز کنترل محلی جداگانه‌ای نیست.\n\nشماره نوامبر ۲۰۱۸ خبرنامه N-Wave اداره ملی اقیانوسی و جوی آمریکا از فعالیت‌های پشتیبانی خدمات ارتباطی برای بخش‌های ماهواره‌ای، هواشناسی و پژوهش جو در اوتکیاویک گزارش داد. این سابقه بخشی از تاریخ خدمات علمی NOAA در منطقه است؛ ایستگاه پژوهشی و آنتن ماهواره‌ای نقش‌های متمایز دارند.\nمنبع تکمیلی: https://www.noaa.gov/sites/default/files/2023-09/N-Wave-Nov-Newsletter-2018.pdf#page=4",
+    "en_d": "Utqiagvik hosts two remote NOAA antennas operated from Fairbanks CDAS. It is a separate physical site, but not a separate local control centre.\n\nNOAA's November 2018 N-Wave newsletter described work supporting communications services for its satellite, weather and atmospheric research activities in Utqiagvik. This is part of the region's NOAA scientific-service history; atmospheric research and satellite antennas have distinct roles.\nAdditional source: https://www.noaa.gov/sites/default/files/2023-09/N-Wave-Nov-Newsletter-2018.pdf#page=4",
+    "ar_d": "تضم أوتكياجفيك هوائيين بعيدين تابعين لـNOAA وتتم إدارتهما عن بُعد من مركز فيربانكس؛ لذا فهو موقع مادي مستقل، وليس مركز تحكم محلياً منفصلاً.\n\nوصفت نشرة N-Wave التابعة للإدارة الوطنية الأمريكية للمحيطات والغلاف الجوي في نوفمبر 2018 أعمال دعم خدمات الاتصالات للأنشطة المتعلقة بالأقمار الصناعية والأرصاد الجوية وأبحاث الغلاف الجوي في أوتكياجفيك. وهذا جزء من تاريخ الخدمات العلمية للإدارة في المنطقة؛ وللأنشطة البحثية والهوائيات أدوار متميزة.\nمصدر إضافي: https://www.noaa.gov/sites/default/files/2023-09/N-Wave-Nov-Newsletter-2018.pdf#page=4",
     "coordinate_precision": "noaa_published_remote_antenna_array_centroid",
     "orbita_marker_code": "UTQ",
     "orbita_verified_profile": {
