@@ -12,7 +12,7 @@
   /* ================= i18n ================= */
   var I18N = {
     fa: {
-      tagline: "سامانهٔ اطلاعات هوافضا", change_language: "تغییر زبان", search: "جستجو", refresh: "به‌روزرسانی", tab_map: "نقشهٔ جهانی",
+      brand_name: "کی‌بان", tagline: "دیده‌بان کیهان", change_language: "تغییر زبان", search: "جستجو", refresh: "به‌روزرسانی", tab_map: "نقشهٔ جهانی",
       cat_launch: "شرکت‌های پرتاب", cat_propulsion: "شرکت‌های پیشران", cat_agency: "سازمان‌های فضایی",
       cat_satmaker: "سازندگان ماهواره و قطعات",
       cat_site: "پایگاه‌های پرتاب", cat_recovery: "فرود و بازیابی", results: "نتایج",
@@ -146,7 +146,7 @@
       orbit_hint: "کشیدن = چرخش کره · چرخ موشی = بزرگ‌نمایی · کلیک روی هر نقطه = اطلاعات ماهواره"
     },
     en: {
-      tagline: "Aerospace Intelligence Platform", change_language: "Change language", search: "Search", refresh: "Refresh", tab_map: "World Map",
+      brand_name: "KEYBAN", tagline: "Cosmos Observatory", change_language: "Change language", search: "Search", refresh: "Refresh", tab_map: "World Map",
       cat_launch: "Launch companies", cat_propulsion: "Propulsion companies", cat_agency: "Space organizations",
       cat_satmaker: "Satellite & component makers",
       cat_site: "Launch sites", cat_recovery: "Landing & recovery", results: "Results",
@@ -279,7 +279,7 @@
       orbit_hint: "Drag = rotate · Scroll = zoom · Click any dot = satellite info"
     },
     ar: {
-      tagline: "منصة معلومات الفضاء والطيران", change_language: "تغيير اللغة", search: "بحث", refresh: "تحديث",
+      brand_name: "كيبان", tagline: "مرصد الكون", change_language: "تغيير اللغة", search: "بحث", refresh: "تحديث",
       tab_map: "الخريطة العالمية",
       cat_launch: "شركات الإطلاق", cat_propulsion: "شركات أنظمة الدفع", cat_agency: "الجهات الفضائية",
       cat_satmaker: "مصنّعو الأقمار الصناعية ومكوّناتها",

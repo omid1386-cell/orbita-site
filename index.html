@@ -4,14 +4,14 @@
 
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="description" content="سامانهٔ اطلاعات هوافضا: نقشهٔ جهانی شرکت‌های پرتاب، مجموعه‌های پیشرانش، سازمان‌های فضایی، سازندگان ماهواره، پایگاه‌های پرتاب و محل‌های فرود و بازیابی." />
+<meta name="description" content="کی‌بان، دیده‌بان کیهان: نقشهٔ جهانی شرکت‌های پرتاب، مجموعه‌های پیشرانش، سازمان‌های فضایی، سازندگان ماهواره، پایگاه‌های پرتاب و محل‌های فرود و بازیابی." />
 <meta name="color-scheme" content="dark light" />
 <meta name="theme-color" content="#0b1a2b" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="کی‌بان — اطلس تعاملی صنعت فضایی جهان" />
+<meta property="og:title" content="کی‌بان | دیده‌بان کیهان — اطلس تعاملی صنعت فضایی جهان" />
 <meta property="og:description" content="نقشهٔ جهانی شرکت‌های پرتاب، مجموعه‌های پیشرانش، سازمان‌های فضایی، سازندگان ماهواره، پایگاه‌های پرتاب و محل‌های فرود و بازیابی." />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='6' fill='%232fd4a7'/%3E%3C/svg%3E" />
-<title>کی‌بان | KEYBAN — اطلس تعاملی صنعت فضایی جهان</title>
+<title>کی‌بان | دیده‌بان کیهان — اطلس تعاملی صنعت فضایی جهان</title>
 <script>
   try {
     var savedTheme=localStorage.getItem("orbita_theme");
@@ -23,7 +23,7 @@
   (function () {
     var embedded = window.RASPEHR_PROFILE_EMBEDDED;
     var styles = embedded ? [
-      'assets/css/app.css?_t=20261217-keyban-perf2',
+      'assets/css/app.css?_t=20261217-keyban-identity3',
       'assets/css/media-gallery.css?v=20261212-v256-gallery',
       'assets/css/raspehr-profile-host.css?v=20261123-stage4',
       'assets/css/raspehr-country-dashboard.css?v=20261212-stageD-v258',
@@ -37,7 +37,7 @@
       'assets/css/raspehr-ui-system-v262.css?v=20261212-stageH-v262'
     ] : [
       'assets/vendor/maplibre-gl.css?v=3',
-      'assets/css/app.css?_t=20261217-keyban-perf2',
+      'assets/css/app.css?_t=20261217-keyban-identity3',
       'assets/css/raspehr-satellite-map-v268.css?v=20261213-k4-v268',
       'assets/css/launch-mission-ui.css?v=20261127-ux-v23-launch-card-fix',
       'assets/css/upcoming-event-display.css?v=20261121-step7',
@@ -71,7 +71,7 @@
       } catch(e) {}
       if(!hasWarmStyle) document.write('<link rel="preload" as="fetch" href="assets/geo/jawg_sunny.json" crossorigin>');
       document.write('<link rel="preload" as="script" href="assets/vendor/maplibre-gl.js?v=3">');
-      document.write('<link rel="preload" as="script" href="assets/js/app.js?_t=20261217-keyban-perf2">');
+      document.write('<link rel="preload" as="script" href="assets/js/app.js?_t=20261217-keyban-identity3">');
       document.write('<link rel="preconnect" href="https://tile.jawg.io" crossorigin>');
       document.write('<link rel="preconnect" href="https://api.jawg.io" crossorigin>');
       document.write('<link rel="preload" as="image" href="assets/brand/espash-full.png">');
@@ -106,7 +106,7 @@
       'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
       'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',
       'assets/js/raspehr-launch-operations-v216-data.js?v=20261211-v216',
-      'assets/js/app.js?_t=20261217-keyban-perf2',
+      'assets/js/app.js?_t=20261217-keyban-identity3',
       'assets/js/raspehr-dossier-analysis-v267.js?v=20261213-k3-v267',
       'assets/js/raspehr-country-dashboard.js?v=20261212-stageD-v258',
       'assets/js/raspehr-country-report-v258.js?v=20261212-stageD-v258',
@@ -121,7 +121,7 @@
       'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
       'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',
       'assets/js/raspehr-launch-operations-v216-data.js?v=20261211-v216',
-      'assets/js/app.js?_t=20261217-keyban-perf2',
+      'assets/js/app.js?_t=20261217-keyban-identity3',
       'assets/js/raspehr-satellite-config.js?v=20261213-k4-v268',
       'assets/js/raspehr-satellite-map-v268.js?v=20261213-k5-v269',
       'assets/js/raspehr-dossier-analysis-v267.js?v=20261213-k3-v267',
@@ -174,23 +174,19 @@
 #raspehrSplash{position:fixed;inset:0;z-index:10000;background:radial-gradient(ellipse at 50% 38%,#163348 0%,#0b1d2e 43%,#07121e 100%);display:grid;place-items:center;color:#f4f7fa;opacity:1;transition:opacity .38s ease;direction:rtl;overflow:auto}
 #raspehrSplash.raspehr-complete{opacity:0;pointer-events:none}
 .raspehr-stage{width:min(92vw,870px);min-height:min(90vh,620px);box-sizing:border-box;padding:34px 16px 126px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:15px}
-.raspehr-espash{display:block;width:min(100%,760px);height:auto;object-fit:contain;opacity:0;animation:raspehr-appear .62s ease forwards}
-.raspehr-gold-line{width:min(55vw,230px);height:1px;background:linear-gradient(90deg,transparent,#e8b619,transparent);opacity:0;animation:raspehr-appear .55s .35s ease forwards}
-.raspehr-title{font-family:Tahoma,Arial,sans-serif;font-weight:800;font-size:clamp(35px,7vw,62px);line-height:1.25;color:#f0bb17;margin:3px 0 0;letter-spacing:.02em;opacity:0;animation:raspehr-appear .65s .42s ease forwards}
-.raspehr-latin{font-family:system-ui,Arial,sans-serif;font-size:clamp(14px,2.5vw,18px);letter-spacing:.28em;font-weight:550;color:#eef2f5;opacity:0;animation:raspehr-appear .65s .56s ease forwards}
-.raspehr-desc{font-size:clamp(13px,2vw,17px);color:#bdccd7;line-height:1.9;opacity:0;animation:raspehr-appear .65s .67s ease forwards}
-.raspehr-orbit{width:150px;height:34px;margin-top:6px;position:relative;opacity:0;animation:raspehr-appear .65s .7s ease forwards}
-.raspehr-orbit:before{content:"";position:absolute;inset:11px 4px 8px;border:1px solid #278e9a;border-radius:50%;transform:rotate(-12deg)}
-.raspehr-orbit:after{content:"";position:absolute;left:40%;top:4px;width:8px;height:8px;background:#e8b619;box-shadow:0 0 11px #e8b619;transform-origin:18px 10px;border-radius:50%;animation:raspehr-pulse 1.7s ease-in-out infinite alternate}
+.raspehr-espash{display:block;width:min(100%,760px);height:auto;object-fit:contain;opacity:1}
+.raspehr-gold-line{width:min(55vw,230px);height:1px;background:linear-gradient(90deg,transparent,#e8b619,transparent);opacity:1}
+.raspehr-title{font-family:"Dana","Vazirmatn",Tahoma,Arial,sans-serif;font-weight:800;font-size:clamp(35px,7vw,62px);line-height:1.25;color:#f0bb17;margin:3px 0 0;letter-spacing:.02em;opacity:1}
+.raspehr-brand-subtitle{font-family:"Dana","Vazirmatn",Tahoma,Arial,sans-serif;color:#f4f7fa;font-weight:600;font-size:clamp(18px,3.8vw,26px);line-height:1.55;margin-top:-9px}
+.raspehr-latin{font-family:system-ui,Arial,sans-serif;font-size:clamp(14px,2.5vw,18px);letter-spacing:.28em;font-weight:550;color:#eef2f5;opacity:1}
+.raspehr-desc{font-size:clamp(13px,2vw,17px);color:#bdccd7;line-height:1.9;opacity:1}
 .raspehr-status{font-family:Tahoma,Arial,sans-serif;color:#91a8ba;font-size:12px}
-#raspehrSplash .raspehr-credit{position:absolute;left:0;right:0;bottom:0;width:min(92vw,920px);min-height:104px;box-sizing:border-box;margin:0 auto;padding:30px 24px 16px;border-radius:0 0 30px 30px;background:#101827;display:flex;align-items:center;justify-content:center;text-align:center;direction:ltr;font-family:"Dana","Vazirmatn",Tahoma,"Segoe UI",system-ui,-apple-system,sans-serif;font-size:clamp(13px,1vw,14px);font-weight:500;line-height:1.5;letter-spacing:0;color:#d8b96f;opacity:0;animation:raspehr-appear .55s .82s ease forwards;pointer-events:none;user-select:none;box-shadow:0 -10px 30px rgba(0,0,0,.16)}
+#raspehrSplash .raspehr-credit{position:absolute;left:0;right:0;bottom:0;width:min(92vw,920px);min-height:104px;box-sizing:border-box;margin:0 auto;padding:30px 24px 16px;border-radius:0 0 30px 30px;background:#101827;display:flex;align-items:center;justify-content:center;text-align:center;direction:ltr;font-family:"Dana","Vazirmatn",Tahoma,"Segoe UI",system-ui,-apple-system,sans-serif;font-size:clamp(13px,1vw,14px);font-weight:500;line-height:1.5;letter-spacing:0;color:#d8b96f;opacity:1;pointer-events:none;user-select:none;box-shadow:0 -10px 30px rgba(0,0,0,.16)}
 #raspehrSplash .raspehr-credit:before{content:"";position:absolute;top:20px;left:34px;right:34px;height:2px;background:#465363}
 #raspehrSkip{background:#143344;color:#e7edf1;border:1px solid #44838b;padding:9px 23px;border-radius:8px;cursor:pointer;font-size:12px}
 #raspehrSkip[hidden],#raspehrLongLoad[hidden]{display:none}
 #raspehrLongLoad{max-width:410px;line-height:1.8}
-@keyframes raspehr-appear{to{opacity:1;transform:translateY(0)}from{opacity:0;transform:translateY(9px)}}
-@keyframes raspehr-pulse{to{opacity:.58;transform:translateX(16px)}from{opacity:1;transform:translateX(-8px)}}
-@media(prefers-reduced-motion:reduce){#raspehrSplash,.raspehr-espash,.raspehr-gold-line,.raspehr-title,.raspehr-latin,.raspehr-desc,.raspehr-orbit,.raspehr-orbit:after,#raspehrSplash .raspehr-credit{animation:none;transition:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){#raspehrSplash,.raspehr-espash,.raspehr-gold-line,.raspehr-title,.raspehr-latin,.raspehr-desc,#raspehrSplash .raspehr-credit{animation:none;transition:none;opacity:1}}
 @media(max-width:540px){.raspehr-stage{min-height:100vh;gap:11px;padding:22px 12px 104px}.raspehr-espash{width:100%;max-width:450px}.raspehr-title{margin-top:15px}#raspehrSplash .raspehr-credit{width:94vw;min-height:88px;padding:26px 16px 14px;border-radius:0 0 24px 24px;font-size:13px}#raspehrSplash .raspehr-credit:before{top:17px;left:22px;right:22px;height:1px}}
 </style>
 <script>
@@ -224,10 +220,11 @@
          alt="اسپاش — پایگاه خبری صنعت فضایی ایران" decoding="async" fetchpriority="high" />
     <span class="raspehr-gold-line" aria-hidden="true"></span>
     <h1 class="raspehr-title">کی‌بان</h1>
+    <div class="raspehr-brand-subtitle">دیده‌بان کیهان</div>
     <div class="raspehr-latin" dir="ltr">KEYBAN</div>
     <div class="raspehr-desc">اطلس تعاملی صنعت فضایی جهان</div>
-    <!-- KEYBAN Step 4: developer attribution is shown only on this opening splash. -->
-    <div class="raspehr-orbit" aria-hidden="true"></div>
+    <!-- Legacy splash controller hook retained; no orbit is rendered. -->
+    <div class="raspehr-orbit" hidden aria-hidden="true" style="display:none"></div>
     <div class="raspehr-status">در حال آماده‌سازی نقشه و اطلاعات فضایی…</div>
     <small id="raspehrLongLoad" hidden>اگر بارگذاری طولانی شد، می‌توانید مستقیماً وارد نقشه شوید.</small>
     <button id="raspehrSkip" type="button" hidden>نمایش نقشه</button>
@@ -241,7 +238,7 @@
       <ellipse cx="12" cy="12" rx="10" ry="4" fill="none" stroke="currentColor" stroke-width="1.4" transform="rotate(-25 12 12)"/>
       <circle cx="12" cy="12" r="4.6" fill="currentColor"/>
     </svg>
-    <div><b>KEYBAN</b><small data-i18n="tagline">سامانهٔ اطلاعات هوافضا</small></div>
+    <div><b data-i18n="brand_name">کی‌بان</b><small data-i18n="tagline">دیده‌بان کیهان</small></div>
   </div>
 
   <!-- UX V2.5.4: original dialog triggers retain their IDs and handlers. -->
@@ -1122,5 +1119,39 @@
   <script defer src="assets/js/raspehr-wayback-stage5-config.js?v=step7-20261214"></script>
   <script defer src="assets/js/raspehr-wayback-stage5.js?v=step7-20261214"></script>
   <script defer src="assets/js/raspehr-satellite-handoff-step6-parent.js?v=step7-20261214"></script>
+  <!-- Lazy UI-only bridge; no 3D asset needed for initial 2D paint. -->
+  <script>
+(function () {
+  'use strict';
+  if (window.RASPEHR_PROFILE_EMBEDDED) return;
+  var frame = document.getElementById('raspehrStage5Frame');
+  if (!frame) return;
+  var cssURL = new URL('assets/css/keyban-3d-unified.css?v=20261217-identity3', document.baseURI).href;
+  var expectedPath = new URL('raspehr-3d/', document.baseURI).pathname;
+  function sync() {
+    try {
+      var child = frame.contentDocument;
+      if (!child || !child.head || !child.documentElement) return;
+      var url = new URL(child.URL);
+      if (url.origin !== location.origin ||
+          (url.pathname !== expectedPath && url.pathname !== expectedPath + 'index.html')) return;
+      var root = child.documentElement;
+      var theme = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'navy';
+      if (root.getAttribute('data-keyban-theme') !== theme) root.setAttribute('data-keyban-theme', theme);
+      if (!root.hasAttribute('data-keyban-ui')) root.setAttribute('data-keyban-ui', '3');
+      if (!child.getElementById('keyban3dUnifiedCSS')) {
+        var link = child.createElement('link');
+        link.id = 'keyban3dUnifiedCSS';
+        link.rel = 'stylesheet';
+        link.href = cssURL;
+        child.head.appendChild(link);
+      }
+    } catch (e) { /* Cross-origin frames cannot and must not be modified. */ }
+  }
+  frame.addEventListener('load', sync);
+  new MutationObserver(sync).observe(document.documentElement, {attributes:true, attributeFilter:['data-theme']});
+  sync();
+})();
+  </script>
 </body>
 </html>

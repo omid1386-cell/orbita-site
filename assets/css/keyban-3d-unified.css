@@ -1,0 +1,43 @@
+/* KEYBAN: UI chrome only. Deliberately separate from globe renderer and lighting. */
+@font-face{font-family:Dana;src:url("../fonts/Dana-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Dana;src:url("../fonts/Dana-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Dana;src:url("../fonts/Dana-DemiBold.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Dana;src:url("../fonts/Dana-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Dana;src:url("../fonts/Dana-ExtraBold.woff2") format("woff2");font-weight:800;font-display:swap}
+html[data-keyban-ui]{
+  --kb-font:Dana,Vazirmatn,Tahoma,"Segoe UI",system-ui,sans-serif;
+  --kb-panel:rgba(14,27,45,.96);--kb-row:#132639;--kb-input:#122237;
+  --kb-line:rgba(126,180,235,.22);--kb-text:#e7f0fb;--kb-muted:#8ba3c4;
+  --kb-accent:#007d91;--kb-accent-text:#4ec9d8;--kb-gold:#ebb40f;
+  --kb-shadow:0 12px 30px rgba(0,0,0,.32);--kb-active:#153b48;
+}
+html[data-keyban-ui][data-keyban-theme="light"]{
+  --kb-panel:#fff;--kb-row:#f4f7fc;--kb-input:#fff;
+  --kb-line:rgba(20,45,85,.18);--kb-text:#14243d;--kb-muted:#5c6f8e;
+  --kb-accent:#007d91;--kb-accent-text:#007d91;--kb-gold:#7d5f06;
+  --kb-shadow:0 10px 24px rgba(30,50,90,.13);--kb-active:#e2f2f4;
+}
+/* Do not theme canvas, SVG, WebGL, imagery, or the document's globe background. */
+html[data-keyban-ui] body,
+html[data-keyban-ui] :is(button,input,select,textarea,option,label,p,h1,h2,h3,h4,summary,header,aside,nav,dialog),
+html[data-keyban-ui] :is([role="button"],[role="tab"],[role="dialog"],.panel,.card,.toolbar,.bottom-sheet,.atlas-panel,.atlas-card,.atlas-toolbar,.atlas-sheet)
+{font-family:var(--kb-font)!important}
+html[data-keyban-ui] :is(.panel,.card,.toolbar,.topbar,.sidebar,.control-panel,.controls-panel,.info-panel,.location-card,.location-panel,.details-panel,.bottom-sheet,.sheet,.atlas-panel,.atlas-card,.atlas-toolbar,.atlas-controls,.atlas-sheet,.atlas-bottom-sheet,dialog,[role="dialog"],#atlasNearbyLocations)
+{background:var(--kb-panel)!important;color:var(--kb-text)!important;border-color:var(--kb-line)!important;box-shadow:var(--kb-shadow)!important}
+html[data-keyban-ui] :is(.panel,.card,.sidebar,.control-panel,.controls-panel,.info-panel,.location-card,.location-panel,.details-panel,.atlas-panel,.atlas-card,dialog)
+{border-radius:12px}
+html[data-keyban-ui] :is(button,[role="button"],[role="tab"],input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),select,textarea,#selectedLocationProfile,#selectedLocationFocus)
+{background-color:var(--kb-input)!important;color:var(--kb-text)!important;border-color:var(--kb-line)!important;border-radius:9px}
+html[data-keyban-ui] :is(button,[role="button"],[role="tab"],#selectedLocationProfile,#selectedLocationFocus):hover
+{border-color:var(--kb-accent)!important;color:var(--kb-accent-text)!important}
+html[data-keyban-ui] :is(button,[role="button"],[role="tab"]):is(.active,.selected,[aria-pressed="true"],[aria-selected="true"])
+{background-color:var(--kb-active)!important;color:var(--kb-accent-text)!important;border-color:var(--kb-accent)!important}
+html[data-keyban-ui] :is(button,input,select,textarea,[role="tab"],[role="button"]):focus-visible
+{outline:2px solid var(--kb-accent-text);outline-offset:2px}
+html[data-keyban-ui] :is(input[type="range"],input[type="checkbox"],input[type="radio"]){accent-color:var(--kb-accent)}
+html[data-keyban-ui] :is(.muted,.subtitle,.hint,.description,.help-text,.panel-subtitle,.atlas-hint){color:var(--kb-muted)!important}
+html[data-keyban-ui] :is(.panel,.card,.sidebar,.atlas-panel,.atlas-card,.atlas-sheet,dialog,#atlasNearbyLocations) :is(h1,h2,h3,h4,strong,summary,label){color:var(--kb-text)!important}
+html[data-keyban-ui] :is(.panel,.card,.sidebar,.atlas-panel,.atlas-card,.atlas-sheet,dialog,#atlasNearbyLocations) a{color:var(--kb-accent-text)!important}
+html[data-keyban-ui] #selectedLocationProfile{background-color:var(--kb-accent)!important;color:white!important}
+html[data-keyban-ui] #selectedLocationFocus{color:var(--kb-accent-text)!important}
+html[data-keyban-ui] ::-webkit-scrollbar-thumb{background:var(--kb-line);border-radius:6px}
