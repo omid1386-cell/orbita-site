@@ -1538,22 +1538,81 @@
   // A generation represents the style currently installed in MapLibre, not a
   // still-pending style JSON fetch. Async image/layer jobs must match it.
   var mapStyleGeneration = 0, mapStyleTransitionPending = false;
+  // While true, the current style is the brief no-country-layer placeholder (see
+  // offlineStyle(skipCountryLayer) below) on its way to an imminent online upgrade;
+  // ensureCountryInteractionLayers must not "helpfully" add the source back during
+  // that window, or it would re-trigger the exact duplicate fetch the placeholder
+  // style exists to avoid.
+  var suppressCountryInteractionBootstrap = false;
   var mapStyleWatchdogTimer = 0, mapOverlayRepairTimer = 0;
   localStorage.setItem("orbita_base", "online");
 
   // Style-layer maxzoom is exclusive; 4.001 keeps coral hover visible through zoom 4.0.
   var COUNTRY_HOVER_MAX_ZOOM = 4.001;
   var COUNTRY_OVERLAY_SOURCE = "orbita-country-interaction";
+  var COUNTRY_GEOJSON_URL = "assets/geo/countries_simplified.json?v=" + (window.ORBITA_V || "1");
+  // Every style install (offline, online, the offline->online upgrade, a later basemap
+  // toggle, theme switch or language switch that rebuilds the style) used to reference
+  // this same ~1.5MB file by URL, and because style installs always replace sources from
+  // scratch (installMapStyle uses diff:false), the browser re-fetched the whole file over
+  // the network every single time instead of reusing what it had just downloaded. We fetch
+  // and parse it ourselves once the first style has actually loaded, then hand the already-
+  // parsed object (not a URL) to every later style, so only the very first install still
+  // needs a real network fetch for it.
+  var countryGeoJsonData = null, countryGeoJsonPromise = null;
+  function countrySourceData() {
+    return countryGeoJsonData || COUNTRY_GEOJSON_URL;
+  }
+  // Returns the (possibly already in-flight) promise for the parsed country GeoJSON.
+  // Deliberately the ONLY place in the app that issues this fetch: any code path that
+  // needs the real country-boundary data must await this promise and then read
+  // countrySourceData(), rather than building a style with the raw URL and letting
+  // MapLibre fetch it independently - two concurrent fetches of the same ~1.5MB file
+  // is exactly the duplicate-download bug this caching layer exists to eliminate.
+  function cacheCountryGeoJsonInBackground() {
+    if (countryGeoJsonPromise) return countryGeoJsonPromise;
+    countryGeoJsonPromise = fetch(COUNTRY_GEOJSON_URL)
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (j) { countryGeoJsonData = j; return j; })
+      .catch(function (e) {
+        console.warn("country geojson cache:", e);
+        countryGeoJsonPromise = null; // allow a retry on the next call
+        return null;
+      });
+    return countryGeoJsonPromise;
+  }
+  // Start fetching immediately (in parallel with map/style setup below), so by the time
+  // the online style upgrade needs the data a moment later, it is already cached or
+  // nearly done - instead of racing MapLibre's own fetch of the same URL.
+  cacheCountryGeoJsonInBackground();
 
-  function offlineStyle() {
+  function offlineStyle(skipCountryLayer) {
     var dark = THEME === "navy";
+    // When this style is only a split-second placeholder shown while the real online
+    // style loads (the "smart start" path below, for a visitor with no cached online
+    // style yet), it does not need the ~1.5MB country-boundary GeoJSON at all: the
+    // upgrade to the online style (which does carry that layer) fires within two
+    // animation frames of this style's own load, so fetching that same file twice in a
+    // row bought nothing but doubled network cost. Genuine persistent offline-mode
+    // installs (no internet, or the visitor explicitly chose offline) still pass no
+    // argument here and get the full interactive country layer as before.
+    if (skipCountryLayer) {
+      return {
+        version: 8,
+        sources: {},
+        layers: [
+          { id: "ocean", type: "background",
+            paint: { "background-color": dark ? "#08131f" : "#dbe7f3" } }
+        ]
+      };
+    }
     return {
       version: 8,
       sources: {
         // A topology-aware compact GeoJSON supplies offline drawing and country interaction geometry.
         [COUNTRY_OVERLAY_SOURCE]: {
           type: "geojson",
-          data: "assets/geo/countries_simplified.json?v=" + (window.ORBITA_V || "1"),
+          data: countrySourceData(),
           promoteId: "NAME",
           tolerance: 1.5,
           maxzoom: 20
@@ -1590,7 +1649,7 @@
     prepared.sources = prepared.sources || {};
     prepared.sources[COUNTRY_OVERLAY_SOURCE] = {
       type: "geojson",
-      data: "assets/geo/countries_simplified.json?v=" + (window.ORBITA_V || "1"),
+      data: countrySourceData(),
       promoteId: "NAME",
       tolerance: 1.5,
       maxzoom: 20
@@ -1771,7 +1830,7 @@
     countryFeatureStateNeedsSync = true;
   }
   function ensureCountryInteractionLayers(force) {
-    if (!map || installingCountryLayers) return;
+    if (!map || installingCountryLayers || suppressCountryInteractionBootstrap) return;
     try { if (!force && map.isStyleLoaded && !map.isStyleLoaded()) return; } catch (e) { return; }
     if (map.getSource(COUNTRY_OVERLAY_SOURCE) && map.getLayer("country-fill")) {
       bindCountryInteractionEvents("country-fill");
@@ -1783,7 +1842,7 @@
       if (!map.getSource(COUNTRY_OVERLAY_SOURCE)) {
         map.addSource(COUNTRY_OVERLAY_SOURCE, {
           type: "geojson",
-          data: "assets/geo/countries_simplified.json?v=" + (window.ORBITA_V || "1"),
+          data: countrySourceData(),
           promoteId: "NAME",
           // The compact source retains all country IDs and feature properties for hit testing and feature states.
           // GeoJSON-VT still simplifies each rendered tile in screen space.
@@ -1960,6 +2019,10 @@
   }
   function installMapStyle(style, mode) {
     if (!map) return;
+    // Any explicit style install (the online upgrade, a basemap/theme/language change,
+    // or a genuine offline fallback) replaces the brief no-country-layer placeholder;
+    // ensureCountryInteractionLayers can resume its normal job from here on.
+    suppressCountryInteractionBootstrap = false;
     var generation = ++mapStyleGeneration;
     mapStyleTransitionPending = true;
     overlayRepairAttempts = 0;
@@ -1995,7 +2058,10 @@
     var baseButton = $("#baseBtn");
     if (baseButton && baseButton.querySelector("span")) baseButton.querySelector("span").textContent = t("base_offline");
     if (activeMapStyleMode !== "offline" || activeOfflineTheme !== THEME || mapStyleTransitionPending) {
-      installMapStyle(offlineStyle(), "offline");
+      // Wait for the single shared country-GeoJSON fetch (likely already cached by now)
+      // rather than letting this style's own URL-based source trigger a second,
+      // redundant ~1.5MB download of the same file.
+      cacheCountryGeoJsonInBackground().then(function () { installMapStyle(offlineStyle(), "offline"); });
     } else {
       scheduleMapOverlayRepair(0);
     }
@@ -2005,7 +2071,10 @@
     var requestId = ++mapStyleRequestId;
     if (BASEMODE === "offline") {
       if (activeMapStyleMode !== "offline" || activeOfflineTheme !== THEME || mapStyleTransitionPending) {
-        installMapStyle(offlineStyle(), "offline");
+        cacheCountryGeoJsonInBackground().then(function () {
+          if (requestId !== mapStyleRequestId) return;
+          installMapStyle(offlineStyle(), "offline");
+        });
       } else scheduleMapOverlayRepair(0);
       return;
     }
@@ -2017,7 +2086,14 @@
       var installRequestedStyle = function () {
         if (!map || requestId !== mapStyleRequestId || BASEMODE === "offline" ||
             requestedUrl !== onlineStyleUrl() || requestedLang !== LANG) return;
-        installMapStyle(withCountryInteractionSource(st), "online");
+        // Wait for the single shared country-GeoJSON fetch instead of letting
+        // withCountryInteractionSource's URL fall-back trigger its own independent
+        // download of the same file MapLibre would otherwise fetch a second time.
+        cacheCountryGeoJsonInBackground().then(function () {
+          if (!map || requestId !== mapStyleRequestId || BASEMODE === "offline" ||
+              requestedUrl !== onlineStyleUrl() || requestedLang !== LANG) return;
+          installMapStyle(withCountryInteractionSource(st), "online");
+        });
       };
       // The background startup upgrade must not clear the visible style in the
       // middle of a wheel/trackpad gesture. Explicit theme changes remain immediate.
@@ -2336,9 +2412,22 @@
        وگرنه زمینهٔ محلی فوری و پوستهٔ آنلاین بعداً نرم سوار می‌شود */
     var cs = (BASEMODE !== "offline") ? cachedOnlineStyle() : null;
     if (cs) {
-      createMap(withCountryInteractionSource(cs), "online");
+      // Render the already-cached online style immediately without embedding the
+      // country-boundary source yet, so first paint never waits on that ~1.5MB fetch;
+      // add the interactive country layer in-place (no full style re-install) the
+      // moment the single shared fetch resolves. This also avoids the alternative of
+      // calling withCountryInteractionSource(cs) here, which - before that fetch has
+      // had a chance to resolve - would embed the raw URL and make MapLibre start its
+      // own independent, duplicate download of the same file.
+      suppressCountryInteractionBootstrap = true;
+      createMap(cs, "online");
+      cacheCountryGeoJsonInBackground().then(function () {
+        suppressCountryInteractionBootstrap = false;
+        ensureCountryInteractionLayers(true);
+      });
     } else {
-      createMap(offlineStyle(), "offline");
+      suppressCountryInteractionBootstrap = BASEMODE !== "offline";
+      createMap(offlineStyle(BASEMODE !== "offline"), "offline");
       if (BASEMODE !== "offline") {
         var initialRequestId = mapStyleRequestId, upgradeStarted = false, upgradeTimer = 0;
         var upgrade = function () {
@@ -6999,21 +7088,32 @@
     var flagCodes = flagCodesFor(cEn, cIso);
     var flagTitle = isFa ? cFa : (isAr ? cAr : cEnDisplay);
     var flagAlt = tr("پرچم " + cFa, "Flag of " + cEnDisplay, "علم " + cAr);
+    // Wrapped in a fixed 48x48 box (same slot size as every other dossier logo on the
+    // site) rather than sized on the <img> itself - see the FLAGS PASS 3 comment on
+    // .d-flag-box in app.css for why that matters on mobile.
     var flagEl;
     if (flagCodes.length === 1 && flagCodes[0] !== "globe") {
-      flagEl = '<img class="d-flag" src="assets/img/flags/' + flagCodes[0] + '.svg" alt="' + esc(flagAlt) + '" title="' + esc(flagTitle) + '" decoding="async">';
+      flagEl = '<div class="d-flag-box"><img class="d-flag" src="assets/img/flags/' + flagCodes[0] + '.svg" alt="' + esc(flagAlt) + '" title="' + esc(flagTitle) + '" decoding="async"></div>';
     } else if (flagCodes.length === 2) {
-      flagEl = '<span class="d-flagset" role="img" aria-label="' + esc(flagAlt) + '" title="' + esc(flagTitle) + '">' +
+      flagEl = '<div class="d-flag-box"><span class="d-flagset" role="img" aria-label="' + esc(flagAlt) + '" title="' + esc(flagTitle) + '">' +
         '<img class="d-flag d-flag--a" src="assets/img/flags/' + flagCodes[0] + '.svg" alt="" decoding="async">' +
-        '<img class="d-flag d-flag--b" src="assets/img/flags/' + flagCodes[1] + '.svg" alt="" decoding="async"></span>';
+        '<img class="d-flag d-flag--b" src="assets/img/flags/' + flagCodes[1] + '.svg" alt="" decoding="async"></span></div>';
     } else {
-      flagEl = '<img class="d-flag d-flag--globe" src="assets/img/flags/globe.svg" alt="' + esc(flagTitle) + '" title="' + esc(flagTitle) + '" decoding="async">';
+      flagEl = '<div class="d-flag-box d-flag-box--plain"><img class="d-flag d-flag--globe" src="assets/img/flags/globe.svg" alt="' + esc(flagTitle) + '" title="' + esc(flagTitle) + '" decoding="async"></div>';
     }
 
-    h += '<div class="d-head country-profile-head">' + flagEl + '<div class="country-profile-head-copy">' +
+    // The flag box + title copy are nested one level inside a flex wrapper (the exact
+    // same two-level structure the company/agency dossier header already uses for its
+    // logo box) rather than being direct .d-head children. The mobile stylesheet has a
+    // rule that forces any *direct* .d-head > div:first-child to max-width:100% (meant
+    // for a flexible text column) - with the flag box nested one level deeper instead,
+    // that rule only ever reaches the harmless outer wrapper and never the fixed-size
+    // 48x48 flag box itself.
+    h += '<div class="d-head country-profile-head">' +
+      '<div style="display:flex; gap:10px; align-items:center; flex:1; min-width:0;">' + flagEl + '<div class="country-profile-head-copy">' +
       '<div class="d-kicker">' + tr("شناسنامه جامع فضایی کشور", "National Space Dossier", "ملف الدولة الفضائي") + '</div>' +
       '<h2 class="d-title">' + esc(isFa ? cFa : (isAr ? cAr : cEnDisplay)) + '</h2>' +
-      (countryEnglishSubtitle ? '<div class="d-sub">' + esc(countryEnglishSubtitle) + '</div>' : '') + '</div>' +
+      (countryEnglishSubtitle ? '<div class="d-sub">' + esc(countryEnglishSubtitle) + '</div>' : '') + '</div></div>' +
       '<span class="badge-gov country-profile-total">' + ((!!fast || countryProfileFallbackResolved) ? (isFa ? (totalRecords + (countryProfileFallbackResolved && !countryProfileFallbackReady && !fast ? " رکورد قابل نمایش (ناقص)" : " رکورد ثبت‌شده")) : (isAr ? (totalRecords + (countryProfileFallbackResolved && !countryProfileFallbackReady && !fast ? " سجل متاح (غير مكتمل)" : " سجل مسجل")) : (totalRecords + (countryProfileFallbackResolved && !countryProfileFallbackReady && !fast ? " Available Records (partial)" : " Registered Records")))) : tr("در حال محاسبه…", "Calculating…", "جارٍ الحساب…")) + '</span></div>';
 
     // Package A: reuse the already-counted, canonical country entries. No new

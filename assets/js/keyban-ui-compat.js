@@ -56,6 +56,10 @@
     if(present(path,'script[src]','src'))return Promise.resolve();
     return new Promise(function(resolve) {
       var e=document.createElement('script');e.src=new URL(path+version,root).href;e.async=false;
+      // None of these stage modules (mobile polish, research/guide/tour, financial and
+      // mission-partners panels, wayback imagery, satellite handoff) are needed for the
+      // first visible map paint, so they should not compete with it for bandwidth.
+      e.fetchPriority='low';
       e.onload=resolve;e.onerror=function(){console.warn('[KEYBAN] stage asset unavailable',path);resolve();};
       document.head.appendChild(e);
     });

@@ -134,7 +134,29 @@
       'assets/js/raspehr-news.js?v=20261211-package-f-v210',
       'assets/js/raspehr-navigation-v254.js?v=20261212-v255-ui'
     ];
-    scripts.forEach(function (src) { document.write('<script defer src="' + src + '"><\/script>'); });
+    // Scripts that power panels/tools the visitor opens later (industrial search,
+    // infrastructure bank, mission bank, comparison, relations network, country
+    // dashboard/report, dossier analysis, media gallery, news, satellite basemap,
+    // upcoming launch/landing browsers) are marked low fetch priority so the browser
+    // gives its bandwidth to the map shell, its style and the default-layer data first.
+    // Execution order is unchanged (still deferred, still runs in document order); only
+    // download priority shifts, which shortens the time until the map is actually usable.
+    var lowPriorityScripts = !embedded ? {
+      'raspehr-satellite-config.js': 1, 'raspehr-satellite-map-v268.js': 1,
+      'raspehr-dossier-analysis-v267.js': 1, 'raspehr-country-dashboard.js': 1,
+      'raspehr-country-report-v258.js': 1, 'media-bank.js': 1, 'media-gallery.js': 1,
+      'raspehr-profile-bridge.js': 1, 'upcoming-launch-filters.js': 1,
+      'upcoming-event-display.js': 1, 'upcoming-launch-browser.js': 1,
+      'upcoming-landing-browser.js': 1, 'mission-bank-c-v180.js': 1, 'raspehr-relations.js': 1,
+      'raspehr-infrastructure-bank-v230.js': 1, 'raspehr-industrial-search-v240.js': 1,
+      'raspehr-comparison-insights-v266.js': 1, 'raspehr-comparison-v250.js': 1,
+      'raspehr-news.js': 1
+    } : {};
+    scripts.forEach(function (src) {
+      var basename = src.split('/').pop().split('?')[0];
+      var priorityAttr = lowPriorityScripts[basename] ? ' fetchpriority="low"' : '';
+      document.write('<script defer' + priorityAttr + ' src="' + src + '"><\/script>');
+    });
   })();
 </script>
 <style id="raspehrSplashCritical">

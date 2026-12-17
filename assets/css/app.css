@@ -1226,21 +1226,38 @@ html[dir="ltr"] .recovery-heading{padding-inline-end:0;padding-inline-start:22px
    Flag sits in the dossier header replacing the old 44px 🌍 box
    slot. Fixed rgb edge so white flags (چ، jp…) keep a visible
    outline on BOTH themes; slight transparent-white backing.
+
+   FLAGS PASS 3 — 2026-12-17: wrapped in a fixed 48x48 box (the
+   same slot size every other dossier logo already uses — see the
+   company/agency header logo box elsewhere in this file) instead
+   of sizing the <img> itself directly. #detailBody img,#detailBody
+   video{height:auto} in keyban-mobile-v3.css is an ID-scoped rule,
+   so on narrow screens it always outranks a plain img.d-flag class
+   rule and was blowing the flag up to its full native size. A
+   fixed-size *container* sidesteps that fight entirely (object-fit
+   inside a fixed box behaves correctly regardless of the mobile
+   rule) — exactly how the other logos already avoid this bug.
    ============================================================ */
-img.d-flag{
-  height:32px;width:auto;max-width:48px;min-width:32px;
-  object-fit:contain;display:block;flex-shrink:0;
-  box-sizing:content-box;padding:2px;
-  border:1px solid rgba(118,142,172,.62);border-radius:5px;
+.d-flag-box{
+  width:48px;height:48px;min-width:48px;max-width:48px;flex-shrink:0;
+  box-sizing:border-box;position:relative;overflow:hidden;
+  display:flex;align-items:center;justify-content:center;
+  border:1px solid rgba(118,142,172,.62);border-radius:8px;
   background:rgba(255,255,255,.93);
   box-shadow:0 2px 8px rgba(4,10,20,.22);
+  padding:3px;
 }
+.d-flag-box.d-flag-box--plain{border:none;background:transparent;box-shadow:none;padding:0}
+.d-flag-box img.d-flag{
+  max-width:100%;max-height:100%;width:auto;height:auto;
+  object-fit:contain;display:block;
+}
+.d-flag-box img.d-flag--globe{max-width:100%;max-height:100%;width:auto;height:auto}
 
 /* ---- dual overlapping flags (compound countries, FLAGS PASS 2) ---- */
-.d-flagset{position:relative;display:inline-block;width:72px;height:42px;flex-shrink:0}
-.d-flagset img.d-flag--a{position:absolute;top:0;inset-inline-start:0;height:26px;min-width:26px;max-width:42px;z-index:1}
-.d-flagset img.d-flag--b{position:absolute;bottom:0;inset-inline-end:0;height:26px;min-width:26px;max-width:42px;z-index:2;box-shadow:0 3px 9px rgba(4,10,20,.34)}
-img.d-flag--globe{width:40px;height:40px;min-width:40px;max-width:40px;padding:0;border:none;border-radius:10px;background:transparent;box-shadow:none}
+.d-flagset{position:relative;display:block;width:100%;height:100%}
+.d-flagset img.d-flag--a{position:absolute;top:0;inset-inline-start:0;height:62%;width:auto;max-width:72%;max-height:62%;min-width:0;z-index:1}
+.d-flagset img.d-flag--b{position:absolute;bottom:0;inset-inline-end:0;height:62%;width:auto;max-width:72%;max-height:62%;min-width:0;z-index:2;box-shadow:0 2px 6px rgba(4,10,20,.34)}
 
 /* Site guide: native modal, static content, and no map-wide event listeners. */
 .guide-trigger svg{width:16px;height:16px;flex:0 0 auto}
