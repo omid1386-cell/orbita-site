@@ -7984,9 +7984,9 @@
       "en": "Telespazio S.p.A.",
       "fa": "تل‌اسپازیو",
       "ar": "تيليسبازيو",
-      "en_d": "Telespazio is an Italian space-services company active in satellite control, mission management, ground-segment operations, communications and data services. Its Piero Fanti Fucino Space Centre is a major facility with 170 antennas and functions including COSMO-SkyMed satellite control and hosting Galileo GCC-I. The corporate office and Fucino operational site must remain distinct locations in RASPEHR.",
+      "en_d": "Telespazio is an Italian space-services company active in satellite control, mission management, ground-segment operations, communications and data services. Its Piero Fanti Fucino Space Centre is a major facility with 170 antennas and functions including COSMO-SkyMed satellite control and hosting Galileo GCC-I. The corporate office and Fucino operational site must remain distinct locations in KEYBAN.",
       "fa_d": "تل‌اسپازیو شرکت خدمات فضایی ایتالیایی فعال در کنترل ماهواره، مدیریت مأموریت، عملیات بخش زمینی، ارتباطات و خدمات داده است. مرکز فضایی پیرو فانتی در فوچینو یکی از زیرساخت‌های شاخص آن است که ۱۷۰ آنتن و فعالیت‌هایی مانند کنترل ماهواره‌های COSMO-SkyMed و میزبانی مرکز کنترل گالیله GCC-I را دربر می‌گیرد. دفتر شرکت و سایت عملیاتی فوچینو باید در کی‌بان دو موجودیت مکانی متفاوت باشند.",
-      "ar_d": "تيليسبازيو شركة خدمات فضائية إيطالية تعمل في التحكم بالأقمار وإدارة المهمات وتشغيل القطاع الأرضي والاتصالات وخدمات البيانات. ويُعد مركز بييرو فانتي الفضائي في فوشينو منشأة رئيسية تضم 170 هوائياً ووظائف منها التحكم بأقمار COSMO-SkyMed واستضافة مركز غاليليو GCC-I. ويجب الفصل في RASPEHR بين مقر الشركة وموقع فوشينو التشغيلي.",
+      "ar_d": "تيليسبازيو شركة خدمات فضائية إيطالية تعمل في التحكم بالأقمار وإدارة المهمات وتشغيل القطاع الأرضي والاتصالات وخدمات البيانات. ويُعد مركز بييرو فانتي الفضائي في فوشينو منشأة رئيسية تضم 170 هوائياً ووظائف منها التحكم بأقمار COSMO-SkyMed واستضافة مركز غاليليو GCC-I. ويجب الفصل في KEYBAN بين مقر الشركة وموقع فوشينو التشغيلي.",
       "city": "Rome",
       "city_fa": "رم",
       "city_ar": "روما",
@@ -8000,8 +8000,8 @@
       "orbita_verified_profile": {
         "summary": {
           "fa": "تل‌اسپازیو شرکت خدمات فضایی ایتالیایی فعال در کنترل ماهواره، مدیریت مأموریت، عملیات بخش زمینی، ارتباطات و خدمات داده است. مرکز فضایی پیرو فانتی در فوچینو یکی از زیرساخت‌های شاخص آن است که ۱۷۰ آنتن و فعالیت‌هایی مانند کنترل ماهواره‌های COSMO-SkyMed و میزبانی مرکز کنترل گالیله GCC-I را دربر می‌گیرد. دفتر شرکت و سایت عملیاتی فوچینو باید در کی‌بان دو موجودیت مکانی متفاوت باشند.",
-          "en": "Telespazio is an Italian space-services company active in satellite control, mission management, ground-segment operations, communications and data services. Its Piero Fanti Fucino Space Centre is a major facility with 170 antennas and functions including COSMO-SkyMed satellite control and hosting Galileo GCC-I. The corporate office and Fucino operational site must remain distinct locations in RASPEHR.",
-          "ar": "تيليسبازيو شركة خدمات فضائية إيطالية تعمل في التحكم بالأقمار وإدارة المهمات وتشغيل القطاع الأرضي والاتصالات وخدمات البيانات. ويُعد مركز بييرو فانتي الفضائي في فوشينو منشأة رئيسية تضم 170 هوائياً ووظائف منها التحكم بأقمار COSMO-SkyMed واستضافة مركز غاليليو GCC-I. ويجب الفصل في RASPEHR بين مقر الشركة وموقع فوشينو التشغيلي."
+          "en": "Telespazio is an Italian space-services company active in satellite control, mission management, ground-segment operations, communications and data services. Its Piero Fanti Fucino Space Centre is a major facility with 170 antennas and functions including COSMO-SkyMed satellite control and hosting Galileo GCC-I. The corporate office and Fucino operational site must remain distinct locations in KEYBAN.",
+          "ar": "تيليسبازيو شركة خدمات فضائية إيطالية تعمل في التحكم بالأقمار وإدارة المهمات وتشغيل القطاع الأرضي والاتصالات وخدمات البيانات. ويُعد مركز بييرو فانتي الفضائي في فوشينو منشأة رئيسية تضم 170 هوائياً ووظائف منها التحكم بأقمار COSMO-SkyMed واستضافة مركز غاليليو GCC-I. ويجب الفصل في KEYBAN بين مقر الشركة وموقع فوشينو التشغيلي."
         }
       }
     },

@@ -866,7 +866,7 @@
       "release_date": "2026-11-13",
       "inventory_id": "DISC-0106",
       "status": "EDITORIAL_PREVIEW",
-      "batch": "RASPEHR_14_STEP5",
+      "batch": "KEYBAN_14_STEP5",
       "expert_review_pending": true,
       "language_parity": "FA_EN_AR_SECTION_DETAIL",
       "geo_precision": "approximate_neighbourhood_official_facility_address",
@@ -1017,7 +1017,7 @@
           "ar": "المعايير والتأهيل",
           "items": [
             {
-              "fa": "برای ثبت یک آزمون در بانک رَسپهر باید موتور یا مرحله آزمایش‌شده، شرایط شبیه‌سازی، تاریخ اجرا و نتیجه تأییدشده مشخص باشد. وجود محفظه خلأ یا امکان احتراق ثابت، مجوز انتساب صلاحیت پروازی به تمام موتورها نیست.",
+              "fa": "برای ثبت یک آزمون در بانک کی‌بان باید موتور یا مرحله آزمایش‌شده، شرایط شبیه‌سازی، تاریخ اجرا و نتیجه تأییدشده مشخص باشد. وجود محفظه خلأ یا امکان احتراق ثابت، مجوز انتساب صلاحیت پروازی به تمام موتورها نیست.",
               "en": "Any test record should identify the engine or stage, simulated conditions, test date and documented result. The existence of vacuum and hot-fire capability does not establish flight qualification for every engine tested there.",
               "ar": "يجب أن يحدد أي سجل اختبار المحرك أو المرحلة وظروف المحاكاة وتاريخ التنفيذ والنتيجة الموثقة. ولا تعني قدرة الفراغ أو الاحتراق الثابت تأهيلاً للطيران لكل محرك يُختبر في الموقع.",
               "kind": "editorially_localized_verified_source_section",
@@ -1074,7 +1074,7 @@
       "release_date": "2026-11-13",
       "inventory_id": "DISC-0113",
       "status": "EDITORIAL_PREVIEW",
-      "batch": "RASPEHR_14_STEP5",
+      "batch": "KEYBAN_14_STEP5",
       "expert_review_pending": true,
       "language_parity": "FA_EN_AR_SECTION_DETAIL",
       "geo_precision": "approximate_campus_not_b2_chamber",

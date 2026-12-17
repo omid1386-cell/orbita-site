@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "created_on": "2026-12-14",
-  "project": "RASPEHR",
+  "project": "KEYBAN",
   "kind": "non_destructive_editorial_14_pilot",
   "baseline": "five_part_RAR_snapshot_not_live_repo",
   "rules": [

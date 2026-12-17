@@ -3,8 +3,8 @@
   "version": "V2.4.1-P4B",
   "review_notice": {
     "fa": "روابط فقط از شبکه مستند موجود کی‌بان استخراج شده‌اند. منبع بیرونی به معنی تأیید مستقل تمام ادعاها نیست؛ داده کاتالوگی نیز قرارداد یا همکاری جدید را اثبات نمی‌کند.",
-    "en": "Edges come solely from RASPEHR’s existing relation graph. An external URL is not independent verification of every claim; catalogue entries are not evidence of new business contracts.",
-    "ar": "العلاقات مشتقة فقط من شبكة رَسپهر الحالية. المصدر الخارجي لا يثبت كل التفاصيل، وسجل الكتالوج لا يثبت عقودًا جديدة."
+    "en": "Edges come solely from KEYBAN’s existing relation graph. An external URL is not independent verification of every claim; catalogue entries are not evidence of new business contracts.",
+    "ar": "العلاقات مشتقة فقط من شبكة کی‌بان الحالية. المصدر الخارجي لا يثبت كل التفاصيل، وسجل الكتالوج لا يثبت عقودًا جديدة."
   },
   "source_file": "data/verified_relations.json",
   "source_sha256": "c340dc7c6a67b737518c43ab4e70bb13d2d7ddfa8eef13af9c6ef70600d975a2",

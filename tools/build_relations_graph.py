@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild RASPEHR's relation graph from the reviewed seed plus current mission catalogue.
+"""Rebuild KEYBAN's relation graph from the reviewed seed plus current mission catalogue.
 
 External evidence-backed edges are preserved. Catalogue-derived edges are rebuilt
 from mission_bank_v1.json on every run and are explicitly labelled as catalogue
@@ -181,7 +181,7 @@ def build(root: Path) -> dict:
     graph['graph_scope'] = 'documented_pilot_links_plus_catalogue_recorded_associations_not_worldwide_graph'
     graph['coverage_notice'] = {
         'fa': 'این شبکه گزیده است، نه نقشهٔ کامل روابط صنعت فضایی جهان. پیوندهای دارای منبع رسمی از پیوندهای استخراج‌شده از فیلدهای بانک مأموریت‌های رسپهر جدا شده‌اند؛ پیوندهای بانک به‌تنهایی تأیید مستقل بیرونی یا همکاری/مالکیت را ثابت نمی‌کنند.',
-        'en': 'This is a selected network, not a complete global map of the space industry. Official-source links are distinguished from links derived from Raspehr mission-catalogue fields; catalogue links alone do not independently prove external facts, collaboration or ownership.',
+        'en': 'This is a selected network, not a complete global map of the space industry. Official-source links are distinguished from links derived from KEYBAN mission-catalogue fields; catalogue links alone do not independently prove external facts, collaboration or ownership.',
         'ar': 'هذه شبكة مختارة وليست خريطة كاملة للعلاقات في صناعة الفضاء العالمية. تُفصل الروابط ذات المصادر الرسمية عن الروابط المستمدة من حقول فهرس رسپهر؛ ولا تثبت روابط الفهرس وحدها حقائق خارجية أو تعاوناً أو ملكية بشكل مستقل.'
     }
     graph['provenance_policy'] = 'External-source edges require HTTPS source_url and retain authority/date/scope. Catalogue-record edges require source_ref and source_mission_id, and must be visibly distinguished from independent external evidence.'

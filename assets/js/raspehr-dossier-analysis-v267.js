@@ -11,7 +11,7 @@
   var K={
     fa:{intro:'این تحلیل فقط از داده‌های ثبت‌شده در کی‌بان و منابع مشخص‌شده استفاده می‌کند؛ نه ارزیابی مستقل تمام صنعت.',evidence:'داده و منبع پشتیبان',limits:'محدودیت‌های تحلیل',scope:'دامنه داده',read:'مشاهده مرجع',internal:'داده داخلی کی‌بان (تأیید مستقل نشده)',catalog:'فهرست ثبت‌شده در کی‌بان',asof:'تاریخ مرجع'},
     en:{intro:'This analysis describes recorded KEYBAN data and identified sources, not an independent assessment of the whole industry.',evidence:'Evidence and provenance',limits:'Interpretation limits',scope:'Data scope',read:'Open source',internal:'KEYBAN internal record (not independently reverified)',catalog:'KEYBAN recorded catalogue',asof:'As-of date'},
-    ar:{intro:'يعتمد هذا التحليل على بيانات رَسپهر ومراجعها المذكورة، ولا يمثل تقييماً مستقلاً للصناعة بأكملها.',evidence:'المصدر والدليل',limits:'حدود التفسير',scope:'نطاق البيانات',read:'عرض المرجع',internal:'سجل رَسپهر الداخلي (غير معاد التحقق مستقلاً)',catalog:'فهرس رَسپهر المسجل',asof:'تاريخ المرجع'}
+    ar:{intro:'يعتمد هذا التحليل على بيانات کی‌بان ومراجعها المذكورة، ولا يمثل تقييماً مستقلاً للصناعة بأكملها.',evidence:'المصدر والدليل',limits:'حدود التفسير',scope:'نطاق البيانات',read:'عرض المرجع',internal:'سجل کی‌بان الداخلي (غير معاد التحقق مستقلاً)',catalog:'فهرس کی‌بان المسجل',asof:'تاريخ المرجع'}
   };
   var COUNTRY_CATEGORY_LABELS={
     launch:words('شرکت‌های پرتاب','Launch service providers','شركات الإطلاق'),

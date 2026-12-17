@@ -3,7 +3,7 @@ import { randomBytes } from "node:crypto";
 import { pathToFileURL } from "node:url";
 
 const DEFAULT_ALLOWED_ORIGIN = "https://orbita-site.onrender.com";
-const DEFAULT_FROM = "ORBITA Reports <onboarding@resend.dev>";
+const DEFAULT_FROM = "KEYBAN Reports <onboarding@resend.dev>";
 const RESEND_ENDPOINT = "https://api.resend.com/emails";
 const MAX_BODY_BYTES = 16 * 1024;
 const DEFAULT_RATE_WINDOW_MS = 60 * 60 * 1000;
@@ -141,7 +141,7 @@ function emailLabels(lang) {
 function makeEmailText(report, id) {
   const labels = emailLabels(report.lang);
   const rows = [
-    `ORBITA — ${report.type === "bug" ? labels.bug : labels.data}`,
+    `KEYBAN — ${report.type === "bug" ? labels.bug : labels.data}`,
     `${labels.id}: ${id}`,
     labels.manual,
     "",
@@ -315,7 +315,7 @@ export function createReportServer({
     const email = {
       from,
       to: [env.REPORT_TO],
-      subject: `[ORBITA] ${report.type === "bug" ? "Bug" : "Data"} report ${id}`,
+      subject: `[KEYBAN] ${report.type === "bug" ? "Bug" : "Data"} report ${id}`,
       text: makeEmailText(report, id)
     };
 

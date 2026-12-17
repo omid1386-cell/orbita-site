@@ -1,7 +1,7 @@
 {
   "metadata": {
     "schema_version": "1.0",
-    "stage": "RASPEHR-STEP4",
+    "stage": "KEYBAN-STEP4",
     "review_date_utc": "2026-12-14",
     "source_scope": "5-part RAR historical baseline only; not current GitHub",
     "baseline_company_records": 364,

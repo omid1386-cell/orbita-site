@@ -540,8 +540,11 @@
   // Retain the v1 legacy key so existing users and the rollback package retain their six filters.
   var MAP_FILTERS_STORAGE_KEY = "orbita_map_filters_v1";
   var MAP_FILTERS_V2_STORAGE_KEY = "orbita_map_filters_v2";
+  // Exactly three layers ship enabled for a first-time visitor: launch companies, space
+  // agencies and satellite/component makers. Every other layer starts off and is the
+  // visitor's own choice to turn on.
   var DEFAULT_MAP_FILTERS = {
-    launch: false, propulsion: false, agency: true, satmaker: true, site: false, recovery: false,
+    launch: true, propulsion: false, agency: true, satmaker: true, site: false, recovery: false,
     components: false, payloads: false, ground_services: false, inspace_services: false,
     test_facility: false, ground_station: false, mission_control: false, university_space: false
   };
@@ -559,6 +562,19 @@
     return result;
   }
   var filters = readMapFilters();
+  // The opening splash must stay up until the user actually has a populated map to look
+  // at: the base map style finishing is not enough on its own, because the markers for
+  // the default-enabled layers are fetched separately and can still be in flight (or not
+  // yet painted) at that moment, which read as "more loading after the splash leaves".
+  // Both signals below have to arrive — and one extra animation frame has to pass after
+  // the data signal, so the just-fetched markers are actually on screen — before the
+  // splash is allowed to release.
+  var splashMapStyleReady = false, splashInitialLayersReady = false, splashReleased = false;
+  function maybeReleaseSplash() {
+    if (splashReleased || !splashMapStyleReady || !splashInitialLayersReady || !window.RASPEHR_READY) return;
+    splashReleased = true;
+    requestAnimationFrame(function () { requestAnimationFrame(function () { window.RASPEHR_READY(); }); });
+  }
   // A2 temporary country lens. This never overwrites saved user layer settings.
   var countryMapLens = null, countryMapLensSeq = 0, countryMapPriorSearch = null, countryMapPriorCamera = null;
   function saveMapFilters() {
@@ -2434,8 +2450,11 @@
       window.RASPEHR_BASEMAP_STATE = { mode: activeMapStyleMode, transitioning: false };
       firstMapLoaded = true;
       try { map.resize(); maintainWorldCoverage(); } catch (e) {}
-      // Release the branded overlay after the first usable map, not after a timer.
-      if (window.RASPEHR_READY) requestAnimationFrame(function () { window.RASPEHR_READY(); });
+      // Release the opening splash only once the base map style AND the default-enabled
+      // layers' data have both arrived (see maybeReleaseSplash above); the style finishing
+      // on its own does not mean the user has anything populated to look at yet.
+      splashMapStyleReady = true;
+      maybeReleaseSplash();
       $("#mapStatus").style.display = "none";
       ensureCountryInteractionLayers();
       bindCountryCanvasExit();
@@ -10998,7 +11017,7 @@
     });
     citedIds.forEach(function(id,i){ids[id]=i+1;});
     var html = '<section class="verified-profile verified-profile-v2" data-scope="' + esc(pf.profile_type) + '">';
-    var isFourteen = o.orbita_release_note && o.orbita_release_note.batch === 'RASPEHR_14_STEP5';
+    var isFourteen = o.orbita_release_note && o.orbita_release_note.batch === 'KEYBAN_14_STEP5';
     var brandIdentifier = String(o.brand_text_identifier || '').slice(0, 8);
     var logoFallbackSvg = fallbackLogoDataUri("🧩", "#38bdf8");
     var logoBg = o.logo_bg === "light" ? "#fff" : (o.logo_bg === "dark" ? "#102637" : "var(--panel-solid)");
@@ -12425,6 +12444,8 @@
       if (filters[category]) initialMapLoads.push(loadCompanyCategorySummary(category));
     });
     Promise.all(initialMapLoads).then(function () {
+      splashInitialLayersReady = true;
+      maybeReleaseSplash();
       var idle = window.requestIdleCallback || function (fn) { return setTimeout(fn, 900); };
       idle(function () { loadNextLaunch(); loadSiteUpcomingData(); }, { timeout: 2500 });
       // Opening a dossier for a map pin that only carries a lightweight summary

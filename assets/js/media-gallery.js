@@ -1,4 +1,4 @@
-/* RASPEHR Media Gallery v2.0 — profile-tab integration + two-step media viewing.
+/* KEYBAN Media Gallery v2.0 — profile-tab integration + two-step media viewing.
    Stage A: mount as the final tab in supported dossiers (all 14 map layers).
    Stage B: concise cards open a media-details view before the actual image/video.
    Existing catalog, rights checks, source records and media files remain read-only. */
@@ -23,7 +23,7 @@
       detailsHint:'برای مشاهده نسخه کامل، دکمه زیر را انتخاب کنید.'
     },
     en: {
-      eyebrow:'RASPEHR MEDIA ARCHIVE', title:'Photos and videos for this profile', tab:'Media', ready:'verified media',
+      eyebrow:'KEYBAN MEDIA ARCHIVE', title:'Photos and videos for this profile', tab:'Media', ready:'verified media',
       all:'All', images:'Images', videos:'Videos', emptyTitle:'No media registered for this profile',
       emptyText:'Images and videos will appear here after identity, source and usage rights are verified.',
       none:'No media in this category.', loading:'Loading media registry…', offline:'Media registry could not be loaded.', retry:'Retry',

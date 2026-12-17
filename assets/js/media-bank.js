@@ -1,4 +1,4 @@
-/* RASPEHR media bank v3.3 — additive gallery adapter for the locally hosted
+/* KEYBAN media bank v3.3 — additive gallery adapter for the locally hosted
    unified image bank. Keeps the current profile renderer and video catalog.
    No external image URL is returned by published(). Does not alter map or UI.
    Source: ORBITA_MEDIA_BANK v1 with localized media overlay, 2026-12-10. */
@@ -117,19 +117,19 @@
     var publisher = page ? (function(){try{return new URL(page).hostname;}catch(e){return '';}})() : '';
     var captions = original.caption || {fa:row.caption_fa || '',en:row.caption_en || '', ar:''};
     var rights = original.rights || {
-      usage:'local_archive', credit:'RASPEHR local archive', license:row.license_claim || 'Local archive',
+      usage:'local_archive', credit:'KEYBAN local archive', license:row.license_claim || 'Local archive',
       proof_url:'', checked_on:row.checked_on || row.reviewed_on || '2026-12-13'
     };
     var verification = original.verification || {
       status:'verified', identity_match:'confirmed', source_verified:true,
-      reviewed_on:row.reviewed_on || row.checked_on || '2026-12-13', reviewer:row.reviewer || 'RASPEHR Stage J local archive ingest'
+      reviewed_on:row.reviewed_on || row.checked_on || '2026-12-13', reviewer:row.reviewer || 'KEYBAN Stage J local archive ingest'
     };
     return {
       media_id:'raspehr-local-v3-'+sha.slice(0,20),
       kind:'image', role:row.role || 'gallery', file_path:src,
       thumbnail_path:src, caption:captions,
       alt: original.alt || {fa:row.caption_fa || '',en:row.caption_en || '',ar:''},
-      source:original.source || {url:page,publisher:publisher || 'RASPEHR local archive'},
+      source:original.source || {url:page,publisher:publisher || 'KEYBAN local archive'},
       rights:rights,verification:verification,
       sort_order:ordinal+1,
       _raspehr_unified_v3:true,
@@ -208,7 +208,7 @@
       fetchJSON(unifiedImagesUrl).catch(function(err){
         // The app remains usable if the new sidecar was not deployed yet.
         if(typeof console!=='undefined' && console.warn)
-          console.warn('[RASPEHR gallery] Local image sidecar unavailable:',err);
+          console.warn('[KEYBAN gallery] Local image sidecar unavailable:',err);
         return null;
       })
     ]).then(function(parts){
