@@ -1,34 +1,34 @@
-/* KEYBAN: preserve current index.html; recognize prior inline splash release if present. */
-(function () {
+/* KEYBAN ready gate: minimum brand reading time, never an automatic blank reveal. */
+(function(){
   'use strict';
-  if (window.RASPEHR_PROFILE_EMBEDDED) return;
-  var current=document.currentScript;
-  function compat() {
-    if(window.KEYBAN_UI_COMPAT_LOADED || document.querySelector('script[data-keyban-compat]'))return;
-    if(!current||!current.src)return;
-    var tag=document.createElement('script');tag.src=new URL('keyban-ui-compat.js?v=20261216-keyban-s11b',current.src).href;
-    tag.setAttribute('data-keyban-compat','1');document.head.appendChild(tag);
-  }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',compat,{once:true});else compat();
-  var splash=document.getElementById('raspehrSplash');
-  if(typeof window.KEYBAN_RELEASE_SPLASH==='function'){
-    window.RASPEHR_READY=function(){if(window.performance&&performance.mark)performance.mark('raspehr-map-visible');window.KEYBAN_RELEASE_SPLASH('map-ready');};return;
-  }
-  if(!splash)return;
+  var splash=document.getElementById('raspehrSplash');if(!splash)return;
+  var start=performance.now(),finished=false,ready=false,failed=false,notice=document.getElementById('raspehrLongLoad'),skip=document.getElementById('raspehrSkip');
   var logo=splash.querySelector('.raspehr-espash[data-raspehr-src]');if(logo)logo.src=logo.getAttribute('data-raspehr-src');
-  var finished=false;
-  function release(reason){
-    if(finished)return;finished=true;
-    if(window.performance&&performance.mark)performance.mark('keyban-shell-visible');
-    splash.classList.add('raspehr-complete');splash.setAttribute('aria-hidden','true');splash.style.pointerEvents='none';
-    window.setTimeout(function(){if(splash.parentNode)splash.parentNode.removeChild(splash);},400);
-  }
-  window.KEYBAN_RELEASE_SPLASH=release;
-  window.RASPEHR_READY=function(){if(window.performance&&performance.mark)performance.mark('raspehr-map-visible');release('map-ready');};
-  // KEYBAN: the splash must stay up until the map and its default layers are actually
-  // rendered (window.RASPEHR_READY fires only once that is true) — it is intentionally not
-  // time-boxed, because a fixed timeout would force-close it onto an empty/partial map on a
-  // slow connection, which is exactly the "loading after the splash" the design must avoid.
-  // The only early exit is this explicit, user-initiated skip button.
-  var skip=document.getElementById('raspehrSkip');if(skip){skip.hidden=false;skip.addEventListener('click',function(){release('skip');});}
+  var minVisible=1650;
+  window.RASPEHR_READY=function(reason){
+    if(finished||ready||reason!=='map-usable')return;
+    ready=true;
+    setTimeout(function(){
+      if(finished)return;finished=true;
+      performance.mark('raspehr-map-visible');
+      splash.classList.add('raspehr-complete');splash.setAttribute('aria-hidden','true');
+      setTimeout(function(){if(splash.parentNode)splash.parentNode.removeChild(splash);},450);
+      window.dispatchEvent(new Event('keyban-map-visible'));
+    },Math.max(0,minVisible-(performance.now()-start)));
+  };
+  window.KEYBAN_SPLASH_ERROR=function(){
+    if(finished||ready)return;
+    failed=true;
+    if(notice){notice.hidden=false;notice.textContent='نقشه آماده نشد. اتصال اینترنت را بررسی کنید و دوباره تلاش کنید.';}
+    if(skip){skip.hidden=false;skip.disabled=false;skip.textContent='تلاش دوباره';skip.onclick=function(){location.reload();};}
+  };
+  if(skip)skip.addEventListener('click',function(){
+    if(ready||finished||skip.textContent==='تلاش دوباره')return;
+    if(window.KEYBAN_REQUEST_LOCAL_MAP){skip.disabled=true;skip.textContent='در حال آماده‌سازی نقشه محلی…';window.KEYBAN_REQUEST_LOCAL_MAP();}
+  });
+  setTimeout(function(){
+    if(finished||ready||failed)return;
+    if(notice){notice.hidden=false;notice.textContent='در حال دریافت کاشی‌های نقشه؛ در صورت کندی اتصال، می‌توانید نقشه محلی را بارگذاری کنید.';}
+    if(skip){skip.hidden=false;skip.textContent='بارگذاری نقشه محلی';}
+  },4500);
 })();

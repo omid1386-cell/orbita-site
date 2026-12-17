@@ -23,7 +23,7 @@
   (function () {
     var embedded = window.RASPEHR_PROFILE_EMBEDDED;
     var styles = embedded ? [
-      'assets/css/app.css?_t=20261217-keyban-identity3',
+      'assets/css/app.css?_t=20261217-keyban-perf3',
       'assets/css/media-gallery.css?v=20261212-v256-gallery',
       'assets/css/raspehr-profile-host.css?v=20261123-stage4',
       'assets/css/raspehr-country-dashboard.css?v=20261212-stageD-v258',
@@ -37,7 +37,7 @@
       'assets/css/raspehr-ui-system-v262.css?v=20261212-stageH-v262'
     ] : [
       'assets/vendor/maplibre-gl.css?v=3',
-      'assets/css/app.css?_t=20261217-keyban-identity3',
+      'assets/css/app.css?_t=20261217-keyban-perf3',
       'assets/css/raspehr-satellite-map-v268.css?v=20261213-k4-v268',
       'assets/css/launch-mission-ui.css?v=20261127-ux-v23-launch-card-fix',
       'assets/css/upcoming-event-display.css?v=20261121-step7',
@@ -64,16 +64,21 @@
       'assets/css/raspehr-ui-system-v262.css?v=20261212-stageH-v262'
     ];
     if (!embedded) {
-      var hasWarmStyle=false;
+      var hasWarmStyle=false, mapStyle="dark";
       try {
-        var warmStyle=JSON.parse(localStorage.getItem("keyban_shared_style_v2") || "null");
+        mapStyle=localStorage.getItem("orbita_map_style") || (document.documentElement.getAttribute("data-theme")==="light"?"sunny":"dark");
+        var warmStyle=JSON.parse(localStorage.getItem("keyban_provider_style_v3_"+(mapStyle==="sunny"?"jawg_sunny":"carto_dark")) || "null");
         hasWarmStyle=!!(warmStyle && Date.now()-warmStyle.ts<7*86400000 && warmStyle.style);
       } catch(e) {}
-      if(!hasWarmStyle) document.write('<link rel="preload" as="fetch" href="assets/geo/jawg_sunny.json" crossorigin>');
+      if(mapStyle==="sunny") {
+        if(!hasWarmStyle)document.write('<link rel="preload" as="fetch" href="assets/geo/jawg_sunny.json" crossorigin>');
+        document.write('<link rel="preconnect" href="https://tile.jawg.io" crossorigin><link rel="preconnect" href="https://api.jawg.io" crossorigin>');
+      }else{
+        if(!hasWarmStyle)document.write('<link rel="preload" as="fetch" href="https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json" crossorigin>');
+        document.write('<link rel="preconnect" href="https://basemaps.cartocdn.com" crossorigin>');
+      }
       document.write('<link rel="preload" as="script" href="assets/vendor/maplibre-gl.js?v=3">');
-      document.write('<link rel="preload" as="script" href="assets/js/app.js?_t=20261217-keyban-identity3">');
-      document.write('<link rel="preconnect" href="https://tile.jawg.io" crossorigin>');
-      document.write('<link rel="preconnect" href="https://api.jawg.io" crossorigin>');
+      document.write('<link rel="preload" as="script" href="assets/js/app.js?_t=20261217-keyban-perf3">');
       document.write('<link rel="preload" as="image" href="assets/brand/espash-full.png">');
     }
     styles.push('assets/css/raspehr-verified-tabs-overflow-step8.css?v=20261214-step8-v1');
@@ -106,7 +111,7 @@
       'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
       'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',
       'assets/js/raspehr-launch-operations-v216-data.js?v=20261211-v216',
-      'assets/js/app.js?_t=20261217-keyban-identity3',
+      'assets/js/app.js?_t=20261217-keyban-perf3',
       'assets/js/raspehr-dossier-analysis-v267.js?v=20261213-k3-v267',
       'assets/js/raspehr-country-dashboard.js?v=20261212-stageD-v258',
       'assets/js/raspehr-country-report-v258.js?v=20261212-stageD-v258',
@@ -115,13 +120,13 @@
       'assets/js/raspehr-profile-bridge.js?v=20261210-stage2-v1',
       'assets/js/raspehr-news.js?v=20261211-package-f-v210'
     ] : [
-      'assets/js/raspehr-splash.js?v=20261210-stage2-splash-v1',
+      'assets/js/raspehr-splash.js?v=20261217-ready3',
       'assets/vendor/maplibre-gl.js?v=3',
       'assets/js/raspehr-stage5-state.js?v=20261123-stage5',
       'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
       'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',
       'assets/js/raspehr-launch-operations-v216-data.js?v=20261211-v216',
-      'assets/js/app.js?_t=20261217-keyban-identity3',
+      'assets/js/app.js?_t=20261217-keyban-perf3',
       'assets/js/raspehr-satellite-config.js?v=20261213-k4-v268',
       'assets/js/raspehr-satellite-map-v268.js?v=20261213-k5-v269',
       'assets/js/raspehr-dossier-analysis-v267.js?v=20261213-k3-v267',
@@ -346,7 +351,7 @@
 <!-- ============ MAP VIEW ============ -->
 <main id="view-map" class="view active">
   <div id="map"></div>
-  <div id="mapStyleVeil" aria-hidden="true"><div class="map-style-veil-spin"></div></div>
+  <div id="mapStyleVeil" aria-hidden="true"><canvas aria-hidden="true"></canvas><div class="keyban-style-chip"><div class="map-style-veil-spin"></div><span>در حال تعویض نقشه…</span></div></div>
   <div class="raspehr-stage5-dock" id="raspehrStage5Dock">
     <button id="raspehrStage5Toggle" type="button" aria-pressed="false" aria-controls="raspehr3dOverlay" aria-label="نمای سه‌بعدی زمین" title="بازکردن نمای سه‌بعدی کی‌بان"><svg viewBox="0 0 32 32" width="24" height="24" aria-hidden="true" focusable="false"><defs><linearGradient id="rs3dOrb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8f8ff"/><stop offset="1" stop-color="#55d1e7"/></linearGradient></defs><circle cx="16" cy="16" r="12.5" stroke="url(#rs3dOrb)" stroke-width="1.9" fill="none"/><ellipse cx="16" cy="16" rx="5.6" ry="12.5" stroke="url(#rs3dOrb)" stroke-width="1.45" fill="none"/><path d="M4 16h24M6.6 10h18.8M6.6 22h18.8" stroke="url(#rs3dOrb)" stroke-width="1.3" fill="none"/></svg><span class="rs3d-dock-label" data-rsnav-fa="نمای سه‌بعدی" data-rsnav-en="3D Earth" data-rsnav-ar="عرض ثلاثي الأبعاد">نمای سه‌بعدی</span><span class="rs3d-dock-chevron" aria-hidden="true">↗</span></button>
     <span id="raspehrStage5Status" role="status" aria-live="polite" hidden></span>
@@ -1119,38 +1124,74 @@
   <script defer src="assets/js/raspehr-wayback-stage5-config.js?v=step7-20261214"></script>
   <script defer src="assets/js/raspehr-wayback-stage5.js?v=step7-20261214"></script>
   <script defer src="assets/js/raspehr-satellite-handoff-step6-parent.js?v=step7-20261214"></script>
-  <!-- Lazy UI-only bridge; no 3D asset needed for initial 2D paint. -->
+  <!-- Early 3D typography bridge; no blocking work for 2D startup. -->
   <script>
-(function () {
+(function(){
   'use strict';
-  if (window.RASPEHR_PROFILE_EMBEDDED) return;
-  var frame = document.getElementById('raspehrStage5Frame');
-  if (!frame) return;
-  var cssURL = new URL('assets/css/keyban-3d-unified.css?v=20261217-identity3', document.baseURI).href;
-  var expectedPath = new URL('raspehr-3d/', document.baseURI).pathname;
-  function sync() {
-    try {
-      var child = frame.contentDocument;
-      if (!child || !child.head || !child.documentElement) return;
-      var url = new URL(child.URL);
-      if (url.origin !== location.origin ||
-          (url.pathname !== expectedPath && url.pathname !== expectedPath + 'index.html')) return;
-      var root = child.documentElement;
-      var theme = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'navy';
-      if (root.getAttribute('data-keyban-theme') !== theme) root.setAttribute('data-keyban-theme', theme);
-      if (!root.hasAttribute('data-keyban-ui')) root.setAttribute('data-keyban-ui', '3');
-      if (!child.getElementById('keyban3dUnifiedCSS')) {
-        var link = child.createElement('link');
-        link.id = 'keyban3dUnifiedCSS';
-        link.rel = 'stylesheet';
-        link.href = cssURL;
-        child.head.appendChild(link);
-      }
-    } catch (e) { /* Cross-origin frames cannot and must not be modified. */ }
+  if(window.RASPEHR_PROFILE_EMBEDDED)return;
+  var frame=document.getElementById('raspehrStage5Frame'), overlay=document.getElementById('raspehr3dOverlay');
+  if(!frame||!overlay)return;
+  var cssURL=new URL('assets/css/keyban-3d-unified.css?v=20261217-perf3',document.baseURI).href;
+  var expectedPath=new URL('raspehr-3d/',document.baseURI).pathname;
+  var preparedDoc=null,workingDoc=null,cycle=0,poll=0,deadline=0;
+  function warm(){
+    if(document.getElementById('keyban3dWarmCSS'))return;
+    var l=document.createElement('link');l.id='keyban3dWarmCSS';l.rel='prefetch';l.as='style';l.href=cssURL;l.fetchPriority='low';document.head.appendChild(l);
+    // Dana already serves the main UI. Ask only for the two essential weights.
+    if(document.fonts)[400,500,600,700,800].forEach(function(w){document.fonts.load(w+' 14px Dana','دیده‌بان کیهان').catch(function(){});});
   }
-  frame.addEventListener('load', sync);
-  new MutationObserver(sync).observe(document.documentElement, {attributes:true, attributeFilter:['data-theme']});
-  sync();
+  window.addEventListener('keyban-map-visible',function(){
+    if(navigator.connection&&navigator.connection.saveData)return;
+    if(window.requestIdleCallback)requestIdleCallback(warm,{timeout:3500});else setTimeout(warm,1000);
+  },{once:true});
+  function stop(){clearInterval(poll);clearTimeout(deadline);poll=deadline=0;}
+  function theme(root){
+    root.setAttribute('data-keyban-ui','3');
+    root.setAttribute('data-keyban-theme',document.documentElement.getAttribute('data-theme')==='light'?'light':'navy');
+  }
+  function sync(){
+    try{
+      var child=frame.contentDocument;if(!child||!child.head)return;
+      var url=new URL(child.URL);
+      if(url.origin!==location.origin||(url.pathname!==expectedPath&&url.pathname!==expectedPath+'index.html'))return;
+      theme(child.documentElement);
+      if(child===preparedDoc||child===workingDoc)return;
+      var link=child.getElementById('keyban3dUnifiedCSS');
+      // A patched head provides its own blocking CSS; don't create a duplicate while parsing it.
+      if(!link && child.querySelector('meta[name=keyban-3d-head]'))return;
+      workingDoc=child;
+      var current=cycle;
+      if(!link){link=child.createElement('link');link.id='keyban3dUnifiedCSS';link.rel='stylesheet';link.href=cssURL;child.head.appendChild(link);}
+      else if(link.href!==cssURL){link.href=cssURL;}
+      var cssReady=link.sheet?Promise.resolve():new Promise(function(resolve,reject){
+        link.addEventListener('load',resolve,{once:true});link.addEventListener('error',reject,{once:true});
+      });
+      cssReady.then(function(){
+        if(!child.fonts)return;
+        return Promise.all([400,500,600,700,800].map(function(w){return child.fonts.load(w+' 14px Dana','دیده‌بان کیهان');})).then(function(rows){
+          if(rows.some(function(r){return !r.length;}))throw Error('Dana faces unavailable');
+        });
+      }).then(function(){
+        if(current!==cycle||frame.contentDocument!==child)return;
+        preparedDoc=child;workingDoc=null;stop();overlay.classList.remove('keyban-3d-preparing');
+      }).catch(function(){if(current===cycle){workingDoc=null;stop();overlay.classList.remove('keyban-3d-preparing');console.warn('KEYBAN 3D font/style could not load; check local assets.');}});
+    }catch(e){}
+  }
+  function begin(){
+    if(overlay.hidden){stop();return;}
+    warm();
+    try{if(preparedDoc&&frame.contentDocument===preparedDoc){sync();return;}}catch(e){}
+    cycle++;workingDoc=null;stop();overlay.classList.add('keyban-3d-preparing');
+    // Start as soon as the new document head exists, not after its heavy
+    // imagery/3D engine finishes. Only runs while this frame is opening.
+    poll=setInterval(sync,35);sync();
+    deadline=setTimeout(function(){stop();overlay.classList.remove('keyban-3d-preparing');console.warn('KEYBAN 3D preparation timed out');},9000);
+  }
+  new MutationObserver(begin).observe(overlay,{attributes:true,attributeFilter:['hidden']});
+  new MutationObserver(function(){if(!overlay.hidden)begin();}).observe(frame,{attributes:true,attributeFilter:['src']});
+  new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+  frame.addEventListener('load',sync);
+  if(!overlay.hidden)begin();
 })();
   </script>
 </body>

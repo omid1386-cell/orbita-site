@@ -2021,3 +2021,13 @@ html[lang="fa"] .topbar .logo b, html[lang="ar"] .topbar .logo b{letter-spacing:
   html[lang="fa"] .topbar .logo b, html[lang="ar"] .topbar .logo b{font-size:14px}
   .topbar .logo small{display:block;font-size:9px}
 }
+/* Retain a visual copy of the previous map only for the provider transition. */
+#mapStyleVeil canvas{display:none;position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#mapStyleVeil.has-frame canvas{display:block}
+#mapStyleVeil .keyban-style-chip{position:relative;display:flex;align-items:center;gap:8px;padding:8px 13px;background:var(--panel-solid);color:var(--text);border:1px solid var(--line);border-radius:10px;font-size:12px;box-shadow:var(--shadow)}
+#mapStyleVeil.has-frame .keyban-style-chip{align-self:flex-end;margin-bottom:85px}
+#mapStyleVeil .map-style-veil-spin{width:17px;height:17px;border-width:2px;flex-shrink:0}
+/* Preserve dimensions (globe renderer needs a real viewport) but suppress the
+   unstyled child frame until its stylesheet and Dana faces have been loaded. */
+#raspehr3dOverlay.keyban-3d-preparing #raspehrStage5Frame{opacity:0!important;pointer-events:none!important}
+#raspehr3dOverlay.keyban-3d-preparing:not([hidden])::after{content:"در حال آماده‌سازی نمای سه‌بعدی…";position:absolute;inset:0;display:grid;place-items:center;background:var(--bg);color:var(--text);font-family:Dana,Tahoma,sans-serif;font-size:14px;pointer-events:none}

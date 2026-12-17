@@ -1,9 +1,9 @@
 /* KEYBAN: UI chrome only. Deliberately separate from globe renderer and lighting. */
-@font-face{font-family:Dana;src:url("../fonts/Dana-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Dana;src:url("../fonts/Dana-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:Dana;src:url("../fonts/Dana-DemiBold.woff2") format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:Dana;src:url("../fonts/Dana-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:Dana;src:url("../fonts/Dana-ExtraBold.woff2") format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Dana;src:url("../fonts/Dana-Regular.woff2") format("woff2");font-weight:400;font-display:block}
+@font-face{font-family:Dana;src:url("../fonts/Dana-Medium.woff2") format("woff2");font-weight:500;font-display:block}
+@font-face{font-family:Dana;src:url("../fonts/Dana-DemiBold.woff2") format("woff2");font-weight:600;font-display:block}
+@font-face{font-family:Dana;src:url("../fonts/Dana-Bold.woff2") format("woff2");font-weight:700;font-display:block}
+@font-face{font-family:Dana;src:url("../fonts/Dana-ExtraBold.woff2") format("woff2");font-weight:800;font-display:block}
 html[data-keyban-ui]{
   --kb-font:Dana,Vazirmatn,Tahoma,"Segoe UI",system-ui,sans-serif;
   --kb-panel:rgba(14,27,45,.96);--kb-row:#132639;--kb-input:#122237;
@@ -41,3 +41,43 @@ html[data-keyban-ui] :is(.panel,.card,.sidebar,.atlas-panel,.atlas-card,.atlas-s
 html[data-keyban-ui] #selectedLocationProfile{background-color:var(--kb-accent)!important;color:white!important}
 html[data-keyban-ui] #selectedLocationFocus{color:var(--kb-accent-text)!important}
 html[data-keyban-ui] ::-webkit-scrollbar-thumb{background:var(--kb-line);border-radius:6px}
+
+/* PERF3: selectors verified against the earlier full 3D markup. The renderer,
+   earth lighting, mobile sheet dimensions and class/ID interaction contracts
+   remain untouched. Light surfaces receive dark text INCLUDING nested labels. */
+html[data-keyban-ui] :is(.stage-panel,.stage-panel button,.stage-panel input,.stage-panel select,.stage-panel textarea,.stage-panel span,.stage-panel strong,.stage-panel small,.stage-panel h2,.stage-panel h3,.stage-panel label,.stage6-brand,.stage6-scene-meta,.atlas-globe-tool,.mobile-map-shortcuts,.cluster-bubble,.rs-tour-hud){font-family:var(--kb-font)!important}
+html[data-keyban-ui] .stage-panel,
+html[data-keyban-ui] .stage-panel :is(.atlas-panel-header,.mobile-sheet-header,.mobile-sheet-body,.atlas-desktop-nav,.mobile-sheet-tabs,.atlas-section,.atlas-section-title)
+{background-color:var(--kb-panel)!important;color:var(--kb-text)!important;border-color:var(--kb-line)!important}
+html[data-keyban-ui] .stage-panel{background:var(--kb-panel)!important;box-shadow:none!important}
+html[data-keyban-ui] .stage-panel :is(.atlas-discover-intro,.atlas-discover-visible,.entity-panel,.entity-card,.atlas-explore-panel,.status-box,.atlas-country-lens,.atlas-country-card,#raspehrGuidedTours,#atlasNearbyLocations,.rs-tour-steps,.option-grid,.preset-grid)
+{background:var(--kb-row)!important;border-color:var(--kb-line)!important;color:var(--kb-text)!important}
+html[data-keyban-ui] .stage-panel :is(h1,h2,h3,h4,strong,summary,label,.atlas-brand-symbol,.atlas-discover-heading,.rs-tour-step-heading)
+{color:var(--kb-text)!important;text-shadow:none!important}
+html[data-keyban-ui] .stage-panel :is(p,small,.entity-note,.rs-tour-help,.atlas-discover-footnote,.mobile-sheet-caption small,.rs-tour-choice small,.atlas-panel-identity small,.atlas-section-title small)
+{color:var(--kb-muted)!important;text-shadow:none!important;opacity:1!important}
+html[data-keyban-ui] .stage-panel :is(.rs-tour-eyebrow,.rs-tour-choice-arrow,.rsmb-arrow,.atlas-section-glyph,.atlas-panel-identity bdi)
+{color:var(--kb-gold)!important;opacity:1!important}
+html[data-keyban-ui] .stage-panel :is(button,[role="button"],input:not([type="checkbox"]):not([type="range"]),select,textarea){
+  background:var(--kb-input)!important;color:var(--kb-text)!important;border-color:var(--kb-line)!important;text-shadow:none!important
+}
+html[data-keyban-ui] .stage-panel :is(button,[role="button"]):is(.is-active,.active,.selected,[aria-pressed="true"],[aria-current="step"]){
+  background:var(--kb-active)!important;color:var(--kb-accent-text)!important;border-color:var(--kb-accent)!important
+}
+html[data-keyban-ui] .stage-panel button :is(strong,span,b,bdi){color:inherit!important;text-shadow:none!important}
+html[data-keyban-ui] .stage-panel button :is(small,.rs-tour-choice small){color:var(--kb-muted)!important;opacity:1!important}
+html[data-keyban-ui] .stage-panel button :is(.rs-tour-choice-arrow,.rsmb-arrow){color:var(--kb-gold)!important}
+html[data-keyban-ui] .stage-panel input::placeholder{color:var(--kb-muted)!important;opacity:1!important}
+html[data-keyban-ui] .stage-panel button:disabled{opacity:.55!important}
+html[data-keyban-ui] .stage-panel .mobile-sheet-handle{background:transparent!important;box-shadow:none!important;border-color:transparent!important}
+html[data-keyban-ui] .stage-panel .mobile-sheet-handle span{background-color:var(--kb-muted)!important}
+html[data-keyban-ui] .stage-panel #selectedLocationProfile{background:var(--kb-accent)!important;color:#fff!important}
+html[data-keyban-ui] .stage-panel #selectedLocationProfile :is(span,strong,small){color:#fff!important}
+html[data-keyban-ui] .globe-panel :is(.rs-tour-hud,.stage6-scene-meta,.stage6-brand){color:#f3f8fb!important}
+html[data-keyban-ui] .globe-panel .rs-tour-hud{background:rgba(7,27,41,.96)!important}
+html[data-keyban-ui] .globe-panel .rs-tour-hud :is(h3,strong){color:#f3f8fb!important}
+html[data-keyban-ui] .globe-panel .rs-tour-hud :is(p,small,.rs-tour-hud-meta,.rs-tour-hud-progress){color:#c7d9e2!important}
+html[data-keyban-ui] .globe-panel .rs-tour-hud .rs-tour-hud-kicker{color:#edc888!important}
+html[data-keyban-ui][data-keyban-theme="light"] .globe-panel :is(.atlas-globe-tool,.atlas-map-return,.mobile-map-shortcuts button){background:#fff!important;color:#14243d!important;border-color:#aab8ca!important;text-shadow:none!important}
+html[data-keyban-ui][data-keyban-theme="light"] .globe-panel :is(.atlas-map-return,.mobile-map-shortcuts button) svg{color:#007d91}
+html[data-keyban-ui][data-keyban-theme="light"] .stage-panel{color-scheme:light}
