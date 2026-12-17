@@ -81,3 +81,97 @@ html[data-keyban-ui] .globe-panel .rs-tour-hud .rs-tour-hud-kicker{color:#edc888
 html[data-keyban-ui][data-keyban-theme="light"] .globe-panel :is(.atlas-globe-tool,.atlas-map-return,.mobile-map-shortcuts button){background:#fff!important;color:#14243d!important;border-color:#aab8ca!important;text-shadow:none!important}
 html[data-keyban-ui][data-keyban-theme="light"] .globe-panel :is(.atlas-map-return,.mobile-map-shortcuts button) svg{color:#007d91}
 html[data-keyban-ui][data-keyban-theme="light"] .stage-panel{color-scheme:light}
+
+/* PERF4 — light panel surface and ink must change as a PAIR.
+   Scope the legacy palette to the actual side/bottom sheet; never change
+   imagery, the globe, its lighting shader, or on-globe labels. */
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel{
+  --kb-muted:#4f6077;--kb-gold:#725709;--kb-accent-text:#006676;
+  --rs-ui-bg:#ffffff;--rs-ui-panel:#ffffff;--rs-ui-panel-raised:#f4f7fc;
+  --rs-ui-white:#14243d;--rs-ui-muted:#4f6077;--rs-ui-quiet:#4f6077;
+  --rs-ui-line:#d1dce5;--rs-ui-line-strong:#aab8ca;
+  --rs-ui-teal:#007d91;--rs-ui-teal-bright:#006676;
+  --rs-ui-gold-text:#725709;--rs-ui-focus:#006676;
+  --r6-gold:#725709;--r6-edge:#d1dce5;--r6-muted:#4f6077;
+  --rc26-ink:#14243d;--rc26-panel:#fff;--rc26-panel-strong:#f4f7fc;
+  --rc26-type:#14243d;--rc26-muted:#4f6077;--rc26-outline:#d1dce5;--rc26-gold:#725709;
+  background:#fff!important;color:var(--kb-text)!important;
+  color-scheme:light;scrollbar-color:#8498ad #f4f7fc;
+}
+/* Real surfaces from atlas-refinements / atlas-sheet / political module. */
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel :is(
+  .atlas-panel-header,.mobile-sheet-header,.mobile-sheet-headline,
+  .mobile-sheet-caption,.mobile-sheet-tabs,.atlas-desktop-nav,.mobile-sheet-body,
+  .atlas-section,.atlas-section-title,.atlas-group-heading,.toolbar-row){
+  background:#fff!important;color:var(--kb-text)!important;
+  border-color:var(--kb-line)!important;text-shadow:none!important;
+}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel :is(
+  fieldset,.atlas-lighting-modes,.keyban-political-controls,.atlas-disclosure,
+  .atlas-howto-copy,.atlas-recent,.status-box,.entity-panel,.entity-card,
+  .atlas-discover-intro,.atlas-discover-visible,.selected-location-card,
+  .atlas-country-lens,.atlas-country-card,.atlas-nearby-disclosure,
+  #raspehrGuidedTours,#atlasNearbyLocations){
+  background:#f4f7fc!important;color:var(--kb-text)!important;
+  border-color:var(--kb-line)!important;text-shadow:none!important;
+}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel :is(
+  .atlas-lighting-options label,.option-grid label,.legend-item,
+  .atlas-discover-result,.entity-result,.atlas-recent-list button,
+  .rs-tour-choice,.rs-tour-step){
+  background:#fff!important;color:var(--kb-text)!important;border-color:var(--kb-line)!important;
+  box-shadow:none!important;text-shadow:none!important;
+}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel :is(
+  .atlas-lighting-options label,.option-grid label,.legend-item):has(input:checked){
+  background:#e2f2f4!important;color:var(--kb-text)!important;border-color:#007d91!important;
+}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel :is(
+  legend,.atlas-lighting-icon,.atlas-section-glyph,.rs-tour-eyebrow,
+  .rs-tour-choice-arrow,.rsmb-arrow){
+  color:var(--kb-gold)!important;opacity:1!important;text-shadow:none!important;
+}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel :is(
+  h1,h2,h3,h4,b,strong,summary,label,#mobileSheetTitle,.entity-summary,
+  .atlas-group-heading strong,.atlas-lighting-options strong,.atlas-lighting-options label>span:last-child){
+  color:var(--kb-text)!important;text-shadow:none!important;
+}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel :is(
+  p,small,.muted,.hint,.subtitle,.description,.help-text,.entity-note,
+  .atlas-layer-count,.atlas-discover-footnote,#atlasLightModeHelp,#atlasLightModeStatus,
+  #mobileSheetHint,.mobile-sheet-caption small,.keyban-political-controls p,
+  .atlas-lighting-options small,.toolbar-row label,.status-box div){
+  color:var(--kb-muted)!important;opacity:1!important;text-shadow:none!important;
+}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel :is(
+  .atlas-lighting-options,.option-grid,.atlas-recent-heading,.atlas-mobile-snap-actions){
+  background:transparent!important;
+}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel :is(
+  .atlas-lighting-options label,.option-grid label):focus-within{
+  outline:2px solid #006676;outline-offset:2px;
+}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel :is(
+  .atlas-desktop-nav,.mobile-sheet-tabs) button:is(.is-active,.active,[aria-pressed="true"],[aria-selected="true"]){
+  background:#e2f2f4!important;color:#006676!important;border-color:#007d91!important;
+}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel :is(
+  .atlas-desktop-nav,.mobile-sheet-tabs) button:disabled{
+  background:#f4f7fc!important;color:#4f6077!important;opacity:1!important;cursor:not-allowed;
+}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel button:disabled :is(span,strong,small,svg){
+  color:inherit!important;
+}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel #mobileSheetHandle{
+  background:transparent!important;border-color:transparent!important;box-shadow:none!important;
+  min-height:30px;
+}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel #mobileSheetHandle span{
+  background:#62748b!important;box-shadow:none!important;
+}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel #selectedLocationProfile{
+  background:#007084!important;color:white!important;
+}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel #selectedLocationProfile :is(span,strong,small,b){
+  color:white!important;
+}

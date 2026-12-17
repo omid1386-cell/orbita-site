@@ -2031,3 +2031,14 @@ html[lang="fa"] .topbar .logo b, html[lang="ar"] .topbar .logo b{letter-spacing:
    unstyled child frame until its stylesheet and Dana faces have been loaded. */
 #raspehr3dOverlay.keyban-3d-preparing #raspehrStage5Frame{opacity:0!important;pointer-events:none!important}
 #raspehr3dOverlay.keyban-3d-preparing:not([hidden])::after{content:"در حال آماده‌سازی نمای سه‌بعدی…";position:absolute;inset:0;display:grid;place-items:center;background:var(--bg);color:var(--text);font-family:Dana,Tahoma,sans-serif;font-size:14px;pointer-events:none}
+
+/* PERF4 — measured mobile bottom-bar clearance; laptop placement unchanged. */
+#map.keyban-mobile-nav-visible .maplibregl-ctrl-bottom-right{
+  bottom:var(--keyban-control-bottom,12px)!important;
+}
+#map.keyban-mobile-nav-visible .maplibregl-ctrl-group button{
+  inline-size:40px;block-size:40px;
+}
+/* Do not briefly expose the veil's plain background after clearing its
+   snapshot. A fully rendered provider frame replaces it atomically. */
+#mapStyleVeil:not(.is-active){transition:none!important}

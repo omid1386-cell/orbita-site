@@ -73,7 +73,7 @@ let count=0;function check(v,msg){assert.ok(v,msg);count++;console.log('PASS',ms
  win.RASPEHR_READY('map-usable');advance(2601);check(hidden,'Slow but ready map immediately transitions');
  // Early ready separately, minimum elapsed 1650 ms
  ts=0;queue=[];hidden=false;vm.runInNewContext(splash,ctx);win.RASPEHR_READY('map-usable');advance(1649);check(!hidden,'Minimum brand time honored');advance(1650);check(hidden,'Ready plus minimum time reveals');
- check(html.includes('20261217-keyban-perf3')&&html.includes('carto_dark'),'HTML preload follows selected provider');
+ check(html.includes('20261217-keyban-perf4')&&html.includes('carto_dark'),'HTML preload follows selected provider');
  check(!source.includes('darkBasemapColor')&&!source.includes('darkPaintValue'),'Artificial dark transformation removed');
  check(css.includes('.rs-tour-choice small')&&css.includes('.stage-panel')&&css.includes('font-display:block'),'3D targeted contrast and early font behavior present');
  const lum=hex=>{const rgb=hex.match(/../g).map(x=>parseInt(x,16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);return .2126*rgb[0]+.7152*rgb[1]+.0722*rgb[2];};

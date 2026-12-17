@@ -1868,26 +1868,11 @@
           maxzoom: 20
         });
       }
-      // The local country geometry is already used for clicking. Put a low-zoom
-      // silhouette under the remote vector layers, so a cold parent tile never
-      // exposes a completely empty world when zooming out.
-      if (activeMapStyleMode === "online" && !map.getLayer("keyban-world-underlay-fill")) {
-        var nativeLayers=(map.getStyle()||{}).layers||[];
-        var firstNative=nativeLayers.find(function(l){return l.type!=="background";});
-        if(firstNative) {
-          var underlay=[
-            {id:"keyban-world-underlay-fill",type:"fill",prop:"fill-color",light:"#e4e6df",dark:"#20364b"},
-            {id:"keyban-world-underlay-line",type:"line",prop:"line-color",light:"#b8c2c8",dark:"#38536b"}
-          ];
-          underlay.forEach(function(entry){
-            if(map.getLayer(entry.id))return;
-            var paint={};paint[entry.prop]=THEME==="navy"?entry.dark:entry.light;
-            if(entry.type==="line")paint["line-width"]=0.5;
-            map.addLayer({id:entry.id,type:entry.type,source:COUNTRY_OVERLAY_SOURCE,maxzoom:7,paint:paint},firstNative.id);
-            basemapPalette.push(entry);
-          });
-        }
-      }
+      // Online providers own every visible basemap tile. An opaque local
+      // polygon underlay with different colors/geometry leaks through while
+      // parent tiles are being requested on zoom-out. Keep local country
+      // geometry solely for hit-testing/hover/selection; the offline style
+      // remains a separate, complete fallback.
       var layers = (map.getStyle() || {}).layers || [], beforeId = null;
       for (var i = 0; i < layers.length; i++) {
         if (layers[i].type === "symbol") { beforeId = layers[i].id; break; }
@@ -1948,6 +1933,9 @@
     if (activeMapStyleMode === "offline") {
       basemapPalette.forEach(function(e){if(map.getLayer(e.id))try{map.setPaintProperty(e.id,e.prop,THEME==="navy"?e.dark:e.light);}catch(err){}});
       activeOfflineTheme=THEME;
+      if (map.getContainer && map.getContainer()) {
+        map.getContainer().style.backgroundColor=THEME==="navy"?"#08131f":"#dbe7f3";
+      }
     }
     activePaletteTheme=THEME;
   }
@@ -2162,6 +2150,24 @@
       }
     },10000);
   }
+  // If a canvas briefly becomes transparent (resize/context recovery), use
+  // the provider's own constant background, not the surrounding UI theme.
+  function nativeBasemapBackground(style) {
+    var layers=(style&&style.layers)||[];
+    for(var i=0;i<layers.length;i++){
+      var l=layers[i], paint=l.paint||{}, layout=l.layout||{};
+      if(l.type!=="background" || layout.visibility==="none")continue;
+      var c=paint["background-color"], opacity=paint["background-opacity"];
+      if(typeof c==="string" && !paint["background-pattern"] && (opacity===undefined||opacity===1)){
+        return c;
+      }
+    }
+    return "";
+  }
+  function syncMapContainerBackground(style) {
+    var el=document.getElementById("map");
+    if(el)el.style.backgroundColor=nativeBasemapBackground(style);
+  }
   function installMapStyle(style, mode, providerUrl) {
     if (!map) return;
     // Any explicit style install (the online upgrade, a basemap/theme/language change,
@@ -2169,6 +2175,7 @@
     // ensureCountryInteractionLayers can resume its normal job from here on.
     suppressCountryInteractionBootstrap = mode === "online" && !countryGeoJsonData;
     style = prepareBasemapStyle(style, mode);
+    syncMapContainerBackground(style);
     activeOnlineStyleUrl = mode==="online" ? (providerUrl||onlineStyleUrl()) : "";
     splashMapStyleReady=false;
     lastOnlineTileAt=0;
@@ -2614,12 +2621,54 @@
   }
   window.addEventListener("resize", function () { try { syncTouchGestures(); } catch (e) {} });
 
+  // Keep the 2D controls above the actual mobile navigation, not a guessed
+  // height. The map can already be shortened by layout CSS, so only offset
+  // the intersecting part. No work on camera/zoom events.
+  function mobileControlInset(mapRect, navRect, gap) {
+    if (!mapRect || !navRect || mapRect.width <= 0 || mapRect.height <= 0 ||
+        navRect.width <= 0 || navRect.height <= 0 ||
+        navRect.right <= mapRect.left || navRect.left >= mapRect.right ||
+        navRect.bottom <= mapRect.top) return 0;
+    return Math.max(0, Math.ceil(mapRect.bottom - navRect.top)) + gap;
+  }
+  function bindMobileMapControlInset() {
+    var container = map && map.getContainer(), nav = document.getElementById("rsnavMobile");
+    if (!container || !nav) return;
+    var queued = 0, last = -1;
+    function update() {
+      queued = 0;
+      var full = document.fullscreenElement || document.webkitFullscreenElement;
+      var visible = (!full || full.contains(nav)) && !nav.hidden &&
+        getComputedStyle(nav).display !== "none" && getComputedStyle(nav).visibility !== "hidden";
+      var inset = visible ? mobileControlInset(container.getBoundingClientRect(), nav.getBoundingClientRect(), 12) : 0;
+      if (inset === last) return;
+      last = inset;
+      container.classList.toggle("keyban-mobile-nav-visible", inset > 0);
+      if (inset > 0) container.style.setProperty("--keyban-control-bottom", inset + "px");
+      else container.style.removeProperty("--keyban-control-bottom");
+    }
+    function schedule() {
+      if (!queued) queued = requestAnimationFrame(update);
+    }
+    if (window.ResizeObserver) {
+      var observer = new ResizeObserver(schedule);
+      observer.observe(container); observer.observe(nav);
+    }
+    window.addEventListener("resize", schedule, {passive:true});
+    document.addEventListener("fullscreenchange", schedule);
+    document.addEventListener("webkitfullscreenchange", schedule);
+    if (window.visualViewport) window.visualViewport.addEventListener("resize", schedule, {passive:true});
+    if (window.MutationObserver) new MutationObserver(schedule).observe(nav, {attributes:true, attributeFilter:["hidden","class","style"]});
+    update(); schedule();
+  }
+
   function createMap(style, styleMode) {
     activeMapStyleMode = styleMode || "";
     activeOnlineStyleUrl = activeMapStyleMode==="online"?onlineStyleUrl():"";
     activeOfflineTheme = activeMapStyleMode === "offline" ? THEME : "";
     window.RASPEHR_BASEMAP_STATE = { mode: activeMapStyleMode, transitioning: true };
     style = prepareBasemapStyle(style, activeMapStyleMode);
+    syncMapContainerBackground(style);
     map = new maplibregl.Map({
       container: "map",
       style: style,
@@ -2671,6 +2720,7 @@
     map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "bottom-right");
     map.addControl(new maplibregl.FullscreenControl(), "bottom-right");
     map.addControl(new maplibregl.ScaleControl({ unit: "metric" }), "bottom-left");
+    bindMobileMapControlInset();
 
     var firstMapLoaded = false;
     map.on("load", function () {
