@@ -13,13 +13,17 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='6' fill='%232fd4a7'/%3E%3C/svg%3E" />
 <title>کی‌بان | KEYBAN — اطلس تعاملی صنعت فضایی جهان</title>
 <script>
+  try {
+    var savedTheme=localStorage.getItem("orbita_theme");
+    if(savedTheme==="light" || savedTheme==="navy") document.documentElement.setAttribute("data-theme",savedTheme);
+  } catch(e) {}
   // Detect the canonical dossier iframe before selecting its resource bundle.
   // The normal 2D application retains its original asset order and versions.
   window.RASPEHR_PROFILE_EMBEDDED = new URLSearchParams(location.search).get('raspehr_profile_embedded') === '1' && window.parent !== window;
   (function () {
     var embedded = window.RASPEHR_PROFILE_EMBEDDED;
     var styles = embedded ? [
-      'assets/css/app.css?_t=20261121-global-launch-browser-step3-4',
+      'assets/css/app.css?_t=20261217-keyban-perf2',
       'assets/css/media-gallery.css?v=20261212-v256-gallery',
       'assets/css/raspehr-profile-host.css?v=20261123-stage4',
       'assets/css/raspehr-country-dashboard.css?v=20261212-stageD-v258',
@@ -33,7 +37,7 @@
       'assets/css/raspehr-ui-system-v262.css?v=20261212-stageH-v262'
     ] : [
       'assets/vendor/maplibre-gl.css?v=3',
-      'assets/css/app.css?_t=20261121-global-launch-browser-step3-4',
+      'assets/css/app.css?_t=20261217-keyban-perf2',
       'assets/css/raspehr-satellite-map-v268.css?v=20261213-k4-v268',
       'assets/css/launch-mission-ui.css?v=20261127-ux-v23-launch-card-fix',
       'assets/css/upcoming-event-display.css?v=20261121-step7',
@@ -60,10 +64,16 @@
       'assets/css/raspehr-ui-system-v262.css?v=20261212-stageH-v262'
     ];
     if (!embedded) {
-      document.write('<link rel="preconnect" href="https://basemaps.cartocdn.com" crossorigin>');
+      var hasWarmStyle=false;
+      try {
+        var warmStyle=JSON.parse(localStorage.getItem("keyban_shared_style_v2") || "null");
+        hasWarmStyle=!!(warmStyle && Date.now()-warmStyle.ts<7*86400000 && warmStyle.style);
+      } catch(e) {}
+      if(!hasWarmStyle) document.write('<link rel="preload" as="fetch" href="assets/geo/jawg_sunny.json" crossorigin>');
+      document.write('<link rel="preload" as="script" href="assets/vendor/maplibre-gl.js?v=3">');
+      document.write('<link rel="preload" as="script" href="assets/js/app.js?_t=20261217-keyban-perf2">');
       document.write('<link rel="preconnect" href="https://tile.jawg.io" crossorigin>');
       document.write('<link rel="preconnect" href="https://api.jawg.io" crossorigin>');
-      document.write('<link rel="preconnect" href="https://ll.thespacedevs.com" crossorigin>');
       document.write('<link rel="preload" as="image" href="assets/brand/espash-full.png">');
     }
     styles.push('assets/css/raspehr-verified-tabs-overflow-step8.css?v=20261214-step8-v1');
@@ -96,7 +106,7 @@
       'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
       'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',
       'assets/js/raspehr-launch-operations-v216-data.js?v=20261211-v216',
-      'assets/js/app.js?_t=20261213-k5-v269',
+      'assets/js/app.js?_t=20261217-keyban-perf2',
       'assets/js/raspehr-dossier-analysis-v267.js?v=20261213-k3-v267',
       'assets/js/raspehr-country-dashboard.js?v=20261212-stageD-v258',
       'assets/js/raspehr-country-report-v258.js?v=20261212-stageD-v258',
@@ -111,7 +121,7 @@
       'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
       'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',
       'assets/js/raspehr-launch-operations-v216-data.js?v=20261211-v216',
-      'assets/js/app.js?_t=20261213-k5-v269',
+      'assets/js/app.js?_t=20261217-keyban-perf2',
       'assets/js/raspehr-satellite-config.js?v=20261213-k4-v268',
       'assets/js/raspehr-satellite-map-v268.js?v=20261213-k5-v269',
       'assets/js/raspehr-dossier-analysis-v267.js?v=20261213-k3-v267',

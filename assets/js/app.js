@@ -531,9 +531,8 @@
   }
   var markerPointsByKey = Object.create(null), markerClustersByKey = Object.create(null);
   var recoveryMarkersByKey = Object.create(null), markerImagePromises = Object.create(null), markerLayerEnsurePromise = null;
-  // Debounce reclustering during camera motion; the previous 100ms source churn
-  // could overlap worker tile rebuilds and temporarily blank large marker groups.
-  var markerZoomRefreshTimer = 0, markerZoomRefreshInterval = 220;
+  // Keep the most recent complete snapshot during camera motion.
+  var markerZoomRefreshTimer = 0, lastMarkerZoom = -1;
   var markerHoverKey = "", markerHoverKind = "", pendingMarkerHoverKey = "", pendingMarkerHoverKind = "", markerHoverFrame = 0;
   var markerHoverEventsBound = false;
   var mapHoverTooltip = null;
@@ -562,18 +561,15 @@
     return result;
   }
   var filters = readMapFilters();
-  // The opening splash must stay up until the user actually has a populated map to look
-  // at: the base map style finishing is not enough on its own, because the markers for
-  // the default-enabled layers are fetched separately and can still be in flight (or not
-  // yet painted) at that moment, which read as "more loading after the splash leaves".
-  // Both signals below have to arrive — and one extra animation frame has to pass after
-  // the data signal, so the just-fetched markers are actually on screen — before the
-  // splash is allowed to release.
+  // The map becomes usable independently of the optional data requests.
   var splashMapStyleReady = false, splashInitialLayersReady = false, splashReleased = false;
   function maybeReleaseSplash() {
-    if (splashReleased || !splashMapStyleReady || !splashInitialLayersReady || !window.RASPEHR_READY) return;
+    if (splashReleased || !splashMapStyleReady) return;
+    var ready = window.RASPEHR_READY || window.KEYBAN_RELEASE_SPLASH;
+    if (!ready) return;
     splashReleased = true;
-    requestAnimationFrame(function () { requestAnimationFrame(function () { window.RASPEHR_READY(); }); });
+    if (window.performance && performance.mark) performance.mark("keyban-map-usable");
+    requestAnimationFrame(function () { ready("map-usable"); });
   }
   // A2 temporary country lens. This never overwrites saved user layer settings.
   var countryMapLens = null, countryMapLensSeq = 0, countryMapPriorSearch = null, countryMapPriorCamera = null;
@@ -1091,7 +1087,7 @@
     applyI18n(); buildLayerBar(); renderMarkers(); buildLabels(); buildCityLabels(); renderList();
     openDetail._renderToken = (openDetail._renderToken || 0) + 1;
     var d = $("#detail"); if (d) d.classList.remove("open");
-    if (previousLang !== LANG && (previousLang === "ar" || LANG === "ar") && map && BASEMODE === "online") applyMapStyle();
+    if (previousLang !== LANG && (previousLang === "ar" || LANG === "ar") && map && BASEMODE === "online") applyBasemapLabelLanguage();
     if (window.ORBITA3D && ORBITA3D.ready()) {
       buildOrbLegend(); syncDensityUI(); ORBITA3D.clearSelection();
       if (SITE && $("#passPanel") && $("#passPanel").classList.contains("open")) runPasses();
@@ -1342,6 +1338,8 @@
   var savedMapStyle = localStorage.getItem("orbita_map_style");
   var MAP_STYLE = (savedMapStyle === "dark" || savedMapStyle === "sunny")
     ? savedMapStyle : (THEME === "light" ? "sunny" : "dark");
+  THEME = MAP_STYLE === "dark" ? "navy" : "light";
+  document.documentElement.setAttribute("data-theme", THEME);
   if (savedMapStyle !== MAP_STYLE) {
     try { localStorage.setItem("orbita_map_style", MAP_STYLE); } catch (e) {}
   }
@@ -1499,7 +1497,7 @@
   }
   bindReportForm();
   function cycleMapStyle() {
-    // Only the original first (dark) and second (sunny) basemaps remain.
+    // Two themes share one vector basemap and independent UI palette.
     MAP_STYLE = MAP_STYLE === "dark" ? "sunny" : "dark";
 
     THEME = MAP_STYLE === "dark" ? "navy" : "light";
@@ -1512,7 +1510,7 @@
       var lbl = sc.querySelector(".lb");
       if (lbl) lbl.textContent = t("style_" + MAP_STYLE);
     }
-    if (map) { showMapStyleVeil(); applyMapStyle(); }
+    if (map) applyBasemapPalette();
   }
   on("#themeBtn", "click", cycleMapStyle);
   // Map is the only top-level view. Retain its tab for accessible map navigation.
@@ -1537,12 +1535,9 @@
   window.RASPEHR_BASEMAP_STATE = { mode: "", transitioning: true };
   // A generation represents the style currently installed in MapLibre, not a
   // still-pending style JSON fetch. Async image/layer jobs must match it.
-  var mapStyleGeneration = 0, mapStyleTransitionPending = false;
-  // While true, the current style is the brief no-country-layer placeholder (see
-  // offlineStyle(skipCountryLayer) below) on its way to an imminent online upgrade;
-  // ensureCountryInteractionLayers must not "helpfully" add the source back during
-  // that window, or it would re-trigger the exact duplicate fetch the placeholder
-  // style exists to avoid.
+  var mapStyleGeneration = 0, mapStyleTransitionPending = false, lastOnlineTileAt = 0;
+  // While true the country source is deferred until its shared request finishes,
+  // or the cold-start placeholder is awaiting the real style.
   var suppressCountryInteractionBootstrap = false;
   var mapStyleWatchdogTimer = 0, mapOverlayRepairTimer = 0;
   localStorage.setItem("orbita_base", "online");
@@ -1571,20 +1566,22 @@
   // is exactly the duplicate-download bug this caching layer exists to eliminate.
   function cacheCountryGeoJsonInBackground() {
     if (countryGeoJsonPromise) return countryGeoJsonPromise;
-    countryGeoJsonPromise = fetch(COUNTRY_GEOJSON_URL)
+    var controller = typeof AbortController !== "undefined" ? new AbortController() : null;
+    var timeout = setTimeout(function(){if(controller)controller.abort();},8000);
+    countryGeoJsonPromise = fetch(COUNTRY_GEOJSON_URL,controller?{signal:controller.signal,priority:"low"}:undefined)
       .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
       .then(function (j) { countryGeoJsonData = j; return j; })
       .catch(function (e) {
         console.warn("country geojson cache:", e);
         countryGeoJsonPromise = null; // allow a retry on the next call
         return null;
-      });
+      }).finally(function(){clearTimeout(timeout);});
     return countryGeoJsonPromise;
   }
   // Start fetching immediately (in parallel with map/style setup below), so by the time
   // the online style upgrade needs the data a moment later, it is already cached or
   // nearly done - instead of racing MapLibre's own fetch of the same URL.
-  cacheCountryGeoJsonInBackground();
+  if (!window.RASPEHR_PROFILE_EMBEDDED) cacheCountryGeoJsonInBackground();
 
   function offlineStyle(skipCountryLayer) {
     var dark = THEME === "navy";
@@ -1643,19 +1640,6 @@
   var installingCountryLayers = false, countryFeatureStateNeedsSync = true;
   var countryInteractionEventLayer = "", countryHoverFrame = 0, pendingHoveredCountryName = "";
   var pendingCountryFeatureStates = Object.create(null), countryCanvasExitBound = false;
-
-  function withCountryInteractionSource(style) {
-    var prepared = JSON.parse(JSON.stringify(style));
-    prepared.sources = prepared.sources || {};
-    prepared.sources[COUNTRY_OVERLAY_SOURCE] = {
-      type: "geojson",
-      data: countrySourceData(),
-      promoteId: "NAME",
-      tolerance: 1.5,
-      maxzoom: 20
-    };
-    return prepared;
-  }
 
   function countryInteractionSourceId() {
     if (!map) return "";
@@ -1850,6 +1834,26 @@
           maxzoom: 20
         });
       }
+      // The local country geometry is already used for clicking. Put a low-zoom
+      // silhouette under the remote vector layers, so a cold parent tile never
+      // exposes a completely empty world when zooming out.
+      if (activeMapStyleMode === "online" && !map.getLayer("keyban-world-underlay-fill")) {
+        var nativeLayers=(map.getStyle()||{}).layers||[];
+        var firstNative=nativeLayers.find(function(l){return l.type!=="background";});
+        if(firstNative) {
+          var underlay=[
+            {id:"keyban-world-underlay-fill",type:"fill",prop:"fill-color",light:"#e4e6df",dark:"#20364b"},
+            {id:"keyban-world-underlay-line",type:"line",prop:"line-color",light:"#b8c2c8",dark:"#38536b"}
+          ];
+          underlay.forEach(function(entry){
+            if(map.getLayer(entry.id))return;
+            var paint={};paint[entry.prop]=THEME==="navy"?entry.dark:entry.light;
+            if(entry.type==="line")paint["line-width"]=0.5;
+            map.addLayer({id:entry.id,type:entry.type,source:COUNTRY_OVERLAY_SOURCE,maxzoom:7,paint:paint},firstNative.id);
+            basemapPalette.push(entry);
+          });
+        }
+      }
       var layers = (map.getStyle() || {}).layers || [], beforeId = null;
       for (var i = 0; i < layers.length; i++) {
         if (layers[i].type === "symbol") { beforeId = layers[i].id; break; }
@@ -1877,81 +1881,162 @@
     syncCountryFeatureStates();
   }
 
-  var ONLINE_DARK_URL = "https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json";
+  // One vector tile set, two palettes. Theme switches never replace a source,
+  // sprite, glyph URL, camera, or application overlay.
   var ONLINE_SUNNY_URL = "assets/geo/jawg_sunny.json";
-
-  function onlineStyleUrl() {
-    if (MAP_STYLE === "sunny") return ONLINE_SUNNY_URL;
-    return ONLINE_DARK_URL;
+  function onlineStyleUrl() { return ONLINE_SUNNY_URL; }
+  var basemapPalette = [], basemapLabelLayers = [], basemapSourceIds = [], activePaletteTheme = "", activeBasemapLang = "";
+  var colorParser = null, colorCache = Object.create(null);
+  function darkBasemapColor(value, role) {
+    if (typeof value !== "string") return value;
+    var key = role + "|" + value;
+    if (Object.prototype.hasOwnProperty.call(colorCache, key)) return colorCache[key];
+    // Canvas resolves CSS named colors, RGB(A), HSL(A) and hex without guessing.
+    if (!colorParser) colorParser = document.createElement("canvas").getContext("2d", { willReadFrequently: true });
+    if (!colorParser) return value;
+    colorParser.fillStyle = "#010203";
+    colorParser.fillStyle = value;
+    var normalized = colorParser.fillStyle, rgba;
+    if (/^#[0-9a-f]{6}$/i.test(normalized)) {
+      rgba = [parseInt(normalized.slice(1,3),16), parseInt(normalized.slice(3,5),16), parseInt(normalized.slice(5,7),16), 1];
+    } else {
+      var m = normalized.match(/^rgba?\(([^)]+)\)$/);
+      if (m) { rgba = m[1].split(",").map(Number); if (rgba.length === 3) rgba.push(1); }
+    }
+    if (!rgba || rgba.some(function (n) { return !Number.isFinite(n); }) ||
+        (normalized === "#010203" && value.toLowerCase() !== "#010203")) return value;
+    var r = rgba[0], g = rgba[1], b = rgba[2], a = rgba[3];
+    var lum = (0.2126*r + 0.7152*g + 0.0722*b) / 255;
+    var prop=role.split("|")[0], layerId=role.slice(prop.length+1);
+    var text = prop === "text-color" || prop === "icon-color";
+    var halo = prop.indexOf("halo") !== -1;
+    var water = /water|ocean|lake|river|sea/i.test(layerId);
+    var level = text ? 235-95*lum : halo ? 48-30*lum :
+      water && prop==="fill-color" ? 22-10*lum :
+      prop==="line-color" ? 78-30*lum : 112-70*lum;
+    var mix = text ? 0.16 : 0.24;
+    function chan(n, tint) { return Math.max(0, Math.min(255, Math.round(level + mix*(n-lum*255) + tint))); }
+    return colorCache[key] = "rgba(" + [chan(r,-7),chan(g,3),chan(b,14),a].join(",") + ")";
   }
-
-  /* ---- native basemap labels: Arabic when supplied, English fallback ---- */
-  function localizeStyleLabels(style) {
-    (style.layers || []).forEach(function (L) {
-      if (!L.layout || L.layout["text-field"] === undefined) return;
-      var s = JSON.stringify(L.layout["text-field"]);
-      if (s.indexOf("housenumber") > -1) return;
-      if (s.indexOf("name") === -1) return;
-      L.layout["text-field"] = LANG === "ar"
-        ? ["coalesce", ["get", "name_ar"], ["get", "name:ar"], ["get", "name_en"], ["get", "name"]]
-        : ["coalesce", ["get", "name_en"], ["get", "name"]];
+  function darkPaintValue(value, role) {
+    if (typeof value === "string") return darkBasemapColor(value, role);
+    if (Array.isArray(value)) {
+      var out = value.slice(), op = out[0], i;
+      // Transform result branches only; preserve zoom thresholds, feature names,
+      // conditions, interpolation definitions and matching keys.
+      if (op === "interpolate" || op === "interpolate-hcl" || op === "interpolate-lab") {
+        for (i=4;i<out.length;i+=2) out[i]=darkPaintValue(out[i],role);
+      } else if (op === "step") {
+        for (i=2;i<out.length;i+=2) out[i]=darkPaintValue(out[i],role);
+      } else if (op === "match") {
+        for (i=3;i<out.length-1;i+=2) out[i]=darkPaintValue(out[i],role);
+        out[out.length-1]=darkPaintValue(out[out.length-1],role);
+      } else if (op === "case") {
+        for (i=2;i<out.length-1;i+=2) out[i]=darkPaintValue(out[i],role);
+        out[out.length-1]=darkPaintValue(out[out.length-1],role);
+      } else if (op === "coalesce") {
+        for (i=1;i<out.length;i++) out[i]=darkPaintValue(out[i],role);
+      } else if ((op === "rgb" || op === "rgba") && out.slice(1).every(function(n){return typeof n==="number";})) {
+        return darkBasemapColor(op+"("+out.slice(1).join(",")+")",role);
+      }
+      return out;
+    }
+    if (value && Array.isArray(value.stops)) {
+      var result = Object.assign({}, value);
+      result.stops = value.stops.map(function (stop) { return [stop[0], darkPaintValue(stop[1],role)]; });
+      if (result.default !== undefined) result.default = darkPaintValue(result.default,role);
+      return result;
+    }
+    return value;
+  }
+  function localizedLabelField() {
+    return LANG === "ar"
+      ? ["coalesce", ["get", "name_ar"], ["get", "name:ar"], ["get", "name_en"], ["get", "name"]]
+      : ["coalesce", ["get", "name_en"], ["get", "name"]];
+  }
+  function prepareBasemapStyle(style, mode) {
+    basemapPalette = []; basemapLabelLayers = []; basemapSourceIds = Object.keys(style.sources || {});
+    var dark = THEME === "navy";
+    (style.layers || []).forEach(function(layer) {
+      if (mode === "offline") {
+        var pairs = {
+          ocean: ["background-color","#dbe7f3","#08131f"],
+          "country-fill": ["fill-color","#f7fafc","#16283d"],
+          "country-line": ["line-color","#b9c9dc","#1e3854"]
+        };
+        var pair = pairs[layer.id];
+        if (pair) basemapPalette.push({id:layer.id, prop:pair[0], light:pair[1], dark:pair[2]});
+        return;
+      }
+      Object.keys(layer.paint || {}).forEach(function(prop) {
+        if (!/-color$/.test(prop)) return;
+        var light = layer.paint[prop], night = darkPaintValue(light, prop+"|"+layer.id);
+        if (JSON.stringify(light) !== JSON.stringify(night)) {
+          basemapPalette.push({id:layer.id,prop:prop,light:light,dark:night});
+          if (dark) layer.paint[prop] = night;
+        }
+      });
+      var field = layer.layout && layer.layout["text-field"];
+      if (field !== undefined && /name/.test(JSON.stringify(field)) && !/housenumber/.test(JSON.stringify(field))) {
+        basemapLabelLayers.push(layer.id);
+        layer.layout["text-field"] = localizedLabelField();
+      }
     });
+    activePaletteTheme = THEME;
+    activeBasemapLang = LANG;
     return style;
   }
-  var STYLE_CACHE = {};
+  function applyBasemapPalette() {
+    if (!map || mapStyleTransitionPending || activePaletteTheme === THEME) return;
+    var dark = THEME === "navy", failed = false;
+    basemapPalette.forEach(function(entry) {
+      try { if (map.getLayer(entry.id)) map.setPaintProperty(entry.id,entry.prop,dark ? entry.dark : entry.light); else failed = true; }
+      catch (e) { failed = true; console.warn("basemap palette:",entry.id, e); }
+    });
+    if (!failed) { activePaletteTheme = THEME; if(activeMapStyleMode === "offline") activeOfflineTheme = THEME; }
+    if (window.performance && performance.mark) performance.mark("keyban-theme-applied");
+  }
+  function applyBasemapLabelLanguage() {
+    if (!map || mapStyleTransitionPending || activeBasemapLang === LANG) return;
+    basemapLabelLayers.forEach(function(id) {
+      try { if (map.getLayer(id)) map.setLayoutProperty(id,"text-field",localizedLabelField()); } catch(e) {}
+    });
+    activeBasemapLang=LANG;
+  }
+  // Palette-independent cached style. Never mutate the canonical copy.
+  var STYLE_CACHE = null, styleFetchPromise = null;
+  var STYLE_STORAGE_KEY = "keyban_shared_style_v2";
   function cachedOnlineStyle() {
-    try {
-      var k = "orbita_style_" + LANG + "_" + onlineStyleUrl();
-      var saved = JSON.parse(localStorage.getItem(k) || "null");
-      if (saved && saved.ts && (Date.now() - saved.ts) < 7 * 86400000 && saved.style) return saved.style;
-    } catch (e) {}
-    return null;
-  }
-  function fetchOnlineStyle(urlOverride) {
-    var url = urlOverride || onlineStyleUrl();
-    var cacheKey = LANG + "|" + url;
-    if (STYLE_CACHE[cacheKey]) {
-      try { return Promise.resolve(JSON.parse(JSON.stringify(STYLE_CACHE[cacheKey]))); }
-      catch (e) { return Promise.resolve(url); }
+    if (!STYLE_CACHE) {
+      try {
+        var saved = JSON.parse(localStorage.getItem(STYLE_STORAGE_KEY) || "null");
+        if (saved && Date.now()-saved.ts < 7*86400000 && saved.style && Array.isArray(saved.style.layers)) STYLE_CACHE = saved.style;
+        // Reuse a previous sunny style cache on migration if present.
+        if (!STYLE_CACHE) {
+          var legacy = JSON.parse(localStorage.getItem("orbita_style_"+LANG+"_"+onlineStyleUrl()) || "null");
+          if (legacy && Date.now()-legacy.ts < 7*86400000 && legacy.style && Array.isArray(legacy.style.layers)) STYLE_CACHE = legacy.style;
+        }
+      } catch(e) {}
     }
-    var lsKey = "orbita_style_" + LANG + "_" + url;
-    try {
-      var saved = JSON.parse(localStorage.getItem(lsKey) || "null");
-      if (saved && saved.ts && (Date.now() - saved.ts) < 7 * 86400000 && saved.style) {
-        STYLE_CACHE[cacheKey] = saved.style;
-        return Promise.resolve(JSON.parse(JSON.stringify(saved.style)));
-      }
-    } catch (e) {}
-    return fetch(url).then(function (r) {
-      if (!r.ok) throw new Error("Online map style request failed: " + r.status);
-      return r.json();
-    }).then(function (s) {
-      var localized = localizeStyleLabels(s);
-      STYLE_CACHE[cacheKey] = JSON.parse(JSON.stringify(localized));
-      try { localStorage.setItem(lsKey, JSON.stringify({ ts: Date.now(), style: localized })); } catch (e) {}
-      return localized;
-    }).catch(function () { return null; });
+    return STYLE_CACHE ? JSON.parse(JSON.stringify(STYLE_CACHE)) : null;
   }
-  // PERF FIX: once the visible map has settled, quietly warm the browser's HTTP cache for the
-  // *other* basemap style (its style JSON, already cached via fetchOnlineStyle's own 7-day
-  // localStorage cache, plus its sprite sheet) during idle time. This does not touch the live
-  // map or risk any overlay state; it only shortens the real network cost of a later explicit
-  // style toggle (the loading veil above covers whatever wait remains either way).
-  var alternatePrewarmDone = false;
-  function prewarmAlternateMapStyle() {
-    if (alternatePrewarmDone || BASEMODE === "offline") return;
-    alternatePrewarmDone = true;
-    var alternateUrl = MAP_STYLE === "sunny" ? ONLINE_DARK_URL : ONLINE_SUNNY_URL;
-    var run = function () {
-      fetchOnlineStyle(alternateUrl).then(function (style) {
-        if (!style || !style.sprite) return;
-        var dpr = (window.devicePixelRatio || 1) >= 1.5 ? "@2x" : "";
-        [style.sprite + dpr + ".json", style.sprite + dpr + ".png"].forEach(function (url) {
-          try { fetch(url, { mode: "cors", priority: "low" }).catch(function () {}); } catch (e) {}
-        });
-      }).catch(function () {});
-    };
-    if (window.requestIdleCallback) requestIdleCallback(run, { timeout: 4000 }); else setTimeout(run, 2500);
+  function fetchOnlineStyle() {
+    var cached = cachedOnlineStyle();
+    if (cached) return Promise.resolve(cached);
+    if (!styleFetchPromise) {
+      var controller = typeof AbortController !== "undefined" ? new AbortController() : null;
+      var timer = setTimeout(function(){if(controller)controller.abort();},4500);
+      styleFetchPromise = fetch(onlineStyleUrl(), controller ? {signal:controller.signal} : undefined)
+        .then(function(r){if(!r.ok)throw new Error("Style HTTP "+r.status); return r.json();})
+        .then(function(style){
+          if (!style || !Array.isArray(style.layers) || !style.sources) throw new Error("Invalid basemap style");
+          STYLE_CACHE=style;
+          var persist=function(){try{localStorage.setItem(STYLE_STORAGE_KEY,JSON.stringify({ts:Date.now(),style:style}));}catch(e){}};
+          if(window.requestIdleCallback)requestIdleCallback(persist,{timeout:5000});else setTimeout(persist,1000);
+          return style;
+        }).catch(function(){return null;}).finally(function(){clearTimeout(timer);styleFetchPromise=null;});
+    }
+    return styleFetchPromise.then(function(style){return style ? JSON.parse(JSON.stringify(style)) : null;});
   }
   // Verify the WHOLE marker overlay, including icon images and all cluster/hover layers.
   // Partial style reloads formerly passed the "point layer exists" test while icons were invisible.
@@ -1965,8 +2050,7 @@
     for (var i = 0; i < layers.length; i++) {
       try { if (!map.getLayer(layers[i])) return false; } catch (e) { return false; }
     }
-    if (!Object.keys(MARKER_IMAGES).map(function (key) { return MARKER_IMAGES[key]; })
-      .concat(verifiedEntityPinNames()).every(function (id) {
+    if (!requiredMarkerImageIds().every(function (id) {
         try { return !!map.hasImage(id); } catch (e) { return false; }
       })) return false;
     // Cluster count labels are generated on demand rather than stored in MARKER_IMAGES.
@@ -1977,7 +2061,7 @@
     });
   }
   function scheduleMapOverlayRepair(delay) {
-    if (!map) return;
+    if (!map || (activeMapStyleMode === "offline" && BASEMODE === "online" && suppressCountryInteractionBootstrap)) return;
     if (mapOverlayRepairTimer) clearTimeout(mapOverlayRepairTimer);
     var generation = mapStyleGeneration;
     mapOverlayRepairTimer = setTimeout(function () {
@@ -2063,8 +2147,10 @@
     // Any explicit style install (the online upgrade, a basemap/theme/language change,
     // or a genuine offline fallback) replaces the brief no-country-layer placeholder;
     // ensureCountryInteractionLayers can resume its normal job from here on.
-    suppressCountryInteractionBootstrap = false;
+    suppressCountryInteractionBootstrap = mode === "online" && !countryGeoJsonData;
+    style = prepareBasemapStyle(style, mode);
     var generation = ++mapStyleGeneration;
+    lastOnlineTileAt = 0;
     mapStyleTransitionPending = true;
     overlayRepairAttempts = 0;
     // Never allow an image install started under the previous style to block or
@@ -2089,20 +2175,25 @@
       }
     }
     startMapStyleWatchdog(generation);
+    if (suppressCountryInteractionBootstrap) cacheCountryGeoJsonInBackground().then(function () {
+      if (generation !== mapStyleGeneration || activeMapStyleMode !== "online") return;
+      suppressCountryInteractionBootstrap = false;
+      ensureCountryInteractionLayers(true);
+    });
   }
   function useOfflineStyleFallback() {
     if (!map) return;
     // Invalidate outstanding fetches, not just their map.setStyle callbacks.
-    ++mapStyleRequestId;
+    var fallbackRequestId = ++mapStyleRequestId;
     BASEMODE = "offline";
     try { localStorage.setItem("orbita_base", "offline"); } catch (e) {}
     var baseButton = $("#baseBtn");
     if (baseButton && baseButton.querySelector("span")) baseButton.querySelector("span").textContent = t("base_offline");
-    if (activeMapStyleMode !== "offline" || activeOfflineTheme !== THEME || mapStyleTransitionPending) {
+    if (activeMapStyleMode !== "offline" || activeOfflineTheme !== THEME || mapStyleTransitionPending || suppressCountryInteractionBootstrap) {
       // Wait for the single shared country-GeoJSON fetch (likely already cached by now)
       // rather than letting this style's own URL-based source trigger a second,
       // redundant ~1.5MB download of the same file.
-      cacheCountryGeoJsonInBackground().then(function () { installMapStyle(offlineStyle(), "offline"); });
+      cacheCountryGeoJsonInBackground().then(function () { if(fallbackRequestId === mapStyleRequestId && BASEMODE === "offline") installMapStyle(offlineStyle(), "offline"); });
     } else {
       scheduleMapOverlayRepair(0);
     }
@@ -2111,7 +2202,7 @@
     if (!map) return;
     var requestId = ++mapStyleRequestId;
     if (BASEMODE === "offline") {
-      if (activeMapStyleMode !== "offline" || activeOfflineTheme !== THEME || mapStyleTransitionPending) {
+      if (activeMapStyleMode !== "offline" || activeOfflineTheme !== THEME || mapStyleTransitionPending || suppressCountryInteractionBootstrap) {
         cacheCountryGeoJsonInBackground().then(function () {
           if (requestId !== mapStyleRequestId) return;
           installMapStyle(offlineStyle(), "offline");
@@ -2119,28 +2210,16 @@
       } else scheduleMapOverlayRepair(0);
       return;
     }
-    var requestedUrl = onlineStyleUrl(), requestedLang = LANG;
     fetchOnlineStyle().then(function (st) {
-      if (!map || requestId !== mapStyleRequestId || BASEMODE === "offline" ||
-          requestedUrl !== onlineStyleUrl() || requestedLang !== LANG) return;
+      if (!map || requestId !== mapStyleRequestId || BASEMODE !== "online") return;
       if (!st) { useOfflineStyleFallback(); return; }
       var installRequestedStyle = function () {
-        if (!map || requestId !== mapStyleRequestId || BASEMODE === "offline" ||
-            requestedUrl !== onlineStyleUrl() || requestedLang !== LANG) return;
-        // Wait for the single shared country-GeoJSON fetch instead of letting
-        // withCountryInteractionSource's URL fall-back trigger its own independent
-        // download of the same file MapLibre would otherwise fetch a second time.
-        cacheCountryGeoJsonInBackground().then(function () {
-          if (!map || requestId !== mapStyleRequestId || BASEMODE === "offline" ||
-              requestedUrl !== onlineStyleUrl() || requestedLang !== LANG) return;
-          installMapStyle(withCountryInteractionSource(st), "online");
-        });
+        if (!map || requestId !== mapStyleRequestId || BASEMODE !== "online") return;
+        // Basemap tiles never wait on country geometry.
+        installMapStyle(st, "online");
       };
-      // The background startup upgrade must not clear the visible style in the
-      // middle of a wheel/trackpad gesture. Explicit theme changes remain immediate.
-      if (deferUntilSettled === true && map.isMoving && map.isMoving()) {
-        map.once("moveend", installRequestedStyle);
-      } else installRequestedStyle();
+      if (deferUntilSettled === true && map.isMoving && map.isMoving()) map.once("moveend", installRequestedStyle);
+      else installRequestedStyle();
     }).catch(function () {
       if (requestId === mapStyleRequestId && BASEMODE !== "offline") useOfflineStyleFallback();
     });
@@ -2446,45 +2525,27 @@
     try {
       if (maplibregl.setRTLTextPlugin) {
         var rtlStatus = (typeof maplibregl.getRTLTextPluginStatus === "function") ? maplibregl.getRTLTextPluginStatus() : "unavailable";
-        if (rtlStatus === "unavailable") maplibregl.setRTLTextPlugin("assets/vendor/mapbox-gl-rtl-text.js", null, false);
+        if (rtlStatus === "unavailable") maplibregl.setRTLTextPlugin("assets/vendor/mapbox-gl-rtl-text.js", null, true);
       }
     } catch (e) {}
-    /* شروع هوشمند: اگر پوستهٔ آنلاین در کش مرورگر هست، مستقیم با همان (تک‌مرحله‌ای)؛
-       وگرنه زمینهٔ محلی فوری و پوستهٔ آنلاین بعداً نرم سوار می‌شود */
-    var cs = (BASEMODE !== "offline") ? cachedOnlineStyle() : null;
+    // A cached style constructs one map directly. Cold start begins fetching the
+    // real style immediately, while keeping a synchronous map for extension modules.
+    var cs = cachedOnlineStyle();
+    suppressCountryInteractionBootstrap = true;
     if (cs) {
-      // Render the already-cached online style immediately without embedding the
-      // country-boundary source yet, so first paint never waits on that ~1.5MB fetch;
-      // add the interactive country layer in-place (no full style re-install) the
-      // moment the single shared fetch resolves. This also avoids the alternative of
-      // calling withCountryInteractionSource(cs) here, which - before that fetch has
-      // had a chance to resolve - would embed the raw URL and make MapLibre start its
-      // own independent, duplicate download of the same file.
-      suppressCountryInteractionBootstrap = true;
       createMap(cs, "online");
+      var generation = mapStyleGeneration;
       cacheCountryGeoJsonInBackground().then(function () {
+        if (generation !== mapStyleGeneration || activeMapStyleMode !== "online") return;
         suppressCountryInteractionBootstrap = false;
         ensureCountryInteractionLayers(true);
       });
     } else {
-      suppressCountryInteractionBootstrap = BASEMODE !== "offline";
-      createMap(offlineStyle(BASEMODE !== "offline"), "offline");
-      if (BASEMODE !== "offline") {
-        var initialRequestId = mapStyleRequestId, upgradeStarted = false, upgradeTimer = 0;
-        var upgrade = function () {
-          if (upgradeStarted) return;
-          upgradeStarted = true;
-          if (upgradeTimer) clearTimeout(upgradeTimer);
-          // Don't override a map style/theme explicitly selected by the visitor.
-          if (BASEMODE !== "offline" && mapStyleRequestId === initialRequestId) applyMapStyle(true);
-        };
-        // Present the local map first. Allow two animation frames for the reveal,
-        // with a bounded fallback when local assets fail or are very slow.
-        map.once("load", function () {
-          requestAnimationFrame(function () { requestAnimationFrame(upgrade); });
-        });
-        upgradeTimer = setTimeout(upgrade, 2400);
-      }
+      createMap(offlineStyle(true), "offline");
+      applyMapStyle(true);
+      setTimeout(function(){
+        if(!splashReleased){splashMapStyleReady=true;maybeReleaseSplash();}
+      },2600);
     }
   }
 
@@ -2532,6 +2593,7 @@
     activeMapStyleMode = styleMode || "";
     activeOfflineTheme = activeMapStyleMode === "offline" ? THEME : "";
     window.RASPEHR_BASEMAP_STATE = { mode: activeMapStyleMode, transitioning: true };
+    style = prepareBasemapStyle(style, activeMapStyleMode);
     map = new maplibregl.Map({
       container: "map",
       style: style,
@@ -2543,9 +2605,9 @@
       minZoom: 1,
       maxZoom: 20,
       hash: true,
-      fadeDuration: 200,
-      maxTileCacheSize: !mobileView() && (!navigator.deviceMemory || navigator.deviceMemory >= 4) ? 384 : 256,
-      trackResize: true,
+      fadeDuration: 0,
+      maxTileCacheSize: !mobileView() && (!navigator.deviceMemory || navigator.deviceMemory >= 4) ? 512 : 256,
+      trackResize: !window.ResizeObserver,
       attributionControl: { compact: true },
       customAttribution: "© OpenStreetMap contributors; Terrae"
     });
@@ -2555,8 +2617,16 @@
       if (mapResizeObserver) mapResizeObserver.disconnect();
       var mapContainer = map.getContainer();
       if (window.ResizeObserver && mapContainer) {
+        var resizeFrame = 0, lastWidth = 0, lastHeight = 0;
         mapResizeObserver = new window.ResizeObserver(function () {
-          if (map) { try { map.resize(); maintainWorldCoverage(); } catch (e) {} }
+          if (resizeFrame) return;
+          resizeFrame = requestAnimationFrame(function () {
+            resizeFrame = 0;
+            var w=mapContainer.clientWidth,h=mapContainer.clientHeight;
+            if (!map || !w || !h || (w===lastWidth && h===lastHeight)) return;
+            lastWidth=w; lastHeight=h;
+            try { map.resize(); maintainWorldCoverage(); } catch (e) {}
+          });
         });
         mapResizeObserver.observe(mapContainer);
       }
@@ -2580,17 +2650,20 @@
       window.RASPEHR_BASEMAP_STATE = { mode: activeMapStyleMode, transitioning: false };
       firstMapLoaded = true;
       try { map.resize(); maintainWorldCoverage(); } catch (e) {}
-      // Release the opening splash only once the base map style AND the default-enabled
-      // layers' data have both arrived (see maybeReleaseSplash above); the style finishing
-      // on its own does not mean the user has anything populated to look at yet.
-      splashMapStyleReady = true;
-      maybeReleaseSplash();
-      $("#mapStatus").style.display = "none";
+      // Release the splash as soon as the real base map is usable; data arrives progressively.
+      if (!suppressCountryInteractionBootstrap || activeMapStyleMode === "online" || BASEMODE === "offline") {
+        splashMapStyleReady = true;
+        maybeReleaseSplash();
+      }
+      if (splashMapStyleReady && $("#mapStatus")) $("#mapStatus").style.display = "none";
       ensureCountryInteractionLayers();
       bindCountryCanvasExit();
       bindMarkerHoverEvents();
       renderMarkers();
-      loadCountryLabels().then(function (d) { if (d) buildLabels(); });
+      // Enrich countries off the critical rendering path.
+      var loadLabelsLater = function () { loadCountryLabels(); };
+      if (window.requestIdleCallback) requestIdleCallback(loadLabelsLater,{timeout:5000});
+      else setTimeout(loadLabelsLater,1500);
       buildCityLabels();
       if (window.performance && performance.mark) performance.mark("keyban-map-load");
     });
@@ -2598,10 +2671,18 @@
     // Install local country interaction layers then, instead of waiting for isStyleLoaded() (idle).
     map.on("style.load", function () {
       var generation = mapStyleGeneration;
+      // The cold-start placeholder has no data. Do not initialize costly marker
+      // layers twice; the actual online or fallback style owns the first overlay.
+      if (activeMapStyleMode === "offline" && BASEMODE === "online" && suppressCountryInteractionBootstrap) {
+        applyBasemapPalette();
+        return;
+      }
       mapStyleTransitionPending = false;
       window.RASPEHR_BASEMAP_STATE = { mode: activeMapStyleMode, transitioning: false };
       if (mapStyleWatchdogTimer) { clearTimeout(mapStyleWatchdogTimer); mapStyleWatchdogTimer = 0; }
       countryFeatureStateNeedsSync = true;
+      applyBasemapPalette();
+      applyBasemapLabelLanguage();
       ensureCountryInteractionLayers(true);
       // Marker image decoding is asynchronous; publish the current snapshot
       // after the complete set of symbol/cluster layers is present.
@@ -2613,20 +2694,40 @@
         } else scheduleMapOverlayRepair(250);
       }).catch(function () { scheduleMapOverlayRepair(400); });
       var status = $("#mapStatus");
-      if (status && firstMapLoaded) status.style.display = "none";
+      if (status && firstMapLoaded && splashReleased) status.style.display = "none";
+      setTimeout(function () {
+        if (generation !== mapStyleGeneration || splashReleased) return;
+        // Reveal the working shell even on a very slow tile server; the
+        // existing map status remains until a real load/idle signal.
+        splashMapStyleReady = true;
+        maybeReleaseSplash();
+      }, 1800);
     });
     // styledata can fire repeatedly before a style is usable; never build
     // interaction layers against it. The style.load + idle hooks own recovery.
     map.on("idle", function () {
       hideMapStyleVeil();
-      prewarmAlternateMapStyle();
-      if (!mapStyleTransitionPending && map.getStyle() &&
+      if (activeMapStyleMode === "online" || BASEMODE === "offline") {
+        splashMapStyleReady = true;
+        maybeReleaseSplash();
+        var status = $("#mapStatus");
+        if(status) status.style.display = "none";
+      }
+      if (!mapStyleTransitionPending && !(activeMapStyleMode === "offline" && BASEMODE === "online" && suppressCountryInteractionBootstrap) && map.getStyle() &&
           (!markerOverlayIsComplete() ||
-           (!map.getLayer(COUNTRY_HIT_LAYER) && !map.getLayer("country-fill")))) {
+           (!suppressCountryInteractionBootstrap && !map.getLayer(COUNTRY_HIT_LAYER) && !map.getLayer("country-fill")))) {
         scheduleMapOverlayRepair(0);
       }
     });
     map.on("sourcedata", function (e) {
+      if (e && e.sourceDataType === "content" && activeMapStyleMode === "online" &&
+          basemapSourceIds.indexOf(e.sourceId)!==-1 && e.tile) {
+        if (!e.tile.state || e.tile.state==="loaded") lastOnlineTileAt=Date.now();
+        splashMapStyleReady = true;
+        maybeReleaseSplash();
+        var status = $("#mapStatus");
+        if(status) status.style.display = "none";
+      }
       if (e && e.isSourceLoaded && (e.sourceId === COUNTRY_OVERLAY_SOURCE || e.sourceId === "countries")) {
         syncCountryFeatureStates();
       }
@@ -2637,6 +2738,7 @@
       if (!mapStyleTransitionPending && e && typeof e.id === "string" &&
           /^(orbita-pin-|orbita-personal-|orbita-cluster-label-)/.test(e.id)) scheduleMapOverlayRepair(120);
     });
+    map.on("render", function () { try { paintMissingMarkers(); } catch(e) { clearMarkerBridge(); } });
     map.on("click", handleCountryMapClick);
     map.on("movestart", clearMapInteractionHover); // never leave a tooltip behind during a camera flight/pan
     var rafZoom = null;
@@ -2670,10 +2772,12 @@
       // in one burst, the basemap can be entirely blank despite style.load.
       var now = Date.now();
       if (BASEMODE !== "offline" && activeMapStyleMode === "online" &&
+          (!e || !e.sourceId || (basemapSourceIds.indexOf(e.sourceId) !== -1)) &&
           /fetch|network|timeout|http|tile|403|404|429|503/i.test(message)) {
         tileErrorBurst = (now - tileErrorLastAt > 12000) ? 1 : tileErrorBurst + 1;
         tileErrorLastAt = now;
-        if (tileErrorBurst >= 10) {
+        if (tileErrorBurst >= 10 && (!lastOnlineTileAt || now-lastOnlineTileAt > 20000) &&
+            (!map.isMoving || !map.isMoving())) {
           tileErrorBurst = 0;
           console.warn("map tiles repeatedly unavailable; using local map fallback");
           useOfflineStyleFallback();
@@ -2988,14 +3092,14 @@
       if (!filters.recovery) return pts.map(function (p) { return { pts: [p] }; });
       // Only the opt-in layer gets a shared selector when it overlaps an existing place.
       // Never displace individual coordinates or alter the old clustering when the layer is off.
-      var used = {}, shared = [];
+      var used = {}, shared = [], projected = pts.map(function(p){return map.project([p.o.lon,p.o.lat]);});
       pts.forEach(function (p, i) {
         if (p.cat !== "recovery" || used[i]) return;
-        var origin = map.project([p.o.lon, p.o.lat]), group = { pts: [p] };
+        var origin = projected[i], group = { pts: [p] };
         used[i] = true;
         pts.forEach(function (other, j) {
           if (used[j]) return;
-          var point = map.project([other.o.lon, other.o.lat]);
+          var point = projected[j];
           var dx = point.x - origin.x, dy = point.y - origin.y;
           if (dx * dx + dy * dy < 22 * 22) { used[j] = true; group.pts.push(other); }
         });
@@ -3233,21 +3337,29 @@
       });
     }
     return markerImagePromises[id].then(function (image) {
+      if (image) decodedMarkerImages[id] = image;
       if (!image || !map || generation !== mapStyleGeneration || mapStyleTransitionPending) return;
       try { if (!map.hasImage(id)) map.addImage(id, image, { pixelRatio: 2 }); }
       catch (e) { console.warn("marker image install:", id, e && e.message || e); }
     });
   }
+  function requiredMarkerImageIds() {
+    var ids = Object.create(null);
+    Object.keys(MARKER_IMAGES).forEach(function(k){ids[MARKER_IMAGES[k]]=true;});
+    markerFeatureCollection.features.forEach(function(feature){
+      var p=feature.properties||{};
+      if(p.markerType==="point" && p.iconImage)ids[p.iconImage]=true;
+    });
+    return Object.keys(ids);
+  }
   function ensureMarkerImages(generation) {
-    var staticJobs = markerImageSvgSpecs().map(function (spec) { return addMarkerImage(spec[0], markerSvgWithShadow(spec[1]), generation); });
+    var required=requiredMarkerImageIds(), wanted=new Set(required);
+    var staticJobs=markerImageSvgSpecs().filter(function(spec){return wanted.has(spec[0]) && !map.hasImage(spec[0]);})
+      .map(function(spec){return addMarkerImage(spec[0],markerSvgWithShadow(spec[1]),generation);});
     return Promise.all(staticJobs).then(function () {
       if (generation !== mapStyleGeneration || mapStyleTransitionPending || !map) return false;
-      var allPresent = Object.keys(MARKER_IMAGES).map(function (key) { return MARKER_IMAGES[key]; })
-        .concat(verifiedEntityPinNames()).every(function (id) {
-          try { return !!map.hasImage(id); } catch (e) { return false; }
-        });
-      if (!allPresent) return false;
-      // Count labels are tiny and local: register them before publishing the clusters.
+      var allPresent=required.every(function(id){try{return !!map.hasImage(id);}catch(e){return false;}});
+      if(!allPresent)return false;
       ensureCurrentClusterLabelImages();
       return true;
     });
@@ -3409,8 +3521,9 @@
     var generation = mapStyleGeneration;
     var job = ensureMarkerImages(generation).then(function (imagesReady) {
       if (!imagesReady || !map || generation !== mapStyleGeneration || mapStyleTransitionPending || !map.getStyle()) return false;
+      if(requiredMarkerImageIds().some(function(id){return !map.hasImage(id);})) return false;
       if (!map.getSource(MARKER_SOURCE)) {
-        map.addSource(MARKER_SOURCE, { type: "geojson", data: markerFeatureCollection, promoteId: "markerKey", maxzoom: 20 });
+        map.addSource(MARKER_SOURCE, { type: "geojson", data: markerFeatureCollection, promoteId: "markerKey", maxzoom: 12, buffer: 128, tolerance: 0 });
         var createdSource = map.getSource(MARKER_SOURCE);
         if (createdSource) publishedMarkerSnapshots.set(createdSource, markerFeatureCollection);
       }
@@ -3451,6 +3564,71 @@
     });
     markerLayerEnsurePromise = job;
     return job;
+  }
+  // Temporary screen-space safety net for the native point tiles. Only paint
+  // markers missing from the current WebGL frame while its marker source is
+  // rebuilding. No extra network requests, DOM pins, or hit-test targets.
+  var decodedMarkerImages = Object.create(null), markerBridgeCanvas = null, markerBridgeActive = false;
+  function clearMarkerBridge() {
+    if (markerBridgeCanvas && markerBridgeActive) {
+      markerBridgeCanvas.style.display = "none";
+      markerBridgeActive = false;
+    }
+  }
+  function paintMissingMarkers() {
+    if (!map || mapStyleTransitionPending || !map.getSource(MARKER_SOURCE) ||
+        !map.getLayer(MARKER_POINT_LAYER) || !map.isSourceLoaded ||
+        (map.getLayoutProperty && map.getLayoutProperty(MARKER_POINT_LAYER,"visibility")==="none")) {
+      clearMarkerBridge(); return;
+    }
+    // Query only during marker-source loading, never for ordinary settled frames.
+    if (map.isSourceLoaded(MARKER_SOURCE)) { clearMarkerBridge(); return; }
+    var features = markerFeatureCollection.features;
+    if (!features.length) { clearMarkerBridge(); return; }
+    var container = map.getCanvasContainer(), w=container.clientWidth, h=container.clientHeight;
+    if (!w || !h) { clearMarkerBridge(); return; }
+    var visible = Object.create(null);
+    try {
+      map.queryRenderedFeatures([[0,0],[w,h]],{layers:[MARKER_POINT_LAYER,MARKER_CLUSTER_CIRCLE_LAYER]})
+        .forEach(function(f){if(f.properties)visible[f.properties.markerKey]=true;});
+    } catch(e) { clearMarkerBridge(); return; }
+    var missing=[];
+    features.forEach(function(f){
+      var p=f.properties;
+      if(visible[p.markerKey])return;
+      var xy=map.project(f.geometry.coordinates);
+      if(xy.x>=-40 && xy.x<=w+40 && xy.y>=-40 && xy.y<=h+40) missing.push([p,xy]);
+    });
+    if (!missing.length) { clearMarkerBridge(); return; }
+    if (!markerBridgeCanvas) {
+      markerBridgeCanvas=document.createElement("canvas");
+      markerBridgeCanvas.setAttribute("aria-hidden","true");
+      markerBridgeCanvas.className="keyban-marker-bridge";
+      container.appendChild(markerBridgeCanvas);
+    }
+    var canvas=markerBridgeCanvas, dpr=Math.min(window.devicePixelRatio||1,2);
+    if(canvas.width!==Math.round(w*dpr)||canvas.height!==Math.round(h*dpr)){
+      canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);
+    }
+    var ctx=canvas.getContext("2d"); if(!ctx)return;
+    ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);
+    missing.forEach(function(pair){
+      var p=pair[0], xy=pair[1];
+      if(p.markerType==="cluster"){
+        ctx.beginPath();ctx.arc(xy.x,xy.y,p.clusterHaloRadius,0,Math.PI*2);
+        ctx.globalAlpha=.26;ctx.fillStyle=p.clusterColor;ctx.fill();ctx.globalAlpha=1;
+        ctx.beginPath();ctx.arc(xy.x,xy.y,p.clusterRadius,0,Math.PI*2);ctx.fill();
+        ctx.strokeStyle="rgba(255,255,255,.72)";ctx.lineWidth=p.clusterStrokeWidth;ctx.stroke();
+        ctx.fillStyle="#08131f";ctx.font="700 11.5px Arial,sans-serif";ctx.textAlign="center";ctx.textBaseline="middle";
+        ctx.fillText(p.clusterLabelText,xy.x,xy.y);
+      }else{
+        var img=decodedMarkerImages[p.iconImage];
+        if(!img)return;
+        var iw=img.naturalWidth*p.iconScale/2, ih=img.naturalHeight*p.iconScale/2;
+        ctx.drawImage(img,xy.x-iw/2,xy.y-ih,iw,ih);
+      }
+    });
+    canvas.style.display="block";markerBridgeActive=true;
   }
   function markerFeature(p, sc) {
     var key = markerPointKey(p), lon = Number(p.o.lon), lat = Number(p.o.lat);
@@ -3581,43 +3759,50 @@
   var clusterZoomBound = false;
   function scheduleMarkerZoomRefresh(finalUpdate) {
     if (!map) return;
-    if (markerZoomRefreshTimer) { clearTimeout(markerZoomRefreshTimer); markerZoomRefreshTimer = 0; }
-    if (finalUpdate) {
-      // Exactly one final, up-to-date clustering result after camera settles.
+    // Keep the last complete snapshot during motion. Do not feed stale,
+    // overlapping GeoJSON rebuilds into the tile worker during fast zoom.
+    if (!finalUpdate) return;
+    if (markerZoomRefreshTimer) clearTimeout(markerZoomRefreshTimer);
+    var z=map.getZoom();
+    if (!filters.recovery && z>=4 && lastMarkerZoom>=4 && (z>=5)===(lastMarkerZoom>=5)) return;
+    markerZoomRefreshTimer=setTimeout(function(){
+      markerZoomRefreshTimer=0;
+      if (map && map.isZooming && map.isZooming()) return;
       renderMarkers();
-      return;
-    }
-    // Desktop wheel/trackpad bursts keep the previous snapshot until zoomend.
-    // Preserve the existing intermediate update behavior on phones.
-    if (!mobileView()) return;
-    markerZoomRefreshTimer = setTimeout(function () {
-      markerZoomRefreshTimer = 0;
-      renderMarkers();
-    }, markerZoomRefreshInterval);
+    },0);
   }
   function publishMarkerFeatureCollection() {
-    if (!map || mapStyleTransitionPending) return;
+    if (!map || mapStyleTransitionPending || (activeMapStyleMode === "offline" && BASEMODE === "online" && suppressCountryInteractionBootstrap)) return;
     var source = map.getSource(MARKER_SOURCE);
     if (source && source.setData) {
       // A source can exist while remote style tiles are still loading. Do not gate marker updates
       // on isStyleLoaded(): zoom/filter changes must reach the GeoJSON worker as soon as possible.
       // MapLibre keeps the current rendered tile until the replacement has been prepared.
+      var missingImage = requiredMarkerImageIds().some(function(id){return !map.hasImage(id);});
+      if (missingImage) {
+        var generation=mapStyleGeneration, snapshot=markerFeatureCollection;
+        ensureMarkerImages(generation).then(function(ready){
+          if(!map || generation!==mapStyleGeneration || mapStyleTransitionPending)return;
+          if(ready || snapshot!==markerFeatureCollection)publishMarkerFeatureCollection();
+          else scheduleMapOverlayRepair(150);
+        }).catch(function(){scheduleMapOverlayRepair(150);});
+        return;
+      }
       ensureCurrentClusterLabelImages();
       try { publishMarkerSnapshot(source); } catch (e) {}
       return;
     }
     ensureMarkerLayers(false).then(function (ready) {
       if (!ready || !map) return;
-      ensureCurrentClusterLabelImages();
-      var latestSource = map.getSource(MARKER_SOURCE);
-      publishMarkerSnapshot(latestSource);
+      publishMarkerFeatureCollection();
     }).catch(function () {});
   }
   function renderMarkers(force) {
     if (!map) return;
+    lastMarkerZoom = map.getZoom();
     var sc = pinScale(), groups = clusterPoints(filteredPoints());
     var sig = LANG + "|" + sc + "|" + groups.map(function (g) {
-      return g.pts.map(function (p) { return markerPointKey(p) + ":" + (p.o.status || ""); }).join(";");
+      return g.pts.map(function (p) { return markerPointKey(p) + ":" + (p.o.status || "") + ":" + p.o.lon + "," + p.o.lat + ":" + name(p.o); }).join(";");
     }).join("|");
     if (!force && sig === lastMarkerSig) {
       var currentMarkerSource = map.getSource(MARKER_SOURCE);
@@ -3627,7 +3812,7 @@
         if (publishedMarkerSnapshots.get(currentMarkerSource) !== markerFeatureCollection) publishMarkerFeatureCollection();
         return;
       }
-      ensureMarkerLayers(true);
+      if (!suppressCountryInteractionBootstrap || activeMapStyleMode === "online") ensureMarkerLayers(true);
       return;
     }
     lastMarkerSig = sig;
@@ -12588,28 +12773,17 @@
     });
     Promise.all(initialMapLoads).then(function () {
       splashInitialLayersReady = true;
+      if (window.performance && performance.mark) performance.mark("keyban-initial-data-ready");
       maybeReleaseSplash();
-      var idle = window.requestIdleCallback || function (fn) { return setTimeout(fn, 900); };
-      idle(function () { loadNextLaunch(); loadSiteUpcomingData(); }, { timeout: 2500 });
-      // Opening a dossier for a map pin that only carries a lightweight summary
-      // (__orbita_fast_summary) has to wait on its whole category file (hundreds of KB
-      // to ~2MB) before the full profile can render. The map itself only ever needed the
-      // small *_map.json summaries, so that full data has not been fetched yet at this
-      // point. Warm it in the background, one category at a time and only while the
-      // browser is otherwise idle, so a dossier click later in the session resolves from
-      // the already-completed fetch instead of starting a multi-hundred-KB download then.
-      var saveData = navigator.connection && navigator.connection.saveData;
-      if (!saveData) {
-        var prefetchQueue = COMPANY_CATEGORY_KEYS.slice();
-        var prefetchNext = function () {
-          if (!prefetchQueue.length || window.RASPEHR_PROFILE_EMBEDDED) return;
-          var nextCategory = prefetchQueue.shift();
-          loadCompanyCategory(nextCategory, true).then(function () {
-            idle(prefetchNext, { timeout: 4000 });
-          });
-        };
-        idle(prefetchNext, { timeout: 4000 });
-      }
+      // Dossiers and other categories retain their existing on-demand loaders.
+      // Do not download all full categories while the user is using the map.
+      var backgroundAttempts=0;
+      var launchBackground = function () {
+        if (map && (!splashReleased || (map.isMoving && map.isMoving())) && ++backgroundAttempts<20) { setTimeout(launchBackground, 1500); return; }
+        var idle = window.requestIdleCallback || function (fn) { return setTimeout(fn, 900); };
+        idle(function () { loadNextLaunch(); loadSiteUpcomingData(); }, { timeout: 5000 });
+      };
+      setTimeout(launchBackground, 1500);
     });
   } else {
     // The dossier iframe renders the *same* original profiles and media, but
