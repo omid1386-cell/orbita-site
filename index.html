@@ -197,9 +197,13 @@
   window.ORBITA_REPORT_API_URL = "https://orbita-report-api.onrender.com/api/report";
 
 </script>
-  <link rel="stylesheet" href="assets/css/raspehr-dossier-expand-step1.css?v=step7-20261214">
-  <link rel="stylesheet" href="assets/css/raspehr-wayback-stage5.css?v=step7-20261214">
-  <link rel="stylesheet" href="assets/css/raspehr-satellite-handoff-step6.css?v=step7-20261214">
+  <!-- Perf fix: these three style the dossier action rail, the satellite wayback toggle panel,
+       and the satellite-handoff return bar — all panels opened later by the user, never part of
+       the first-paint map shell. Deferred with the same media="print" swap used for the other
+       ~13 non-critical stylesheets above, so first paint no longer blocks on these requests. -->
+  <link rel="stylesheet" href="assets/css/raspehr-dossier-expand-step1.css?v=step7-20261214" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="assets/css/raspehr-wayback-stage5.css?v=step7-20261214" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="assets/css/raspehr-satellite-handoff-step6.css?v=step7-20261214" media="print" onload="this.media='all'">
 </head>
 <body>
 
@@ -335,6 +339,7 @@
 <!-- ============ MAP VIEW ============ -->
 <main id="view-map" class="view active">
   <div id="map"></div>
+  <div id="mapStyleVeil" aria-hidden="true"><div class="map-style-veil-spin"></div></div>
   <div class="raspehr-stage5-dock" id="raspehrStage5Dock">
     <button id="raspehrStage5Toggle" type="button" aria-pressed="false" aria-controls="raspehr3dOverlay" aria-label="نمای سه‌بعدی زمین" title="بازکردن نمای سه‌بعدی کی‌بان"><svg viewBox="0 0 32 32" width="24" height="24" aria-hidden="true" focusable="false"><defs><linearGradient id="rs3dOrb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8f8ff"/><stop offset="1" stop-color="#55d1e7"/></linearGradient></defs><circle cx="16" cy="16" r="12.5" stroke="url(#rs3dOrb)" stroke-width="1.9" fill="none"/><ellipse cx="16" cy="16" rx="5.6" ry="12.5" stroke="url(#rs3dOrb)" stroke-width="1.45" fill="none"/><path d="M4 16h24M6.6 10h18.8M6.6 22h18.8" stroke="url(#rs3dOrb)" stroke-width="1.3" fill="none"/></svg><span class="rs3d-dock-label" data-rsnav-fa="نمای سه‌بعدی" data-rsnav-en="3D Earth" data-rsnav-ar="عرض ثلاثي الأبعاد">نمای سه‌بعدی</span><span class="rs3d-dock-chevron" aria-hidden="true">↗</span></button>
     <span id="raspehrStage5Status" role="status" aria-live="polite" hidden></span>

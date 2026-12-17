@@ -1512,7 +1512,7 @@
       var lbl = sc.querySelector(".lb");
       if (lbl) lbl.textContent = t("style_" + MAP_STYLE);
     }
-    if (map) applyMapStyle();
+    if (map) { showMapStyleVeil(); applyMapStyle(); }
   }
   on("#themeBtn", "click", cycleMapStyle);
   // Map is the only top-level view. Retain its tab for accessible map navigation.
@@ -1907,8 +1907,8 @@
     } catch (e) {}
     return null;
   }
-  function fetchOnlineStyle() {
-    var url = onlineStyleUrl();
+  function fetchOnlineStyle(urlOverride) {
+    var url = urlOverride || onlineStyleUrl();
     var cacheKey = LANG + "|" + url;
     if (STYLE_CACHE[cacheKey]) {
       try { return Promise.resolve(JSON.parse(JSON.stringify(STYLE_CACHE[cacheKey]))); }
@@ -1931,6 +1931,27 @@
       try { localStorage.setItem(lsKey, JSON.stringify({ ts: Date.now(), style: localized })); } catch (e) {}
       return localized;
     }).catch(function () { return null; });
+  }
+  // PERF FIX: once the visible map has settled, quietly warm the browser's HTTP cache for the
+  // *other* basemap style (its style JSON, already cached via fetchOnlineStyle's own 7-day
+  // localStorage cache, plus its sprite sheet) during idle time. This does not touch the live
+  // map or risk any overlay state; it only shortens the real network cost of a later explicit
+  // style toggle (the loading veil above covers whatever wait remains either way).
+  var alternatePrewarmDone = false;
+  function prewarmAlternateMapStyle() {
+    if (alternatePrewarmDone || BASEMODE === "offline") return;
+    alternatePrewarmDone = true;
+    var alternateUrl = MAP_STYLE === "sunny" ? ONLINE_DARK_URL : ONLINE_SUNNY_URL;
+    var run = function () {
+      fetchOnlineStyle(alternateUrl).then(function (style) {
+        if (!style || !style.sprite) return;
+        var dpr = (window.devicePixelRatio || 1) >= 1.5 ? "@2x" : "";
+        [style.sprite + dpr + ".json", style.sprite + dpr + ".png"].forEach(function (url) {
+          try { fetch(url, { mode: "cors", priority: "low" }).catch(function () {}); } catch (e) {}
+        });
+      }).catch(function () {});
+    };
+    if (window.requestIdleCallback) requestIdleCallback(run, { timeout: 4000 }); else setTimeout(run, 2500);
   }
   // Verify the WHOLE marker overlay, including icon images and all cluster/hover layers.
   // Partial style reloads formerly passed the "point layer exists" test while icons were invisible.
@@ -1995,6 +2016,26 @@
       console.warn("map overlay refresh:", e && e.message || e);
     }
     scheduleMapOverlayRepair(280);
+  }
+  // PERF FIX: map.setStyle({diff:false}) (see installMapStyle) tears the whole basemap down
+  // before the replacement style's tiles/sprite/glyphs have arrived over the network, which
+  // otherwise leaves the user staring at an empty/black map for up to a few seconds on every
+  // explicit style/basemap switch. This veil covers only the map pane with a calm loading
+  // state instead, and is cleared once the new style's content has actually settled (map
+  // "idle") or by the existing style watchdog if something goes wrong.
+  var mapStyleVeilTimer = 0;
+  function showMapStyleVeil() {
+    var veil = document.getElementById("mapStyleVeil");
+    if (!veil) return;
+    if (mapStyleVeilTimer) { clearTimeout(mapStyleVeilTimer); mapStyleVeilTimer = 0; }
+    veil.classList.add("is-active");
+    // Safety net: never leave the veil up indefinitely if a style/idle event never arrives.
+    mapStyleVeilTimer = setTimeout(hideMapStyleVeil, 7000);
+  }
+  function hideMapStyleVeil() {
+    if (mapStyleVeilTimer) { clearTimeout(mapStyleVeilTimer); mapStyleVeilTimer = 0; }
+    var veil = document.getElementById("mapStyleVeil");
+    if (veil) veil.classList.remove("is-active");
   }
   function startMapStyleWatchdog(generation) {
     if (mapStyleWatchdogTimer) clearTimeout(mapStyleWatchdogTimer);
@@ -2502,7 +2543,7 @@
       minZoom: 1,
       maxZoom: 20,
       hash: true,
-      fadeDuration: 0,
+      fadeDuration: 200,
       maxTileCacheSize: !mobileView() && (!navigator.deviceMemory || navigator.deviceMemory >= 4) ? 384 : 256,
       trackResize: true,
       attributionControl: { compact: true },
@@ -2577,6 +2618,8 @@
     // styledata can fire repeatedly before a style is usable; never build
     // interaction layers against it. The style.load + idle hooks own recovery.
     map.on("idle", function () {
+      hideMapStyleVeil();
+      prewarmAlternateMapStyle();
       if (!mapStyleTransitionPending && map.getStyle() &&
           (!markerOverlayIsComplete() ||
            (!map.getLayer(COUNTRY_HIT_LAYER) && !map.getLayer("country-fill")))) {
@@ -2667,7 +2710,7 @@
     BASEMODE = BASEMODE === "offline" ? "online" : "offline";
     localStorage.setItem("orbita_base", BASEMODE);
     var bb = $("#baseBtn"); if (bb) bb.querySelector("span").textContent = t(BASEMODE === "offline" ? "base_offline" : "base_online");
-    if (map) applyMapStyle();
+    if (map) { showMapStyleVeil(); applyMapStyle(); }
   });
 
   function companyCategories(company) {
