@@ -18,7 +18,7 @@ let count=0;function check(v,msg){assert.ok(v,msg);count++;console.log('PASS',ms
  const navigator={connection:{saveData:true}};
  const document={baseURI:'https://test.invalid/',querySelector:()=>container,createElement:mk};
  const $=()=>({style:{}});
- let THEME='navy',MAP_STYLE='dark',LANG='fa',BASEMODE='online',activeMapStyleMode='online',activeOfflineTheme='',mapStyleTransitionPending=false,mapStyleRequestId=0,
+ let THEME='navy',MAP_STYLE='dark',LANG='fa',BASEMODE='online',activeMapStyleMode='online',activeOfflineTheme='',mapStyleTransitionPending=false,mapStyleRequestId=0,automaticBasemapFallback=false,
  countryGeoJsonData=null,suppressCountryInteractionBootstrap=false,mapStyleVeilTimer=0,mapStyleWatchdogTimer=0,lastOnlineTileAt=0,splashReleased=false,splashMapStyleReady=false,splashInitialLayersReady=true,splashDataGraceTimer=0,splashDataGraceExpired=false,released=0;
  let styleCalls=0,installed=[],requests=[],renders=0,markerZoomRefreshTimer=0,lastMarkerZoom=4.5,filters={recovery:false},z=4.5,moving=false,zooming=false;
  let layerIds=new Set(['points','clusters']),sourceReady=false,visible=[],tileReady=false,sourceExists=true,markerFeatureCollection={features:[]};
@@ -30,6 +30,7 @@ let count=0;function check(v,msg){assert.ok(v,msg);count++;console.log('PASS',ms
   sunny:{version:8,sources:{sunny:{type:'vector',url:'https://sunny.invalid/tile'}},layers:[{id:'s',type:'fill',source:'sunny',paint:{'fill-color':'#fff'}}]}};
  const fetch=async u=>{requests.push(u);await new Promise(r=>setTimeout(r,5));return {ok:true,json:async()=>JSON.parse(JSON.stringify(styles[u.includes('carto')?'dark':'sunny']))};};
  const cacheCountryGeoJsonInBackground=()=>new Promise(()=>{}),useOfflineStyleFallback=()=>{throw Error('unexpected fallback')},scheduleMapOverlayRepair=()=>{},offlineStyle=()=>({}),hideMapStyleVeil=()=>{mapStyleVeilTimer=0;};
+ const onBasemapRendered=()=>{};
  const installMapStyle=(st,mode,u)=>{installed.push(u);styleCalls++;},captureBeforeStyleSwitch=(r,cb)=>cb(),renderMarkers=()=>{renders++;lastMarkerZoom=z;};
  await eval('(async()=>{'+theme+apply+zoom+marker+tileGate+`
  check(onlineStyleUrl().includes('dark-matter-gl-style'),'Original CARTO Dark Matter URL');
@@ -73,7 +74,7 @@ let count=0;function check(v,msg){assert.ok(v,msg);count++;console.log('PASS',ms
  win.RASPEHR_READY('map-usable');advance(2601);check(hidden,'Slow but ready map immediately transitions');
  // Early ready separately, minimum elapsed 1650 ms
  ts=0;queue=[];hidden=false;vm.runInNewContext(splash,ctx);win.RASPEHR_READY('map-usable');advance(1649);check(!hidden,'Minimum brand time honored');advance(1650);check(hidden,'Ready plus minimum time reveals');
- check(html.includes('20261217-keyban-perf4')&&html.includes('carto_dark'),'HTML preload follows selected provider');
+ check(html.includes('20261217-keyban-perf5')&&html.includes('carto_dark'),'HTML preload follows selected provider');
  check(!source.includes('darkBasemapColor')&&!source.includes('darkPaintValue'),'Artificial dark transformation removed');
  check(css.includes('.rs-tour-choice small')&&css.includes('.stage-panel')&&css.includes('font-display:block'),'3D targeted contrast and early font behavior present');
  const lum=hex=>{const rgb=hex.match(/../g).map(x=>parseInt(x,16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);return .2126*rgb[0]+.7152*rgb[1]+.0722*rgb[2];};

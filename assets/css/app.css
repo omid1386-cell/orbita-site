@@ -2042,3 +2042,8 @@ html[lang="fa"] .topbar .logo b, html[lang="ar"] .topbar .logo b{letter-spacing:
 /* Do not briefly expose the veil's plain background after clearing its
    snapshot. A fully rendered provider frame replaces it atomically. */
 #mapStyleVeil:not(.is-active){transition:none!important}
+
+/* Perf5: only present when original basemap has actually failed. */
+#keybanBasemapRecovery{position:absolute;top:8px;left:8px;z-index:4;max-width:calc(100% - 16px);padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel-solid);color:var(--text);font:inherit;font-size:12px;box-shadow:var(--shadow);cursor:pointer}
+#keybanBasemapRecovery:disabled{cursor:default}
+@media(max-width:820px){#keybanBasemapRecovery{top:auto;bottom:calc(var(--keyban-control-bottom, 76px) + 10px);left:8px;max-width:70%}}
