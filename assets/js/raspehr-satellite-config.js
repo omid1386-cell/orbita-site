@@ -9,7 +9,7 @@
 window.RASPEHR_SATELLITE_CONFIG = Object.assign({
   enabled: true,
   provider: "esri",
-  apiKey: "AAPTaCW4hxeNLiPTwU7-xBaR2_Q..EnYu2RiSCRewMMqIVaw8ukkP0dz8o3-VVieZ2Oeizuw6Bu4KS4UiUapDaxBJ763iMbcUKDpLywL04T_JpysZunXa8XLsovto58VzG-VVpxyihaCtd1NWqoNORnXu2hSYv34co4e4LFEI27lbrSrc51suIWY7-VOXkHbxqSbGi40wNH_mAh-3Y-Hi32kMo1Y112uSKyS7nv_4P5gj-i6bFYT1M5RKy8UQFq6lmEwo4JhaZ5_j9f0cuZm7AU6HAT1_WJ1eFVCu", // Add a referrer-restricted ArcGIS Location Platform API key.
+  apiKey: "AAPTaXRXDth3R7OjSLSnWQHAcGw..6Myv1DsL2zdkmXBNml2ZqBoarzc82mWpRhdezhUjLR4cllKQmMhY8qmL8iFk4W9OW55UpLju4tvjZovNbUsfBZ6JnOY_1UcYumpvqrNLCKElnWU9f22Ihbd9uYETsKMMmbwoI7d6WHwoP8Vfm6LEj0ZvkU-eLsxgioDCs1EP1POYiDPj8W4VITKwRXT2mDCgqUeSdSH9cZ27DscqNIZ42sx6GyT_mqyVnwx-DsTrKf6ll-PHS8Md0j4dGJ2TAT1_WJ1eFVCu", // Add a referrer-restricted ArcGIS Location Platform API key.
   minZoom: 5.5,
   maxZoom: 20,
   showLabels: true,
