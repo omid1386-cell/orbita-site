@@ -121,8 +121,13 @@ app.get("/api/satellite/:layer/:z/:x/:y.png", async (req, res) => {
     const tileRes = await fetch(url, { headers: { Authorization: `Bearer ${token}` } });
     if (!tileRes.ok) {
       const text = await tileRes.text().catch(() => "");
-      console.warn("[satellite-proxy] upstream error", tileRes.status, text.slice(0, 300));
-      return res.status(502).json({ error: "upstream tile request failed", status: tileRes.status });
+      // Pull out the actual <ows:ExceptionText>...</ows:ExceptionText> if present,
+      // since the fixed XML boilerplate around it is ~250 chars on its own and was
+      // previously pushing the useful part out of a short slice().
+      var reasonMatch = /<ows:ExceptionText>([\s\S]*?)<\/ows:ExceptionText>/i.exec(text);
+      var reason = reasonMatch ? reasonMatch[1].trim() : text.slice(0, 500);
+      console.warn("[satellite-proxy] upstream error", tileRes.status, "url:", url, "reason:", reason);
+      return res.status(502).json({ error: "upstream tile request failed", status: tileRes.status, reason: reason, requestedUrl: url });
     }
     const buf = Buffer.from(await tileRes.arrayBuffer());
     tileCache.set(cacheKey, buf, layer === "current" ? CURRENT_LAYER_TTL : undefined);
