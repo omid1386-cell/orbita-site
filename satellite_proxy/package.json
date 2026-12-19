@@ -1,0 +1,17 @@
+{
+  "name": "raspehr-satellite-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lightweight proxy that hides the CDSE/Sentinel Hub OAuth secret and caches satellite tiles (current + 2024 + 2025 mosaics) for the RASPEHR/Keyban map.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-cache": "^5.1.2"
+  }
+}
