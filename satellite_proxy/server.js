@@ -87,7 +87,7 @@ function buildTileUrl({ layer, z, x, y }) {
     SERVICE: "WMTS",
     REQUEST: "GetTile",
     VERSION: "1.0.0",
-    LAYER: "TRUE-COLOR", // the layer name you define in the Configuration Utility
+    LAYER: "TRUE_COLOR", // matches "Natural color (true color)" layer Id in the Configuration Utility
     FORMAT: "image/png",
     TILEMATRIXSET: "PopularWebMercator256",
     TILEMATRIX: String(z),
