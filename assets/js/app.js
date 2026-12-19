@@ -2222,7 +2222,13 @@
       if(!map || requestId!==mapStyleRequestId)return;
       if(capture)try{
         var veil=document.getElementById("mapStyleVeil"), src=map.getCanvas(), dst=veil.querySelector("canvas");
-        var ratio=Math.min(1,1600/Math.max(src.width,src.height));
+        // This is only ever seen as a blurred placeholder behind the loading veil, never at
+        // full fidelity, so there is no visual reason to keep it near-native resolution. The
+        // previous 1600px cap left desktop's much larger source canvas (big viewport × high
+        // devicePixelRatio) doing a proportionally heavy drawImage/readback on every single
+        // style switch. 560px keeps the placeholder convincing while making the copy cost
+        // roughly uniform across device classes instead of scaling with screen size.
+        var ratio=Math.min(1,560/Math.max(src.width,src.height));
         dst.width=Math.max(1,Math.round(src.width*ratio));dst.height=Math.max(1,Math.round(src.height*ratio));
         var ctx=dst.getContext("2d");ctx.drawImage(src,0,0,dst.width,dst.height);
         veil.classList.add("has-frame");
@@ -2786,7 +2792,15 @@
       maxZoom: 20,
       hash: true,
       fadeDuration: 0,
-      maxTileCacheSize: !mobileView() && (!navigator.deviceMemory || navigator.deviceMemory >= 4) ? 512 : 256,
+      // Desktop viewports combined with a high devicePixelRatio (Retina/HiDPI monitors) can
+      // push the WebGL canvas to several times the physical pixel count of a phone screen,
+      // even though the CSS viewport looks "the same size" to the user. Every per-pixel cost
+      // in this file (style-switch canvas snapshot, per-frame marker/basemap scans, raw GPU
+      // compositing) scales with that physical pixel count, not with device CPU/GPU power.
+      // Capping it keeps desktop visually sharp while bringing its rendering cost back in
+      // line with mobile, where the small CSS viewport already keeps pixel counts low.
+      pixelRatio: Math.min(window.devicePixelRatio || 1, mobileView() ? 2 : 1.5),
+      maxTileCacheSize: !mobileView() && (!navigator.deviceMemory || navigator.deviceMemory >= 4) ? 384 : 256,
       trackResize: !window.ResizeObserver,
       attributionControl: { compact: true },
       customAttribution: "© OpenStreetMap contributors; Terrae"
@@ -2902,7 +2916,22 @@
       if (!mapStyleTransitionPending && e && typeof e.id === "string" &&
           /^(orbita-pin-|orbita-personal-|orbita-cluster-label-)/.test(e.id)) scheduleMapOverlayRepair(120);
     });
-    map.on("render", function () { try { paintMissingMarkers(); } catch(e) { clearMarkerBridge(); } checkRenderedBasemap(); if(espashDeployment)checkEspashRenderedBasemap(); });
+    var lastMarkerBridgeCheck = 0;
+    map.on("render", function () {
+      // paintMissingMarkers() scans the full canvas area (queryRenderedFeatures over the
+      // whole viewport) whenever the marker layer isn't fully settled yet. The "render" event
+      // can fire dozens of times per second while a style is transitioning, and that scan's
+      // cost scales with canvas pixel area — exactly the dimension where desktop screens are
+      // typically several times larger than phones. Throttling it to ~90ms keeps the visual
+      // bridge responsive (it only ever fills a brief gap) without re-running a viewport-sized
+      // scan on every single frame.
+      var now = (window.performance && performance.now) ? performance.now() : Date.now();
+      if (now - lastMarkerBridgeCheck > 90) {
+        lastMarkerBridgeCheck = now;
+        try { paintMissingMarkers(); } catch(e) { clearMarkerBridge(); }
+      }
+      checkRenderedBasemap(); if(espashDeployment)checkEspashRenderedBasemap();
+    });
     map.on("click", handleCountryMapClick);
     map.on("movestart", clearMapInteractionHover); // never leave a tooltip behind during a camera flight/pan
     var rafZoom = null;
