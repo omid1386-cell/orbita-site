@@ -1,0 +1,13 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const html=fs.readFileSync('hosting/elementor-orbita-script.html','utf8');const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];
+let parent='light',inner='light',click=0,loads=0,observe,load,store={};
+const frame={getAttribute:()=>null,set src(v){loads++;this.url=v},addEventListener:(e,f)=>load=f,contentDocument:{readyState:'loading',documentElement:{getAttribute:()=>inner},getElementById:()=>({click(){click++;inner=inner==='light'?'navy':'light'}})}};
+const root={dataset:{},querySelector:()=>frame};
+const c={document:{querySelector:()=>root,documentElement:{getAttribute:()=>parent}},localStorage:{setItem:(k,v)=>store[k]=v},MutationObserver:class{constructor(f){observe=f}observe(){}}};
+vm.runInNewContext(script,c);assert.equal(loads,1);assert.equal(store.orbita_map_style,'sunny');assert.equal(click,0);
+frame.contentDocument.readyState='complete';load();assert.equal(click,0);
+observe();assert.equal(click,0);parent='dark';observe();assert.equal(click,1);assert.equal(loads,1);
+observe();assert.equal(click,1);
+frame.contentDocument.readyState='loading';parent='light';observe();assert.equal(click,1);frame.contentDocument.readyState='complete';load();assert.equal(click,2);
+assert.equal(loads,1);vm.runInNewContext(script,c);assert.equal(loads,1);
+console.log('PASS immediate load, no initial theme reload, parent theme sync, duplicate guard, pending change replay');

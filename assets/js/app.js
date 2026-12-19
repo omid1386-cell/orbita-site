@@ -578,6 +578,19 @@
     ready("map-usable");
     prewarmAlternateMapStyle();
   }
+  // Espash is a distinct deployment. Keep the Render runtime unchanged.
+  function isEspashDeployment(){
+    return /^(?:www\.)?(?:new\.)?espash\.ir$/i.test(window.location && window.location.hostname || "");
+  }
+  var espashDeployment=isEspashDeployment(), lastEspashNativeReadinessCheck=0;
+  function checkEspashRenderedBasemap(){
+    // The existing watchdog already accepts a genuinely rendered native frame.
+    // On Espash, use that gate earlier when optional overlay sources are still busy.
+    if(!espashDeployment || !map || mapStyleTransitionPending || splashMapStyleReady || activeMapStyleMode!=="online")return;
+    if(Date.now()-lastEspashNativeReadinessCheck<150)return;
+    lastEspashNativeReadinessCheck=Date.now();
+    checkRenderedBasemap(true);
+  }
   function checkRenderedBasemap(nativeOnly){
     if(!map || mapStyleTransitionPending || (splashMapStyleReady && !mapStyleVeilTimer))return;
     if(!map.areTilesLoaded || !map.areTilesLoaded()){
@@ -2089,6 +2102,9 @@
     if(alternatePrewarmed[url] || BASEMODE!=="online" || (navigator.connection && navigator.connection.saveData))return;
     alternatePrewarmed[url]=true;
     var run=function(){
+      if(espashDeployment && map && ((map.isMoving && map.isMoving()) || (map.areTilesLoaded && !map.areTilesLoaded()))){
+        delete alternatePrewarmed[url];return;
+      }
       fetchOnlineStyle(url,true).then(function(style){
         if(!style){delete alternatePrewarmed[url];return;}
         var resources=[], sprite=style.sprite;
@@ -2104,6 +2120,7 @@
   }
   function warmProviderOnIntent(){
     if(!map||BASEMODE!=="online"||!splashMapStyleReady||mapStyleTransitionPending||(navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType||""))))return;
+    if(espashDeployment && ((map.isMoving && map.isMoving()) || (map.areTilesLoaded && !map.areTilesLoaded())))return;
     var url=MAP_STYLE==="sunny"?ONLINE_DARK_URL:ONLINE_SUNNY_URL, center=map.getCenter(), zoom=map.getZoom();
     // At most one four-tile warm-up per provider per page. Normal HTTP cache only.
     if(intentWarmed[url])return;
@@ -2114,6 +2131,7 @@
       if(!id)return;
       return loadVectorTileJSON(style.sources[id]).then(function(data){
         if(!data||onlineStyleUrl()===url||BASEMODE!=="online")return;
+        if(espashDeployment && ((map.isMoving && map.isMoving()) || (map.areTilesLoaded && !map.areTilesLoaded())))return;
         viewportTileURLs(data,center,zoom).forEach(function(res){lowFetch(res).then(function(r){if(r)return r.arrayBuffer();}).catch(function(){});});
       });
     }).catch(function(){});
@@ -2774,6 +2792,10 @@
       customAttribution: "© OpenStreetMap contributors; Terrae"
     });
     window.map = map;
+    if(espashDeployment && new URLSearchParams(location.search).get("keyban_perf")==="1"){
+      var perfScript=document.createElement("script");perfScript.src="assets/js/keyban-espash-diagnostics.js?v=20261219-1";
+      document.head.appendChild(perfScript);
+    }
     if(activeMapStyleMode==="online")startMapStyleWatchdog(mapStyleGeneration);
     // Live-preview iframes can change size without a window resize event; keep the WebGL canvas in sync.
     try {
@@ -2880,7 +2902,7 @@
       if (!mapStyleTransitionPending && e && typeof e.id === "string" &&
           /^(orbita-pin-|orbita-personal-|orbita-cluster-label-)/.test(e.id)) scheduleMapOverlayRepair(120);
     });
-    map.on("render", function () { try { paintMissingMarkers(); } catch(e) { clearMarkerBridge(); } checkRenderedBasemap(); });
+    map.on("render", function () { try { paintMissingMarkers(); } catch(e) { clearMarkerBridge(); } checkRenderedBasemap(); if(espashDeployment)checkEspashRenderedBasemap(); });
     map.on("click", handleCountryMapClick);
     map.on("movestart", clearMapInteractionHover); // never leave a tooltip behind during a camera flight/pan
     var rafZoom = null;

@@ -21,7 +21,7 @@ from pathlib import Path
 import tempfile
 import urllib.parse
 import urllib.request
-from ll2_http import fetch_json
+import urllib.error
 
 from ll2_compat import API_ROOT
 from ll2_country import country_code
@@ -30,7 +30,7 @@ from upcoming_event_contract import EventContractError, utc_datetime
 BASE = Path(__file__).resolve().parents[1]
 DATA = BASE / 'data' / 'upcoming_global.json'
 API = API_ROOT + 'upcoming/'
-UA = 'ORBITA/1.0 (https://orbita-site.onrender.com)'
+UA = 'Keyban-Espash/1.0 (https://espash.ir)'
 PAGE_SIZE = 100
 MAX_PAGES = 12
 HORIZON_DAYS = 120
@@ -42,7 +42,22 @@ def utcnow():
 
 
 def fetch(url):
-    return fetch_json(url, user_agent=UA, timeout=35)
+    if urllib.parse.urlsplit(url)._replace(query='', fragment='').geturl() != API:
+        raise EventContractError('Unexpected URL')
+    headers = {'Accept': 'application/json', 'User-Agent': UA}
+    token = os.environ.get('KEYBAN_LL2_TOKEN')
+    if token:
+        headers['Authorization'] = 'Token ' + token
+    class NoRedirect(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+            return None
+    req = urllib.request.Request(url, headers=headers)
+    opener = urllib.request.build_opener(NoRedirect())
+    with opener.open(req, timeout=30) as response:
+        raw = response.read(32 * 1024 * 1024 + 1)
+        if len(raw) > 32 * 1024 * 1024:
+            raise EventContractError('LL2 response too large')
+        return json.loads(raw)
 
 
 def _obj(value):
@@ -161,7 +176,9 @@ def collect(*, now=None, fetcher=None, max_pages=MAX_PAGES):
         if not page.get('next'):
             raise EventContractError('LL2 stopped before all results were delivered')
 
-    items.sort(key=lambda e: (e['net'], e['ll2_id']))
+    if not items:
+        raise EventContractError('No future or day-precision launches; retain existing snapshot')
+    items.sort(key=lambda e: (utc_datetime(e['net']), e['ll2_id']))
     # Safety gate: never claim this snapshot is suitable for country filters
     # when LL2 response mode omits the affiliation metadata.
     with_provider = [e for e in items if e.get('operator_id') is not None]
@@ -199,6 +216,9 @@ def write_atomic(path, data):
         with os.fdopen(handle, 'w', encoding='utf-8') as fp:
             json.dump(data, fp, ensure_ascii=False, indent=2)
             fp.write('\n')
+            fp.flush()
+            os.fsync(fp.fileno())
+        os.chmod(tmp, 0o644)
         os.replace(tmp, path)
     finally:
         if os.path.exists(tmp):

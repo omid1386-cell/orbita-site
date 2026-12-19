@@ -1,0 +1,50 @@
+<!-- Replace ONLY the existing ORBITA inline script in the dedicated Elementor HTML widget.
+     Preserve the existing wrapper HTML, iframe, and CSS. -->
+<script>
+(function () {
+  var BASE = '/orbita/';
+  var VERSION = '20261219-espash-fix1';
+  var MODE = 'sync';
+  var root = document.querySelector('.espash-orbita');
+  if (!root || root.dataset.ready) return;
+  var frame = root.querySelector('iframe');
+  if (!frame) return;
+  root.dataset.ready = '1';
+  var html = document.documentElement;
+  var wanted = function(){return MODE === 'dark' || html.getAttribute('data-theme') === 'dark' ? 'navy' : 'light';};
+  var lastParentTheme = wanted();
+  var parentChangedDuringLoad = false;
+  function presetTheme(theme){
+    try {
+      localStorage.setItem('orbita_theme',theme);
+      localStorage.setItem('orbita_map_style',theme === 'navy' ? 'dark' : 'sunny');
+    }catch(e){}
+  }
+  function syncLive(){
+    try{
+      var d=frame.contentDocument;
+      if(!d || d.readyState==='loading')return false;
+      var btn=d.getElementById('themeBtn');
+      var inner=d.documentElement.getAttribute('data-theme');
+      if(!btn || !inner)return false;
+      if(inner!==lastParentTheme)btn.click();
+      return true;
+    }catch(e){return false;}
+  }
+  presetTheme(lastParentTheme);
+  frame.addEventListener('load',function(){
+    // Do not switch a second time on initial load; act only on a real parent theme change.
+    if(parentChangedDuringLoad && syncLive())parentChangedDuringLoad=false;
+  });
+  new MutationObserver(function(){
+    var next=wanted();
+    if(next===lastParentTheme)return;
+    lastParentTheme=next;
+    presetTheme(next);
+    parentChangedDuringLoad=!syncLive();
+  }).observe(html,{attributes:true,attributeFilter:['data-theme']});
+  // This is the dedicated map page: begin loading immediately without
+  // waiting for an IntersectionObserver callback or another scroll.
+  if(!frame.getAttribute('src')) frame.src=BASE+'?v='+encodeURIComponent(VERSION);
+})();
+</script>
