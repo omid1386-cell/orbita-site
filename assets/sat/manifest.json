@@ -1,0 +1,15 @@
+{
+ "layer": "current",
+ "zmin": 7,
+ "zmax": 9,
+ "bounds": [
+  43.5,
+  24.5,
+  63.5,
+  40.0
+ ],
+ "tiles": 1144,
+ "failed": 0,
+ "generated": "2026-12-20",
+ "bytes": 173053924
+}

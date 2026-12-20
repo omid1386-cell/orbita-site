@@ -276,11 +276,13 @@
   // so the year selection just changes which path segment is requested.
   // Esri path (kept only for rollback) still needs the ?token= query form.
   // ---- multi-route tile base (v3) ---------------------------------------------------------
-  // From Iran the direct route to onrender.com is often throttled/filtered (tiles fail after 30 s+
-  // without a VPN). config.tileProxyBases may list several equivalent proxy bases (e.g. a
-  // Cloudflare-fronted subdomain, a proxy on the espash.ir host, the Render URL). The first one that
-  // returns a real tile quickly wins, and the winner is remembered for the session.
-  var chosenBase = "", baseProbe = null, baseProbeTried = false;
+  // From Iran the direct route to onrender.com / workers.dev is often throttled (tiles arrive
+  // truncated or after 30 s+ without a VPN). config.tileProxyBases lists equivalent LIVE proxy bases.
+  // The first one that returns a COMPLETE tile (valid PNG, ends with IEND) wins for the session.
+  // If none does within 9 s, config.fallbackStaticBases (pre-built tile folders served as static files,
+  // limited to a bounding box and max zoom) are tried; they are lower detail (the last zoom is
+  // up-scaled) and only the "current" mosaic, so they are strictly a fallback.
+  var chosenBase = "", chosenStatic = null, baseProbe = null, baseProbeTried = false;
   function tileBases() {
     var list = [];
     (Array.isArray(config.tileProxyBases) ? config.tileProxyBases : []).concat([config.tileProxyBase]).forEach(function (b) {
@@ -289,42 +291,78 @@
     });
     return list;
   }
+  function staticFallbacks() {
+    function abs(u) { try { return new URL(String(u || ""), typeof document !== "undefined" ? document.baseURI : undefined).href; } catch (e) { return ""; } }
+    return (Array.isArray(config.fallbackStaticBases) ? config.fallbackStaticBases : []).filter(function (e) {
+      return e && /^https?:\/\//.test(abs(e.url));
+    }).map(function (e) {
+      // relative urls (e.g. "assets/sat") resolve against the app page, so the same config works on every domain
+      return { url: abs(e.url).replace(/\/+$/, ""), bounds: Array.isArray(e.bounds) && e.bounds.length === 4 ? e.bounds : null,
+               maxZoom: Number(e.maxZoom) || 9 };
+    });
+  }
   function currentBase() {
-    if (!chosenBase) { try { chosenBase = sessionStorage.getItem("keyban-sat-base") || ""; } catch (e) {} }
+    if (!chosenBase) {
+      try {
+        chosenBase = sessionStorage.getItem("keyban-sat-base") || "";
+        if (chosenBase) chosenStatic = staticFallbacks().filter(function (e) { return e.url === chosenBase; })[0] || null;
+      } catch (e) {}
+    }
     var list = tileBases();
-    if (chosenBase && list.indexOf(chosenBase) >= 0) return chosenBase;
+    if (chosenBase && (list.indexOf(chosenBase) >= 0 || chosenStatic)) return chosenBase;
     return list[0] || "";
   }
-  function probeTileBases() {
-    var list = tileBases();
-    if (list.length < 2 || (chosenBase && list.indexOf(chosenBase) >= 0)) return Promise.resolve(currentBase());
-    if (baseProbe) return baseProbe;
-    // Tehran-area zoom-7 tile: small, always inside the supported range.
-    var path = "/current/7/82/51.png";
-    baseProbe = new Promise(function (resolve) {
-      var done = false, pending = list.length, ctls = [];
-      function finish(base) {
-        if (done) return; done = true; baseProbeTried = true;
+  function isCompletePng(buf) {
+    var u = new Uint8Array(buf), n = u.length;
+    if (n < 100 || u[0] !== 0x89 || u[1] !== 0x50 || u[2] !== 0x4E || u[3] !== 0x47) return false;
+    // a complete PNG ends with the IEND chunk: 00 00 00 00 49 45 4E 44 AE 42 60 82
+    var t = [0x49, 0x45, 0x4E, 0x44, 0xAE, 0x42, 0x60, 0x82];
+    for (var i = 0; i < 8; i++) if (u[n - 8 + i] !== t[i]) return false;
+    return true;
+  }
+  function raceProbe(urls, timeoutMs) {
+    // resolves with the index of the first url that returns a complete PNG, or -1
+    return new Promise(function (resolve) {
+      var done = false, pending = urls.length, ctls = [];
+      if (!pending) return resolve(-1);
+      function finish(i) {
+        if (done) return; done = true; clearTimeout(timer);
         ctls.forEach(function (c) { try { c.abort(); } catch (e) {} });
-        if (base) { chosenBase = base; try { sessionStorage.setItem("keyban-sat-base", base); } catch (e) {} }
-        resolve(currentBase());
+        resolve(i);
       }
-      var timer = setTimeout(function () { finish(""); }, 9000);
-      list.forEach(function (base) {
+      var timer = setTimeout(function () { finish(-1); }, timeoutMs);
+      urls.forEach(function (u, i) {
         var ctl = (typeof AbortController !== "undefined") ? new AbortController() : null;
         if (ctl) ctls.push(ctl);
-        fetch(base + path, { mode: "cors", cache: "default", signal: ctl ? ctl.signal : undefined })
-          .then(function (r) { return r.ok ? r.blob() : Promise.reject(new Error("http " + r.status)); })
-          .then(function (b) { if (b && b.size > 500) { clearTimeout(timer); finish(base); } else throw new Error("tiny"); })
-          .catch(function () { if (--pending === 0) { clearTimeout(timer); finish(""); } });
+        fetch(u, { mode: "cors", cache: "default", signal: ctl ? ctl.signal : undefined })
+          .then(function (r) { return r.ok ? r.arrayBuffer() : Promise.reject(new Error("http " + r.status)); })
+          .then(function (buf) { if (isCompletePng(buf)) finish(i); else throw new Error("incomplete"); })
+          .catch(function () { if (--pending === 0) finish(-1); });
       });
-    }).then(function (b) { baseProbe = null; return b; });
+    });
+  }
+  function probeTileBases() {
+    var live = tileBases(), stat = staticFallbacks();
+    if (live.length + stat.length < 2 || (chosenBase && (live.indexOf(chosenBase) >= 0 || chosenStatic))) return Promise.resolve(currentBase());
+    if (baseProbe) return baseProbe;
+    // Tehran-area zoom-7 tile (inside every supported range): small and always present.
+    baseProbe = raceProbe(live.map(function (b) { return b + "/current/7/82/50.png"; }), 9000).then(function (i) {
+      if (i >= 0) { chosenBase = live[i]; chosenStatic = null; return true; }
+      return raceProbe(stat.map(function (e) { return e.url + "/current/7/82/50.png"; }), 6000).then(function (j) {
+        if (j >= 0) { chosenBase = stat[j].url; chosenStatic = stat[j]; return true; }
+        return false;
+      });
+    }).then(function (ok) {
+      baseProbeTried = true; baseProbe = null;
+      if (ok) { try { sessionStorage.setItem("keyban-sat-base", chosenBase); } catch (e) {} }
+      return currentBase();
+    });
     return baseProbe;
   }
 
   function tileUrl() {
     if (config.provider === "sentinel") {
-      return currentBase() + "/" + encodeURIComponent(currentYear) + "/{z}/{x}/{y}.png";
+      return currentBase() + "/" + (chosenStatic ? "current" : encodeURIComponent(currentYear)) + "/{z}/{x}/{y}.png";
     }
     return "https://ibasemaps-api.arcgis.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}" +
       "?token=" + encodeURIComponent((config.apiKey || "").trim());
@@ -368,7 +406,7 @@
 
       snapshotAndToneDownBaseStyle();
 
-      map.addSource(SOURCE_ID, {
+      var sentinelSource = {
         type: "raster",
         tiles: [tileUrl()],
         tileSize: 256,
@@ -377,9 +415,11 @@
         // rendered red-text error image instead of a normal HTTP error,
         // so it must never be requested, not just hidden visually.
         minzoom: Math.floor(MIN_ZOOM),
-        maxzoom: Number(config.maxZoom) || 16,
+        maxzoom: chosenStatic ? Math.min(chosenStatic.maxZoom, Number(config.maxZoom) || 16) : (Number(config.maxZoom) || 16),
         attribution: config.imageryAttribution || "Copernicus Sentinel data"
-      });
+      };
+      if (chosenStatic && chosenStatic.bounds) sentinelSource.bounds = chosenStatic.bounds;
+      map.addSource(SOURCE_ID, sentinelSource);
       var bottomLayer = firstLayerId(function (layer) { return layer.type !== "background"; });
       map.addLayer({
         id: LAYER_ID,
@@ -459,7 +499,7 @@
       return false;
     }
     if (active) return true;
-    if (tileBases().length > 1 && !chosenBase && !baseProbeTried) {
+    if ((tileBases().length + staticFallbacks().length) > 1 && !chosenBase && !baseProbeTried) {
       // Pick the fastest reachable route first (<= 9 s), then install the layers.
       if (!baseProbe) { setStatus(copy("loading"), false); probeTileBases().then(function () { if (!active) enableSatellite(); }); }
       return true;

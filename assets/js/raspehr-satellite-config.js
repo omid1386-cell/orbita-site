@@ -26,7 +26,12 @@ window.RASPEHR_SATELLITE_CONFIG = Object.assign({
   // choice is remembered per session). Example once the alternatives are deployed:
   //   "https://tiles.YOUR-DOMAIN.com/api/satellite"               (Cloudflare Worker on a custom domain)
   //   "https://www.new.espash.ir/satproxy/api/satellite"          (PHP proxy on the espash.ir host)
-  tileProxyBases: [],
+  tileProxyBases: ["https://keyban-sat.omid1386oms.workers.dev/api/satellite"],
+  // Pre-built static tile folders (made with prefetch_sat_tiles_v1.py). Used ONLY when no live base above
+  // returns a complete tile within 9 s. Lower detail (last zoom is up-scaled), "current" mosaic, region only.
+  // Relative urls resolve against the app page; add absolute urls (e.g. GitHub Pages) as extra routes.
+  //   { url: "assets/sat", bounds: [43.5, 24.5, 63.5, 40.0], maxZoom: 9 }
+  fallbackStaticBases: [{ url: "assets/sat", bounds: [43.5, 24.5, 63.5, 40.0], maxZoom: 9 }],
   // Sentinel-2 is ~10m/px, so native data runs out of real detail well
   // before Esri's sub-meter imagery would. Zooming further just upscales
   // blur, so the practical ceiling is lower than the old maxZoom: 20.
