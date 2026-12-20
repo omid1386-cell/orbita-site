@@ -6,13 +6,45 @@
  * basemap privilege and restrict it by HTTP referrer to the RASPEHR domains.
  * Do not place an unrestricted key here.
  */
+/*
+ * Esri/Maxar imagery is blocked for requests originating from Iran under
+ * Esri's own export-compliance terms (ArcGIS Location Platform Agreement,
+ * section 11.4) -- this is enforced by Esri based on the end user's IP
+ * address and cannot be fixed by API-key/referrer configuration. Switched
+ * to Copernicus Data Space Ecosystem (Sentinel-2), an EU/ESA public service
+ * with no equivalent country restriction, served through our own tile
+ * proxy (see /satellite_proxy) so the OAuth client secret never reaches
+ * the browser and tiles get cached server-side.
+ */
 window.RASPEHR_SATELLITE_CONFIG = Object.assign({
   enabled: true,
-  provider: "esri",
-  apiKey: "AAPTa7R5CKVOuU7Tykcrs2QaFTg..csM2QfUOg2gyFgr0kZ6_COnuv1Sik1WZ6mjulVPDcg9lW3eTLVQocL8mlEgWT_RXiQ73zxbB2nNAkkdCYjH5AdcjiO9uEC-xS8bxg9s2nhfNY0COMjXgH3sj-V1gCLTHsbbSN_kKBPQA56udXH9PMZAJ7Zc1RNxPzVwyI9hJddT5mpqcViw3faf1MgpCjl-wfBJ2R_PHE83eCeTSndnZm0yb6ewdm7vyWmI9lb16dOjbAD0JKdHtblaehpxkAT1_WJ1eFVCu", // Add a referrer-restricted ArcGIS Location Platform API key.
-  minZoom: 5.5,
-  maxZoom: 20,
+  provider: "sentinel",
+  // Base URL of the small proxy service that holds the CDSE OAuth
+  // credentials and serves tiles at {tileProxyBase}/{layer}/{z}/{x}/{y}.png
+  tileProxyBase: "https://orbita-satellite-proxy.onrender.com/api/satellite",
+  // Sentinel-2 is ~10m/px, so native data runs out of real detail well
+  // before Esri's sub-meter imagery would. Zooming further just upscales
+  // blur, so the practical ceiling is lower than the old maxZoom: 20.
+  //
+  // Lower bound verified against the live proxy: CDSE's S2L2A collection
+  // enforces a hard max pixel-size of 1500 m/px. Tile zoom 5 (~2979 m/px)
+  // and zoom 6 (~2020 m/px) both exceed that and come back as a rendered
+  // red-text error image (HTTP 200, so it looks like a normal tile and
+  // would otherwise silently show garbage to users instead of imagery).
+  // Zoom 7 (~1050 m/px) is the first level confirmed to return real
+  // imagery, so minZoom is set to keep the lowest requested tile at 7.
+  minZoom: 6.9,
+  maxZoom: 16,
   showLabels: true,
-  imageryAttribution: "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
-  labelsAttribution: "Powered by <a href='https://www.esri.com/en-us/home' target='_blank' rel='noopener'>Esri</a> | Sources: Esri, TomTom, Garmin, FAO, NOAA, USGS, © OpenStreetMap contributors, and the GIS User Community"
+  // Which year layers to offer, in display order. "current" is a rolling
+  // least-cloud-cover mosaic of the last ~60 days; the others are fixed
+  // full-calendar-year mosaics. The proxy must define a matching TIME
+  // range for each key (see satellite_proxy/server.js LAYER_TIME_RANGES).
+  years: [
+    { key: "current", label: { fa: "اخیر", en: "Recent", ar: "الأحدث" } },
+    { key: "2025", label: { fa: "۲۰۲۵", en: "2025", ar: "2025" } },
+    { key: "2024", label: { fa: "۲۰۲۴", en: "2024", ar: "2024" } }
+  ],
+  defaultYear: "current",
+  imageryAttribution: "Contains modified Copernicus Sentinel data, processed by Sentinel Hub / Copernicus Data Space Ecosystem"
 }, window.RASPEHR_SATELLITE_CONFIG || {});

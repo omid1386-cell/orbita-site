@@ -18,8 +18,16 @@
   var originalVisibility = null;
   var tileErrors = 0;
   var ui = null;
+  var yearButtons = null;
   var statusTimer = 0;
   var styleGeneration = 0;
+
+  var YEARS = Array.isArray(config.years) && config.years.length
+    ? config.years
+    : [{ key: "current", label: { fa: "اخیر", en: "Recent", ar: "الأحدث" } }];
+  var currentYear = YEARS.some(function (y) { return y.key === config.defaultYear; })
+    ? config.defaultYear
+    : YEARS[0].key;
 
   function language() {
     var lang = (document.documentElement && document.documentElement.lang || "fa").toLowerCase();
@@ -68,7 +76,12 @@
   }
 
   function configured() {
-    return config.enabled !== false && config.provider === "esri" &&
+    if (config.enabled === false) return false;
+    if (config.provider === "sentinel") {
+      return typeof config.tileProxyBase === "string" && /^https?:\/\//.test(config.tileProxyBase);
+    }
+    // Back-compat path, kept only in case a deployment still points this at Esri.
+    return config.provider === "esri" &&
       typeof config.apiKey === "string" && config.apiKey.trim().length > 12;
   }
 
@@ -134,12 +147,75 @@
     if (!ui.normal || !ui.satellite || !ui.status) { ui = null; return; }
     ui.normal.addEventListener("click", function () { disableSatellite(false); });
     ui.satellite.addEventListener("click", function () { enableSatellite(); });
+    ensureYearButtons(root);
     var observer = new MutationObserver(function () { updateUI(); });
     observer.observe(document.documentElement, { attributes: true, attributeFilter: ["lang", "dir", "data-theme"] });
     var sidebar = document.getElementById("sidebar");
     if (sidebar) {
       var sideObserver = new MutationObserver(function () { root.classList.toggle("is-sidebar-open", sidebar.classList.contains("open")); });
       sideObserver.observe(sidebar, { attributes: true, attributeFilter: ["class"] });
+    }
+  }
+
+  // The year row is only meaningful for the Sentinel/CDSE path (Esri never
+  // had this concept), and only once satellite mode is actually on.
+  // Minimal inline styling so the year row looks reasonable even if
+  // raspehr-satellite-map-v268.css (not shipped with this patch) hasn't
+  // been updated yet with matching .raspehr-satellite-year rules.
+  function ensureYearStyles() {
+    if (document.getElementById("raspehrSatelliteYearStyles")) return;
+    var style = document.createElement("style");
+    style.id = "raspehrSatelliteYearStyles";
+    style.textContent =
+      ".raspehr-satellite-years{display:flex;gap:4px;margin-top:6px;flex-wrap:wrap}" +
+      ".raspehr-satellite-year{flex:1;min-width:44px;padding:5px 8px;font-size:11.5px;border-radius:6px;" +
+      "border:1px solid var(--line,#2b3a4d);background:transparent;color:inherit;cursor:pointer}" +
+      ".raspehr-satellite-year.active{background:var(--accent,#2f7dd1);color:#fff;border-color:transparent}" +
+      ".raspehr-satellite-years[hidden]{display:none}";
+    document.head.appendChild(style);
+  }
+
+  function ensureYearButtons(root) {
+    if (yearButtons || config.provider !== "sentinel" || YEARS.length < 2) return;
+    ensureYearStyles();
+    var row = document.createElement("div");
+    row.className = "raspehr-satellite-years";
+    row.setAttribute("role", "group");
+    row.setAttribute("aria-label", "Imagery year");
+    yearButtons = YEARS.map(function (year) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "raspehr-satellite-year";
+      btn.setAttribute("data-sat-year", year.key);
+      btn.addEventListener("click", function () { setYear(year.key); });
+      row.appendChild(btn);
+      return { key: year.key, label: year.label, el: btn };
+    });
+    root.appendChild(row);
+    yearButtons.row = row;
+  }
+
+  function updateYearButtons() {
+    if (!yearButtons) return;
+    var lang = language();
+    yearButtons.forEach(function (entry) {
+      entry.el.textContent = (entry.label && (entry.label[lang] || entry.label.fa)) || entry.key;
+      var isCurrent = entry.key === currentYear;
+      entry.el.classList.toggle("active", isCurrent);
+      entry.el.setAttribute("aria-pressed", String(isCurrent));
+    });
+    yearButtons.row.hidden = !active;
+  }
+
+  function setYear(key) {
+    if (!YEARS.some(function (y) { return y.key === key; }) || key === currentYear) return;
+    currentYear = key;
+    updateYearButtons();
+    if (active && map && map.getSource && map.getSource(SOURCE_ID)) {
+      // setTiles() swaps the tile URL template in place: no source/layer
+      // teardown, so the switch is instant and does not flicker the view.
+      try { map.getSource(SOURCE_ID).setTiles([tileUrl()]); } catch (e) {}
+      setStatus(copy("loading"), false);
     }
   }
 
@@ -150,6 +226,7 @@
     var enoughZoom = zoom >= MIN_ZOOM;
     var show = enoughZoom || active;
     ui.root.hidden = !show;
+    updateYearButtons();
     if (!show) return;
 
     var canUseProvider = configured();
@@ -195,18 +272,31 @@
     }
   }
 
-  function tileUrl(path) {
-    return path + "?token=" + encodeURIComponent(config.apiKey.trim());
+  // Sentinel/CDSE path: our own proxy serves {base}/{year}/{z}/{x}/{y}.png,
+  // so the year selection just changes which path segment is requested.
+  // Esri path (kept only for rollback) still needs the ?token= query form.
+  function tileUrl() {
+    if (config.provider === "sentinel") {
+      return config.tileProxyBase.replace(/\/+$/, "") + "/" + encodeURIComponent(currentYear) + "/{z}/{x}/{y}.png";
+    }
+    return "https://ibasemaps-api.arcgis.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}" +
+      "?token=" + encodeURIComponent((config.apiKey || "").trim());
   }
 
   function snapshotAndToneDownBaseStyle() {
     if (!map || !map.getStyle) return;
     var layers = (map.getStyle() || {}).layers || [];
     originalVisibility = Object.create(null);
+    // Esri shipped its own place-name raster overlay (LABEL_LAYER_ID below),
+    // so it hid the app's own vector labels to avoid doubling them up.
+    // Sentinel/CDSE has no equivalent labels tile service, so for that
+    // provider we keep the app's own (already localized fa/en/ar) vector
+    // labels visible on top of the imagery instead of going label-less.
+    var hidesOwnSymbols = config.provider !== "sentinel" && config.showLabels !== false;
     layers.forEach(function (layer) {
       if (!layer || !layer.id || isAppLayer(layer.id)) return;
       var type = layer.type;
-      var hideBaseSymbol = type === "symbol" && config.showLabels !== false;
+      var hideBaseSymbol = type === "symbol" && hidesOwnSymbols;
       if (["background", "fill", "fill-extrusion", "raster", "hillshade"].indexOf(type) < 0 && !hideBaseSymbol) return;
       var visibility = "visible";
       try { visibility = map.getLayoutProperty(layer.id, "visibility") || "visible"; } catch (e) {}
@@ -233,26 +323,39 @@
 
       map.addSource(SOURCE_ID, {
         type: "raster",
-        tiles: [tileUrl("https://ibasemaps-api.arcgis.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}")],
+        tiles: [tileUrl()],
         tileSize: 256,
-        minzoom: 0,
-        maxzoom: Number(config.maxZoom) || 20,
-        attribution: "Powered by Esri | Sources: " + (config.imageryAttribution || "Esri and its imagery providers")
+        // Below MIN_ZOOM the CDSE S2L2A collection itself rejects the
+        // request (pixel size over its 1500 m/px cap) and returns a
+        // rendered red-text error image instead of a normal HTTP error,
+        // so it must never be requested, not just hidden visually.
+        minzoom: Math.floor(MIN_ZOOM),
+        maxzoom: Number(config.maxZoom) || 16,
+        attribution: config.imageryAttribution || "Copernicus Sentinel data"
       });
       var bottomLayer = firstLayerId(function (layer) { return layer.type !== "background"; });
       map.addLayer({
         id: LAYER_ID,
         type: "raster",
         source: SOURCE_ID,
-        minzoom: 0,
-        maxzoom: Number(config.maxZoom) || 20,
+        // Paint-level cutoff: hides the layer (falls back to the normal
+        // basemap underneath) whenever the view zoom drops below
+        // MIN_ZOOM, so the raster source above never has a reason to
+        // fetch a below-floor tile in the first place.
+        minzoom: MIN_ZOOM,
+        maxzoom: Number(config.maxZoom) || 16,
         paint: { "raster-opacity": 1, "raster-fade-duration": 0 }
       }, bottomLayer);
 
-      if (config.showLabels !== false) {
+      // Esri-only: a separate place-name raster overlay. Sentinel/CDSE has
+      // no equivalent bundled service, so this path only ever runs for the
+      // legacy Esri provider (see snapshotAndToneDownBaseStyle for how
+      // Sentinel keeps the app's own vector labels visible instead).
+      if (config.provider !== "sentinel" && config.showLabels !== false) {
         map.addSource(LABEL_SOURCE_ID, {
           type: "raster",
-          tiles: [tileUrl("https://static-map-tiles-api.arcgis.com/arcgis/rest/services/static-basemap-tiles-service/v1/arcgis/imagery/labels/static/tile/{z}/{y}/{x}")],
+          tiles: ["https://static-map-tiles-api.arcgis.com/arcgis/rest/services/static-basemap-tiles-service/v1/arcgis/imagery/labels/static/tile/{z}/{y}/{x}" +
+            "?token=" + encodeURIComponent((config.apiKey || "").trim())],
           tileSize: 512,
           minzoom: 0,
           maxzoom: Number(config.maxZoom) || 20,
@@ -369,8 +472,10 @@
   window.RASPEHR_SATELLITE_MAP = {
     enable: enableSatellite,
     disable: disableSatellite,
+    setYear: setYear,
     state: function () {
       return { active: active, configured: configured(), provider: config.provider || "esri", minZoom: MIN_ZOOM,
+        year: currentYear, years: YEARS.map(function (y) { return y.key; }),
         zoom: map && map.getZoom ? map.getZoom() : null, online: isOnlineBasemap(), tileErrors: tileErrors, styleGeneration: styleGeneration };
     }
   };
