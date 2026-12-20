@@ -1,6 +1,26 @@
-# RASPEHR: Apache/LiteSpeed host compatibility. Do not rewrite app data to WordPress.
+# RASPEHR / KEYBAN: Apache + LiteSpeed host compatibility (v2, map performance).
+# Do not rewrite app data to WordPress.
+
+# 1) Compress text assets. app.js alone is ~950 KB raw; without this the iframe on a
+#    shared host downloads every script, stylesheet and JSON file uncompressed.
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript text/javascript application/json application/geo+json image/svg+xml application/xml font/ttf
+</IfModule>
+
+# 2) Cache. Scripts, styles and data are requested with ?v= / ?_t= version strings, so they can be
+#    cached for a day and revalidated cheaply (ETag). Images, fonts and map geometry rarely change.
 <IfModule mod_headers.c>
-  <FilesMatch "\.(html|js|css)$">
+  <FilesMatch "\.(html)$">
     Header set Cache-Control "public, max-age=300, must-revalidate"
   </FilesMatch>
+  <FilesMatch "\.(js|css|json|geojson)$">
+    Header set Cache-Control "public, max-age=86400, stale-while-revalidate=604800"
+  </FilesMatch>
+  <FilesMatch "\.(png|jpg|jpeg|webp|avif|svg|gif|ico|woff2?|ttf|pmtiles|glb|bin)$">
+    Header set Cache-Control "public, max-age=2592000, stale-while-revalidate=604800"
+  </FilesMatch>
+</IfModule>
+<IfModule mod_mime.c>
+  AddType application/geo+json .geojson
+  AddType font/woff2 .woff2
 </IfModule>

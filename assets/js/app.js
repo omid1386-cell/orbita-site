@@ -594,10 +594,16 @@
   function checkRenderedBasemap(nativeOnly){
     if(!map || mapStyleTransitionPending || (splashMapStyleReady && !mapStyleVeilTimer))return;
     if(!map.areTilesLoaded || !map.areTilesLoaded()){
-      // Only the watchdog may use this narrow alternative; optional marker/country
-      // sources must not trigger a false fallback when the native frame is ready.
-      if(nativeOnly !== true || activeMapStyleMode!=="online" || !basemapSourceIds.length ||
-          !map.isSourceLoaded || !basemapSourceIds.every(function(id){try{return map.isSourceLoaded(id);}catch(e){return false;}}))return;
+      // Online basemaps are revealed progressively: once the provider has delivered at least one
+      // tile (or a native feature is already drawn) the veil is lifted and the remaining tiles
+      // fill in like on any normal map. Waiting for EVERY tile of the viewport made each style
+      // switch as slow as the slowest tile request and pushed slow networks into the local-map
+      // fallback. The offline style still waits for full readiness (needs its country layer).
+      if(activeMapStyleMode!=="online" || !basemapSourceIds.length)return;
+      if(!lastOnlineTileAt){
+        if(nativeOnly !== true || !map.isSourceLoaded ||
+            !basemapSourceIds.every(function(id){try{return map.isSourceLoaded(id);}catch(e){return false;}}))return;
+      }
     }
     if(activeMapStyleMode==="online"){
       if(BASEMODE!=="online" || activeOnlineStyleUrl!==onlineStyleUrl())return;
@@ -2056,11 +2062,16 @@
     if(cached) return Promise.resolve(cached);
     if(!styleFetchPromises[url]){
       var controller=typeof AbortController!=="undefined"?new AbortController():null;
-      var timer=setTimeout(function(){if(controller)controller.abort();},6500);
+      var timer=setTimeout(function(){if(controller)controller.abort();},12000);
       var options=controller?{signal:controller.signal}:{};
       if(lowPriority)options.priority="low";
       if(styleRefreshRequired[url])options.cache="reload";
-      styleFetchPromises[url]=fetch(url,options).then(function(r){if(!r.ok)throw Error("Style HTTP "+r.status);return r.json();})
+      var fetchStyleOnce=function(){return fetch(url,options).then(function(r){if(!r.ok)throw Error("Style HTTP "+r.status);return r.json();});};
+      // One quick retry covers a dropped connection; an aborted (timed-out) request is not retried.
+      styleFetchPromises[url]=fetchStyleOnce().catch(function(err){
+        if(controller&&controller.signal.aborted)throw err;
+        return new Promise(function(res){setTimeout(res,350);}).then(fetchStyleOnce);
+      })
         .then(function(style){
           if(!validProviderStyle(style))throw Error("Invalid provider style");
           STYLE_CACHE[url]=style;delete styleRefreshRequired[url];
@@ -2114,9 +2125,25 @@
         }
         Object.keys(style.sources||{}).filter(function(id){return style.sources[id].type==="vector";}).slice(0,2).forEach(function(id){loadVectorTileJSON(style.sources[id]);});
         resources.forEach(function(res){lowFetch(res).then(function(r){if(r)return r.arrayBuffer();}).catch(function(){});});
+        // Also park the few center-viewport tiles of the alternate provider in the HTTP cache while
+        // the page is idle, so the first style switch does not start from a cold network.
+        warmAlternateViewportTiles(url,style);
       });
     };
     if(window.requestIdleCallback)requestIdleCallback(run,{timeout:2500});else setTimeout(run,900);
+  }
+  function warmAlternateViewportTiles(url,style){
+    if(intentWarmed[url]||!map||BASEMODE!=="online"||!splashMapStyleReady||mapStyleTransitionPending)return;
+    if(navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType||"")))return;
+    if((map.isMoving&&map.isMoving())||(map.areTilesLoaded&&!map.areTilesLoaded())){delete alternatePrewarmed[url];return;}
+    var id=Object.keys(style.sources||{}).find(function(k){return style.sources[k].type==="vector";});
+    if(!id)return;
+    intentWarmed[url]=true;
+    var center=map.getCenter(), zoom=map.getZoom();
+    loadVectorTileJSON(style.sources[id]).then(function(data){
+      if(!data||onlineStyleUrl()===url||BASEMODE!=="online")return;
+      viewportTileURLs(data,center,zoom).forEach(function(res){lowFetch(res).then(function(r){if(r)return r.arrayBuffer();}).catch(function(){});});
+    }).catch(function(){});
   }
   function warmProviderOnIntent(){
     if(!map||BASEMODE!=="online"||!splashMapStyleReady||mapStyleTransitionPending||(navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType||""))))return;
@@ -2239,11 +2266,20 @@
   }
   function startMapStyleWatchdog(generation){
     if(mapStyleWatchdogTimer)clearTimeout(mapStyleWatchdogTimer);
-    mapStyleWatchdogTimer=setTimeout(function(){
+    var watchdogStartedAt=Date.now();
+    // Slow links (long RTT, filtered routes) need more than 10 s for the first provider tile.
+    // The watchdog is progress-aware: it only gives up when NO tile arrived recently.
+    var watchdogFirstDelay=activeMapStyleMode==="online"?14000:10000;
+    var watchdogTick=function(){
       mapStyleWatchdogTimer=0;
       if(!map||generation!==mapStyleGeneration||splashMapStyleReady)return;
       checkRenderedBasemap(true);
       if(splashMapStyleReady)return;
+      if(activeMapStyleMode==="online" && BASEMODE!=="offline" && lastOnlineTileAt &&
+          Date.now()-lastOnlineTileAt<8000 && Date.now()-watchdogStartedAt<60000){
+        mapStyleWatchdogTimer=setTimeout(watchdogTick,3000);
+        return;
+      }
       if(BASEMODE!=="offline")useOfflineStyleFallback("native-render-timeout");
       else {
         var status=document.getElementById("mapStatus");
@@ -2252,7 +2288,8 @@
         hideMapStyleVeil();
         scheduleBasemapRetry();
       }
-    },10000);
+    };
+    mapStyleWatchdogTimer=setTimeout(watchdogTick,watchdogFirstDelay);
   }
   // If a canvas briefly becomes transparent (resize/context recovery), use
   // the provider's own constant background, not the surrounding UI theme.
@@ -2672,7 +2709,16 @@
       }
     } catch (e) {}
     window.KEYBAN_REQUEST_LOCAL_MAP=function(){if(map&&!splashMapStyleReady)useOfflineStyleFallback("manual-local",true);};
-    setTimeout(function(){if(!splashMapStyleReady && !splashReleased && BASEMODE==="online")useOfflineStyleFallback("initial-timeout");},10500);
+    // Initial give-up timer: patient while the provider keeps delivering tiles, strict only when it is silent.
+    var initialTimeoutStartedAt=Date.now();
+    var initialTimeoutCheck=function(){
+      if(splashMapStyleReady || splashReleased || BASEMODE!=="online")return;
+      if(lastOnlineTileAt && Date.now()-lastOnlineTileAt<8000 && Date.now()-initialTimeoutStartedAt<60000){
+        setTimeout(initialTimeoutCheck,3000);return;
+      }
+      useOfflineStyleFallback("initial-timeout");
+    };
+    setTimeout(initialTimeoutCheck,14000);
     // A cached style constructs one map directly. Cold start begins fetching the
     // real style immediately, while keeping a synchronous map for extension modules.
     var cs = cachedOnlineStyle();
@@ -2901,7 +2947,10 @@
       }
     });
     map.on("sourcedata", function (e) {
-      if (e && e.sourceDataType === "content" && activeMapStyleMode === "online" &&
+      // Tile-load events of this MapLibre build carry e.tile but NO sourceDataType, so requiring
+      // sourceDataType === "content" meant lastOnlineTileAt was never set: progressive reveal,
+      // the tile-error guard and the watchdogs all behaved as if no tile had ever arrived.
+      if (e && (e.sourceDataType === "content" || !e.sourceDataType) && activeMapStyleMode === "online" &&
           basemapSourceIds.indexOf(e.sourceId)!==-1 && e.tile) {
         if (e.tile.state==="loaded") lastOnlineTileAt=Date.now();
         // Source events are not render events; never reveal here.
@@ -3669,7 +3718,22 @@
   }
   // Resolve exactly one interaction target per mouse position. No per-layer
   // mousemove/mouseleave listeners, so country and marker cannot race to set hover.
+  // mousemove can fire far above the display rate on desktop. Each event used to run a
+  // queryRenderedFeatures plus a projection of every marker; process only the latest event per frame.
+  var unifiedMouseFrame = 0, unifiedMouseEvent = null;
   function handleUnifiedMapMouseMove(e) {
+    if (!map || !e || !e.point) return;
+    if (typeof requestAnimationFrame !== "function") { processUnifiedMapMouseMove(e); return; }
+    unifiedMouseEvent = e;
+    if (unifiedMouseFrame) return;
+    unifiedMouseFrame = requestAnimationFrame(function () {
+      unifiedMouseFrame = 0;
+      var ev = unifiedMouseEvent; unifiedMouseEvent = null;
+      if (!map || !ev || (map.isMoving && map.isMoving())) return;
+      processUnifiedMapMouseMove(ev);
+    });
+  }
+  function processUnifiedMapMouseMove(e) {
     if (!map || !e || !e.point) return;
     var hits = interactionFeaturesAtPoint(e.point, true);
     var feature = markerFeatureFromHits(hits);
@@ -3899,14 +3963,33 @@
   }
   // A narrow screen-space fallback for brief GeoJSON/style update gaps. Click-only: no
   // geometry scanning on mousemove. Only current feature positions and installed layers qualify.
-  function markerFeatureNearPoint(point) {
-    if (!map || !map.project || !map.getLayer || !map.getLayer(MARKER_POINT_LAYER)) return null;
-    var best = null, bestDistance = Infinity;
+  // Screen positions of the published markers, recomputed only when the camera or the snapshot changes.
+  var markerScreenCache = { sig: "", coll: null, list: [] };
+  function markerScreenPositions() {
+    var sig = "";
+    if (map.getCenter && map.getZoom && map.getBearing && map.getPitch) {
+      var c = map.getCenter(), cont = map.getContainer && map.getContainer();
+      sig = c.lng + "|" + c.lat + "|" + map.getZoom() + "|" + map.getBearing() + "|" + map.getPitch() + "|" +
+        (cont ? cont.clientWidth + "x" + cont.clientHeight : "");
+      if (markerScreenCache.coll === markerFeatureCollection && markerScreenCache.sig === sig) return markerScreenCache.list;
+    }
+    var list = [];
     (markerFeatureCollection.features || []).forEach(function (feature) {
-      var props = feature.properties || {};
       var xy;
       try { xy = map.project(feature.geometry.coordinates); } catch (err) { return; }
       if (!xy || !Number.isFinite(xy.x) || !Number.isFinite(xy.y)) return;
+      list.push({ feature: feature, x: xy.x, y: xy.y });
+    });
+    if (sig) markerScreenCache = { sig: sig, coll: markerFeatureCollection, list: list };
+    return list;
+  }
+  function markerFeatureNearPoint(point) {
+    if (!map || !map.project || !map.getLayer || !map.getLayer(MARKER_POINT_LAYER)) return null;
+    var best = null, bestDistance = Infinity;
+    markerScreenPositions().forEach(function (entry) {
+      var feature = entry.feature, props = feature.properties || {};
+      var xy = entry;
+      if (Math.abs(point.x - xy.x) > 90 || Math.abs(point.y - xy.y) > 120) return;
       var dx = point.x - xy.x, dy = point.y - xy.y, score;
       if (props.markerType === "cluster") {
         // MapLibre circle radius is measured from the cluster's geographic center.
