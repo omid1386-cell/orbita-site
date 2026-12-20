@@ -275,9 +275,56 @@
   // Sentinel/CDSE path: our own proxy serves {base}/{year}/{z}/{x}/{y}.png,
   // so the year selection just changes which path segment is requested.
   // Esri path (kept only for rollback) still needs the ?token= query form.
+  // ---- multi-route tile base (v3) ---------------------------------------------------------
+  // From Iran the direct route to onrender.com is often throttled/filtered (tiles fail after 30 s+
+  // without a VPN). config.tileProxyBases may list several equivalent proxy bases (e.g. a
+  // Cloudflare-fronted subdomain, a proxy on the espash.ir host, the Render URL). The first one that
+  // returns a real tile quickly wins, and the winner is remembered for the session.
+  var chosenBase = "", baseProbe = null, baseProbeTried = false;
+  function tileBases() {
+    var list = [];
+    (Array.isArray(config.tileProxyBases) ? config.tileProxyBases : []).concat([config.tileProxyBase]).forEach(function (b) {
+      b = String(b || "").replace(/\/+$/, "");
+      if (/^https?:\/\//.test(b) && list.indexOf(b) < 0) list.push(b);
+    });
+    return list;
+  }
+  function currentBase() {
+    if (!chosenBase) { try { chosenBase = sessionStorage.getItem("keyban-sat-base") || ""; } catch (e) {} }
+    var list = tileBases();
+    if (chosenBase && list.indexOf(chosenBase) >= 0) return chosenBase;
+    return list[0] || "";
+  }
+  function probeTileBases() {
+    var list = tileBases();
+    if (list.length < 2 || (chosenBase && list.indexOf(chosenBase) >= 0)) return Promise.resolve(currentBase());
+    if (baseProbe) return baseProbe;
+    // Tehran-area zoom-7 tile: small, always inside the supported range.
+    var path = "/current/7/82/51.png";
+    baseProbe = new Promise(function (resolve) {
+      var done = false, pending = list.length, ctls = [];
+      function finish(base) {
+        if (done) return; done = true; baseProbeTried = true;
+        ctls.forEach(function (c) { try { c.abort(); } catch (e) {} });
+        if (base) { chosenBase = base; try { sessionStorage.setItem("keyban-sat-base", base); } catch (e) {} }
+        resolve(currentBase());
+      }
+      var timer = setTimeout(function () { finish(""); }, 9000);
+      list.forEach(function (base) {
+        var ctl = (typeof AbortController !== "undefined") ? new AbortController() : null;
+        if (ctl) ctls.push(ctl);
+        fetch(base + path, { mode: "cors", cache: "default", signal: ctl ? ctl.signal : undefined })
+          .then(function (r) { return r.ok ? r.blob() : Promise.reject(new Error("http " + r.status)); })
+          .then(function (b) { if (b && b.size > 500) { clearTimeout(timer); finish(base); } else throw new Error("tiny"); })
+          .catch(function () { if (--pending === 0) { clearTimeout(timer); finish(""); } });
+      });
+    }).then(function (b) { baseProbe = null; return b; });
+    return baseProbe;
+  }
+
   function tileUrl() {
     if (config.provider === "sentinel") {
-      return config.tileProxyBase.replace(/\/+$/, "") + "/" + encodeURIComponent(currentYear) + "/{z}/{x}/{y}.png";
+      return currentBase() + "/" + encodeURIComponent(currentYear) + "/{z}/{x}/{y}.png";
     }
     return "https://ibasemaps-api.arcgis.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}" +
       "?token=" + encodeURIComponent((config.apiKey || "").trim());
@@ -412,6 +459,11 @@
       return false;
     }
     if (active) return true;
+    if (tileBases().length > 1 && !chosenBase && !baseProbeTried) {
+      // Pick the fastest reachable route first (<= 9 s), then install the layers.
+      if (!baseProbe) { setStatus(copy("loading"), false); probeTileBases().then(function () { if (!active) enableSatellite(); }); }
+      return true;
+    }
     wakeTileProxy();
     active = true;
     tileErrors = 0;
@@ -444,7 +496,7 @@
     try {
       if (Date.now() - proxyWakeSent < 120000 || !configured()) return;
       proxyWakeSent = Date.now();
-      var base = String(config.tileProxyBase || "").replace(/\/api\/satellite\/?$/, "");
+      var base = String(currentBase() || config.tileProxyBase || "").replace(/\/api\/satellite\/?$/, "");
       fetch(base + "/healthz", { mode: "no-cors", cache: "no-store", priority: "low" }).catch(function () {});
     } catch (e) {}
   }

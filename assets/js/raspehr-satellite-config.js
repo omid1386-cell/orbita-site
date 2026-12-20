@@ -22,6 +22,11 @@ window.RASPEHR_SATELLITE_CONFIG = Object.assign({
   // Base URL of the small proxy service that holds the CDSE OAuth
   // credentials and serves tiles at {tileProxyBase}/{layer}/{z}/{x}/{y}.png
   tileProxyBase: "https://orbita-satellite-proxy.onrender.com/api/satellite",
+  // Optional extra routes to the same tiles (first one that answers a test tile within 9 s wins; the
+  // choice is remembered per session). Example once the alternatives are deployed:
+  //   "https://tiles.YOUR-DOMAIN.com/api/satellite"               (Cloudflare Worker on a custom domain)
+  //   "https://www.new.espash.ir/satproxy/api/satellite"          (PHP proxy on the espash.ir host)
+  tileProxyBases: [],
   // Sentinel-2 is ~10m/px, so native data runs out of real detail well
   // before Esri's sub-meter imagery would. Zooming further just upscales
   // blur, so the practical ceiling is lower than the old maxZoom: 20.
