@@ -51,6 +51,8 @@ jobs:
         run: |
           python tools/record_launch_changes.py --apply
           python -m unittest discover -s tools -p 'test_launch_schedule_history.py' -v
+      - name: Rebuild 3D globe entity extract (keeps the globe fast and in sync)
+        run: python tools/build_globe_entities.py --apply
       - name: Rebuild relationship network from reviewed links and refreshed catalogue
         run: |
           python tools/build_relations_graph.py --apply
@@ -59,7 +61,7 @@ jobs:
         run: |
           git config user.name 'orbita-refresh-bot'
           git config user.email 'orbita-refresh-bot@users.noreply.github.com'
-          git add data/upcoming_global.json data/mission_bank_v1.json data/launch_schedule_history_v1.json data/verified_relations.json data/verified_relations_index.json
+          git add data/globe_entities_v1.json data/upcoming_global.json data/mission_bank_v1.json data/launch_schedule_history_v1.json data/verified_relations.json data/verified_relations_index.json
           if git diff --cached --quiet; then
             echo 'No changes.'
           else

@@ -6,6 +6,33 @@
  const overlay=root.getElementById('raspehr3dOverlay'),frame=root.getElementById('raspehrStage5Frame'),status=root.getElementById('raspehrStage5Status');
  if(!button||!overlay||!frame)return;
  const origin=global.location.origin;let loaded=false,ready=false,active=false,revision=0,pendingTimer=0;
+ const FRAME_URL='raspehr-3d/index.html?raspehr_3d_embedded=1&v=20261127-v22';
+ // Warm the HTTP cache with the globe's own scripts/styles/data so the first open is not
+ // 50 sequential requests over a slow route. Low priority, once, never on data-saver/2G.
+ let warmed=false;
+ function warmGlobe(){
+  if(warmed||loaded)return;
+  const c=global.navigator&&global.navigator.connection;
+  if(c&&(c.saveData||/2g/.test(c.effectiveType||'')))return;
+  warmed=true;
+  const base=new URL(FRAME_URL,global.location.href);
+  const low=u=>global.fetch(u,{priority:'low'}).catch(function(){});
+  global.fetch(base.href,{priority:'low'}).then(r=>r.ok?r.text():'').then(html=>{
+   const seen=new Set();
+   html.replace(/<(?:script[^>]+src|link[^>]+href)=["']([^"']+)["']/g,function(m,u){
+    if(/^(?:https?:)?\/\//.test(u)||/\.(?:png|jpe?g|svg|ico)(?:\?|$)/.test(u))return m;
+    const abs=new URL(u,base).href;if(!seen.has(abs)){seen.add(abs);low(abs);}return m;
+   });
+   low(new URL('../data/globe_entities_v1.json',base).href);
+  }).catch(function(){warmed=false;});
+ }
+ ['pointerenter','focus','touchstart'].forEach(ev=>button.addEventListener(ev,warmGlobe,{passive:true,once:false}));
+ // After the 2D map is idle for a while, warm quietly so even the first click is fast.
+ function warmWhenIdle(){
+  if(!global.map||(global.map.areTilesLoaded&&!global.map.areTilesLoaded())||(global.map.isMoving&&global.map.isMoving())){global.setTimeout(warmWhenIdle,6000);return;}
+  (global.requestIdleCallback||global.setTimeout)(warmGlobe,global.requestIdleCallback?{timeout:5000}:1500);
+ }
+ global.setTimeout(warmWhenIdle,12000);
  const dossier=root.getElementById('detail');
  function syncDossierVisibility(){
   // A profile can open asynchronously: observe its own open state, not its
@@ -30,7 +57,7 @@
   if(!global.RaspehrStage5MapAdapter){note('نقشه دوبعدی هنوز آماده نیست.');return;}
   revision++;global.clearTimeout(pendingTimer);
   toggleVisual(true);note(ready?'':'در حال آماده‌سازی کره سه‌بعدی…');
-  if(!loaded){loaded=true;frame.src='raspehr-3d/index.html?raspehr_3d_embedded=1&v=20261127-v22';}
+  if(!loaded){loaded=true;frame.src=FRAME_URL;}
   else if(ready){stage6Visible(true);send('apply',global.RaspehrStage5MapAdapter.getState(),revision);note('');}
  }
  function finishBack(state,message){

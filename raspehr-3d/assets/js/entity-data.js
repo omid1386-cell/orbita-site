@@ -84,8 +84,27 @@
     }
     return {all,markers,missing,roles,errors,counts:{total:all.length,markers:markers.length,missing:missing.length,company:all.filter(x=>x.kind==='company').length,site:all.filter(x=>x.kind==='site').length,recovery:all.filter(x=>x.kind==='recovery').length}};
   }
+  // Fast path: a ~140 KB extract (tools/build_globe_entities.py) instead of the 7.6 MB full files.
+  // Any problem (missing, stale shape, bad counts) silently falls back to the full sources below.
+  async function loadSlim(fetcher) {
+    try {
+      const r=await fetcher('../data/globe_entities_v1.json',{cache:'no-cache'});
+      if(!r.ok) return null;
+      const j=await r.json();
+      if(!j||j.schema_version!==1||!j.counts) return null;
+      const groups={};
+      for(const k of ['company','site','recovery']){
+        if(!Array.isArray(j[k])||j[k].length!==j.counts[k]||!j[k].length) return null;
+        groups[k]=j[k];
+      }
+      const built=buildRecords(groups);
+      return built.errors.length ? null : built;
+    } catch(e) { return null; }
+  }
   async function load(options) {
     const fetcher=(options&&options.fetch) || global.fetch.bind(global);
+    const fast=await loadSlim(fetcher);
+    if(fast) return fast;
     const result=await Promise.allSettled(SOURCES.map(async source=>{
       const r=await fetcher(source.url,{cache:'no-cache'});
       if(!r.ok) throw new Error(source.kind+': HTTP '+r.status);

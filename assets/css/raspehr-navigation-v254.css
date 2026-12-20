@@ -123,3 +123,13 @@
 .rs3d-dock-chevron svg{display:block;transition:transform .2s}
 .raspehr-stage5-dock #raspehrStage5Toggle:hover .rs3d-dock-chevron svg{transform:translate(1px,-1px)}
 @media (prefers-reduced-motion:reduce){.raspehr-stage5-dock #raspehrStage5Toggle:hover .rs3d-orbit{animation:none}}
+
+/* 3D button placement: compact tool button in the map-control column (bottom corner, above zoom),
+   like other map toggles — keeps the top-left free and clear of notices. Mobile keeps its own rule. */
+@media (min-width:701px){
+ .raspehr-stage5-dock{top:auto;bottom:172px;left:auto;right:10px;inset-inline-end:auto;align-items:flex-end;max-width:none}
+ .raspehr-stage5-dock #raspehrStage5Toggle{flex-direction:column;gap:3px;width:56px;padding:8px 4px 7px;border-radius:13px}
+ .raspehr-stage5-dock #raspehrStage5Toggle .rs3d-dock-label{font-size:9.5px;font-weight:700;letter-spacing:0;text-align:center;white-space:normal;line-height:1.3}
+ .raspehr-stage5-dock #raspehrStage5Toggle .rs3d-dock-chevron{display:none}
+ .raspehr-stage5-dock #raspehrStage5Status{position:absolute;right:60px;bottom:6px;white-space:nowrap}
+}
