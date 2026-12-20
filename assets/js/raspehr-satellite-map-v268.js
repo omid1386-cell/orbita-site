@@ -412,8 +412,10 @@
       return false;
     }
     if (active) return true;
+    wakeTileProxy();
     active = true;
     tileErrors = 0;
+    satelliteRetries = 0;
     if (!addSatelliteLayers()) {
       active = false;
       setStatus(copy("failed"), true);
@@ -434,12 +436,37 @@
     return true;
   }
 
+  // The tile proxy is a free-tier service that sleeps when idle; its first requests fail while it
+  // wakes up (often 30-60 s). Wake it early, and survive that window with a few delayed re-installs
+  // of the layer instead of giving up after five failed tiles.
+  var proxyWakeSent = 0, satelliteRetries = 0, satelliteRetryTimer = 0;
+  function wakeTileProxy() {
+    try {
+      if (Date.now() - proxyWakeSent < 120000 || !configured()) return;
+      proxyWakeSent = Date.now();
+      var base = String(config.tileProxyBase || "").replace(/\/api\/satellite\/?$/, "");
+      fetch(base + "/healthz", { mode: "no-cors", cache: "no-store", priority: "low" }).catch(function () {});
+    } catch (e) {}
+  }
   function handleMapError(event) {
     if (!active || !event) return;
     var sourceId = event.sourceId || (event.source && event.source.id) || "";
     if (sourceId !== SOURCE_ID && sourceId !== LABEL_SOURCE_ID) return;
     tileErrors++;
-    if (tileErrors >= 5) {
+    if (tileErrors >= 8) {
+      if (satelliteRetries < 3 && !satelliteRetryTimer) {
+        var delay = [4000, 10000, 20000][satelliteRetries++];
+        wakeTileProxy();
+        satelliteRetryTimer = setTimeout(function () {
+          satelliteRetryTimer = 0;
+          if (!active || !map) return;
+          tileErrors = 0;
+          try { restoreNormalLayers(); } catch (e) {}
+          if (!addSatelliteLayers()) { active = false; setStatus(copy("failed"), true); updateUI(); }
+        }, delay);
+        return;
+      }
+      if (satelliteRetryTimer) return;
       active = false;
       restoreNormalLayers();
       setStatus(copy("failed"), true);
@@ -473,8 +500,11 @@
     map.on("zoomend", updateUI);
     map.on("style.load", handleStyleLoad);
     map.on("error", handleMapError);
+    // Wake the proxy as soon as the visitor shows interest in the satellite control.
+    try { ui.root && ui.root.addEventListener("pointerenter", wakeTileProxy, { passive: true }); } catch (e) {}
+    if (window.requestIdleCallback) requestIdleCallback(wakeTileProxy, { timeout: 8000 }); else setTimeout(wakeTileProxy, 4000);
     map.on("sourcedata", function (event) {
-      if (event && (event.sourceId === SOURCE_ID || event.sourceId === LABEL_SOURCE_ID) && event.isSourceLoaded) tileErrors = 0;
+      if (event && (event.sourceId === SOURCE_ID || event.sourceId === LABEL_SOURCE_ID) && (event.isSourceLoaded || event.tile)) { tileErrors = 0; if (event.tile) satelliteRetries = 0; }
     });
     updateUI();
     return true;

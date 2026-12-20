@@ -618,6 +618,7 @@
     }
     // Require a render after genuine tile data, including the offline country layer.
     splashMapStyleReady=true;
+    switchRevertTarget="";
     window.RASPEHR_BASEMAP_STATE={mode:activeMapStyleMode,transitioning:false};
     hideMapStyleVeil();
     if(mapStyleWatchdogTimer){clearTimeout(mapStyleWatchdogTimer);mapStyleWatchdogTimer=0;}
@@ -1550,7 +1551,30 @@
     setPageContext();
   }
   bindReportForm();
+  // While a style switch is in flight this holds the provider the visitor was just looking at.
+  // If the new provider fails to deliver, we return to it instead of dropping to the local map.
+  var switchRevertTarget = "";
+  function revertFailedStyleSwitch(reason) {
+    var target = switchRevertTarget; switchRevertTarget = "";
+    MAP_STYLE = target;
+    THEME = MAP_STYLE === "dark" ? "navy" : "light";
+    try { localStorage.setItem("orbita_map_style", MAP_STYLE); localStorage.setItem("orbita_theme", THEME); } catch (e) {}
+    document.documentElement.setAttribute("data-theme", THEME);
+    var chip = $("#mapStyleChip"), lbl = chip && chip.querySelector(".lb");
+    if (lbl) lbl.textContent = t("style_" + MAP_STYLE);
+    console.warn("[keyban-basemap] switch failed (" + reason + "); keeping previous online map");
+    var status = document.getElementById("mapStatus");
+    if (status) {
+      status.textContent = LANG === "fa" ? "نقشهٔ جدید در دسترس نبود؛ نقشهٔ قبلی حفظ شد." :
+        LANG === "ar" ? "تعذّر تحميل الخريطة الجديدة؛ تم الاحتفاظ بالخريطة السابقة." : "The new map is unavailable; the previous map was kept.";
+      status.style.display = "block";
+      setTimeout(function () { if (status.textContent && splashMapStyleReady) status.style.display = "none"; }, 4500);
+    }
+    cancelBasemapRetry(true); automaticBasemapFallback = false; basemapFailureReason = "";
+    applyMapStyle();
+  }
   function cycleMapStyle() {
+    if (map && BASEMODE === "online" && activeMapStyleMode === "online" && splashMapStyleReady) switchRevertTarget = MAP_STYLE;
     // Switch to the actual original provider, not a recolored map.
     MAP_STYLE = MAP_STYLE === "dark" ? "sunny" : "dark";
 
@@ -2132,6 +2156,33 @@
     };
     if(window.requestIdleCallback)requestIdleCallback(run,{timeout:2500});else setTimeout(run,900);
   }
+  var ancestorWarmed=Object.create(null), ancestorWarmCount=0, ancestorWarmTimer=0;
+  function warmAncestorTiles(){
+    if(!map||BASEMODE!=="online"||activeMapStyleMode!=="online"||!splashMapStyleReady||mapStyleTransitionPending)return;
+    if(navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType||"")))return;
+    if((map.isMoving&&map.isMoving())||(map.areTilesLoaded&&!map.areTilesLoaded()))return;
+    var zoom=map.getZoom(), center=map.getCenter();
+    if(zoom<3.5)return;
+    if(ancestorWarmCount>600){ancestorWarmed=Object.create(null);ancestorWarmCount=0;}
+    basemapSourceIds.forEach(function(id){
+      var src;try{src=map.getSource(id);}catch(e){return;}
+      if(!src||src.type!=="vector"||!Array.isArray(src.tiles)||!src.tiles.length)return;
+      [1,2,3].forEach(function(d){
+        viewportTileURLs(src,center,zoom-d).forEach(function(res){
+          if(ancestorWarmed[res])return;
+          ancestorWarmed[res]=1;ancestorWarmCount++;
+          lowFetch(res).then(function(r){if(r)return r.arrayBuffer();}).catch(function(){});
+        });
+      });
+    });
+  }
+  function scheduleAncestorWarm(){
+    if(ancestorWarmTimer)clearTimeout(ancestorWarmTimer);
+    ancestorWarmTimer=setTimeout(function(){
+      ancestorWarmTimer=0;
+      if(window.requestIdleCallback)requestIdleCallback(warmAncestorTiles,{timeout:3000});else warmAncestorTiles();
+    },700);
+  }
   function warmAlternateViewportTiles(url,style){
     if(intentWarmed[url]||!map||BASEMODE!=="online"||!splashMapStyleReady||mapStyleTransitionPending)return;
     if(navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType||"")))return;
@@ -2354,6 +2405,7 @@
   }
   function useOfflineStyleFallback(reason, manual) {
     if (!map) return;
+    if (!manual && switchRevertTarget && switchRevertTarget !== MAP_STYLE && BASEMODE === "online") { revertFailedStyleSwitch(reason); return; }
     cancelBasemapRetry(!!manual);
     automaticBasemapFallback = !manual;
     manualBasemapSelection = !!manual;
@@ -2981,6 +3033,7 @@
       }
       checkRenderedBasemap(); if(espashDeployment)checkEspashRenderedBasemap();
     });
+    map.on("moveend", scheduleAncestorWarm);
     map.on("click", handleCountryMapClick);
     map.on("movestart", clearMapInteractionHover); // never leave a tooltip behind during a camera flight/pan
     var rafZoom = null;
