@@ -22,6 +22,22 @@ const NodeCache = require("node-cache");
 
 const app = express();
 
+// CORS: the browser loads these tiles from a different origin than the
+// page itself (e.g. page on orbita-site.onrender.com / espash.ir, tiles
+// from orbita-satellite-proxy.onrender.com). MapLibre GL draws raster
+// tiles into a WebGL texture, which requires the response to carry an
+// Access-Control-Allow-Origin header -- without it the browser silently
+// blocks the image and MapLibre reports a source "error" event, which is
+// exactly the "دریافت تصاویر ماهواره‌ای ناموفق بود" failure users saw.
+// These are public, non-personalized map tiles (no cookies/credentials
+// involved), so allowing any origin is safe here.
+app.use((req, res, next) => {
+  res.set("Access-Control-Allow-Origin", "*");
+  res.set("Access-Control-Allow-Methods", "GET, OPTIONS");
+  if (req.method === "OPTIONS") return res.sendStatus(204);
+  next();
+});
+
 const CLIENT_ID = process.env.CDSE_CLIENT_ID;
 const CLIENT_SECRET = process.env.CDSE_CLIENT_SECRET;
 const INSTANCE_ID = process.env.CDSE_INSTANCE_ID;
