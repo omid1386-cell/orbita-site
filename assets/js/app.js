@@ -2898,7 +2898,7 @@
       // Capping it keeps desktop visually sharp while bringing its rendering cost back in
       // line with mobile, where the small CSS viewport already keeps pixel counts low.
       pixelRatio: Math.min(window.devicePixelRatio || 1, mobileView() ? 2 : 1.5),
-      maxTileCacheSize: !mobileView() && (!navigator.deviceMemory || navigator.deviceMemory >= 4) ? 384 : 256,
+      maxTileCacheSize: !mobileView() && (!navigator.deviceMemory || navigator.deviceMemory >= 4) ? (navigator.deviceMemory >= 8 || !navigator.deviceMemory ? 640 : 480) : 256,
       trackResize: !window.ResizeObserver,
       attributionControl: { compact: true },
       customAttribution: "© OpenStreetMap contributors; Terrae"

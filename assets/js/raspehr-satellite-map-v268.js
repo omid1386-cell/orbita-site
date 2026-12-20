@@ -594,7 +594,7 @@
     map.on("error", handleMapError);
     // Wake the proxy as soon as the visitor shows interest in the satellite control.
     try { ui.root && ui.root.addEventListener("pointerenter", wakeTileProxy, { passive: true }); } catch (e) {}
-    if (window.requestIdleCallback) requestIdleCallback(wakeTileProxy, { timeout: 8000 }); else setTimeout(wakeTileProxy, 4000);
+    // No automatic wake-up at page load: it competed with the basemap tiles on slow routes. Wake only on interest/enable.
     map.on("sourcedata", function (event) {
       if (event && (event.sourceId === SOURCE_ID || event.sourceId === LABEL_SOURCE_ID) && (event.isSourceLoaded || event.tile)) { tileErrors = 0; if (event.tile) satelliteRetries = 0; }
     });
