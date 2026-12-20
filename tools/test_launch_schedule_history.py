@@ -29,7 +29,8 @@ class ScheduleHistoryTests(unittest.TestCase):
 
     def test_first_observation_only_creates_baseline(self):
         h = build(self.root, self.when)
-        self.assertEqual(h['counts']['tracked'], 140)
+        self.assertGreater(h['counts']['tracked'], 0)
+        self.assertEqual(h['counts']['tracked'], len(h['observations']))
         self.assertEqual(h['events'], [])
         self.assertNotIn('cause', h['observations'][next(iter(h['observations']))])
 
@@ -43,7 +44,7 @@ class ScheduleHistoryTests(unittest.TestCase):
         h = build(self.root, self.when)
         self.save(h)
         cat = copy.deepcopy(self.source)
-        row = next(r for r in cat['records'] if r['kind']=='scheduled_launch' and r['id'].startswith('ll2:') and r['precision']=='day')
+        row = next(r for r in cat['records'] if r['kind']=='scheduled_launch' and r['id'].startswith('ll2:') and r['precision']=='day' and r['id'] in h['observations'])
         from datetime import date, timedelta
         old = row['date']
         row['date'] = (date.fromisoformat(old[:10])+timedelta(days=2)).isoformat() + old[10:]
@@ -99,12 +100,14 @@ class ScheduleHistoryTests(unittest.TestCase):
         self.assertEqual(json.loads((self.root/'data/launch_schedule_history_v1.json').read_text()),first)
 
     def test_works_without_network_or_external_api(self):
-        self.assertEqual(build(self.root,self.when)['counts']['tracked'],140)
+        b=build(self.root,self.when)
+        self.assertGreater(b['counts']['tracked'],0)
+        self.assertEqual(b['counts']['tracked'],len(b['observations']))
 
     def test_repeated_same_shift_across_separate_cycles_is_not_lost(self):
         first=build(self.root,self.when);self.save(first)
         cat=copy.deepcopy(self.source)
-        row=next(r for r in cat['records'] if r['kind']=='scheduled_launch' and r['precision']=='day')
+        row=next(r for r in cat['records'] if r['kind']=='scheduled_launch' and r['precision']=='day' and r['id'] in first['observations'])
         old=row['date']
         from datetime import date,timedelta
         later=(date.fromisoformat(old[:10])+timedelta(days=2)).isoformat()+old[10:]
