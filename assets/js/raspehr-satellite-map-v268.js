@@ -342,8 +342,19 @@
         // basemap underneath) whenever the view zoom drops below
         // MIN_ZOOM, so the raster source above never has a reason to
         // fetch a below-floor tile in the first place.
+        //
+        // Deliberately NOT setting a layer-level maxzoom here (unlike the
+        // old Esri path): the base map layers underneath are hidden while
+        // satellite mode is active (see snapshotAndToneDownBaseStyle), so
+        // if this raster layer also cut off visibility past the source's
+        // maxzoom, zooming in past native Sentinel-2 resolution produced a
+        // fully black screen (neither layer was rendering). The source's
+        // own maxzoom (set below) still caps which tiles get fetched from
+        // the proxy; MapLibre's standard behaviour beyond that is to
+        // overzoom -- reuse and upscale the last real tile -- which is
+        // blurrier but always shows *something*, matching how every other
+        // slippy-map provider (Google, Bing, etc.) handles this.
         minzoom: MIN_ZOOM,
-        maxzoom: Number(config.maxZoom) || 16,
         paint: { "raster-opacity": 1, "raster-fade-duration": 0 }
       }, bottomLayer);
 
