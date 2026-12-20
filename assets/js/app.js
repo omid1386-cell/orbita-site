@@ -3329,7 +3329,7 @@
     var total = LAYER_CATEGORIES.filter(function (item) { return filters[item.k]; }).length;
     var html = '<button type="button" class="lchip layer-panel-toggle" id="layerPanelToggle"' +
       ' aria-controls="layerPanel" aria-expanded="' + String(layerPanelMode !== "closed") + '">' +
-      '<span class="layer-toggle-icon" aria-hidden="true">☷</span><span class="lb">' + esc(layerCopy("title")) + '</span>' +
+      '<span class="layer-toggle-icon" aria-hidden="true"><svg class="kb-ico" aria-hidden="true" focusable="false"><use href="#kb-i-layers"/></svg></span><span class="lb">' + esc(layerCopy("title")) + '</span>' +
       '<span class="n">' + fmtNum(total) + '/' + fmtNum(LAYER_CATEGORIES.length) + '</span></button>' +
       '';
     $("#layerbar").innerHTML = html;

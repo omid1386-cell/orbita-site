@@ -211,7 +211,8 @@
     openButton.textContent = "";
     var icon = document.createElement("span");
     icon.setAttribute("aria-hidden", "true");
-    icon.textContent = "🛬";
+    icon.className = "kb-chip";
+    icon.innerHTML = '<svg class="kb-ico" aria-hidden="true" focusable="false"><use href="#kb-i-landing"/></svg>';
     var label = document.createElement("span");
     label.textContent = tr("open");
     openButton.appendChild(icon);
