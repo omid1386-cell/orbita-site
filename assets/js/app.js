@@ -2167,7 +2167,7 @@
     basemapSourceIds.forEach(function(id){
       var src;try{src=map.getSource(id);}catch(e){return;}
       if(!src||src.type!=="vector"||!Array.isArray(src.tiles)||!src.tiles.length)return;
-      [1,2,3].forEach(function(d){
+      [1,2,3,4].forEach(function(d){
         viewportTileURLs(src,center,zoom-d).forEach(function(res){
           if(ancestorWarmed[res])return;
           ancestorWarmed[res]=1;ancestorWarmCount++;
@@ -3409,11 +3409,17 @@
       return shared;
     }
     var cell = z < 2.5 ? 30 : z < 3.5 ? 24 : 18;                            // screen pixels
+    // Bins are anchored to the world (Web-Mercator pixels at a half-step quantised zoom), not to
+    // the current screen: grouping no longer shifts with pan/zoom jitter, so markers stop hopping
+    // between clusters on every zoom-out and only regroup when the quantised zoom changes.
+    var worldSize = 512 * Math.pow(2, Math.floor(z * 2) / 2);
     var bins = {}, order = [];
     pts.forEach(function (p) {
-      var s;
-      try { s = map.project([p.o.lon, p.o.lat]); } catch (e) { return; }
-      var key = Math.round(s.x / cell) + "|" + Math.round(s.y / cell);
+      var lon = Number(p.o.lon), lat = Math.max(-85.0511, Math.min(85.0511, Number(p.o.lat)));
+      if (!isFinite(lon) || !isFinite(lat)) return;
+      var wx = (lon + 180) / 360 * worldSize;
+      var wy = (0.5 - Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360)) / (2 * Math.PI)) * worldSize;
+      var key = Math.floor(wx / cell) + "|" + Math.floor(wy / cell);
       if (!bins[key]) { bins[key] = { pts: [] }; order.push(bins[key]); }
       bins[key].pts.push(p);
     });
@@ -3897,7 +3903,8 @@
     }
     // Query only during marker-source loading, never for ordinary settled frames.
     var nativeReady=!!(map.getSource(MARKER_SOURCE) && map.getLayer(MARKER_POINT_LAYER) && map.getLayer(MARKER_CLUSTER_CIRCLE_LAYER));
-    if (nativeReady && !mapStyleTransitionPending && map.isSourceLoaded(MARKER_SOURCE)) { clearMarkerBridge(); return; }
+    var mapBusy = !!(map.isZooming && map.isZooming()) || !!(map.isMoving && map.isMoving());
+    if (nativeReady && !mapStyleTransitionPending && !mapBusy && map.isSourceLoaded(MARKER_SOURCE)) { clearMarkerBridge(); return; }
     var features = markerFeatureCollection.features;
     if (!features.length) { clearMarkerBridge(); return; }
     var container = map.getCanvasContainer(), w=container.clientWidth, h=container.clientHeight;
@@ -4091,11 +4098,20 @@
     return true;
   }
   var clusterZoomBound = false;
+  var lastMidZoomRender = 0;
   function scheduleMarkerZoomRefresh(finalUpdate) {
     if (!map) return;
-    // Keep the last complete snapshot during motion. Do not feed stale,
-    // overlapping GeoJSON rebuilds into the tile worker during fast zoom.
-    if (!finalUpdate) return;
+    if (!finalUpdate) {
+      // Below the individual-pin zoom the grouping depends on zoom. Regroup while zooming, at most
+      // every 280 ms and only after a meaningful zoom change, so clusters form progressively
+      // instead of all markers popping at once after the gesture ends.
+      var zz = map.getZoom(), nowT = Date.now();
+      if ((zz < 4.2 || lastMarkerZoom < 4.2) && Math.abs(zz - lastMarkerZoom) >= 0.5 && nowT - lastMidZoomRender > 280) {
+        lastMidZoomRender = nowT;
+        renderMarkers();
+      }
+      return;
+    }
     if (markerZoomRefreshTimer) clearTimeout(markerZoomRefreshTimer);
     var z=map.getZoom();
     if (!filters.recovery && z>=4 && lastMarkerZoom>=4 && (z>=5)===(lastMarkerZoom>=5)) return;
