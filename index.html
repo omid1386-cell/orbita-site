@@ -23,7 +23,7 @@
   (function () {
     var embedded = window.RASPEHR_PROFILE_EMBEDDED;
     var styles = embedded ? [
-      'assets/css/app.css?_t=20261217-keyban-perf5',
+      'assets/css/app.css?_t=20261220-icons-v2',
       'assets/css/media-gallery.css?v=20261212-v256-gallery',
       'assets/css/raspehr-profile-host.css?v=20261123-stage4',
       'assets/css/raspehr-country-dashboard.css?v=20261212-stageD-v258',
@@ -37,7 +37,7 @@
       'assets/css/raspehr-ui-system-v262.css?v=20261212-stageH-v262'
     ] : [
       'assets/vendor/maplibre-gl.css?v=3',
-      'assets/css/app.css?_t=20261217-keyban-perf5',
+      'assets/css/app.css?_t=20261220-icons-v2',
       'assets/css/raspehr-satellite-map-v268.css?v=20261213-k4-v268',
       'assets/css/launch-mission-ui.css?v=20261127-ux-v23-launch-card-fix',
       'assets/css/upcoming-event-display.css?v=20261121-step7',
@@ -60,7 +60,7 @@
       'assets/css/raspehr-detail-tabs-v260.css?v=20261212-stageF-v260',
       'assets/css/raspehr-dossier-analysis-v267.css?v=20261213-k3-v267',
       'assets/css/raspehr-usability-v212.css?v=20261211-v212',
-      'assets/css/raspehr-navigation-v254.css?v=20261220-icons-v1',
+      'assets/css/raspehr-navigation-v254.css?v=20261220-icons-v2',
       'assets/css/raspehr-ui-system-v262.css?v=20261212-stageH-v262'
     ];
     if (!embedded) {
@@ -354,7 +354,7 @@
   <div id="map"></div>
   <div id="mapStyleVeil" aria-hidden="true"><canvas aria-hidden="true"></canvas><div class="keyban-style-chip"><div class="map-style-veil-spin"></div><span>در حال تعویض نقشه…</span></div></div>
   <div class="raspehr-stage5-dock" id="raspehrStage5Dock">
-    <button id="raspehrStage5Toggle" type="button" aria-pressed="false" aria-controls="raspehr3dOverlay" aria-label="نمای سه‌بعدی زمین" title="بازکردن نمای سه‌بعدی کی‌بان"><svg viewBox="0 0 32 32" width="24" height="24" aria-hidden="true" focusable="false"><defs><linearGradient id="rs3dOrb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8f8ff"/><stop offset="1" stop-color="#55d1e7"/></linearGradient></defs><circle cx="16" cy="16" r="12.5" stroke="url(#rs3dOrb)" stroke-width="1.9" fill="none"/><ellipse cx="16" cy="16" rx="5.6" ry="12.5" stroke="url(#rs3dOrb)" stroke-width="1.45" fill="none"/><path d="M4 16h24M6.6 10h18.8M6.6 22h18.8" stroke="url(#rs3dOrb)" stroke-width="1.3" fill="none"/></svg><span class="rs3d-dock-label" data-rsnav-fa="نمای سه‌بعدی" data-rsnav-en="3D Earth" data-rsnav-ar="عرض ثلاثي الأبعاد">نمای سه‌بعدی</span><span class="rs3d-dock-chevron" aria-hidden="true">↗</span></button>
+    <button id="raspehrStage5Toggle" type="button" aria-pressed="false" aria-controls="raspehr3dOverlay" aria-label="نمای سه‌بعدی زمین" title="بازکردن نمای سه‌بعدی کی‌بان"><span class="rs3d-orb" aria-hidden="true"><svg viewBox="0 0 32 32" width="26" height="26" focusable="false" fill="none" stroke-linecap="round"><defs><linearGradient id="rs3dOrb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3fbff"/><stop offset="1" stop-color="#4fcde4"/></linearGradient></defs><circle cx="16" cy="16" r="9.6" stroke="url(#rs3dOrb)" stroke-width="1.7"/><ellipse cx="16" cy="16" rx="4.2" ry="9.6" stroke="url(#rs3dOrb)" stroke-width="1.2"/><path d="M6.5 16h19M8 11.3h16M8 20.7h16" stroke="url(#rs3dOrb)" stroke-width="1.1" opacity=".85"/><g class="rs3d-orbit"><ellipse cx="16" cy="16" rx="14.2" ry="5.4" transform="rotate(-24 16 16)" stroke="#e9c880" stroke-width="1.3" stroke-dasharray="2.2 2.6"/><circle cx="27.6" cy="10.4" r="1.9" fill="#f6d78f" stroke="none"/></g></svg></span><span class="rs3d-dock-label" data-rsnav-fa="نمای سه‌بعدی" data-rsnav-en="3D Earth" data-rsnav-ar="عرض ثلاثي الأبعاد">نمای سه‌بعدی</span><span class="rs3d-dock-chevron" aria-hidden="true"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14 14 6M7.5 6H14v6.5"/></svg></span></button>
     <span id="raspehrStage5Status" role="status" aria-live="polite" hidden></span>
   </div>
   <section id="raspehr3dOverlay" class="raspehr-stage5-overlay" aria-label="نمای سه‌بعدی تعاملی کی‌بان" hidden>

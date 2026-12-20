@@ -111,3 +111,15 @@
 .layer-toggle-icon .kb-ico{width:17px;height:17px;vertical-align:-.25em}
 .rsnav-more-menu .kb-ico{width:17px;height:17px}
 @media (prefers-reduced-motion:reduce){.kb-ico,.kb-chip{transition:none}.rsnav-item:hover .kb-ico{transform:none}}
+
+/* 3D dock button: orbiting-satellite globe, calmer gradient, smooth hover */
+#view-map > #raspehrStage5Dock button,.raspehr-stage5-dock button{display:inline-flex;align-items:center;gap:9px;transition:transform .2s cubic-bezier(.3,.7,.3,1),box-shadow .25s,border-color .25s}
+.raspehr-stage5-dock #raspehrStage5Toggle{background:linear-gradient(125deg,#15324a,#0a1a29);border-color:rgba(233,200,128,.75)}
+.raspehr-stage5-dock #raspehrStage5Toggle:hover{transform:translateY(-1px);border-color:#f0d494;box-shadow:0 8px 22px rgba(0,0,0,.4),0 0 0 3px rgba(233,200,128,.14)}
+.rs3d-orb{display:inline-grid;place-items:center;background:transparent!important;padding:0!important}
+.rs3d-orbit{transform-origin:16px 16px}
+.raspehr-stage5-dock #raspehrStage5Toggle:hover .rs3d-orbit{animation:rs3dspin 6s linear infinite}
+@keyframes rs3dspin{to{transform:rotate(360deg)}}
+.rs3d-dock-chevron svg{display:block;transition:transform .2s}
+.raspehr-stage5-dock #raspehrStage5Toggle:hover .rs3d-dock-chevron svg{transform:translate(1px,-1px)}
+@media (prefers-reduced-motion:reduce){.raspehr-stage5-dock #raspehrStage5Toggle:hover .rs3d-orbit{animation:none}}
