@@ -3,40 +3,19 @@
   "source": "Launch Library 2 (The Space Devs), v2.3.0",
   "scope": "all_upcoming_launches_reported_by_source",
   "coverage_status": "complete_from_source_at_fetch_time",
-  "updated_utc": "2026-12-21T00:31:53Z",
-  "window_start_utc": "2026-12-21T00:31:53Z",
-  "window_end_utc_exclusive": "2027-04-20T00:31:53Z",
+  "updated_utc": "2026-12-21T13:16:59Z",
+  "window_start_utc": "2026-12-21T13:16:59Z",
+  "window_end_utc_exclusive": "2027-04-20T13:16:59Z",
   "horizon_days": 120,
-  "count": 58,
+  "count": 57,
   "pages_fetched": 1,
   "country_quality": {
-    "operator_covered": 57,
-    "operator_with_id": 58,
-    "site_covered": 58,
-    "site_with_pad_id": 58
+    "operator_covered": 56,
+    "operator_with_id": 57,
+    "site_covered": 57,
+    "site_with_pad_id": 57
   },
   "launches": [
-    {
-      "ll2_id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
-      "event_kind": "launch",
-      "net": "2026-12-21T00:40:00Z",
-      "net_precision": "Hour",
-      "status": "Go",
-      "status_name": "Go for Launch",
-      "launch_name": "Long March 8A | SatNet LEO Group TBD?",
-      "rocket_name": "Long March 8A",
-      "mission_name": "SatNet LEO Group TBD?",
-      "mission_type": "Communications",
-      "operator_id": 88,
-      "operator_name": "China Aerospace Science and Technology Corporation",
-      "operator_country_code": "CHN",
-      "pad_id": 218,
-      "pad_name": "Commercial LC-1",
-      "location_id": 8,
-      "location_name": "Wenchang Space Launch Site, People's Republic of China",
-      "launch_country_code": "CHN",
-      "last_updated": "2026-12-21T00:30:22Z"
-    },
     {
       "ll2_id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
       "event_kind": "launch",
@@ -103,7 +82,7 @@
     {
       "ll2_id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
       "event_kind": "launch",
-      "net": "2026-12-22T01:45:00Z",
+      "net": "2026-12-23T01:45:00Z",
       "net_precision": "Minute",
       "status": "Go",
       "status_name": "Go for Launch",
@@ -119,7 +98,7 @@
       "location_id": 10,
       "location_name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "launch_country_code": "NZL",
-      "last_updated": "2026-12-19T22:32:18Z"
+      "last_updated": "2026-12-21T01:24:36Z"
     },
     {
       "ll2_id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
