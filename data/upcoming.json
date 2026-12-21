@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20",
- "window_end": "2027-03-20",
+ "updated": "2026-12-21",
+ "window_end": "2027-03-21",
  "sites_covered": [
   "ccsfs",
   "vandenberg",
@@ -128,9 +128,9 @@
   {
    "site": "mahia",
    "ll2_id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-   "net": "2026-12-22T01:45:00Z",
-   "date_label_fa": "2026-12-22",
-   "date_label_en": "2026-12-22",
+   "net": "2026-12-23T01:45:00Z",
+   "date_label_fa": "2026-12-23",
+   "date_label_en": "2026-12-23",
    "precision": "day",
    "precision_fa": "روز و ساعت مشخص",
    "precision_en": "Confirmed date & time",
