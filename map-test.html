@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تست سرویس‌های نقشه — کی‌بان</title>
+<link rel="stylesheet" href="assets/vendor/maplibre-gl.css?v=3">
+<style>
+  body{margin:0;background:#0b1a2b;color:#e8eef3;font-family:Vazirmatn,Tahoma,sans-serif;font-size:14px;line-height:1.7}
+  header{padding:14px 16px;border-bottom:1px solid #22384f}
+  h1{font-size:17px;margin:0 0 4px}
+  header p{margin:0;color:#9fb3c4;font-size:12.5px}
+  .bar{display:flex;gap:8px;flex-wrap:wrap;padding:12px 16px}
+  button{font:inherit;background:#1d4a5e;color:#fff;border:1px solid #3d8090;border-radius:8px;padding:8px 14px;cursor:pointer}
+  button:disabled{opacity:.5;cursor:default}
+  #net{padding:0 16px 6px;color:#9fb3c4;font-size:12.5px}
+  .list{display:grid;gap:12px;padding:4px 16px 24px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+  .card{background:#102539;border:1px solid #22384f;border-radius:10px;overflow:hidden}
+  .head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 10px}
+  .name{font-weight:700}
+  .host{direction:ltr;font-size:11px;color:#8aa0b2}
+  .st{font-size:12.5px;white-space:nowrap}
+  .ok{color:#4ade80}.bad{color:#f87171}.wait{color:#fbbf24}
+  .map{height:170px;background:#08131f}
+  .detail{direction:ltr;text-align:left;font-size:11px;color:#8aa0b2;padding:6px 10px 8px;min-height:16px}
+  textarea{display:block;width:calc(100% - 32px);margin:0 16px 24px;height:140px;direction:ltr;font-size:12px;background:#08131f;color:#cfe;border:1px solid #22384f;border-radius:8px}
+</style>
+</head>
+<body>
+<header>
+  <h1>تست سرویس‌های نقشه پایه</h1>
+  <p>این صفحه را با اینترنت همراه و <b>بدون VPN</b> باز کنید و «شروع تست» را بزنید. هر سرویس جداگانه آزمایش می‌شود (حداکثر ۲۰ ثانیه برای هرکدام).</p>
+</header>
+<div class="bar">
+  <button id="run" type="button">شروع تست</button>
+  <button id="copy" type="button" disabled>کپی نتایج</button>
+</div>
+<div id="net"></div>
+<div class="list" id="list"></div>
+<textarea id="out" readonly placeholder="نتایج پس از پایان تست اینجا نمایش داده می‌شود"></textarea>
+
+<script src="assets/vendor/maplibre-gl.js?v=3"></script>
+<script>
+(function(){
+  // Each entry: a public MapLibre style. The test measures: style JSON download,
+  // first vector tile received, and the map fully drawn (idle).
+  var PROVIDERS = [
+    {id:"carto-dark",  name:"CARTO تیره (نقشه فعلی)", style:"https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json"},
+    {id:"jawg-sunny",  name:"Jawg روشن (نقشه فعلی)",  style:"assets/geo/jawg_sunny.json"},
+    {id:"ofm-dark",    name:"OpenFreeMap تیره",        style:"https://tiles.openfreemap.org/styles/dark"},
+    {id:"ofm-positron",name:"OpenFreeMap روشن",        style:"https://tiles.openfreemap.org/styles/positron"},
+    {id:"mtk-dark",    name:"Maptoolkit تیره",         style:"https://styles.maptoolkit.org/dark.json"},
+    {id:"mtk-light",   name:"Maptoolkit روشن",         style:"https://styles.maptoolkit.org/light.json"},
+    {id:"vt-eclipse",  name:"VersaTiles تیره",         style:"https://tiles.versatiles.org/assets/styles/eclipse/style.json"},
+    {id:"vt-neutrino", name:"VersaTiles روشن",         style:"https://tiles.versatiles.org/assets/styles/neutrino/style.json"}
+  ];
+  var LIMIT = 20000;
+  var list = document.getElementById("list"), out = document.getElementById("out");
+  var runBtn = document.getElementById("run"), copyBtn = document.getElementById("copy");
+  var results = [];
+
+  function hostOf(u){ try{ return new URL(u, location.href).host; }catch(e){ return u; } }
+  var c = navigator.connection || {};
+  document.getElementById("net").textContent =
+    "مرورگر: " + navigator.userAgent.replace(/\s+/g," ").slice(0,120) +
+    (c.effectiveType ? " · شبکه: " + c.effectiveType : "");
+
+  PROVIDERS.forEach(function(p){
+    var card = document.createElement("div"); card.className = "card";
+    card.innerHTML = '<div class="head"><div><div class="name"></div><div class="host"></div></div><div class="st wait">در انتظار</div></div><div class="map"></div><div class="detail"></div>';
+    card.querySelector(".name").textContent = p.name;
+    card.querySelector(".host").textContent = hostOf(p.style);
+    list.appendChild(card);
+    p.el = card;
+  });
+
+  function setStatus(p, cls, text, detail){
+    var st = p.el.querySelector(".st"); st.className = "st " + cls; st.textContent = text;
+    if (detail !== undefined) p.el.querySelector(".detail").textContent = detail;
+  }
+
+  function fetchStyle(url){
+    var ctl = window.AbortController ? new AbortController() : null;
+    var t = setTimeout(function(){ if(ctl) ctl.abort(); }, LIMIT);
+    return fetch(url, ctl ? {signal: ctl.signal, cache: "no-store"} : {cache:"no-store"})
+      .then(function(r){ if(!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .finally(function(){ clearTimeout(t); });
+  }
+
+  function testOne(p){
+    return new Promise(function(resolve){
+      var t0 = performance.now(), r = {id:p.id, style:null, firstTile:null, idle:null, errors:0, error:""};
+      setStatus(p, "wait", "در حال تست…", "");
+      fetchStyle(p.style).then(function(style){
+        r.style = Math.round(performance.now() - t0);
+        var map, done = false, timer;
+        function finish(){
+          if (done) return; done = true; clearTimeout(timer);
+          var ok = r.firstTile !== null;
+          if (ok) setStatus(p, "ok", "✓ کار می‌کند · " + (r.firstTile/1000).toFixed(1) + " ث",
+            "style " + r.style + "ms · first tile " + r.firstTile + "ms · drawn " + (r.idle===null ? "-" : r.idle + "ms") + (r.errors ? " · tile errors " + r.errors : ""));
+          else setStatus(p, "bad", "✗ کاشی نرسید", "style " + r.style + "ms · no tile in " + (LIMIT/1000) + "s" + (r.error ? " · " + r.error : ""));
+          r.ok = ok; resolve(r);
+        }
+        try {
+          map = new maplibregl.Map({container: p.el.querySelector(".map"), style: style, center:[53, 32], zoom: 2.2, interactive: true, attributionControl: false});
+        } catch(e) { r.error = "map: " + e.message; finish(); return; }
+        var sourceIds = Object.keys(style.sources || {});
+        map.on("sourcedata", function(e){
+          if (r.firstTile === null && e && e.tile && sourceIds.indexOf(e.sourceId) !== -1 && e.tile.state === "loaded")
+            r.firstTile = Math.round(performance.now() - t0);
+        });
+        map.on("idle", function(){ if (r.idle === null && r.firstTile !== null){ r.idle = Math.round(performance.now() - t0); finish(); } });
+        map.on("error", function(e){ r.errors++; var m = e && e.error && e.error.message; if (m && !r.error) r.error = String(m).slice(0,80); });
+        timer = setTimeout(finish, LIMIT);
+      }).catch(function(e){
+        r.error = e && e.name === "AbortError" ? "style timeout" : String(e && e.message || e).slice(0,80);
+        setStatus(p, "bad", "✗ استایل دریافت نشد", r.error);
+        r.ok = false; resolve(r);
+      });
+    });
+  }
+
+  runBtn.addEventListener("click", function(){
+    runBtn.disabled = true; copyBtn.disabled = true; results = []; out.value = "";
+    var chain = Promise.resolve();
+    PROVIDERS.forEach(function(p){ chain = chain.then(function(){ return testOne(p).then(function(r){ results.push(r); }); }); });
+    chain.then(function(){
+      var lines = ["KEYBAN map test · " + new Date().toISOString() + (c.effectiveType ? " · " + c.effectiveType : "")];
+      results.forEach(function(r){
+        lines.push((r.ok ? "OK  " : "FAIL") + " " + r.id + " · style=" + (r.style===null?"-":r.style) + " tile=" + (r.firstTile===null?"-":r.firstTile) + " idle=" + (r.idle===null?"-":r.idle) + (r.errors?" err="+r.errors:"") + (r.error?" ("+r.error+")":""));
+      });
+      out.value = lines.join("\n");
+      runBtn.disabled = false; copyBtn.disabled = false;
+    });
+  });
+
+  copyBtn.addEventListener("click", function(){
+    out.select();
+    try { navigator.clipboard.writeText(out.value).then(function(){ copyBtn.textContent = "کپی شد"; }); }
+    catch(e) { document.execCommand("copy"); copyBtn.textContent = "کپی شد"; }
+  });
+})();
+</script>
+</body>
+</html>
