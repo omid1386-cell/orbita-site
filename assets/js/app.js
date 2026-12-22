@@ -1661,6 +1661,8 @@
     if(!map || !automaticBasemapFallback || BASEMODE!=="offline")return;
     cancelBasemapRetry(userInitiated);
     basemapRetryAttempt++;
+    // Every retry walks the whole provider chain again from the preferred provider.
+    providerIndex[MAP_STYLE==="sunny"?"sunny":"dark"]=0;
     // Only on a repeated failure, refresh possibly stale provider metadata.
     if(basemapRetryAttempt===2)invalidateProviderStyle(onlineStyleUrl());
     BASEMODE="online";
@@ -1668,6 +1670,7 @@
     applyMapStyle(!userInitiated);
   }
   function onBasemapRendered(mode){
+    if(mode==="online"){cancelPrimaryProbe();saveProviderPref();}
     if(mode==="online" && automaticBasemapFallback){
       automaticBasemapFallback=false;cancelBasemapRetry(true);
       basemapFailureReason="";
@@ -2015,16 +2018,106 @@
     syncCountryFeatureStates();
   }
 
-  // Distinct original providers. Cache their unmodified styles separately.
+  // Basemap providers, in order, for each map style (agreed design, 2026-12-22):
+  //  1. The original provider (CARTO Dark Matter / Jawg Sunny). Field tests showed both load
+  //     within ~6 s on fixed-line (modem) internet but are unreachable on Iranian mobile data.
+  //  2. Keyban's own replica of that design (assets/geo/keyban-alt/*.json): the same colours,
+  //     widths and fonts drawn from OpenFreeMap data, which mobile data does reach. Its fonts
+  //     and icons are served from this site, so nothing else blocked is involved.
+  //  3. VersaTiles' stock style as a last online resort, then the local map.
+  // The original provider gets PRIMARY_PROBE_MS to deliver its first tile (or fails at once on
+  // an explicit network error); the decision is remembered for PROVIDER_PREF_TTL.
   var ONLINE_DARK_URL = "https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json";
   var ONLINE_SUNNY_URL = "assets/geo/jawg_sunny.json";
-  function onlineStyleUrl() { return MAP_STYLE === "sunny" ? ONLINE_SUNNY_URL : ONLINE_DARK_URL; }
+  var ALT_STYLE_VERSION = "1";
+  var PROVIDER_CHAINS = {
+    dark: [
+      {key: "carto_dark", url: ONLINE_DARK_URL},
+      {key: "keyban_alt_dark", url: "assets/geo/keyban-alt/dark.json?v=" + ALT_STYLE_VERSION},
+      {key: "versatiles_eclipse", url: "https://tiles.versatiles.org/assets/styles/eclipse/style.json"}
+    ],
+    sunny: [
+      {key: "jawg_sunny", url: ONLINE_SUNNY_URL},
+      {key: "keyban_alt_sunny", url: "assets/geo/keyban-alt/sunny.json?v=" + ALT_STYLE_VERSION},
+      {key: "versatiles_neutrino", url: "https://tiles.versatiles.org/assets/styles/neutrino/style.json"}
+    ]
+  };
+  var PRIMARY_PROBE_MS = 7000, PRIMARY_PROBE_ERROR_LIMIT = 3;
+  var PROVIDER_PREF_KEY = "keyban_provider_pref_v2", PROVIDER_PREF_TTL = 6 * 3600000, providerAdvanceGeneration = -1;
+  // Index of the provider in use for each style. The remembered choice expires after a few
+  // hours so the original provider is re-tested when the visitor's network may have changed.
+  var providerIndex = {dark: 0, sunny: 0};
+  try {
+    var savedProviderPref = JSON.parse(localStorage.getItem(PROVIDER_PREF_KEY) || "null");
+    if (savedProviderPref && Date.now() - savedProviderPref.ts < PROVIDER_PREF_TTL) {
+      ["dark", "sunny"].forEach(function (s) {
+        var i = savedProviderPref[s];
+        if (typeof i === "number" && i >= 0 && i < PROVIDER_CHAINS[s].length) providerIndex[s] = i;
+      });
+    }
+  } catch (e) {}
+  function saveProviderPref() {
+    try { localStorage.setItem(PROVIDER_PREF_KEY, JSON.stringify({ts: Date.now(), dark: providerIndex.dark, sunny: providerIndex.sunny})); } catch (e) {}
+  }
+  function currentStyleKey() { return MAP_STYLE === "sunny" ? "sunny" : "dark"; }
+  function providerUrlFor(style) { var chain = PROVIDER_CHAINS[style] || PROVIDER_CHAINS.dark; return chain[providerIndex[style] || 0].url; }
+  function onlineStyleUrl() { return providerUrlFor(currentStyleKey()); }
+  function alternateStyleUrl() { return providerUrlFor(MAP_STYLE === "sunny" ? "dark" : "sunny"); }
+  function providerKeyForUrl(url) {
+    var key = "";
+    ["dark", "sunny"].forEach(function (s) { PROVIDER_CHAINS[s].forEach(function (p) { if (p.url === url) key = p.key; }); });
+    return key || "unknown";
+  }
+  function onPrimaryProvider() { return (providerIndex[currentStyleKey()] || 0) === 0; }
+  // Move the current style to its next provider. Returns false when the chain is exhausted.
+  function advanceProvider(reason) {
+    var s = currentStyleKey(), chain = PROVIDER_CHAINS[s];
+    if ((providerIndex[s] || 0) >= chain.length - 1) return false;
+    console.warn("[keyban-basemap] " + chain[providerIndex[s]].key + " failed (" + reason + "); trying " + chain[providerIndex[s] + 1].key);
+    providerIndex[s]++;
+    // Persisted only once a provider has actually rendered (onBasemapRendered).
+    return true;
+  }
+  // ---- primary-provider probe ------------------------------------------------------------
+  // While the original provider is being tried, the replica's style and tile metadata are
+  // fetched quietly so that a switch after the probe is immediate.
+  var primaryProbeTimer = 0, primaryProbeErrors = 0, primaryProbeStyle = "";
+  function startPrimaryProbe() {
+    cancelPrimaryProbe();
+    if (!onPrimaryProvider() || BASEMODE !== "online") return;
+    primaryProbeErrors = 0; primaryProbeStyle = currentStyleKey();
+    var next = PROVIDER_CHAINS[primaryProbeStyle][1];
+    if (next) fetchOnlineStyle(next.url, true).then(function (st) {
+      if (!st) return;
+      Object.keys(st.sources || {}).forEach(function (id) { if (st.sources[id].type === "vector") loadVectorTileJSON(st.sources[id]); });
+    });
+    primaryProbeTimer = setTimeout(function () {
+      primaryProbeTimer = 0;
+      if (primaryProbeStyle !== currentStyleKey() || !onPrimaryProvider() || BASEMODE !== "online") return;
+      if (lastOnlineTileAt && activeMapStyleMode === "online") return;   // delivered: never switch for slowness
+      useOfflineStyleFallback("primary-probe-timeout");
+    }, PRIMARY_PROBE_MS);
+  }
+  function cancelPrimaryProbe() { if (primaryProbeTimer) { clearTimeout(primaryProbeTimer); primaryProbeTimer = 0; } }
+  // Explicit network failures of the original provider before it has delivered any tile.
+  function notePrimaryProbeError() {
+    if (!primaryProbeTimer || !onPrimaryProvider() || lastOnlineTileAt) return false;
+    if (++primaryProbeErrors < PRIMARY_PROBE_ERROR_LIMIT) return false;
+    cancelPrimaryProbe();
+    useOfflineStyleFallback("primary-network-error");
+    return true;
+  }
   var basemapPalette = [], basemapLabelLayers = [], basemapSourceIds = [], activePaletteTheme = "", activeBasemapLang = "", activeOnlineStyleUrl = "";
+  // Keyban's replica styles read OpenMapTiles data, whose name_en can fall back to a non-Latin
+  // name; they declare metadata "keyban:labelField":"latin" to prefer the Latin transliteration.
+  var activeLabelMode = "";
   function localizedLabelField() {
-    return LANG === "ar" ? ["coalesce", ["get","name_ar"], ["get","name:ar"], ["get","name_en"], ["get","name"]]
+    if (LANG === "ar") return ["coalesce", ["get","name_ar"], ["get","name:ar"], ["get","name_en"], ["get","name"]];
+    return activeLabelMode === "latin" ? ["coalesce", ["get","name:en"], ["get","name:latin"], ["get","name_en"], ["get","name"]]
       : ["coalesce", ["get","name_en"], ["get","name"]];
   }
   function prepareBasemapStyle(style, mode) {
+    activeLabelMode = (style.metadata && style.metadata["keyban:labelField"]) || "";
     basemapPalette=[]; basemapLabelLayers=[]; basemapSourceIds=Object.keys(style.sources||{});
     (style.layers || []).forEach(function(layer) {
       // Only local fallback colors may change in place. Never recolor CARTO or Jawg.
@@ -2060,12 +2153,21 @@
     activeBasemapLang=LANG;
   }
   var STYLE_CACHE=Object.create(null), styleFetchPromises=Object.create(null), styleRefreshRequired=Object.create(null);
-  function styleStorageKey(url){return "keyban_provider_style_v3_"+(url===ONLINE_DARK_URL?"carto_dark":"jawg_sunny");}
+  // v4: v3 entries cached CARTO/Jawg styles and would start the map on an unreachable provider.
+  function styleStorageKey(url){return "keyban_provider_style_v4_"+providerKeyForUrl(url);}
   function invalidateProviderStyle(url){
     delete STYLE_CACHE[url];styleRefreshRequired[url]=true;
     try{localStorage.removeItem(styleStorageKey(url));if(url===ONLINE_SUNNY_URL)localStorage.removeItem("keyban_shared_style_v2");}catch(e){}
   }
-  function cloneStyle(style){return style?JSON.parse(JSON.stringify(style)):null;}
+  // Replica styles reference fonts/icons on this site with app-root-relative paths; MapLibre
+  // needs absolute URLs. Resolved on every copy so a cached style keeps working after a move.
+  var APP_BASE_URL = (document.baseURI || location.href).replace(/[?#].*$/, "").replace(/[^\/]*$/, "");
+  function cloneStyle(style){
+    if(!style)return null;
+    var copy=JSON.parse(JSON.stringify(style));
+    ["glyphs","sprite"].forEach(function(k){if(typeof copy[k]==="string" && /^assets\//.test(copy[k]))copy[k]=APP_BASE_URL+copy[k];});
+    return copy;
+  }
   function validProviderStyle(style){return !!(style && style.version===8 && Array.isArray(style.layers) && style.layers.some(function(l){return l.source;}) && Object.keys(style.sources||{}).length);}
   function cachedOnlineStyle(url) {
     url=url||onlineStyleUrl();
@@ -2133,7 +2235,7 @@
   // Warm metadata/sprite on idle. Tile requests are limited to four center-
   // viewport tiles on explicit switch intent; no offline/bulk tile storage.
   function prewarmAlternateMapStyle(){
-    var url=MAP_STYLE==="sunny"?ONLINE_DARK_URL:ONLINE_SUNNY_URL;
+    var url=alternateStyleUrl();
     if(alternatePrewarmed[url] || BASEMODE!=="online" || (navigator.connection && navigator.connection.saveData))return;
     alternatePrewarmed[url]=true;
     var run=function(){
@@ -2199,7 +2301,7 @@
   function warmProviderOnIntent(){
     if(!map||BASEMODE!=="online"||!splashMapStyleReady||mapStyleTransitionPending||(navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType||""))))return;
     if(espashDeployment && ((map.isMoving && map.isMoving()) || (map.areTilesLoaded && !map.areTilesLoaded())))return;
-    var url=MAP_STYLE==="sunny"?ONLINE_DARK_URL:ONLINE_SUNNY_URL, center=map.getCenter(), zoom=map.getZoom();
+    var url=alternateStyleUrl(), center=map.getCenter(), zoom=map.getZoom();
     // At most one four-tile warm-up per provider per page. Normal HTTP cache only.
     if(intentWarmed[url])return;
     intentWarmed[url]=true;
@@ -2405,6 +2507,21 @@
   }
   function useOfflineStyleFallback(reason, manual) {
     if (!map) return;
+    // A failing online provider hands over to the next provider of the same style
+    // before anything else; the local map is the last resort, not the first.
+    if (!manual && BASEMODE === "online") {
+      // Tile errors / render timeouts describe the INSTALLED style. Once we have moved on
+      // and the next provider is still being fetched, late errors from the abandoned
+      // provider must not knock out the next one before it is even installed.
+      var installedStyleSignal = reason !== "style-fetch" && reason !== "style-install" && !/^primary-/.test(reason || "");
+      if (installedStyleSignal && providerAdvanceGeneration === mapStyleGeneration) return;
+      if (advanceProvider(reason || "provider-unavailable")) {
+        cancelPrimaryProbe();
+        providerAdvanceGeneration = mapStyleGeneration;
+        applyMapStyle();
+        return;
+      }
+    }
     if (!manual && switchRevertTarget && switchRevertTarget !== MAP_STYLE && BASEMODE === "online") { revertFailedStyleSwitch(reason); return; }
     cancelBasemapRetry(!!manual);
     automaticBasemapFallback = !manual;
@@ -2443,6 +2560,7 @@
     }
     var requestedUrl=onlineStyleUrl();
     if(activeOnlineStyleUrl===requestedUrl && activeMapStyleMode==="online" && !mapStyleTransitionPending && !automaticBasemapFallback) return;
+    if(onPrimaryProvider())startPrimaryProbe(); else cancelPrimaryProbe();
     fetchOnlineStyle(requestedUrl).then(function (st) {
       if (!map || requestId !== mapStyleRequestId || BASEMODE !== "online" || requestedUrl!==onlineStyleUrl()) return;
       if (!st) { useOfflineStyleFallback("style-fetch"); return; }
@@ -2777,6 +2895,7 @@
     suppressCountryInteractionBootstrap = true;
     if (cs) {
       createMap(cs, "online");
+      startPrimaryProbe();
       var generation = mapStyleGeneration;
       cacheCountryGeoJsonInBackground().then(function () {
         if (generation !== mapStyleGeneration || activeMapStyleMode !== "online") return;
@@ -3062,7 +3181,15 @@
       var err = e && e.error, message = String(err && err.message || "");
       // Requests cancelled during camera motion are not a basemap failure.
       if (err && (err.name === "AbortError" || /\b(?:aborted|cancelled|canceled)\b/i.test(message))) return;
+      // Missing glyph ranges of the replica styles only blank a few exotic characters.
+      var errUrl = String(err && err.url || "");
+      if (/\/keyban-alt\/glyphs\//.test(errUrl + " " + message)) return;
+      // Style-validation warnings (e.g. a source layer absent from a tileset) are not network
+      // failures; the source name "openmaptiles" must not be read as the word "tile".
+      if (/does not exist on source|specified by style layer/i.test(message)) return;
       console.warn("map:", message || e);
+      if (BASEMODE !== "offline" && activeMapStyleMode === "online" && e && (!e.sourceId || basemapSourceIds.indexOf(e.sourceId) !== -1) &&
+          /fetch|network|timeout|http|tile|403|404|429|503|abort/i.test(message) && notePrimaryProbeError()) return;
       // Individual tile failures are harmless. When many remote tiles fail
       // in one burst, the basemap can be entirely blank despite style.load.
       var now = Date.now();

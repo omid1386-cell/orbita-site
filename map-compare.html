@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مقایسه نقشه اصلی و جایگزین — کی‌بان</title>
+<link rel="stylesheet" href="assets/vendor/maplibre-gl.css?v=3">
+<style>
+  html,body{margin:0;height:100%;background:#0b1a2b;color:#e8eef3;font-family:Vazirmatn,Tahoma,sans-serif;font-size:13px}
+  .bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 10px;border-bottom:1px solid #22384f}
+  .bar b{margin-inline-end:6px}
+  button{font:inherit;background:#17394a;color:#fff;border:1px solid #3d8090;border-radius:7px;padding:5px 10px;cursor:pointer}
+  button.on{background:#2b7a8f}
+  .wrap{display:flex;height:calc(100% - 92px)}
+  .pane{position:relative;flex:1;min-width:0;border-inline-start:2px solid #22384f}
+  .pane .map{position:absolute;inset:0}
+  .tag{position:absolute;top:8px;inset-inline-start:8px;z-index:2;background:rgba(0,0,0,.65);padding:4px 9px;border-radius:6px;direction:rtl}
+  .st{position:absolute;bottom:8px;inset-inline-start:8px;z-index:2;background:rgba(0,0,0,.65);padding:3px 8px;border-radius:6px;font-size:11px;direction:ltr}
+  #coords{direction:ltr;color:#9fb3c4;font-size:11px;margin-inline-start:auto}
+  @media(max-width:700px){.wrap{flex-direction:column}.pane{border-inline-start:0;border-top:2px solid #22384f}}
+</style>
+</head>
+<body>
+<div class="bar">
+  <b>سبک:</b>
+  <button data-style="dark" class="on">تیره</button>
+  <button data-style="sunny">روشن</button>
+  <b style="margin-inline-start:10px">مکان:</b>
+  <button data-go="1.9/25/20">جهان</button>
+  <button data-go="4.2/30/52">خاورمیانه</button>
+  <button data-go="5/48/10">اروپا</button>
+  <button data-go="9/35.7/51.4">تهران</button>
+  <button data-go="12/35.70/51.39">تهران نزدیک</button>
+  <button data-go="13/40.73/-73.99">نیویورک</button>
+  <button data-go="11/28.49/-80.58">کیپ کاناورال</button>
+  <span id="coords"></span>
+</div>
+<div class="bar" style="padding-top:4px;padding-bottom:4px;color:#9fb3c4">
+  راست: نقشه اصلی (CARTO / Jawg) · چپ: نسخه جایگزین کی‌بان (داده OpenFreeMap). نقشه اصلی را با اینترنت مودم ببینید؛ روی اینترنت همراه بارگذاری نمی‌شود.
+</div>
+<div class="wrap">
+  <div class="pane"><div class="tag" id="tagA">اصلی</div><div class="map" id="mapA"></div><div class="st" id="stA"></div></div>
+  <div class="pane"><div class="tag" id="tagB">جایگزین</div><div class="map" id="mapB"></div><div class="st" id="stB"></div></div>
+</div>
+<script src="assets/vendor/maplibre-gl.js?v=3"></script>
+<script>
+(function(){
+  var BASE = location.href.replace(/[?#].*$/,"").replace(/[^\/]*$/,"");
+  var STYLES = {
+    dark:  {a:"https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json", b:"assets/geo/keyban-alt/dark.json?v=1", an:"CARTO Dark Matter (اصلی)", bn:"جایگزین تیره"},
+    sunny: {a:"assets/geo/jawg_sunny.json", b:"assets/geo/keyban-alt/sunny.json?v=1", an:"Jawg Sunny (اصلی)", bn:"جایگزین روشن"}
+  };
+  try { if (maplibregl.setRTLTextPlugin) maplibregl.setRTLTextPlugin("assets/vendor/mapbox-gl-rtl-text.js", null, true); } catch(e) {}
+  // Same label rules as app.js (prepareBasemapStyle) so the comparison matches the live site.
+  function prepare(style){
+    ["glyphs","sprite"].forEach(function(k){ if(typeof style[k]==="string" && /^assets\//.test(style[k])) style[k]=BASE+style[k]; });
+    var latin = style.metadata && style.metadata["keyban:labelField"]==="latin";
+    var field = latin ? ["coalesce",["get","name:en"],["get","name:latin"],["get","name_en"],["get","name"]] : ["coalesce",["get","name_en"],["get","name"]];
+    (style.layers||[]).forEach(function(l){
+      var f=l.layout&&l.layout["text-field"];
+      if(f!==undefined && /name/.test(JSON.stringify(f)) && !/housenumber/.test(JSON.stringify(f))) l.layout["text-field"]=field;
+    });
+    return style;
+  }
+  function load(url){ return fetch(url,{cache:"no-store"}).then(function(r){ if(!r.ok) throw Error("HTTP "+r.status); return r.json(); }).then(prepare); }
+  var start = (location.hash.slice(1) || "4.2/30/52").split("/").map(Number);
+  function mk(id){ return new maplibregl.Map({container:id, style:{version:8,sources:{},layers:[]}, center:[start[2],start[1]], zoom:start[0], attributionControl:true, renderWorldCopies:false}); }
+  var A = mk("mapA"), B = mk("mapB"), syncing = false;
+  function sync(src,dst){ src.on("move",function(){ if(syncing) return; syncing=true; dst.jumpTo({center:src.getCenter(),zoom:src.getZoom(),bearing:src.getBearing(),pitch:src.getPitch()}); syncing=false;
+    var c=src.getCenter(); document.getElementById("coords").textContent=src.getZoom().toFixed(1)+"/"+c.lat.toFixed(3)+"/"+c.lng.toFixed(3); history.replaceState(null,"","#"+src.getZoom().toFixed(2)+"/"+c.lat.toFixed(4)+"/"+c.lng.toFixed(4)); }); }
+  sync(A,B); sync(B,A);
+  function status(id,map,t0){
+    var el=document.getElementById(id), first=0;
+    map.on("sourcedata",function(e){ if(!first && e.tile && e.tile.state==="loaded"){ first=Date.now()-t0; el.textContent="first tile "+first+" ms"; } });
+    map.on("error",function(e){ var m=e&&e.error&&e.error.message; if(m && !/does not exist on source/.test(m)) el.textContent="error: "+String(m).slice(0,70); });
+  }
+  function setStyle(name){
+    var s=STYLES[name], t0=Date.now();
+    document.getElementById("tagA").textContent=s.an; document.getElementById("tagB").textContent=s.bn;
+    document.getElementById("stA").textContent="…"; document.getElementById("stB").textContent="…";
+    load(s.a).then(function(st){ A.setStyle(st,{diff:false}); status("stA",A,t0); }).catch(function(e){ document.getElementById("stA").textContent="style failed: "+e.message; });
+    load(s.b).then(function(st){ B.setStyle(st,{diff:false}); status("stB",B,t0); }).catch(function(e){ document.getElementById("stB").textContent="style failed: "+e.message; });
+    [].forEach.call(document.querySelectorAll("[data-style]"),function(b){ b.classList.toggle("on", b.getAttribute("data-style")===name); });
+  }
+  [].forEach.call(document.querySelectorAll("[data-style]"),function(b){ b.onclick=function(){ setStyle(b.getAttribute("data-style")); }; });
+  [].forEach.call(document.querySelectorAll("[data-go]"),function(b){ b.onclick=function(){ var g=b.getAttribute("data-go").split("/").map(Number); A.jumpTo({zoom:g[0],center:[g[2],g[1]]}); }; });
+  setStyle(new URLSearchParams(location.search).get("style")==="sunny" ? "sunny" : "dark");
+})();
+</script>
+</body>
+</html>
