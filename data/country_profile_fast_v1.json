@@ -8082,7 +8082,7 @@
       "city_ar": "فينو مورناسكو",
       "lat": 45.746,
       "lon": 9.05,
-      "logo": "assets/logos/orbita/d-orbit.svg",
+      "logo": "assets/img/orbita-logo/d-orbit.svg",
       "site": "https://dorbit.space/",
       "orbita_verified_profile": {
         "summary": {
@@ -8112,7 +8112,7 @@
       "org_type_en": "In-space services",
       "org_type_fa": "شرکت خدمات فضایی و مداری",
       "org_type_ar": "شركة خدمات فضائية ومدارية",
-      "logo": "assets/logos/orbita/orbita-intuitive-machines.svg",
+      "logo": "assets/img/orbita-logo/orbita-intuitive-machines.svg",
       "site": "https://www.intuitivemachines.com/",
       "orbita_verified_profile": {
         "summary": {
@@ -8142,7 +8142,7 @@
       "org_type_en": "In-space services",
       "org_type_fa": "شرکت خدمات فضایی و مداری",
       "org_type_ar": "شركة خدمات فضائية ومدارية",
-      "logo": "assets/logos/orbita/orbita-astroscale.svg",
+      "logo": "assets/img/orbita-logo/orbita-astroscale.svg",
       "site": "https://www.astroscale.com/en/",
       "orbita_verified_profile": {
         "summary": {
@@ -8199,7 +8199,7 @@
       "city_ar": "غيلدفورد",
       "lat": 51.2362,
       "lon": -0.5704,
-      "logo": "assets/logos/orbita/surrey-space-centre.svg",
+      "logo": "assets/img/orbita-logo/surrey-space-centre.svg",
       "site": "https://www.surrey.ac.uk/surrey-space-centre",
       "orbita_verified_profile": {
         "summary": {
@@ -8226,7 +8226,7 @@
       "city_ar": "ستانفورد، كاليفورنيا",
       "lat": 37.4275,
       "lon": -122.1697,
-      "logo": "assets/logos/orbita/stanford-space-rendezvous-lab.svg",
+      "logo": "assets/img/orbita-logo/stanford-space-rendezvous-lab.svg",
       "site": "https://slab.stanford.edu/",
       "orbita_verified_profile": {
         "summary": {
@@ -8256,7 +8256,7 @@
       "org_type_en": "University space laboratory",
       "org_type_fa": "آزمایشگاه و مرکز پژوهشی دانشگاهی",
       "org_type_ar": "مختبر فضائي جامعي",
-      "logo": "assets/logos/orbita/orbita-ntu-satellite-research.svg",
+      "logo": "assets/img/orbita-logo/orbita-ntu-satellite-research.svg",
       "site": "https://www.ntu.edu.sg/sarc/home",
       "orbita_verified_profile": {
         "summary": {
@@ -8286,7 +8286,7 @@
       "org_type_en": "University space laboratory",
       "org_type_fa": "آزمایشگاه و مرکز پژوهشی دانشگاهی",
       "org_type_ar": "مختبر فضائي جامعي",
-      "logo": "assets/logos/orbita/orbita-delfi-space-lab.svg",
+      "logo": "assets/img/orbita-logo/orbita-delfi-space-lab.svg",
       "site": "https://www.tudelft.nl/en/ae/organisation/departments/space-engineering/facilities/delfi-space-laboratory",
       "orbita_verified_profile": {
         "summary": {
@@ -8343,7 +8343,7 @@
       "city_ar": "نوردفايك",
       "lat": 52.231,
       "lon": 4.437,
-      "logo": "assets/logos/orbita/esa-estec-test-centre.svg",
+      "logo": "assets/img/orbita-logo/esa-estec-test-centre.svg",
       "site": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Test_centre",
       "orbita_verified_profile": {
         "summary": {
@@ -8373,7 +8373,7 @@
       "org_type_en": "Space testing facility",
       "org_type_fa": "تأسیسات آزمون فضایی",
       "org_type_ar": "منشأة اختبار فضائي",
-      "logo": "assets/logos/orbita/orbita-inpe-lit.svg",
+      "logo": "assets/img/orbita-logo/orbita-inpe-lit.svg",
       "site": "https://www.gov.br/inpe/pt-br/",
       "orbita_verified_profile": {
         "summary": {

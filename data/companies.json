@@ -23848,7 +23848,7 @@
     "secondary_categories": [
       "payloads"
     ],
-    "logo": "assets/logos/orbita/dragonfly-space.svg",
+    "logo": "assets/img/orbita-logo/dragonfly-space.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "DF",
     "coordinate_precision": "city_approximation_existing",
@@ -24825,7 +24825,7 @@
     "secondary_categories": [
       "components"
     ],
-    "logo": "assets/logos/orbita/cubespace.svg",
+    "logo": "assets/img/orbita-logo/cubespace.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "CS",
     "orbita_verified_profile": {
@@ -39740,7 +39740,7 @@
     "secondary_categories": [
       "components"
     ],
-    "logo": "assets/logos/orbita/blue-canyon.svg",
+    "logo": "assets/img/orbita-logo/blue-canyon.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "BC",
     "orbita_verified_profile": {
@@ -48961,7 +48961,7 @@
     "en_d": "Spanish space-power subsystem manufacturer of solar arrays, EPS, PCDU and related technologies; located in Málaga.",
     "fa_d": "سازنده اسپانیایی پنل‌های خورشیدی و زیرسامانه‌های توان فضایی، از جمله EPS و PCDU، مستقر در مالاگا.",
     "ar_d": "مصنّع إسباني للألواح الشمسية وأنظمة القدرة الفضائية، بما فيها EPS وPCDU، ومقره مالقة.",
-    "logo": "assets/logos/orbita/dhv-technology.svg",
+    "logo": "assets/img/orbita-logo/dhv-technology.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "DH",
     "orbita_verified_profile": {
@@ -49253,7 +49253,7 @@
     "en_d": "Space-engineering research centre at the University of Surrey; research and missions in small-satellite technologies.",
     "fa_d": "مرکز پژوهشی مهندسی فضای دانشگاه ساری؛ فعال در فناوری‌های ماهواره‌های کوچک و مأموریت‌های فضایی.",
     "ar_d": "مركز بحثي لهندسة الفضاء بجامعة سَري، يعمل في تقنيات الأقمار الصغيرة والمهمات الفضائية.",
-    "logo": "assets/logos/orbita/surrey-space-centre.svg",
+    "logo": "assets/img/orbita-logo/surrey-space-centre.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "SS",
     "orbita_verified_profile": {
@@ -49550,7 +49550,7 @@
     "en_d": "Academic research laboratory specializing in distributed space systems, astrodynamics and guidance, navigation and control.",
     "fa_d": "آزمایشگاه پژوهشی دانشگاهی در حوزه سامانه‌های فضایی توزیع‌شده، دینامیک مداری و هدایت، ناوبری و کنترل.",
     "ar_d": "مختبر بحثي جامعي متخصص في الأنظمة الفضائية الموزعة والديناميكا المدارية والتوجيه والملاحة والتحكم.",
-    "logo": "assets/logos/orbita/stanford-space-rendezvous-lab.svg",
+    "logo": "assets/img/orbita-logo/stanford-space-rendezvous-lab.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "SL",
     "orbita_verified_profile": {
@@ -50119,7 +50119,7 @@
     "fa_d": "شرکت ایتالیایی لجستیک فضایی و انتقال مداری؛ توسعه‌دهنده و بهره‌بردار حامل مداری ION.",
     "en_d": "Italian space-logistics and orbital-transportation company developing and operating ION Satellite Carrier.",
     "ar_d": "شركة إيطالية للوجستيات الفضائية والنقل المداري تطوّر وتشغّل مركبة ION Satellite Carrier.",
-    "logo": "assets/logos/orbita/d-orbit.svg",
+    "logo": "assets/img/orbita-logo/d-orbit.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "DO",
     "coordinate_precision": "city_center_approximation",
@@ -50398,7 +50398,7 @@
     "fa_d": "مرکز آزمون محیطی ماهواره‌ها و سخت‌افزار فضایی در تأسیسات استکِ هلند؛ این رکورد یک مرکز فیزیکی است، نه خود آژانس فضایی اروپا.",
     "en_d": "Satellite and space-hardware environmental test facility at ESTEC, the Netherlands; a physical facility rather than the ESA agency record.",
     "ar_d": "منشأة للاختبارات البيئية للأقمار والمعدات الفضائية في ESTEC بهولندا؛ وهي منشأة مادية وليست سجل الوكالة نفسها.",
-    "logo": "assets/logos/orbita/esa-estec-test-centre.svg",
+    "logo": "assets/img/orbita-logo/esa-estec-test-centre.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "ET",
     "coordinate_precision": "city_center_approximation",
@@ -51295,7 +51295,7 @@
     "org_type_en": "Space components and subsystems",
     "org_type_ar": "مصنّع مكونات وأنظمة فرعية فضائية",
     "parent_institution": "",
-    "logo": "assets/logos/orbita/orbita-addnics.svg",
+    "logo": "assets/img/orbita-logo/orbita-addnics.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "AD",
     "orbita_verified_profile": {
@@ -51717,7 +51717,7 @@
     "org_type_en": "Space components and subsystems",
     "org_type_ar": "مصنّع مكونات وأنظمة فرعية فضائية",
     "parent_institution": "",
-    "logo": "assets/logos/orbita/orbita-alouette.svg",
+    "logo": "assets/img/orbita-logo/orbita-alouette.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "AL",
     "orbita_verified_profile": {
@@ -52089,7 +52089,7 @@
     "org_type_en": "Space components and subsystems",
     "org_type_ar": "مصنّع مكونات وأنظمة فرعية فضائية",
     "parent_institution": "",
-    "logo": "assets/logos/orbita/orbita-arkedge-space.svg",
+    "logo": "assets/img/orbita-logo/orbita-arkedge-space.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "AE",
     "orbita_verified_profile": {
@@ -52503,7 +52503,7 @@
     "org_type_en": "Space components and subsystems",
     "org_type_ar": "مصنّع مكونات وأنظمة فرعية فضائية",
     "parent_institution": "",
-    "logo": "assets/logos/orbita/orbita-arumotech.svg",
+    "logo": "assets/img/orbita-logo/orbita-arumotech.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "AT",
     "orbita_verified_profile": {
@@ -52813,7 +52813,7 @@
     "org_type_en": "Space components and subsystems",
     "org_type_ar": "مصنّع مكونات وأنظمة فرعية فضائية",
     "parent_institution": "",
-    "logo": "assets/logos/orbita/orbita-astrex.svg",
+    "logo": "assets/img/orbita-logo/orbita-astrex.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "AX",
     "orbita_verified_profile": {
@@ -53247,7 +53247,7 @@
     "org_type_en": "Space components and subsystems",
     "org_type_ar": "مصنّع مكونات وأنظمة فرعية فضائية",
     "parent_institution": "",
-    "logo": "assets/logos/orbita/orbita-composite-tailors.svg",
+    "logo": "assets/img/orbita-logo/orbita-composite-tailors.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "CT",
     "orbita_verified_profile": {
@@ -53619,7 +53619,7 @@
     "org_type_en": "Space components and subsystems",
     "org_type_ar": "مصنّع مكونات وأنظمة فرعية فضائية",
     "parent_institution": "",
-    "logo": "assets/logos/orbita/orbita-cosmobloom.svg",
+    "logo": "assets/img/orbita-logo/orbita-cosmobloom.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "CB",
     "orbita_verified_profile": {
@@ -54048,7 +54048,7 @@
     "org_type_en": "Space components and subsystems",
     "org_type_ar": "مصنّع مكونات وأنظمة فرعية فضائية",
     "parent_institution": "",
-    "logo": "assets/logos/orbita/orbita-eagle-industry.svg",
+    "logo": "assets/img/orbita-logo/orbita-eagle-industry.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "EI",
     "orbita_verified_profile": {
@@ -54391,7 +54391,7 @@
     "org_type_en": "Space components and subsystems",
     "org_type_ar": "مصنّع مكونات وأنظمة فرعية فضائية",
     "parent_institution": "",
-    "logo": "assets/logos/orbita/orbita-genesia.svg",
+    "logo": "assets/img/orbita-logo/orbita-genesia.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "GE",
     "orbita_verified_profile": {
@@ -54758,7 +54758,7 @@
     "org_type_en": "Space components and subsystems",
     "org_type_ar": "مصنّع مكونات وأنظمة فرعية فضائية",
     "parent_institution": "",
-    "logo": "assets/logos/orbita/orbita-nanobridge-semiconductor.svg",
+    "logo": "assets/img/orbita-logo/orbita-nanobridge-semiconductor.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "NB",
     "orbita_verified_profile": {
@@ -55131,7 +55131,7 @@
     "org_type_en": "Space components and subsystems",
     "org_type_ar": "مصنّع مكونات وأنظمة فرعية فضائية",
     "parent_institution": "",
-    "logo": "assets/logos/orbita/orbita-nec-space-technologies.svg",
+    "logo": "assets/img/orbita-logo/orbita-nec-space-technologies.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "NE",
     "orbita_verified_profile": {
@@ -55519,7 +55519,7 @@
     "org_type_en": "Space components and subsystems",
     "org_type_ar": "مصنّع مكونات وأنظمة فرعية فضائية",
     "parent_institution": "",
-    "logo": "assets/logos/orbita/orbita-arcsec.svg",
+    "logo": "assets/img/orbita-logo/orbita-arcsec.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "AR",
     "orbita_verified_profile": {
@@ -55917,7 +55917,7 @@
     "org_type_en": "In-space services",
     "org_type_ar": "شركة خدمات فضائية ومدارية",
     "parent_institution": "Intuitive Machines, Inc.",
-    "logo": "assets/logos/orbita/orbita-intuitive-machines.svg",
+    "logo": "assets/img/orbita-logo/orbita-intuitive-machines.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "IM",
     "orbita_verified_profile": {
@@ -56289,7 +56289,7 @@
     "org_type_en": "In-space services",
     "org_type_ar": "شركة خدمات فضائية ومدارية",
     "parent_institution": "Astroscale Holdings Inc.",
-    "logo": "assets/logos/orbita/orbita-astroscale.svg",
+    "logo": "assets/img/orbita-logo/orbita-astroscale.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "AS",
     "orbita_verified_profile": {
@@ -56710,7 +56710,7 @@
     "org_type_en": "Space testing facility",
     "org_type_ar": "منشأة اختبار فضائي",
     "parent_institution": "Instituto Nacional de Pesquisas Espaciais (INPE)",
-    "logo": "assets/logos/orbita/orbita-inpe-lit.svg",
+    "logo": "assets/img/orbita-logo/orbita-inpe-lit.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "LI",
     "orbita_verified_profile": {
@@ -63817,7 +63817,7 @@
     "org_type_en": "University space laboratory",
     "org_type_ar": "مختبر فضائي جامعي",
     "parent_institution": "Nanyang Technological University (NTU)",
-    "logo": "assets/logos/orbita/orbita-ntu-satellite-research.svg",
+    "logo": "assets/img/orbita-logo/orbita-ntu-satellite-research.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "NT",
     "orbita_verified_profile": {
@@ -64210,7 +64210,7 @@
     "org_type_en": "University space laboratory",
     "org_type_ar": "مختبر فضائي جامعي",
     "parent_institution": "Delft University of Technology (TU Delft)",
-    "logo": "assets/logos/orbita/orbita-delfi-space-lab.svg",
+    "logo": "assets/img/orbita-logo/orbita-delfi-space-lab.svg",
     "logo_kind": "orbita_editorial_nonofficial",
     "orbita_marker_code": "DF",
     "orbita_verified_profile": {

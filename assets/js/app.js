@@ -3305,7 +3305,7 @@
       if (!category && searching) category = companyCategoryForDisplay(point.o);
       return category ? { kind: point.kind, cat: category, o: point.o } : null;
     }).filter(Boolean);
-    return visible.filter(function (p) {
+    var matched = visible.filter(function (p) {
       if (p.o.lat == null || p.o.lon == null || !Number.isFinite(Number(p.o.lat)) || !Number.isFinite(Number(p.o.lon))) return false;
       if (!q) return true;
       var o = p.o;
@@ -3319,6 +3319,27 @@
         o.city, o.city_fa, o.city_ar, o.op, products.join(" "), categories]
         .join(" ").toLowerCase().indexOf(q) > -1;
     });
+    if (q && matched.length > 1) {
+      // Rank by how well the NAME matches (exact, prefix, contains, then other fields) so the
+      // entity the user typed comes first. Array.prototype.sort is stable, so ties keep the
+      // original catalogue order.
+      var rankOf = function (p) {
+        var names = [p.o.fa, p.o.en, p.o.ar].map(function (v) { return String(v == null ? "" : v).trim().toLowerCase(); });
+        var best = 3;
+        for (var i = 0; i < names.length; i++) {
+          var nm = names[i];
+          if (!nm) continue;
+          if (nm === q) return 0;
+          if (nm.indexOf(q) === 0) best = Math.min(best, 1);
+          else if (nm.indexOf(q) > -1) best = Math.min(best, 2);
+        }
+        return best;
+      };
+      var ranked = matched.map(function (p, idx) { return { p: p, r: rankOf(p), i: idx }; });
+      ranked.sort(function (a, b) { return a.r - b.r || a.i - b.i; });
+      matched = ranked.map(function (x) { return x.p; });
+    }
+    return matched;
   }
 
   function layerCategoryState(k) {
@@ -12008,6 +12029,13 @@
     };
     return (LANG === 'fa' ? fa : LANG === 'ar' ? ar : en)[scope] || scope || '';
   }
+  // Display name of a relationship-graph node in the active language (nodes carry fa/en/ar).
+  function graphNodeName(node) {
+    if (!node) return '';
+    var order = LANG === 'fa' ? ['fa', 'en', 'ar'] : LANG === 'ar' ? ['ar', 'en', 'fa'] : ['en', 'fa', 'ar'];
+    for (var i = 0; i < order.length; i++) { if (node[order[i]]) return String(node[order[i]]); }
+    return String(node.name || node.title || node.id || '');
+  }
   function graphKindLabel(node) {
     if (!node) return '';
     if (node.kind === 'map_entity') return layerName(node.category, false);
@@ -12608,12 +12636,12 @@
   }
 
   /* ================= pass prediction UI ================= */
-  var CITIES = [], SITE = null, passTmr = 0;
+  var PASS_CITIES = [], SITE = null, passTmr = 0;
 
   function loadCities() {
-    if (CITIES.length) return Promise.resolve(CITIES);
+    if (PASS_CITIES.length) return Promise.resolve(PASS_CITIES);
     return fetch("data/cities.json?v=1").then(function (r) { return r.json(); })
-      .then(function (d) { CITIES = d; return d; }).catch(function () { return []; });
+      .then(function (d) { PASS_CITIES = d; return d; }).catch(function () { return []; });
   }
 
   function compass(deg) {
@@ -12645,20 +12673,20 @@
     var box = $("#cityList");
     if (!box) return;
     q = (q || "").trim().toLowerCase();
-    var hits = CITIES.filter(function (c) {
+    var hits = PASS_CITIES.filter(function (c) {
       if (!q) return false;
       return c[0].indexOf(q) > -1 || c[1].toLowerCase().indexOf(q) > -1 ||
              c[2].indexOf(q) > -1 || c[3].toLowerCase().indexOf(q) > -1;
     }).slice(0, 40);
     if (!hits.length) { box.classList.remove("open"); box.innerHTML = ""; return; }
     box.innerHTML = hits.map(function (c, i) {
-      return '<div class="ci" data-i="' + CITIES.indexOf(c) + '"><b>' + esc(LANG === "fa" ? c[0] : c[1]) +
+      return '<div class="ci" data-i="' + PASS_CITIES.indexOf(c) + '"><b>' + esc(LANG === "fa" ? c[0] : c[1]) +
         "</b><small>" + esc(LANG === "fa" ? c[2] : c[3]) + "</small></div>";
     }).join("");
     box.classList.add("open");
     $$("#cityList .ci").forEach(function (el) {
       el.onclick = function () {
-        var c = CITIES[+el.dataset.i];
+        var c = PASS_CITIES[+el.dataset.i];
         SITE = { name: LANG === "fa" ? c[0] : c[1], lat: c[4], lon: c[5], alt: (c[6] || 0) / 1000 };
         $("#cityInput").value = SITE.name;
         box.classList.remove("open");
@@ -12975,7 +13003,7 @@
   function loadCountryProfileFastData() {
     if (countryProfileFastData) return Promise.resolve(true);
     if (countryProfileFastPromise) return countryProfileFastPromise;
-    countryProfileFastPromise = fetch('data/country_profile_fast_v1.json?v=20261212-v259-country-logo')
+    countryProfileFastPromise = fetch('data/country_profile_fast_v1.json?v=20261223-logo-fix')
       .then(function(r) { if (!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
       .then(function(data) {
         if (!data || data.schema_version !== 1 ||
