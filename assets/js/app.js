@@ -431,91 +431,61 @@
   }
 
   /* ================= professional SVG markers ================= */
-  var C = { launch: "#2fd4a7", propulsion: "#f5a524", agency: "#a78bfa", site: "#fb7185", siteOff: "#8ea0bd", siteWip: "#38bdf8", sitePlanned: "#fbbf24" };
-
-  function svgLaunch(c) { // rounded pin + rocket glyph
-    return '<svg width="30" height="38" viewBox="0 0 30 38">' +
-      '<path d="M15 37C15 37 28 22.5 28 14A13 13 0 1 0 2 14C2 22.5 15 37 15 37Z" fill="' + c + '" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/>' +
-      '<path d="M15 6.2c2.7 2.3 4.1 5.6 4.1 9 0 1.4-.2 2.6-.6 3.8h-7c-.4-1.2-.6-2.4-.6-3.8 0-3.4 1.4-6.7 4.1-9z" fill="#040a12"/>' +
-      '<circle cx="15" cy="13.6" r="1.7" fill="' + c + '"/>' +
-      '<path d="M10.9 16.6l-2 3.6 2.6-1.1zM19.1 16.6l2 3.6-2.6-1.1z" fill="#040a12"/>' +
-      '<path d="M13.4 20.3h3.2l-1.6 3.4z" fill="#040a12" opacity=".85"/></svg>';
-  }
-  function svgPropulsion(c) { // hexagon pin + engine bell with flame
-    return '<svg width="30" height="38" viewBox="0 0 30 38">' +
-      '<path d="M15 37L3.2 24.6A14 14 0 1 1 26.8 24.6Z" fill="' + c + '" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/>' +
-      '<path d="M12.2 6.6h5.6l1 5.2c.2 1 .7 1.7 1.5 2.4l1.6 1.4c.6.5.4 1.5-.4 1.7l-3 .8h-7l-3-.8c-.8-.2-1-1.2-.4-1.7l1.6-1.4c.8-.7 1.3-1.4 1.5-2.4z" fill="#040a12"/>' +
-      '<path d="M15 19.6c1.5 1.6 2.4 3.2 2.4 4.6 0 1.6-1.1 2.7-2.4 2.7s-2.4-1.1-2.4-2.7c0-1.4.9-3 2.4-4.6z" fill="#040a12" opacity=".9"/></svg>';
-  }
-  function svgAgency(c) { // shield + orbit/globe
-    return '<svg width="30" height="38" viewBox="0 0 30 38">' +
-      '<path d="M15 37c8.5-4.3 12-9.9 12-17.6V6.6L15 2.2 3 6.6v12.8C3 27.1 6.5 32.7 15 37z" fill="' + c + '" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/>' +
-      '<circle cx="15" cy="17" r="5.6" fill="none" stroke="#040a12" stroke-width="1.8"/>' +
-      '<path d="M15 11.4c-2.2 2.6-2.2 8.6 0 11.2M9.4 17h11.2" stroke="#040a12" stroke-width="1.4" fill="none"/>' +
-      '<ellipse cx="15" cy="17" rx="9" ry="3.3" fill="none" stroke="#040a12" stroke-width="1.6" transform="rotate(-28 15 17)"/></svg>';
-  }
-  function svgSite(c) { // launch pad: gantry tower + rocket on pad
-    return '<svg width="32" height="38" viewBox="0 0 32 38">' +
-      '<path d="M16 37L4.5 25.5A16 16 0 1 1 27.5 25.5Z" fill="' + c + '" stroke="#fff" stroke-opacity=".55" stroke-width="1.4" opacity=".18"/>' +
-      '<circle cx="16" cy="16" r="13.4" fill="' + c + '" stroke="#fff" stroke-opacity=".6" stroke-width="1.5"/>' +
-      '<path d="M16 6.4c1.9 1.9 2.9 4.4 2.9 7.1 0 2-.4 3.7-1.1 5.2h-3.6c-.7-1.5-1.1-3.2-1.1-5.2 0-2.7 1-5.2 2.9-7.1z" fill="#040a12"/>' +
-      '<path d="M9.6 8.6v13.2M22.4 8.6v13.2" stroke="#040a12" stroke-width="1.7" stroke-linecap="round"/>' +
-      '<path d="M9.6 11.6h3.4M19 11.6h3.4M9.6 15.4h2.8M19.6 15.4h2.8M9.6 19.2h3.4M19 19.2h3.4" stroke="#040a12" stroke-width="1.2"/>' +
-      '<path d="M7.4 23.4h17.2" stroke="#040a12" stroke-width="2.2" stroke-linecap="round"/>' +
-      '<path d="M16 37l-3.4-13h6.8z" fill="' + c + '"/></svg>';
-  }
-  // A new category only; all existing marker artwork and dimensions are untouched.
-  C.satmaker = "#a3e635"; // سبز لیمویی — رنگ اختصاصی دستهٔ سازندگان ماهواره و قطعات
-  function svgSatmaker(c) { // rounded-square pin + satellite glyph (body, solar panels, antenna)
-    return '<svg width="30" height="38" viewBox="0 0 30 38" aria-hidden="true">' +
-      '<rect x="3" y="2.6" width="24" height="24" rx="7.5" fill="' + c + '" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/>' +
-      '<path d="M15 37l-5.6-10.6h11.2z" fill="' + c + '"/>' +
-      '<rect x="11.6" y="10.6" width="6.8" height="8.2" rx="1.4" fill="#040a12"/>' +
-      '<rect x="4.4" y="12.3" width="5.6" height="4.8" rx="1" fill="#040a12"/>' +
-      '<rect x="20" y="12.3" width="5.6" height="4.8" rx="1" fill="#040a12"/>' +
-      '<path d="M10 14.7h1.6M18.4 14.7H20" stroke="#040a12" stroke-width="1.3"/>' +
-      '<circle cx="15" cy="8" r="1.5" fill="#040a12"/>' +
-      '<path d="M15 9.5v1.1" stroke="#040a12" stroke-width="1.2"/></svg>';
-  }
-  C.recovery = "#38bdf8";
-  function svgRecovery(c) {
-    return '<svg width="30" height="38" viewBox="0 0 30 38" aria-hidden="true">' +
-      '<path d="M15 37S28 23 28 14A13 13 0 0 0 2 14C2 23 15 37 15 37Z" fill="' + c + '" stroke="#fff" stroke-opacity=".8" stroke-width="1.4"/>' +
-      '<path d="M15 5.5v10.8m-4.4-4.4 4.4 4.4 4.4-4.4" fill="none" stroke="#071827" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>' +
-      '<ellipse cx="15" cy="22.2" rx="7.2" ry="3.1" fill="none" stroke="#071827" stroke-width="1.8"/>' +
-      '<path d="M15 20.4v3.6" stroke="#071827" stroke-width="1.4" stroke-linecap="round"/></svg>';
-  }
-  // Concept-category pins for the eight new categories. These are NOT company logos.
-  var NEW_CATEGORY_COLORS = { components: "#234b83", payloads: "#e5bc00", ground_services: "#e72ca1",
-    inspace_services: "#06d73a", university_space: "#79ad14", test_facility: "#e44bc3",
-    ground_station: "#eb397e", mission_control: "#afcb09" };
-  Object.keys(NEW_CATEGORY_COLORS).forEach(function (key) { C[key] = NEW_CATEGORY_COLORS[key]; });
-  var NEW_CATEGORY_GLYPHS = {
-    components: '<rect x="10" y="11" width="10" height="10" rx="1.3"/><path d="M8 13h2m-2 5h2m10-5h2m-2 5h2M13 9v2m5-2v2m-5 10v2m5-2v2"/>',
-    payloads: '<circle cx="15" cy="15" r="4"/><path d="M7 15h4m8 0h4M15 7v4m0 8v4M8 8l3 3m8 8 3 3"/>',
-    ground_services: '<path d="M15 20V10m-5 12h10M11 23h8M15 10l-4 4m4-4 4 4"/><path d="M9 10q-5 5 0 10m12-10q5 5 0 10"/>',
-    inspace_services: '<circle cx="14" cy="16" r="5"/><path d="M8 9c6-5 12-3 14 3M19 21c-6 5-12 3-14-3M22 12l-4-1m-13 7 4 1"/>',
-    university_space: '<path d="M5 12l10-5 10 5-10 5zM9 16v4q6 4 12 0v-4M25 12v7"/>',
-    test_facility: '<path d="M12 7h6m-4 0v6l-5 9h12l-5-9V7M11 19h8"/>',
-    ground_station: '<path d="M10 21h10M15 21v-5M8 9q0 8 8 8m-8-8 9-4m-9 4 6 6M20 8q5 3 3 8"/>',
-    mission_control: '<rect x="7" y="8" width="16" height="12" rx="2"/><path d="M12 23h6m-3-3v3M10 15l3-3 3 3 4-4"/>'
+  /* ================= map marker badges =================
+     One family for all 14 layers: a small round badge (deep category colour, gold ring), a solid white
+     pictogram and a gold detail. Artwork is 32x32 on a 48-unit grid and is anchored at its centre. */
+  var C = { launch: "#007d91", propulsion: "#b4461b", satmaker: "#1556b0", components: "#34495f", payloads: "#6a2fa0", ground_services: "#006e5a", inspace_services: "#0b6c94", agency: "#8a5a00", university_space: "#2b3688", site: "#b3243b", recovery: "#2e6b2a", test_facility: "#8a3a1c", ground_station: "#9c2560", mission_control: "#12633f", siteOff: "#566173", siteWip: "#0b6c94", sitePlanned: "#8a5a00" };
+  var BADGE_GOLD = "#ffc93c";
+  // [pictogram, gold detail]; class "k" = cut-out in the badge colour, "s"/"sw"/"kw" = stroked parts
+  var BADGE_ART = {
+    launch: ['<g transform="scale(1.32 1)"><path d="M-3.400-5C-3.400-10.500-1.800-13.500 0-15.500C1.800-13.500 3.400-10.500 3.400-5V-3.500L2.700-2.500V8H-2.700V-2.500L-3.400-3.500Z"/><path class="k" d="M-2.700 0H2.700V1.400H-2.700Z"/><path d="M-2.700-1H-5.400V1H-2.700ZM2.700-1H5.400V1H2.700ZM-2.700 4L-5.400 9H-2.700ZM2.700 4L5.400 9H2.700ZM-2 8.500H2L2.500 10.500H-2.500Z"/><path d="M-1.600 11.500H1.600L0 16Z"/></g>',
+      '<path d="M-2.200 11.500H2.200L0 16.500Z"/>'],
+    propulsion: ['<path d="M-2.200-14.500H2.200V-11.500H-2.200ZM-5-11H5V-7L2.600-4.800H-2.600L-5-7ZM-2.600-4H2.600C3.400 1.500 6.500 7 10.500 13.500H-10.500C-6.500 7-3.400 1.500-2.600-4Z"/><path class="k" d="M-4.300 2H4.300V3.200H-4.300ZM-6.500 7H6.500V8.200H-6.500Z"/><path d="M-5-10C-10.500-10-10.500-.500-3.800-.500V-2.500C-8-2.500-8-8-5-8ZM5-10H9V-5H7V-8H5Z"/><circle cx="8" cy="-3" r="2.500"/>',
+      '<path d="M-6 13.500C-4 15 -2 14 0 17C2 14 4 15 6 13.500Z"/>'],
+    satmaker: ['<path d="M-4.500-5H4.500V7H-4.500ZM-15.500-4H-7V6H-15.500ZM7-4H15.500V6H7ZM-7 0H-4.500V2H-7ZM4.500 0H7V2H4.500Z"/><path class="k" d="M-13-4H-12.100V6H-13ZM-10.200-4H-9.300V6H-10.200ZM9.300-4H10.200V6H9.300ZM12.100-4H13V6H12.100ZM-15.500 .600H-7V1.500H-15.500ZM7 .600H15.500V1.500H7Z"/><circle class="k" cx="0" cy="1" r="2.200"/><path d="M-6-13C-4.500-5.500 4.500-5.500 6-13ZM-.700-15H.700V-11H-.700ZM-3.500 7H-2L-3 11H-4.500ZM2 7H3.500L4.500 11H3Z"/>',
+      '<path d="M-15.500-4H-7V6H-15.500ZM7-4H15.500V6H7Z" fill-opacity=".92"/>'],
+    components: ['<path d="M-8-8H8V8H-8Z"/><path class="k" d="M-4.500-4.500H4.500V4.500H-4.500Z"/><path d="M-2.200-2.200H2.200V2.200H-2.200ZM-5.800-13.500H-3.800V-8H-5.800ZM-1-13.500H1V-8H-1ZM3.800-13.500H5.800V-8H3.800ZM-5.800 8H-3.800V13.500H-5.800ZM-1 8H1V13.500H-1ZM3.800 8H5.800V13.500H3.800ZM-13.500-5.800H-8V-3.800H-13.500ZM-13.500-1H-8V1H-13.500ZM-13.500 3.800H-8V5.800H-13.500ZM8-5.800H13.500V-3.800H8ZM8-1H13.500V1H8ZM8 3.800H13.500V5.800H8Z"/>',
+      '<path d="M-2.400-2.400H2.400V2.400H-2.400Z"/>'],
+    payloads: ['<circle r="12.500"/><circle class="k" r="9.500"/><circle r="7.500"/><circle class="k" r="4"/><circle cx="1.500" cy="-1.500" r="1.600"/><path d="M-3-15.500H3V-12H-3ZM-3 12H3V15.500H-3ZM-15.500-3H-12V3H-15.500ZM12-3H15.500V3H12Z"/>',
+      '<circle r="4"/>'],
+    ground_services: ['<rect x="-11" y="-3.500" width="22" height="7" rx="1.500"/><rect x="-11" y="5" width="22" height="7" rx="1.500"/><path d="M-9 12H-6V14H-9ZM6 12H9V14H6Z"/><path class="k" d="M-8-1H-1V1H-8ZM-8 7.500H-1V9.500H-8Z"/><circle class="k" cx="6.500" cy="0" r="1.500"/><circle class="k" cx="6.500" cy="8.500" r="1.500"/><path class="s" d="M-3.500-7.500A5 5 0 0 1 3.500-7.500M-7-10.500A9.500 9.500 0 0 1 7-10.500"/><circle cx="0" cy="-6" r="1.600"/>',
+      '<circle cx="6.500" cy="0" r="1.700"/><circle cx="6.500" cy="8.500" r="1.700"/><circle cx="0" cy="-6" r="2"/>'],
+    inspace_services: ['<path d="M-15 12H-4V15H-15ZM-11.500 8H-7.500V12H-11.500Z"/><path class="sw" d="M-9.500 7L-4.500-5L7-9"/><circle cx="-9.500" cy="7" r="2.800"/><circle cx="-4.500" cy="-5.500" r="3"/><circle cx="7" cy="-9" r="2.400"/><path class="s" d="M8-7.500L10.500-3.500M9-10.500L13.500-11.500"/><path d="M5 1H13V10H5ZM1 3.500H5V7.500H1ZM13 3.500H16.500V7.500H13ZM8.200-1.500H9.800V1H8.200Z"/><circle class="k" cx="9" cy="5.500" r="2"/>',
+      '<path d="M5 1H13V10H5Z"/>'],
+    agency: ['<circle cx="0" cy="0" r="9.500"/><path class="kw" d="M-9.500 0H9.500M0-9.500C-5.500-5-5.500 5 0 9.500C5.500 5 5.500-5 0-9.500"/><path class="s" d="M-8.500-4.500C-14-3-16.500-.500-15 2C-12.500 6.500 1 5.500 9 1C14-2 15.500-5 13-6.500"/><circle cx="11.500" cy="-9" r="2.800"/>',
+      '<circle cx="11.500" cy="-9" r="3.200"/>'],
+    university_space: ['<path d="M-12 13V1C-12-6-7-11 0-11C7-11 12-6 12 1V13Z"/><path d="M-14.500 12H14.500V14.500H-14.500Z"/><path class="k" d="M-1-11H4V2H-1ZM-3 13V7H3V13ZM-12 2H12V3.500H-12Z"/><path d="M0-3.500L9.500-14.500L14-10.500L4 0Z"/>',
+      '<path d="M0-3.500L9.500-14.500L14-10.500L4 0Z"/>'],
+    site: ['<path d="M-13 13V-12H-11.500V-15.500H-10V-12H-7.500V-8H-2V-6H-7.500V13Z"/><path class="k" d="M-11.500-9L-9-6.500L-11.500-4ZM-11.500-1L-9 1.500L-11.500 4ZM-11.500 7L-9 9.500L-11.500 12Z"/><path d="M1.500-7C1.500-11.500 3-14 4.500-15.500C6-14 7.500-11.500 7.500-7V9H1.500ZM1.500 4L-1.500 9H1.500ZM7.500 4L10.500 9H7.500ZM-15 12H15V15H-15ZM-1 9.500H10L12 12H-3Z"/><path class="k" d="M1.500-3H7.500V-1.800H1.500Z"/>',
+      '<path d="M1.500-7C1.500-11.500 3-14 4.500-15.500C6-14 7.500-11.500 7.500-7Z"/>'],
+    recovery: ['<path d="M-3.200-15H3.200V5H-3.200ZM-7-12H-3.200V-8.500H-7ZM3.200-12H7V-8.500H3.200ZM-3.200-1L-11.500 9.500H-8.500L-3.200 4.500ZM3.200-1L11.500 9.500H8.500L3.200 4.500ZM-2 5.500H2L2.500 7.500H-2.500Z"/><path class="k" d="M-3.200-6H3.200V-4.500H-3.200Z"/><path d="M-1.300 8.500H1.300L0 11.500Z"/><ellipse class="s" cx="0" cy="12" rx="13.500" ry="3.200"/>',
+      '<path d="M-2 8H2L0 12.500Z"/>'],
+    test_facility: ['<path d="M-15 12H16V14.500H-15ZM-14-10H-6V12H-14ZM-6-5H-2V4H-6ZM-2-3H0V2H-2ZM0-3C2-3.500 4.500-5.500 6.500-6.500V5.500C4.500 4.500 2 2.500 0 2Z"/><path class="k" d="M-12-8L-8-4V-8ZM-12 1L-8-3V5ZM-12 10L-8 6V10Z"/><path d="M8-4.500C11-6 12.500-1.500 16.500-.500C12.500 .500 11 5 8 3.500L10-.500Z"/>',
+      '<path d="M8-4.500C11-6 12.500-1.500 16.500-.500C12.500 .500 11 5 8 3.500L10-.500Z"/>'],
+    ground_station: ['<path d="M-13.500-9C-14 5-3 14 10 8.500Z"/><path class="s" d="M-2.500 0L5-7.500M-12-7L5-7.500L8 8"/><circle cx="5.500" cy="-8" r="2.200"/><path d="M-5 8L1 10L4 14.500H-11L-8.500 12.500H-7Z"/><path class="s" d="M9.500-8A4.500 4.500 0 0 0 5.500-12.500M13.500-8A8.500 8.500 0 0 0 5.500-16"/>',
+      '<circle cx="5.500" cy="-8" r="2.700"/>'],
+    mission_control: ['<rect x="-14.500" y="-13" width="29" height="16.500" rx="1.500"/><path class="kw" d="M-11-3C-8-12-4-11-1-5S6 2 11-8"/><circle class="k" cx="4" cy="-3.200" r="1.800"/><path d="M-13 6H-4V11.500H-13ZM4 6H13V11.500H4ZM-15.500 12.500H15.500V15H-15.500Z"/><circle cx="0" cy="7.500" r="2.400"/><path d="M-3.500 12.500C-3.500 9.500 3.500 9.500 3.500 12.500Z"/>',
+      '<circle cx="4" cy="-3.200" r="2.300"/>']
   };
-  function svgNewCategory(key) {
-    var color = C[key], glyph = NEW_CATEGORY_GLYPHS[key];
-    if (!color || !glyph) return "";
-    return '<svg width="30" height="38" viewBox="0 0 30 38" aria-hidden="true">' +
-      '<path d="M15 37C15 37 28 22.5 28 14A13 13 0 1 0 2 14C2 22.5 15 37 15 37Z" fill="' + color + '" stroke="#fff" stroke-opacity=".7" stroke-width="1.3"/>' +
-      '<g fill="none" stroke="#071827" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + glyph + '</g></svg>';
+  function svgBadge(key, color, dashed) {
+    var art = BADGE_ART[key];
+    if (!art || !color) return "";
+    var glyph = art[0]
+      .replace(/class="kw"/g, 'style="fill:none;stroke:' + color + ';stroke-width:1.6;stroke-linecap:round"')
+      .replace(/class="sw"/g, 'style="fill:none;stroke:#fff;stroke-width:3;stroke-linejoin:round"')
+      .replace(/class="s"/g, 'style="fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round"')
+      .replace(/class="k"/g, 'style="fill:' + color + '"');
+    return '<svg width="32" height="32" viewBox="-24 -24 48 48" aria-hidden="true">' +
+      '<circle r="21.5" fill="' + color + '" stroke="' + BADGE_GOLD + '" stroke-width="2.7"' + (dashed ? ' stroke-dasharray="6 4.2"' : '') + '/>' +
+      '<g fill="#fff">' + glyph + '</g><g fill="' + BADGE_GOLD + '">' + art[1] + '</g></svg>';
   }
-
+  function siteBadge(status) {
+    var off = status === "inactive" || status === "dormant" || status === "unknown";
+    return svgBadge("site", off ? C.siteOff : status === "planned" ? C.sitePlanned : status === "under_construction" ? C.siteWip : C.site, status === "planned");
+  }
+  function svgRecovery() { return svgBadge("recovery", C.recovery); }
   function iconFor(cat, status) {
-    if (NEW_CATEGORY_GLYPHS[cat]) return svgNewCategory(cat);
-    if (cat === "recovery") return svgRecovery(C.recovery);
-    if (cat === "satmaker") return svgSatmaker(C.satmaker);
-    if (cat === "launch") return svgLaunch(C.launch);
-    if (cat === "propulsion") return svgPropulsion(C.propulsion);
-    if (cat === "agency") return svgAgency(C.agency);
-    return svgSite((status === "inactive" || status === "dormant" || status === "unknown") ? C.siteOff : status === "planned" ? C.sitePlanned : status === "under_construction" ? C.siteWip : C.site);
+    return cat !== "site" && BADGE_ART[cat] ? svgBadge(cat, C[cat]) : siteBadge(status);
   }
 
   /* ================= state ================= */
@@ -1184,11 +1154,11 @@
   function guideIconMarkup(name) {
     var categoryNames = LAYER_CATEGORIES.map(function (item) { return item.k; });
     if (categoryNames.indexOf(name) > -1) {
-      return iconFor(name, "active").replace(/width="30"/, 'width="24"').replace(/height="38"/, 'height="30"');
+      return iconFor(name, "active").replace(/width="32"/, 'width="24"').replace(/height="32"/, 'height="24"');
     }
     if (name === "companies") {
       return '<span class="site-guide-icon-pack">' + ["launch", "components", "ground_station", "mission_control"].map(function (key) {
-        return '<span>' + iconFor(key, "active").replace(/width="30"/, 'width="16"').replace(/height="38"/, 'height="21"') + '</span>';
+        return '<span>' + iconFor(key, "active").replace(/width="32"/, 'width="16"').replace(/height="32"/, 'height="16"') + '</span>';
       }).join("") + '</span>';
     }
     return guideSvg(name);
@@ -1203,7 +1173,7 @@
       }
       var detail = (GUIDE_CATEGORY_HELP[category.k] || {})[LANG] || (GUIDE_CATEGORY_HELP[category.k] || {}).en;
       if (!detail) return;
-      var icon = iconFor(category.k, "active").replace(/width="3\d"/, 'width="24"').replace(/height="38"/, 'height="30"');
+      var icon = iconFor(category.k, "active").replace(/width="3\d"/, 'width="24"').replace(/height="32"/, 'height="24"');
       pieces.push('<details class="site-guide-category-card" data-guide-category="' + esc(category.k) + '">' +
         '<summary><span class="site-guide-category-marker" aria-hidden="true">' + icon + '</span>' +
         '<span class="site-guide-category-heading"><strong>' + esc(layerName(category.k, false)) + '</strong>' +
@@ -1218,7 +1188,7 @@
 
   function guideCategoryPreview(keys) {
     return '<div class="site-guide-preview-categories">' + keys.map(function (key) {
-      var icon = iconFor(key, "active").replace(/width="30"/, 'width="18"').replace(/height="38"/, 'height="23"');
+      var icon = iconFor(key, "active").replace(/width="32"/, 'width="18"').replace(/height="32"/, 'height="18"');
       return '<span class="site-guide-preview-chip"><span class="site-guide-preview-marker">' + icon + '</span><span>' + esc(layerName(key, false)) + '</span></span>';
     }).join("") + '</div>';
   }
@@ -3308,9 +3278,20 @@
         navRect.bottom <= mapRect.top) return 0;
     return Math.max(0, Math.ceil(mapRect.bottom - navRect.top)) + gap;
   }
+  // Height of the bottom-right tool stack (it grows with a long attribution), so the 3D button stays just above it.
+  function bindMapToolStackHeight() {
+    var container = map && map.getContainer();
+    var stack = container && container.querySelector(".maplibregl-ctrl-bottom-right");
+    var view = container && container.parentElement;
+    if (!stack || !view || !window.ResizeObserver) return;
+    new ResizeObserver(function () {
+      if (stack.offsetHeight) view.style.setProperty("--keyban-tools-height", stack.offsetHeight + "px");
+    }).observe(stack);
+  }
   function bindMobileMapControlInset() {
     var container = map && map.getContainer(), nav = document.getElementById("rsnavMobile");
     if (!container || !nav) return;
+    bindMapToolStackHeight();
     var queued = 0, last = -1;
     function update() {
       queued = 0;
@@ -3321,8 +3302,12 @@
       if (inset === last) return;
       last = inset;
       container.classList.toggle("keyban-mobile-nav-visible", inset > 0);
-      if (inset > 0) container.style.setProperty("--keyban-control-bottom", inset + "px");
-      else container.style.removeProperty("--keyban-control-bottom");
+      // The parent gets the value too: the 3D button is a sibling of the map and lines up with its tools.
+      [container, container.parentElement].forEach(function (el) {
+        if (!el) return;
+        if (inset > 0) el.style.setProperty("--keyban-control-bottom", inset + "px");
+        else el.style.removeProperty("--keyban-control-bottom");
+      });
     }
     function schedule() {
       if (!queued) queued = requestAnimationFrame(update);
@@ -3764,7 +3749,7 @@
         '<span class="layer-group-count">' + fmtNum(members.filter(function (item) { return filters[item.k]; }).length) + '/' + fmtNum(members.length) + '</span></div>';
       visible.forEach(function (item) {
         var count = categoryRecordCount(item.k), active = !!filters[item.k];
-        var icon = iconFor(item.k, "active").replace(/width="3\d"/, 'width="20"').replace(/height="38"/, 'height="25"');
+        var icon = iconFor(item.k, "active").replace(/width="3\d"/, 'width="20"').replace(/height="32"/, 'height="20"');
         html += '<label class="layer-item' + (active ? ' selected' : '') + '" data-cat="' + item.k + '" aria-busy="' +
           String(layerCategoryState(item.k) === "loading") + '">' +
           '<input type="checkbox" data-layer="' + item.k + '"' + (active ? ' checked' : '') +
@@ -4013,11 +3998,9 @@
     "orbita-delfi-space-lab": { id: "orbita-personal-orbita-delfi-space-lab", code: "DF", scope: "university_space" }
   };
   function svgVerifiedEntityPin(spec) {
-    var color = C[spec.scope], code = spec.code;
-    return '<svg width="30" height="38" viewBox="0 0 30 38" xmlns="http://www.w3.org/2000/svg">' +
-      '<path d="M15 37C15 37 28 22.5 28 14A13 13 0 1 0 2 14C2 22.5 15 37 15 37Z" fill="' + color + '" stroke="#fff" stroke-opacity=".7" stroke-width="1.3"/>' +
-      '<circle cx="15" cy="14.5" r="10" fill="#071827" stroke="#fff" stroke-opacity=".4" stroke-width=".8"/>' +
-      '<text x="15" y="17.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="8" fill="#fff">' + code + '</text></svg>';
+    return '<svg width="32" height="32" viewBox="-24 -24 48 48" xmlns="http://www.w3.org/2000/svg">' +
+      '<circle r="21.5" fill="' + C[spec.scope] + '" stroke="' + BADGE_GOLD + '" stroke-width="2.7"/>' +
+      '<text y="6.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="18" fill="#fff">' + spec.code + '</text></svg>';
   }
   function verifiedEntityPinNames() { return Object.keys(VERIFIED_ENTITY_PINS).map(function (k) { return VERIFIED_ENTITY_PINS[k].id; }); }
 
@@ -4046,7 +4029,7 @@
   function markerIconImage(p) {
     var identity = p.o && VERIFIED_ENTITY_PINS[String(p.o.id || "")];
     if (identity && identity.scope === p.cat) return identity.id;
-    if (NEW_CATEGORY_GLYPHS[p.cat]) return MARKER_IMAGES[p.cat];
+    if (p.cat !== "site" && BADGE_ART[p.cat]) return MARKER_IMAGES[p.cat];
     if (p.cat === "recovery") return MARKER_IMAGES.recovery;
     if (p.cat === "satmaker") return MARKER_IMAGES.satmaker;
     if (p.cat === "launch") return MARKER_IMAGES.launch;
@@ -4090,7 +4073,7 @@
     ctx.scale(scale, scale);
     ctx.clearRect(0, 0, totalWidth, height);
     ctx.font = "700 11.5px Arial, sans-serif";
-    ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillStyle = "#08131f";
+    ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillStyle = "#fff";
     pending.forEach(function (spec) {
       ctx.fillText(spec.text, spec.offset + spec.width / 2, height / 2, spec.width - 2);
     });
@@ -4131,17 +4114,12 @@
   }
   function markerImageSvgSpecs() {
     return [
-      [MARKER_IMAGES.launch, svgLaunch(C.launch)],
-      [MARKER_IMAGES.propulsion, svgPropulsion(C.propulsion)],
-      [MARKER_IMAGES.agency, svgAgency(C.agency)],
-      [MARKER_IMAGES.satmaker, svgSatmaker(C.satmaker)],
-      [MARKER_IMAGES.siteActive, svgSite(C.site)],
-      [MARKER_IMAGES.siteInactive, svgSite(C.siteOff)],
-      [MARKER_IMAGES.siteConstruction, svgSite(C.siteWip)],
-      [MARKER_IMAGES.sitePlanned, svgSite(C.sitePlanned)],
-      [MARKER_IMAGES.recovery, svgRecovery(C.recovery)]
-    ].concat(Object.keys(NEW_CATEGORY_GLYPHS).map(function (key) {
-      return [MARKER_IMAGES[key], svgNewCategory(key)];
+      [MARKER_IMAGES.siteActive, siteBadge("active")],
+      [MARKER_IMAGES.siteInactive, siteBadge("inactive")],
+      [MARKER_IMAGES.siteConstruction, siteBadge("under_construction")],
+      [MARKER_IMAGES.sitePlanned, siteBadge("planned")]
+    ].concat(Object.keys(BADGE_ART).filter(function (key) { return key !== "site"; }).map(function (key) {
+      return [MARKER_IMAGES[key], svgBadge(key, C[key])];
     })).concat(Object.keys(VERIFIED_ENTITY_PINS).map(function (key) {
       var spec = VERIFIED_ENTITY_PINS[key];
       return [spec.id, svgVerifiedEntityPin(spec)];
@@ -4374,19 +4352,19 @@
         paint: { "circle-radius": zoomScaled(["get", "clusterHaloRadius"]), "circle-color": ["get", "clusterColor"], "circle-opacity": 0.26 } });
       addMarkerLayerIfMissing({ id: MARKER_CLUSTER_CIRCLE_LAYER, type: "circle", source: MARKER_SOURCE, filter: clusterFilter,
         paint: { "circle-radius": zoomScaled(["get", "clusterRadius"]), "circle-color": ["get", "clusterColor"],
-          "circle-stroke-color": "rgba(255,255,255,.72)", "circle-stroke-width": zoomScaled(["get", "clusterStrokeWidth"]) } });
+          "circle-stroke-color": BADGE_GOLD, "circle-stroke-width": zoomScaled(["get", "clusterStrokeWidth"]) } });
       addMarkerLayerIfMissing({ id: MARKER_CLUSTER_LABEL_LAYER, type: "symbol", source: MARKER_SOURCE, filter: clusterFilter,
         layout: { "icon-image": ["get", "clusterLabelImage"], "icon-size": 1, "icon-anchor": "center",
           "icon-allow-overlap": true, "icon-ignore-placement": true, "icon-padding": 0 } });
       addMarkerLayerIfMissing({ id: MARKER_POINT_LAYER, type: "symbol", source: MARKER_SOURCE, filter: pointFilter,
-        layout: { "icon-image": ["get", "iconImage"], "icon-size": zoomScaled(["get", "iconScale"]), "icon-anchor": "bottom",
+        layout: { "icon-image": ["get", "iconImage"], "icon-size": zoomScaled(["get", "iconScale"]), "icon-anchor": "center",
           "icon-allow-overlap": true, "icon-ignore-placement": true, "icon-padding": 0 } });
       addMarkerLayerIfMissing({ id: MARKER_POINT_HOVER_LAYER, type: "symbol", source: MARKER_SOURCE, filter: markerNeverFilter(),
-        layout: { "icon-image": ["get", "iconImage"], "icon-size": zoomScaled(["*", ["get", "iconScale"], 1.28]), "icon-anchor": "bottom",
+        layout: { "icon-image": ["get", "iconImage"], "icon-size": zoomScaled(["*", ["get", "iconScale"], 1.28]), "icon-anchor": "center",
           "icon-allow-overlap": true, "icon-ignore-placement": true, "icon-padding": 0 } });
       addMarkerLayerIfMissing({ id: MARKER_CLUSTER_HOVER_LAYER, type: "circle", source: MARKER_SOURCE, filter: markerNeverFilter(),
         paint: { "circle-radius": zoomScaled(["*", ["get", "clusterRadius"], 1.16]), "circle-color": ["get", "clusterColor"],
-          "circle-stroke-color": "rgba(255,255,255,.72)", "circle-stroke-width": zoomScaled(["*", ["get", "clusterStrokeWidth"], 1.16]) } });
+          "circle-stroke-color": BADGE_GOLD, "circle-stroke-width": zoomScaled(["*", ["get", "clusterStrokeWidth"], 1.16]) } });
       addMarkerLayerIfMissing({ id: MARKER_CLUSTER_HOVER_LABEL_LAYER, type: "symbol", source: MARKER_SOURCE, filter: markerNeverFilter(),
         layout: { "icon-image": ["get", "clusterLabelImage"], "icon-size": 1.16, "icon-anchor": "center",
           "icon-allow-overlap": true, "icon-ignore-placement": true, "icon-padding": 0 } });
@@ -4460,14 +4438,14 @@
         ctx.beginPath();ctx.arc(xy.x,xy.y,p.clusterHaloRadius*zf,0,Math.PI*2);
         ctx.globalAlpha=.26;ctx.fillStyle=p.clusterColor;ctx.fill();ctx.globalAlpha=1;
         ctx.beginPath();ctx.arc(xy.x,xy.y,p.clusterRadius*zf,0,Math.PI*2);ctx.fill();
-        ctx.strokeStyle="rgba(255,255,255,.72)";ctx.lineWidth=p.clusterStrokeWidth*zf;ctx.stroke();
-        ctx.fillStyle="#08131f";ctx.font="700 11.5px Arial,sans-serif";ctx.textAlign="center";ctx.textBaseline="middle";
+        ctx.strokeStyle=BADGE_GOLD;ctx.lineWidth=p.clusterStrokeWidth*zf;ctx.stroke();
+        ctx.fillStyle="#fff";ctx.font="700 11.5px Arial,sans-serif";ctx.textAlign="center";ctx.textBaseline="middle";
         ctx.fillText(p.clusterLabelText,xy.x,xy.y);
       }else{
         var img=decodedMarkerImages[p.iconImage];
         if(!img)return;
         var iw=img.naturalWidth*p.iconScale*zf/2, ih=img.naturalHeight*p.iconScale*zf/2;
-        ctx.drawImage(img,xy.x-iw/2,xy.y-ih,iw,ih);
+        ctx.drawImage(img,xy.x-iw/2,xy.y-ih/2,iw,ih);
       }
     });
     canvas.style.display="block";markerBridgeActive=true;
@@ -4515,7 +4493,7 @@
       openDetail(current);
       map.flyTo({ center: lngLat, zoom: Math.max(map.getZoom(), 4.5), duration: 900 });
     });
-    var marker = new maplibregl.Marker({ element: el, anchor: "bottom" })
+    var marker = new maplibregl.Marker({ element: el, anchor: "center" })
       .setLngLat([p.o.lon, p.o.lat]).addTo(map);
     return updateRecoveryDomMarker(marker, p, sc);
   }
@@ -4577,13 +4555,12 @@
         if (dx * dx + dy * dy > (radius + 2) * (radius + 2)) return;
         score = Math.hypot(dx, dy);
       } else if (props.markerType === "point") {
-        // SVG pin: bottom-anchored artwork (30 x 38px), scaled with the map zoom.
+        // Round badge, centre-anchored (32 x 32px artwork, ~24px disc on the map), scaled with the map zoom.
         var sc = (Number(props.iconScale) || 0.8) * pinZoomFactor(map.getZoom());
         var hoverScale = props.markerKey === markerHoverKey ? 1.28 : 1;
-        var halfWidth = 15 * sc * hoverScale + 2;
-        var height = 38 * sc * hoverScale + 2;
-        if (Math.abs(dx) > halfWidth || dy > 3 || dy < -height) return;
-        score = Math.hypot(dx, dy + height * 0.5);
+        var reach = Math.max(14, 16 * sc * hoverScale + 2); // keep a usable touch target
+        score = Math.hypot(dx, dy);
+        if (score > reach) return;
       } else return;
       if (score < bestDistance) { best = feature; bestDistance = score; }
     });
@@ -4905,7 +4882,7 @@
           '<img src="' + esc(logoSrc) + '" alt="' + esc(name(p.o)) + '"' + logoZoomAttrs(name(p.o)) + fallbackImageErrorAttribute(defaultLogoSvg) + ' style="max-width:100%; max-height:100%; object-fit:contain;" />' +
           '</div>';
       } else {
-        var ic = iconFor(p.cat, p.o.status).replace(/width="3\d"/, 'width="17"').replace(/height="38"/, 'height="22"');
+        var ic = iconFor(p.cat, p.o.status).replace(/width="3\d"/, 'width="17"').replace(/height="32"/, 'height="17"');
         logoHtml = '<span class="ic">' + ic + '</span>';
       }
       return '<div class="res" data-i="' + i + '" style="display:flex; align-items:center; gap:8px;">' + logoHtml +
@@ -5004,7 +4981,7 @@
 
   function renderSiteDetail(p) {
     var o = p.o, h = "";
-    var ic = iconFor(p.cat, o.status).replace(/width="3\d"/, 'width="34"').replace(/height="38"/, 'height="44"');
+    var ic = iconFor(p.cat, o.status).replace(/width="3\d"/, 'width="34"').replace(/height="32"/, 'height="34"');
     var isFa = LANG === "fa", isAr = LANG === "ar";
     var stxt = function (fa, en, ar) { return isFa ? fa : (isAr ? ar : en); };
     function safeEnglish(value, fallback) {
@@ -8566,7 +8543,7 @@
       h += '<img src="' + esc(logoSrc) + '" alt="' + esc(name(o)) + '"' + (hasRealLogo ? logoZoomAttrs(name(o)) : '') + ' style="max-width:100%; max-height:100%; object-fit:contain;" />';
       h += '</div>';
     } else {
-      var ic = iconFor("propulsion", "active").replace(/width="3\d"/, 'width="34"').replace(/height="38"/, 'height="44"');
+      var ic = iconFor("propulsion", "active").replace(/width="3\d"/, 'width="34"').replace(/height="32"/, 'height="34"');
       h += '<div>' + ic + '</div>';
     }
     h += '<div><div class="d-kicker">' + esc(isAr ? "أنظمة الدفع الفضائي" : t("cat_propulsion")) + '</div>';
@@ -12681,7 +12658,7 @@
     }
     // Reverted back to exact normal rendering for launch and propulsion companies
     var o = p.o, h = "";
-    var ic = iconFor(p.cat, o.status || "active").replace(/width="3\d"/, 'width="34"').replace(/height="38"/, 'height="44"');
+    var ic = iconFor(p.cat, o.status || "active").replace(/width="3\d"/, 'width="34"').replace(/height="32"/, 'height="34"');
     h += '<div class="d-head"><div>' + ic + "</div><div>" +
       '<div class="d-kicker">' + esc(t("cat_" + p.cat).replace(/های /, "")) + "</div>" +
       '<h2 class="d-title">' + esc(name(o)) + "</h2></div></div>";
