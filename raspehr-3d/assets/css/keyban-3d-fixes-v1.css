@@ -7,3 +7,19 @@
     inset-inline-start:auto!important;inset-inline-end:auto!important;
   }
 }
+
+/* v12 (step 3): mobile toolbar buttons are opaque so cluster bubbles never ghost through them,
+   and the disabled "place" tab reads as intentionally unavailable. */
+#mobileMapShortcuts button{background-color:#10293b!important;position:relative;z-index:6}
+#mobileMapShortcuts button:disabled{opacity:.62;background-color:#0d2130!important}
+#mobileMapShortcuts button:disabled span{color:#c9d9e2}
+/* zoom tools sit above bubbles */
+.atlas-globe-tool{position:relative;z-index:7;background-color:#10293b}
+
+/* v13 (step 3, remaining states): brand mark above cluster bubbles; readable disabled tour buttons;
+   short landscape screens keep the tour card clear of the EARTH/GEO pill. */
+.stage6-brand{z-index:8}
+.rs-tour-hud button:disabled{opacity:1!important;color:#d3e2ea!important;background:#12303f!important;border-color:rgba(255,255,255,.14);cursor:not-allowed}
+@media (orientation:landscape) and (max-height:520px){
+  .globe-panel .rs-tour-hud{top:62px;width:min(335px,calc(100% - 120px))}
+}

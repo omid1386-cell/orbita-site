@@ -177,7 +177,7 @@
       this.frameInterval = 1000 / this.perfPolicy.fps;
       this.lastRenderAt = 0;
       this.active = true;
-      this.options = {lighting:true, lightMode:'balanced', clouds:true, rotation:false, stars:true, grid:false, relief:true, terrain:true, terrainExaggeration:1, quality:this.perfPolicy.quality};
+      this.options = {lighting:true, lightMode:'balanced', clouds:true, rotation:false, stars:true, grid:false, relief:true, terrain:false, terrainExaggeration:1, quality:this.perfPolicy.quality};
       this.target = {rx:0, ry:0, distance:HOME_DISTANCE};
       this.minDistance = MIN_DISTANCE;
       this.controls = new Map();
@@ -666,7 +666,7 @@
       if (!['z0', 'z1', 'z2'].includes(current)) return;
       const neighbor = current === 'z0' ? 'z1'
         : current === 'z2' ? 'z1'
-        : (this.target.distance <= 4.05 ? 'z2' : 'z0');
+        : ((this.target.distance <= 4.05 && (QUALITY[this.textureQuality] || QUALITY.balanced).day >= 8192) ? 'z2' : 'z0');
       const keep = new Set(!this.perfPolicy || this.perfPolicy.prefetch ? [current, neighbor] : [current]);
       Object.keys(this.levelCache).forEach(id => {
         if (keep.has(id)) return;
@@ -725,7 +725,7 @@
       this.onStatus({type:'loading', quality:level, message:initial ? 'در حال بارگذاری هرم چندسطحی تصاویر زمین...' : 'در حال بازآرایی هرم چندسطحی تصاویر...'});
       const errors = [];
       if (token !== this.textureToken || this.stopped) return {stale:true, loaded:0, errors};
-      const targetLevel = getTileLevelForDistance(this.target.distance).id;
+      const targetLevel = this.levelFor(this.target.distance).id;
       try {
         await this.ensureLevelLoaded(targetLevel, profile, level);
         if (token !== this.textureToken || this.stopped) return {stale:true, loaded:0, errors};
@@ -770,6 +770,23 @@
       if (this.host && this.host.classList) this.host.classList.remove('is-dragging');
     }
 
+    levelFor(distance, activeLevel) {
+      // v12: below 8192px day maps, z2 holds no more detail than z1 but costs 64 requests (~7.7 MB).
+      const level = getTileLevelForDistance(distance, activeLevel);
+      const q = QUALITY[this.textureQuality] || QUALITY.balanced;
+      return (level.id === 'z2' && q.day < 8192) ? TILE_LEVELS[1] : level;
+    }
+
+    dragRadiansPerPixel() {
+      const el = this.renderer.domElement;
+      const h = Math.max(240, el.clientHeight || 600);
+      const d = Math.max(1.8, this.target.distance || this.camera.position.z || 5.5);
+      const R = 1.72; // globe radius in scene units (matches earth mesh)
+      const fov = (this.camera.fov || 42) * Math.PI / 180;
+      const rPx = (h / 2) * R / Math.sqrt(Math.max(0.05, d * d - R * R)) / Math.tan(fov / 2);
+      return clamp(1.2 / Math.max(120, rPx), 0.0004, 0.006);
+    }
+
     installInteractions() {
       const el = this.renderer.domElement;
       el.style.touchAction = 'none';
@@ -798,12 +815,17 @@
         const dt = clamp((now - this.lastPointerTime) / 1000, 0.008, 0.08);
         this.controls.set(e.pointerId, {x:e.clientX,y:e.clientY});
         if (this.controls.size === 1) {
-          const vx = dx * 0.0046;
-          const vy = dy * 0.0037;
+          // v12: rotation per pixel follows the globe's on-screen radius, so the surface
+          // tracks the finger at every zoom level (previously a fixed factor: 1.7x-8x too fast).
+          const k = this.dragRadiansPerPixel();
+          const vx = dx * k;
+          const vy = dy * k * 0.9;
           this.target.ry += vx;
           this.target.rx = clamp(this.target.rx + vy, -1.535, 1.535);
-          this.dragVelocity.x = vx / dt;
-          this.dragVelocity.y = vy / dt;
+          // low-pass the release velocity and cap it
+          const lim = 3.2;
+          this.dragVelocity.x = clamp(this.dragVelocity.x * 0.5 + (vx / dt) * 0.5, -lim, lim);
+          this.dragVelocity.y = clamp(this.dragVelocity.y * 0.5 + (vy / dt) * 0.5, -lim, lim);
         } else if (this.controls.size >= 2) {
           const after = distance();
           if (this.pinchDistance > 0) this.target.distance = clamp(this.target.distance * (this.pinchDistance / Math.max(1, after)), this.minDistance || MIN_DISTANCE, MAX_DISTANCE);
@@ -812,7 +834,10 @@
         this.lastPointerTime = now;
       });
       const stop = e => {
+        const wasDown = this.controls.has(e.pointerId);
         this.controls.delete(e.pointerId);
+        // a finger that rested before lifting must not fling the globe (stale velocity)
+        if (wasDown && performance.now() - this.lastPointerTime > 70) this.dragVelocity.x = this.dragVelocity.y = 0;
         if (this.controls.size === 0) { this.host.classList.remove('is-dragging'); this.pinchDistance = 0; }
         else if (this.controls.size === 1) { this.dragVelocity.x = this.dragVelocity.y = 0; this.pinchDistance = 0; }
       };
@@ -1117,9 +1142,14 @@
       const w = this.host.clientWidth, h = this.host.clientHeight;
       if (w < 1 || h < 1) return;
       this.camera.aspect = w / h;
+      // v12: on portrait screens widen the vertical FOV so the globe is not wider than the screen.
+      const aspectNow = w / h;
+      const wantFov = aspectNow < 1 ? clamp(2 * Math.atan(Math.tan(21 * Math.PI / 180) / aspectNow) * 180 / Math.PI, 42, 68) : 42;
+      const fovChanged = Math.abs((this.camera.fov || 42) - wantFov) > 0.05;
+      if (fovChanged) this.camera.fov = wantFov;
       const offsetY = this.getMobileSheetCameraOffset(h);
       const previous = this.viewportLayout || {width:0,height:0,offsetY:NaN};
-      const changed = previous.width !== w || previous.height !== h || Math.abs(previous.offsetY - offsetY) > 0.5;
+      const changed = fovChanged || previous.width !== w || previous.height !== h || Math.abs(previous.offsetY - offsetY) > 0.5;
       if (changed) {
         if (offsetY > 0.5) this.camera.setViewOffset(w, h, 0, offsetY, w, h);
         else if (this.camera.view && this.camera.view.enabled) this.camera.clearViewOffset();
@@ -1133,7 +1163,7 @@
       if (now - this.lastLevelCheck < 260) return;
       this.lastLevelCheck = now;
       if (!this.textureQuality || this.surfaceMode === 'single-fallback') return;
-      const desired = getTileLevelForDistance(this.target.distance, this.activeLevel).id;
+      const desired = this.levelFor(this.target.distance, this.activeLevel).id;
       if (desired === this.activeLevel && this.surfaceMode === 'multilevel') return;
       const epoch = this.textureToken;
       const profile = QUALITY[this.textureQuality];
@@ -1146,7 +1176,7 @@
         .then(() => {
           // A late download cannot replace a more recent camera/quality choice.
           if (this.stopped || epoch !== this.textureToken ||
-              getTileLevelForDistance(this.target.distance, this.activeLevel).id !== desired) return;
+              this.levelFor(this.target.distance, this.activeLevel).id !== desired) return;
           this.applyLevel(desired);
           this.onStatus({type:'ready', quality:this.textureQuality, loaded:0, errors:[], surfaceMode:this.surfaceMode, imageryLevel:this.activeLevel, pyramid:TILE_LEVELS.map(l => `${l.id}:${l.rows}×${l.cols}`).join(' · ')});
         })
@@ -1166,6 +1196,7 @@
       const dt = clamp((now - this.lastTime) / 1000, 0, 0.06);
       this.lastTime = now;
       const easing = 1 - Math.exp(-dt * 5.6);
+      const rotEasing = 1 - Math.exp(-dt * (this.controls.size ? 18 : 9));
       if (this.cameraFlight) {
         const sample = sampleCameraFlight(this.cameraFlight, now);
         this.globeGroup.rotation.x = sample.rx;
@@ -1180,14 +1211,14 @@
         if (!this.controls.size && !this.options.rotation) {
           this.target.ry += this.dragVelocity.x * dt;
           this.target.rx = clamp(this.target.rx + this.dragVelocity.y * dt, -1.535, 1.535);
-          const decay = Math.exp(-dt * 3.7);
+          const decay = Math.exp(-dt * 5.5);
           this.dragVelocity.x *= decay;
           this.dragVelocity.y *= decay;
           if (Math.abs(this.dragVelocity.x) < 0.002) this.dragVelocity.x = 0;
           if (Math.abs(this.dragVelocity.y) < 0.002) this.dragVelocity.y = 0;
         }
-        this.globeGroup.rotation.x += (this.target.rx - this.globeGroup.rotation.x) * easing;
-        this.globeGroup.rotation.y = lerpAngle(this.globeGroup.rotation.y, this.target.ry, easing);
+        this.globeGroup.rotation.x += (this.target.rx - this.globeGroup.rotation.x) * rotEasing;
+        this.globeGroup.rotation.y = lerpAngle(this.globeGroup.rotation.y, this.target.ry, rotEasing);
         this.camera.position.z += (this.target.distance - this.camera.position.z) * easing;
       }
       if (this.options.clouds && !this.visualMotionReduced) this.clouds.rotation.y += dt * 0.00145;

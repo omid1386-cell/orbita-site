@@ -100,6 +100,7 @@
    const request={kind:row.kind,id:row.id,category:row.category};
    if(global.navigator&&global.navigator.connection&&
       (global.navigator.connection.saveData||['slow-2g','2g'].includes(global.navigator.connection.effectiveType)))return;
+   try{if((global.matchMedia&&global.matchMedia('(pointer: coarse)').matches)||(global.innerWidth||1200)<=820||(Number(global.navigator.deviceMemory)||8)<=4||(Number(global.navigator.hardwareConcurrency)||8)<=4)return;}catch(_){}
    const token=++warmToken;clearWarmTimer();
    scheduleWarm(()=>{
      if(token!==warmToken||!selected||selected.id!==row.id||selected.kind!==row.kind)return;

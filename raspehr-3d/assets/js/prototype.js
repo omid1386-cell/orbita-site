@@ -338,7 +338,7 @@
     $('resetBtn').addEventListener('click', () => {
       if(localFacility)localFacility.exit({restoreCamera:false});
       document.querySelector('[data-preset="world"]').click();
-      const defaults = {lighting:true, clouds:true, rotation:false, stars:true, grid:false, relief:true, terrain:true};
+      const defaults = {lighting:true, clouds:true, rotation:false, stars:true, grid:false, relief:true, terrain:false};
       $('terrainExaggeration').value = '1';
       engine.setOption('terrainExaggeration', 1);
       Object.entries(defaults).forEach(([key, value]) => {

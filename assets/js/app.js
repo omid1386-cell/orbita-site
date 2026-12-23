@@ -6,7 +6,8 @@
 
   var LANG = localStorage.getItem("orbita_lang") || "fa";
   if (["fa", "en", "ar"].indexOf(LANG) < 0) LANG = "fa";
-  var THEME = localStorage.getItem("orbita_theme") || "navy";
+  var KB_EMBEDDED_DOSSIER = new URLSearchParams(location.search).get("raspehr_profile_embedded") === "1" && window.parent !== window;
+  var THEME = KB_EMBEDDED_DOSSIER ? "navy" : (localStorage.getItem("orbita_theme") || "navy");
   document.documentElement.setAttribute("data-theme", THEME);
 
   /* ================= i18n ================= */
@@ -1558,7 +1559,7 @@
     var target = switchRevertTarget; switchRevertTarget = "";
     MAP_STYLE = target;
     THEME = MAP_STYLE === "dark" ? "navy" : "light";
-    try { localStorage.setItem("orbita_map_style", MAP_STYLE); localStorage.setItem("orbita_theme", THEME); } catch (e) {}
+    try { localStorage.setItem("orbita_map_style", MAP_STYLE); if (!KB_EMBEDDED_DOSSIER) localStorage.setItem("orbita_theme", THEME); } catch (e) {}
     document.documentElement.setAttribute("data-theme", THEME);
     var chip = $("#mapStyleChip"), lbl = chip && chip.querySelector(".lb");
     if (lbl) lbl.textContent = t("style_" + MAP_STYLE);

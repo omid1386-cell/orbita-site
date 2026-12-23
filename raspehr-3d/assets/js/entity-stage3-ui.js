@@ -276,9 +276,25 @@
            this.clusterHoldUntil=performance.now()+450;
            // Capture release even if a finger slides away from the bubble.
            try{button.setPointerCapture(event.pointerId);}catch(_){/* fallback to cancel */}
+           // v12: a drag that starts on a bubble must still rotate the globe (was a dead zone)
+           button._kbDrag={id:event.pointerId,x:event.clientX,y:event.clientY,fwd:false,type:event.pointerType};
+         });
+         button.addEventListener('pointermove',event=>{
+           const d=button._kbDrag;if(!d||d.id!==event.pointerId)return;
+           const canvas=this.engine&&this.engine.renderer&&this.engine.renderer.domElement;if(!canvas)return;
+           const mk=(type,x,y)=>new PointerEvent(type,{pointerId:event.pointerId,pointerType:d.type,isPrimary:true,button:0,buttons:1,clientX:x,clientY:y,bubbles:true});
+           if(!d.fwd){
+             if(Math.hypot(event.clientX-d.x,event.clientY-d.y)<9)return;
+             d.fwd=true;button._kbSuppressClick=true;canvas.dispatchEvent(mk('pointerdown',d.x,d.y));
+           }
+           canvas.dispatchEvent(mk('pointermove',event.clientX,event.clientY));
          });
          const release=event=>{
            event.stopPropagation();
+           const d=button._kbDrag;
+           if(d&&d.fwd){const canvas=this.engine&&this.engine.renderer&&this.engine.renderer.domElement;
+             if(canvas)canvas.dispatchEvent(new PointerEvent('pointerup',{pointerId:d.id,pointerType:d.type,isPrimary:true,button:0,clientX:event.clientX,clientY:event.clientY,bubbles:true}));}
+           button._kbDrag=null;
            this.clusterPointerHeld=false;
            this.clusterHoldUntil=performance.now()+300;
            this.lastCamera='';
@@ -286,7 +302,7 @@
          button.addEventListener('pointerup',release);
          button.addEventListener('pointercancel',release);
          button.addEventListener('lostpointercapture',release);
-         button.addEventListener('click',()=>this.selectCluster(button.clusterRecord));
+         button.addEventListener('click',()=>{if(button._kbSuppressClick){button._kbSuppressClick=false;return;}this.selectCluster(button.clusterRecord);});
          this.overlay.appendChild(button);
        }
        button.clusterRecord=cluster;

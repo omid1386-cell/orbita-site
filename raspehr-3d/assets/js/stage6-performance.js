@@ -12,8 +12,8 @@
   const moderate=constrained||(mobile&&((memory>0&&memory<=4)||(cores>0&&cores<=4)));
   const selected=mode==='auto'?(moderate?'economy':'balanced'):mode;
   const options={
-    economy:{fps:30,pixelCap:1,quality:'low',prefetch:false},
-    balanced:{fps:45,pixelCap:1.35,quality:'balanced',prefetch:!moderate},
+    economy:{fps:60,pixelCap:1.25,quality:'low',prefetch:false},
+    balanced:{fps:60,pixelCap:1.35,quality:'balanced',prefetch:!moderate},
     detail:{fps:60,pixelCap:1.8,quality:'high',prefetch:true}
   };
   const result=Object.assign({mode:selected,requestedMode:mode,constrained,moderate,mobile},options[selected]);
