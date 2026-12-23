@@ -619,6 +619,7 @@
     }
     // Require a render after genuine tile data, including the offline country layer.
     splashMapStyleReady=true;
+    setTimeout(function(){ try { scheduleAncestorWarm(0); } catch (e) {} }, 2500);
     switchRevertTarget="";
     window.RASPEHR_BASEMAP_STATE={mode:activeMapStyleMode,transitioning:false};
     hideMapStyleVeil();
@@ -1776,9 +1777,12 @@
         { id: "country-line", type: "line", source: COUNTRY_OVERLAY_SOURCE,
           paint: { "line-color": dark ? "#1e3854" : "#b9c9dc", "line-width": 0.35, "line-opacity": 0.45 } },
         { id: "country-hover", type: "fill", source: COUNTRY_OVERLAY_SOURCE, maxzoom: COUNTRY_HOVER_MAX_ZOOM,
-          paint: { "fill-color": "#F08970", "fill-opacity": ["case", ["boolean", ["feature-state", "hover"], false], 0.72, 0] } },
+          paint: { "fill-color": countryHoverPalette(dark).fill, "fill-opacity": ["case", ["boolean", ["feature-state", "hover"], false], countryHoverPalette(dark).fillOp, 0] } },
+        { id: "country-hover-rim", type: "line", source: COUNTRY_OVERLAY_SOURCE, maxzoom: COUNTRY_HOVER_MAX_ZOOM,
+          paint: { "line-color": countryHoverPalette(dark).rim, "line-width": 2.2,
+            "line-opacity": ["case", ["boolean", ["feature-state", "hover"], false], 1, 0] } },
         { id: "country-select-outline", type: "line", source: COUNTRY_OVERLAY_SOURCE,
-          paint: { "line-color": "#1677F5", "line-width": 2,
+          paint: { "line-color": countryHoverPalette(dark).sel, "line-width": 2.6,
             "line-opacity": ["case", ["boolean", ["feature-state", "selected"], false], 1, 0] } }
       ]
     };
@@ -1787,8 +1791,16 @@
   var COUNTRY_HIT_LAYER = "orbita-country-hit";
   var COUNTRY_HOVER_LAYER = "orbita-country-hover";
   var COUNTRY_SELECT_OUTLINE_LAYER = "orbita-country-select-outline";
-  var COUNTRY_HOVER_COLOR = "#F08970";
-  var COUNTRY_SELECTED_OUTLINE = "#1677F5";
+  // Hover/selection colours stay clear of every basemap (CARTO/Jawg/Keyban replica/VersaTiles water,
+  // land and park colours) and of the pins: a deep teal-green with a bright rim on dark maps, a
+  // deeper teal with a dark rim on light maps. Selection is gold.
+  function countryHoverPalette(dark) {
+    return dark
+      ? { fill: "#22d3a6", fillOp: 0.34, rim: "#8ff7e0", glow: "#22d3a6", shadow: "#000000", shadowOp: 0.5, shift: [2, 3], sel: "#ebb40f" }
+      : { fill: "#0b8f83", fillOp: 0.38, rim: "#06675f", glow: "#0b8f83", shadow: "#0a2832", shadowOp: 0.28, shift: [3, 4], sel: "#b8860b" };
+  }
+  var COUNTRY_HOVER_COLOR = "#22d3a6";
+  var COUNTRY_SELECTED_OUTLINE = "#ebb40f";
   var selectedCountryName = "", hoveredCountryName = "";
   var installingCountryLayers = false, countryFeatureStateNeedsSync = true;
   var countryInteractionEventLayer = "", countryHoverFrame = 0, pendingHoveredCountryName = "";
@@ -2001,14 +2013,26 @@
         if (beforeId) map.addLayer(layer, beforeId);
         else map.addLayer(layer);
       }
-      var stateHover = ["case", ["boolean", ["feature-state", "hover"], false], 0.72, 0];
+      var hp = countryHoverPalette(currentStyleKey() === "dark");
+      var onHover = function (on, off) { return ["case", ["boolean", ["feature-state", "hover"], false], on, off]; };
       addInteractionLayer({ id: COUNTRY_HIT_LAYER, type: "fill", source: COUNTRY_OVERLAY_SOURCE,
         paint: { "fill-color": "#000000", "fill-opacity": 0.001 } });
+      // "Lift": a soft shadow offset down-right, the tinted fill, a blurred glow and a crisp rim.
+      // All four draw only the hovered polygon (feature-state), so the cost is one country.
+      addInteractionLayer({ id: COUNTRY_HOVER_LAYER + "-shadow", type: "fill", source: COUNTRY_OVERLAY_SOURCE,
+        maxzoom: COUNTRY_HOVER_MAX_ZOOM,
+        paint: { "fill-color": hp.shadow, "fill-opacity": onHover(hp.shadowOp, 0), "fill-translate": hp.shift } });
       addInteractionLayer({ id: COUNTRY_HOVER_LAYER, type: "fill", source: COUNTRY_OVERLAY_SOURCE,
         maxzoom: COUNTRY_HOVER_MAX_ZOOM,
-        paint: { "fill-color": COUNTRY_HOVER_COLOR, "fill-opacity": stateHover } });
+        paint: { "fill-color": hp.fill, "fill-opacity": onHover(hp.fillOp, 0) } });
+      addInteractionLayer({ id: COUNTRY_HOVER_LAYER + "-glow", type: "line", source: COUNTRY_OVERLAY_SOURCE,
+        maxzoom: COUNTRY_HOVER_MAX_ZOOM,
+        paint: { "line-color": hp.glow, "line-width": 7, "line-blur": 5, "line-opacity": onHover(0.5, 0) } });
+      addInteractionLayer({ id: COUNTRY_HOVER_LAYER + "-rim", type: "line", source: COUNTRY_OVERLAY_SOURCE,
+        maxzoom: COUNTRY_HOVER_MAX_ZOOM,
+        paint: { "line-color": hp.rim, "line-width": 2.4, "line-opacity": onHover(1, 0) } });
       addInteractionLayer({ id: COUNTRY_SELECT_OUTLINE_LAYER, type: "line", source: COUNTRY_OVERLAY_SOURCE,
-        paint: { "line-color": COUNTRY_SELECTED_OUTLINE, "line-width": 2,
+        paint: { "line-color": hp.sel, "line-width": 2.6,
           "line-opacity": ["case", ["boolean", ["feature-state", "selected"], false], 1, 0] } });
     } catch (e) {
       console.warn("country interaction layers:", e && e.message || e);
@@ -2259,13 +2283,39 @@
     };
     if(window.requestIdleCallback)requestIdleCallback(run,{timeout:2500});else setTimeout(run,900);
   }
-  var ancestorWarmed=Object.create(null), ancestorWarmCount=0, ancestorWarmTimer=0;
+  var ancestorWarmed=Object.create(null), ancestorWarmCount=0, ancestorWarmTimer=0, ancestorWarmRetries=0, worldPyramidWarmed=Object.create(null);
+  // The whole z0-z3 pyramid is only 85 tiles. Parked in the HTTP cache once per provider, a fast
+  // zoom-out always finds its coarse tiles locally instead of waiting on the network.
+  function warmWorldPyramid(){
+    if(!map||BASEMODE!=="online"||activeMapStyleMode!=="online"||!splashMapStyleReady||mapStyleTransitionPending)return;
+    if(navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType||"")))return;
+    basemapSourceIds.forEach(function(id){
+      var src;try{src=map.getSource(id);}catch(e){return;}
+      if(!src||src.type!=="vector"||!Array.isArray(src.tiles)||!src.tiles.length)return;
+      var key=src.tiles[0];if(worldPyramidWarmed[key])return;worldPyramidWarmed[key]=1;
+      var urls=[],ts=src.tileSize||512,zoffset=Math.log2(512/ts);
+      for(var z=0;z<=3;z++){var n=Math.pow(2,z),zz=Math.max(src.minzoom||0,Math.min(src.maxzoom==null?22:src.maxzoom,z));
+        for(var x=0;x<n;x++)for(var y=0;y<n;y++){
+          var tpl=src.tiles[(x+y)%src.tiles.length];if(typeof tpl!=="string"||!/^https:\/\//.test(tpl))continue;
+          var yy=src.scheme==="tms"?n-1-y:y;urls.push(tpl.replace(/\{z\}/g,zz).replace(/\{x\}/g,x).replace(/\{y\}/g,yy));}}
+      var i=0;(function next(){ // 3 at a time, low priority, never competing with the visible view
+        if(i>=urls.length||!map||BASEMODE!=="online")return;
+        var batch=urls.slice(i,i+3);i+=3;
+        Promise.all(batch.map(function(u){return lowFetch(u).then(function(r){return r&&r.arrayBuffer();}).catch(function(){});})).then(function(){setTimeout(next,60);});
+      })();
+    });
+  }
   function warmAncestorTiles(){
     if(!map||BASEMODE!=="online"||activeMapStyleMode!=="online"||!splashMapStyleReady||mapStyleTransitionPending)return;
     if(navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType||"")))return;
-    if((map.isMoving&&map.isMoving())||(map.areTilesLoaded&&!map.areTilesLoaded()))return;
+    if((map.isMoving&&map.isMoving())||(map.areTilesLoaded&&!map.areTilesLoaded())){
+      if(ancestorWarmRetries++<6)scheduleAncestorWarm(500);
+      return;
+    }
+    ancestorWarmRetries=0;
+    warmWorldPyramid();
     var zoom=map.getZoom(), center=map.getCenter();
-    if(zoom<3.5)return;
+    if(zoom<2.5)return;
     if(ancestorWarmCount>600){ancestorWarmed=Object.create(null);ancestorWarmCount=0;}
     basemapSourceIds.forEach(function(id){
       var src;try{src=map.getSource(id);}catch(e){return;}
@@ -2279,12 +2329,12 @@
       });
     });
   }
-  function scheduleAncestorWarm(){
+  function scheduleAncestorWarm(delay){
     if(ancestorWarmTimer)clearTimeout(ancestorWarmTimer);
     ancestorWarmTimer=setTimeout(function(){
       ancestorWarmTimer=0;
-      if(window.requestIdleCallback)requestIdleCallback(warmAncestorTiles,{timeout:3000});else warmAncestorTiles();
-    },700);
+      if(window.requestIdleCallback)requestIdleCallback(warmAncestorTiles,{timeout:1200});else warmAncestorTiles();
+    },typeof delay==="number"?delay:250);
   }
   function warmAlternateViewportTiles(url,style){
     if(intentWarmed[url]||!map||BASEMODE!=="online"||!splashMapStyleReady||mapStyleTransitionPending)return;
@@ -2418,6 +2468,85 @@
     }
     try{map.once("render",function(){finish(true);});timer=setTimeout(function(){finish(false);},125);map.triggerRepaint();}catch(e){finish(false);}
   }
+  // ---- tile underlay -----------------------------------------------------------------------
+  // While basemap tiles are still arriving (typically right after a fast zoom-out) the user used to see
+  // an empty page. For that short time a coarse land/ocean layer, coloured like the active basemap,
+  // sits at the very bottom of the style. It only shows while a basemap source is incomplete (and
+  // only after a 350 ms grace), is hidden the moment everything is loaded, and is never drawn above
+  // zoom 5.5, so coast differences against the provider's finer geometry are never seen in the settled map.
+  var tileUnderlayLandPromise = null, tileUnderlayShown = false, tileUnderlayTimer = 0;
+  var TILE_UNDERLAY_LAYERS = ["kb-underlay-ocean", "kb-underlay-land"];
+  function tileUnderlayData() {
+    if (!tileUnderlayLandPromise) tileUnderlayLandPromise = fetch("assets/geo/land.json").then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (fc) {
+        if (!fc || !fc.features) return null;
+        var feats = [{ type: "Feature", properties: { k: "w" }, geometry: { type: "Polygon",
+          coordinates: [[[-180, -85.05], [180, -85.05], [180, 85.05], [-180, 85.05], [-180, -85.05]]] } }];
+        fc.features.forEach(function (f) { if (f && f.geometry) feats.push({ type: "Feature", properties: { k: "l" }, geometry: f.geometry }); });
+        return { type: "FeatureCollection", features: feats };
+      }).catch(function () { tileUnderlayLandPromise = null; return null; });
+    return tileUnderlayLandPromise;
+  }
+  function tileUnderlayColors(style) {
+    var dark = currentStyleKey() === "dark", land = nativeBasemapBackground(style) || (dark ? "#0e0e0e" : "#f8f4f0"), water = "";
+    ((style && style.layers) || []).some(function (l) {
+      var c = l.type === "fill" && l.id === "water" && l.paint && l.paint["fill-color"];
+      if (typeof c === "string" && /^#|^rgb/.test(c)) { water = c; return true; }
+      return false;
+    });
+    return { land: land, water: water || (dark ? "#2c353c" : "#a4d6fc") };
+  }
+  function ensureTileUnderlay() {
+    if (!map || activeMapStyleMode !== "online" || BASEMODE !== "online" || map.getLayer(TILE_UNDERLAY_LAYERS[0])) return;
+    var generation = mapStyleGeneration;
+    tileUnderlayData().then(function (data) {
+      if (!data || !map || generation !== mapStyleGeneration || activeMapStyleMode !== "online" || map.getLayer(TILE_UNDERLAY_LAYERS[0])) return;
+      try {
+        var style = map.getStyle(), layers = (style && style.layers) || [], first = layers[0] && layers[0].type === "background" ? layers[1] : layers[0];
+        var beforeId = first ? first.id : undefined, col = tileUnderlayColors(style);
+        map.addSource("kb-underlay", { type: "geojson", data: data, tolerance: 1 });
+        map.addLayer({ id: TILE_UNDERLAY_LAYERS[0], type: "fill", source: "kb-underlay", filter: ["==", ["get", "k"], "w"],
+          layout: { visibility: "none" }, paint: { "fill-color": col.water, "fill-antialias": false } }, beforeId);
+        map.addLayer({ id: TILE_UNDERLAY_LAYERS[1], type: "fill", source: "kb-underlay", filter: ["==", ["get", "k"], "l"],
+          layout: { visibility: "none" }, paint: { "fill-color": col.land } }, beforeId);
+        tileUnderlayShown = false;
+      } catch (e) {}
+    });
+  }
+  function setTileUnderlay(on) {
+    if (!map || tileUnderlayShown === on || !map.getLayer(TILE_UNDERLAY_LAYERS[0])) return;
+    tileUnderlayShown = on;
+    TILE_UNDERLAY_LAYERS.forEach(function (id) { try { map.setLayoutProperty(id, "visibility", on ? "visible" : "none"); } catch (e) {} });
+  }
+  function hideTileUnderlay() {
+    if (tileUnderlayTimer) { clearTimeout(tileUnderlayTimer); tileUnderlayTimer = 0; }
+    setTileUnderlay(false);
+  }
+  function tileUnderlayNeeded() {
+    if (!map || activeMapStyleMode !== "online" || BASEMODE !== "online" || map.getZoom() > 5.5) return false;
+    return basemapSourceIds.some(function (id) { try { return !!map.getSource(id) && !map.isSourceLoaded(id); } catch (e) { return false; } });
+  }
+  function updateTileUnderlay() {
+    if (!map || !map.getLayer(TILE_UNDERLAY_LAYERS[0])) return;
+    if (!tileUnderlayNeeded()) { hideTileUnderlay(); return; }
+    if (tileUnderlayShown || tileUnderlayTimer) return;
+    tileUnderlayTimer = setTimeout(function () {
+      tileUnderlayTimer = 0;
+      if (tileUnderlayNeeded()) setTileUnderlay(true);
+    }, 350);
+  }
+  // One time budget for every basemap switch (style or provider): after it the blurred snapshot
+  // veil is lifted and the underlay is shown, so the user never waits on a frozen picture.
+  var SWITCH_BUDGET_MS = 7000, switchBudgetTimer = 0;
+  function startSwitchBudget(generation) {
+    if (switchBudgetTimer) clearTimeout(switchBudgetTimer);
+    switchBudgetTimer = setTimeout(function () {
+      switchBudgetTimer = 0;
+      if (!map || generation !== mapStyleGeneration || activeMapStyleMode !== "online") return;
+      if (mapStyleVeilTimer) hideMapStyleVeil();
+      if (map.getZoom() <= 5.5) { ensureTileUnderlay(); setTileUnderlay(true); }
+    }, SWITCH_BUDGET_MS);
+  }
   function startMapStyleWatchdog(generation){
     if(mapStyleWatchdogTimer)clearTimeout(mapStyleWatchdogTimer);
     var watchdogStartedAt=Date.now();
@@ -2500,6 +2629,7 @@
       }
     }
     startMapStyleWatchdog(generation);
+    startSwitchBudget(generation);
     if (suppressCountryInteractionBootstrap) cacheCountryGeoJsonInBackground().then(function () {
       if (generation !== mapStyleGeneration || activeMapStyleMode !== "online") return;
       suppressCountryInteractionBootstrap = false;
@@ -3018,7 +3148,7 @@
       // Capping it keeps desktop visually sharp while bringing its rendering cost back in
       // line with mobile, where the small CSS viewport already keeps pixel counts low.
       pixelRatio: Math.min(window.devicePixelRatio || 1, mobileView() ? 2 : 1.5),
-      maxTileCacheSize: !mobileView() && (!navigator.deviceMemory || navigator.deviceMemory >= 4) ? (navigator.deviceMemory >= 8 || !navigator.deviceMemory ? 640 : 480) : 256,
+      maxTileCacheSize: !mobileView() && (!navigator.deviceMemory || navigator.deviceMemory >= 4) ? (navigator.deviceMemory >= 8 || !navigator.deviceMemory ? 640 : 480) : (navigator.deviceMemory >= 4 ? 384 : 256),
       trackResize: !window.ResizeObserver,
       attributionControl: { compact: true },
       customAttribution: "© OpenStreetMap contributors; Terrae"
@@ -3096,6 +3226,7 @@
       applyBasemapPalette();
       applyBasemapLabelLanguage();
       ensureCountryInteractionLayers(true);
+      ensureTileUnderlay();
       // Marker image decoding is asynchronous; publish the current snapshot
       // after the complete set of symbol/cluster layers is present.
       ensureMarkerLayers(true).then(function (ready) {
@@ -3112,6 +3243,12 @@
     // interaction layers against it. The style.load + idle hooks own recovery.
     map.on("idle", function () {
       checkRenderedBasemap();
+      hideTileUnderlay();
+      // Safety net: the marker grouping must match the settled zoom (clusters depend on it below z4.2).
+      try {
+        var zi = map.getZoom();
+        if (!mapStyleTransitionPending && Math.abs(zi - lastMarkerZoom) >= 0.5 && (zi < 4.2 || lastMarkerZoom < 4.2)) renderMarkers();
+      } catch (e) {}
       if (!mapStyleTransitionPending && !(activeMapStyleMode === "offline" && BASEMODE === "online" && suppressCountryInteractionBootstrap) && map.getStyle() &&
           (!markerOverlayIsComplete() ||
            (!suppressCountryInteractionBootstrap && !map.getLayer(COUNTRY_HIT_LAYER) && !map.getLayer("country-fill")))) {
@@ -3150,10 +3287,11 @@
       if (now - lastMarkerBridgeCheck > 90) {
         lastMarkerBridgeCheck = now;
         try { paintMissingMarkers(); } catch(e) { clearMarkerBridge(); }
+        try { updateTileUnderlay(); } catch(e) {}
       }
       checkRenderedBasemap(); if(espashDeployment)checkEspashRenderedBasemap();
     });
-    map.on("moveend", scheduleAncestorWarm);
+    map.on("moveend", function(){ scheduleAncestorWarm(); });
     map.on("click", handleCountryMapClick);
     map.on("movestart", clearMapInteractionHover); // never leave a tooltip behind during a camera flight/pan
     var rafZoom = null;
@@ -4266,7 +4404,11 @@
     if (!filters.recovery && z>=4 && lastMarkerZoom>=4 && (z>=5)===(lastMarkerZoom>=5)) return;
     markerZoomRefreshTimer=setTimeout(function(){
       markerZoomRefreshTimer=0;
-      if (map && map.isZooming && map.isZooming()) return;
+      if (map && map.isZooming && map.isZooming()) {
+        // Still settling: retry once motion ends instead of leaving the previous zoom's grouping.
+        map.once("moveend", function () { renderMarkers(); });
+        return;
+      }
       renderMarkers();
     },0);
   }
