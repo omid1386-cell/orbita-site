@@ -1,0 +1,9 @@
+/* Step 2: when the side panel collapses on desktop, the brand mark jumped to the right edge
+   and sat on top of the "EARTH / GEO ATLAS" pill. Keep it on the left in every state. */
+@media (min-width:701px){
+  body.atlas-desktop-collapsed .globe-panel .stage6-brand,
+  body.atlas-desktop-collapsed .stage6-brand{
+    left:24px!important;right:auto!important;
+    inset-inline-start:auto!important;inset-inline-end:auto!important;
+  }
+}

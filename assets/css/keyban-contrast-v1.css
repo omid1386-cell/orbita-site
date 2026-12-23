@@ -1,0 +1,213 @@
+/* keyban-contrast-v1.css — Step 2 colour/contrast layer (loaded last).
+   Palette: --accent #007d91, --gold #ebb40f (tokens in app.css).
+   1) Light theme: inline colours written for the dark theme are re-mapped to AA-readable
+      equivalents, except inside the intentionally dark "island" cards (restored below).
+   2) Navy theme: raw --accent (#007d91, 3.3:1 on navy) used as TEXT -> --accent-tx.
+   3) Light/navy tokens and classes that fell under 4.5:1 in the Step-2 audit. */
+
+html[data-theme="light"] #detail [style*="color:#38bdf8"]{color:#0369a1!important}
+html[data-theme="light"] #detail [style*="color:#10b981"]{color:#047857!important}
+html[data-theme="light"] #detail [style*="color:#34d399"]{color:#047857!important}
+html[data-theme="light"] #detail [style*="color:#6ee7b7"]{color:#047857!important}
+html[data-theme="light"] #detail [style*="color:#f59e0b"]{color:#9a5b0a!important}
+html[data-theme="light"] #detail [style*="color:#f2c649"]{color:#7d5f06!important}
+html[data-theme="light"] #detail [style*="color:#4ec9d8"]{color:#006b7d!important}
+html[data-theme="light"] #detail [style*="color:#8ba3c4"]{color:#4d6285!important}
+html[data-theme="light"] #detail [style*="color:#e7f0fb"]{color:var(--text)!important}
+html[data-theme="light"] #detail [style*="color:#a78bfa"]{color:#6d28d9!important}
+html[data-theme="light"] #detail [style*="color:#fb7185"]{color:#be123c!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"] [style*="color:#38bdf8"]{color:#38bdf8!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"] [style*="color:#10b981"]{color:#10b981!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"] [style*="color:#34d399"]{color:#34d399!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"] [style*="color:#6ee7b7"]{color:#6ee7b7!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"] [style*="color:#f59e0b"]{color:#f59e0b!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"] [style*="color:#f2c649"]{color:#f2c649!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"] [style*="color:#4ec9d8"]{color:#4ec9d8!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"] [style*="color:#8ba3c4"]{color:#8ba3c4!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"] [style*="color:#e7f0fb"]{color:#e7f0fb!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"] [style*="color:#a78bfa"]{color:#a78bfa!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"] [style*="color:#fb7185"]{color:#fb7185!important}
+html[data-theme="light"] #detail [style*="#15263a"] [style*="color:#38bdf8"]{color:#38bdf8!important}
+html[data-theme="light"] #detail [style*="#15263a"] [style*="color:#10b981"]{color:#10b981!important}
+html[data-theme="light"] #detail [style*="#15263a"] [style*="color:#34d399"]{color:#34d399!important}
+html[data-theme="light"] #detail [style*="#15263a"] [style*="color:#6ee7b7"]{color:#6ee7b7!important}
+html[data-theme="light"] #detail [style*="#15263a"] [style*="color:#f59e0b"]{color:#f59e0b!important}
+html[data-theme="light"] #detail [style*="#15263a"] [style*="color:#f2c649"]{color:#f2c649!important}
+html[data-theme="light"] #detail [style*="#15263a"] [style*="color:#4ec9d8"]{color:#4ec9d8!important}
+html[data-theme="light"] #detail [style*="#15263a"] [style*="color:#8ba3c4"]{color:#8ba3c4!important}
+html[data-theme="light"] #detail [style*="#15263a"] [style*="color:#e7f0fb"]{color:#e7f0fb!important}
+html[data-theme="light"] #detail [style*="#15263a"] [style*="color:#a78bfa"]{color:#a78bfa!important}
+html[data-theme="light"] #detail [style*="#15263a"] [style*="color:#fb7185"]{color:#fb7185!important}
+html[data-theme="light"] #detail [style*="#123b3d"] [style*="color:#38bdf8"]{color:#38bdf8!important}
+html[data-theme="light"] #detail [style*="#123b3d"] [style*="color:#10b981"]{color:#10b981!important}
+html[data-theme="light"] #detail [style*="#123b3d"] [style*="color:#34d399"]{color:#34d399!important}
+html[data-theme="light"] #detail [style*="#123b3d"] [style*="color:#6ee7b7"]{color:#6ee7b7!important}
+html[data-theme="light"] #detail [style*="#123b3d"] [style*="color:#f59e0b"]{color:#f59e0b!important}
+html[data-theme="light"] #detail [style*="#123b3d"] [style*="color:#f2c649"]{color:#f2c649!important}
+html[data-theme="light"] #detail [style*="#123b3d"] [style*="color:#4ec9d8"]{color:#4ec9d8!important}
+html[data-theme="light"] #detail [style*="#123b3d"] [style*="color:#8ba3c4"]{color:#8ba3c4!important}
+html[data-theme="light"] #detail [style*="#123b3d"] [style*="color:#e7f0fb"]{color:#e7f0fb!important}
+html[data-theme="light"] #detail [style*="#123b3d"] [style*="color:#a78bfa"]{color:#a78bfa!important}
+html[data-theme="light"] #detail [style*="#123b3d"] [style*="color:#fb7185"]{color:#fb7185!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"] [style*="color:#38bdf8"]{color:#38bdf8!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"] [style*="color:#10b981"]{color:#10b981!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"] [style*="color:#34d399"]{color:#34d399!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"] [style*="color:#6ee7b7"]{color:#6ee7b7!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"] [style*="color:#f59e0b"]{color:#f59e0b!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"] [style*="color:#f2c649"]{color:#f2c649!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"] [style*="color:#4ec9d8"]{color:#4ec9d8!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"] [style*="color:#8ba3c4"]{color:#8ba3c4!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"] [style*="color:#e7f0fb"]{color:#e7f0fb!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"] [style*="color:#a78bfa"]{color:#a78bfa!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"] [style*="color:#fb7185"]{color:#fb7185!important}
+html[data-theme="light"] #detail [style*="rgba(15, 31, 51"] [style*="color:#38bdf8"]{color:#38bdf8!important}
+html[data-theme="light"] #detail [style*="rgba(15, 31, 51"] [style*="color:#10b981"]{color:#10b981!important}
+html[data-theme="light"] #detail [style*="rgba(15, 31, 51"] [style*="color:#34d399"]{color:#34d399!important}
+html[data-theme="light"] #detail [style*="rgba(15, 31, 51"] [style*="color:#6ee7b7"]{color:#6ee7b7!important}
+html[data-theme="light"] #detail [style*="rgba(15, 31, 51"] [style*="color:#f59e0b"]{color:#f59e0b!important}
+html[data-theme="light"] #detail [style*="rgba(15, 31, 51"] [style*="color:#f2c649"]{color:#f2c649!important}
+html[data-theme="light"] #detail [style*="rgba(15, 31, 51"] [style*="color:#4ec9d8"]{color:#4ec9d8!important}
+html[data-theme="light"] #detail [style*="rgba(15, 31, 51"] [style*="color:#8ba3c4"]{color:#8ba3c4!important}
+html[data-theme="light"] #detail [style*="rgba(15, 31, 51"] [style*="color:#e7f0fb"]{color:#e7f0fb!important}
+html[data-theme="light"] #detail [style*="rgba(15, 31, 51"] [style*="color:#a78bfa"]{color:#a78bfa!important}
+html[data-theme="light"] #detail [style*="rgba(15, 31, 51"] [style*="color:#fb7185"]{color:#fb7185!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"] .dossier-card-copy,html[data-theme="light"] #detail [style*="#123b3d"] .dossier-card-copy{color:#dce8f4}
+
+/* ---- tokens: text-safe variants (light theme) ---- */
+:root[data-theme="light"]{--accent-tx:#006b7d;--amber:#9a5b0a;--green:#047857;--muted:#52658a}
+
+/* ---- light theme: classes below were under 4.5:1 ---- */
+html[data-theme="light"] .event-display-date-caption,
+html[data-theme="light"] .rsmb-filter-sub,
+html[data-theme="light"] #raspehrMissionBankDialog small{color:var(--muted)}
+html[data-theme="light"] .badge-gov{color:#0369a1}
+html[data-theme="light"] .global-launch-status.is-tentative,
+html[data-theme="light"] .event-display-date-basis{color:#8a5600}
+html[data-theme="light"] #rsrel-back{color:var(--muted)}
+html[data-theme="light"] #reportSubmit,html[data-theme="navy"] #reportSubmit{color:#fff}
+html[data-theme="light"] .global-landing-details-chevron,
+html[data-theme="light"] #globalLandingResultCount{color:var(--accent-tx)}
+
+/* ---- both themes ---- */
+.rsnav-caret,#rsrel-back,.site-guide-task-arrow{color:var(--muted)}
+.site-guide-task-arrow{color:var(--accent-tx)}
+
+/* ---- navy theme: raw accent (#007d91) as text is only 3.3:1 on navy -> use --accent-tx ---- */
+html[data-theme="navy"] #detail [style*="color:var(--accent)"],
+html[data-theme="navy"] .site-tab-btn.active,
+html[data-theme="navy"] .orbita-media-card-kind,
+html[data-theme="navy"] .orbita-media-card-action,
+html[data-theme="navy"] .orbita-media-tab-count,
+html[data-theme="navy"] .orbita-media-tab-label,
+html[data-theme="navy"] .orbita-media-eyebrow,
+html[data-theme="navy"] .orbita-media-placeholder,
+html[data-theme="navy"] .rsis-kind,
+html[data-theme="navy"] .rsif-eyebrow,
+html[data-theme="navy"] #rsif-dialog a,
+html[data-theme="navy"] #rsis-dialog a,
+html[data-theme="navy"] #raspehrRelationsDialog a,
+html[data-theme="navy"] #detail a.raspehr-relation-source-link{color:var(--accent-tx)!important}
+html[data-theme="navy"] #detail [style*="color:var(--accent)"]{color:var(--accent-tx)!important}
+
+/* island self-restore: dark cards that carry their own inline colour */
+html[data-theme="light"] #detail details.acc[style*="color:#38bdf8"]{color:#38bdf8!important}
+html[data-theme="light"] #detail details.acc[style*="color:#10b981"]{color:#10b981!important}
+html[data-theme="light"] #detail details.acc[style*="color:#34d399"]{color:#34d399!important}
+html[data-theme="light"] #detail details.acc[style*="color:#6ee7b7"]{color:#6ee7b7!important}
+html[data-theme="light"] #detail details.acc[style*="color:#f59e0b"]{color:#f59e0b!important}
+html[data-theme="light"] #detail details.acc[style*="color:#f2c649"]{color:#f2c649!important}
+html[data-theme="light"] #detail details.acc[style*="color:#4ec9d8"]{color:#4ec9d8!important}
+html[data-theme="light"] #detail details.acc[style*="color:#8ba3c4"]{color:#8ba3c4!important}
+html[data-theme="light"] #detail details.acc[style*="color:#e7f0fb"]{color:#e7f0fb!important}
+html[data-theme="light"] #detail details.acc[style*="color:#a78bfa"]{color:#a78bfa!important}
+html[data-theme="light"] #detail details.acc[style*="color:#fb7185"]{color:#fb7185!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"][style*="color:#38bdf8"]{color:#38bdf8!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"][style*="color:#10b981"]{color:#10b981!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"][style*="color:#34d399"]{color:#34d399!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"][style*="color:#6ee7b7"]{color:#6ee7b7!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"][style*="color:#f59e0b"]{color:#f59e0b!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"][style*="color:#f2c649"]{color:#f2c649!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"][style*="color:#4ec9d8"]{color:#4ec9d8!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"][style*="color:#8ba3c4"]{color:#8ba3c4!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"][style*="color:#e7f0fb"]{color:#e7f0fb!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"][style*="color:#a78bfa"]{color:#a78bfa!important}
+html[data-theme="light"] #detail [style*="rgba(21, 38, 58"][style*="color:#fb7185"]{color:#fb7185!important}
+html[data-theme="light"] #detail [style*="#15263a"][style*="color:#38bdf8"]{color:#38bdf8!important}
+html[data-theme="light"] #detail [style*="#15263a"][style*="color:#10b981"]{color:#10b981!important}
+html[data-theme="light"] #detail [style*="#15263a"][style*="color:#34d399"]{color:#34d399!important}
+html[data-theme="light"] #detail [style*="#15263a"][style*="color:#6ee7b7"]{color:#6ee7b7!important}
+html[data-theme="light"] #detail [style*="#15263a"][style*="color:#f59e0b"]{color:#f59e0b!important}
+html[data-theme="light"] #detail [style*="#15263a"][style*="color:#f2c649"]{color:#f2c649!important}
+html[data-theme="light"] #detail [style*="#15263a"][style*="color:#4ec9d8"]{color:#4ec9d8!important}
+html[data-theme="light"] #detail [style*="#15263a"][style*="color:#8ba3c4"]{color:#8ba3c4!important}
+html[data-theme="light"] #detail [style*="#15263a"][style*="color:#e7f0fb"]{color:#e7f0fb!important}
+html[data-theme="light"] #detail [style*="#15263a"][style*="color:#a78bfa"]{color:#a78bfa!important}
+html[data-theme="light"] #detail [style*="#15263a"][style*="color:#fb7185"]{color:#fb7185!important}
+html[data-theme="light"] #detail [style*="#123b3d"][style*="color:#38bdf8"]{color:#38bdf8!important}
+html[data-theme="light"] #detail [style*="#123b3d"][style*="color:#10b981"]{color:#10b981!important}
+html[data-theme="light"] #detail [style*="#123b3d"][style*="color:#34d399"]{color:#34d399!important}
+html[data-theme="light"] #detail [style*="#123b3d"][style*="color:#6ee7b7"]{color:#6ee7b7!important}
+html[data-theme="light"] #detail [style*="#123b3d"][style*="color:#f59e0b"]{color:#f59e0b!important}
+html[data-theme="light"] #detail [style*="#123b3d"][style*="color:#f2c649"]{color:#f2c649!important}
+html[data-theme="light"] #detail [style*="#123b3d"][style*="color:#4ec9d8"]{color:#4ec9d8!important}
+html[data-theme="light"] #detail [style*="#123b3d"][style*="color:#8ba3c4"]{color:#8ba3c4!important}
+html[data-theme="light"] #detail [style*="#123b3d"][style*="color:#e7f0fb"]{color:#e7f0fb!important}
+html[data-theme="light"] #detail [style*="#123b3d"][style*="color:#a78bfa"]{color:#a78bfa!important}
+html[data-theme="light"] #detail [style*="#123b3d"][style*="color:#fb7185"]{color:#fb7185!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"][style*="color:#38bdf8"]{color:#38bdf8!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"][style*="color:#10b981"]{color:#10b981!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"][style*="color:#34d399"]{color:#34d399!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"][style*="color:#6ee7b7"]{color:#6ee7b7!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"][style*="color:#f59e0b"]{color:#f59e0b!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"][style*="color:#f2c649"]{color:#f2c649!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"][style*="color:#4ec9d8"]{color:#4ec9d8!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"][style*="color:#8ba3c4"]{color:#8ba3c4!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"][style*="color:#e7f0fb"]{color:#e7f0fb!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"][style*="color:#a78bfa"]{color:#a78bfa!important}
+html[data-theme="light"] #detail [style*="rgba(4,10,18,0.7)"][style*="color:#fb7185"]{color:#fb7185!important}
+
+/* ---- audit round 2 ---- */
+html[data-theme="light"] #detail details.acc{color:#e7f0fb}
+html[data-theme="light"] #detail details.acc b{color:inherit}
+.rsnav-caret{color:var(--muted)!important}
+.global-launch-status.is-tentative,.event-display-date-basis{color:#8a5600!important}
+.site-guide-task-arrow{color:var(--accent-tx)!important}
+html[data-theme="navy"] .global-launch-status.is-tentative,html[data-theme="navy"] .event-display-date-basis{color:var(--amber)!important}
+html[data-theme="light"] .site-tab-btn.active,
+html[data-theme="light"] .rsis-kind,
+html[data-theme="light"] .rsif-eyebrow,
+html[data-theme="light"] #rsif-dialog a,
+html[data-theme="light"] #rsis-dialog a,
+html[data-theme="light"] #raspehrRelationsDialog a,
+html[data-theme="light"] #globalLandingDialog .global-landing-details-chevron,
+html[data-theme="light"] #globalLandingResultCount{color:var(--accent-tx)!important}
+html[data-theme="navy"] .verified-claim-sources a,
+html[data-theme="navy"] .raspehr-relation-claim a{color:var(--accent-tx)!important}
+
+/* ---- audit round 3 ---- */
+html[data-theme="light"] #detail details.acc [style*="color:#38bdf8"]{color:#38bdf8!important}
+html[data-theme="light"] #detail details.acc [style*="color:#10b981"]{color:#10b981!important}
+html[data-theme="light"] #detail details.acc [style*="color:#34d399"]{color:#34d399!important}
+html[data-theme="light"] #detail details.acc [style*="color:#6ee7b7"]{color:#6ee7b7!important}
+html[data-theme="light"] #detail details.acc [style*="color:#f59e0b"]{color:#f59e0b!important}
+html[data-theme="light"] #detail details.acc [style*="color:#f2c649"]{color:#f2c649!important}
+html[data-theme="light"] #detail details.acc [style*="color:#4ec9d8"]{color:#4ec9d8!important}
+html[data-theme="light"] #detail details.acc [style*="color:#8ba3c4"]{color:#8ba3c4!important}
+html[data-theme="light"] #detail details.acc [style*="color:#e7f0fb"]{color:#e7f0fb!important}
+html[data-theme="light"] #detail details.acc [style*="color:#a78bfa"]{color:#a78bfa!important}
+html[data-theme="light"] #detail details.acc [style*="color:#fb7185"]{color:#fb7185!important}
+html[data-theme="light"] #detail details.acc summary [style*="color:#8ba3c4"]{color:#9fb4d0!important}
+.rsnav-caret{opacity:1!important}
+html[data-theme="light"] .site-guide-task-arrow,
+html[data-theme="light"] #globalLandingDialog #globalLandingResultCount,
+html[data-theme="light"] #globalLandingDialog .global-landing-details-chevron,
+html[data-theme="light"] #globalLandingDialog [class*="details"] span,
+html[data-theme="light"] .site-tab-btn.active,
+html[data-theme="light"] .rsis-kind,
+html[data-theme="light"] .rsif-eyebrow,
+html[data-theme="light"] #rsif-dialog a{color:#006b7d!important}
+
+/* ---- dossier sticky rail: scrolled text showed through the padding strip above it ---- */
+html:not(.raspehr-profile-host) #detail .rs-dossier-controls::before{
+  content:"";position:absolute;left:-1px;right:-1px;bottom:100%;height:18px;
+  background:var(--panel-solid,var(--panel,#102436));pointer-events:none}

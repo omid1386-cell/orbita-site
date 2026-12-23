@@ -5737,7 +5737,7 @@
     var flagProdStatus = statusArabic(o.flagship_prod_status_en);
     var flagProdExpl = arabicField(o.flagship_prod_expl_ar, "لا يتوفر وصف عربي موثّق لهذا المنتج حالياً.");
     if (flagProdName) {
-      h += '<div style="background:linear-gradient(135deg, rgba(21, 38, 58, 0.92) 0%, rgba(9, 13, 22, 0.96) 100%); border:1px solid rgba(245, 158, 11, 0.4); border-radius:8px; padding:12px; margin-top:10px; box-shadow:0 4px 12px rgba(0,0,0,0.3);">';
+      h += '<div style="background:linear-gradient(135deg, #15263a 0%, #090d16 100%); border:1px solid rgba(245, 158, 11, 0.4); border-radius:8px; padding:12px; margin-top:10px; box-shadow:0 4px 12px rgba(0,0,0,0.3);">';
       h += '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">';
       h += '<span style="font-size:12px; font-weight:bold; color:#f59e0b;">🏆 الدور أو الخدمة الرئيسة: <b><bdi style="color:#f2c649;">' + esc(flagProdName) + '</bdi></b></span>';
       h += '<span class="badge-gov" style="padding:2px 8px; border-radius:10px; font-size:10px; background:rgba(245, 158, 11, 0.2); border:1px solid rgba(245, 158, 11, 0.4); color:#f59e0b;">' + esc(flagProdStatus) + '</span>';
@@ -5750,10 +5750,10 @@
     var flagProgTimeline = timeframeArabic(o.flagship_prog_timeline_en || "");
     var flagProgExpl = arabicField(o.flagship_prog_expl_ar, "لا يتوفر وصف عربي موثّق لهذا البرنامج حالياً.");
     if (flagProgName) {
-      h += '<div style="background:linear-gradient(135deg, rgba(16, 185, 129, 0.12) 0%, rgba(15, 31, 51, 0.85) 100%); border:1px solid rgba(16, 185, 129, 0.4); border-radius:8px; padding:12px; margin-top:10px; box-shadow:0 4px 12px rgba(0,0,0,0.3);">';
+      h += '<div style="background:linear-gradient(135deg, #123b3d 0%, #0f1f33 100%); border:1px solid rgba(16, 185, 129, 0.4); border-radius:8px; padding:12px; margin-top:10px; box-shadow:0 4px 12px rgba(0,0,0,0.3);">';
       h += '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">';
-      h += '<span style="font-size:12px; font-weight:bold; color:#10b981;">🚀 البرنامج الرئيس: <b><bdi style="color:#f2c649;">' + esc(flagProgName) + '</bdi></b></span>';
-      if (flagProgTimeline) h += '<span style="padding:2px 8px; border-radius:10px; font-size:10px; background:rgba(16, 185, 129, 0.2); border:1px solid rgba(16, 185, 129, 0.4); color:#10b981;">' + esc(flagProgTimeline) + '</span>';
+      h += '<span style="font-size:12px; font-weight:bold; color:#34d399;">🚀 البرنامج الرئيس: <b><bdi style="color:#f2c649;">' + esc(flagProgName) + '</bdi></b></span>';
+      if (flagProgTimeline) h += '<span style="padding:2px 8px; border-radius:10px; font-size:10px; background:rgba(16, 185, 129, 0.2); border:1px solid rgba(16, 185, 129, 0.4); color:#6ee7b7;">' + esc(flagProgTimeline) + '</span>';
       h += '</div>';
       if (flagProgExpl) h += '<div class="dossier-card-copy">' + esc(flagProgExpl) + '</div>';
       h += '</div>';
@@ -5811,7 +5811,7 @@
         var pSpecs = arabicField(item.specs_ar, "—");
         var pRole = arabicField(item.role_ar, "—");
         var openAttr = (idx === 0) ? " open" : "";
-        h += '<details class="acc" ' + openAttr + ' style="background:linear-gradient(180deg, rgba(15,31,51,0.85) 0%, rgba(9,13,22,0.95) 100%); border:1px solid var(--line); border-radius:8px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.3); transition:all 0.2s ease;">';
+        h += '<details class="acc" ' + openAttr + ' style="background:linear-gradient(180deg, #0f1f33 0%, #090d16 100%); border:1px solid var(--line); border-radius:8px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.3); transition:all 0.2s ease;">';
         h += '<summary style="padding:10px 12px; cursor:pointer; display:flex; justify-content:space-between; align-items:center; user-select:none; background:rgba(255,255,255,0.03); outline:none;">';
         h += '<div style="font-size:12px; font-weight:bold; color:#f2c649; flex:1; line-height:1.5;">📡 <bdi>' + esc(pName) + '</bdi></div>';
         h += '<span style="color:#8ba3c4; font-size:10px; opacity:0.8; margin-inline-start:8px;">▼</span>';
@@ -5847,10 +5847,10 @@
         var prgName = arabicField(prg.name_ar, "") || safeEnglish(prg.name_en || prg.name, "برنامج غير محدد");
         var prgObj = arabicField(prg.objective_ar, "");
         var prgNext = arabicField(prg.next_step_ar, "");
-        h += '<div style="background:rgba(0,0,0,0.3); border-right:3px solid #f59e0b; padding:8px 10px; border-radius:6px; font-size:10.5px;">';
+        h += '<div style="background:var(--row2); border-right:3px solid var(--amber); padding:8px 10px; border-radius:6px; font-size:10.5px;">';
         h += '<b style="color:var(--text); font-size:11px;">🌌 <bdi>' + esc(prgName) + '</bdi></b>';
         if (prgObj) h += '<div style="color:var(--text); font-size:10px; margin-top:3px; line-height:1.5;"><b>الهدف العام:</b> <bdi>' + esc(prgObj) + '</bdi></div>';
-        if (prgNext) h += '<div style="color:#38bdf8; font-size:9.5px; margin-top:3px;"><b>الخطوة التالية:</b> <bdi>' + esc(prgNext) + '</bdi></div>';
+        if (prgNext) h += '<div style="color:var(--accent-tx); font-size:10px; margin-top:3px;"><b>الخطوة التالية:</b> <bdi>' + esc(prgNext) + '</bdi></div>';
         h += '</div>';
       });
       h += '</div></div>';
@@ -7108,7 +7108,7 @@
           var engSt = isFa ? (eng.status_fa || eng.status_en || "—") : (eng.status_en || eng.status_fa || "—");
           var openAttr = (idx === 0) ? " open" : "";
 
-          h += '<details class="acc" ' + openAttr + ' style="background:linear-gradient(180deg, rgba(15,31,51,0.8) 0%, rgba(9,13,22,0.9) 100%); border:1px solid var(--line); border-radius:8px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.3); transition:all 0.2s ease;">';
+          h += '<details class="acc" ' + openAttr + ' style="background:linear-gradient(180deg, #0f1f33 0%, #090d16 100%); border:1px solid var(--line); border-radius:8px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.3); transition:all 0.2s ease;">';
           h += '<summary style="padding:10px 12px; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:10px; user-select:none; background:rgba(255,255,255,0.03); outline:none; flex-wrap:wrap;">';
           h += '<div style="font-size:12px; font-weight:bold; color:#f2c649; line-height:1.45; word-break:break-word; flex:1; min-width:180px;">⚙️ <bdi>' + esc(engName) + '</bdi></div>';
           h += '<div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">';
@@ -7970,7 +7970,7 @@
     var flagProdExpl = isFa ? (o.flagship_prod_expl_fa || o.flagship_prod_expl) : (o.flagship_prod_expl_en || o.flagship_prod_expl);
 
     if (flagProdName) {
-      h += '<div style="background:linear-gradient(135deg, rgba(21, 38, 58, 0.92) 0%, rgba(9, 13, 22, 0.96) 100%); border:1px solid rgba(245, 158, 11, 0.4); border-radius:8px; padding:12px; margin-top:10px; box-shadow:0 4px 12px rgba(0,0,0,0.3);">';
+      h += '<div style="background:linear-gradient(135deg, #15263a 0%, #090d16 100%); border:1px solid rgba(245, 158, 11, 0.4); border-radius:8px; padding:12px; margin-top:10px; box-shadow:0 4px 12px rgba(0,0,0,0.3);">';
       h += '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">';
       h += '<span style="font-size:12px; font-weight:bold; color:#f59e0b;">🏆 ' + (isFa ? "نقش یا خدمت اصلی:" : "Primary Role / Service:") + ' <b><bdi style="color:#f2c649;">' + esc(flagProdName) + '</bdi></b></span>';
       h += '<span class="badge-gov" style="padding:2px 8px; border-radius:10px; font-size:10px; background:rgba(245, 158, 11, 0.2); border:1px solid rgba(245, 158, 11, 0.4); color:#f59e0b;">' + esc(flagProdStatus) + '</span>';
@@ -7987,10 +7987,10 @@
     var flagProgExpl = isFa ? (o.flagship_prog_expl_fa || o.flagship_prog_expl) : (o.flagship_prog_expl_en || o.flagship_prog_expl);
 
     if (flagProgName) {
-      h += '<div style="background:linear-gradient(135deg, rgba(16, 185, 129, 0.12) 0%, rgba(15, 31, 51, 0.85) 100%); border:1px solid rgba(16, 185, 129, 0.4); border-radius:8px; padding:12px; margin-top:10px; box-shadow:0 4px 12px rgba(0,0,0,0.3);">';
+      h += '<div style="background:linear-gradient(135deg, #123b3d 0%, #0f1f33 100%); border:1px solid rgba(16, 185, 129, 0.4); border-radius:8px; padding:12px; margin-top:10px; box-shadow:0 4px 12px rgba(0,0,0,0.3);">';
       h += '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">';
-      h += '<span style="font-size:12px; font-weight:bold; color:#10b981;">🚀 ' + (isFa ? "برنامهٔ محوری:" : "Major Program:") + ' <b><bdi style="color:#f2c649;">' + esc(flagProgName) + '</bdi></b></span>';
-      if (flagProgTimeline) h += '<span style="padding:2px 8px; border-radius:10px; font-size:10px; background:rgba(16, 185, 129, 0.2); border:1px solid rgba(16, 185, 129, 0.4); color:#10b981;">' + esc(flagProgTimeline) + '</span>';
+      h += '<span style="font-size:12px; font-weight:bold; color:#34d399;">🚀 ' + (isFa ? "برنامهٔ محوری:" : "Major Program:") + ' <b><bdi style="color:#f2c649;">' + esc(flagProgName) + '</bdi></b></span>';
+      if (flagProgTimeline) h += '<span style="padding:2px 8px; border-radius:10px; font-size:10px; background:rgba(16, 185, 129, 0.2); border:1px solid rgba(16, 185, 129, 0.4); color:#6ee7b7;">' + esc(flagProgTimeline) + '</span>';
       h += '</div>';
       if (flagProgExpl) {
         h += '<div class="dossier-card-copy">' + esc(flagProgExpl) + '</div>';
@@ -8065,7 +8065,7 @@
         var pRole = isFa ? (item.role_fa || item.role || "—") : (item.role_en || item.role || "—");
 
         var openAttr = (idx === 0) ? " open" : "";
-        h += '<details class="acc" ' + openAttr + ' style="background:linear-gradient(180deg, rgba(15,31,51,0.85) 0%, rgba(9,13,22,0.95) 100%); border:1px solid var(--line); border-radius:8px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.3); transition:all 0.2s ease;">';
+        h += '<details class="acc" ' + openAttr + ' style="background:linear-gradient(180deg, #0f1f33 0%, #090d16 100%); border:1px solid var(--line); border-radius:8px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.3); transition:all 0.2s ease;">';
         
         // Summary Header Bar
         h += '<summary style="padding:10px 12px; cursor:pointer; display:flex; justify-content:space-between; align-items:center; user-select:none; background:rgba(255,255,255,0.03); outline:none;">';
@@ -8116,10 +8116,10 @@
         var prgObj = isFa ? (prg.objective_fa || prg.objective) : (prg.objective_en || prg.objective);
         var prgNext = isFa ? (prg.next_step_fa || prg.next_step) : (prg.next_step_en || prg.next_step);
 
-        h += '<div style="background:rgba(0,0,0,0.3); border-right:3px solid #f59e0b; padding:8px 10px; border-radius:6px; font-size:10.5px;">';
+        h += '<div style="background:var(--row2); border-right:3px solid var(--amber); padding:8px 10px; border-radius:6px; font-size:10.5px;">';
         h += '<b style="color:var(--text); font-size:11px;">🌌 <bdi>' + esc(prgName) + '</bdi></b>';
         if (prgObj) h += '<div style="color:var(--text); font-size:10px; margin-top:3px; line-height:1.5;"><b>' + (isFa ? "هدف کلان:" : "Objective:") + '</b> <bdi>' + esc(prgObj) + '</bdi></div>';
-        if (prgNext) h += '<div style="color:#38bdf8; font-size:9.5px; margin-top:3px;"><b>' + (isFa ? "گام بعدی:" : "Next Step:") + '</b> <bdi>' + esc(prgNext) + '</bdi></div>';
+        if (prgNext) h += '<div style="color:var(--accent-tx); font-size:10px; margin-top:3px;"><b>' + (isFa ? "گام بعدی:" : "Next Step:") + '</b> <bdi>' + esc(prgNext) + '</bdi></div>';
         h += '</div>';
       });
       h += '</div></div>';
@@ -8243,10 +8243,10 @@
     var flagshipApp = isAr ? ar.application : (isFa ? (o.flagship_application_fa || o.flagship_application_en || "پرتابگرهای مداری") : (o.flagship_application_en || o.flagship_application_fa || "Orbital Launchers"));
 
     if (flagshipEngine) {
-      h += '<div style="background:linear-gradient(135deg, rgba(21, 38, 58, 0.92) 0%, rgba(9, 13, 22, 0.96) 100%); border:1px solid rgba(56, 189, 248, 0.35); border-radius:8px; padding:12px; margin-top:10px; box-shadow:0 4px 12px rgba(0,0,0,0.3);">';
+      h += '<div style="background:linear-gradient(135deg, #15263a 0%, #090d16 100%); border:1px solid rgba(56, 189, 248, 0.35); border-radius:8px; padding:12px; margin-top:10px; box-shadow:0 4px 12px rgba(0,0,0,0.3);">';
       h += '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">';
       h += '<span style="font-size:12px; font-weight:bold; color:#f2c649;">⚙️ ' + label("موتور پرچمدار و شاخص:", "Flagship Engine:", "محرك الدفع الرئيس:") + ' <b><bdi>' + esc(flagshipEngine) + '</bdi></b></span>';
-      h += '<span class="badge-gov" style="padding:2px 8px; border-radius:10px; font-size:10px; background:rgba(16, 185, 129, 0.2); border:1px solid rgba(16, 185, 129, 0.4); color:#10b981;">' + esc(flagshipStatus) + '</span>';
+      h += '<span class="badge-gov" style="padding:2px 8px; border-radius:10px; font-size:10px; background:rgba(16, 185, 129, 0.2); border:1px solid rgba(16, 185, 129, 0.4); color:#6ee7b7;">' + esc(flagshipStatus) + '</span>';
       h += '</div>';
       h += '<div style="font-size:10.5px; color:#4ec9d8; margin-top:4px; line-height:1.5;">🚀 <b>' + label("کاربرد اصلی:", "Primary Application:", "الاستخدام الرئيس:") + '</b> <bdi>' + esc(flagshipApp) + '</bdi></div>';
       h += '</div>';
@@ -8336,7 +8336,7 @@
         var engRole = isAr ? ar.arabicText(eng.engineering_desc_ar, "") : (isFa ? (eng.engineering_desc_fa || eng.engineering_desc_en || "") : (eng.engineering_desc_en || eng.engineering_desc_fa || ""));
 
         var openAttr = (idx === 0) ? " open" : "";
-        h += '<details class="acc" ' + openAttr + ' style="background:linear-gradient(180deg, rgba(15,31,51,0.8) 0%, rgba(9,13,22,0.9) 100%); border:1px solid var(--line); border-radius:8px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.3); transition:all 0.2s ease;">';
+        h += '<details class="acc" ' + openAttr + ' style="background:linear-gradient(180deg, #0f1f33 0%, #090d16 100%); border:1px solid var(--line); border-radius:8px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.3); transition:all 0.2s ease;">';
         
         // Summary Header Bar (FIXED FULL WRAP TITLE WITHOUT ELLIPSIS!)
         h += '<summary style="padding:10px 12px; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:10px; user-select:none; background:rgba(255,255,255,0.03); outline:none; flex-wrap:wrap;">';
@@ -10973,7 +10973,7 @@
     if (flagP) {
       var flagSt = flagshipStatus || "قيد التشغيل";
       var flagApp = application;
-      h += '<div style="background:linear-gradient(135deg, rgba(21, 38, 58, 0.92) 0%, rgba(9, 13, 22, 0.96) 100%); border:1px solid rgba(163, 230, 53, 0.4); border-radius:8px; padding:10px 12px; margin-top:8px;">';
+      h += '<div style="background:linear-gradient(135deg, #15263a 0%, #090d16 100%); border:1px solid rgba(163, 230, 53, 0.4); border-radius:8px; padding:10px 12px; margin-top:8px;">';
       h += '<div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">';
       h += '<span style="font-size:12px; font-weight:bold; color:#a3e635;">🛰 المنتج الرئيس: <b><bdi style="color:#f2c649;">' + esc(flagP) + '</bdi></b></span>';
       h += '<span class="badge-gov" style="padding:2px 8px; border-radius:10px; font-size:10px;"><bdi>' + esc(flagSt) + '</bdi></span></div>';
@@ -11015,7 +11015,7 @@
         var prSt = arabicField(pr.status_ar, "") || statusArabic(pr.status_en || pr.status_fa);
         var prUsed = arabicField(pr.used_on_ar, "") || productCopy[3] || "معلومات الاستخدام غير متاحة بالعربية حالياً.";
         var prDesc = arabicField(pr.engineering_desc_ar, "") || productCopy[4] || "لا يتوفر وصف هندسي عربي لهذا المنتج حالياً.";
-        h += '<details class="acc"' + (idx === 0 ? " open" : "") + ' style="background:linear-gradient(180deg, rgba(15,31,51,0.8) 0%, rgba(9,13,22,0.9) 100%); border:1px solid var(--line); border-radius:8px; overflow:hidden;">';
+        h += '<details class="acc"' + (idx === 0 ? " open" : "") + ' style="background:linear-gradient(180deg, #0f1f33 0%, #090d16 100%); border:1px solid var(--line); border-radius:8px; overflow:hidden;">';
         h += '<summary style="padding:10px 12px; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; user-select:none; background:rgba(255,255,255,0.03);">';
         h += '<div style="font-size:12px; font-weight:bold; color:#f2c649; flex:1; min-width:160px; line-height:1.45;">🛰 <bdi>' + esc(prName) + '</bdi></div>';
         h += '<span style="color:#10b981; font-size:9.5px; font-weight:bold; background:rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.3); padding:2px 7px; border-radius:12px;"><bdi>' + esc(prSt) + '</bdi></span>';
@@ -11171,7 +11171,7 @@
     if (flagP) {
       var flagSt = isFa ? (o.flagship_product_status_fa || "عملیاتی") : (o.flagship_product_status_en || "Operational");
       var flagApp = isFa ? (o.flagship_product_app_fa || "") : (o.flagship_product_app_en || "");
-      h += '<div style="background:linear-gradient(135deg, rgba(21, 38, 58, 0.92) 0%, rgba(9, 13, 22, 0.96) 100%); border:1px solid rgba(163, 230, 53, 0.4); border-radius:8px; padding:10px 12px; margin-top:8px;">';
+      h += '<div style="background:linear-gradient(135deg, #15263a 0%, #090d16 100%); border:1px solid rgba(163, 230, 53, 0.4); border-radius:8px; padding:10px 12px; margin-top:8px;">';
       h += '<div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">';
       h += '<span style="font-size:12px; font-weight:bold; color:#a3e635;">🛰 ' + (isFa ? "محصول شاخص:" : "Flagship Product:") + ' <b><bdi style="color:#f2c649;">' + esc(flagP) + '</bdi></b></span>';
       h += '<span class="badge-gov" style="padding:2px 8px; border-radius:10px; font-size:10px;"><bdi>' + esc(flagSt) + '</bdi></span></div>';
@@ -11209,7 +11209,7 @@
         var prSt = isFa ? (pr.status_fa || "عملیاتی") : (pr.status_en || "Operational");
         var prUsed = isFa ? (pr.used_on_fa || pr.used_on_en || "—") : (pr.used_on_en || pr.used_on_fa || "—");
         var prDesc = isFa ? (pr.engineering_desc_fa || "") : (pr.engineering_desc_en || "");
-        h += '<details class="acc"' + (idx === 0 ? " open" : "") + ' style="background:linear-gradient(180deg, rgba(15,31,51,0.8) 0%, rgba(9,13,22,0.9) 100%); border:1px solid var(--line); border-radius:8px; overflow:hidden;">';
+        h += '<details class="acc"' + (idx === 0 ? " open" : "") + ' style="background:linear-gradient(180deg, #0f1f33 0%, #090d16 100%); border:1px solid var(--line); border-radius:8px; overflow:hidden;">';
         h += '<summary style="padding:10px 12px; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; user-select:none; background:rgba(255,255,255,0.03);">';
         h += '<div style="font-size:12px; font-weight:bold; color:#f2c649; flex:1; min-width:160px; line-height:1.45;">🛰 <bdi>' + esc(prName) + '</bdi></div>';
         h += '<span style="color:#10b981; font-size:9.5px; font-weight:bold; background:rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.3); padding:2px 7px; border-radius:12px;"><bdi>' + esc(prSt) + '</bdi></span>';

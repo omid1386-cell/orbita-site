@@ -6,7 +6,7 @@
  const overlay=root.getElementById('raspehr3dOverlay'),frame=root.getElementById('raspehrStage5Frame'),status=root.getElementById('raspehrStage5Status');
  if(!button||!overlay||!frame)return;
  const origin=global.location.origin;let loaded=false,ready=false,active=false,revision=0,pendingTimer=0;
- const FRAME_URL='raspehr-3d/index.html?raspehr_3d_embedded=1&v=20261127-v22';
+ const FRAME_URL='raspehr-3d/index.html?raspehr_3d_embedded=1&v=20261223-v23';
  // Warm the HTTP cache with the globe's own scripts/styles/data so the first open is not
  // 50 sequential requests over a slow route. Low priority, once, never on data-saver/2G.
  let warmed=false;
