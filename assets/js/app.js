@@ -5264,7 +5264,7 @@
       h += '<div><span style="color:var(--muted);">' + stxt("مدار مقصد:", "Target orbit:", "المدار المستهدف:") + '</span> <b><bdi>' + esc(isFa ? l.orbit_fa : (isAr ? arabicOrEnglish(l.orbit_ar, l.orbit_en, "غير متاح بالعربية") : l.orbit_en)) + '</bdi></b></div>';
       h += '<div><span style="color:var(--muted);">' + stxt("نوع مأموریت:", "Mission type:", "نوع المهمة:") + '</span> <b><bdi>' + esc(isFa ? l.mtype_fa : (isAr ? arabicOrEnglish(l.mtype_ar, l.mtype_en, "غير متاح بالعربية") : l.mtype_en)) + '</bdi></b></div>';
       h += '<div><span style="color:var(--muted);">' + stxt("مشتری / بهره‌بردار:", "Customer:", "العميل / المشغّل:") + '</span> <b><bdi>' + esc(isFa ? l.customer_fa : (isAr ? arabicOrEnglish(l.customer_ar, l.customer_en, "غير متاح بالعربية") : l.customer_en)) + '</bdi></b></div>';
-      h += '<div><span style="color:var(--muted);">' + stxt("زمان حدودی:", "Approx. time:", "الوقت التقريبي:") + '</span> <b><bdi>' + esc(isFa ? eff.timeFa : eff.timeEn) + (eff.updatedLive ? ' <span style="color:#10b981; font-size:9px;">' + stxt("(به‌روزشدهٔ زنده)", "(live update)", "(تحديث مباشر)") + '</span>' : '') + '</bdi></b></div>';
+      h += '<div><span style="color:var(--muted);">' + stxt("زمان حدودی:", "Approx. time:", "الوقت التقريبي:") + '</span> <b><bdi>' + esc(isFa ? eff.timeFa : eff.timeEn) + (eff.updatedLive ? ' <span style="color:var(--green); font-size:9px;">' + stxt("(به‌روزشدهٔ زنده)", "(live update)", "(تحديث مباشر)") + '</span>' : '') + '</bdi></b></div>';
       h += '<div><span style="color:var(--muted);">' + stxt("وضعیت:", "Status:", "الحالة:") + '</span> <b>' + esc(isFa ? (ST_FA[eff.status] || eff.status) : (isAr ? (ST_AR[eff.status] || safeEnglish(eff.status, "غير محدد")) : eff.status)) + '</b></div>';
       h += '</div>';
       var descText = isFa ? l.desc_fa : (isAr ? arabicOrEnglish(l.desc_ar, l.desc_en, "لا يتوفر وصف عربي لهذا الإطلاق حالياً.") : l.desc_en);
@@ -5727,8 +5727,8 @@
     var coordSourceIsOsm = /openstreetmap\.org/i.test(coordSourceUrl);
     if (coordNoteAr || coordSourceUrl) {
       h += '<div style="background:rgba(56, 189, 248, 0.08); border:1px solid rgba(56, 189, 248, 0.22); border-radius:6px; padding:8px 10px; margin-top:7px; font-size:10px; line-height:1.55;">';
-      if (coordNoteAr) h += '<b style="color:#38bdf8;">دقة الموقع:</b> ' + esc(coordNoteAr);
-      if (coordSourceUrl) h += '<div style="margin-top:3px;"><a href="' + esc(coordSourceUrl) + '" target="_blank" rel="noopener noreferrer" style="color:#38bdf8;">مصدر الإحداثيات ↗</a></div>';
+      if (coordNoteAr) h += '<b style="color:var(--accent-tx);">دقة الموقع:</b> ' + esc(coordNoteAr);
+      if (coordSourceUrl) h += '<div style="margin-top:3px;"><a href="' + esc(coordSourceUrl) + '" target="_blank" rel="noopener noreferrer" style="color:var(--accent-tx);">مصدر الإحداثيات ↗</a></div>';
       if (coordSourceIsOsm) h += '<div style="font-size:9px; color:var(--muted); margin-top:2px;">© OpenStreetMap contributors — ODbL 1.0</div>';
       h += '</div>';
     }
@@ -5739,10 +5739,10 @@
     if (flagProdName) {
       h += '<div style="background:linear-gradient(135deg, #15263a 0%, #090d16 100%); border:1px solid rgba(245, 158, 11, 0.4); border-radius:8px; padding:12px; margin-top:10px; box-shadow:0 4px 12px rgba(0,0,0,0.3);">';
       h += '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">';
-      h += '<span style="font-size:12px; font-weight:bold; color:#f59e0b;">🏆 الدور أو الخدمة الرئيسة: <b><bdi style="color:#f2c649;">' + esc(flagProdName) + '</bdi></b></span>';
-      h += '<span class="badge-gov" style="padding:2px 8px; border-radius:10px; font-size:10px; background:rgba(245, 158, 11, 0.2); border:1px solid rgba(245, 158, 11, 0.4); color:#f59e0b;">' + esc(flagProdStatus) + '</span>';
+      h += '<span style="font-size:12px; font-weight:bold; color:var(--amber);">🏆 الدور أو الخدمة الرئيسة: <b><bdi style="color:var(--gold-ink);">' + esc(flagProdName) + '</bdi></b></span>';
+      h += '<span class="badge-gov" style="padding:2px 8px; border-radius:10px; font-size:10px; background:rgba(245, 158, 11, 0.2); border:1px solid rgba(245, 158, 11, 0.4); color:var(--amber);">' + esc(flagProdStatus) + '</span>';
       h += '</div>';
-      if (flagProdExpl) h += '<div style="font-size:10.5px; color:#4ec9d8; margin-top:4px; line-height:1.6;">' + esc(flagProdExpl) + '</div>';
+      if (flagProdExpl) h += '<div style="font-size:10.5px; color:var(--accent-tx); margin-top:4px; line-height:1.6;">' + esc(flagProdExpl) + '</div>';
       h += '</div>';
     }
 
@@ -5752,7 +5752,7 @@
     if (flagProgName) {
       h += '<div style="background:linear-gradient(135deg, #123b3d 0%, #0f1f33 100%); border:1px solid rgba(16, 185, 129, 0.4); border-radius:8px; padding:12px; margin-top:10px; box-shadow:0 4px 12px rgba(0,0,0,0.3);">';
       h += '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">';
-      h += '<span style="font-size:12px; font-weight:bold; color:#34d399;">🚀 البرنامج الرئيس: <b><bdi style="color:#f2c649;">' + esc(flagProgName) + '</bdi></b></span>';
+      h += '<span style="font-size:12px; font-weight:bold; color:#34d399;">🚀 البرنامج الرئيس: <b><bdi style="color:var(--gold-ink);">' + esc(flagProgName) + '</bdi></b></span>';
       if (flagProgTimeline) h += '<span style="padding:2px 8px; border-radius:10px; font-size:10px; background:rgba(16, 185, 129, 0.2); border:1px solid rgba(16, 185, 129, 0.4); color:#6ee7b7;">' + esc(flagProgTimeline) + '</span>';
       h += '</div>';
       if (flagProgExpl) h += '<div class="dossier-card-copy">' + esc(flagProgExpl) + '</div>';
@@ -5770,24 +5770,24 @@
     var emailAddr = o.email || (o.contacts ? o.contacts.email : null) || "";
     if (webUrl || linkedinUrl || emailAddr) {
       h += '<div style="background:linear-gradient(135deg, rgba(15, 31, 51, 0.95) 0%, rgba(9, 13, 22, 0.98) 100%); border:1px solid rgba(56, 189, 248, 0.35); border-radius:8px; padding:12px; margin-top:12px; box-shadow:0 6px 16px rgba(0,0,0,0.4); backdrop-filter:blur(8px);">';
-      h += '<div style="font-size:11.5px; font-weight:bold; color:#f2c649; margin-bottom:10px; display:flex; align-items:center; gap:6px; border-bottom:1px solid rgba(255,255,255,0.08); padding-bottom:6px;">🌐 قنوات الاتصال الرسمية والموقع الإلكتروني:</div>';
+      h += '<div style="font-size:11.5px; font-weight:bold; color:var(--gold-ink); margin-bottom:10px; display:flex; align-items:center; gap:6px; border-bottom:1px solid rgba(255,255,255,0.08); padding-bottom:6px;">🌐 قنوات الاتصال الرسمية والموقع الإلكتروني:</div>';
       h += '<div style="display:flex; flex-direction:column; gap:8px;">';
       if (webUrl) {
         h += '<div style="display:flex; justify-content:space-between; align-items:center; background:rgba(0,0,0,0.3); padding:8px 12px; border-radius:6px; border:1px solid rgba(16, 185, 129, 0.3);">';
-        h += '<span style="font-size:10.5px; color:#f2c649; font-weight:bold;">🌐 الموقع الرسمي:</span>';
-        h += '<a href="' + esc(webUrl) + '" target="_blank" rel="noopener noreferrer" style="color:#10b981; font-weight:bold; text-decoration:none; background:rgba(16, 185, 129, 0.15); padding:4px 12px; border-radius:5px; border:1px solid rgba(16, 185, 129, 0.4); font-size:10.5px; font-family:monospace; display:flex; align-items:center; gap:4px;"><bdi>' + esc(displayWebDomain) + '</bdi> ↗</a>';
+        h += '<span style="font-size:10.5px; color:var(--gold-ink); font-weight:bold;">🌐 الموقع الرسمي:</span>';
+        h += '<a href="' + esc(webUrl) + '" target="_blank" rel="noopener noreferrer" style="color:var(--green); font-weight:bold; text-decoration:none; background:rgba(16, 185, 129, 0.15); padding:4px 12px; border-radius:5px; border:1px solid rgba(16, 185, 129, 0.4); font-size:10.5px; font-family:monospace; display:flex; align-items:center; gap:4px;"><bdi>' + esc(displayWebDomain) + '</bdi> ↗</a>';
         h += '</div>';
       }
       if (linkedinUrl) {
         h += '<div style="display:flex; justify-content:space-between; align-items:center; background:rgba(0,0,0,0.3); padding:8px 12px; border-radius:6px; border:1px solid rgba(56, 189, 248, 0.3);">';
-        h += '<span style="font-size:10.5px; color:#f2c649; font-weight:bold;">💼 صفحة LinkedIn الرسمية:</span>';
-        h += '<a href="' + esc(linkedinUrl) + '" target="_blank" rel="noopener noreferrer" style="color:#38bdf8; font-weight:bold; text-decoration:none; background:rgba(56, 189, 248, 0.15); padding:4px 12px; border-radius:5px; border:1px solid rgba(56, 189, 248, 0.4); font-size:10.5px; font-family:monospace; display:flex; align-items:center; gap:4px;"><bdi>' + esc(displayLinkedin) + '</bdi> ↗</a>';
+        h += '<span style="font-size:10.5px; color:var(--gold-ink); font-weight:bold;">💼 صفحة LinkedIn الرسمية:</span>';
+        h += '<a href="' + esc(linkedinUrl) + '" target="_blank" rel="noopener noreferrer" style="color:var(--accent-tx); font-weight:bold; text-decoration:none; background:rgba(56, 189, 248, 0.15); padding:4px 12px; border-radius:5px; border:1px solid rgba(56, 189, 248, 0.4); font-size:10.5px; font-family:monospace; display:flex; align-items:center; gap:4px;"><bdi>' + esc(displayLinkedin) + '</bdi> ↗</a>';
         h += '</div>';
       }
       if (emailAddr) {
         h += '<div style="display:flex; justify-content:space-between; align-items:center; background:rgba(0,0,0,0.3); padding:8px 12px; border-radius:6px; border:1px solid rgba(245, 158, 11, 0.3);">';
-        h += '<span style="font-size:10.5px; color:#f2c649; font-weight:bold;">📧 البريد الإلكتروني للتواصل:</span>';
-        h += '<a href="mailto:' + esc(emailAddr) + '" style="color:#f59e0b; font-weight:bold; font-size:10.5px; font-family:monospace; background:rgba(245, 158, 11, 0.15); padding:4px 12px; border-radius:5px; border:1px solid rgba(245, 158, 11, 0.4); text-decoration:none;"><bdi>' + esc(emailAddr) + '</bdi></a>';
+        h += '<span style="font-size:10.5px; color:var(--gold-ink); font-weight:bold;">📧 البريد الإلكتروني للتواصل:</span>';
+        h += '<a href="mailto:' + esc(emailAddr) + '" style="color:var(--amber); font-weight:bold; font-size:10.5px; font-family:monospace; background:rgba(245, 158, 11, 0.15); padding:4px 12px; border-radius:5px; border:1px solid rgba(245, 158, 11, 0.4); text-decoration:none;"><bdi>' + esc(emailAddr) + '</bdi></a>';
         h += '</div>';
       }
       h += '</div></div>';
@@ -5813,25 +5813,25 @@
         var openAttr = (idx === 0) ? " open" : "";
         h += '<details class="acc" ' + openAttr + ' style="background:linear-gradient(180deg, #0f1f33 0%, #090d16 100%); border:1px solid var(--line); border-radius:8px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.3); transition:all 0.2s ease;">';
         h += '<summary style="padding:10px 12px; cursor:pointer; display:flex; justify-content:space-between; align-items:center; user-select:none; background:rgba(255,255,255,0.03); outline:none;">';
-        h += '<div style="font-size:12px; font-weight:bold; color:#f2c649; flex:1; line-height:1.5;">📡 <bdi>' + esc(pName) + '</bdi></div>';
-        h += '<span style="color:#8ba3c4; font-size:10px; opacity:0.8; margin-inline-start:8px;">▼</span>';
+        h += '<div style="font-size:12px; font-weight:bold; color:var(--gold-ink); flex:1; line-height:1.5;">📡 <bdi>' + esc(pName) + '</bdi></div>';
+        h += '<span style="color:var(--muted); font-size:10px; opacity:0.8; margin-inline-start:8px;">▼</span>';
         h += '</summary>';
-        h += '<div style="padding:12px; border-top:1px solid rgba(255,255,255,0.08); background:rgba(4,10,18,0.7); color:#e7f0fb; font-size:10.5px; display:flex; flex-direction:column; gap:8px;">';
+        h += '<div style="padding:12px; border-top:1px solid rgba(255,255,255,0.08); background:rgba(4,10,18,0.7); color:var(--text); font-size:10.5px; display:flex; flex-direction:column; gap:8px;">';
         h += '<div style="display:grid; grid-template-columns:1fr 1fr; gap:6px;">';
-        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line); grid-column:span 2;"><b>الفئة الفيزيائية للنظام:</b> <bdi style="color:#38bdf8; font-weight:bold; margin-inline-start:4px;">' + esc(pClass) + '</bdi></div>';
-        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>الحالة التشغيلية:</b> <br><bdi style="color:#10b981; font-weight:bold;">' + esc(pSt) + '</bdi></div>';
-        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>سنة البناء / أول إطلاق:</b> <br><span style="color:#f59e0b; font-weight:bold;"><bdi>' + esc(pYear) + '</bdi></span></div>';
+        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line); grid-column:span 2;"><b>الفئة الفيزيائية للنظام:</b> <bdi style="color:var(--accent-tx); font-weight:bold; margin-inline-start:4px;">' + esc(pClass) + '</bdi></div>';
+        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>الحالة التشغيلية:</b> <br><bdi style="color:var(--green); font-weight:bold;">' + esc(pSt) + '</bdi></div>';
+        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>سنة البناء / أول إطلاق:</b> <br><span style="color:var(--amber); font-weight:bold;"><bdi>' + esc(pYear) + '</bdi></span></div>';
         h += '</div>';
         if (pSpecs && pSpecs !== "—") {
           h += '<div style="background:rgba(16, 185, 129, 0.08); border:1px solid rgba(16, 185, 129, 0.25); padding:8px 10px; border-radius:6px;">';
-          h += '<div style="font-size:11px; font-weight:bold; color:#10b981; margin-bottom:3px; display:flex; align-items:center; gap:4px;">⚙️ المواصفات الفنية والمعايير:</div>';
-          h += '<div style="font-size:10px; color:#4ec9d8; line-height:1.5;"><bdi>' + esc(pSpecs) + '</bdi></div>';
+          h += '<div style="font-size:11px; font-weight:bold; color:var(--green); margin-bottom:3px; display:flex; align-items:center; gap:4px;">⚙️ المواصفات الفنية والمعايير:</div>';
+          h += '<div style="font-size:10px; color:var(--accent-tx); line-height:1.5;"><bdi>' + esc(pSpecs) + '</bdi></div>';
           h += '</div>';
         }
         if (pRole && pRole !== "—") {
           h += '<div style="background:rgba(15, 31, 51, 0.88); border:1px solid rgba(245, 158, 11, 0.35); border-radius:6px; padding:8px 10px;">';
-          h += '<div style="font-size:11px; font-weight:bold; color:#f59e0b; margin-bottom:3px; display:flex; align-items:center; gap:4px;">🛠️ الدور التشغيلي والمهمة المدارية:</div>';
-          h += '<div style="font-size:10px; color:#e7f0fb; line-height:1.5;"><bdi>' + esc(pRole) + '</bdi></div>';
+          h += '<div style="font-size:11px; font-weight:bold; color:var(--amber); margin-bottom:3px; display:flex; align-items:center; gap:4px;">🛠️ الدور التشغيلي والمهمة المدارية:</div>';
+          h += '<div style="font-size:10px; color:var(--text); line-height:1.5;"><bdi>' + esc(pRole) + '</bdi></div>';
           h += '</div>';
         }
         h += '</div></details>';
@@ -5858,7 +5858,7 @@
 
     if (notMissions) {
       h += '<div style="background:var(--bg2); border:1px solid var(--line); border-radius:8px; padding:10px;">';
-      h += '<div style="font-size:11.5px; font-weight:bold; color:#10b981; margin-bottom:4px;">🎯 المهمات الفضائية البارزة:</div>';
+      h += '<div style="font-size:11.5px; font-weight:bold; color:var(--green); margin-bottom:4px;">🎯 المهمات الفضائية البارزة:</div>';
       h += '<div style="font-size:10.5px; color:var(--text); line-height:1.6;">' + notMissions + '</div>';
       h += '</div>';
     }
@@ -5871,7 +5871,7 @@
     var partners = arabicField(o.partnerships_detail_ar, "");
     if (timeline.length) {
       h += '<div style="background:var(--bg2); border:1px solid var(--line); border-radius:8px; padding:10px; margin-bottom:8px;">';
-      h += '<div style="font-size:11.5px; font-weight:bold; color:#10b981; margin-bottom:8px;">⏳ التاريخ والخط الزمني</div>';
+      h += '<div style="font-size:11.5px; font-weight:bold; color:var(--green); margin-bottom:8px;">⏳ التاريخ والخط الزمني</div>';
       h += '<div style="display:flex; flex-direction:column; gap:6px;">';
       timeline.forEach(function(item) {
         if (typeof item === "string") {
@@ -5894,7 +5894,7 @@
     }
     if (partners) {
       h += '<div style="background:var(--bg2); border:1px solid var(--line); border-radius:8px; padding:10px;">';
-      h += '<div style="font-size:11.5px; font-weight:bold; color:#38bdf8; margin-bottom:4px;">🤝 الدبلوماسية الفضائية والشراكات الدولية:</div>';
+      h += '<div style="font-size:11.5px; font-weight:bold; color:var(--accent-tx); margin-bottom:4px;">🤝 الدبلوماسية الفضائية والشراكات الدولية:</div>';
       h += '<div style="font-size:10.5px; color:var(--text); line-height:1.6;">' + esc(partners) + '</div>';
       h += '</div>';
     }
@@ -6788,8 +6788,8 @@
     h += '<div style="font-size:9.5px; color:var(--muted);">' + esc(arabicText(stats.total_label_ar) || safeEnglish(stats.total_label_en, '') || 'الإجمالي') + '</div>';
     h += '</div>';
     h += '<div style="background:rgba(16, 185, 129, 0.1); padding:6px; border-radius:6px; border:1px solid rgba(16, 185, 129, 0.3);">';
-    h += '<div style="font-size:15px; font-weight:bold; color:#10b981;">' + esc(statDisplay(stats.success_launches)) + '</div>';
-    h += '<div style="font-size:9.5px; color:#10b981;">ناجحة</div>';
+    h += '<div style="font-size:15px; font-weight:bold; color:var(--green);">' + esc(statDisplay(stats.success_launches)) + '</div>';
+    h += '<div style="font-size:9.5px; color:var(--green);">ناجحة</div>';
     h += '</div>';
     h += '<div style="background:rgba(239, 68, 68, 0.1); padding:6px; border-radius:6px; border:1px solid rgba(239, 68, 68, 0.3);">';
     h += '<div style="font-size:15px; font-weight:bold; color:#ef4444;">' + esc(statDisplay(stats.failed_launches)) + '</div>';
@@ -6824,7 +6824,7 @@
       trend.forEach(function (tItem) {
         var pct = Math.max(12, Math.round((Number(tItem.count) / maxCount) * 100));
         h += '<div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:3px; height:100%; justify-content:flex-end;">';
-        h += '<small style="font-size:9px; color:#38bdf8; font-weight:bold;">' + esc(latinDigits(tItem.count)) + '</small>';
+        h += '<small style="font-size:9px; color:var(--accent-tx); font-weight:bold;">' + esc(latinDigits(tItem.count)) + '</small>';
         h += '<div style="width:100%; max-width:20px; height:' + pct + '%; background:linear-gradient(180deg, #38bdf8, #0284c7); border-radius:3px 3px 0 0;" title="' + esc(latinDigits(tItem.year) + ': ' + latinDigits(tItem.count) + ' إطلاقات') + '"></div>';
         h += '<span style="font-size:9px; color:var(--muted); font-family:monospace;">' + esc(latinDigits(tItem.year)) + '</span>';
         h += '</div>';
@@ -6839,7 +6839,7 @@
     h += '<div style="font-size:11px; font-weight:bold; color:var(--accent);">🎯 أنواع المهام والقدرات المدارية</div>';
     h += '<div style="display:flex; flex-wrap:wrap; gap:4px;">';
     mTypes.forEach(function (mission) {
-      h += '<span style="background:rgba(56, 189, 248, 0.12); border:1px solid rgba(56, 189, 248, 0.3); color:#38bdf8; padding:2px 8px; border-radius:10px; font-size:10px; font-weight:bold;">' + esc(missionLabel(mission)) + '</span>';
+      h += '<span style="background:rgba(56, 189, 248, 0.12); border:1px solid rgba(56, 189, 248, 0.3); color:var(--accent-tx); padding:2px 8px; border-radius:10px; font-size:10px; font-weight:bold;">' + esc(missionLabel(mission)) + '</span>';
     });
     oCaps.forEach(function (orbit) {
       h += '<span style="background:rgba(245, 158, 11, 0.12); border:1px solid rgba(245, 158, 11, 0.3); color:var(--amber); padding:2px 8px; border-radius:10px; font-size:10px; font-weight:bold;"><code>' + esc(orbitLabel(orbit)) + '</code></span>';
@@ -6850,7 +6850,7 @@
     var siteIds = o.site_ids || [];
     if (siteIds.length) {
       h += '<div style="background:var(--bg2); border:1px solid var(--line); border-radius:8px; padding:10px; margin-top:8px;">';
-      h += '<div style="font-size:11px; font-weight:bold; color:#10b981; margin-bottom:6px;">📍 مواقع الإطلاق المستخدمة (اضغط للانتقال على الخريطة)</div>';
+      h += '<div style="font-size:11px; font-weight:bold; color:var(--green); margin-bottom:6px;">📍 مواقع الإطلاق المستخدمة (اضغط للانتقال على الخريطة)</div>';
       h += '<div style="display:flex; flex-direction:column; gap:4px;">';
       siteIds.forEach(function (sid) {
         var matchedSite = siteByAlias(sid);
@@ -6858,7 +6858,7 @@
         var targetId = matchedSite ? matchedSite.id : sid;
         h += '<button type="button" onclick="flyToLaunchSite(\'' + esc(targetId) + '\')" class="btn btn-sm country-btn-site" style="display:flex; justify-content:space-between; align-items:center; width:100%; text-align:right; font-size:10.5px; padding:6px 10px; cursor:pointer;">';
         h += '<span>🚀 ' + esc(siteName) + '</span>';
-        h += '<span style="color:#10b981; font-weight:bold;">عرض الموقع على الخريطة ↗</span>';
+        h += '<span style="color:var(--green); font-weight:bold;">عرض الموقع على الخريطة ↗</span>';
         h += '</button>';
       });
       h += '</div></div>';
@@ -6877,7 +6877,7 @@
         h += '<a href="' + esc(webUrl) + '" target="_blank" rel="noopener noreferrer" style="color:var(--accent); font-weight:bold; font-family:monospace; text-decoration:none; background:rgba(56, 189, 248, 0.12); padding:5px 12px; border-radius:6px; border:1px solid rgba(56, 189, 248, 0.3); word-break:break-all;" onclick="window.open(\'' + esc(webUrl) + '\', \'_blank\'); return false;">🌐 ' + esc(displayWeb) + ' ↗</a>';
       }
       if (linkedinUrl) {
-        h += '<a href="' + esc(linkedinUrl) + '" target="_blank" rel="noopener noreferrer" style="color:#38bdf8; font-weight:bold; font-family:monospace; text-decoration:none; background:rgba(14, 118, 168, 0.2); padding:5px 12px; border-radius:6px; border:1px solid rgba(14, 118, 168, 0.4); word-break:break-all;" onclick="window.open(\'' + esc(linkedinUrl) + '\', \'_blank\'); return false;">💼 ' + esc(displayLinkedin) + ' ↗</a>';
+        h += '<a href="' + esc(linkedinUrl) + '" target="_blank" rel="noopener noreferrer" style="color:var(--accent-tx); font-weight:bold; font-family:monospace; text-decoration:none; background:rgba(14, 118, 168, 0.2); padding:5px 12px; border-radius:6px; border:1px solid rgba(14, 118, 168, 0.4); word-break:break-all;" onclick="window.open(\'' + esc(linkedinUrl) + '\', \'_blank\'); return false;">💼 ' + esc(displayLinkedin) + ' ↗</a>';
       }
       h += '</div>';
     }
@@ -6940,7 +6940,7 @@
       h += '</div>';
 
       // Rocket Flights Record
-      var flightsLabel = 'الإطلاقات: <b>' + esc(statDisplay(v.total_launches)) + '</b> (ناجحة: <b style="color:#10b981;">' + esc(statDisplay(v.success_launches)) + '</b> | غير ناجحة: <b style="color:#ef4444;">' + esc(statDisplay(v.failed_launches)) + '</b>)';
+      var flightsLabel = 'الإطلاقات: <b>' + esc(statDisplay(v.total_launches)) + '</b> (ناجحة: <b style="color:var(--green);">' + esc(statDisplay(v.success_launches)) + '</b> | غير ناجحة: <b style="color:#ef4444;">' + esc(statDisplay(v.failed_launches)) + '</b>)';
       var lastFlightLabel = 'آخر إطلاق: <b>' + esc(lastFlight(v.last_launch_ar || v.last_launch_en || "—")) + '</b>';
       h += '<div style="margin-top:6px; background:rgba(56, 189, 248, 0.08); border:1px solid rgba(56, 189, 248, 0.2); padding:6px; border-radius:4px; font-size:10px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:4px;">';
       h += '<span>' + flightsLabel + '</span>';
@@ -6989,7 +6989,7 @@
       h += '<div style="font-size:10.5px; margin-bottom:4px;"><b>الشركاء الصناعيون ومورّدو المحركات:</b></div>';
       h += '<div style="display:flex; flex-wrap:wrap; gap:4px;">';
       partners.forEach(function (partner) {
-        h += '<span style="background:rgba(16, 185, 129, 0.12); border:1px solid rgba(16, 185, 129, 0.3); color:#10b981; padding:2px 8px; border-radius:4px; font-size:10px;">' + esc(namedTag(partner, PARTNER_AR)) + '</span>';
+        h += '<span style="background:rgba(16, 185, 129, 0.12); border:1px solid rgba(16, 185, 129, 0.3); color:var(--green); padding:2px 8px; border-radius:4px; font-size:10px;">' + esc(namedTag(partner, PARTNER_AR)) + '</span>';
       });
       h += '</div>';
     }
@@ -7064,7 +7064,7 @@
         h += '<div style="background:var(--bg2); border:1px solid var(--line); border-radius:8px; padding:10px; margin-top:8px; display:flex; justify-content:space-between; align-items:center;">';
         h += '<div><div style="font-size:10px; color:var(--muted);">' + (isFa ? "⚙️ موتور پرچم‌دار اصلی:" : "⚙️ Flagship Engine:") + '</div>';
         h += '<b style="font-size:12px; color:var(--text);">' + esc(flagshipEngine) + '</b></div>';
-        h += '<span style="background:rgba(16,185,129,0.15); border:1px solid rgba(16,185,129,0.3); color:#10b981; font-size:10px; font-weight:bold; padding:2px 8px; border-radius:10px;">' + esc(flagshipStatus) + '</span>';
+        h += '<span style="background:rgba(16,185,129,0.15); border:1px solid rgba(16,185,129,0.3); color:var(--green); font-size:10px; font-weight:bold; padding:2px 8px; border-radius:10px;">' + esc(flagshipStatus) + '</span>';
         h += '</div>';
       }
 
@@ -7083,7 +7083,7 @@
         }
         
         if (linkedinUrl) {
-          h += '<a href="' + esc(linkedinUrl) + '" target="_blank" rel="noopener noreferrer" style="color:#38bdf8; font-weight:bold; font-family:monospace; text-decoration:none; background:rgba(14, 118, 168, 0.2); padding:5px 12px; border-radius:6px; border:1px solid rgba(14, 118, 168, 0.4); word-break:break-all;" onclick="window.open(\'' + esc(linkedinUrl) + '\', \'_blank\'); return false;">💼 ' + esc(displayLinkedin) + ' ↗</a>';
+          h += '<a href="' + esc(linkedinUrl) + '" target="_blank" rel="noopener noreferrer" style="color:var(--accent-tx); font-weight:bold; font-family:monospace; text-decoration:none; background:rgba(14, 118, 168, 0.2); padding:5px 12px; border-radius:6px; border:1px solid rgba(14, 118, 168, 0.4); word-break:break-all;" onclick="window.open(\'' + esc(linkedinUrl) + '\', \'_blank\'); return false;">💼 ' + esc(displayLinkedin) + ' ↗</a>';
         }
 
         if (o.lat && o.lon) {
@@ -7110,15 +7110,15 @@
 
           h += '<details class="acc" ' + openAttr + ' style="background:linear-gradient(180deg, #0f1f33 0%, #090d16 100%); border:1px solid var(--line); border-radius:8px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.3); transition:all 0.2s ease;">';
           h += '<summary style="padding:10px 12px; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:10px; user-select:none; background:rgba(255,255,255,0.03); outline:none; flex-wrap:wrap;">';
-          h += '<div style="font-size:12px; font-weight:bold; color:#f2c649; line-height:1.45; word-break:break-word; flex:1; min-width:180px;">⚙️ <bdi>' + esc(engName) + '</bdi></div>';
+          h += '<div style="font-size:12px; font-weight:bold; color:var(--gold-ink); line-height:1.45; word-break:break-word; flex:1; min-width:180px;">⚙️ <bdi>' + esc(engName) + '</bdi></div>';
           h += '<div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">';
-          h += '<span style="color:#38bdf8; font-size:9.5px; background:rgba(56, 189, 248, 0.15); border:1px solid rgba(56, 189, 248, 0.3); padding:2px 7px; border-radius:12px; font-weight:bold;"><bdi>' + esc(engProp) + '</bdi></span>';
-          h += '<span style="color:#10b981; font-weight:bold; font-size:9.5px; background:rgba(16, 185, 129, 0.12); border:1px solid rgba(16, 185, 129, 0.3); padding:2px 7px; border-radius:12px;"><bdi>' + esc(engSt) + '</bdi></span>';
-          h += '<span style="color:#8ba3c4; font-size:10px; opacity:0.8;">▼</span>';
+          h += '<span style="color:var(--accent-tx); font-size:9.5px; background:rgba(56, 189, 248, 0.15); border:1px solid rgba(56, 189, 248, 0.3); padding:2px 7px; border-radius:12px; font-weight:bold;"><bdi>' + esc(engProp) + '</bdi></span>';
+          h += '<span style="color:var(--green); font-weight:bold; font-size:9.5px; background:rgba(16, 185, 129, 0.12); border:1px solid rgba(16, 185, 129, 0.3); padding:2px 7px; border-radius:12px;"><bdi>' + esc(engSt) + '</bdi></span>';
+          h += '<span style="color:var(--muted); font-size:10px; opacity:0.8;">▼</span>';
           h += '</div>';
           h += '</summary>';
           
-          h += '<div style="padding:10px 12px; border-top:1px solid var(--line); background:rgba(0,0,0,0.2); font-size:10.5px; line-height:1.6; color:#e7f0fb;">';
+          h += '<div style="padding:10px 12px; border-top:1px solid var(--line); background:rgba(0,0,0,0.2); font-size:10.5px; line-height:1.6; color:var(--text);">';
           if (eng.thrust_fa || eng.thrust_en) {
             h += '<div><b>' + (isFa ? "رانش (Thrust):" : "Thrust:") + '</b> ' + esc(isFa ? (eng.thrust_fa || eng.thrust_en) : (eng.thrust_en || eng.thrust_fa)) + '</div>';
           }
@@ -7126,7 +7126,7 @@
             h += '<div><b>' + (isFa ? "تکانه ویژه (Isp):" : "Specific Impulse:") + '</b> ' + esc(isFa ? (eng.isp_fa || eng.isp_en) : (eng.isp_en || eng.isp_fa)) + '</div>';
           }
           if (eng.engineering_desc_fa || eng.engineering_desc_en) {
-            h += '<div style="margin-top:4px; color:#8ba3c4;">' + esc(isFa ? (eng.engineering_desc_fa || eng.engineering_desc_en) : (eng.engineering_desc_en || eng.engineering_desc_fa)) + '</div>';
+            h += '<div style="margin-top:4px; color:var(--muted);">' + esc(isFa ? (eng.engineering_desc_fa || eng.engineering_desc_en) : (eng.engineering_desc_en || eng.engineering_desc_fa)) + '</div>';
           }
           h += '</div>';
           h += '</details>';
@@ -7179,8 +7179,8 @@
       h += '</div>';
 
       h += '<div style="background:rgba(16, 185, 129, 0.1); padding:6px; border-radius:6px; border:1px solid rgba(16, 185, 129, 0.3);">';
-      h += '<div style="font-size:15px; font-weight:bold; color:#10b981;">' + esc(stats.success_launches == null ? "—" : stats.success_launches) + '</div>';
-      h += '<div style="font-size:9.5px; color:#10b981;">' + (isFa ? "موفق" : "Success") + '</div>';
+      h += '<div style="font-size:15px; font-weight:bold; color:var(--green);">' + esc(stats.success_launches == null ? "—" : stats.success_launches) + '</div>';
+      h += '<div style="font-size:9.5px; color:var(--green);">' + (isFa ? "موفق" : "Success") + '</div>';
       h += '</div>';
 
       h += '<div style="background:rgba(239, 68, 68, 0.1); padding:6px; border-radius:6px; border:1px solid rgba(239, 68, 68, 0.3);">';
@@ -7221,7 +7221,7 @@
         trend.forEach(function(tItem) {
           var pct = Math.max(12, Math.round((tItem.count / maxCount) * 100));
           h += '<div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:3px; height:100%; justify-content:flex-end;">';
-          h += '<small style="font-size:9px; color:#38bdf8; font-weight:bold;">' + esc(tItem.count) + '</small>';
+          h += '<small style="font-size:9px; color:var(--accent-tx); font-weight:bold;">' + esc(tItem.count) + '</small>';
           h += '<div style="width:100%; max-width:20px; height:' + pct + '%; background:linear-gradient(180deg, #38bdf8, #0284c7); border-radius:3px 3px 0 0;" title="' + esc(tItem.year) + ': ' + esc(tItem.count) + ' launches"></div>';
           h += '<span style="font-size:9px; color:var(--muted); font-family:monospace;">' + esc(tItem.year) + '</span>';
           h += '</div>';
@@ -7239,7 +7239,7 @@
       
       h += '<div style="display:flex; flex-wrap:wrap; gap:4px;">';
       mTypes.forEach(function(m) {
-        h += '<span style="background:rgba(56, 189, 248, 0.12); border:1px solid rgba(56, 189, 248, 0.3); color:#38bdf8; padding:2px 8px; border-radius:10px; font-size:10px; font-weight:bold;">' + esc(m) + '</span>';
+        h += '<span style="background:rgba(56, 189, 248, 0.12); border:1px solid rgba(56, 189, 248, 0.3); color:var(--accent-tx); padding:2px 8px; border-radius:10px; font-size:10px; font-weight:bold;">' + esc(m) + '</span>';
       });
       oCaps.forEach(function(ob) {
         h += '<span style="background:rgba(245, 158, 11, 0.12); border:1px solid rgba(245, 158, 11, 0.3); color:var(--amber); padding:2px 8px; border-radius:10px; font-size:10px; font-weight:bold;"><code>' + esc(ob) + '</code></span>';
@@ -7251,7 +7251,7 @@
       var siteIds = o.site_ids || [];
       if (siteIds.length) {
         h += '<div style="background:var(--bg2); border:1px solid var(--line); border-radius:8px; padding:10px; margin-top:8px;">';
-        h += '<div style="font-size:11px; font-weight:bold; color:#10b981; margin-bottom:6px;">📍 ' + (isFa ? "پایگاه‌های پرتاب مرتبط (کلیک جهت انتقال روی نقشه)" : "Associated Launch Sites (Click to Fly)") + '</div>';
+        h += '<div style="font-size:11px; font-weight:bold; color:var(--green); margin-bottom:6px;">📍 ' + (isFa ? "پایگاه‌های پرتاب مرتبط (کلیک جهت انتقال روی نقشه)" : "Associated Launch Sites (Click to Fly)") + '</div>';
         h += '<div style="display:flex; flex-direction:column; gap:4px;">';
         
         siteIds.forEach(function(sid) {
@@ -7260,7 +7260,7 @@
           
           h += '<button type="button" onclick="flyToLaunchSite(\'' + esc(sid) + '\')" class="btn btn-sm country-btn-site" style="display:flex; justify-content:space-between; align-items:center; width:100%; text-align:right; font-size:10.5px; padding:6px 10px; cursor:pointer;">';
           h += '<span>🚀 ' + esc(siteName) + '</span>';
-          h += '<span style="color:#10b981; font-weight:bold;">' + (isFa ? "پرواز روی نقشه ↗" : "Fly to Location ↗") + '</span>';
+          h += '<span style="color:var(--green); font-weight:bold;">' + (isFa ? "پرواز روی نقشه ↗" : "Fly to Location ↗") + '</span>';
           h += '</button>';
         });
 
@@ -7280,7 +7280,7 @@
           h += '<a href="' + esc(webUrl) + '" target="_blank" rel="noopener noreferrer" style="color:var(--accent); font-weight:bold; font-family:monospace; text-decoration:none; background:rgba(56, 189, 248, 0.12); padding:5px 12px; border-radius:6px; border:1px solid rgba(56, 189, 248, 0.3); word-break:break-all;" onclick="window.open(\'' + esc(webUrl) + '\', \'_blank\'); return false;">🌐 ' + esc(displayWeb) + ' ↗</a>';
         }
         if (linkedinUrl) {
-          h += '<a href="' + esc(linkedinUrl) + '" target="_blank" rel="noopener noreferrer" style="color:#38bdf8; font-weight:bold; font-family:monospace; text-decoration:none; background:rgba(14, 118, 168, 0.2); padding:5px 12px; border-radius:6px; border:1px solid rgba(14, 118, 168, 0.4); word-break:break-all;" onclick="window.open(\'' + esc(linkedinUrl) + '\', \'_blank\'); return false;">💼 ' + esc(displayLinkedin) + ' ↗</a>';
+          h += '<a href="' + esc(linkedinUrl) + '" target="_blank" rel="noopener noreferrer" style="color:var(--accent-tx); font-weight:bold; font-family:monospace; text-decoration:none; background:rgba(14, 118, 168, 0.2); padding:5px 12px; border-radius:6px; border:1px solid rgba(14, 118, 168, 0.4); word-break:break-all;" onclick="window.open(\'' + esc(linkedinUrl) + '\', \'_blank\'); return false;">💼 ' + esc(displayLinkedin) + ' ↗</a>';
         }
         h += '</div>';
       }
@@ -7347,8 +7347,8 @@
 
         // Rocket Flights Record
         var flightsLabel = isFa ?
-          ('پروازها: <b>' + esc(v.total_launches == null ? "—" : v.total_launches) + '</b> (موفق: <b style="color:#10b981;">' + esc(v.success_launches == null ? "—" : v.success_launches) + '</b> | ناموفق: <b style="color:#ef4444;">' + esc(v.failed_launches == null ? "—" : v.failed_launches) + '</b>)') :
-          ('Flights: <b>' + esc(v.total_launches == null ? "—" : v.total_launches) + '</b> (Success: <b style="color:#10b981;">' + esc(v.success_launches == null ? "—" : v.success_launches) + '</b> | Failed: <b style="color:#ef4444;">' + esc(v.failed_launches == null ? "—" : v.failed_launches) + '</b>)');
+          ('پروازها: <b>' + esc(v.total_launches == null ? "—" : v.total_launches) + '</b> (موفق: <b style="color:var(--green);">' + esc(v.success_launches == null ? "—" : v.success_launches) + '</b> | ناموفق: <b style="color:#ef4444;">' + esc(v.failed_launches == null ? "—" : v.failed_launches) + '</b>)') :
+          ('Flights: <b>' + esc(v.total_launches == null ? "—" : v.total_launches) + '</b> (Success: <b style="color:var(--green);">' + esc(v.success_launches == null ? "—" : v.success_launches) + '</b> | Failed: <b style="color:#ef4444;">' + esc(v.failed_launches == null ? "—" : v.failed_launches) + '</b>)');
 
         var lastFlightLabel = isFa ?
           ('آخرین پرتاب: <b>' + esc(v.last_launch_fa || "—") + '</b>') :
@@ -7411,7 +7411,7 @@
         h += '<div style="font-size:10.5px; margin-bottom:4px;"><b>' + (isFa ? "شرکای صنعتی و تامین‌کنندگان پیشرانه:" : "Industrial Partners & Propulsion Suppliers:") + '</b></div>';
         h += '<div style="display:flex; flex-wrap:wrap; gap:4px;">';
         partners.forEach(function(prt) {
-          h += '<span style="background:rgba(16, 185, 129, 0.12); border:1px solid rgba(16, 185, 129, 0.3); color:#10b981; padding:2px 8px; border-radius:4px; font-size:10px;">' + esc(prt) + '</span>';
+          h += '<span style="background:rgba(16, 185, 129, 0.12); border:1px solid rgba(16, 185, 129, 0.3); color:var(--green); padding:2px 8px; border-radius:4px; font-size:10px;">' + esc(prt) + '</span>';
         });
         h += '</div>';
       }
@@ -7958,8 +7958,8 @@
     var coordSourceIsOsm = /openstreetmap\.org/i.test(coordSourceUrl);
     if (coordNote || coordSourceUrl) {
       h += '<div style="background:rgba(56, 189, 248, 0.08); border:1px solid rgba(56, 189, 248, 0.22); border-radius:6px; padding:8px 10px; margin-top:7px; font-size:10px; line-height:1.55;">';
-      if (coordNote) h += '<b style="color:#38bdf8;">' + (isFa ? "دقت و مبنای موقعیت:" : "Location accuracy:") + '</b> ' + esc(coordNote);
-      if (coordSourceUrl) h += '<div style="margin-top:3px;"><a href="' + esc(coordSourceUrl) + '" target="_blank" rel="noopener noreferrer" style="color:#38bdf8;">' + (isFa ? "منبع مختصات" : "Coordinate source") + ' ↗</a></div>';
+      if (coordNote) h += '<b style="color:var(--accent-tx);">' + (isFa ? "دقت و مبنای موقعیت:" : "Location accuracy:") + '</b> ' + esc(coordNote);
+      if (coordSourceUrl) h += '<div style="margin-top:3px;"><a href="' + esc(coordSourceUrl) + '" target="_blank" rel="noopener noreferrer" style="color:var(--accent-tx);">' + (isFa ? "منبع مختصات" : "Coordinate source") + ' ↗</a></div>';
       if (coordSourceIsOsm) h += '<div style="font-size:9px; color:var(--muted); margin-top:2px;">© OpenStreetMap contributors — ODbL 1.0</div>';
       h += '</div>';
     }
@@ -7972,11 +7972,11 @@
     if (flagProdName) {
       h += '<div style="background:linear-gradient(135deg, #15263a 0%, #090d16 100%); border:1px solid rgba(245, 158, 11, 0.4); border-radius:8px; padding:12px; margin-top:10px; box-shadow:0 4px 12px rgba(0,0,0,0.3);">';
       h += '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">';
-      h += '<span style="font-size:12px; font-weight:bold; color:#f59e0b;">🏆 ' + (isFa ? "نقش یا خدمت اصلی:" : "Primary Role / Service:") + ' <b><bdi style="color:#f2c649;">' + esc(flagProdName) + '</bdi></b></span>';
-      h += '<span class="badge-gov" style="padding:2px 8px; border-radius:10px; font-size:10px; background:rgba(245, 158, 11, 0.2); border:1px solid rgba(245, 158, 11, 0.4); color:#f59e0b;">' + esc(flagProdStatus) + '</span>';
+      h += '<span style="font-size:12px; font-weight:bold; color:var(--amber);">🏆 ' + (isFa ? "نقش یا خدمت اصلی:" : "Primary Role / Service:") + ' <b><bdi style="color:var(--gold-ink);">' + esc(flagProdName) + '</bdi></b></span>';
+      h += '<span class="badge-gov" style="padding:2px 8px; border-radius:10px; font-size:10px; background:rgba(245, 158, 11, 0.2); border:1px solid rgba(245, 158, 11, 0.4); color:var(--amber);">' + esc(flagProdStatus) + '</span>';
       h += '</div>';
       if (flagProdExpl) {
-        h += '<div style="font-size:10.5px; color:#4ec9d8; margin-top:4px; line-height:1.6;">' + esc(flagProdExpl) + '</div>';
+        h += '<div style="font-size:10.5px; color:var(--accent-tx); margin-top:4px; line-height:1.6;">' + esc(flagProdExpl) + '</div>';
       }
       h += '</div>';
     }
@@ -7989,7 +7989,7 @@
     if (flagProgName) {
       h += '<div style="background:linear-gradient(135deg, #123b3d 0%, #0f1f33 100%); border:1px solid rgba(16, 185, 129, 0.4); border-radius:8px; padding:12px; margin-top:10px; box-shadow:0 4px 12px rgba(0,0,0,0.3);">';
       h += '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">';
-      h += '<span style="font-size:12px; font-weight:bold; color:#34d399;">🚀 ' + (isFa ? "برنامهٔ محوری:" : "Major Program:") + ' <b><bdi style="color:#f2c649;">' + esc(flagProgName) + '</bdi></b></span>';
+      h += '<span style="font-size:12px; font-weight:bold; color:#34d399;">🚀 ' + (isFa ? "برنامهٔ محوری:" : "Major Program:") + ' <b><bdi style="color:var(--gold-ink);">' + esc(flagProgName) + '</bdi></b></span>';
       if (flagProgTimeline) h += '<span style="padding:2px 8px; border-radius:10px; font-size:10px; background:rgba(16, 185, 129, 0.2); border:1px solid rgba(16, 185, 129, 0.4); color:#6ee7b7;">' + esc(flagProgTimeline) + '</span>';
       h += '</div>';
       if (flagProgExpl) {
@@ -8013,30 +8013,30 @@
 
     if (webUrl || linkedinUrl || emailAddr) {
       h += '<div style="background:linear-gradient(135deg, rgba(15, 31, 51, 0.95) 0%, rgba(9, 13, 22, 0.98) 100%); border:1px solid rgba(56, 189, 248, 0.35); border-radius:8px; padding:12px; margin-top:12px; box-shadow:0 6px 16px rgba(0,0,0,0.4); backdrop-filter:blur(8px);">';
-      h += '<div style="font-size:11.5px; font-weight:bold; color:#f2c649; margin-bottom:10px; display:flex; align-items:center; gap:6px; border-bottom:1px solid rgba(255,255,255,0.08); padding-bottom:6px;">🌐 ' + (isFa ? "درگاه‌های رسمی ارتباطی و وب‌سایت سازمان:" : "Official Communication Channels:") + '</div>';
+      h += '<div style="font-size:11.5px; font-weight:bold; color:var(--gold-ink); margin-bottom:10px; display:flex; align-items:center; gap:6px; border-bottom:1px solid rgba(255,255,255,0.08); padding-bottom:6px;">🌐 ' + (isFa ? "درگاه‌های رسمی ارتباطی و وب‌سایت سازمان:" : "Official Communication Channels:") + '</div>';
       h += '<div style="display:flex; flex-direction:column; gap:8px;">';
 
       // Website Row
       if (webUrl) {
         h += '<div style="display:flex; justify-content:space-between; align-items:center; background:rgba(0,0,0,0.3); padding:8px 12px; border-radius:6px; border:1px solid rgba(16, 185, 129, 0.3);">';
-        h += '<span style="font-size:10.5px; color:#f2c649; font-weight:bold;">🌐 ' + (isFa ? "وب‌سایت رسمی:" : "Official Website:") + '</span>';
-        h += '<a href="' + esc(webUrl) + '" target="_blank" rel="noopener noreferrer" style="color:#10b981; font-weight:bold; text-decoration:none; background:rgba(16, 185, 129, 0.15); padding:4px 12px; border-radius:5px; border:1px solid rgba(16, 185, 129, 0.4); font-size:10.5px; font-family:monospace; display:flex; align-items:center; gap:4px;"><bdi>' + esc(displayWebDomain) + '</bdi> ↗</a>';
+        h += '<span style="font-size:10.5px; color:var(--gold-ink); font-weight:bold;">🌐 ' + (isFa ? "وب‌سایت رسمی:" : "Official Website:") + '</span>';
+        h += '<a href="' + esc(webUrl) + '" target="_blank" rel="noopener noreferrer" style="color:var(--green); font-weight:bold; text-decoration:none; background:rgba(16, 185, 129, 0.15); padding:4px 12px; border-radius:5px; border:1px solid rgba(16, 185, 129, 0.4); font-size:10.5px; font-family:monospace; display:flex; align-items:center; gap:4px;"><bdi>' + esc(displayWebDomain) + '</bdi> ↗</a>';
         h += '</div>';
       }
 
       // LinkedIn Row
       if (linkedinUrl && linkedinUrl !== "#") {
         h += '<div style="display:flex; justify-content:space-between; align-items:center; background:rgba(0,0,0,0.3); padding:8px 12px; border-radius:6px; border:1px solid rgba(56, 189, 248, 0.3);">';
-        h += '<span style="font-size:10.5px; color:#f2c649; font-weight:bold;">💼 ' + (isFa ? "صفحه رسمی لینکدین:" : "Official LinkedIn:") + '</span>';
-        h += '<a href="' + esc(linkedinUrl) + '" target="_blank" rel="noopener noreferrer" style="color:#38bdf8; font-weight:bold; text-decoration:none; background:rgba(56, 189, 248, 0.15); padding:4px 12px; border-radius:5px; border:1px solid rgba(56, 189, 248, 0.4); font-size:10.5px; font-family:monospace; display:flex; align-items:center; gap:4px;"><bdi>' + esc(displayLinkedin) + '</bdi> ↗</a>';
+        h += '<span style="font-size:10.5px; color:var(--gold-ink); font-weight:bold;">💼 ' + (isFa ? "صفحه رسمی لینکدین:" : "Official LinkedIn:") + '</span>';
+        h += '<a href="' + esc(linkedinUrl) + '" target="_blank" rel="noopener noreferrer" style="color:var(--accent-tx); font-weight:bold; text-decoration:none; background:rgba(56, 189, 248, 0.15); padding:4px 12px; border-radius:5px; border:1px solid rgba(56, 189, 248, 0.4); font-size:10.5px; font-family:monospace; display:flex; align-items:center; gap:4px;"><bdi>' + esc(displayLinkedin) + '</bdi> ↗</a>';
         h += '</div>';
       }
 
       // Email Row
       if (emailAddr) {
         h += '<div style="display:flex; justify-content:space-between; align-items:center; background:rgba(0,0,0,0.3); padding:8px 12px; border-radius:6px; border:1px solid rgba(245, 158, 11, 0.3);">';
-        h += '<span style="font-size:10.5px; color:#f2c649; font-weight:bold;">📧 ' + (isFa ? "پست الکترونیک ارتباطی:" : "Contact Email:") + '</span>';
-        h += '<a href="mailto:' + esc(emailAddr) + '" style="color:#f59e0b; font-weight:bold; font-size:10.5px; font-family:monospace; background:rgba(245, 158, 11, 0.15); padding:4px 12px; border-radius:5px; border:1px solid rgba(245, 158, 11, 0.4); text-decoration:none;"><bdi>' + esc(emailAddr) + '</bdi></a>';
+        h += '<span style="font-size:10.5px; color:var(--gold-ink); font-weight:bold;">📧 ' + (isFa ? "پست الکترونیک ارتباطی:" : "Contact Email:") + '</span>';
+        h += '<a href="mailto:' + esc(emailAddr) + '" style="color:var(--amber); font-weight:bold; font-size:10.5px; font-family:monospace; background:rgba(245, 158, 11, 0.15); padding:4px 12px; border-radius:5px; border:1px solid rgba(245, 158, 11, 0.4); text-decoration:none;"><bdi>' + esc(emailAddr) + '</bdi></a>';
         h += '</div>';
       }
 
@@ -8069,33 +8069,33 @@
         
         // Summary Header Bar
         h += '<summary style="padding:10px 12px; cursor:pointer; display:flex; justify-content:space-between; align-items:center; user-select:none; background:rgba(255,255,255,0.03); outline:none;">';
-        h += '<div style="font-size:12px; font-weight:bold; color:#f2c649; flex:1; line-height:1.5;">📡 <bdi>' + esc(pName) + '</bdi></div>';
-        h += '<span style="color:#8ba3c4; font-size:10px; opacity:0.8; margin-inline-start:8px;">▼</span>';
+        h += '<div style="font-size:12px; font-weight:bold; color:var(--gold-ink); flex:1; line-height:1.5;">📡 <bdi>' + esc(pName) + '</bdi></div>';
+        h += '<span style="color:var(--muted); font-size:10px; opacity:0.8; margin-inline-start:8px;">▼</span>';
         h += '</summary>';
 
         // Sleek Collapsible Details Body
-        h += '<div style="padding:12px; border-top:1px solid rgba(255,255,255,0.08); background:rgba(4,10,18,0.7); color:#e7f0fb; font-size:10.5px; display:flex; flex-direction:column; gap:8px;">';
+        h += '<div style="padding:12px; border-top:1px solid rgba(255,255,255,0.08); background:rgba(4,10,18,0.7); color:var(--text); font-size:10.5px; display:flex; flex-direction:column; gap:8px;">';
         
         // Grid
         h += '<div style="display:grid; grid-template-columns:1fr 1fr; gap:6px;">';
-        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line); grid-column:span 2;"><b>' + (isFa ? "کلاس فیزیکی سامانه:" : "Physical Class:") + '</b> <bdi style="color:#38bdf8; font-weight:bold; margin-inline-start:4px;">' + esc(pClass) + '</bdi></div>';
-        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>' + (isFa ? "وضعیت عملیاتی:" : "Status:") + '</b> <br><bdi style="color:#10b981; font-weight:bold;">' + esc(pSt) + '</bdi></div>';
-        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>' + (isFa ? "سال ساخت / نخستین پرتاب:" : "First Launch:") + '</b> <br><span style="color:#f59e0b; font-weight:bold;"><bdi>' + esc(pYear) + '</bdi></span></div>';
+        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line); grid-column:span 2;"><b>' + (isFa ? "کلاس فیزیکی سامانه:" : "Physical Class:") + '</b> <bdi style="color:var(--accent-tx); font-weight:bold; margin-inline-start:4px;">' + esc(pClass) + '</bdi></div>';
+        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>' + (isFa ? "وضعیت عملیاتی:" : "Status:") + '</b> <br><bdi style="color:var(--green); font-weight:bold;">' + esc(pSt) + '</bdi></div>';
+        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>' + (isFa ? "سال ساخت / نخستین پرتاب:" : "First Launch:") + '</b> <br><span style="color:var(--amber); font-weight:bold;"><bdi>' + esc(pYear) + '</bdi></span></div>';
         h += '</div>';
 
         // Technical Specs Highlight Box
         if (pSpecs && pSpecs !== "—") {
           h += '<div style="background:rgba(16, 185, 129, 0.08); border:1px solid rgba(16, 185, 129, 0.25); padding:8px 10px; border-radius:6px;">';
-          h += '<div style="font-size:11px; font-weight:bold; color:#10b981; margin-bottom:3px; display:flex; align-items:center; gap:4px;">⚙️ ' + (isFa ? "مشخصات فنی و پارامترها:" : "Technical Specifications:") + '</div>';
-          h += '<div style="font-size:10px; color:#4ec9d8; line-height:1.5;"><bdi>' + esc(pSpecs) + '</bdi></div>';
+          h += '<div style="font-size:11px; font-weight:bold; color:var(--green); margin-bottom:3px; display:flex; align-items:center; gap:4px;">⚙️ ' + (isFa ? "مشخصات فنی و پارامترها:" : "Technical Specifications:") + '</div>';
+          h += '<div style="font-size:10px; color:var(--accent-tx); line-height:1.5;"><bdi>' + esc(pSpecs) + '</bdi></div>';
           h += '</div>';
         }
 
         // Operational Role Highlight Box
         if (pRole && pRole !== "—") {
           h += '<div style="background:rgba(15, 31, 51, 0.88); border:1px solid rgba(245, 158, 11, 0.35); border-radius:6px; padding:8px 10px;">';
-          h += '<div style="font-size:11px; font-weight:bold; color:#f59e0b; margin-bottom:3px; display:flex; align-items:center; gap:4px;">🛠️ ' + (isFa ? "شرح کاربردی و مأموریت مداری:" : "Operational Role & Mission:") + '</div>';
-          h += '<div style="font-size:10px; color:#e7f0fb; line-height:1.5;"><bdi>' + esc(pRole) + '</bdi></div>';
+          h += '<div style="font-size:11px; font-weight:bold; color:var(--amber); margin-bottom:3px; display:flex; align-items:center; gap:4px;">🛠️ ' + (isFa ? "شرح کاربردی و مأموریت مداری:" : "Operational Role & Mission:") + '</div>';
+          h += '<div style="font-size:10px; color:var(--text); line-height:1.5;"><bdi>' + esc(pRole) + '</bdi></div>';
           h += '</div>';
         }
 
@@ -8128,7 +8128,7 @@
     // 3. Notable Missions Section
     if (notMissions) {
       h += '<div style="background:var(--bg2); border:1px solid var(--line); border-radius:8px; padding:10px;">';
-      h += '<div style="font-size:11.5px; font-weight:bold; color:#10b981; margin-bottom:4px;">🎯 ' + (isFa ? "مأموریت‌های برجسته فضایی:" : "Notable Space Missions:") + '</div>';
+      h += '<div style="font-size:11.5px; font-weight:bold; color:var(--green); margin-bottom:4px;">🎯 ' + (isFa ? "مأموریت‌های برجسته فضایی:" : "Notable Space Missions:") + '</div>';
       h += '<div style="font-size:10.5px; color:var(--text); line-height:1.6;">' + notMissions + '</div>';
       h += '</div>';
     }
@@ -8144,7 +8144,7 @@
     // 1. Timeline Box
     if (timeline.length) {
       h += '<div style="background:var(--bg2); border:1px solid var(--line); border-radius:8px; padding:10px; margin-bottom:8px;">';
-      h += '<div style="font-size:11.5px; font-weight:bold; color:#10b981; margin-bottom:8px;">⏳ ' + (isFa ? "سیر تاریخی و خط زمانی" : "Historical Timeline") + '</div>';
+      h += '<div style="font-size:11.5px; font-weight:bold; color:var(--green); margin-bottom:8px;">⏳ ' + (isFa ? "سیر تاریخی و خط زمانی" : "Historical Timeline") + '</div>';
       h += '<div style="display:flex; flex-direction:column; gap:6px;">';
       
       timeline.forEach(function(item) {
@@ -8173,7 +8173,7 @@
 
     if (partners) {
       h += '<div style="background:var(--bg2); border:1px solid var(--line); border-radius:8px; padding:10px;">';
-      h += '<div style="font-size:11.5px; font-weight:bold; color:#38bdf8; margin-bottom:4px;">🤝 ' + (isFa ? "دیپلماسی فضایی و مشارکت‌های بین‌المللی:" : "Space Diplomacy & Partnerships:") + '</div>';
+      h += '<div style="font-size:11.5px; font-weight:bold; color:var(--accent-tx); margin-bottom:4px;">🤝 ' + (isFa ? "دیپلماسی فضایی و مشارکت‌های بین‌المللی:" : "Space Diplomacy & Partnerships:") + '</div>';
       h += '<div style="font-size:10.5px; color:var(--text); line-height:1.6;">' + esc(partners) + '</div>';
       h += '</div>';
     }
@@ -8245,10 +8245,10 @@
     if (flagshipEngine) {
       h += '<div style="background:linear-gradient(135deg, #15263a 0%, #090d16 100%); border:1px solid rgba(56, 189, 248, 0.35); border-radius:8px; padding:12px; margin-top:10px; box-shadow:0 4px 12px rgba(0,0,0,0.3);">';
       h += '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">';
-      h += '<span style="font-size:12px; font-weight:bold; color:#f2c649;">⚙️ ' + label("موتور پرچمدار و شاخص:", "Flagship Engine:", "محرك الدفع الرئيس:") + ' <b><bdi>' + esc(flagshipEngine) + '</bdi></b></span>';
+      h += '<span style="font-size:12px; font-weight:bold; color:var(--gold-ink);">⚙️ ' + label("موتور پرچمدار و شاخص:", "Flagship Engine:", "محرك الدفع الرئيس:") + ' <b><bdi>' + esc(flagshipEngine) + '</bdi></b></span>';
       h += '<span class="badge-gov" style="padding:2px 8px; border-radius:10px; font-size:10px; background:rgba(16, 185, 129, 0.2); border:1px solid rgba(16, 185, 129, 0.4); color:#6ee7b7;">' + esc(flagshipStatus) + '</span>';
       h += '</div>';
-      h += '<div style="font-size:10.5px; color:#4ec9d8; margin-top:4px; line-height:1.5;">🚀 <b>' + label("کاربرد اصلی:", "Primary Application:", "الاستخدام الرئيس:") + '</b> <bdi>' + esc(flagshipApp) + '</bdi></div>';
+      h += '<div style="font-size:10.5px; color:var(--accent-tx); margin-top:4px; line-height:1.5;">🚀 <b>' + label("کاربرد اصلی:", "Primary Application:", "الاستخدام الرئيس:") + '</b> <bdi>' + esc(flagshipApp) + '</bdi></div>';
       h += '</div>';
     }
 
@@ -8256,7 +8256,7 @@
     var histText = isAr ? ar.arabicText(o.history_ar, "") : (isFa ? (o.history_fa || o.history_en || o.fa_d) : (o.history_en || o.history_fa || o.en_d));
     if (histText) {
       h += '<div style="background:rgba(15, 31, 51, 0.88); border:1px solid rgba(245, 158, 11, 0.35); border-radius:8px; padding:12px; margin-top:10px; box-shadow:0 4px 12px rgba(0,0,0,0.25);">';
-      h += '<div class="propulsion-history-heading" style="font-weight:bold; color:#f59e0b; margin-bottom:6px; display:flex; align-items:center; gap:6px;">📜 ' + label("تاریخچه سازمانی و توسعه پیشرانه:", "Company & Propulsion History:", "تاريخ الشركة وتطوير أنظمة الدفع:") + '</div>';
+      h += '<div class="propulsion-history-heading" style="font-weight:bold; color:var(--amber); margin-bottom:6px; display:flex; align-items:center; gap:6px;">📜 ' + label("تاریخچه سازمانی و توسعه پیشرانه:", "Company & Propulsion History:", "تاريخ الشركة وتطوير أنظمة الدفع:") + '</div>';
       h += '<div class="propulsion-history-copy propulsion-history-org">' + esc(histText) + '</div>';
       h += '</div>';
     }
@@ -8265,7 +8265,7 @@
     var prodHistText = isAr ? ar.arabicText(o.product_history_ar, "") : (isFa ? (o.product_history_fa || o.product_history_en) : (o.product_history_en || o.product_history_fa));
     if (prodHistText) {
       h += '<div style="background:rgba(15, 31, 51, 0.88); border:1px solid rgba(16, 185, 129, 0.35); border-radius:8px; padding:12px; margin-top:10px; box-shadow:0 4px 12px rgba(0,0,0,0.25);">';
-      h += '<div class="propulsion-history-heading" style="font-weight:bold; color:#10b981; margin-bottom:6px; display:flex; align-items:center; gap:6px;">⚙️ ' + label("تاریخچه بومی‌سازی و ساخت محصولات:", "Product Development & Manufacturing:", "تاريخ تطوير المنتجات وتصنيعها:") + '</div>';
+      h += '<div class="propulsion-history-heading" style="font-weight:bold; color:var(--green); margin-bottom:6px; display:flex; align-items:center; gap:6px;">⚙️ ' + label("تاریخچه بومی‌سازی و ساخت محصولات:", "Product Development & Manufacturing:", "تاريخ تطوير المنتجات وتصنيعها:") + '</div>';
       h += '<div class="dossier-card-copy propulsion-history-copy propulsion-history-product">' + esc(prodHistText) + '</div>';
       h += '</div>';
     }
@@ -8293,7 +8293,7 @@
       }
       
       if (linkedinUrl) {
-        h += '<a href="' + esc(linkedinUrl) + '" target="_blank" rel="noopener noreferrer" style="color:#38bdf8; font-weight:bold; font-family:monospace; text-decoration:none; background:rgba(14, 118, 168, 0.2); padding:5px 12px; border-radius:6px; border:1px solid rgba(14, 118, 168, 0.4); word-break:break-all;" onclick="window.open(\'' + esc(linkedinUrl) + '\', \'_blank\'); return false;">💼 ' + esc(displayLinkedin) + ' ↗</a>';
+        h += '<a href="' + esc(linkedinUrl) + '" target="_blank" rel="noopener noreferrer" style="color:var(--accent-tx); font-weight:bold; font-family:monospace; text-decoration:none; background:rgba(14, 118, 168, 0.2); padding:5px 12px; border-radius:6px; border:1px solid rgba(14, 118, 168, 0.4); word-break:break-all;" onclick="window.open(\'' + esc(linkedinUrl) + '\', \'_blank\'); return false;">💼 ' + esc(displayLinkedin) + ' ↗</a>';
       }
 
       if (o.lat && o.lon) {
@@ -8341,35 +8341,35 @@
         // Summary Header Bar (FIXED FULL WRAP TITLE WITHOUT ELLIPSIS!)
         h += '<summary style="padding:10px 12px; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:10px; user-select:none; background:rgba(255,255,255,0.03); outline:none; flex-wrap:wrap;">';
         var engTitle = engName + (engOfficialName && engName.indexOf(engOfficialName) < 0 ? ' (' + engOfficialName + ')' : '');
-        h += '<div style="font-size:12px; font-weight:bold; color:#f2c649; line-height:1.45; word-break:break-word; flex:1; min-width:180px;">⚙️ <bdi>' + esc(engTitle) + '</bdi></div>';
+        h += '<div style="font-size:12px; font-weight:bold; color:var(--gold-ink); line-height:1.45; word-break:break-word; flex:1; min-width:180px;">⚙️ <bdi>' + esc(engTitle) + '</bdi></div>';
         h += '<div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">';
-        h += '<span style="color:#38bdf8; font-size:9.5px; background:rgba(56, 189, 248, 0.15); border:1px solid rgba(56, 189, 248, 0.3); padding:2px 7px; border-radius:12px; font-weight:bold;"><bdi>' + esc(engProp) + '</bdi></span>';
-        h += '<span style="color:#10b981; font-weight:bold; font-size:9.5px; background:rgba(16, 185, 129, 0.12); border:1px solid rgba(16, 185, 129, 0.3); padding:2px 7px; border-radius:12px;"><bdi>' + esc(engSt) + '</bdi></span>';
-        h += '<span style="color:#8ba3c4; font-size:10px; opacity:0.8;">▼</span>';
+        h += '<span style="color:var(--accent-tx); font-size:9.5px; background:rgba(56, 189, 248, 0.15); border:1px solid rgba(56, 189, 248, 0.3); padding:2px 7px; border-radius:12px; font-weight:bold;"><bdi>' + esc(engProp) + '</bdi></span>';
+        h += '<span style="color:var(--green); font-weight:bold; font-size:9.5px; background:rgba(16, 185, 129, 0.12); border:1px solid rgba(16, 185, 129, 0.3); padding:2px 7px; border-radius:12px;"><bdi>' + esc(engSt) + '</bdi></span>';
+        h += '<span style="color:var(--muted); font-size:10px; opacity:0.8;">▼</span>';
         h += '</div>';
         h += '</summary>';
 
         // Sleek Collapsible Details Body
-        h += '<div style="padding:12px; border-top:1px solid rgba(255,255,255,0.08); background:rgba(4,10,18,0.7); color:#e7f0fb; font-size:10.5px; display:flex; flex-direction:column; gap:6px;">';
+        h += '<div style="padding:12px; border-top:1px solid rgba(255,255,255,0.08); background:rgba(4,10,18,0.7); color:var(--text); font-size:10.5px; display:flex; flex-direction:column; gap:6px;">';
         h += '<div style="display:grid; grid-template-columns:1fr 1fr; gap:6px;">';
-        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>' + label("چرخه / نوع احتراق:", "Cycle / Type:", "نوع المحرك / دورة الاحتراق:") + '</b> <br><bdi style="color:#f2c649;">' + esc(engType) + '</bdi></div>';
-        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>' + label("ترکیب سوخت:", "Propellant:", "المادة الدافعة:") + '</b> <br><span style="color:#f59e0b; font-weight:bold;"><bdi>' + esc(engProp) + '</bdi></span></div>';
+        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>' + label("چرخه / نوع احتراق:", "Cycle / Type:", "نوع المحرك / دورة الاحتراق:") + '</b> <br><bdi style="color:var(--gold-ink);">' + esc(engType) + '</bdi></div>';
+        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>' + label("ترکیب سوخت:", "Propellant:", "المادة الدافعة:") + '</b> <br><span style="color:var(--amber); font-weight:bold;"><bdi>' + esc(engProp) + '</bdi></span></div>';
         h += '</div>';
 
         var engTechnicalValue = engThrust + (isAr && engIsp ? ' · الاندفاع النوعي: ' + engIsp : '');
-        h += '<div style="color:#10b981; background:rgba(16, 185, 129, 0.08); padding:6px 8px; border-radius:4px; border:1px solid rgba(16, 185, 129, 0.2);"><b>' + label("مشخصات فنی و رانش:", "Specifications:", "المواصفات الفنية وقوة الدفع:") + '</b> <bdi>' + esc(engTechnicalValue) + '</bdi></div>';
+        h += '<div style="color:var(--green); background:rgba(16, 185, 129, 0.08); padding:6px 8px; border-radius:4px; border:1px solid rgba(16, 185, 129, 0.2);"><b>' + label("مشخصات فنی و رانش:", "Specifications:", "المواصفات الفنية وقوة الدفع:") + '</b> <bdi>' + esc(engTechnicalValue) + '</bdi></div>';
 
         // SPACEFLIGHT OPERATIONAL ROLE BOX
         if (engRole) {
           h += '<div style="background:rgba(15, 31, 51, 0.88); border:1px solid rgba(245, 158, 11, 0.35); border-radius:6px; padding:8px 10px; margin-top:2px;">';
-          h += '<div style="font-size:11px; font-weight:bold; color:#f59e0b; margin-bottom:3px; display:flex; align-items:center; gap:4px;">🛠️ ' + label("شرح کارکرد عملیاتی در فضا:", "Spaceflight Operational Role:", "الدور التشغيلي في الفضاء:") + '</div>';
-          h += '<div style="font-size:10px; color:#e7f0fb; line-height:1.5;">' + esc(engRole) + '</div>';
+          h += '<div style="font-size:11px; font-weight:bold; color:var(--amber); margin-bottom:3px; display:flex; align-items:center; gap:4px;">🛠️ ' + label("شرح کارکرد عملیاتی در فضا:", "Spaceflight Operational Role:", "الدور التشغيلي في الفضاء:") + '</div>';
+          h += '<div style="font-size:10px; color:var(--text); line-height:1.5;">' + esc(engRole) + '</div>';
           h += '</div>';
         }
 
         // Target Rocket / Mission Highlight Box
-        h += '<div style="color:#4ec9d8; background:linear-gradient(90deg, rgba(78, 201, 216, 0.12) 0%, rgba(0, 125, 145, 0.06) 100%); border:1px solid rgba(78, 201, 216, 0.35); padding:8px 10px; border-radius:6px; margin-top:2px;">';
-        h += '<div style="font-size:11px; font-weight:bold; color:#f2c649; margin-bottom:2px;">🚀 ' + label("موشک و مأموریت مقصد (Mission → Engine):", "Target Rocket / Mission:", "صاروخ الإطلاق / المهمة المرتبطة:") + '</div>';
+        h += '<div style="color:var(--accent-tx); background:linear-gradient(90deg, rgba(78, 201, 216, 0.12) 0%, rgba(0, 125, 145, 0.06) 100%); border:1px solid rgba(78, 201, 216, 0.35); padding:8px 10px; border-radius:6px; margin-top:2px;">';
+        h += '<div style="font-size:11px; font-weight:bold; color:var(--gold-ink); margin-bottom:2px;">🚀 ' + label("موشک و مأموریت مقصد (Mission → Engine):", "Target Rocket / Mission:", "صاروخ الإطلاق / المهمة المرتبطة:") + '</div>';
         h += '<div style="font-size:10.5px;"><bdi>' + esc(engRocket || "غير محدد") + '</bdi></div>';
         var usedBy = eng.used_by_ids || [];
         if (usedBy.length && window.compById) {
@@ -8399,7 +8399,7 @@
 
     if (notMissions.length) {
       h += '<div style="background:var(--bg2); border:1px solid var(--line); border-radius:8px; padding:10px; margin-top:8px;">';
-      h += '<div style="font-size:11.5px; font-weight:bold; color:#10b981; margin-bottom:6px;">🎯 ' + label("مأموریت‌های برجسته صنعتی و فضایی:", "Notable Missions:", "المهام الفضائية البارزة:") + '</div>';
+      h += '<div style="font-size:11.5px; font-weight:bold; color:var(--green); margin-bottom:6px;">🎯 ' + label("مأموریت‌های برجسته صنعتی و فضایی:", "Notable Missions:", "المهام الفضائية البارزة:") + '</div>';
       h += '<div style="display:flex; flex-direction:column; gap:4px;">';
       (Array.isArray(notMissions) ? notMissions : [notMissions]).forEach(function(m) {
         h += '<div style="background:rgba(16, 185, 129, 0.08); border:1px solid rgba(16, 185, 129, 0.2); padding:6px; border-radius:4px; font-size:10.5px; color:var(--text);">🚀 ' + esc(m) + '</div>';
@@ -10975,9 +10975,9 @@
       var flagApp = application;
       h += '<div style="background:linear-gradient(135deg, #15263a 0%, #090d16 100%); border:1px solid rgba(163, 230, 53, 0.4); border-radius:8px; padding:10px 12px; margin-top:8px;">';
       h += '<div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">';
-      h += '<span style="font-size:12px; font-weight:bold; color:#a3e635;">🛰 المنتج الرئيس: <b><bdi style="color:#f2c649;">' + esc(flagP) + '</bdi></b></span>';
+      h += '<span style="font-size:12px; font-weight:bold; color:#a3e635;">🛰 المنتج الرئيس: <b><bdi style="color:var(--gold-ink);">' + esc(flagP) + '</bdi></b></span>';
       h += '<span class="badge-gov" style="padding:2px 8px; border-radius:10px; font-size:10px;"><bdi>' + esc(flagSt) + '</bdi></span></div>';
-      if (flagApp) h += '<div style="font-size:10.5px; color:#4ec9d8; margin-top:4px; line-height:1.5;">🎯 <b>الاستخدام الأساسي:</b> <bdi>' + esc(flagApp) + '</bdi></div>';
+      if (flagApp) h += '<div style="font-size:10.5px; color:var(--accent-tx); margin-top:4px; line-height:1.5;">🎯 <b>الاستخدام الأساسي:</b> <bdi>' + esc(flagApp) + '</bdi></div>';
       h += '</div>';
     }
 
@@ -10987,7 +10987,7 @@
     if (historyText) {
       h += '<div style="background:rgba(15, 31, 51, 0.88); border:1px solid rgba(163, 230, 53, 0.3); border-radius:8px; padding:12px; margin-top:8px;">';
       h += '<div style="font-size:11.5px; font-weight:bold; color:#a3e635; margin-bottom:6px;">📜 نبذة تاريخية ومكانة صناعية:</div>';
-      h += '<div style="font-size:10.5px; color:#4ec9d8; line-height:1.6;">' + esc(historyText) + '</div></div>';
+      h += '<div style="font-size:10.5px; color:var(--accent-tx); line-height:1.6;">' + esc(historyText) + '</div></div>';
     }
 
     var webUrl = o.site || o.website || "";
@@ -11017,15 +11017,15 @@
         var prDesc = arabicField(pr.engineering_desc_ar, "") || productCopy[4] || "لا يتوفر وصف هندسي عربي لهذا المنتج حالياً.";
         h += '<details class="acc"' + (idx === 0 ? " open" : "") + ' style="background:linear-gradient(180deg, #0f1f33 0%, #090d16 100%); border:1px solid var(--line); border-radius:8px; overflow:hidden;">';
         h += '<summary style="padding:10px 12px; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; user-select:none; background:rgba(255,255,255,0.03);">';
-        h += '<div style="font-size:12px; font-weight:bold; color:#f2c649; flex:1; min-width:160px; line-height:1.45;">🛰 <bdi>' + esc(prName) + '</bdi></div>';
-        h += '<span style="color:#10b981; font-size:9.5px; font-weight:bold; background:rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.3); padding:2px 7px; border-radius:12px;"><bdi>' + esc(prSt) + '</bdi></span>';
-        h += '<span style="color:#8ba3c4; font-size:10px; opacity:0.8;">▼</span></summary>';
-        h += '<div style="padding:12px; border-top:1px solid rgba(255,255,255,0.08); background:rgba(4,10,18,0.7); color:#e7f0fb; font-size:10.5px; display:flex; flex-direction:column; gap:6px;">';
+        h += '<div style="font-size:12px; font-weight:bold; color:var(--gold-ink); flex:1; min-width:160px; line-height:1.45;">🛰 <bdi>' + esc(prName) + '</bdi></div>';
+        h += '<span style="color:var(--green); font-size:9.5px; font-weight:bold; background:rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.3); padding:2px 7px; border-radius:12px;"><bdi>' + esc(prSt) + '</bdi></span>';
+        h += '<span style="color:var(--muted); font-size:10px; opacity:0.8;">▼</span></summary>';
+        h += '<div style="padding:12px; border-top:1px solid rgba(255,255,255,0.08); background:rgba(4,10,18,0.7); color:var(--text); font-size:10.5px; display:flex; flex-direction:column; gap:6px;">';
         h += '<div style="display:grid; grid-template-columns:1fr 1fr; gap:6px;">';
-        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>نوع المنتج:</b><br><bdi style="color:#f2c649;">' + esc(prType) + '</bdi></div>';
-        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>الفئة:</b><br><bdi style="color:#f2c649;">' + esc(prClass) + '</bdi></div></div>';
-        if (prDesc) h += '<div style="background:rgba(15, 31, 51, 0.88); border:1px solid rgba(163,230,53,0.3); border-radius:6px; padding:8px 10px;"><b style="color:#a3e635;">🛠️ الوصف الهندسي:</b> <span style="color:#4ec9d8;">' + esc(prDesc) + '</span></div>';
-        h += '<div style="color:#4ec9d8; background:linear-gradient(90deg, rgba(78, 201, 216, 0.12) 0%, rgba(0, 125, 145, 0.06) 100%); border:1px solid rgba(78, 201, 216, 0.35); padding:8px 10px; border-radius:6px;">';
+        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>نوع المنتج:</b><br><bdi style="color:var(--gold-ink);">' + esc(prType) + '</bdi></div>';
+        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>الفئة:</b><br><bdi style="color:var(--gold-ink);">' + esc(prClass) + '</bdi></div></div>';
+        if (prDesc) h += '<div style="background:rgba(15, 31, 51, 0.88); border:1px solid rgba(163,230,53,0.3); border-radius:6px; padding:8px 10px;"><b style="color:#a3e635;">🛠️ الوصف الهندسي:</b> <span style="color:var(--accent-tx);">' + esc(prDesc) + '</span></div>';
+        h += '<div style="color:var(--accent-tx); background:linear-gradient(90deg, rgba(78, 201, 216, 0.12) 0%, rgba(0, 125, 145, 0.06) 100%); border:1px solid rgba(78, 201, 216, 0.35); padding:8px 10px; border-radius:6px;">';
         h += '<div style="font-size:11px; font-weight:bold; color:#a3e635; margin-bottom:2px;">🎯 يُستخدم في:</div>';
         h += '<div style="font-size:10.5px;"><bdi>' + esc(prUsed) + '</bdi></div>';
         var cids = pr.customer_ids || [];
@@ -11049,7 +11049,7 @@
       Object.keys(copy.customers || {}).map(function (key) { return copy.customers[key]; });
     if (custs.length) {
       h += '<div style="background:var(--bg2); border:1px solid var(--line); border-radius:8px; padding:10px; margin-top:8px;">';
-      h += '<div style="font-size:11.5px; font-weight:bold; color:#10b981; margin-bottom:6px;">🤝 العملاء الرئيسيون:</div>';
+      h += '<div style="font-size:11.5px; font-weight:bold; color:var(--green); margin-bottom:6px;">🤝 العملاء الرئيسيون:</div>';
       h += '<div style="display:flex; gap:5px; flex-wrap:wrap;">';
       custs.forEach(function (cu) { h += '<span style="background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.25); padding:3px 9px; border-radius:10px; font-size:10px; color:var(--text);"><bdi>' + esc(arabicField(cu, "عميل غير محدد")) + '</bdi></span>'; });
       h += '</div></div>';
@@ -11083,7 +11083,7 @@
       Object.keys(copy.missions || {}).map(function (key) { return copy.missions[key]; });
     if (notable.length) {
       h += '<div style="background:var(--bg2); border:1px solid var(--line); border-radius:8px; padding:10px; margin-top:8px;">';
-      h += '<div style="font-size:11.5px; font-weight:bold; color:#10b981; margin-bottom:6px;">🎯 المشاريع البارزة:</div>';
+      h += '<div style="font-size:11.5px; font-weight:bold; color:var(--green); margin-bottom:6px;">🎯 المشاريع البارزة:</div>';
       notable.forEach(function (m) { h += '<div style="background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.2); padding:6px; border-radius:4px; font-size:10.5px; color:var(--text); margin-bottom:4px;">🛰 ' + esc(arabicField(m, "مهمة غير محددة")) + '</div>'; });
       h += '</div>';
     }
@@ -11173,9 +11173,9 @@
       var flagApp = isFa ? (o.flagship_product_app_fa || "") : (o.flagship_product_app_en || "");
       h += '<div style="background:linear-gradient(135deg, #15263a 0%, #090d16 100%); border:1px solid rgba(163, 230, 53, 0.4); border-radius:8px; padding:10px 12px; margin-top:8px;">';
       h += '<div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">';
-      h += '<span style="font-size:12px; font-weight:bold; color:#a3e635;">🛰 ' + (isFa ? "محصول شاخص:" : "Flagship Product:") + ' <b><bdi style="color:#f2c649;">' + esc(flagP) + '</bdi></b></span>';
+      h += '<span style="font-size:12px; font-weight:bold; color:#a3e635;">🛰 ' + (isFa ? "محصول شاخص:" : "Flagship Product:") + ' <b><bdi style="color:var(--gold-ink);">' + esc(flagP) + '</bdi></b></span>';
       h += '<span class="badge-gov" style="padding:2px 8px; border-radius:10px; font-size:10px;"><bdi>' + esc(flagSt) + '</bdi></span></div>';
-      if (flagApp) h += '<div style="font-size:10.5px; color:#4ec9d8; margin-top:4px; line-height:1.5;">🎯 <b>' + (isFa ? "کاربرد اصلی:" : "Primary Use:") + '</b> <bdi>' + esc(flagApp) + '</bdi></div>';
+      if (flagApp) h += '<div style="font-size:10.5px; color:var(--accent-tx); margin-top:4px; line-height:1.5;">🎯 <b>' + (isFa ? "کاربرد اصلی:" : "Primary Use:") + '</b> <bdi>' + esc(flagApp) + '</bdi></div>';
       h += '</div>';
     }
 
@@ -11184,7 +11184,7 @@
     if (histText) {
       h += '<div style="background:rgba(15, 31, 51, 0.88); border:1px solid rgba(163, 230, 53, 0.3); border-radius:8px; padding:12px; margin-top:8px;">';
       h += '<div style="font-size:11.5px; font-weight:bold; color:#a3e635; margin-bottom:6px;">📜 ' + (isFa ? "تاریخچه و جایگاه صنعتی:" : "History & Standing:") + '</div>';
-      h += '<div style="font-size:10.5px; color:#4ec9d8; line-height:1.6;">' + esc(histText) + '</div></div>';
+      h += '<div style="font-size:10.5px; color:var(--accent-tx); line-height:1.6;">' + esc(histText) + '</div></div>';
     }
 
     // Website
@@ -11211,15 +11211,15 @@
         var prDesc = isFa ? (pr.engineering_desc_fa || "") : (pr.engineering_desc_en || "");
         h += '<details class="acc"' + (idx === 0 ? " open" : "") + ' style="background:linear-gradient(180deg, #0f1f33 0%, #090d16 100%); border:1px solid var(--line); border-radius:8px; overflow:hidden;">';
         h += '<summary style="padding:10px 12px; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; user-select:none; background:rgba(255,255,255,0.03);">';
-        h += '<div style="font-size:12px; font-weight:bold; color:#f2c649; flex:1; min-width:160px; line-height:1.45;">🛰 <bdi>' + esc(prName) + '</bdi></div>';
-        h += '<span style="color:#10b981; font-size:9.5px; font-weight:bold; background:rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.3); padding:2px 7px; border-radius:12px;"><bdi>' + esc(prSt) + '</bdi></span>';
-        h += '<span style="color:#8ba3c4; font-size:10px; opacity:0.8;">▼</span></summary>';
-        h += '<div style="padding:12px; border-top:1px solid rgba(255,255,255,0.08); background:rgba(4,10,18,0.7); color:#e7f0fb; font-size:10.5px; display:flex; flex-direction:column; gap:6px;">';
+        h += '<div style="font-size:12px; font-weight:bold; color:var(--gold-ink); flex:1; min-width:160px; line-height:1.45;">🛰 <bdi>' + esc(prName) + '</bdi></div>';
+        h += '<span style="color:var(--green); font-size:9.5px; font-weight:bold; background:rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.3); padding:2px 7px; border-radius:12px;"><bdi>' + esc(prSt) + '</bdi></span>';
+        h += '<span style="color:var(--muted); font-size:10px; opacity:0.8;">▼</span></summary>';
+        h += '<div style="padding:12px; border-top:1px solid rgba(255,255,255,0.08); background:rgba(4,10,18,0.7); color:var(--text); font-size:10.5px; display:flex; flex-direction:column; gap:6px;">';
         h += '<div style="display:grid; grid-template-columns:1fr 1fr; gap:6px;">';
-        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>' + (isFa ? "نوع محصول:" : "Type:") + '</b><br><bdi style="color:#f2c649;">' + esc(prType) + '</bdi></div>';
-        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>' + (isFa ? "کلاس / رده:" : "Class:") + '</b><br><bdi style="color:#f2c649;">' + esc(prClass) + '</bdi></div></div>';
-        if (prDesc) h += '<div style="background:rgba(15, 31, 51, 0.88); border:1px solid rgba(163,230,53,0.3); border-radius:6px; padding:8px 10px;"><b style="color:#a3e635;">🛠️ ' + (isFa ? "شرح مهندسی:" : "Engineering:") + '</b> <span style="color:#4ec9d8;">' + esc(prDesc) + '</span></div>';
-        h += '<div style="color:#4ec9d8; background:linear-gradient(90deg, rgba(78, 201, 216, 0.12) 0%, rgba(0, 125, 145, 0.06) 100%); border:1px solid rgba(78, 201, 216, 0.35); padding:8px 10px; border-radius:6px;">';
+        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>' + (isFa ? "نوع محصول:" : "Type:") + '</b><br><bdi style="color:var(--gold-ink);">' + esc(prType) + '</bdi></div>';
+        h += '<div style="background:rgba(0,0,0,0.3); padding:6px 8px; border-radius:4px; border:1px solid var(--line);"><b>' + (isFa ? "کلاس / رده:" : "Class:") + '</b><br><bdi style="color:var(--gold-ink);">' + esc(prClass) + '</bdi></div></div>';
+        if (prDesc) h += '<div style="background:rgba(15, 31, 51, 0.88); border:1px solid rgba(163,230,53,0.3); border-radius:6px; padding:8px 10px;"><b style="color:#a3e635;">🛠️ ' + (isFa ? "شرح مهندسی:" : "Engineering:") + '</b> <span style="color:var(--accent-tx);">' + esc(prDesc) + '</span></div>';
+        h += '<div style="color:var(--accent-tx); background:linear-gradient(90deg, rgba(78, 201, 216, 0.12) 0%, rgba(0, 125, 145, 0.06) 100%); border:1px solid rgba(78, 201, 216, 0.35); padding:8px 10px; border-radius:6px;">';
         h += '<div style="font-size:11px; font-weight:bold; color:#a3e635; margin-bottom:2px;">🎯 ' + (isFa ? "به‌کاررفته در:" : "Used on:") + '</div>';
         h += '<div style="font-size:10.5px;"><bdi>' + esc(prUsed) + '</bdi></div>';
         var cids = pr.customer_ids || [];
@@ -11241,7 +11241,7 @@
     var custs = isFa ? (o.customers_fa || []) : (o.customers_en || o.customers_fa || []);
     if (custs.length) {
       h += '<div style="background:var(--bg2); border:1px solid var(--line); border-radius:8px; padding:10px; margin-top:8px;">';
-      h += '<div style="font-size:11.5px; font-weight:bold; color:#10b981; margin-bottom:6px;">🤝 ' + (isFa ? "مشتریان اصلی:" : "Key Customers:") + '</div>';
+      h += '<div style="font-size:11.5px; font-weight:bold; color:var(--green); margin-bottom:6px;">🤝 ' + (isFa ? "مشتریان اصلی:" : "Key Customers:") + '</div>';
       h += '<div style="display:flex; gap:5px; flex-wrap:wrap;">';
       custs.forEach(function (cu) { h += '<span style="background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.25); padding:3px 9px; border-radius:10px; font-size:10px; color:var(--text);"><bdi>' + esc(cu) + '</bdi></span>'; });
       h += '</div></div>';
@@ -11268,7 +11268,7 @@
     var notable = isFa ? (o.notable_missions_fa || []) : (o.notable_missions_en || o.notable_missions_fa || []);
     if (notable.length) {
       h += '<div style="background:var(--bg2); border:1px solid var(--line); border-radius:8px; padding:10px; margin-top:8px;">';
-      h += '<div style="font-size:11.5px; font-weight:bold; color:#10b981; margin-bottom:6px;">🎯 ' + (isFa ? "پروژه‌های شاخص:" : "Notable Projects:") + '</div>';
+      h += '<div style="font-size:11.5px; font-weight:bold; color:var(--green); margin-bottom:6px;">🎯 ' + (isFa ? "پروژه‌های شاخص:" : "Notable Projects:") + '</div>';
       notable.forEach(function (m) { h += '<div style="background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.2); padding:6px; border-radius:4px; font-size:10.5px; color:var(--text); margin-bottom:4px;">🛰 ' + esc(m) + '</div>'; });
       h += '</div>';
     }

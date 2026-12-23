@@ -23,8 +23,8 @@
   (function () {
     var embedded = window.RASPEHR_PROFILE_EMBEDDED;
     var styles = embedded ? [
-      'assets/css/app.css?_t=20261220-icons-v2',
-      'assets/css/media-gallery.css?v=20261212-v256-gallery',
+      'assets/css/app.css?_t=20261223-v11',
+      'assets/css/media-gallery.css?v=20261223-v11',
       'assets/css/raspehr-profile-host.css?v=20261123-stage4',
       'assets/css/raspehr-country-dashboard.css?v=20261212-stageD-v258',
       'assets/css/raspehr-country-report-v258.css?v=20261212-stageD-v258',
@@ -32,18 +32,18 @@
       'assets/css/raspehr-relations.css?v=20261211-package-d-v190',
       'assets/css/raspehr-news.css?v=20261211-package-f-v210',
       'assets/css/raspehr-launch-operations-v214.css?v=20261211-v215',
-      'assets/css/raspehr-detail-tabs-v260.css?v=20261212-stageF-v260',
+      'assets/css/raspehr-detail-tabs-v260.css?v=20261223-v11',
       'assets/css/raspehr-dossier-analysis-v267.css?v=20261213-k3-v267',
       'assets/css/raspehr-ui-system-v262.css?v=20261212-stageH-v262'
     ] : [
       'assets/vendor/maplibre-gl.css?v=3',
-      'assets/css/app.css?_t=20261220-icons-v2',
-      'assets/css/raspehr-satellite-map-v268.css?v=20261213-k4-v268',
-      'assets/css/launch-mission-ui.css?v=20261127-ux-v23-launch-card-fix',
+      'assets/css/app.css?_t=20261223-v11',
+      'assets/css/raspehr-satellite-map-v268.css?v=20261223-v11',
+      'assets/css/launch-mission-ui.css?v=20261223-v11',
       'assets/css/upcoming-event-display.css?v=20261121-step7',
       'assets/css/raspehr-event-parity-v21.css?v=20261127-ux-v21',
       'assets/css/raspehr-landing-display-v25.css?v=20261128-landing-display-v25',
-      'assets/css/media-gallery.css?v=20261212-v256-gallery',
+      'assets/css/media-gallery.css?v=20261223-v11',
       'assets/css/raspehr-profile-host.css?v=20261123-stage4',
       'assets/css/raspehr-stage5-switch.css?v=20261127-ux-v21',
       'assets/css/raspehr-country-dashboard.css?v=20261212-stageD-v258',
@@ -57,10 +57,10 @@
       'assets/css/raspehr-comparison-insights-v266.css?v=20261213-k2-v266',
       'assets/css/raspehr-news.css?v=20261211-package-f-v210',
       'assets/css/raspehr-launch-operations-v214.css?v=20261211-v215',
-      'assets/css/raspehr-detail-tabs-v260.css?v=20261212-stageF-v260',
+      'assets/css/raspehr-detail-tabs-v260.css?v=20261223-v11',
       'assets/css/raspehr-dossier-analysis-v267.css?v=20261213-k3-v267',
       'assets/css/raspehr-usability-v212.css?v=20261211-v212',
-      'assets/css/raspehr-navigation-v254.css?v=20261220-icons-v3',
+      'assets/css/raspehr-navigation-v254.css?v=20261223-v11',
       'assets/css/raspehr-ui-system-v262.css?v=20261212-stageH-v262'
     ];
     if (!embedded) {
@@ -91,11 +91,12 @@
       if(firstProvider[2])document.write('<link rel="preconnect" href="'+firstProvider[2]+'" crossorigin>');
       document.write('<link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>');
       document.write('<link rel="preload" as="script" href="assets/vendor/maplibre-gl.js?v=3">');
-      document.write('<link rel="preload" as="script" href="assets/js/app.js?_t=20261223-fixes-v9">');
+      document.write('<link rel="preload" as="script" href="assets/js/app.js?_t=20261223-ui-v11">');
       document.write('<link rel="preload" as="image" href="assets/brand/espash-full.png">');
     }
     styles.push('assets/css/raspehr-verified-tabs-overflow-step8.css?v=20261214-step8-v1');
-    styles.push('assets/css/keyban-contrast-v1.css?v=20261223-contrast-v1');
+    styles.push('assets/css/keyban-contrast-v1.css?v=20261223-contrast-v3');
+    styles.push('assets/css/keyban-ui-fixes-v1.css?v=20261223-ui-v6');
     // On the main map (never inside the dossier iframe, where these same files style
     // content shown immediately) a chunk of these stylesheets only style panels the user
     // opens later: dossier tabs/analysis/provenance/relations/news, the country profile,
@@ -125,7 +126,7 @@
       'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
       'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',
       'assets/js/raspehr-launch-operations-v216-data.js?v=20261211-v216',
-      'assets/js/app.js?_t=20261223-fixes-v9',
+      'assets/js/app.js?_t=20261223-ui-v11',
       'assets/js/raspehr-dossier-analysis-v267.js?v=20261213-k3-v267',
       'assets/js/raspehr-country-dashboard.js?v=20261212-stageD-v258',
       'assets/js/raspehr-country-report-v258.js?v=20261212-stageD-v258',
@@ -140,7 +141,7 @@
       'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
       'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',
       'assets/js/raspehr-launch-operations-v216-data.js?v=20261211-v216',
-      'assets/js/app.js?_t=20261223-fixes-v9',
+      'assets/js/app.js?_t=20261223-ui-v11',
       'assets/js/raspehr-satellite-config.js?v=20261220-sat-v5',
       'assets/js/raspehr-satellite-map-v268.js?v=20261220-sat-v5',
       'assets/js/raspehr-dossier-analysis-v267.js?v=20261213-k3-v267',
@@ -154,8 +155,8 @@
       'assets/js/upcoming-event-display.js?v=20261121-step7',
       'assets/js/upcoming-launch-browser.js?v=20261212-stageG',
       'assets/js/upcoming-landing-browser.js?v=20261220-icons-v1',
-      'assets/js/mission-bank-c-v180.js?v=20261211-ui-v212',
-      'assets/js/raspehr-relations.js?v=20261211-ui-v212',
+      'assets/js/mission-bank-c-v180.js?v=20261211-ui-v612',
+      'assets/js/raspehr-relations.js?v=20261211-ui-v612',
       'assets/js/raspehr-infrastructure-bank-v230.js?v=20261211-p3d-v233',
       'assets/js/raspehr-industrial-search-v240.js?v=20261212-reconciled-C',
       'assets/js/raspehr-comparison-insights-v266.js?v=20261213-k2-v266',

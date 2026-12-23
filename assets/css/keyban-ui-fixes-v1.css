@@ -1,0 +1,65 @@
+/* Keyban UI fixes v1 (step 2): overlaps, touch targets, mobile ticker. Loaded after keyban-contrast-v1.css. */
+
+/* B2: the coordinate readout sat on top of the MapLibre scale bar (both bottom-left). Scale bar is <=100px wide. */
+.coords{left:124px}
+
+/* B1: the "local map / retry" notice covered the OpenStreetMap attribution on phones. Lift it one row above. */
+@media (max-width:820px){
+  #keybanBasemapRecovery{bottom:calc(var(--keyban-control-bottom,76px) + 44px);max-width:calc(100% - 70px)}
+}
+
+/* B6: touch targets of at least 44px on phones */
+@media (max-width:700px){
+  #sideClose{min-width:44px;min-height:44px}
+  #layerPanelToggle{min-height:44px}
+  #langBtn,#themeBtn{min-width:44px;min-height:44px}
+}
+
+/* B4: the next-launch bar truncated the rocket name and the countdown on phones. Drop the provider and
+   separator, give the name the room, never shrink the countdown. */
+@media (max-width:600px){
+  .lnch-bar{gap:6px;padding:0 10px}
+  .lnch-bar .lnch-prov,.lnch-bar .lnch-sep{display:none}
+  .lnch-bar .lnch-name{max-width:none;flex:1 1 auto}
+  .lnch-bar .lnch-cd{flex:0 0 auto;margin-inline-start:0}
+}
+
+/* B7: text below 11px. Search-result subtitles (the bulk of the 209), bottom-nav labels, layer-panel counters,
+   attribution and recovery metadata. Persian script needs at least 11px to stay legible. */
+.res .t span{font-size:11px}
+.sat-crest .crest-txt small,.country-profile-location,.country-profile-links a,.country-profile-actions .btn,
+.recovery-heading .d-kicker,.recovery-tags span,.recovery-summary span,.recovery-hero-credit,.recovery-hero-credit .recovery-source-link,
+.recovery-facts dt,.recovery-footer,.recovery-vehicle,.recovery-outcome,.recovery-evidence-meta dd{font-size:11px}
+.maplibregl-ctrl-attrib{font-size:11px}
+@media (max-width:700px){
+  .rsnav-mobile-item small{font-size:11px}
+  #layerPanelToggle .lb,#layerPanelToggle .n{font-size:11px}
+  .country-profile-tabs .country-profile-tab{font-size:11px}
+}
+
+/* Placeholders: one rule so every search box and form field reads at the same strength in both themes */
+input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
+
+/* Mission bank: the advanced-filter panel stayed dark navy in the light theme with light-theme (dark) labels on it. */
+html[data-theme="light"] .rsmb-dialog .rsmb-advanced{background:#f4f8f9;border-color:var(--line)}
+html[data-theme="light"] .rsmb-dialog .rsmb-advanced summary{color:#006b7d}
+
+/* Disabled-looking controls that are really active: keep the label readable on the teal fill / dark chip */
+#rsc-compare:not(:disabled){color:#fff}
+
+/* B3: 3D button. Desktop keeps the right-hand tool column; on phones it sits clear of the layer-panel toggle
+   (which grew to a 44px touch target) instead of touching it. */
+@media (max-width:700px){
+  .raspehr-stage5-dock{top:128px!important}
+}
+@media (min-width:701px){
+  .raspehr-stage5-dock #raspehrStage5Toggle .rs3d-dock-label{font-size:11px}
+}
+.site-guide-task-arrow{opacity:1}
+
+/* B4 (landing bar): on phones the date was cut to "ساع…". The countdown already says when; give the name the room
+   and keep the full date in the dossier. */
+@media (max-width:600px){
+  .land-bar .land-date{display:none}
+  .land-bar .land-name{max-width:none;flex:1 1 auto}
+}

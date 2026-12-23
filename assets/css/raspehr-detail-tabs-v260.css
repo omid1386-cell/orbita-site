@@ -44,7 +44,7 @@
 .detail-panel .site-tabs:not(.country-profile-tabs) > .orbita-media-tab.active,
 .detail-panel .recovery-tabs > .orbita-media-tab[aria-selected="true"] {
   border-bottom-color: var(--accent);
-  color: var(--accent);
+  color:var(--accent-tx);
 }
 @media (max-width: 899px) {
   .detail-panel .site-tabs:not(.country-profile-tabs) > .orbita-media-tab,

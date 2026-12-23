@@ -211,3 +211,9 @@ html[data-theme="light"] #rsif-dialog a{color:#006b7d!important}
 html:not(.raspehr-profile-host) #detail .rs-dossier-controls::before{
   content:"";position:absolute;left:-1px;right:-1px;bottom:100%;height:18px;
   background:var(--panel-solid,var(--panel,#102436));pointer-events:none}
+
+/* ---- v2: app.js text colours are now theme tokens (var(--accent-tx) etc.).
+   Dark "island" cards keep the navy-theme token values so text stays readable on their dark fill. ---- */
+html[data-theme="light"] #detail :is([style*="rgba(21, 38, 58"],[style*="#15263a"],[style*="#123b3d"],[style*="rgba(4,10,18,0.7)"],[style*="rgba(15, 31, 51"],[style*="#0f1f33 0%"],details.acc),
+html[data-theme="light"] #detail :is([style*="rgba(21, 38, 58"],[style*="#15263a"],[style*="#123b3d"],[style*="rgba(4,10,18,0.7)"],[style*="rgba(15, 31, 51"],[style*="#0f1f33 0%"],details.acc) *{
+  --accent-tx:#4ec9d8;--gold-ink:#f2c649;--amber:#f5a524;--green:#34d399;--text:#e7f0fb;--muted:#8ba3c4;--row:#0f1f31;--row2:#132639;--line:rgba(126,180,235,.16)}
