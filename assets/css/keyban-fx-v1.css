@@ -1,0 +1,49 @@
+/* KEYBAN interaction polish (v1): subtle, professional press / hover / focus feedback.
+   Uses the individual `scale`/`translate` properties so existing `transform` rules (map markers,
+   centred bubbles, drawers) are never overridden. :where() keeps specificity at zero, so any
+   component that styles itself explicitly still wins. */
+:where(button,[role="button"],summary,.tab,.rsnav-item,.atlas-globe-tool,a.btn,input[type="button"],input[type="submit"],label.kb-fx){
+  -webkit-tap-highlight-color:transparent;
+  transition:scale .14s cubic-bezier(.2,.7,.2,1),translate .18s cubic-bezier(.2,.7,.2,1),filter .18s ease,background-color .18s ease,border-color .18s ease,color .18s ease,box-shadow .2s ease;
+}
+@media (hover:hover) and (pointer:fine){
+  :where(button,[role="button"],.tab,.rsnav-item,.atlas-globe-tool,a.btn):not(:disabled):not([aria-disabled="true"]):hover{
+    translate:0 -1px;filter:brightness(1.09) saturate(1.04);
+  }
+}
+:where(button,[role="button"],summary,.tab,.rsnav-item,.atlas-globe-tool,a.btn):not(:disabled):not([aria-disabled="true"]):active{
+  scale:.965;translate:0 0;filter:brightness(.96);transition-duration:.06s;
+}
+/* press ring: an expanding outline pulse added by keyban-fx-v1.js for ~0.5s */
+.kb-press-ring{animation:kbPressRing .55s cubic-bezier(.2,.7,.2,1) 1}
+@keyframes kbPressRing{
+  0%{outline:2px solid color-mix(in srgb,var(--accent,#2fd4a7) 70%,transparent);outline-offset:0}
+  100%{outline:2px solid transparent;outline-offset:8px}
+}
+.kb-press-ring.cluster-bubble{animation-name:kbPressRingBubble}
+@keyframes kbPressRingBubble{
+  0%{outline:2px solid #f3d18999;outline-offset:0}
+  100%{outline:2px solid transparent;outline-offset:9px}
+}
+/* keyboard focus: clear, consistent, brand-coloured */
+:where(button,[role="button"],a,summary,input,select,textarea,.tab,.rsnav-item):focus-visible{
+  outline:2px solid var(--accent,#2fd4a7);outline-offset:2px;
+  box-shadow:0 0 0 5px color-mix(in srgb,var(--accent,#2fd4a7) 22%,transparent);
+}
+/* selected / toggled controls get a soft lift of their own */
+:where(button,[role="button"],.tab,.rsnav-item)[aria-pressed="true"],:where(.tab,.rsnav-item).active,:where(.tab,.rsnav-item)[aria-selected="true"]{
+  box-shadow:0 0 0 1px color-mix(in srgb,var(--accent,#2fd4a7) 45%,transparent),0 4px 14px color-mix(in srgb,var(--accent,#2fd4a7) 18%,transparent);
+}
+/* panels, dialogs and sheets ease in instead of popping */
+@keyframes kbDialogIn{from{opacity:0;translate:0 10px;scale:.985}to{opacity:1;translate:0 0;scale:1}}
+dialog[open]:not(.kb-no-fx){animation:kbDialogIn .26s cubic-bezier(.2,.7,.2,1) both}
+dialog[open]::backdrop{animation:kbFadeBackdrop .26s ease both}
+@keyframes kbFadeBackdrop{from{opacity:0}to{opacity:1}}
+:where(details)>summary~*{animation:kbDetailsIn .24s ease both}
+@keyframes kbDetailsIn{from{opacity:0;translate:0 -4px}to{opacity:1;translate:0 0}}
+@media (prefers-reduced-motion:reduce){
+  :where(button,[role="button"],summary,.tab,.rsnav-item,.atlas-globe-tool,a.btn){transition:none!important}
+  .kb-press-ring,dialog[open],dialog[open]::backdrop,:where(details)>summary~*{animation:none!important}
+  :where(button,[role="button"],summary,.tab,.rsnav-item,.atlas-globe-tool,a.btn):active{scale:1!important}
+  :where(button,[role="button"],.tab,.rsnav-item,.atlas-globe-tool,a.btn):hover{translate:none!important}
+}
