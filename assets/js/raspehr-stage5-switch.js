@@ -6,7 +6,7 @@
  const overlay=root.getElementById('raspehr3dOverlay'),frame=root.getElementById('raspehrStage5Frame'),status=root.getElementById('raspehrStage5Status');
  if(!button||!overlay||!frame)return;
  const origin=global.location.origin;let loaded=false,ready=false,active=false,revision=0,pendingTimer=0;
- const FRAME_URL='raspehr-3d/index.html?raspehr_3d_embedded=1&v=20261223-v23';
+ const FRAME_URL='raspehr-3d/index.html?raspehr_3d_embedded=1&v=20261224-v24';
  // Warm the HTTP cache with the globe's own scripts/styles/data so the first open is not
  // 50 sequential requests over a slow route. Low priority, once, never on data-saver/2G.
  let warmed=false;
@@ -44,7 +44,23 @@
  }
  syncDossierVisibility();
  function note(message){status.textContent=message||'';status.hidden=!message;}
- function toggleVisual(on){active=on;overlay.hidden=!on;root.body.classList.toggle('raspehr-stage5-active',on);
+ // v24: 2D <-> 3D is a short "portal": the globe opens as a circle growing from the 3D button
+ // and closes back into it, instead of an instant swap. Reduced-motion users get the instant swap.
+ let portalTimer=0;
+ function portal(on){
+  global.clearTimeout(portalTimer);
+  overlay.classList.remove('kb-portal-in','kb-portal-out');
+  const reduced=global.matchMedia&&global.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduced){overlay.hidden=!on;return;}
+  const r=button.getBoundingClientRect(),o=(overlay.hidden?(overlay.parentElement||root.body):overlay).getBoundingClientRect();
+  const x=r.width?r.left+r.width/2-o.left:o.width/2,y=r.height?r.top+r.height/2-o.top:o.height/2;
+  overlay.style.setProperty('--kb-portal-x',Math.round(x)+'px');overlay.style.setProperty('--kb-portal-y',Math.round(y)+'px');
+  if(on){overlay.hidden=false;void overlay.offsetWidth;overlay.classList.add('kb-portal-in');
+   portalTimer=global.setTimeout(()=>overlay.classList.remove('kb-portal-in'),620);}
+  else if(!overlay.hidden){overlay.classList.add('kb-portal-out');
+   portalTimer=global.setTimeout(()=>{overlay.classList.remove('kb-portal-out');if(!active)overlay.hidden=true;},460);}
+ }
+ function toggleVisual(on){active=on;portal(on);root.body.classList.toggle('raspehr-stage5-active',on);
   // The parent button only enters 3D. The globe toolbar owns the sole return
   // control, so there are never two competing return buttons.
   button.setAttribute('aria-pressed',String(on));

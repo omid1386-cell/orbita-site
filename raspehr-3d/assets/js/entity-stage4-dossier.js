@@ -118,7 +118,7 @@
  }
  function cancelWarm(){clearWarmTimer();++warmToken;}
  function openRequest(request,title){
-   cancelWarm();previousFocus=document.activeElement;
+   cancelLeave();cancelWarm();previousFocus=document.activeElement;
    const requestId=++sequence;
    const needsRecord=request.kind==='company'||request.kind==='site'||request.kind==='recovery';
    pending={...request,requestId,record:null,recordResolved:!needsRecord,sent:false};
@@ -153,7 +153,19 @@
    if(!selected){cancelWarm();return;}
    warmSelection(selected);
  }
+ // v24: the dossier eases out instead of vanishing.
+ let leaveTimer=0;
+ function cancelLeave(){if(leaveTimer){clearTimeout(leaveTimer);leaveTimer=0;overlay.classList.remove('kb-leaving');}}
  function hide(){
+   if(leaveTimer)return;
+   if(!overlay.hidden&&!overlay.classList.contains('stage4-dossier-prewarm')&&!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)){
+     overlay.classList.add('kb-leaving');
+     leaveTimer=setTimeout(()=>{leaveTimer=0;overlay.classList.remove('kb-leaving');hideNow();},210);
+     return;
+   }
+   hideNow();
+ }
+ function hideNow(){
    cancelWarm();overlay.hidden=true;overlay.classList.remove('stage4-dossier-prewarm');overlay.removeAttribute('aria-hidden');overlay.inert=false;
    overlay.removeAttribute('aria-busy');document.body.classList.remove('stage4-profile-open');pending=null;
    if(previousFocus&&previousFocus.isConnected)previousFocus.focus({preventScroll:true});

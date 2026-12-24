@@ -175,3 +175,27 @@ html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel #selectedLocat
 html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel #selectedLocationProfile :is(span,strong,small,b){
   color:white!important;
 }
+
+/* v24 — light theme: the place card's dark legacy surfaces (position status, "more actions", external
+   maps, technical details, layer count) kept their navy background while the text turned dark. */
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel :is(
+  .atlas-position-status,.atlas-place-utility-details,.atlas-external-maps,.atlas-place-details,
+  .atlas-layer-count,.selected-location-card details,.atlas-external-maps-unavailable){
+  background:#f4f7fc!important;border-color:var(--kb-line)!important;color:var(--kb-text)!important;box-shadow:none!important;
+}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel :is(.atlas-place-utility-details,.atlas-external-maps,.atlas-place-details,.selected-location-card details)>summary{
+  color:var(--kb-text)!important;background:transparent!important;
+}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel :is(.atlas-place-utility-details,.atlas-external-maps,.atlas-place-details,.selected-location-card details)>summary::after{color:#725709!important}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel :is(.atlas-position-note,.atlas-external-maps>summary span>small,.atlas-external-maps-info,.atlas-external-maps-unavailable,.atlas-layer-count){color:#4f6077!important}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel .atlas-position-label{color:#16613f!important;background:#e3f3ea!important;border-color:#9fd1b7!important}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel .atlas-position-label.is-approximate{color:#7a4a0a!important;background:#fbf0dc!important;border-color:#e2c088!important}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel .atlas-external-maps-icon{color:#725709!important;background:#f6ecd2!important}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel .atlas-external-maps-precision{color:#5c4407!important;background:#fbf3e2!important;border-color:#c99a3a!important}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel .atlas-external-maps-status{color:#725709!important}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel .atlas-external-maps-link{color:#5c4407!important;background:#fff!important;border-color:#d8c08a!important}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel .atlas-external-maps-link--satellite{color:#0b5a78!important;background:#e8f3f8!important;border-color:#9cc7da!important}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel .atlas-external-maps-link:hover{border-color:#007d91!important}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel :is(.selected-location-meta,.selected-location-meta span,#selectedLocationCoordinates,#selectedLocationPrecision,#selectedLocationFacilityAttribution,#selectedLocationFacilityAttribution span,#entityResultCount){color:#3f5068!important;opacity:1!important}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel a:not(.atlas-external-maps-link){color:#006676!important}
+html[data-keyban-ui][data-keyban-theme="light"] body .stage-panel .atlas-section .entity-summary{background:#f4f7fc!important;border-color:var(--kb-line)!important;color:#3f5068!important}

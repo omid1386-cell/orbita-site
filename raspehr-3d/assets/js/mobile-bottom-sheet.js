@@ -78,7 +78,18 @@
    $('mobileDossierHandle').setAttribute('aria-expanded',String(state.dossierSnap!=='collapsed'));
    return state.dossierSnap;
  }
+ // v24: on desktop the side panel slides out before the globe takes its space.
+ let collapseTimer=0;
  function setDesktopCollapsed(collapsed){
+   global.clearTimeout(collapseTimer);document.body.classList.remove('kb-panel-out');
+   if(collapsed&&!state.enabled&&!state.desktopCollapsed&&!(global.matchMedia&&global.matchMedia('(prefers-reduced-motion: reduce)').matches)){
+     document.body.classList.add('kb-panel-out');
+     collapseTimer=global.setTimeout(()=>{document.body.classList.remove('kb-panel-out');applyDesktopCollapsed(true);},230);
+     return;
+   }
+   applyDesktopCollapsed(collapsed);
+ }
+ function applyDesktopCollapsed(collapsed){
    state.desktopCollapsed=!!collapsed;
    if(!state.enabled){
      document.body.classList.toggle('atlas-desktop-collapsed',state.desktopCollapsed);
@@ -263,5 +274,16 @@
  activate(media.matches);
  setSnap(state.snap);
  syncVisualViewport();
+ // v24: a new place replays the card's entrance instead of swapping its text in place.
+ (function(){
+   const title=document.getElementById('selectedLocationTitle');
+   const card=title&&title.closest('.selected-location-card');
+   if(!title||!card||typeof MutationObserver==='undefined')return;
+   let last=title.textContent;
+   new MutationObserver(()=>{
+     const now=title.textContent;if(!now||now===last)return;last=now;
+     card.classList.remove('kb-card-swap');void card.offsetWidth;card.classList.add('kb-card-swap');
+   }).observe(title,{childList:true,characterData:true,subtree:true});
+ })();
  global.RaspehrMobileSheet={setSnap,setTab,setDossierSnap,setSection,setDesktopCollapsed,revealPlace,getState:()=>({...state})};
 })(window);

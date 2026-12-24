@@ -23,3 +23,24 @@
 @media (orientation:landscape) and (max-height:520px){
   .globe-panel .rs-tour-hud{top:62px;width:min(335px,calc(100% - 120px))}
 }
+
+/* v24 — motion: panels, sections, the place card and the dossier ease in and out.
+   Only opacity and the independent `translate`/`scale` properties are animated, so the
+   mobile sheet's own transform-based snapping is never touched. */
+@media (prefers-reduced-motion:no-preference){
+  body:not(.mobile-sheet-ready) .stage-panel{animation:kb3PanelIn .34s cubic-bezier(.2,.75,.25,1) both}
+  body.kb-panel-out:not(.mobile-sheet-ready) .stage-panel{animation:kb3PanelOut .23s cubic-bezier(.5,0,.75,0) both;pointer-events:none}
+  body.atlas-desktop-collapsed .atlas-panel-reopen{animation:kb3Pop .3s cubic-bezier(.2,.75,.25,1) both}
+  .stage-panel .atlas-section{animation:kb3SecIn .3s cubic-bezier(.2,.75,.25,1) both}
+  .stage-panel .selected-location-card.kb-card-swap{animation:kb3CardSwap .34s cubic-bezier(.2,.75,.25,1) both}
+  .stage-panel details[open]>:not(summary){animation:kb3SecIn .24s ease both}
+  .stage4-dossier-overlay:not([hidden]):not(.stage4-dossier-prewarm){animation:kb3DosIn .32s cubic-bezier(.2,.75,.25,1) both}
+  .stage4-dossier-overlay.kb-leaving{animation:kb3DosOut .21s cubic-bezier(.5,0,.75,0) both;pointer-events:none}
+}
+@keyframes kb3PanelIn{from{opacity:0;translate:26px 0}to{opacity:1;translate:0 0}}
+@keyframes kb3PanelOut{from{opacity:1;translate:0 0}to{opacity:0;translate:34px 0}}
+@keyframes kb3Pop{from{opacity:0;scale:.85}to{opacity:1;scale:1}}
+@keyframes kb3SecIn{from{opacity:0;translate:0 8px}to{opacity:1;translate:0 0}}
+@keyframes kb3CardSwap{0%{opacity:.25;translate:0 10px}100%{opacity:1;translate:0 0}}
+@keyframes kb3DosIn{from{opacity:0;translate:0 16px;scale:.985}to{opacity:1;translate:0 0;scale:1}}
+@keyframes kb3DosOut{from{opacity:1;translate:0 0;scale:1}to{opacity:0;translate:0 14px;scale:.985}}

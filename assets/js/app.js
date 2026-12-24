@@ -433,9 +433,11 @@
   /* ================= professional SVG markers ================= */
   /* ================= map marker badges =================
      One family for all 14 layers: a small round badge (deep category colour, gold ring), a solid white
-     pictogram and a gold detail. Artwork is 32x32 on a 48-unit grid and is anchored at its centre. */
+     pictogram and a gold detail. Artwork is a 32x40 teardrop anchored at its point. */
   var C = { launch: "#007d91", propulsion: "#b4461b", satmaker: "#1556b0", components: "#34495f", payloads: "#6a2fa0", ground_services: "#006e5a", inspace_services: "#0b6c94", agency: "#8a5a00", university_space: "#2b3688", site: "#b3243b", recovery: "#2e6b2a", test_facility: "#8a3a1c", ground_station: "#9c2560", mission_control: "#12633f", siteOff: "#566173", siteWip: "#0b6c94", sitePlanned: "#8a5a00" };
   var BADGE_GOLD = "#ffc93c";
+  // Teardrop: round head (glyph area) with a short point that sits exactly on the coordinates.
+  var BADGE_DROP = "M16 39C13.6 35.6 1.6 26.4 1.6 15.5A14.4 14.4 0 1 1 30.4 15.5C30.4 26.4 18.4 35.6 16 39Z";
   // [pictogram, gold detail]; class "k" = cut-out in the badge colour, "s"/"sw"/"kw" = stroked parts
   var BADGE_ART = {
     launch: ['<g transform="scale(1.32 1)"><path d="M-3.400-5C-3.400-10.500-1.800-13.500 0-15.500C1.800-13.500 3.400-10.500 3.400-5V-3.500L2.700-2.500V8H-2.700V-2.500L-3.400-3.500Z"/><path class="k" d="M-2.700 0H2.700V1.400H-2.700Z"/><path d="M-2.700-1H-5.400V1H-2.700ZM2.700-1H5.400V1H2.700ZM-2.700 4L-5.400 9H-2.700ZM2.700 4L5.400 9H2.700ZM-2 8.500H2L2.500 10.500H-2.500Z"/><path d="M-1.600 11.500H1.600L0 16Z"/></g>',
@@ -475,9 +477,10 @@
       .replace(/class="sw"/g, 'style="fill:none;stroke:#fff;stroke-width:3;stroke-linejoin:round"')
       .replace(/class="s"/g, 'style="fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round"')
       .replace(/class="k"/g, 'style="fill:' + color + '"');
-    return '<svg width="32" height="32" viewBox="-24 -24 48 48" aria-hidden="true">' +
-      '<circle r="21.5" fill="' + color + '" stroke="' + BADGE_GOLD + '" stroke-width="2.7"' + (dashed ? ' stroke-dasharray="6 4.2"' : '') + '/>' +
-      '<g fill="#fff">' + glyph + '</g><g fill="' + BADGE_GOLD + '">' + art[1] + '</g></svg>';
+    return '<svg width="32" height="40" viewBox="0 0 32 40" aria-hidden="true">' +
+      '<path d="' + BADGE_DROP + '" fill="' + color + '" stroke="' + BADGE_GOLD + '" stroke-width="1.9" stroke-linejoin="round"' + (dashed ? ' stroke-dasharray="4.2 2.8"' : '') + '/>' +
+      '<path d="M16 3.6A11.9 11.9 0 0 1 27.4 12" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="1.3" stroke-linecap="round"/>' +
+      '<g transform="translate(16 15.4) scale(.66)"><g fill="#fff">' + glyph + '</g><g fill="' + BADGE_GOLD + '">' + art[1] + '</g></g></svg>';
   }
   function siteBadge(status) {
     var off = status === "inactive" || status === "dormant" || status === "unknown";
@@ -1154,11 +1157,11 @@
   function guideIconMarkup(name) {
     var categoryNames = LAYER_CATEGORIES.map(function (item) { return item.k; });
     if (categoryNames.indexOf(name) > -1) {
-      return iconFor(name, "active").replace(/width="32"/, 'width="24"').replace(/height="32"/, 'height="24"');
+      return iconFor(name, "active").replace(/width="32"/, 'width="24"').replace(/height="40"/, 'height="30"');
     }
     if (name === "companies") {
       return '<span class="site-guide-icon-pack">' + ["launch", "components", "ground_station", "mission_control"].map(function (key) {
-        return '<span>' + iconFor(key, "active").replace(/width="32"/, 'width="16"').replace(/height="32"/, 'height="16"') + '</span>';
+        return '<span>' + iconFor(key, "active").replace(/width="32"/, 'width="16"').replace(/height="40"/, 'height="20"') + '</span>';
       }).join("") + '</span>';
     }
     return guideSvg(name);
@@ -1173,7 +1176,7 @@
       }
       var detail = (GUIDE_CATEGORY_HELP[category.k] || {})[LANG] || (GUIDE_CATEGORY_HELP[category.k] || {}).en;
       if (!detail) return;
-      var icon = iconFor(category.k, "active").replace(/width="3\d"/, 'width="24"').replace(/height="32"/, 'height="24"');
+      var icon = iconFor(category.k, "active").replace(/width="3\d"/, 'width="24"').replace(/height="40"/, 'height="30"');
       pieces.push('<details class="site-guide-category-card" data-guide-category="' + esc(category.k) + '">' +
         '<summary><span class="site-guide-category-marker" aria-hidden="true">' + icon + '</span>' +
         '<span class="site-guide-category-heading"><strong>' + esc(layerName(category.k, false)) + '</strong>' +
@@ -1188,7 +1191,7 @@
 
   function guideCategoryPreview(keys) {
     return '<div class="site-guide-preview-categories">' + keys.map(function (key) {
-      var icon = iconFor(key, "active").replace(/width="32"/, 'width="18"').replace(/height="32"/, 'height="18"');
+      var icon = iconFor(key, "active").replace(/width="32"/, 'width="18"').replace(/height="40"/, 'height="22"');
       return '<span class="site-guide-preview-chip"><span class="site-guide-preview-marker">' + icon + '</span><span>' + esc(layerName(key, false)) + '</span></span>';
     }).join("") + '</div>';
   }
@@ -3508,15 +3511,33 @@
         zoomCityLabels();
       });
     });
-    var rafMove = null;
-    map.on("move", function () {
-      if (rafMove) return;
-      rafMove = requestAnimationFrame(function () {
-        rafMove = null;
-        var c = map.getCenter(), el = $("#coords");
-        var next = c.lat.toFixed(2) + ", " + c.lng.toFixed(2) + " · z" + map.getZoom().toFixed(1);
-        if (el && el.textContent !== next) el.textContent = next;
-      });
+    // Coordinates readout: the point under the mouse on desktop (map centre when the pointer is
+    // outside the map), the tapped point for a few seconds on touch screens.
+    var rafMove = null, cursorLngLat = null, tapLngLat = null, tapCoordTimer = 0;
+    function coordPart(v, pos, neg) { return Math.abs(v).toFixed(4) + "°" + (v >= 0 ? pos : neg); }
+    function paintCoords() {
+      rafMove = null;
+      var el = $("#coords");
+      if (!el) return;
+      var ll = tapLngLat || cursorLngLat || map.getCenter();
+      var lng = ((ll.lng + 540) % 360) - 180;
+      var next = coordPart(ll.lat, "N", "S") + "  " + coordPart(lng, "E", "W") + " · z" + map.getZoom().toFixed(1);
+      if (el.textContent !== next) el.textContent = next;
+      el.classList.toggle("is-cursor", !!(cursorLngLat || tapLngLat));
+      el.classList.toggle("is-tap", !!tapLngLat);
+    }
+    function scheduleCoords() { if (!rafMove) rafMove = requestAnimationFrame(paintCoords); }
+    $("#coords") && $("#coords").setAttribute("dir", "ltr");
+    map.on("move", scheduleCoords);
+    map.on("mousemove", function (e) { if (e && e.lngLat) { cursorLngLat = e.lngLat; scheduleCoords(); } });
+    map.getCanvasContainer().addEventListener("mouseleave", function () { cursorLngLat = null; scheduleCoords(); });
+    map.on("click", function (e) {
+      var oe = e && e.originalEvent;
+      var touch = (oe && oe.pointerType === "touch") || (window.matchMedia && window.matchMedia("(hover: none)").matches);
+      if (!touch || !e.lngLat) return;
+      tapLngLat = e.lngLat; scheduleCoords();
+      clearTimeout(tapCoordTimer);
+      tapCoordTimer = setTimeout(function () { tapLngLat = null; scheduleCoords(); }, 4500);
     });
     var tileErrorBurst = 0, tileErrorLastAt = 0, tileErrorGeneration = -1;
     map.on("error", function (e) {
@@ -3749,7 +3770,7 @@
         '<span class="layer-group-count">' + fmtNum(members.filter(function (item) { return filters[item.k]; }).length) + '/' + fmtNum(members.length) + '</span></div>';
       visible.forEach(function (item) {
         var count = categoryRecordCount(item.k), active = !!filters[item.k];
-        var icon = iconFor(item.k, "active").replace(/width="3\d"/, 'width="20"').replace(/height="32"/, 'height="20"');
+        var icon = iconFor(item.k, "active").replace(/width="3\d"/, 'width="20"').replace(/height="40"/, 'height="25"');
         html += '<label class="layer-item' + (active ? ' selected' : '') + '" data-cat="' + item.k + '" aria-busy="' +
           String(layerCategoryState(item.k) === "loading") + '">' +
           '<input type="checkbox" data-layer="' + item.k + '"' + (active ? ' checked' : '') +
@@ -3911,20 +3932,41 @@
       pts.forEach(function (p, i) { if (!used[i]) shared.push({ pts: [p] }); });
       return shared;
     }
-    var cell = z < 2.5 ? 30 : z < 3.5 ? 24 : 18;                            // screen pixels
-    // Bins are anchored to the world (Web-Mercator pixels at a half-step quantised zoom), not to
-    // the current screen: grouping no longer shifts with pan/zoom jitter, so markers stop hopping
-    // between clusters on every zoom-out and only regroup when the quantised zoom changes.
+    // v24: merge only markers that would really overlap. A world-anchored greedy pass (seeds in a
+    // fixed west-to-east order at a half-step quantised zoom) replaces the square grid, which also
+    // merged far-apart markers in one cell and kept touching markers apart across a cell edge.
+    // Fewer, tighter groups mean fewer markers change when the zoom-out settles.
+    var radius = z < 2.5 ? 18 : z < 3.5 ? 15 : 13;                          // screen pixels
     var worldSize = 512 * Math.pow(2, Math.floor(z * 2) / 2);
-    var bins = {}, order = [];
+    var items = [];
     pts.forEach(function (p) {
       var lon = Number(p.o.lon), lat = Math.max(-85.0511, Math.min(85.0511, Number(p.o.lat)));
       if (!isFinite(lon) || !isFinite(lat)) return;
-      var wx = (lon + 180) / 360 * worldSize;
-      var wy = (0.5 - Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360)) / (2 * Math.PI)) * worldSize;
-      var key = Math.floor(wx / cell) + "|" + Math.floor(wy / cell);
-      if (!bins[key]) { bins[key] = { pts: [] }; order.push(bins[key]); }
-      bins[key].pts.push(p);
+      items.push({ p: p, x: (lon + 180) / 360 * worldSize,
+        y: (0.5 - Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360)) / (2 * Math.PI)) * worldSize, used: false });
+    });
+    items.sort(function (a, b) { return a.x - b.x || a.y - b.y; });
+    var buckets = Object.create(null);
+    items.forEach(function (it) {
+      var k = Math.floor(it.x / radius) + "|" + Math.floor(it.y / radius);
+      (buckets[k] || (buckets[k] = [])).push(it);
+    });
+    var r2 = radius * radius, order = [];
+    items.forEach(function (seed) {
+      if (seed.used) return;
+      seed.used = true;
+      var group = { pts: [seed.p] }, bx = Math.floor(seed.x / radius), by = Math.floor(seed.y / radius);
+      for (var gx = bx - 1; gx <= bx + 1; gx++) for (var gy = by - 1; gy <= by + 1; gy++) {
+        var list = buckets[gx + "|" + gy];
+        if (!list) continue;
+        for (var i = 0; i < list.length; i++) {
+          var it = list[i];
+          if (it.used) continue;
+          var dx = it.x - seed.x, dy = it.y - seed.y;
+          if (dx * dx + dy * dy <= r2) { it.used = true; group.pts.push(it.p); }
+        }
+      }
+      order.push(group);
     });
     return order;
   }
@@ -3998,9 +4040,9 @@
     "orbita-delfi-space-lab": { id: "orbita-personal-orbita-delfi-space-lab", code: "DF", scope: "university_space" }
   };
   function svgVerifiedEntityPin(spec) {
-    return '<svg width="32" height="32" viewBox="-24 -24 48 48" xmlns="http://www.w3.org/2000/svg">' +
-      '<circle r="21.5" fill="' + C[spec.scope] + '" stroke="' + BADGE_GOLD + '" stroke-width="2.7"/>' +
-      '<text y="6.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="18" fill="#fff">' + spec.code + '</text></svg>';
+    return '<svg width="32" height="40" viewBox="0 0 32 40" xmlns="http://www.w3.org/2000/svg">' +
+      '<path d="' + BADGE_DROP + '" fill="' + C[spec.scope] + '" stroke="' + BADGE_GOLD + '" stroke-width="1.9" stroke-linejoin="round"/>' +
+      '<text x="16" y="19.6" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="11.5" fill="#fff">' + spec.code + '</text></svg>';
   }
   function verifiedEntityPinNames() { return Object.keys(VERIFIED_ENTITY_PINS).map(function (k) { return VERIFIED_ENTITY_PINS[k].id; }); }
 
@@ -4357,10 +4399,10 @@
         layout: { "icon-image": ["get", "clusterLabelImage"], "icon-size": 1, "icon-anchor": "center",
           "icon-allow-overlap": true, "icon-ignore-placement": true, "icon-padding": 0 } });
       addMarkerLayerIfMissing({ id: MARKER_POINT_LAYER, type: "symbol", source: MARKER_SOURCE, filter: pointFilter,
-        layout: { "icon-image": ["get", "iconImage"], "icon-size": zoomScaled(["get", "iconScale"]), "icon-anchor": "center",
+        layout: { "icon-image": ["get", "iconImage"], "icon-size": zoomScaled(["get", "iconScale"]), "icon-anchor": "bottom",
           "icon-allow-overlap": true, "icon-ignore-placement": true, "icon-padding": 0 } });
       addMarkerLayerIfMissing({ id: MARKER_POINT_HOVER_LAYER, type: "symbol", source: MARKER_SOURCE, filter: markerNeverFilter(),
-        layout: { "icon-image": ["get", "iconImage"], "icon-size": zoomScaled(["*", ["get", "iconScale"], 1.28]), "icon-anchor": "center",
+        layout: { "icon-image": ["get", "iconImage"], "icon-size": zoomScaled(["*", ["get", "iconScale"], 1.28]), "icon-anchor": "bottom",
           "icon-allow-overlap": true, "icon-ignore-placement": true, "icon-padding": 0 } });
       addMarkerLayerIfMissing({ id: MARKER_CLUSTER_HOVER_LAYER, type: "circle", source: MARKER_SOURCE, filter: markerNeverFilter(),
         paint: { "circle-radius": zoomScaled(["*", ["get", "clusterRadius"], 1.16]), "circle-color": ["get", "clusterColor"],
@@ -4445,7 +4487,7 @@
         var img=decodedMarkerImages[p.iconImage];
         if(!img)return;
         var iw=img.naturalWidth*p.iconScale*zf/2, ih=img.naturalHeight*p.iconScale*zf/2;
-        ctx.drawImage(img,xy.x-iw/2,xy.y-ih/2,iw,ih);
+        ctx.drawImage(img,xy.x-iw/2,xy.y-ih,iw,ih);
       }
     });
     canvas.style.display="block";markerBridgeActive=true;
@@ -4493,7 +4535,7 @@
       openDetail(current);
       map.flyTo({ center: lngLat, zoom: Math.max(map.getZoom(), 4.5), duration: 900 });
     });
-    var marker = new maplibregl.Marker({ element: el, anchor: "center" })
+    var marker = new maplibregl.Marker({ element: el, anchor: "bottom" })
       .setLngLat([p.o.lon, p.o.lat]).addTo(map);
     return updateRecoveryDomMarker(marker, p, sc);
   }
@@ -4555,12 +4597,13 @@
         if (dx * dx + dy * dy > (radius + 2) * (radius + 2)) return;
         score = Math.hypot(dx, dy);
       } else if (props.markerType === "point") {
-        // Round badge, centre-anchored (32 x 32px artwork, ~24px disc on the map), scaled with the map zoom.
+        // Teardrop pin anchored at its point (32 x 40px artwork), scaled with the map zoom.
         var sc = (Number(props.iconScale) || 0.8) * pinZoomFactor(map.getZoom());
         var hoverScale = props.markerKey === markerHoverKey ? 1.28 : 1;
-        var reach = Math.max(14, 16 * sc * hoverScale + 2); // keep a usable touch target
-        score = Math.hypot(dx, dy);
-        if (score > reach) return;
+        var halfWidth = Math.max(13, 16 * sc * hoverScale + 2);
+        var height = 40 * sc * hoverScale + 2;
+        if (Math.abs(dx) > halfWidth || dy > 4 || dy < -height) return;
+        score = Math.hypot(dx, dy + height * 0.6);
       } else return;
       if (score < bestDistance) { best = feature; bestDistance = score; }
     });
@@ -4882,7 +4925,7 @@
           '<img src="' + esc(logoSrc) + '" alt="' + esc(name(p.o)) + '"' + logoZoomAttrs(name(p.o)) + fallbackImageErrorAttribute(defaultLogoSvg) + ' style="max-width:100%; max-height:100%; object-fit:contain;" />' +
           '</div>';
       } else {
-        var ic = iconFor(p.cat, p.o.status).replace(/width="3\d"/, 'width="17"').replace(/height="32"/, 'height="17"');
+        var ic = iconFor(p.cat, p.o.status).replace(/width="3\d"/, 'width="17"').replace(/height="40"/, 'height="21"');
         logoHtml = '<span class="ic">' + ic + '</span>';
       }
       return '<div class="res" data-i="' + i + '" style="display:flex; align-items:center; gap:8px;">' + logoHtml +
@@ -4981,7 +5024,7 @@
 
   function renderSiteDetail(p) {
     var o = p.o, h = "";
-    var ic = iconFor(p.cat, o.status).replace(/width="3\d"/, 'width="34"').replace(/height="32"/, 'height="34"');
+    var ic = iconFor(p.cat, o.status).replace(/width="3\d"/, 'width="34"').replace(/height="40"/, 'height="42"');
     var isFa = LANG === "fa", isAr = LANG === "ar";
     var stxt = function (fa, en, ar) { return isFa ? fa : (isAr ? ar : en); };
     function safeEnglish(value, fallback) {
@@ -8543,7 +8586,7 @@
       h += '<img src="' + esc(logoSrc) + '" alt="' + esc(name(o)) + '"' + (hasRealLogo ? logoZoomAttrs(name(o)) : '') + ' style="max-width:100%; max-height:100%; object-fit:contain;" />';
       h += '</div>';
     } else {
-      var ic = iconFor("propulsion", "active").replace(/width="3\d"/, 'width="34"').replace(/height="32"/, 'height="34"');
+      var ic = iconFor("propulsion", "active").replace(/width="3\d"/, 'width="34"').replace(/height="40"/, 'height="42"');
       h += '<div>' + ic + '</div>';
     }
     h += '<div><div class="d-kicker">' + esc(isAr ? "أنظمة الدفع الفضائي" : t("cat_propulsion")) + '</div>';
@@ -12658,7 +12701,7 @@
     }
     // Reverted back to exact normal rendering for launch and propulsion companies
     var o = p.o, h = "";
-    var ic = iconFor(p.cat, o.status || "active").replace(/width="3\d"/, 'width="34"').replace(/height="32"/, 'height="34"');
+    var ic = iconFor(p.cat, o.status || "active").replace(/width="3\d"/, 'width="34"').replace(/height="40"/, 'height="42"');
     h += '<div class="d-head"><div>' + ic + "</div><div>" +
       '<div class="d-kicker">' + esc(t("cat_" + p.cat).replace(/های /, "")) + "</div>" +
       '<h2 class="d-title">' + esc(name(o)) + "</h2></div></div>";

@@ -19,3 +19,20 @@ body.raspehr-stage5-detail-open #raspehrStage5Dock,
 body:has(dialog[open]) #raspehrStage5Dock {
  display:none!important;
 }
+
+/* v24 — 2D <-> 3D portal transition */
+@media (prefers-reduced-motion:no-preference){
+  #raspehr3dOverlay.kb-portal-in{animation:kbPortalIn .6s cubic-bezier(.65,0,.25,1) both}
+  #raspehr3dOverlay.kb-portal-out{animation:kbPortalOut .45s cubic-bezier(.55,0,.75,.2) both;pointer-events:none}
+  #raspehr3dOverlay.kb-portal-in::before,#raspehr3dOverlay.kb-portal-out::before{
+    content:"";position:absolute;inset:0;z-index:5;pointer-events:none;
+    background:radial-gradient(circle at var(--kb-portal-x,50%) var(--kb-portal-y,50%),transparent 0 38%,rgba(78,201,216,.38) 48%,transparent 62%);
+    animation:kbPortalRing .6s ease-out both}
+}
+@keyframes kbPortalIn{
+  from{clip-path:circle(0 at var(--kb-portal-x,50%) var(--kb-portal-y,50%));opacity:.4}
+  to{clip-path:circle(150vmax at var(--kb-portal-x,50%) var(--kb-portal-y,50%));opacity:1}}
+@keyframes kbPortalOut{
+  from{clip-path:circle(150vmax at var(--kb-portal-x,50%) var(--kb-portal-y,50%));opacity:1}
+  to{clip-path:circle(0 at var(--kb-portal-x,50%) var(--kb-portal-y,50%));opacity:.5}}
+@keyframes kbPortalRing{from{opacity:1}to{opacity:0}}

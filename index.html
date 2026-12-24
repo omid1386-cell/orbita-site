@@ -25,7 +25,7 @@
   (function () {
     var embedded = window.RASPEHR_PROFILE_EMBEDDED;
     var styles = embedded ? [
-      'assets/css/app.css?_t=20261224-v23',
+      'assets/css/app.css?_t=20261224-v24',
       'assets/css/media-gallery.css?v=20261223-v11',
       'assets/css/raspehr-profile-host.css?v=20261123-stage4',
       'assets/css/raspehr-country-dashboard.css?v=20261212-stageD-v258',
@@ -39,7 +39,7 @@
       'assets/css/raspehr-ui-system-v262.css?v=20261212-stageH-v262'
     ] : [
       'assets/vendor/maplibre-gl.css?v=3',
-      'assets/css/app.css?_t=20261224-v23',
+      'assets/css/app.css?_t=20261224-v24',
       'assets/css/raspehr-satellite-map-v268.css?v=20261223-v11',
       'assets/css/launch-mission-ui.css?v=20261223-v11',
       'assets/css/upcoming-event-display.css?v=20261121-step7',
@@ -47,7 +47,7 @@
       'assets/css/raspehr-landing-display-v25.css?v=20261128-landing-display-v25',
       'assets/css/media-gallery.css?v=20261223-v11',
       'assets/css/raspehr-profile-host.css?v=20261123-stage4',
-      'assets/css/raspehr-stage5-switch.css?v=20261127-ux-v21',
+      'assets/css/raspehr-stage5-switch.css?v=20261224-v24',
       'assets/css/raspehr-country-dashboard.css?v=20261212-stageD-v258',
       'assets/css/raspehr-country-report-v258.css?v=20261212-stageD-v258',
       'assets/css/raspehr-data-provenance-v257.css?v=20261212-reconciled-C',
@@ -92,14 +92,16 @@
       if(!hasWarmStyle)document.write('<link rel="preload" as="fetch" href="'+firstProvider[1]+'" crossorigin>');
       if(firstProvider[2])document.write('<link rel="preconnect" href="'+firstProvider[2]+'" crossorigin>');
       document.write('<link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>');
+      // The VersaTiles backup only needs its DNS answer ready, so switching to it costs no lookup.
+      document.write('<link rel="dns-prefetch" href="https://tiles.versatiles.org">');
       document.write('<link rel="preload" as="script" href="assets/vendor/maplibre-gl.js?v=3">');
-      document.write('<link rel="preload" as="script" href="assets/js/app.js?_t=20261224-v23">');
+      document.write('<link rel="preload" as="script" href="assets/js/app.js?_t=20261224-v24">');
       document.write('<link rel="preload" as="image" href="assets/brand/espash-full.png">');
       document.write('<link rel="preload" as="image" href="assets/brand/splash-worldmap.webp" fetchpriority="high">');
     }
     styles.push('assets/css/raspehr-verified-tabs-overflow-step8.css?v=20261214-step8-v1');
     styles.push('assets/css/keyban-contrast-v1.css?v=20261223-contrast-v3');
-    styles.push('assets/css/keyban-ui-fixes-v1.css?v=20261224-v23');
+    styles.push('assets/css/keyban-ui-fixes-v1.css?v=20261224-v24');
     styles.push('assets/css/keyban-fx-v1.css?v=20261223-fx1');
     // On the main map (never inside the dossier iframe, where these same files style
     // content shown immediately) a chunk of these stylesheets only style panels the user
@@ -130,7 +132,7 @@
       'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
       'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',
       'assets/js/raspehr-launch-operations-v216-data.js?v=20261211-v216',
-      'assets/js/app.js?_t=20261224-v23',
+      'assets/js/app.js?_t=20261224-v24',
       'assets/js/raspehr-dossier-analysis-v267.js?v=20261213-k3-v267',
       'assets/js/raspehr-country-dashboard.js?v=20261212-stageD-v258',
       'assets/js/raspehr-country-report-v258.js?v=20261212-stageD-v258',
@@ -145,13 +147,13 @@
       'assets/js/raspehr-launch-operations-v214.js?v=20261211-v216',
       'assets/js/raspehr-launch-operations-v215-data.js?v=20261211-v215',
       'assets/js/raspehr-launch-operations-v216-data.js?v=20261211-v216',
-      'assets/js/app.js?_t=20261224-v23',
+      'assets/js/app.js?_t=20261224-v24',
       'assets/js/raspehr-satellite-config.js?v=20261220-sat-v5',
       'assets/js/raspehr-satellite-map-v268.js?v=20261220-sat-v5',
       'assets/js/raspehr-dossier-analysis-v267.js?v=20261213-k3-v267',
       'assets/js/raspehr-country-dashboard.js?v=20261212-stageD-v258',
       'assets/js/raspehr-country-report-v258.js?v=20261212-stageD-v258',
-      'assets/js/raspehr-stage5-switch.js?v=20261223-contrast',
+      'assets/js/raspehr-stage5-switch.js?v=20261224-v24',
       'assets/js/media-bank.js?v=20261212-v255-media',
       'assets/js/media-gallery.js?v=20261212-stageF-v260',
       'assets/js/raspehr-profile-bridge.js?v=20261210-stage2-v1',
@@ -308,7 +310,7 @@
     <div class="rsnav-group rsnav-map-group" data-rsnav-group="map">
       <button id="rsnavMapToggle" class="tab active rsnav-group-trigger rsnav-map-trigger" type="button" aria-haspopup="true" aria-controls="rsnavMapMenu" aria-expanded="false">
         <svg class="rsnav-map-icon" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 12h18M12 3c-3 4.8-3 13.2 0 18M12 3c3 4.8 3 13.2 0 18" stroke="currentColor" stroke-width="1.3" fill="none"/></svg>
-        <span data-rsnav-fa="نقشه جهانی" data-rsnav-en="World map" data-rsnav-ar="الخريطة العالمية">نقشه جهانی</span><span aria-hidden="true" class="rsnav-caret">⌄</span>
+        <span data-rsnav-fa="نقشه جهانی" data-rsnav-en="World map" data-rsnav-ar="الخريطة العالمية">نقشه جهانی</span><span aria-hidden="true" class="rsnav-caret"><svg viewBox="0 0 16 16" width="16" height="16" focusable="false"><path d="M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </button>
       <div id="rsnavMapMenu" class="rsnav-dropdown" hidden>
         <button class="tab rsnav-map-entry rsnav-item" id="rsnavMap2d" data-view="map" type="button"><span aria-hidden="true" class="rsnav-choice-icon"><svg class="kb-ico" aria-hidden="true" focusable="false"><use href="#kb-i-map"/></svg></span><span data-rsnav-fa="نقشه دوبعدی" data-rsnav-en="2D world map" data-rsnav-ar="خريطة ثنائية الأبعاد">نقشه دوبعدی</span></button>
@@ -316,7 +318,7 @@
       </div>
     </div>
     <div class="rsnav-group" data-rsnav-group="missions">
-      <button id="rsnavMissionsToggle" class="tab rsnav-group-trigger" type="button" aria-haspopup="true" aria-controls="rsnavMissionsMenu" aria-expanded="false"><svg class="kb-ico kb-ico-lead" aria-hidden="true" focusable="false"><use href="#kb-i-rocket"/></svg> <span data-rsnav-fa="مأموریت‌ها" data-rsnav-en="Missions" data-rsnav-ar="المهمات">مأموریت‌ها</span><span aria-hidden="true" class="rsnav-caret">⌄</span></button>
+      <button id="rsnavMissionsToggle" class="tab rsnav-group-trigger" type="button" aria-haspopup="true" aria-controls="rsnavMissionsMenu" aria-expanded="false"><svg class="kb-ico kb-ico-lead" aria-hidden="true" focusable="false"><use href="#kb-i-rocket"/></svg> <span data-rsnav-fa="مأموریت‌ها" data-rsnav-en="Missions" data-rsnav-ar="المهمات">مأموریت‌ها</span><span aria-hidden="true" class="rsnav-caret"><svg viewBox="0 0 16 16" width="16" height="16" focusable="false"><path d="M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
       <div id="rsnavMissionsMenu" class="rsnav-dropdown" hidden>
         <button class="tab rsmb-header-tab rsnav-item" id="raspehrMissionBankBtn" type="button" aria-haspopup="dialog" aria-controls="raspehrMissionBankDialog" aria-expanded="false"><span aria-hidden="true" class="kb-chip"><svg class="kb-ico" aria-hidden="true" focusable="false"><use href="#kb-i-bank"/></svg></span><span class="rsmb-entry-label">بانک مأموریت‌ها</span></button>
         <button class="tab rsnav-item" id="rsnavUpcomingLaunches" type="button"><span aria-hidden="true" class="kb-chip"><svg class="kb-ico" aria-hidden="true" focusable="false"><use href="#kb-i-rocket"/></svg></span><span data-rsnav-fa="پرتاب‌های پیش‌رو" data-rsnav-en="Upcoming launches" data-rsnav-ar="الإطلاقات القادمة">پرتاب‌های پیش‌رو</span></button>
@@ -324,7 +326,7 @@
       </div>
     </div>
     <div class="rsnav-group" data-rsnav-group="research">
-      <button id="rsnavResearchToggle" class="tab rsnav-group-trigger" type="button" aria-haspopup="true" aria-controls="rsnavResearchMenu" aria-expanded="false"><svg class="kb-ico kb-ico-lead" aria-hidden="true" focusable="false"><use href="#kb-i-grid"/></svg> <span data-rsnav-fa="ابزارهای پژوهشی" data-rsnav-en="Research tools" data-rsnav-ar="أدوات البحث">ابزارهای پژوهشی</span><span aria-hidden="true" class="rsnav-caret">⌄</span></button>
+      <button id="rsnavResearchToggle" class="tab rsnav-group-trigger" type="button" aria-haspopup="true" aria-controls="rsnavResearchMenu" aria-expanded="false"><svg class="kb-ico kb-ico-lead" aria-hidden="true" focusable="false"><use href="#kb-i-grid"/></svg> <span data-rsnav-fa="ابزارهای پژوهشی" data-rsnav-en="Research tools" data-rsnav-ar="أدوات البحث">ابزارهای پژوهشی</span><span aria-hidden="true" class="rsnav-caret"><svg viewBox="0 0 16 16" width="16" height="16" focusable="false"><path d="M4.5 6.5 8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
       <div id="rsnavResearchMenu" class="rsnav-dropdown" hidden>
         <button class="tab rsis-header-tab rsnav-item" id="rsis-open" type="button" aria-haspopup="dialog" aria-controls="rsis-dialog" aria-expanded="false" title="جست‌وجوی ترکیبی صنعتی"><span aria-hidden="true" class="kb-chip"><svg class="kb-ico" aria-hidden="true" focusable="false"><use href="#kb-i-search"/></svg></span><span class="rsis-entry-label">جست‌وجوی صنعتی</span></button>
         <button class="tab rsif-header-tab rsnav-item" id="rsif-open" type="button" aria-haspopup="dialog" aria-controls="rsif-dialog" aria-expanded="false" title="بانک زیرساخت‌های فضایی"><span aria-hidden="true" class="kb-chip"><svg class="kb-ico" aria-hidden="true" focusable="false"><use href="#kb-i-infra"/></svg></span><span class="rsif-entry-label">بانک زیرساخت‌ها</span></button>
@@ -1188,7 +1190,7 @@
   if(window.RASPEHR_PROFILE_EMBEDDED)return;
   var frame=document.getElementById('raspehrStage5Frame'), overlay=document.getElementById('raspehr3dOverlay');
   if(!frame||!overlay)return;
-  var cssURL=new URL('assets/css/keyban-3d-unified.css?v=20261217-perf4',document.baseURI).href;
+  var cssURL=new URL('assets/css/keyban-3d-unified.css?v=20261224-v24',document.baseURI).href;
   var expectedPath=new URL('raspehr-3d/',document.baseURI).pathname;
   var preparedDoc=null,workingDoc=null,cycle=0,poll=0,deadline=0;
   function warm(){
