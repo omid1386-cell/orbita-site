@@ -1,11 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-24T01:48:23Z",
-  "last_successful_fetch_utc": "2026-12-24T01:48:23Z",
+  "generated_at_utc": "2026-12-24T10:53:12Z",
+  "last_successful_fetch_utc": "2026-12-24T10:53:12Z",
   "sources_active": 1,
   "sources_succeeded": 1,
   "source_errors": [],
   "articles": [
+    {
+      "id": "news:c7dd409a23f59ae88e8d",
+      "title": "ترکیه نخستین موشک بالستیک با پیشرانش هیبریدی را رونمایی کرد",
+      "url": "https://espash.ir/news/202403/%d9%85%d9%88%d8%b4%da%a9-%d8%a8%d8%a7%d9%84%d8%b3%d8%aa%db%8c%da%a9-%d8%a8%d8%a7-%d9%be%db%8c%d8%b4%d8%b1%d8%a7%d9%86%d8%b4-%d9%87%db%8c%d8%a8%d8%b1%db%8c%d8%af%db%8c",
+      "published_utc": "2026-12-24T09:55:46Z",
+      "summary": "ترکیه با رونمایی از موشک بالستیک تاکتیکی F1 مجهز به موتور راکتی هیبریدی، فناوری جدیدی را در حوزه تسلیحات موشکی به نمایش گذاشت. این موشک با ترکیب سوخت جامد و...",
+      "source_id": "espash",
+      "source_name": "اسپاش"
+    },
+    {
+      "id": "news:eb78a70ac9570dcebab5",
+      "title": "عربستان در مسیر خرید ماهواره‌های هشدار زودهنگام از آمریکا",
+      "url": "https://espash.ir/news/202398/%d8%b9%d8%b1%d8%a8%d8%b3%d8%aa%d8%a7%d9%86-%d8%af%d8%b1-%d9%85%d8%b3%db%8c%d8%b1-%d8%ae%d8%b1%db%8c%d8%af-%d9%85%d8%a7%d9%87%d9%88%d8%a7%d8%b1%d9%87%d9%87%d8%a7%db%8c-%d9%87%d8%b4%d8%af%d8%a7%d8%b1-%d8%b2%d9%88%d8%af%d9%87%d9%86%da%af%d8%a7%d9%85",
+      "published_utc": "2026-12-24T09:08:30Z",
+      "summary": "وزارت امور خارجه آمریکا با فروش احتمالی مجموعه‌ای از ماهواره‌های هشدار زودهنگام شلیک موشک‌های بالستیک و سامانه‌های ارتباطات ماهواره‌ای امن به عربستان سعودی موافقت کرده است؛ معامله‌ای که ارزش آن...",
+      "source_id": "espash",
+      "source_name": "اسپاش"
+    },
     {
       "id": "news:f789fbe519709cf33b38",
       "title": "دانشگاه دلفت",
