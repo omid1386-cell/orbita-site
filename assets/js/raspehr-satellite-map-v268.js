@@ -148,6 +148,8 @@
     ui.normal.addEventListener("click", function () { disableSatellite(false); });
     ui.satellite.addEventListener("click", function () { enableSatellite(); });
     ensureYearButtons(root);
+    // whoever reveals the switch (this file, the Wayback years or a style change), place it then
+    new MutationObserver(function () { if (!root.hidden) placeSoon(); }).observe(root, { attributes: true, attributeFilter: ["hidden"] });
     var observer = new MutationObserver(function () { updateUI(); });
     observer.observe(document.documentElement, { attributes: true, attributeFilter: ["lang", "dir", "data-theme"] });
     var sidebar = document.getElementById("sidebar");
@@ -219,15 +221,72 @@
     }
   }
 
+
+  // v51: the map-view switch used a fixed `top`, while the bars above it (layer button, next-event card,
+  // launch/landing tickers) change height and position with language, screen and content. On phones
+  // it therefore landed on top of the layer button once zoom revealed it. Stack it just below whatever
+  // actually occupies its column, re-measured whenever one of those boxes changes.
+  var TOP_STACK = ["#layerbar", "#kbxPill", "#lnchBar", "#landBar"], placeFrame = 0, placeBound = false;
+  function boxVisible(el) {
+    if (!el || el.hidden) return null;
+    var cs = getComputedStyle(el);
+    if (cs.display === "none") return null;   // faded/hidden-for-a-moment boxes still keep their place
+    var r = el.getBoundingClientRect();
+    return r.width > 0 && r.height > 0 ? r : null;
+  }
+  function placeControl() {
+    placeFrame = 0;
+    if (!ui || !ui.root || ui.root.hidden) return;
+    var root = ui.root, host = root.offsetParent || document.getElementById("view-map");
+    if (!host) return;
+    root.style.top = "";
+    var me = root.getBoundingClientRect(), hostTop = host.getBoundingClientRect().top, need = 0;
+    if (!me.width) return;
+    TOP_STACK.forEach(function (sel) {
+      var r = boxVisible(document.querySelector(sel));
+      if (!r || r.bottom <= hostTop) return;
+      if (r.left < me.right - 2 && r.right > me.left + 2 && r.top < me.bottom) need = Math.max(need, r.bottom - hostTop + 8);
+    });
+    if (need > me.top - hostTop) root.style.top = Math.round(need) + "px";
+  }
+  function placeSoon() { schedulePlace(); setTimeout(schedulePlace, 260); setTimeout(schedulePlace, 900); }
+  function schedulePlace() {
+    if (!placeFrame) placeFrame = requestAnimationFrame(placeControl);
+    if (placeBound) return;
+    placeBound = true;
+    window.addEventListener("resize", schedulePlace, { passive: true });
+    var ro = typeof ResizeObserver === "function" ? new ResizeObserver(schedulePlace) : null;
+    var mo = new MutationObserver(schedulePlace);
+    function watch() {
+      TOP_STACK.forEach(function (sel) {
+        var el = document.querySelector(sel); if (!el || el.__kbPlaceWatched) return;
+        el.__kbPlaceWatched = true;
+        if (ro) ro.observe(el);
+        mo.observe(el, { attributes: true, attributeFilter: ["hidden", "class", "style"] });
+      });
+    }
+    watch(); setTimeout(watch, 3000); setTimeout(watch, 9000);   // the event card is mounted late
+    mo.observe(document.body, { attributes: true, attributeFilter: ["class"] });
+    document.addEventListener("transitionend", function (e) {
+      var t = e.target;
+      if (t && t.id && TOP_STACK.indexOf("#" + t.id) !== -1) schedulePlace();
+      else if (t && t.id === "layerPanel") schedulePlace();
+    }, true);
+    if (map && map.on) map.on("moveend", function () { if (ui && ui.root && !ui.root.hidden) schedulePlace(); });
+    var lp = document.getElementById("layerPanel");
+    if (lp) mo.observe(lp, { attributes: true, attributeFilter: ["hidden"] });
+  }
   function updateUI() {
     ensureUI();
     if (!ui || !map) return;
     var zoom = map.getZoom ? map.getZoom() : 0;
     var enoughZoom = zoom >= MIN_ZOOM;
     var show = enoughZoom || active;
+    var wasHidden = ui.root.hidden;
     ui.root.hidden = !show;
     updateYearButtons();
     if (!show) return;
+    if (wasHidden || !placeBound) placeSoon();
 
     var canUseProvider = configured();
     var online = isOnlineBasemap();
@@ -588,7 +647,13 @@
     ensureUI();
     if (!map || !ui) return false;
     map.on("load", updateUI);
-    map.on("zoom", updateUI);
+    // v51: per-frame zoom only needs to know when the switch crosses its zoom threshold;
+    // the full refresh (texts, titles, buttons) runs on zoomend.
+    var lastZoomGate = null;
+    map.on("zoom", function () {
+      var gate = (map.getZoom() >= MIN_ZOOM) || active;
+      if (gate !== lastZoomGate) { lastZoomGate = gate; updateUI(); }
+    });
     map.on("zoomend", updateUI);
     map.on("style.load", handleStyleLoad);
     map.on("error", handleMapError);

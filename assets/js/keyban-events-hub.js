@@ -557,35 +557,52 @@
     clearTimeout(toastT); toastT = setTimeout(function () { toastEl.classList.remove('on'); }, ms || 3200);
   }
 
-  /* ---------- active site markers ---------- */
+  /* ---------- active site markers ----------
+     v51: a ring is drawn only for a launch whose KEYBAN site is known, ACTIVE, and whose site layer is
+     switched on, so it always surrounds a visible base pin. Placed on the site's own coordinates (the pin),
+     not the LL2 pad. One thin compositor-only ripple (transform/opacity), no static "3-day" circle, and the
+     element is only touched when its stage really changes (rewriting className restarted the animation). */
   var pulses = {};
   function stageOf(e, now) {
     var left = e.net - now;
     if (left <= 0) return left > -30 * MIN ? 's0' : '';
     if (left <= HOUR && exactish(e)) return 's1';
     if (left <= DAY) return 's24';
-    if (left <= 3 * DAY) return 's72';
     return '';
+  }
+  function siteLayerOn() {
+    var f = W.KEYBAN_MAP_FILTERS;
+    if (f && typeof f === 'object') return !!f.site;
+    try { var j = JSON.parse(localStorage.getItem('orbita_map_filters_v2') || 'null'); if (j && typeof j === 'object') return !!j.site; } catch (x) {}
+    return true;
+  }
+  function pulseSite(e) {
+    var s = e.site;
+    if (!s || s.status !== 'active') return null;
+    var lat = +s.lat, lon = +s.lon;
+    if (!isFinite(lat) || !isFinite(lon)) return null;
+    return { lat: lat, lon: lon, id: s.id || (lat.toFixed(3) + ',' + lon.toFixed(3)) };
   }
   function updatePulses() {
     var m = ensureMap(); if (!m || !W.maplibregl) return;
     var now = Date.now(), want = {};
-    S.events.filter(function (e) { return e.kind === 'launch' && e.pad && (exactish(e) || e.prec === 'hour' || e.prec === 'day') && stageOf(e, now); })
+    if (siteLayerOn()) S.events.filter(function (e) { return e.kind === 'launch' && (exactish(e) || e.prec === 'hour' || e.prec === 'day') && stageOf(e, now); })
       .slice(0, 8).forEach(function (e) {
-        var key = e.pad.lat.toFixed(2) + ',' + e.pad.lon.toFixed(2);
-        if (want[key]) return; want[key] = e;
+        var ps = pulseSite(e); if (!ps || want[ps.id]) return;
+        want[ps.id] = { e: e, ps: ps };
       });
     Object.keys(pulses).forEach(function (k) { if (!want[k]) { pulses[k].m.remove(); delete pulses[k]; } });
     Object.keys(want).forEach(function (k) {
-      var e = want[k], st = stageOf(e, now), p = pulses[k];
+      var e = want[k].e, ps = want[k].ps, st = stageOf(e, now), p = pulses[k];
       if (!p) {
         var host = D.createElement('div'); host.className = 'kbx-pulse-host'; host.setAttribute('aria-hidden', 'true');
-        var el = D.createElement('div'); el.className = 'kbx-pulse'; el.innerHTML = '<i></i><i></i><i></i><b></b>'; host.appendChild(el);
-        p = pulses[k] = { el: el, m: new W.maplibregl.Marker({ element: host, anchor: 'center' }).setLngLat([e.pad.lon, e.pad.lat]).addTo(m) };
+        var el = D.createElement('div'); el.className = 'kbx-pulse'; el.innerHTML = '<i></i><i></i><b></b>'; host.appendChild(el);
+        p = pulses[k] = { el: el, lab: el.querySelector('b'), cls: '', m: new W.maplibregl.Marker({ element: host, anchor: 'center' }).setLngLat([ps.lon, ps.lat]).addTo(m) };
       }
-      p.el.className = 'kbx-pulse ' + st + ' s-' + e.status + (REDUCED ? ' still' : '');
-      var lab = p.el.querySelector('b');
-      lab.textContent = st === 's1' || st === 's0' ? cdText(e, now) : '';
+      var cls = 'kbx-pulse ' + st + ' s-' + e.status + (REDUCED ? ' still' : '');
+      if (cls !== p.cls) { p.el.className = cls; p.cls = cls; }
+      var txt = st === 's1' || st === 's0' ? cdText(e, now) : '';
+      if (p.lab.textContent !== txt) p.lab.textContent = txt;
       p.e = e;
     });
   }
@@ -639,23 +656,33 @@
     }
     return true;
   }
-  var arcFeats = [];
+  /* v51: the moving dot re-published GeoJSON every 90 ms, forcing a full map redraw ~11x/s even when the
+     map was idle (worst with all layers on). Arcs are now static; only an arc the user focused gets a short
+     animated dot (max 12 s, ~20 fps, paused while the camera moves), then it rests at the landing point. */
+  var arcFeats = [], arcRaf = 0, arcUntil = 0, arcLastStep = 0, arcT0 = 0;
+  function stopArcAnim() { if (arcRaf) cancelAnimationFrame(arcRaf); arcRaf = 0; }
+  function setArcDots(f) {
+    var mm = ensureMap(), src = mm && mm.getSource(DOT_SRC); if (!src) return;
+    var focused = arcFeats.filter(function (a) { return a.properties.focus; });
+    src.setData({ type: 'FeatureCollection', features: focused.map(function (a) { var c = a.geometry.coordinates, i = Math.min(c.length - 1, Math.round(f * (c.length - 1))); return { type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: c[i] } }; }) });
+  }
   function drawArcs() {
     var m = ensureMap(); if (!m) return;
     try { if (!ensureArcLayers(m)) return; } catch (x) { return; }
     arcFeats = arcFeatures();
     m.getSource(ARC_SRC).setData({ type: 'FeatureCollection', features: arcFeats });
-    clearInterval(arcTimer);
-    if (!arcFeats.length) { m.getSource(DOT_SRC).setData({ type: 'FeatureCollection', features: [] }); return; }
-    var t0 = performance.now();
-    function step() {
-      if (D.hidden) return;
-      var mm = ensureMap(), src = mm && mm.getSource(DOT_SRC); if (!src) return;
-      var f = REDUCED ? 1 : ((performance.now() - t0) / 4200) % 1;
-      src.setData({ type: 'FeatureCollection', features: arcFeats.map(function (a) { var c = a.geometry.coordinates, i = Math.min(c.length - 1, Math.round(f * (c.length - 1))); return { type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: c[i] } }; }) });
+    stopArcAnim(); clearInterval(arcTimer);
+    var hasFocus = arcFeats.some(function (a) { return a.properties.focus; });
+    if (!hasFocus || REDUCED) { setArcDots(1); return; }
+    arcT0 = performance.now(); arcUntil = arcT0 + 12000; arcLastStep = 0;
+    function step(now) {
+      arcRaf = 0;
+      if (D.hidden || now > arcUntil) { setArcDots(1); return; }
+      var mm = ensureMap();
+      if (mm && !(mm.isMoving && mm.isMoving()) && now - arcLastStep >= 50) { arcLastStep = now; setArcDots(((now - arcT0) / 4200) % 1); }
+      arcRaf = requestAnimationFrame(step);
     }
-    step();
-    if (!REDUCED) arcTimer = setInterval(step, 90);
+    arcRaf = requestAnimationFrame(step);
   }
   function focusArc(e) {
     var p = arcPair(e); if (!p) return;
@@ -930,7 +957,7 @@
     tickN++;
     if (tickN % 7 === 0 && !S.ui.min) { S.rot++; paintPill(); }
     if (tickN % 5 === 0) updatePulses();
-    if (tickN % 5 !== 0) Object.keys(pulses).forEach(function (k) { var p = pulses[k]; if (p.e && /s1|s0/.test(p.el.className)) p.el.querySelector('b').textContent = cdText(p.e, now); });
+    if (tickN % 5 !== 0) Object.keys(pulses).forEach(function (k) { var p = pulses[k]; if (p.e && /s1|s0/.test(p.cls)) { var t = cdText(p.e, now); if (p.lab.textContent !== t) p.lab.textContent = t; } });
     if (tickN % 30 === 0) checkReminders();
     if (tickN % 600 === 0) { build(); paintPill(); drawArcs(); }
   }
@@ -956,6 +983,7 @@
       var go = function () { updatePulses(); drawArcs(); };
       if (m.loaded()) go(); else m.once('load', go);
       m.on('styledata', function () { if (!m.getSource(ARC_SRC)) setTimeout(drawArcs, 60); });
+      W.addEventListener('keyban:filters', updatePulses);
     })();
   }
   function refreshAll() { build(); paintPill(); updatePulses(); drawArcs(); if (S.open) renderDrawer(); }

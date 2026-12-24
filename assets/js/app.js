@@ -535,6 +535,7 @@
     return result;
   }
   var filters = readMapFilters();
+  window.KEYBAN_MAP_FILTERS = filters;   // v51: read-only view for the events hub (base rings follow the site layer)
   // The map becomes usable independently of the optional data requests.
   var splashMapStyleReady = false, splashInitialLayersReady = false, splashReleased = false, splashDataGraceTimer=0, splashDataGraceExpired=false;
   function maybeReleaseSplash() {
@@ -610,6 +611,10 @@
       LEGACY_FILTER_KEYS.forEach(function (key) { legacy[key] = !!filters[key]; });
       localStorage.setItem(MAP_FILTERS_STORAGE_KEY, JSON.stringify(legacy));
     } catch (e) {}
+  }
+  function announceMapFilters() {
+    window.KEYBAN_MAP_FILTERS = filters;
+    try { window.dispatchEvent(new CustomEvent("keyban:filters")); } catch (e) {}
   }
   var COMPANY_CATEGORY_KEYS = ["launch", "propulsion", "agency", "satmaker", "components", "payloads", "ground_services", "inspace_services", "university_space", "test_facility", "ground_station", "mission_control"];
   var COMPANY_CATEGORY_FILES = {
@@ -1982,8 +1987,10 @@
         if (beforeId) map.addLayer(layer, beforeId);
         else map.addLayer(layer);
       }
+      // v51: opacity exactly 0 — MapLibre skips drawing it (no world-wide fill every frame) while
+      // queryRenderedFeatures still hit-tests it for hover and click.
       addInteractionLayer({ id: COUNTRY_HIT_LAYER, type: "fill", source: COUNTRY_OVERLAY_SOURCE,
-        paint: { "fill-color": "#000000", "fill-opacity": 0.001 } });
+        paint: { "fill-color": "#000000", "fill-opacity": 0 } });
     } catch (e) {
       console.warn("country interaction layers:", e && e.message || e);
     } finally {
@@ -3812,7 +3819,7 @@
       if (patch[key]) activated.push(key);
     });
     if (!changed) return;
-    saveMapFilters();
+    saveMapFilters(); announceMapFilters();
     clusterMode = null;
     activated.forEach(ensureMapCategoryLoaded);
     renderMarkers(); renderList();
@@ -8294,7 +8301,7 @@
   var AGP_CACHE = null;
   function loadAgencyProfiles() {
     if (!AGP_CACHE) {
-      AGP_CACHE = fetch("data/agency_profiles_v1.json?_t=20261224-v50", { cache: "no-cache" })
+      AGP_CACHE = fetch("data/agency_profiles_v1.json?_t=20261224-v51", { cache: "no-cache" })
         .then(function (r) { return r.ok ? r.json() : null; })
         .catch(function () { return null; });
     }
@@ -8402,7 +8409,7 @@
   var LP_CACHE = null, LP_CMP = [];
   function loadLaunchProfiles() {
     if (!LP_CACHE) {
-      LP_CACHE = fetch("data/launch_profiles_v1.json?_t=20261224-v50", { cache: "no-cache" })
+      LP_CACHE = fetch("data/launch_profiles_v1.json?_t=20261224-v51", { cache: "no-cache" })
         .then(function (r) { return r.ok ? r.json() : null; })
         .catch(function () { return null; });
     }

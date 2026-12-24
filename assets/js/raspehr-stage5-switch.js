@@ -32,7 +32,11 @@
   if(!global.map||(global.map.areTilesLoaded&&!global.map.areTilesLoaded())||(global.map.isMoving&&global.map.isMoving())){global.setTimeout(warmWhenIdle,6000);return;}
   (global.requestIdleCallback||global.setTimeout)(warmGlobe,global.requestIdleCallback?{timeout:5000}:1500);
  }
- global.setTimeout(warmWhenIdle,12000);
+ // v51: phones on mobile data need every byte for map tiles; there the globe is warmed only on touch of
+ // its button. Elsewhere the idle warm-up waits 25 s and for a map that has been still for a while.
+ const phone=global.matchMedia&&global.matchMedia('(max-width:820px)').matches;
+ const cell=global.navigator&&global.navigator.connection&&global.navigator.connection.type==='cellular';
+ if(!phone&&!cell)global.setTimeout(warmWhenIdle,25000);
  const dossier=root.getElementById('detail');
  function syncDossierVisibility(){
   // A profile can open asynchronously: observe its own open state, not its

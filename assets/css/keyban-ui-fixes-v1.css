@@ -108,3 +108,25 @@ html[data-theme="light"] .rsmb-dialog .rsmb-advanced summary{color:#006b7d}
     font-size:11px;padding:5px 9px;border-radius:9px;box-shadow:var(--shadow);animation:kbCoordIn .22s ease both}
 }
 @keyframes kbCoordIn{from{opacity:0;translate:0 6px}to{opacity:1;translate:0 0}}
+
+/* v51 — B1: the layer manager and the 3D button share the right-hand edge. Phones already hid the button
+   while the sheet is open; desktops and tablets now do the same (it returns when the panel closes). */
+#view-map > #raspehrStage5Dock{transition:opacity .18s ease,visibility 0s linear 0s}
+#view-map:has(#layerPanel:not([hidden])) > #raspehrStage5Dock{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease,visibility 0s linear .18s}
+#view-map:has(#layerPanel:not([hidden])) #raspehrSatelliteControl{visibility:hidden}
+/* v51 — map overlays are already ~95% opaque: blurring the live WebGL canvas behind them only cost a
+   compositor pass on every map frame (most noticeable on phones while panning). */
+#view-map .kbx-pill,#view-map .layerbar,#view-map .raspehr-satellite-switch,#view-map .layer-panel,
+#view-map .launch-mission-dock,#view-map .coords,#view-map .raspehr-stage5-dock button{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+/* the map-view switch is placed under the top bars by script; a short move instead of a jump */
+#raspehrSatelliteControl{transition:top .15s ease}
+@media (prefers-reduced-motion:reduce){#raspehrSatelliteControl,#view-map > #raspehrStage5Dock{transition:none}}
+/* v51 — desktop: the open layer manager ran down over the zoom buttons; end it above the map-tool column */
+@media (min-width:821px){
+  .layer-panel{max-height:min(72vh,680px,calc(100% - 62px - 176px))}
+}
+/* v51 — tablets, landscape phones and narrow desktops (761–1180px): the next-event card (right edge, up to
+   440px wide) covered the centred layer button. Keep the layer button at the left edge in that range. */
+@media (min-width:761px) and (max-width:1180px){
+  #view-map .layerbar{left:12px;right:auto;transform:none}
+}

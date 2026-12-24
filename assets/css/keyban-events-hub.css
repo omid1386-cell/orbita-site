@@ -124,23 +124,23 @@ body.has-lnch .view,body.has-landing .view,body.has-lnch.has-landing .view{inset
 
 /* ---- active launch-site markers ---- */
 .kbx-pulse-host{width:0;height:0;pointer-events:none!important;z-index:1}
+/* v51: rings are drawn at their final size and scaled DOWN, so the stroke stays a crisp 1.5px instead of
+   a blurry 6px band; only transform/opacity animate (GPU compositor, no layout or paint per frame). */
 .kbx-pulse{position:relative;width:0;height:0;pointer-events:none!important;--c:#4ec9d8}
-.kbx-pulse.s-go{--c:#34d399}.kbx-pulse.s-hold,.kbx-pulse.s-tbc{--c:#f5a524}
-.kbx-pulse i{position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;border:2px solid var(--c);opacity:0}
-.kbx-pulse.s72 i:first-child{opacity:.55;animation:none;transform:scale(1.5)}
-.kbx-pulse.s24 i{animation:kbxRing 2.6s ease-out infinite}
-.kbx-pulse.s24 i:nth-child(2){animation-delay:1.3s}
-.kbx-pulse.s24 i:nth-child(3){display:none}
-.kbx-pulse.s1 i,.kbx-pulse.s0 i{animation:kbxRing 1.2s ease-out infinite;border-width:2.5px}
-.kbx-pulse.s1 i:nth-child(2),.kbx-pulse.s0 i:nth-child(2){animation-delay:.4s}
-.kbx-pulse.s1 i:nth-child(3),.kbx-pulse.s0 i:nth-child(3){animation-delay:.8s}
-.kbx-pulse.s0{--c:#f2c649}
+.kbx-pulse.s-go{--c:#34d399}.kbx-pulse.s-hold,.kbx-pulse.s-tbc{--c:#f5a524}.kbx-pulse.s0{--c:#f2c649}
+.kbx-pulse i{position:absolute;left:-22px;top:-22px;width:44px;height:44px;box-sizing:border-box;border-radius:50%;
+  border:1.5px solid var(--c);background:radial-gradient(circle,transparent 58%,color-mix(in srgb,var(--c) 22%,transparent) 100%);
+  opacity:0;transform:scale(.3);will-change:transform,opacity;backface-visibility:hidden}
+.kbx-pulse.s24 i:first-child{animation:kbxRing 3.2s cubic-bezier(.2,.6,.35,1) infinite}
+.kbx-pulse.s24 i+i{display:none}
+.kbx-pulse.s1 i,.kbx-pulse.s0 i{animation:kbxRing 1.8s cubic-bezier(.2,.6,.35,1) infinite}
+.kbx-pulse.s1 i+i,.kbx-pulse.s0 i+i{animation-delay:.9s}
 .kbx-pulse b{position:absolute;left:50%;top:10px;transform:translateX(-50%);white-space:nowrap;font-size:10.5px;font-weight:800;color:#0b1524;
   background:var(--c);border-radius:6px;padding:1px 6px;font-variant-numeric:tabular-nums;box-shadow:0 2px 8px #0006}
 .kbx-pulse b:empty{display:none}
-.kbx-pulse.still i{animation:none!important;opacity:.7;transform:scale(1.6)}
+.kbx-pulse.still i{animation:none!important;opacity:.75;transform:scale(.55)}
 .kbx-pulse.still i+i{display:none}
-@keyframes kbxRing{0%{transform:scale(.6);opacity:.95}100%{transform:scale(3.2);opacity:0}}
+@keyframes kbxRing{0%{transform:scale(.3);opacity:.9}70%{opacity:.25}100%{transform:scale(1);opacity:0}}
 
 /* ---- mobile ---- */
 @media (max-width:760px){
