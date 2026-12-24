@@ -7380,7 +7380,7 @@
     h += '</div>'; // end TAB 3
     return h;
   }
-  function renderCompanyDetail(p) {
+  function renderCompanyDetailCore(p) {
     var o = p.o || p, h = "";
     if (LANG === "ar" && (p.cat === "agency" || p.kind === "agency" || o.cat === "agency")) return renderAgencyCompanyArabic(p);
     if (LANG === "ar" && (p.cat === "propulsion" || p.kind === "propulsion" || o.cat === "propulsion")) return renderPropulsionDetail(p);
@@ -8294,7 +8294,7 @@
   var AGP_CACHE = null;
   function loadAgencyProfiles() {
     if (!AGP_CACHE) {
-      AGP_CACHE = fetch("data/agency_profiles_v1.json?_t=20261224-v41", { cache: "no-cache" })
+      AGP_CACHE = fetch("data/agency_profiles_v1.json?_t=20261224-v50", { cache: "no-cache" })
         .then(function (r) { return r.ok ? r.json() : null; })
         .catch(function () { return null; });
     }
@@ -8395,6 +8395,295 @@
       var legacy = document.getElementById("agLegacyDesc"); if (legacy) legacy.style.display = "none";
       slot.innerHTML = agpHtml(data.profiles[id], data.meta || {}, lang);
     });
+  }
+
+
+  // ---- Launch-company profile standard v1 (data/launch_profiles_v1.json) ----
+  var LP_CACHE = null, LP_CMP = [];
+  function loadLaunchProfiles() {
+    if (!LP_CACHE) {
+      LP_CACHE = fetch("data/launch_profiles_v1.json?_t=20261224-v50", { cache: "no-cache" })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .catch(function () { return null; });
+    }
+    return LP_CACHE;
+  }
+  function lpHtml(pid, pr, meta, lang, all) {
+    var isFa = lang === "fa";
+    function T3(fa, en, ar) { return lang === "fa" ? fa : lang === "ar" ? ar : en; }
+    function pick(o) { return o ? (o[lang] || o.en || o.fa || "") : ""; }
+    function sfx(o, k) { return o ? (o[k + "_" + lang] || o[k + "_en"] || o[k + "_fa"] || "") : ""; }
+    function fd(x) { x = String(x == null ? "" : x); return isFa ? x.replace(/\d/g, function (d) { return "۰۱۲۳۴۵۶۷۸۹".charAt(d); }) : x; }
+    function nf(n) { if (n == null) return ""; try { return fd(Number(n).toLocaleString(isFa ? "en-US" : lang === "ar" ? "en-US" : "en-US")); } catch (e) { return fd(n); } }
+    var GL = {}; (meta.glossary || []).forEach(function (g) { GL[g.k] = g[lang] || g.en; });
+    var GLRE = (meta.glossary || []).length ? new RegExp("\\b(" + meta.glossary.map(function (g) { return g.k.replace(/[.*+?^${}()|[\]\\\/]/g, "\\$&"); }).join("|") + ")\\b", "g") : null;
+    function tx(s) {
+      var e = esc(s == null ? "" : String(s));
+      if (isFa || lang === "ar") e = e.replace(/\d/g, function (d) { return isFa ? "۰۱۲۳۴۵۶۷۸۹".charAt(d) : d; });
+      return GLRE ? e.replace(GLRE, function (m) { return GL[m] ? '<abbr class="lp-gl" tabindex="0" title="' + esc(GL[m]) + '">' + m + "</abbr>" : m; }) : e;
+    }
+    function lab(o) { return o ? pick(o) : ""; }
+    var unk = T3("منتشرنشده", "Not published", "غير منشور");
+    function box(title, inner, cls) { return inner ? '<section class="agp-sec ' + (cls || "") + '"><h4>' + esc(title) + "</h4>" + inner + "</section>" : ""; }
+    function srcMap() { var m = {}; (pr.sources || []).forEach(function (s, i) { m[s.id] = { s: s, n: i + 1 }; }); return m; }
+    var SM = srcMap();
+    function cite(ids) {
+      if (!ids || !ids.length) return "";
+      return '<sup class="lp-cite">' + ids.map(function (i) { return SM[i] ? '<a href="#" onclick="lpGoSrc(this,' + SM[i].n + ');return false">' + fd(SM[i].n) + "</a>" : ""; }).join("") + "</sup>";
+    }
+    function ageDays(dt) { var t = Date.parse(dt); return isNaN(t) ? 0 : Math.floor((Date.now() - t) / 864e5); }
+    var stale = (meta.stale_after_days || 90);
+    function fresh(sec) {
+      var dt = (pr.section_dates || {})[sec]; if (!dt) return "";
+      var a = ageDays(dt), old = a > stale;
+      return '<span class="lp-fresh' + (old ? " old" : "") + '">' + esc(old ? T3("نیازمند بازبینی", "Needs re-verification", "يحتاج مراجعة") : T3("بررسی‌شده", "Verified", "تم التحقق")) + " · <bdi>" + esc(fd(dt)) + "</bdi></span>";
+    }
+    function head(title, sec) { return '<div class="lp-h"><b>' + esc(title) + "</b>" + (sec ? fresh(sec) : "") + "</div>"; }
+    function tagSt(map, key) { var m = meta[map] && meta[map][key]; return m ? '<span class="lp-st lp-st-' + esc(key) + '">' + esc(lab(m)) + "</span>" : ""; }
+    var id = pr.identity || {}, P = [], s;
+
+    // ---- Summary ----
+    s = '<div class="agp-badges">' + [lab(meta.entity_types && meta.entity_types[pr.entity_type]), lab(meta.operator_status && meta.operator_status[pr.operator_status]), tier(pr.tier)].filter(Boolean).map(function (x) { return "<span>" + esc(x) + "</span>"; }).join("") + "</div>";
+    function tier(t) { return t ? T3("سطح ", "Tier ", "المستوى ") + t : ""; }
+    s += head(T3("شناسنامه", "Identity", "الهوية"), "identity");
+    s += '<div class="grid2">';
+    s += cell(T3("سال تأسیس", "Founded", "سنة التأسيس"), id.founded ? fd(id.founded) : unk);
+    s += cell(T3("مقر", "Headquarters", "المقر"), sfx(id, "hq_city") || unk);
+    var hn = id.head ? (id.head["name_" + lang] || id.head.name_en) : "";
+    s += cell(T3("مدیر ارشد", "Head", "رئيس الجهة"), hn ? hn + (id.head.role ? " (" + pick(id.head.role) + ")" : "") : unk);
+    if (id.employees) s += cell(T3("کارکنان", "Employees", "الموظفون"), (id.employees.approx ? "≈ " : "") + nf(id.employees.value) + " · " + fd(id.employees.as_of));
+    if (id.listing) s += cell(T3("بورس", "Listing", "الإدراج"), id.listing.exchange ? id.listing.exchange + " " + (id.listing.ticker || "") + " · " + fd(id.listing.since || "") : pick(id.listing.status));
+    s += "</div>";
+    var fn = sfx(id, "founded_note"); if (fn) s += '<div class="agp-note">' + tx(fn) + "</div>";
+    s += '<p class="agp-intro">' + tx(pick(pr.intro)) + "</p>";
+    s += '<div class="lp-next" data-lpnext="' + esc(pid) + '"></div>';
+    if (pr.history) s += box(T3("تاریخچه", "History", "نبذة تاريخية"), "<p>" + tx(pick(pr.history)) + "</p>");
+    if (pr.did_you_know) s += box(T3("می‌دانستید؟", "Did you know?", "هل تعلم؟"), "<p>" + tx(pick(pr.did_you_know)) + "</p>");
+    if (pr.sites && pr.sites.length) {
+      var sl = pr.sites.map(function (sid) {
+        var st = (DATA.sites || []).find(function (x) { return x.id === sid; }); if (!st) return "";
+        var sn = lang === "fa" ? (st.fa || st.en) : lang === "ar" ? (st.ar || st.en || st.fa) : (st.en || st.fa);
+        return '<button type="button" onclick="openDetailById(\'' + esc(sid) + '\',\'site\')">📍 ' + esc(sn) + "</button>"; }).join("");
+      s += box(T3("پایگاه‌های پرتاب روی نقشه", "Launch sites on the map", "مواقع الإطلاق على الخريطة"), '<div class="agp-links">' + sl + "</div>");
+    }
+    P.push([T3("خلاصه", "Summary", "ملخص"), s]);
+
+    // ---- Fleet ----
+    function specRows(v) {
+      var sp = v.specs || {}, r = [];
+      function row(k, val) { r.push("<tr><th>" + esc(k) + "</th><td>" + (val == null || val === "" ? '<i class="lp-na">' + esc(unk) + "</i>" : val) + "</td></tr>"); }
+      row(T3("مرحله‌ها", "Stages", "المراحل"), sp.stages == null ? null : fd(sp.stages));
+      row(T3("ارتفاع", "Height", "الارتفاع"), sp.height_m == null ? null : "<bdi>" + fd(sp.height_m) + " m</bdi>");
+      row(T3("قطر", "Diameter", "القطر"), sp.diameter_m == null ? null : "<bdi>" + fd(sp.diameter_m) + " m</bdi>");
+      row(T3("جرم برخاست", "Liftoff mass", "كتلة الإقلاع"), sp.liftoff_mass_kg == null ? null : "<bdi>" + nf(sp.liftoff_mass_kg) + " kg</bdi>");
+      row(T3("پیشران", "Propellant", "الوقود"), sp.propellant ? tx(pick(sp.propellant)) : null);
+      var en = (sp.engines || []).map(function (e) {
+        var th = [e.thrust_kn_sl != null ? fd(e.thrust_kn_sl) + " kN (SL)" : "", e.thrust_kn_vac != null ? fd(e.thrust_kn_vac) + " kN (vac)" : ""].filter(Boolean).join(" · ");
+        return "<div><b><bdi>" + esc(e.name) + "</bdi></b> · " + esc(T3("مرحلهٔ ", "stage ", "المرحلة ") + fd(e.stage)) + (e.count != null ? " · ×" + fd(e.count) : "") + (th ? " · <bdi>" + th + "</bdi>" : "") + (e.note ? '<br><small>' + tx(pick(e.note)) + "</small>" : "") + "</div>"; }).join("");
+      row(T3("موتورها", "Engines", "المحركات"), en || null);
+      var pl = (sp.payload || []).map(function (x) {
+        var md = x.mode === "expendable" ? T3("مصرف‌شونده", "expendable", "يُستهلك") : x.mode === "reusable_downrange" ? T3("با فرود پایین‌دست", "downrange recovery", "استرجاع في اتجاه الرياح") : x.mode === "rtls" ? T3("بازگشت به پایگاه", "RTLS", "عودة للموقع") : T3("اعلام‌شده", "advertised", "معلن");
+        return "<div><b>" + tx(x.orbit) + "</b> " + (x.kg != null ? "<bdi>" + nf(x.kg) + " kg</bdi>" : esc(unk)) + " · " + esc(md) + (x.ref ? " · <small>" + tx(pick(x.ref)) + "</small>" : "") + "</div>"; }).join("");
+      row(T3("ظرفیت محموله", "Payload", "الحمولة"), pl || null);
+      row(T3("استفادهٔ مجدد", "Reusability", "إعادة الاستخدام"), sp.reusability ? tx(pick(sp.reusability)) : null);
+      return "<table class='lp-spec'>" + r.join("") + "</table>";
+    }
+    function vcard(v, ownerId, ownerName) {
+      var ff = v.first_flight || {}, on = LP_CMP.some(function (c) { return c.p === ownerId && c.v === v.id; });
+      var h = '<div class="lp-veh" id="lpv-' + esc(ownerId + "-" + v.id) + '"><div class="lp-vh"><b><bdi>' + esc(v.name) + "</bdi></b>" + tagSt("vehicle_status", v.status) + "</div>";
+      h += '<div class="lp-vs">' + tx(pick(v.class)) + (ff.date || ff.year ? " · " + T3("نخستین پرواز: ", "First flight: ", "أول رحلة: ") + "<bdi>" + esc(fd(ff.date || ff.year)) + "</bdi>" : "") + "</div>";
+      if (ff.kind) h += '<div class="lp-vs">' + tx(pick(ff.kind)) + "</div>";
+      h += "<p>" + tx(pick(v.intro || v.summary)) + "</p>";
+      h += '<details class="lp-det"><summary>' + esc(T3("جدول مشخصات فنی", "Technical specifications", "المواصفات التقنية")) + "</summary>" + specRows(v) +
+        '<div class="lp-ss">' + tagSt("spec_status", v.spec_status) + cite(v.spec_src) + "</div>" + (v.spec_note ? '<div class="agp-note">' + tx(pick(v.spec_note)) + "</div>" : "") + "</details>";
+      if (v.flights) h += '<div class="lp-fl"><b>' + esc(T3("پروازها", "Flights", "الرحلات")) + "</b> " + (v.flights.total != null ? "<bdi>" + fd(v.flights.total) + "</bdi>" : esc(unk)) +
+        (v.flights.failure != null ? " · " + esc(T3("ناموفق ", "failures ", "فاشلة ")) + "<bdi>" + fd(v.flights.failure) + "</bdi>" : "") + " · <small>" + esc(T3("تا ", "as of ", "حتى ")) + "<bdi>" + esc(fd(v.flights.as_of)) + "</bdi></small><div class='agp-note'>" + tx(pick(v.flights.scope)) + cite(v.flights.src) + "</div></div>";
+      h += '<button type="button" class="lp-cmpb' + (on ? " on" : "") + '" onclick="lpCmp(\'' + esc(ownerId) + "','" + esc(v.id) + "',this)\">" + esc(on ? T3("حذف از مقایسه", "Remove from compare", "إزالة من المقارنة") : T3("افزودن به مقایسه", "Add to compare", "أضف للمقارنة")) + "</button></div>";
+      return h;
+    }
+    s = head(T3("ناوگان پرتاب", "Launch fleet", "أسطول الإطلاق"), "vehicles");
+    s += '<div class="lp-cmpbox" id="lpCmpBox"></div>';
+    s += (pr.vehicles || []).map(function (v) { return vcard(v, pid, pr.name); }).join("");
+    P.push([T3("ناوگان", "Fleet", "الأسطول"), s]);
+
+    // ---- Stats ----
+    var st = pr.stats || {};
+    s = head(T3("آمار عملکرد", "Performance statistics", "إحصاءات الأداء"), "stats");
+    s += '<div class="grid2">' + cell(T3("تاریخ آمار", "As of", "حتى تاريخ"), fd(st.as_of || "")) +
+      cell(T3("تلاش‌ها", "Attempts", "المحاولات"), st.total_attempts == null ? unk : fd(st.total_attempts)) +
+      cell(T3("ناموفق", "Failures", "الفاشلة"), st.failures == null ? unk : fd(st.failures)) +
+      cell(T3("نرخ موفقیت", "Success rate", "نسبة النجاح"), st.success_rate ? fd(st.success_rate.value) + "%" : unk);
+    if (st.last) s += cell(T3("آخرین پرتاب", "Last launch", "آخر إطلاق"), st.last.name + " · " + fd(st.last.date));
+    s += "</div>";
+    if (st.success_rate && st.success_rate.basis) s += '<div class="agp-note">' + tx(pick(st.success_rate.basis)) + "</div>";
+    s += '<div class="agp-note">' + tx(pick(st.scope)) + "</div>";
+    if (st.by_year && st.by_year.length) {
+      var mx = Math.max.apply(null, st.by_year.map(function (y) { return y.launches; })) || 1;
+      s += box(T3("پرتاب در هر سال", "Launches per year", "الإطلاقات في السنة"), st.by_year.map(function (y) {
+        return '<div class="lp-bar"><span><bdi>' + esc(fd(y.year)) + '</bdi></span><i style="width:' + Math.max(4, Math.round(y.launches / mx * 100)) + '%"></i><em><bdi>' + fd(y.launches) + "</bdi>" + cite([y.src]) + "</em></div>"; }).join(""));
+    }
+    if (pr.anomalies && pr.anomalies.length) s += box(T3("ناکامی‌ها و رخدادهای غیرعادی", "Failures and anomalies", "الإخفاقات والحوادث"), pr.anomalies.map(function (a) {
+      return '<div class="agp-tl"><b><bdi>' + esc(fd(a.date)) + "</bdi></b> " + tx(pick(a.summary)) + cite(a.src) + "</div>"; }).join(""));
+    if (st.conflicts && st.conflicts.length) s += box(T3("اختلاف منابع", "Source conflicts", "تضارب المصادر"), "<ul>" + st.conflicts.map(function (c) { return "<li>" + tx(pick(c)) + "</li>"; }).join("") + "</ul>", "lp-warn");
+    P.push([T3("آمار", "Stats", "الإحصاءات"), s]);
+
+    // ---- History (two tracks) ----
+    function tl(track) {
+      return (pr.timeline || []).filter(function (e) { return e.track === track; }).sort(function (a, b) { return (a.year * 10000 + (a.month || 0) * 100 + (a.day || 0)) - (b.year * 10000 + (b.month || 0) * 100 + (b.day || 0)); }).map(function (e) {
+        var d = fd(e.year) + (e.month ? "/" + fd(e.month) : "") + (e.day ? "/" + fd(e.day) : "");
+        var cat = meta.timeline_categories && meta.timeline_categories[e.category];
+        return '<div class="agp-tl"><b><bdi>' + esc(d) + "</bdi></b> " + (e.first ? '<span class="lp-first" title="' + esc(T3("نخستین", "A first", "أول مرة")) + '">★</span> ' : "") + tx(e[lang] || e.en) + (cat ? ' <small class="lp-cat">' + esc(lab(cat)) + "</small>" : "") + cite(e.src) + "</div>"; }).join("");
+    }
+    s = head(T3("خط زمانی", "Timeline", "الخط الزمني"), "timeline");
+    s += box(T3("مسیر سازمانی و تجاری", "Organisational track", "المسار التنظيمي والتجاري"), tl("org"));
+    s += box(T3("مسیر فنی و عملیاتی", "Technical and operational track", "المسار التقني والتشغيلي"), tl("tech"));
+    P.push([T3("تاریخچه", "History", "التاريخ"), s]);
+
+    // ---- Network ----
+    s = head(T3("شبکهٔ روابط", "Relationship network", "شبكة العلاقات"), "network");
+    var byRole = {}; (pr.network || []).forEach(function (n) { (byRole[n.role] = byRole[n.role] || []).push(n); });
+    Object.keys(byRole).forEach(function (r) {
+      s += box(lab(meta.relation_roles && meta.relation_roles[r]) || r, byRole[r].map(function (n) {
+        var c = n.company_id && (DATA.companies || []).find(function (x) { return x.id === n.company_id; });
+        var nm = sfx(n, "org");
+        return '<div class="lp-rel"><b>' + (c ? '<a href="#" onclick="openDetailById(\'' + esc(n.company_id) + "','company');return false\">" + esc(nm) + "</a>" : esc(nm)) + "</b>" +
+          (n.status ? ' <small class="lp-cat">' + esc(n.status) + "</small>" : "") + (n.project ? "<div><small>" + tx(pick(n.project)) + (n.from ? " · " + fd(n.from) + (n.to ? "–" + fd(n.to) : "") : "") + "</small></div>" : "") + "<p>" + tx(pick(n.desc)) + cite(n.src) + "</p></div>"; }).join(""));
+    });
+    P.push([T3("شبکه", "Network", "الشبكة"), s]);
+
+    // ---- Services ----
+    var sv = pr.services || {};
+    s = head(T3("خدمات و مالی", "Services and finance", "الخدمات والمال"), "services");
+    s += box(T3("نحوهٔ رزرو پرتاب", "How to book a launch", "كيفية حجز إطلاق"), sv.booking ? "<p>" + tx(pick(sv.booking)) + "</p>" : '<p class="lp-na">' + tx(pick(sv.booking_note) || unk) + "</p>");
+    s += box(T3("قیمت منتشرشده", "Published price", "السعر المنشور"), '<p class="lp-na">' + tx(pick(sv.pricing_note) || unk) + "</p>");
+    if (sv.finance) s += box(T3("مالکیت و مالی", "Ownership and finance", "الملكية والمال"), "<p>" + tx(pick(sv.finance.ownership)) + "</p>" + (sv.finance.snapshot ? "<p>" + tx(pick(sv.finance.snapshot)) + cite(sv.finance.src) + "</p>" : ""));
+    s += box(T3("مجوزها و مقررات", "Licences and regulation", "التراخيص واللوائح"), (sv.licences && sv.licences.length) ? "<ul>" + sv.licences.map(function (l) { return "<li>" + tx(pick(l)) + "</li>"; }).join("") + "</ul>" : '<p class="lp-na">' + tx(pick(sv.licences_note) || unk) + "</p>");
+    P.push([T3("خدمات", "Services", "الخدمات"), s]);
+
+    // ---- FAQ, related, changes, sources ----
+    s = "";
+    if (pr.faq && pr.faq.length) s += box(T3("پرسش‌های پرتکرار", "FAQ", "أسئلة شائعة"), pr.faq.map(function (q) { return "<details><summary>" + esc(q["q_" + lang] || q.q_en) + "</summary><p>" + tx(q["a_" + lang] || q.a_en) + "</p></details>"; }).join(""));
+    if (pr.related && pr.related.length) {
+      var rl = pr.related.map(function (rid) { var c = (DATA.companies || []).find(function (x) { return x.id === rid; }); return c ? '<button type="button" onclick="openDetailById(\'' + esc(rid) + '\',\'company\')">' + esc(name(c)) + "</button>" : ""; }).join("");
+      if (rl) s += box(T3("نهادهای مرتبط", "Related", "جهات ذات صلة"), '<div class="agp-links">' + rl + "</div>");
+    }
+    if (pr.changes && pr.changes.length) s += box(T3("تغییرات اخیر", "Recent changes", "آخر التغييرات"), pr.changes.map(function (c) { return '<div class="agp-tl"><b><bdi>' + esc(fd(c.date)) + "</bdi></b> " + esc(c[lang] || c.en) + "</div>"; }).join(""));
+    s += box(T3("منابع", "Sources", "المصادر"), '<ol class="agp-src lp-src">' + (pr.sources || []).map(function (x) {
+      var lv = meta.source_levels && meta.source_levels[x.level];
+      return '<li id="lps-' + esc(pid) + "-" + esc(x.id) + '"><a href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">' + esc(x.title) + "</a>" + (lv ? " <em>" + esc(lab(lv)) + "</em>" : "") + (x.accessed ? " <small>" + esc(fd(x.accessed)) + "</small>" : "") + (x.note ? '<div class="agp-note">' + esc(x.note) + "</div>" : "") + "</li>"; }).join("") + "</ol>");
+    s += '<div class="agp-note">' + esc(T3("آخرین بررسی: ", "Last verified: ", "آخر تحقق: ")) + "<bdi>" + esc(fd(pr.verified_on || "")) + "</bdi></div>";
+    P.push([T3("پرسش و منابع", "FAQ & sources", "أسئلة ومصادر"), s]);
+
+    var h = '<div class="agp lp" data-lpid="' + esc(pid) + '">';
+    h += '<div class="agp-tabs" role="tablist">' + P.map(function (x, i) { return '<button type="button" role="tab" class="agp-tab' + (i ? "" : " on") + '" aria-selected="' + (i ? "false" : "true") + '" onclick="agpTab(this,' + i + ')">' + esc(x[0]) + "</button>"; }).join("") + "</div>";
+    h += P.map(function (x, i) { return '<div class="agp-panel' + (i ? "" : " on") + '" role="tabpanel">' + x[1] + "</div>"; }).join("");
+    return h + "</div>";
+  }
+  function esc2(x) { return esc(x == null ? "" : x); }
+  window.lpGoSrc = function (a, n) {
+    var root = a.closest(".agp"); if (!root) return;
+    var tabs = root.querySelectorAll(".agp-tab"); if (tabs.length) window.agpTab(tabs[tabs.length - 1], tabs.length - 1);
+    var li = root.querySelectorAll(".lp-src li")[n - 1]; if (li) { li.scrollIntoView({ block: "center" }); li.classList.add("lp-hl"); setTimeout(function () { li.classList.remove("lp-hl"); }, 1800); }
+  };
+  window.lpCmp = function (pid, vid, btn) {
+    var i = -1; LP_CMP.forEach(function (c, k) { if (c.p === pid && c.v === vid) i = k; });
+    if (i >= 0) LP_CMP.splice(i, 1); else { if (LP_CMP.length >= 2) LP_CMP.shift(); LP_CMP.push({ p: pid, v: vid }); }
+    var root = btn.closest(".lp"); lpRenderCmp(root);
+  };
+  function lpRenderCmp(root) {
+    if (!root) return;
+    loadLaunchProfiles().then(function (data) {
+      if (!data) return;
+      var lang = LANG, isFa = lang === "fa";
+      function T3(fa, en, ar) { return lang === "fa" ? fa : lang === "ar" ? ar : en; }
+      function pick(o) { return o ? (o[lang] || o.en || o.fa || "") : ""; }
+      function fd(x) { x = String(x == null ? "" : x); return isFa ? x.replace(/\d/g, function (d) { return "۰۱۲۳۴۵۶۷۸۹".charAt(d); }) : x; }
+      var unk = T3("منتشرنشده", "Not published", "غير منشور");
+      root.querySelectorAll(".lp-cmpb").forEach(function (b) {
+        var m = /lpCmp\('([^']+)','([^']+)'/.exec(b.getAttribute("onclick") || ""), on = m && LP_CMP.some(function (c) { return c.p === m[1] && c.v === m[2]; });
+        b.classList.toggle("on", !!on); b.textContent = on ? T3("حذف از مقایسه", "Remove from compare", "إزالة من المقارنة") : T3("افزودن به مقایسه", "Add to compare", "أضف للمقارنة");
+      });
+      var box = root.querySelector("#lpCmpBox"); if (!box) return;
+      if (!LP_CMP.length) { box.innerHTML = ""; return; }
+      var V = LP_CMP.map(function (c) { var p = data.profiles[c.p]; var v = p && p.vehicles.find(function (x) { return x.id === c.v; }); return v ? { v: v, p: p } : null; }).filter(Boolean);
+      if (V.length < 2) { box.innerHTML = '<div class="agp-note">' + esc(T3("یک پرتابگر دیگر برای مقایسه انتخاب کنید (از ناوگان همین شرکت یا شرکت دیگر).", "Pick a second vehicle to compare (from this or another company).", "اختر مُطلقًا ثانيًا للمقارنة (من هذه الشركة أو غيرها).")) + "</div>"; return; }
+      function cellv(f) { return V.map(function (x) { var r = f(x.v.specs || {}, x.v); return "<td>" + (r == null || r === "" ? '<i class="lp-na">' + esc(unk) + "</i>" : r) + "</td>"; }).join(""); }
+      function row(k, f) { return "<tr><th>" + esc(k) + "</th>" + cellv(f) + "</tr>"; }
+      var t = '<div class="lp-cmp"><table><thead><tr><th></th>' + V.map(function (x) { return "<th><bdi>" + esc(x.v.name) + "</bdi><small>" + esc(x.p.identity.hq_city_en || "") + "</small></th>"; }).join("") + "</tr></thead><tbody>" +
+        row(T3("وضعیت", "Status", "الحالة"), function (s, v) { return esc(pick(data.meta.vehicle_status[v.status])); }) +
+        row(T3("مرحله‌ها", "Stages", "المراحل"), function (s) { return s.stages == null ? null : fd(s.stages); }) +
+        row(T3("ارتفاع (m)", "Height (m)", "الارتفاع (م)"), function (s) { return s.height_m == null ? null : fd(s.height_m); }) +
+        row(T3("قطر (m)", "Diameter (m)", "القطر (م)"), function (s) { return s.diameter_m == null ? null : fd(s.diameter_m); }) +
+        row(T3("جرم برخاست (kg)", "Liftoff mass (kg)", "كتلة الإقلاع (كغ)"), function (s) { return s.liftoff_mass_kg == null ? null : fd(Number(s.liftoff_mass_kg).toLocaleString("en-US")); }) +
+        row(T3("ظرفیت LEO (kg)", "LEO payload (kg)", "حمولة LEO (كغ)"), function (s) { var p = (s.payload || []).filter(function (x) { return x.kg != null; }); return p.length ? p.map(function (x) { return fd(Number(x.kg).toLocaleString("en-US")) + " (" + esc(x.mode === "expendable" ? T3("مصرف‌شونده", "expendable", "يُستهلك") : x.mode === "reusable_downrange" ? T3("با فرود پایین‌دست", "downrange recovery", "استرجاع في اتجاه الرياح") : x.mode === "rtls" ? T3("بازگشت به پایگاه", "RTLS", "عودة للموقع") : T3("اعلام‌شده", "advertised", "معلن")) + ")"; }).join("<br>") : null; }) +
+        row(T3("وضعیت مشخصات", "Spec status", "حالة المواصفات"), function (s, v) { return esc(pick(data.meta.spec_status[v.spec_status])); }) +
+        "</tbody></table><div class='agp-note'>" + esc(T3("اعداد بدون برچسب «تأییدشده با سند رسمی» از منابع ثانویه‌اند و مقایسهٔ مستقیم ظرفیت‌ها بدون در نظر گرفتن مدار مرجع گمراه‌کننده است.", "Figures not marked as officially confirmed come from secondary sources, and comparing payloads without the reference orbit can mislead.", "الأرقام غير المؤكدة رسميًا من مصادر ثانوية، ومقارنة الحمولات دون المدار المرجعي قد تضلل.")) + "</div></div>";
+      box.innerHTML = t;
+    });
+  }
+  function lpNext(root, pr) {
+    var el = root.querySelector("[data-lpnext]"); if (!el) return;
+    var K = window.KEYBAN_EVENTS, lang = LANG;
+    function T3(fa, en, ar) { return lang === "fa" ? fa : lang === "ar" ? ar : en; }
+    function fd(x) { x = String(x); return lang === "fa" ? x.replace(/\d/g, function (d) { return "۰۱۲۳۴۵۶۷۸۹".charAt(d); }) : x; }
+    var ev = (K && K.state && K.state.events) || [];
+    var m = (pr.events_match || []).map(function (x) { return x.toLowerCase(); });
+    var now = Date.now(), up = ev.filter(function (e) { return e.kind === "launch" && e.net && e.net > now - 3600e3 && m.some(function (k) { return String(e.prov || "").toLowerCase().indexOf(k) >= 0; }); }).sort(function (a, b) { return a.net - b.net; }).slice(0, 3);
+    var rec = ev.filter(function (e) { return e.kind === "launch" && e.net && e.net <= now && m.some(function (k) { return String(e.prov || "").toLowerCase().indexOf(k) >= 0; }); }).sort(function (a, b) { return b.net - a.net; }).slice(0, 2);
+    function line(e, past) {
+      var d = new Date(e.net), ds = d.toISOString().slice(0, 16).replace("T", " ") + " UTC";
+      var cd = "";
+      if (!past) { var s = Math.floor((e.net - now) / 1000), dd = Math.floor(s / 86400), hh = Math.floor(s % 86400 / 3600), mm = Math.floor(s % 3600 / 60); cd = (s < 0 ? "" : " · " + fd(dd + "d " + hh + "h " + mm + "m")); }
+      return '<div class="lp-ev"><b><bdi>' + esc(e.name || e.rocketEn || "") + "</bdi></b><small><bdi>" + esc(fd(ds)) + "</bdi>" + cd + "</small></div>";
+    }
+    if (!up.length && !rec.length) { el.innerHTML = ""; return; }
+    el.innerHTML = '<section class="agp-sec"><h4>' + esc(T3("پرتاب‌های پیش‌رو و اخیر این شرکت", "This company's next and recent launches", "الإطلاقات القادمة والأخيرة للشركة")) + "</h4>" +
+      up.map(function (e) { return line(e, false); }).join("") + rec.map(function (e) { return line(e, true); }).join("") +
+      '<button type="button" class="lp-evb" onclick="window.KEYBAN_EVENTS&&KEYBAN_EVENTS.open()">' + esc(T3("باز کردن مرکز رویدادها", "Open events centre", "فتح مركز الأحداث")) + "</button></section>";
+  }
+  function lpMount(id, lang, tries) {
+    loadLaunchProfiles().then(function (data) {
+      if (!data || !data.profiles || !data.profiles[id]) return;
+      var slot = document.querySelector('[data-lprofile="' + id + '"]');
+      if (!slot) { if ((tries || 0) < 20) setTimeout(function () { lpMount(id, lang, (tries || 0) + 1); }, 60); return; }
+      var par = slot.parentNode, pr = data.profiles[id];
+      Array.prototype.forEach.call(par.querySelectorAll(".d-desc"), function (n) { n.style.display = "none"; });
+      var ov = par.querySelector("#compTabOverview");
+      if (ov) {
+        Array.prototype.forEach.call(ov.children, function (n) { n.style.display = "none"; });
+        ov.appendChild(slot);
+        ov.style.display = "block"; ov.classList.add("active");
+      }
+      Array.prototype.forEach.call(par.querySelectorAll(".site-tabs .site-tab-btn"), function (b) {
+        var oc = b.getAttribute("onclick") || "";
+        if (/'(vehicles|timeline)'/.test(oc)) b.style.display = "none";
+        else if (/'overview'/.test(oc)) b.textContent = lang === "fa" ? "شناسنامه و نقش محوری" : lang === "ar" ? "الملف التعريفي والدور الرئيس" : "Overview & Core Role";
+      });
+      var kk = par.querySelector(".d-kicker"); if (kk) kk.textContent = t("cat_launch");
+      slot.innerHTML = lpHtml(id, pr, data.meta || {}, lang, data);
+      var root = slot.querySelector(".lp"); lpRenderCmp(root); lpNext(root, pr);
+    });
+  }
+  function lpSiteMount(sid, lang, tries) {
+    loadLaunchProfiles().then(function (data) {
+      if (!data) return;
+      var slot = document.querySelector('[data-lpsite="' + sid + '"]'); if (!slot) { if ((tries || 0) < 20) setTimeout(function () { lpSiteMount(sid, lang, (tries || 0) + 1); }, 60); return; }
+      var out = [];
+      Object.keys(data.profiles).forEach(function (pid) { var p = data.profiles[pid]; if ((p.sites || []).indexOf(sid) < 0) return;
+        var c = (DATA.companies || []).find(function (x) { return x.id === pid; });
+        out.push('<button type="button" onclick="openDetailById(\'' + esc(pid) + '\',\'company\')">🚀 ' + esc(c ? name(c) : pid) + "</button>"); });
+      if (!out.length) { slot.style.display = "none"; return; }
+      var T = lang === "fa" ? "شرکت‌های پرتاب این پایگاه" : lang === "ar" ? "شركات الإطلاق في هذا الموقع" : "Launch companies at this site";
+      slot.innerHTML = '<section class="agp-sec"><h4>' + esc(T) + '</h4><div class="agp-links">' + out.join("") + "</div></section>";
+    });
+  }
+  function renderCompanyDetail(p) {
+    var o = p.o || p, h = renderCompanyDetailCore(p);
+    if (typeof h === "string" && o.id && (p.cat === "launch" || o.cat === "launch" || p.kind === "launch")) {
+      h += '<div data-lprofile="' + esc(o.id) + '"></div>';
+      setTimeout(function () { lpMount(o.id, LANG, 0); }, 0);
+    }
+    return h;
   }
 
   function renderAgencyDetail(p) {
@@ -12780,7 +13069,7 @@
       return;
     }
     if (cat === "site" || kind === "site") {
-      $("#detailBody").innerHTML = applyCountrySpecificDisplay(renderSiteDetail(p), p.o || p);
+      $("#detailBody").innerHTML = applyCountrySpecificDisplay(renderSiteDetail(p), p.o || p) + ((p.o || p).id ? '<div data-lpsite="' + esc((p.o || p).id) + '"></div>' : ""); if ((p.o || p).id) lpSiteMount((p.o || p).id, LANG, 0);
       $("#detail").classList.add("open");
       return;
     }

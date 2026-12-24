@@ -2074,3 +2074,45 @@ html[lang="fa"] .topbar .logo b, html[lang="ar"] .topbar .logo b{letter-spacing:
 .agp-tab{flex:0 0 auto;font:inherit;font-size:11.5px;min-height:36px;padding:6px 13px;border-radius:18px;border:1px solid var(--line);background:var(--bg2);color:var(--muted);cursor:pointer;white-space:nowrap}
 .agp-tab.on{background:var(--accent,#38bdf8);border-color:var(--accent,#38bdf8);color:#04121c;font-weight:700}
 .agp-panel{display:none}.agp-panel.on{display:block}
+
+/* launch-company profile v1 */
+.lp-h{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;margin:0 0 8px;font-size:12px}
+.lp-fresh{font-size:10px;padding:2px 8px;border-radius:10px;border:1px solid var(--line);color:var(--muted);background:var(--bg2)}
+.lp-fresh.old{color:#f59e0b;border-color:#f59e0b}
+.lp-st{display:inline-block;font-size:10px;padding:2px 8px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--accent-tx,var(--text));margin-inline-start:6px;white-space:nowrap}
+.lp-st-operational{color:var(--green)}.lp-st-retired{color:var(--muted)}.lp-st-conflict{color:#f59e0b}
+.lp-veh{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:10px}
+.lp-vh{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px}
+.lp-vs{font-size:10.5px;color:var(--muted);margin-top:2px;line-height:1.6}
+.lp-veh p{font-size:11px;line-height:1.85;margin:6px 0}
+.lp-det{margin:6px 0;border:1px solid var(--line);border-radius:8px;padding:6px 8px;background:var(--bg)}
+.lp-det summary{cursor:pointer;font-size:11.5px;min-height:32px;display:flex;align-items:center}
+.lp-spec{width:100%;border-collapse:collapse;font-size:11px;margin-top:6px}
+.lp-spec th,.lp-spec td{text-align:start;vertical-align:top;padding:5px 6px;border-top:1px solid var(--line);line-height:1.7}
+.lp-spec th{width:34%;color:var(--muted);font-weight:600}
+.lp-na{color:var(--muted);font-style:normal;font-size:11px}
+.lp-ss{margin-top:6px}
+.lp-fl{font-size:11px;margin-top:6px;line-height:1.7}
+.lp-cmpb,.lp-evb{font:inherit;font-size:11px;min-height:38px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text);cursor:pointer;margin-top:6px}
+.lp-cmpb.on{border-color:var(--accent,#38bdf8);color:var(--accent-tx,var(--text))}
+.lp-cmp{overflow-x:auto;margin-bottom:10px;border:1px solid var(--accent,#38bdf8);border-radius:10px;padding:6px;background:var(--bg2)}
+.lp-cmp table{border-collapse:collapse;font-size:11px;min-width:100%}
+.lp-cmp th,.lp-cmp td{padding:6px 8px;border-top:1px solid var(--line);text-align:start;vertical-align:top;line-height:1.6}
+.lp-cmp thead th{border-top:0}.lp-cmp small{display:block;color:var(--muted);font-weight:400}
+.lp-bar{display:grid;grid-template-columns:44px 1fr auto;gap:8px;align-items:center;font-size:11px;margin-bottom:4px}
+.lp-bar i{display:block;height:10px;border-radius:5px;background:var(--accent,#38bdf8)}.lp-bar em{font-style:normal;color:var(--muted)}
+.lp-warn{border-color:#f59e0b}
+.lp-first{color:var(--amber,#f59e0b)}
+.lp-cat{color:var(--muted);font-size:10px;margin-inline-start:4px}
+.lp-rel{border-top:1px solid var(--line);padding:6px 0}.lp-rel:first-of-type{border-top:0}.lp-rel p{margin:2px 0 0}
+.lp-rel a{color:var(--accent-tx,var(--text))}
+.lp-cite{font-size:9px;margin-inline-start:2px}.lp-cite a{padding:2px 3px;color:var(--accent-tx,var(--text));text-decoration:none}
+.lp-gl{text-decoration:underline dotted;cursor:help}
+.lp-hl{background:rgba(56,189,248,.18);border-radius:6px}
+.lp-ev{display:flex;flex-direction:column;gap:1px;padding:5px 0;border-top:1px solid var(--line);font-size:11.5px}.lp-ev:first-of-type{border-top:0}.lp-ev small{color:var(--muted)}
+.lp .grid2{margin-bottom:6px}
+
+/* v48: long legacy tagline badges must wrap inside the detail panel (desktop too) */
+#detailBody .d-head{flex-wrap:wrap;row-gap:6px}
+#detailBody .d-head>div:first-child{min-width:0}
+#detailBody .d-head>span{white-space:normal!important;max-width:100%;box-sizing:border-box;line-height:1.6;overflow-wrap:anywhere}
