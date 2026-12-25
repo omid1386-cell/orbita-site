@@ -8301,7 +8301,7 @@
   var AGP_CACHE = null;
   function loadAgencyProfiles() {
     if (!AGP_CACHE) {
-      AGP_CACHE = fetch("data/agency_profiles_v1.json?_t=20261224-v51", { cache: "no-cache" })
+      AGP_CACHE = fetch("data/agency_profiles_v1.json?_t=20261224-v66", { cache: "no-cache" })
         .then(function (r) { return r.ok ? r.json() : null; })
         .catch(function () { return null; });
     }
@@ -8409,7 +8409,7 @@
   var LP_CACHE = null, LP_CMP = [];
   function loadLaunchProfiles() {
     if (!LP_CACHE) {
-      LP_CACHE = fetch("data/launch_profiles_v1.json?_t=20261224-v51", { cache: "no-cache" })
+      LP_CACHE = fetch("data/launch_profiles_v1.json?_t=20261224-v66", { cache: "no-cache" })
         .then(function (r) { return r.ok ? r.json() : null; })
         .catch(function () { return null; });
     }
@@ -8689,6 +8689,10 @@
     if (typeof h === "string" && o.id && (p.cat === "launch" || o.cat === "launch" || p.kind === "launch")) {
       h += '<div data-lprofile="' + esc(o.id) + '"></div>';
       setTimeout(function () { lpMount(o.id, LANG, 0); }, 0);
+    }
+    if (typeof h === "string" && o.id && (o.__mp_sub || p.cat === "satmaker" || p.cat === "components" || o.cat === "satmaker" || o.cat === "components" || (window.KEYBAN_MP_EXTRA && window.KEYBAN_MP_EXTRA[o.id])) && window.KEYBAN_MP) {
+      h += '<div data-mprofile="' + esc(o.id) + '"></div>';
+      setTimeout(function () { window.KEYBAN_MP.mount(o.id, LANG, 0); }, 0);
     }
     return h;
   }
@@ -12936,7 +12940,9 @@
   });
 
   var raspehrStage5LastDetail = null;
+  window.KEYBAN_OPEN_DETAIL = function (p) { return openDetail(p); };
   function openDetail(p) {
+    window.__KEYBAN_LAST_DETAIL = p;
     if (!p) return;
     // S3: display the role-specific source dossier, not a load-order-dependent copy.
     if (p.o && p.cat && p.o.__raspehr_role_records) {

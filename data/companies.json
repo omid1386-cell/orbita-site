@@ -28633,301 +28633,6 @@
   "location_en": "South El Monte, United States"
  },
  {
-  "id": "mt-aerospace",
-  "cat": "satmaker",
-  "en": "MT Aerospace",
-  "fa": "MT Aerospace",
-  "country": "Germany",
-  "country_fa": "آلمان",
-  "city": "Augsburg",
-  "city_fa": "آوگسبورگ",
-  "lat": 48.3884,
-  "lon": 10.8933,
-  "founded": 1969,
-  "site": "https://mt-aerospace.de",
-  "products": [
-   "Ariane 6 Cryogenic Tanks",
-   "Launcher Metallic Structures",
-   "PHOEBUS Composite Upper Stage Tanks",
-   "SLS Tank Dome Segments",
-   "Launch Pad Equipment"
-  ],
-  "en_d": "The largest German supplier to Ariane 6. Its cryogenic tanks and metallic structures make up about ten percent of the launcher.",
-  "fa_d": "بزرگ‌ترین تأمین‌کنندهٔ آلمانی آریان ۶. مخازن برودتی و سازه‌های فلزی آن حدود ده درصد کل پرتابگر را می‌سازند.",
-  "future_plans_fa": [
-   "مخازن کامپوزیتی فیبوس برای بلاک ۲ آریان ۶",
-   "تولید سری قطعات ۲۷ موشک تا پرواز ۴۲",
-   "مخازن فشار بالا برای پرتابگرهای سبک متانی"
-  ],
-  "future_plans_en": [
-   "PHOEBUS composite tanks for Ariane 6 Block 2",
-   "Series production for 27 rockets through flight 42",
-   "High-pressure tanks for light methane launchers"
-  ],
-  "linkedin": "https://www.linkedin.com/company/mt-aerospace-ag",
-  "org_type_fa": "زیرمجموعهٔ کامل گروه او‌اچ‌بی (آلمان)",
-  "org_type_en": "Wholly owned OHB subsidiary (Germany)",
-  "location_fa": "آوگسبورگ، آلمان",
-  "history_fa": "ریشهٔ شرکت به بخش فناوری گروه مان در سال ۱۹۶۹ برمی‌گردد. از آغاز برنامهٔ آریان مخزن‌ساز این خانواده بوده است. در سال ۲۰۰۵ او‌اچ‌بی و شریک سرمایه‌گذارش آن را خریدند و نام ام‌تی ایروسپیس گرفت. مخازن هیدروژن و اکسیژن صد آریان ۵ در آوگسبورگ ساخته شد. برای آریان ۶ خطوط تولید تازه در سال ۲۰۱۸ گشایش یافت. سهم شرکت حدود ده درصد کل پرتابگر است. زیرمجموعهٔ مکاترونیکس آن سکوی پرتاب کورو را هم ساخت. در اکتبر ۲۰۲۵ او‌اچ‌بی مالک صددرصد شرکت شد.",
-  "product_history_fa": "از مخازن فولادی نخستین آریان‌ها تا آلیاژ آلومینیوم-لیتیوم آریان ۶ و مخازن کامپوزیتی بدون لاینر برنامهٔ فیبوس.",
-  "notable_missions_fa": [
-   "مخازن صد فروند آریان ۵ و همهٔ پروازهای آریان ۶",
-   "گنبدهای مخزن مرحلهٔ بالایی موشک ماه‌نورد اس‌ال‌اس",
-   "ساخت تأسیسات مکانیکی سکوی پرتاب آریان ۶ در کورو"
-  ],
-  "history_en": "The company's roots go back to MAN's technology arm in 1969. It has been the Ariane family's tank maker since the program began. In 2005 OHB and an investment partner bought it and it became MT Aerospace. The hydrogen and oxygen tanks of one hundred Ariane 5s were built in Augsburg. New production lines for Ariane 6 opened in 2018. The company's share is about ten percent of the whole launcher. Its Mechatronics subsidiary also built the Kourou launch pad. In October 2025 OHB became the sole shareholder.",
-  "product_history_en": "From the tanks of the first Arianes to Ariane 6's aluminum-lithium alloy and the linerless composite tanks of PHOEBUS.",
-  "notable_missions_en": [
-   "Tanks for one hundred Ariane 5s and every Ariane 6 flight",
-   "Tank domes for the SLS Moon rocket's upper stage",
-   "Building the mechanical facilities of the Ariane 6 pad at Kourou"
-  ],
-  "maker_class_fa": "قطعه‌ساز زیرسامانه",
-  "maker_class_en": "Subsystem maker",
-  "specialty_fa": "مخازن برودتی و سازه‌های فلزی پرتابگر",
-  "specialty_en": "Cryogenic tanks and metallic launcher structures",
-  "flagship_product_fa": "مخازن برودتی آریان ۶",
-  "flagship_product_en": "Ariane 6 Cryogenic Tanks",
-  "flagship_product_status_fa": "عملیاتی",
-  "flagship_product_status_en": "Operational",
-  "flagship_product_app_fa": "مخازن هیدروژن و اکسیژن مرحلهٔ اصلی و بالایی؛ از پرواز نخست ۲۰۲۴",
-  "flagship_product_app_en": "Hydrogen and oxygen tanks of the core and upper stages; flying since the 2024 maiden flight",
-  "product_lines_bilingual": [
-   {
-    "name_fa": "مخازن برودتی آریان ۶",
-    "name_en": "Ariane 6 Cryogenic Tanks",
-    "type_fa": "مخزن پیشرانهٔ برودتی",
-    "type_en": "Cryogenic propellant tank",
-    "class_fa": "مرحلهٔ اصلی و بالایی آریان ۶",
-    "class_en": "Ariane 6 core and upper stages",
-    "status_fa": "عملیاتی",
-    "status_en": "Operational",
-    "used_on_fa": "هر پرواز آریان ۶؛ قرارداد سری پروازهای ۱۶ تا ۴۲",
-    "used_on_en": "Every Ariane 6 flight; a series contract covers flights 16 to 42",
-    "engineering_desc_fa": "آلیاژ آلومینیوم-لیتیوم سبک با رواداری دهم میلی‌متری. قطعات در آوگسبورگ شکل می‌گیرند و در برمن جوش می‌خورند.",
-    "engineering_desc_en": "Light aluminum-lithium alloy with tenth-millimeter tolerances. Parts are formed in Augsburg and welded in Bremen.",
-    "customer_ids": [
-     "arianegroup"
-    ]
-   },
-   {
-    "name_fa": "سازه‌های فلزی پرتابگر",
-    "name_en": "Launcher Metallic Structures",
-    "type_fa": "سازهٔ پروازی",
-    "type_en": "Flight structures",
-    "class_fa": "آریان ۶",
-    "class_en": "Ariane 6",
-    "status_fa": "عملیاتی",
-    "status_en": "Operational",
-    "used_on_fa": "سازه‌های میان‌مخزنی، دامن‌های جلو و عقب بوستر و بخش‌هایی از موتور ولکن ۲.۱",
-    "used_on_en": "Inter-tank structures, booster front and rear skirts and parts of the Vulcain 2.1 engine",
-    "engineering_desc_fa": "شکل‌دهی فلز با فرایند ساچمه‌کوبی هوشمند. هوش مصنوعی ضرب‌ها را تنظیم می‌کند تا کارایی بالا و هزینه پایین بماند.",
-    "engineering_desc_en": "Metal forming with intelligent shot peening. AI tunes the strikes to keep performance high and cost low.",
-    "customer_ids": [
-     "arianegroup"
-    ]
-   },
-   {
-    "name_fa": "مخازن کامپوزیتی فیبوس",
-    "name_en": "PHOEBUS Composite Tanks",
-    "type_fa": "مخزن کامپوزیتی بدون لاینر",
-    "type_en": "Linerless composite tank",
-    "class_fa": "مرحلهٔ بالایی نسل بعد آریان ۶",
-    "class_en": "Ariane 6 next-generation upper stage",
-    "status_fa": "در دست توسعه",
-    "status_en": "In development",
-    "used_on_fa": "بلاک ۲ آریان ۶ در برنامهٔ آینده",
-    "used_on_en": "The future Ariane 6 Block 2",
-    "engineering_desc_fa": "مخازن هیدروژن و اکسیژن تمام‌کربنی بدون پوستهٔ فلزی داخلی. قرارداد ۳۵ میلیون یورویی ۲۰۲۲ با آریان‌گروپ.",
-    "engineering_desc_en": "All-carbon hydrogen and oxygen tanks with no inner metal liner. A €35M contract signed with ArianeGroup in 2022.",
-    "customer_ids": [
-     "arianegroup",
-     "esa"
-    ]
-   },
-   {
-    "name_fa": "گنبدهای مخزن اس‌ال‌اس ناسا",
-    "name_en": "NASA SLS Tank Domes",
-    "type_fa": "بخش مخزن برودتی",
-    "type_en": "Cryogenic tank segments",
-    "class_fa": "مرحلهٔ بالایی اکتشافی اس‌ال‌اس",
-    "class_en": "The SLS Exploration Upper Stage",
-    "status_fa": "در دست ساخت",
-    "status_en": "In production",
-    "used_on_fa": "موشک ماه‌نورد ناسا در برنامهٔ آرتمیس",
-    "used_on_en": "NASA's Moon rocket in the Artemis program",
-    "engineering_desc_fa": "گنبدهای مخزن هیدروژن مرحلهٔ بالایی اکتشافی به سفارش بوئینگ. گسترش همکاری فراآتلانتیکی آوگسبورگ.",
-    "engineering_desc_en": "Hydrogen tank dome segments for the Exploration Upper Stage, ordered by Boeing. An expanding transatlantic tie for Augsburg.",
-    "customer_ids": [
-     "boeing",
-     "nasa"
-    ]
-   },
-   {
-    "name_fa": "تجهیزات سکوی پرتاب",
-    "name_en": "Launch Pad Equipment",
-    "type_fa": "تأسیسات زمینی",
-    "type_en": "Ground facilities",
-    "class_fa": "سکوی پرتاب آریان ۶ در کورو",
-    "class_en": "The Ariane 6 pad at Kourou",
-    "status_fa": "عملیاتی",
-    "status_en": "Operational",
-    "used_on_fa": "مجموعهٔ پرتاب شمارهٔ ۴ از ۲۰۲۴",
-    "used_on_en": "Launch complex ELA-4 since 2024",
-    "engineering_desc_fa": "زیرمجموعهٔ ام‌تی مکاترونیکس تأسیسات مکانیکی سکو را به سفارش آژانس فضایی فرانسه ساخت.",
-    "engineering_desc_en": "Subsidiary MT Mechatronics built the pad's mechanical facilities for France's space agency.",
-    "customer_ids": [
-     "cnes-france"
-    ]
-   }
-  ],
-  "satellites_built_fa": "ماهواره نمی‌سازد؛ حدود ده درصد هر آریان ۶ ساختهٔ اوست.",
-  "satellites_built_en": "Builds no satellites; about ten percent of every Ariane 6 is its work.",
-  "customers_fa": [
-   "آریان‌گروپ",
-   "آژانس فضایی اروپا",
-   "بوئینگ و ناسا",
-   "آژانس فضایی فرانسه"
-  ],
-  "customers_en": [
-   "ArianeGroup",
-   "ESA",
-   "Boeing and NASA",
-   "CNES"
-  ],
-  "milestones_fa": [
-   {
-    "year": "۱۹۶۹",
-    "title": "ریشه در گروه مان",
-    "desc": "بخش فناوری مان کار سازه‌های فضایی را آغاز کرد و مخزن‌ساز خانوادهٔ آریان شد."
-   },
-   {
-    "year": "۲۰۰۵",
-    "title": "تولد ام‌تی ایروسپیس",
-    "desc": "او‌اچ‌بی و شریک سرمایه‌گذارش شرکت را از گروه مان خریدند."
-   },
-   {
-    "year": "۲۰۱۸",
-    "title": "خطوط تولید آریان ۶",
-    "desc": "تأسیسات مدرن آوگسبورگ گشایش یافت و نخستین مخزن هیدروژن آریان ۶ به برمن رفت."
-   },
-   {
-    "year": "۲۰۲۲",
-    "title": "قرارداد فیبوس",
-    "desc": "قرارداد ۳۵ میلیون یورویی توسعهٔ مخازن کامپوزیتی مرحلهٔ بالایی امضا شد."
-   },
-   {
-    "year": "۲۰۲۴",
-    "title": "پرواز نخست آریان ۶",
-    "desc": "مخازن و سازه‌های آوگسبورگ در پرواز تاریخی نخست به کار رفتند."
-   },
-   {
-    "year": "۲۰۲۵",
-    "title": "سری ۲۷ موشک",
-    "desc": "قرارداد تولید سری پروازهای ۱۶ تا ۴۲ امضا شد؛ او‌اچ‌بی مالک صددرصد شرکت شد."
-   }
-  ],
-  "milestones_en": [
-   {
-    "year": "1969",
-    "title": "MAN roots",
-    "desc": "MAN's technology arm began space structures and became the Ariane family's tank maker."
-   },
-   {
-    "year": "2005",
-    "title": "MT Aerospace born",
-    "desc": "OHB and an investment partner bought the company from the MAN Group."
-   },
-   {
-    "year": "2018",
-    "title": "Ariane 6 lines",
-    "desc": "Modern Augsburg facilities opened and the first Ariane 6 hydrogen tank shipped to Bremen."
-   },
-   {
-    "year": "2022",
-    "title": "PHOEBUS contract",
-    "desc": "A €35M deal to develop composite upper-stage tanks was signed."
-   },
-   {
-    "year": "2024",
-    "title": "Ariane 6 maiden flight",
-    "desc": "Augsburg's tanks and structures flew on the historic first launch."
-   },
-   {
-    "year": "2025",
-    "title": "27-rocket series",
-    "desc": "A series contract for flights 16–42 was signed; OHB became sole owner."
-   }
-  ],
-  "ar": "إم تي إيروسبيس (MT Aerospace)",
-  "ar_d": "أكبر مورّد ألماني لبرنامج Ariane 6؛ تشكّل خزاناته المبردة وهياكله المعدنية نحو 10% من مركبة الإطلاق.",
-  "specialty_ar": "خزانات مبردة وهياكل معدنية لمركبات الإطلاق",
-  "flagship_product_ar": "خزانات Ariane 6 المبردة",
-  "flagship_product_app_ar": "خزانات الهيدروجين والأكسجين للمرحلتين الرئيسة والعليا؛ وتطير منذ الرحلة الأولى عام 2024.",
-  "satellites_built_ar": "لا تصنع أقماراً؛ تشكّل أعمالها نحو 10% من كل مركبة Ariane 6.",
-  "maker_class_ar": "مصنّع أنظمة فرعية",
-  "satellite_industry_role": "component_or_payload_supplier",
-  "verified_role_en": "Launcher structures, tanks and space hardware supplier; not complete-satellite manufacturer",
-  "verified_role_fa": "تأمین‌کننده سازه، مخزن پرتابگر و تجهیزات فضایی؛ نه سازنده ماهواره کامل",
-  "country_ar": "ألمانيا",
-  "org_type_ar": "شركة تابعة ومملوكة بالكامل لمجموعة OHB (ألمانيا)",
-  "history_ar": "تعود جذور الشركة إلى قسم التكنولوجيا في مجموعة MAN عام 1969. ومنذ بداية برنامج Ariane كانت تصنع الخزانات لهذه العائلة. وفي عام 2005 اشترتها OHB وشريكها الاستثماري وأصبح اسمها MT Aerospace. صُنعت في أوغسبورغ خزانات الهيدروجين والأكسجين لما يقارب 100 صاروخ Ariane 5. وافتُتحت خطوط إنتاج جديدة لـAriane 6 عام 2018. تمثل منتجات الشركة نحو 10% من مركبة الإطلاق كاملة. كما صنعت شركتها التابعة للميكاترونيات منصة الإطلاق في كورو. وفي أكتوبر 2025 أصبحت OHB مالكًا كاملًا للشركة.",
-  "product_history_ar": "تطورت المنتجات من الخزانات الفولاذية لصواريخ Ariane المبكرة إلى سبائك الألومنيوم والليثيوم في Ariane 6، والخزانات المركبة دون بطانة في برنامج Phoebus.",
-  "flagship_product_status_ar": "تشغيلي",
-  "future_plans_ar": [
-   "خزانات Phoebus المركّبة للنسخة الثانية من أريان 6",
-   "الإنتاج المتسلسل لمكونات 27 صاروخاً حتى الرحلة 42",
-   "خزانات عالية الضغط لمركبات الإطلاق الخفيفة العاملة بالميثان"
-  ],
-  "customers_ar": [
-   "أريان غروب",
-   "وكالة الفضاء الأوروبية",
-   "بوينغ وناسا",
-   "وكالة الفضاء الفرنسية (CNES)"
-  ],
-  "notable_missions_ar": [
-   "خزانات مئة صاروخ أريان 5 وجميع رحلات أريان 6",
-   "قباب خزانات المرحلة العليا لصاروخ SLS المخصص للقمر",
-   "بناء التجهيزات الميكانيكية لمنصة إطلاق أريان 6 في كورو"
-  ],
-  "milestones_ar": [
-   {
-    "year": "۱۹۶۹",
-    "title_ar": "الجذور في MAN",
-    "desc_ar": "بدأت الذراع التقنية لمجموعة MAN إنتاج هياكل فضائية وأصبحت مورّداً لخزانات عائلة أريان."
-   },
-   {
-    "year": "۲۰۰۵",
-    "title_ar": "تأسيس MT Aerospace",
-    "desc_ar": "اشترت OHB وشريك استثماري الشركة من مجموعة MAN."
-   },
-   {
-    "year": "۲۰۱۸",
-    "title_ar": "خطوط أريان 6",
-    "desc_ar": "افتُتحت منشآت حديثة في أوغسبورغ وشُحن أول خزان هيدروجين لأريان 6 إلى بريمن."
-   },
-   {
-    "year": "۲۰۲۲",
-    "title_ar": "عقد PHOEBUS",
-    "desc_ar": "توقيع اتفاق بقيمة 35 مليون يورو لتطوير خزانات مركّبة للمرحلة العليا."
-   },
-   {
-    "year": "۲۰۲۴",
-    "title_ar": "أول رحلة لأريان 6",
-    "desc_ar": "حلّقت خزانات وهياكل أوغسبورغ في الإطلاق الأول التاريخي."
-   },
-   {
-    "year": "۲۰۲۵",
-    "title_ar": "سلسلة من 27 صاروخاً",
-    "desc_ar": "توقيع عقد إنتاج متسلسل للرحلات 16–42؛ وأصبحت OHB المالك الوحيد."
-   }
-  ],
-  "location_en": "Augsburg, Germany",
-  "location_ar": "أوغسبورغ، ألمانيا",
-  "verified_role_ar": "مورّد هياكل وخزانات مركبات الإطلاق والمعدات الفضائية؛ وليس مصنّع أقمار صناعية كاملة",
-  "city_ar": "أوغسبورغ"
- },
- {
   "id": "coaes",
   "cat": "satmaker",
   "en": "CAES Advanced Electronics",
@@ -37351,274 +37056,6 @@
   "location_en": "Westminster, Colorado; manufacturing plant in Palo Alto",
   "location_ar": "وستمنستر، كولورادو؛ المصنع في بالو ألتو",
   "city_ar": "وستمنستر، كولورادو"
- },
- {
-  "id": "sstl",
-  "cat": "satmaker",
-  "en": "Surrey Satellite Technology (SSTL)",
-  "fa": "سوری ستلایت تکنولوژی (SSTL)",
-  "country": "United Kingdom",
-  "country_fa": "بریتانیا",
-  "city": "Guildford",
-  "city_fa": "گیلدفورد",
-  "lat": 51.2434,
-  "lon": -0.592,
-  "founded": 1985,
-  "site": "https://www.sstl.co.uk",
-  "products": [
-   "Small Satellite Platforms",
-   "Galileo Navigation Payloads",
-   "Lunar Pathfinder",
-   "Earth Observation Constellations"
-  ],
-  "fa_d": "پدر ماهواره‌های کوچک جهان. بیش از ۷۰ ماهواره برای ۲۲ کشور و ۳۴ محمولهٔ ناوبری گالیله از دل دانشگاه سوری.",
-  "en_d": "The world's small-satellite pioneer. Over 70 satellites for 22 countries and 34 Galileo navigation payloads, born of the University of Surrey.",
-  "org_type_fa": "زیرمجموعهٔ ایرباس (بریتانیا)",
-  "org_type_en": "An Airbus subsidiary (United Kingdom)",
-  "location_fa": "گیلدفورد، بریتانیا",
-  "maker_class_fa": "کامل‌ساز ماهوارهٔ کوچک",
-  "maker_class_en": "Small-satellite manufacturer",
-  "specialty_fa": "ماهواره‌های کوچک کم‌هزینه با قطعات تجاری",
-  "specialty_en": "Low-cost small satellites with commercial parts",
-  "history_fa": "مارتین سوئیتینگ در دانشگاه سوری ایدهٔ جسورانه‌ای داشت: ماهواره با قطعات تجاری معمولی. ماهوارهٔ یوست-۱ در ۱۹۸۱ از گوشهٔ آزمایشگاه دانشگاه به مدار رفت و پنج سال بیش از عمر طراحی کار کرد. شرکت در ۱۹۸۵ از دانشگاه جدا شد. از آن زمان بیش از ۷۰ ماهواره برای ۲۲ کشور ساخته است. نخستین ماهوارهٔ سامانهٔ گالیله یعنی جیووی-ای کار همین شرکت بود. بین ۲۰۱۰ تا ۲۰۲۰ هر ۳۴ محمولهٔ ناوبری نسل نخست گالیله را تحویل داد. از ۲۰۰۹ زیرمجموعهٔ ایرباس است ولی هویت مستقلش را نگه داشته. جالب آنکه ایلان ماسک در ۲۰۰۴ سهامدار کوچکش شد و ایرباس بعدها سهم او را خرید.",
-  "history_en": "At the University of Surrey, Martin Sweeting had a bold idea: satellites from ordinary commercial parts. UoSAT-1 flew in 1981 from a corner of a university lab and outlived its design life by five years. The company spun out in 1985. Since then it has built over 70 satellites for 22 countries. The first Galileo satellite, GIOVE-A, was its work. Between 2010 and 2020 it delivered all 34 first-generation Galileo navigation payloads. Since 2009 it has been an Airbus subsidiary while keeping its own identity. Curiously, Elon Musk became a small shareholder in 2004, with Airbus later buying him out.",
-  "product_history_fa": "از میکروماهواره‌های دانشگاهی تا منظومهٔ پایش بلایا، محموله‌های گالیله و حالا مخابرات مدار ماه.",
-  "product_history_en": "From university microsats to the Disaster Monitoring Constellation, Galileo payloads and now lunar communications.",
-  "flagship_product_fa": "محموله‌های ناوبری گالیله",
-  "flagship_product_en": "Galileo Navigation Payloads",
-  "flagship_product_status_fa": "عملیاتی",
-  "flagship_product_status_en": "Operational",
-  "flagship_product_app_fa": "قلب ناوبری ۳۴ ماهوارهٔ نسل نخست گالیله",
-  "flagship_product_app_en": "The navigation heart of 34 first-generation Galileo satellites",
-  "product_lines_bilingual": [
-   {
-    "name_fa": "سکوهای ماهوارهٔ کوچک",
-    "name_en": "Small Satellite Platforms",
-    "type_fa": "میکرو و مینی‌ماهواره",
-    "type_en": "Micro and minisatellites",
-    "class_fa": "۱۰ تا ۵۰۰ کیلوگرم",
-    "class_en": "10 to 500 kg",
-    "status_fa": "عملیاتی",
-    "status_en": "Operational",
-    "used_on_fa": "بیش از ۷۰ مأموریت برای ۲۲ کشور",
-    "used_on_en": "Over 70 missions for 22 countries",
-    "engineering_desc_fa": "قطعات تجاری ارزان با مهندسی هوشمند. همین رویکرد اقتصاد فضا را دگرگون کرد.",
-    "engineering_desc_en": "Cheap commercial parts with clever engineering. This approach changed the economics of space.",
-    "customer_ids": []
-   },
-   {
-    "name_fa": "محموله‌های ناوبری گالیله",
-    "name_en": "Galileo Navigation Payloads",
-    "type_fa": "محمولهٔ ناوبری",
-    "type_en": "Navigation payload",
-    "class_fa": "۳۴ ماهوارهٔ عملیاتی",
-    "class_en": "34 operational satellites",
-    "status_fa": "عملیاتی",
-    "status_en": "Operational",
-    "used_on_fa": "همهٔ ماهواره‌های گالیلهٔ ساخت او‌اچ‌بی",
-    "used_on_en": "Every OHB-built Galileo satellite",
-    "engineering_desc_fa": "ساعت‌های اتمی و زنجیرهٔ سیگنال ناوبری. تحویل یک‌دهه‌ای بدون وقفه.",
-    "engineering_desc_en": "Atomic clocks and the navigation signal chain, delivered for a decade without pause.",
-    "customer_ids": [
-     "esa"
-    ]
-   },
-   {
-    "name_fa": "لونار پث‌فایندر",
-    "name_en": "Lunar Pathfinder",
-    "type_fa": "ماهوارهٔ رلهٔ مخابراتی ماه",
-    "type_en": "Lunar comms relay satellite",
-    "class_fa": "مدارگرد ماه",
-    "class_en": "Lunar orbiter",
-    "status_fa": "در دست ساخت",
-    "status_en": "In production",
-    "used_on_fa": "رلهٔ داده برای مأموریت‌های سمت پنهان و قطب جنوب ماه",
-    "used_on_en": "Data relay for far-side and lunar south pole missions",
-    "engineering_desc_fa": "پروژهٔ مشترک ناسا و آژانس اروپا. پلی به منظومهٔ ناوبری و مخابرات ماه.",
-    "engineering_desc_en": "A NASA-ESA project; a stepping stone to a lunar comms and navigation constellation.",
-    "customer_ids": [
-     "esa",
-     "nasa"
-    ]
-   },
-   {
-    "name_fa": "منظومه‌های رصد زمین",
-    "name_en": "Earth Observation Constellations",
-    "type_fa": "رصدی کوچک",
-    "type_en": "Small imaging satellites",
-    "class_fa": "منظومه‌های چندکشوری",
-    "class_en": "Multi-nation constellations",
-    "status_fa": "میراث پروازی",
-    "status_en": "Flight heritage",
-    "used_on_fa": "منظومهٔ پایش بلایا و ده‌ها ماهوارهٔ ملی",
-    "used_on_en": "The Disaster Monitoring Constellation and dozens of national satellites",
-    "engineering_desc_fa": "کشورها با بودجهٔ محدود صاحب ماهوارهٔ ملی شدند. آزمایش حذف زبالهٔ فضایی ریموو دبری هم در کارنامه است.",
-    "engineering_desc_en": "Nations on modest budgets gained their own satellites. The RemoveDEBRIS junk-removal demo is on the record too.",
-    "customer_ids": []
-   }
-  ],
-  "satellites_built_fa": "بیش از ۷۰ ماهواره برای ۲۲ کشور؛ به‌علاوه ۳۴ محمولهٔ گالیله؛ هشت فضاپیما هم‌اکنون در سالن مونتاژ.",
-  "satellites_built_en": "Over 70 satellites for 22 countries, plus 34 Galileo payloads; eight spacecraft currently in assembly.",
-  "customers_fa": [
-   "آژانس فضایی اروپا",
-   "ناسا",
-   "دولت‌های ۲۲ کشور",
-   "او‌اچ‌بی (محموله‌های گالیله)"
-  ],
-  "customers_en": [
-   "ESA",
-   "NASA",
-   "Governments of 22 countries",
-   "OHB (Galileo payloads)"
-  ],
-  "milestones_fa": [
-   {
-    "year": "۱۹۸۱",
-    "title": "یوست-۱",
-    "desc": "ماهوارهٔ دانشگاهی با قطعات تجاری پرواز کرد و پنج سال بیش از عمر طراحی دوام آورد."
-   },
-   {
-    "year": "۱۹۸۵",
-    "title": "تأسیس شرکت",
-    "desc": "جدایی از دانشگاه سوری برای تجاری‌سازی مهندسی ماهوارهٔ کوچک."
-   },
-   {
-    "year": "۲۰۰۵",
-    "title": "جیووی-ای",
-    "desc": "نخستین ماهوارهٔ سامانهٔ گالیله ساخته و پرتاب شد."
-   },
-   {
-    "year": "۲۰۰۹",
-    "title": "پیوستن به ایرباس",
-    "desc": "آستریوم سهام دانشگاه را خرید؛ شرکت زیر چتر ایرباس ماند."
-   },
-   {
-    "year": "۲۰۱۸",
-    "title": "ریموو دبری",
-    "desc": "نمایش موفق فناوری‌های حذف زبالهٔ فضایی با تور و زوبین."
-   },
-   {
-    "year": "۲۰۲۰",
-    "title": "پایان تحویل گالیله",
-    "desc": "سی‌وچهارمین محمولهٔ ناوبری پس از یک دهه تحویل شد."
-   }
-  ],
-  "milestones_en": [
-   {
-    "year": "1981",
-    "title": "UoSAT-1",
-    "desc": "The university satellite of commercial parts flew and outlived its design life by five years."
-   },
-   {
-    "year": "1985",
-    "title": "Company founded",
-    "desc": "Spun out of the University of Surrey to commercialize small-satellite engineering."
-   },
-   {
-    "year": "2005",
-    "title": "GIOVE-A",
-    "desc": "The first satellite of the Galileo system was built and launched."
-   },
-   {
-    "year": "2009",
-    "title": "Joining Airbus",
-    "desc": "Astrium bought the university's shares; the firm stayed under the Airbus umbrella."
-   },
-   {
-    "year": "2018",
-    "title": "RemoveDEBRIS",
-    "desc": "A successful demo of debris removal with a net and harpoon."
-   },
-   {
-    "year": "2020",
-    "title": "Galileo deliveries end",
-    "desc": "The 34th navigation payload shipped after a decade of work."
-   }
-  ],
-  "notable_missions_fa": [
-   "جیووی-ای: نخستین ماهوارهٔ گالیله در مدار",
-   "۳۴ محمولهٔ ناوبری نسل نخست گالیله",
-   "لونار پث‌فایندر: رلهٔ مخابراتی مدار ماه برای ناسا و آژانس اروپا"
-  ],
-  "notable_missions_en": [
-   "GIOVE-A: the first Galileo satellite in orbit",
-   "All 34 first-generation Galileo navigation payloads",
-   "Lunar Pathfinder: a lunar comms relay for NASA and ESA"
-  ],
-  "future_plans_fa": [
-   "تکمیل و پرتاب لونار پث‌فایندر",
-   "سهم در منظومهٔ مخابرات و ناوبری ماه مون‌لایت",
-   "هشت فضاپیمای در دست ساخت برای مشتریان جهانی"
-  ],
-  "future_plans_en": [
-   "Completing and launching Lunar Pathfinder",
-   "A role in the Moonlight lunar comms and navigation constellation",
-   "Eight spacecraft in build for global customers"
-  ],
-  "ar": "ساري لتقنيات الأقمار الصناعية (SSTL)",
-  "ar_d": "رائدة عالمياً في الأقمار الصغيرة. صنعت أكثر من 70 قمراً لـ22 دولة و34 حمولة ملاحية لـGalileo، وانطلقت من جامعة Surrey.",
-  "specialty_ar": "أقمار صغيرة منخفضة التكلفة بمكوّنات تجارية",
-  "flagship_product_ar": "حمولات الملاحة لنظام Galileo",
-  "flagship_product_app_ar": "تمثل القلب الملاحي لـ34 قمراً من الجيل الأول في Galileo.",
-  "satellites_built_ar": "أكثر من 70 قمراً لـ22 دولة، إضافة إلى 34 حمولة Galileo؛ وثماني مركبات فضائية قيد التجميع حالياً.",
-  "maker_class_ar": "مصنّع أقمار صناعية صغيرة",
-  "satellite_industry_role": "complete_spacecraft_or_constellation_builder",
-  "country_ar": "المملكة المتحدة",
-  "org_type_ar": "شركة تابعة لإيرباص (المملكة المتحدة)",
-  "history_ar": "طرح مارتن سويتينغ في جامعة ساري فكرة جريئة: تصنيع الأقمار الصناعية باستخدام مكونات تجارية اعتيادية. انطلق القمر UoSAT-1 عام 1981 من مختبر جامعي إلى المدار، وعمل خمس سنوات إضافية فوق عمره التصميمي. انفصلت الشركة عن الجامعة عام 1985. ومنذ ذلك الحين صنعت أكثر من 70 قمرًا لصالح 22 دولة. وكان القمر GIOVE-A، أول قمر في نظام Galileo، من صنعها. وبين عامي 2010 و2020 سلّمت جميع حمولات الملاحة البالغ عددها 34 لنسخة Galileo التشغيلية الأولى. وهي تابعة لـAirbus منذ عام 2009 لكنها احتفظت بهويتها المستقلة. وكان إيلون ماسك مساهمًا صغيرًا فيها عام 2004، ثم اشترت Airbus حصته لاحقًا.",
-  "product_history_ar": "امتد تطور الشركة من الأقمار الجامعية الصغيرة إلى منظومات رصد الكوارث وحمولات Galileo، ثم الاتصالات في المدار القمري.",
-  "flagship_product_status_ar": "تشغيلي",
-  "future_plans_ar": [
-   "استكمال Lunar Pathfinder وإطلاقه",
-   "المساهمة في كوكبة الاتصالات والملاحة القمرية Moonlight",
-   "ثماني مركبات فضائية قيد الإنشاء لعملاء عالميين"
-  ],
-  "customers_ar": [
-   "وكالة الفضاء الأوروبية",
-   "ناسا",
-   "حكومات 22 دولة",
-   "OHB (حمولات غاليليو)"
-  ],
-  "notable_missions_ar": [
-   "GIOVE-A: أول قمر من منظومة Galileo يصل إلى المدار",
-   "34 حمولة ملاحة للجيل الأول من Galileo",
-   "Lunar Pathfinder: مرحّل اتصالات في مدار القمر لصالح ناسا ووكالة الفضاء الأوروبية"
-  ],
-  "milestones_ar": [
-   {
-    "year": "۱۹۸۱",
-    "title_ar": "UoSAT-1",
-    "desc_ar": "أُطلق قمر الجامعة المبني من مكونات تجارية وعمل خمس سنوات أكثر من عمره التصميمي."
-   },
-   {
-    "year": "۱۹۸۵",
-    "title_ar": "تأسيس الشركة",
-    "desc_ar": "انبثقت من جامعة ساري لتسويق هندسة الأقمار الصغيرة."
-   },
-   {
-    "year": "۲۰۰۵",
-    "title_ar": "GIOVE-A",
-    "desc_ar": "صُنع وأُطلق أول قمر تابع لمنظومة Galileo."
-   },
-   {
-    "year": "۲۰۰۹",
-    "title_ar": "الانضمام إلى إيرباص",
-    "desc_ar": "اشترت Astrium حصص الجامعة وظلت الشركة ضمن مجموعة إيرباص."
-   },
-   {
-    "year": "۲۰۱۸",
-    "title_ar": "RemoveDEBRIS",
-    "desc_ar": "عرض ناجح لتقنية إزالة الحطام الفضائي بواسطة شبكة وحربة."
-   },
-   {
-    "year": "۲۰۲۰",
-    "title_ar": "انتهاء تسليم حمولات Galileo",
-    "desc_ar": "شُحنت حمولة الملاحة الرابعة والثلاثون بعد عقد من العمل."
-   }
-  ],
-  "location_en": "Guildford, United Kingdom",
-  "location_ar": "غيلدفورد، المملكة المتحدة",
-  "city_ar": "غيلدفورد"
  },
  {
   "id": "reshetnev",
@@ -48555,153 +47992,6 @@
   ]
  },
  {
-  "id": "all-space",
-  "en": "ALL.SPACE Networks Limited",
-  "fa": "ALL.SPACE Networks Limited",
-  "ar": "أول سبيس",
-  "country": "United Kingdom",
-  "country_fa": "بریتانیا",
-  "country_ar": "المملكة المتحدة",
-  "city": "Reading",
-  "city_fa": "ردینگ",
-  "city_ar": "ريدينغ",
-  "lat": 51.4627484,
-  "lon": -1.0084512,
-  "site": "https://www.all.space/",
-  "cat": "satmaker",
-  "legal_registration": "08706503",
-  "founded": 2013,
-  "en_d": "ALL.SPACE Networks Limited designs electronically steered, multi-link satellite communications terminals. Formerly Isotropic Systems; its products are ground/mobile user equipment, not spacecraft buses.",
-  "history_en": "ALL.SPACE Networks Limited designs electronically steered, multi-link satellite communications terminals. Formerly Isotropic Systems; its products are ground/mobile user equipment, not spacecraft buses.",
-  "maker_class_en": "Satellite ground terminal developer",
-  "specialty_en": "Multi-orbit ground terminals",
-  "location_note_en": "Engineering campus: units 2–6, 64 Portman Road, Reading. The point represents the mapped building at number 64, not an individual unit or entrance. UK head office is elsewhere.",
-  "org_type_en": "Space technology company",
-  "flagship_product_en": "Hydra MAX",
-  "flagship_product_status_en": "Announced by company; not independently qualified",
-  "flagship_product_app_en": "A dual-beam terminal for simultaneous satellite links; the company reported a demonstration in 2025. It is not an onboard satellite subsystem.",
-  "satellites_built_en": "No satellite build count recorded; see sources.",
-  "future_plans_en": [
-   "In 2025 the company described Hydra KuKa in final design, test and certification; no completion date is established."
-  ],
-  "milestones_en": [
-   {
-    "year": "2013",
-    "title": "Company incorporated as Isotropic Systems"
-   },
-   {
-    "year": "2022",
-    "title": "Renamed ALL.SPACE Networks"
-   },
-   {
-    "year": "2025",
-    "title": "Company reported Hydra MAX demonstration"
-   }
-  ],
-  "fa_d": "شرکت ALL.SPACE Networks طراح پایانه‌های مخابرات ماهواره‌ای چندپیوندی با هدایت الکترونیکی است. نام پیشین آن Isotropic Systems بود؛ محصول یادشده پایانهٔ زمینی یا متحرک است، نه ماهواره.",
-  "history_fa": "شرکت ALL.SPACE Networks طراح پایانه‌های مخابرات ماهواره‌ای چندپیوندی با هدایت الکترونیکی است. نام پیشین آن Isotropic Systems بود؛ محصول یادشده پایانهٔ زمینی یا متحرک است، نه ماهواره.",
-  "maker_class_fa": "طراح پایانهٔ زمینی ارتباط ماهواره‌ای",
-  "specialty_fa": "پایانه‌های زمینی چندمداره",
-  "location_note_fa": "پردیس مهندسی: واحدهای ۲ تا ۶، 64 Portman Road، ردینگ. نقطه نمایندهٔ ساختمان شمارهٔ ۶۴ است، نه واحد یا ورودی دقیق؛ مقر بریتانیا نشانی دیگری دارد.",
-  "org_type_fa": "شرکت فناوری فضایی",
-  "flagship_product_fa": "پایانهٔ هایدرا مکس",
-  "flagship_product_status_fa": "معرفی‌شده توسط شرکت؛ تأیید مستقل صلاحیت ثبت نشده",
-  "flagship_product_app_fa": "پایانهٔ دوپرتویی برای ارتباط هم‌زمان با ماهواره‌ها؛ شرکت نمایش آن را در ۲۰۲۵ گزارش کرد. این محصول زیرسامانهٔ نصب‌شده در ماهواره نیست.",
-  "satellites_built_fa": "شمار ساخت ماهواره ثبت نشده؛ منابع را ببینید.",
-  "future_plans_fa": [
-   "شرکت در ۲۰۲۵ توسعهٔ Hydra KuKa را در مرحلهٔ طراحی نهایی، آزمون و تأیید معرفی کرد؛ تاریخ تکمیل تأیید نشده است."
-  ],
-  "milestones_fa": [
-   {
-    "year": "2013",
-    "title": "ثبت شرکت با نام Isotropic Systems"
-   },
-   {
-    "year": "2022",
-    "title": "تغییر نام به ALL.SPACE Networks"
-   },
-   {
-    "year": "2025",
-    "title": "شرکت نمایش Hydra MAX را گزارش کرد"
-   }
-  ],
-  "ar_d": "تصمم ALL.SPACE Networks محطات اتصالات ساتلية متعددة الوصلات موجهة إلكترونياً. كان اسمها Isotropic Systems؛ ومنتجاتها معدات أرضية أو متنقلة وليست منصات أقمار.",
-  "history_ar": "تصمم ALL.SPACE Networks محطات اتصالات ساتلية متعددة الوصلات موجهة إلكترونياً. كان اسمها Isotropic Systems؛ ومنتجاتها معدات أرضية أو متنقلة وليست منصات أقمار.",
-  "maker_class_ar": "مطوّر محطات أرضية للاتصالات الساتلية",
-  "specialty_ar": "محطات أرضية متعددة المدارات",
-  "location_note_ar": "الحرم الهندسي: الوحدات ٢–٦، 64 Portman Road في ريدينغ. النقطة تمثل المبنى رقم ٦٤ لا وحدة أو مدخلاً محدداً؛ للمقر البريطاني عنوان آخر.",
-  "org_type_ar": "شركة تقنية فضائية",
-  "flagship_product_ar": "محطة هايدرا ماكس",
-  "flagship_product_status_ar": "أعلنته الشركة؛ لم يثبت التأهيل بصورة مستقلة",
-  "flagship_product_app_ar": "محطة ذات حزمتين لوصلات ساتلية متزامنة؛ أعلنت الشركة عرضاً لها عام ٢٠٢٥. ليست نظاماً مركباً على القمر.",
-  "satellites_built_ar": "لم يسجل عدد الأقمار المصنعة؛ راجع المصادر.",
-  "future_plans_ar": [
-   "وصفت الشركة في ٢٠٢٥ منصة Hydra KuKa بأنها قيد التصميم النهائي والاختبار والتأهيل؛ ولم يثبت تاريخ اكتمال."
-  ],
-  "milestones_ar": [
-   {
-    "year": "2013",
-    "title_ar": "تسجيل الشركة باسم Isotropic Systems"
-   },
-   {
-    "year": "2022",
-    "title_ar": "تغيير الاسم إلى ALL.SPACE Networks"
-   },
-   {
-    "year": "2025",
-    "title_ar": "أعلنت الشركة عرض Hydra MAX"
-   }
-  ],
-  "coordinates_precision": "mapped_address_building_point",
-  "coordinate_source_url": "https://www.openstreetmap.org/way/120197800",
-  "address_source_url": "https://www.all.space/contact",
-  "location_reviewed_on": "2026-10-23",
-  "products": [
-   "Hydra MAX"
-  ],
-  "product_lines_bilingual": [
-   {
-    "name_en": "Hydra MAX",
-    "type_en": "Multi-orbit ground terminal",
-    "class_en": "Satellite ground terminal developer",
-    "engineering_desc_en": "A dual-beam terminal for simultaneous satellite links; the company reported a demonstration in 2025. It is not an onboard satellite subsystem.",
-    "used_on_en": "Ground or mobile satcom; demonstration reported by company.",
-    "status_en": "Announced by company; not independently qualified",
-    "name_fa": "پایانهٔ هایدرا مکس",
-    "type_fa": "پایانهٔ زمینی چندمداره",
-    "class_fa": "طراح پایانهٔ زمینی ارتباط ماهواره‌ای",
-    "engineering_desc_fa": "پایانهٔ دوپرتویی برای ارتباط هم‌زمان با ماهواره‌ها؛ شرکت نمایش آن را در ۲۰۲۵ گزارش کرد. این محصول زیرسامانهٔ نصب‌شده در ماهواره نیست.",
-    "used_on_fa": "ارتباط ماهواره‌ای زمینی یا متحرک؛ نمایش به گزارش شرکت.",
-    "status_fa": "معرفی‌شده توسط شرکت؛ تأیید مستقل صلاحیت ثبت نشده",
-    "name_ar": "محطة هايدرا ماكس",
-    "type_ar": "محطة أرضية متعددة المدارات",
-    "class_ar": "مطوّر محطات أرضية للاتصالات الساتلية",
-    "engineering_desc_ar": "محطة ذات حزمتين لوصلات ساتلية متزامنة؛ أعلنت الشركة عرضاً لها عام ٢٠٢٥. ليست نظاماً مركباً على القمر.",
-    "used_on_ar": "اتصالات أرضية أو متنقلة؛ العرض حسب تقرير الشركة.",
-    "status_ar": "أعلنته الشركة؛ لم يثبت التأهيل بصورة مستقلة",
-    "customer_ids": []
-   }
-  ],
-  "evidence_sources": [
-   {
-    "label_en": "Legal identity and former names",
-    "url": "https://find-and-update.company-information.service.gov.uk/company/08706503"
-   },
-   {
-    "label_en": "Hydra MAX demonstration and KuKa plan",
-    "url": "https://www.all.space/insights/all-space-announces-hydra-max"
-   },
-   {
-    "label_en": "Telesat collaboration",
-    "url": "https://www.all.space/insights/terminal-collaboration-for-telesat-lightspeed"
-   }
-  ],
-  "aliases": [
-   "Isotropic Systems Ltd",
-   "ALL.SPACE Networks Limited"
-  ]
- },
- {
   "id": "maya-htt-uk",
   "en": "Maya HTT UK Ltd",
   "fa": "مایا اچ‌تی‌تی بریتانیا",
@@ -55096,394 +54386,6 @@
   "orbita_release_note": {
    "release_date": "2026-11-13",
    "inventory_id": "DISC-0026",
-   "status": "RESEARCH_PREVIEW",
-   "expert_review_pending": true,
-   "language_parity": "FA_FULL_EN_AR_CONDENSED",
-   "geo_precision": "approximate_city_center",
-   "unresolved_tasks": [
-    "Confirm legal identity and current operator if not already independently documented",
-    "Obtain facility/device model-specific technical sheets and dated operational history",
-    "Check mission-by-mission flight heritage and distinguish proposals from achieved missions",
-    "Prepare verified FA/EN/AR and map metadata only after science review"
-   ]
-  }
- },
- {
-  "id": "orbita-nec-space-technologies",
-  "cat": "components",
-  "en": "NEC Space Technologies, Ltd.",
-  "fa": "فناوری‌های فضایی NEC",
-  "ar": "إن إي سي لتقنيات الفضاء",
-  "country": "Japan",
-  "country_fa": "ژاپن",
-  "country_ar": "اليابان",
-  "city": "Fuchu, Tokyo",
-  "city_fa": "فوچو، توکیو",
-  "city_ar": "فوتشو، طوكيو",
-  "lat": 35.668,
-  "lon": 139.476,
-  "coordinate_precision": "approximate_city_center",
-  "site": "https://www.necspace.co.jp/en/",
-  "en_d": "NEC Space Technologies is a Japanese space-equipment company whose stated April 2026 snapshot lists 482 employees and ¥7 billion of capital including reserves. The legal entity must be distinguished from the wider NEC group's historic space activities.",
-  "fa_d": "فهرست تأمین‌کنندگان قطعات ماهواره در کاتالوگ رسمی ژاپن (نسخه ۲۰۲۵)؛ حضور در فهرست به‌خودی‌خود سابقه پرواز هر محصول را ثابت نمی‌کند.",
-  "ar_d": "NEC Space Technologies شركة يابانية للمعدات الفضائية؛ وتذكر بيانات أبريل 2026 عدد 482 موظفاً ورأسمالاً مع الاحتياطيات قدره 7 مليارات ين. يجب تمييز شخصيتها القانونية عن التاريخ الفضائي الأوسع لمجموعة NEC.",
-  "org_type_fa": "سازنده قطعات و زیرسامانه‌های فضایی",
-  "org_type_en": "Space components and subsystems",
-  "org_type_ar": "مصنّع مكونات وأنظمة فرعية فضائية",
-  "parent_institution": "",
-  "logo": "assets/img/orbita-logo/orbita-nec-space-technologies.svg",
-  "logo_kind": "orbita_editorial_nonofficial",
-  "orbita_marker_code": "NE",
-  "orbita_verified_profile": {
-   "schema_version": 3,
-   "profile_type": "components",
-   "summary": {
-    "fa": "فهرست تأمین‌کنندگان قطعات ماهواره در کاتالوگ رسمی ژاپن (نسخه ۲۰۲۵)؛ حضور در فهرست به‌خودی‌خود سابقه پرواز هر محصول را ثابت نمی‌کند.",
-    "en": "NEC Space Technologies is a Japanese space-equipment company whose stated April 2026 snapshot lists 482 employees and ¥7 billion of capital including reserves. The legal entity must be distinguished from the wider NEC group's historic space activities.",
-    "ar": "NEC Space Technologies شركة يابانية للمعدات الفضائية؛ وتذكر بيانات أبريل 2026 عدد 482 موظفاً ورأسمالاً مع الاحتياطيات قدره 7 مليارات ين. يجب تمييز شخصيتها القانونية عن التاريخ الفضائي الأوسع لمجموعة NEC."
-   },
-   "review_scope": {
-    "fa": "نسخه نمایشی پژوهشی KEYBAN بر پایه منابع درج‌شده. ارزیابی ادعاها و ثبت حقوقی همه زیرمجموعه‌ها هنوز نهایی نیست؛ مختصات برخی نشان‌ها تقریبی است. در فارسی، متن تفصیلی مستند و در انگلیسی و عربی خلاصه تخصصی هر تب نمایش داده می‌شود؛ خلاصه‌ها جایگزین ترجمه کامل همه گزاره‌ها نیستند.",
-    "en": "KEYBAN research preview, based on listed sources. Complete legal, operator and claim-by-claim checks remain open. Some map positions are approximate. English and Arabic provide sourced section-level synopses; full individual Persian research statements are not yet translated one by one.",
-    "ar": "نسخة بحثية تجريبية من KEYBAN تستند إلى المصادر المدرجة. لا تزال مراجعة الهويات القانونية والمشغّلين وجميع الادعاءات غير مكتملة، وبعض مواقع الخريطة تقريبية. تعرض الإنجليزية والعربية ملخصات موثّقة لكل تبويب، لا ترجمة كاملة لكل بند من البحث الفارسي."
-   },
-   "sources": [
-    {
-     "url": "https://group.nec/space-technologies/en/products/",
-     "provenance_types": [
-      "S3_325_CLAIMS_INHERITED"
-     ],
-     "id": "SRC-055cc6bdb868",
-     "title": "group.nec — space-technologies/en/products"
-    },
-    {
-     "url": "https://group.nec/space-technologies/en/",
-     "provenance_types": [
-      "S3_325_CLAIMS_INHERITED"
-     ],
-     "id": "SRC-28491e228bb8",
-     "title": "group.nec — space-technologies/en"
-    },
-    {
-     "url": "https://aerospacebiz.jaxa.jp/japanese-space-industry/Japanese-Space-Components-and-Parts-Catalog-2025.pdf",
-     "provenance_types": [
-      "S3_325_CLAIMS_INHERITED",
-      "STEP2_C01_BATCH01_DEEP_RESEARCH"
-     ],
-     "id": "SRC-77587d276a4d",
-     "title": "aerospacebiz.jaxa.jp — japanese-space-industry/Japanese-Space-Components-and-Parts-Catalog-2025.pdf"
-    },
-    {
-     "url": "https://aerospacebiz.jaxa.jp/japanese-space-industry/detail/nec-space-technologies-ltd/",
-     "provenance_types": [
-      "STEP2_COMPLETION_99_OFFICIAL_WEB_RESEARCH"
-     ],
-     "id": "WEB-1b76b0dccade",
-     "title": "aerospacebiz.jaxa.jp — japanese-space-industry/detail/nec-space-technologies-ltd"
-    },
-    {
-     "id": "UPG-a9e22fe69b11",
-     "title": "www.necspace.co.jp | /en/company/profile.html",
-     "url": "https://www.necspace.co.jp/en/company/profile.html",
-     "evidence_status": "PRIMARY_OFFICIAL_SITE_RESEARCHED_2026_11_13"
-    },
-    {
-     "id": "UPG-cc11bd03bde5",
-     "title": "www.nec.com | /en/global/solutions/space/org.html",
-     "url": "https://www.nec.com/en/global/solutions/space/org.html",
-     "evidence_status": "PRIMARY_OFFICIAL_SITE_RESEARCHED_2026_11_13"
-    },
-    {
-     "id": "UPG-71141b4ca21d",
-     "title": "group.nec | /space-technologies/en/about/business/achievement",
-     "url": "https://group.nec/space-technologies/en/about/business/achievement",
-     "evidence_status": "PRIMARY_OFFICIAL_SITE_RESEARCHED_2026_11_13"
-    }
-   ],
-   "sections": [
-    {
-     "id": "overview",
-     "fa": "شناسنامه و تخصص",
-     "en": "Identity & specialization",
-     "ar": "التعريف والتخصص",
-     "items": [
-      {
-       "fa": "",
-       "en": "NEC Space Technologies is a Japanese space-equipment company whose stated April 2026 snapshot lists 482 employees and ¥7 billion of capital including reserves. The legal entity must be distinguished from the wider NEC group's historic space activities.",
-       "ar": "NEC Space Technologies شركة يابانية للمعدات الفضائية؛ وتذكر بيانات أبريل 2026 عدد 482 موظفاً ورأسمالاً مع الاحتياطيات قدره 7 مليارات ين. يجب تمييز شخصيتها القانونية عن التاريخ الفضائي الأوسع لمجموعة NEC.",
-       "kind": "technical",
-       "source_ids": [
-        "SRC-77587d276a4d",
-        "UPG-a9e22fe69b11"
-       ],
-       "show_langs": [
-        "en",
-        "ar"
-       ],
-       "editorial_scope": "EN_AR_SECTION_SYNOPSIS_NOT_FULL_CLAIM_PARITY"
-      },
-      {
-       "fa": "فهرست تأمین‌کنندگان قطعات ماهواره در کاتالوگ رسمی ژاپن (نسخه ۲۰۲۵)؛ حضور در فهرست به‌خودی‌خود سابقه پرواز هر محصول را ثابت نمی‌کند.",
-       "en": "",
-       "ar": "",
-       "kind": "identity",
-       "source_ids": [
-        "SRC-77587d276a4d"
-       ],
-       "show_langs": [
-        "fa"
-       ],
-       "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
-      },
-      {
-       "fa": "صفحه رسمی شرکت برای آوریل ۲۰۲۶ تعداد ۴۸۲ کارکن و سرمایه ۷ میلیارد ین (با ذخیره سرمایه) را گزارش می‌کند؛ این آمار تاریخ‌دار است.",
-       "en": "",
-       "ar": "",
-       "kind": "verified_research_supplement",
-       "source_ids": [
-        "UPG-a9e22fe69b11"
-       ],
-       "show_langs": [
-        "fa"
-       ],
-       "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
-      }
-     ]
-    },
-    {
-     "id": "products",
-     "fa": "محصولات و فناوری",
-     "en": "Products & technology",
-     "ar": "المنتجات والتقنية",
-     "items": [
-      {
-       "fa": "",
-       "en": "The company designs and manufactures command receivers, telemetry transmitters, solar arrays, power controllers, GPS receivers and payload, data-handling, attitude and thermal subsystems. It also supplies avionics for H-IIA/H-IIB, Epsilon and H3 launchers; each model's flight history needs its own record.",
-       "ar": "تصمم الشركة وتصنع مستقبلات الأوامر ومرسلات القياس عن بعد والألواح الشمسية ووحدات التحكم بالطاقة ومستقبلات GPS وأنظمة الحمولات ومعالجة البيانات والتحكم بالاتجاه والحرارة. كما تورد إلكترونيات طيران لناقلات H-IIA/H-IIB وEpsilon وH3؛ ويحتاج سجل كل طراز في الرحلات إلى توثيق مستقل.",
-       "kind": "technical",
-       "source_ids": [
-        "SRC-055cc6bdb868",
-        "UPG-71141b4ca21d",
-        "WEB-1b76b0dccade"
-       ],
-       "show_langs": [
-        "en",
-        "ar"
-       ],
-       "editorial_scope": "EN_AR_SECTION_SYNOPSIS_NOT_FULL_CLAIM_PARITY"
-      },
-      {
-       "fa": "NEC Space Technologies در فهرست رسمی تجهیزات ماهواره‌ای، گیرنده فرمان، فرستنده تله‌متری، پنل خورشیدی، کنترل توان و GPSR را معرفی می‌کند.",
-       "en": "",
-       "ar": "",
-       "kind": "technical",
-       "source_ids": [
-        "SRC-055cc6bdb868"
-       ],
-       "show_langs": [
-        "fa"
-       ],
-       "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
-      },
-      {
-       "fa": "NEC Space Technologies زیرسامانه‌های محموله، مخابرات، کنترل توان، پردازش داده، کنترل وضعیت و کنترل حرارتی ماهواره را طراحی و تولید می‌کند.",
-       "en": "",
-       "ar": "",
-       "kind": "technical",
-       "source_ids": [
-        "WEB-1b76b0dccade"
-       ],
-       "show_langs": [
-        "fa"
-       ],
-       "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
-      },
-      {
-       "fa": "شرکت برای پرتابگرهای H-IIA/H-IIB، اپسیلون و H3 تجهیزات اویونیک مانند واحد دریافت داده، فرستنده دورسنجی و آنتن توسعه داده است؛ مدل و پرواز هر قطعه نیازمند کنترل اختصاصی است.",
-       "en": "",
-       "ar": "",
-       "kind": "verified_research_supplement",
-       "source_ids": [
-        "UPG-71141b4ca21d"
-       ],
-       "show_langs": [
-        "fa"
-       ],
-       "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
-      }
-     ]
-    },
-    {
-     "id": "heritage",
-     "fa": "سابقه پروازی",
-     "en": "Flight heritage",
-     "ar": "السجل الفضائي",
-     "items": [
-      {
-       "fa": "",
-       "en": "The company reports more than 9,500 units of satellite equipment supplied for over 400 spacecraft in more than 30 countries. These are dated aggregate manufacturer figures, not evidence that every model has flown on every spacecraft.",
-       "ar": "تذكر الشركة توريد أكثر من 9500 وحدة من معدات الأقمار لأكثر من 400 مركبة فضائية في أكثر من 30 بلداً. وهذه أرقام إجمالية معلنة من المصنع بحسب تاريخ المصدر، وليست دليلاً على طيران كل طراز في كل مركبة.",
-       "kind": "technical",
-       "source_ids": [
-        "SRC-28491e228bb8",
-        "UPG-71141b4ca21d",
-        "WEB-1b76b0dccade"
-       ],
-       "show_langs": [
-        "en",
-        "ar"
-       ],
-       "editorial_scope": "EN_AR_SECTION_SYNOPSIS_NOT_FULL_CLAIM_PARITY"
-      },
-      {
-       "fa": "NEC Space Technologies از ساخت بیش از ۹۵۰۰ قطعه ماهواره‌ای و استفاده در بیش از ۴۰۰ فضاپیما خبر می‌دهد؛ هر عدد باید به نام شرکت و تاریخ منبع نسبت داده شود.",
-       "en": "",
-       "ar": "",
-       "kind": "missions",
-       "source_ids": [
-        "SRC-28491e228bb8"
-       ],
-       "show_langs": [
-        "fa"
-       ],
-       "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
-      },
-      {
-       "fa": "در کاتالوگ رسمی صنعت فضایی ژاپن، NEC Space Technologies تحویل بیش از ۹۵۰۰ واحد تجهیزات برای بیش از ۴۰۰ ماهواره را گزارش می‌کند؛ آمار به مجموع تحویل‌ها تعلق دارد.",
-       "en": "",
-       "ar": "",
-       "kind": "missions",
-       "source_ids": [
-        "WEB-1b76b0dccade"
-       ],
-       "show_langs": [
-        "fa"
-       ],
-       "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
-      },
-      {
-       "fa": "بر اساس گزارش خود شرکت، تجهیزات آن در بیش از ۴۰۰ ماهواره در بیش از ۳۰ کشور به کار رفته‌اند؛ این آمار سابقه تجمیعی شرکت است و تأیید همه مدل‌های محصول نیست.",
-       "en": "",
-       "ar": "",
-       "kind": "verified_research_supplement",
-       "source_ids": [
-        "UPG-71141b4ca21d"
-       ],
-       "show_langs": [
-        "fa"
-       ],
-       "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
-      }
-     ]
-    },
-    {
-     "id": "network",
-     "fa": "مشتریان و زنجیره تأمین",
-     "en": "Customers & supply chain",
-     "ar": "العملاء وسلسلة التوريد",
-     "items": [
-      {
-       "fa": "",
-       "en": "NEC Space Technologies has been a wholly owned subsidiary of NEC Corporation since 2015. The parent–subsidiary connection must be recorded without collapsing two legal entities into one KEYBAN record.",
-       "ar": "NEC Space Technologies شركة تابعة مملوكة بالكامل لـNEC Corporation منذ 2015. ويجب تسجيل علاقة الشركة الأم والتابعة دون دمج الشخصيتين القانونيتين في سجل KEYBAN واحد.",
-       "kind": "technical",
-       "source_ids": [
-        "UPG-cc11bd03bde5",
-        "WEB-1b76b0dccade"
-       ],
-       "show_langs": [
-        "en",
-        "ar"
-       ],
-       "editorial_scope": "EN_AR_SECTION_SYNOPSIS_NOT_FULL_CLAIM_PARITY"
-      },
-      {
-       "fa": "NEC Space Technologies زیرمجموعه گروه NEC است و شناسنامه آن باید با رکورد احتمالی NEC مادر به‌صورت رابطه سازمانی پیوند بخورد، نه ادغام خودکار.",
-       "en": "",
-       "ar": "",
-       "kind": "operations",
-       "source_ids": [
-        "WEB-1b76b0dccade"
-       ],
-       "show_langs": [
-        "fa"
-       ],
-       "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
-      },
-      {
-       "fa": "شرکت از سال ۲۰۱۵ زیرمجموعه کاملاً تحت مالکیت NEC Corporation است و باید جدا از شخصیت حقوقی مادر، با پیوند مالکیت ثبت شود.",
-       "en": "",
-       "ar": "",
-       "kind": "verified_research_supplement",
-       "source_ids": [
-        "UPG-cc11bd03bde5"
-       ],
-       "show_langs": [
-        "fa"
-       ],
-       "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
-      }
-     ]
-    },
-    {
-     "id": "timeline",
-     "fa": "تاریخچه و تحولات",
-     "en": "History & development",
-     "ar": "التاريخ والتطور",
-     "items": [
-      {
-       "fa": "",
-       "en": "The legal company dates to 2 April 2001. In 2015 NEC purchased the remaining shares of NEC TOSHIBA Space Systems and renamed the business NEC Space Technologies; earlier NEC group space work does not change the company's own establishment date.",
-       "ar": "يعود تأسيس الكيان القانوني إلى 2 أبريل 2001. وفي 2015 استحوذت NEC على بقية أسهم NEC TOSHIBA Space Systems وغيرت الاسم إلى NEC Space Technologies؛ ولا يغيّر النشاط الفضائي الأقدم لمجموعة NEC تاريخ تأسيس الشركة نفسها.",
-       "kind": "technical",
-       "source_ids": [
-        "UPG-a9e22fe69b11",
-        "UPG-cc11bd03bde5"
-       ],
-       "show_langs": [
-        "en",
-        "ar"
-       ],
-       "editorial_scope": "EN_AR_SECTION_SYNOPSIS_NOT_FULL_CLAIM_PARITY"
-      },
-      {
-       "fa": "NEC Space Technologies در ۲ آوریل ۲۰۰۱ تأسیس شد؛ تاریخ آغاز فعالیت فضایی گروه NEC در دهه‌های پیشین را نباید تاریخ تأسیس این شخصیت حقوقی دانست.",
-       "en": "",
-       "ar": "",
-       "kind": "verified_research_supplement",
-       "source_ids": [
-        "UPG-a9e22fe69b11"
-       ],
-       "show_langs": [
-        "fa"
-       ],
-       "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
-      },
-      {
-       "fa": "در ۲۰۱۵ گروه NEC تمامی سهام شرکت NEC TOSHIBA Space Systems را خرید و نام شرکت را به NEC Space Technologies تغییر داد.",
-       "en": "",
-       "ar": "",
-       "kind": "verified_research_supplement",
-       "source_ids": [
-        "UPG-cc11bd03bde5"
-       ],
-       "show_langs": [
-        "fa"
-       ],
-       "editorial_scope": "FA_ORIGINAL_SOURCED_RESEARCH"
-      }
-     ]
-    }
-   ],
-   "key_facts": [],
-   "verified_on": "2026-11-13",
-   "release_status": "RESEARCH_PREVIEW_EDITORIAL_NOT_FINAL_VERIFICATION",
-   "source_inventory_id": "DISC-0027",
-   "stage5_persian_detailed_items": 12
-  },
-  "orbita_release_note": {
-   "release_date": "2026-11-13",
-   "inventory_id": "DISC-0027",
    "status": "RESEARCH_PREVIEW",
    "expert_review_pending": true,
    "language_parity": "FA_FULL_EN_AR_CONDENSED",
@@ -64743,238 +63645,6 @@
    "expert_review_pending": true,
    "language_parity": "FA_EN_AR_SECTION_DETAIL",
    "geo_precision": "approximate_neighbourhood_official_address",
-   "logo_status": "typographic_name_only"
-  }
- },
- {
-  "id": "raspehr-0019-meisei-electric-co-ltd",
-  "cat": "components",
-  "en": "MEISEI ELECTRIC CO., LTD.",
-  "fa": "MEISEI ELECTRIC",
-  "ar": "ميسيه إلكتريك",
-  "country": "Japan",
-  "country_fa": "ژاپن",
-  "country_ar": "اليابان",
-  "city": "Isesaki (Naganuma)",
-  "city_fa": "ایسه‌ساکی (ناگانوما)",
-  "city_ar": "إيسيساكي (ناغانوما)",
-  "lat": 36.289,
-  "lon": 139.205,
-  "coordinate_precision": "approximate_city_official_address",
-  "coordinates_are_exact_site_gps": false,
-  "address": "2223 Naganumamachi, Isesaki-shi, Gunma 372-8585, Japan",
-  "address_evidence_url": "https://www.meisei.co.jp/english/aboutus/outline",
-  "site": "https://www.meisei.co.jp/english/",
-  "fa_d": "میسه‌ای الکتریک شرکت ژاپنی سازنده ابزار فضایی، حسگرها و تجهیزات مخابراتی است که در ۱۹۳۸ تأسیس شد. NOHMI BOSAI از ۲۰۲۶ مالک کامل آن است؛ IHI مالک پیشین بود.",
-  "en_d": "Meisei Electric, established in Japan in 1938, develops space instruments, sensors and communications equipment. NOHMI BOSAI became its wholly owning parent in 2026; IHI was the former parent.",
-  "ar_d": "ميسَي إلكتريك شركة يابانية تأسست عام 1938 وتطور أجهزة فضائية ومستشعرات ومعدات اتصالات. أصبحت NOHMI BOSAI الشركة المالكة بالكامل في 2026، بعدما كانت تابعة لـIHI.",
-  "org_type_fa": "سازنده قطعات و زیرسامانه‌های فضایی",
-  "org_type_en": "Space components and subsystems",
-  "org_type_ar": "مكونات وأنظمة فرعية فضائية",
-  "parent_institution": "NOHMI BOSAI Co., Ltd. (2026)",
-  "logo": "",
-  "logo_kind": "no_verified_official_logo",
-  "brand_text_identifier": "ME",
-  "orbita_verified_profile": {
-   "schema_version": 2,
-   "profile_type": "components",
-   "summary": {
-    "fa": "میسه‌ای الکتریک شرکت ژاپنی سازنده ابزار فضایی، حسگرها و تجهیزات مخابراتی است که در ۱۹۳۸ تأسیس شد. NOHMI BOSAI از ۲۰۲۶ مالک کامل آن است؛ IHI مالک پیشین بود.",
-    "en": "Meisei Electric, established in Japan in 1938, develops space instruments, sensors and communications equipment. NOHMI BOSAI became its wholly owning parent in 2026; IHI was the former parent.",
-    "ar": "ميسَي إلكتريك شركة يابانية تأسست عام 1938 وتطور أجهزة فضائية ومستشعرات ومعدات اتصالات. أصبحت NOHMI BOSAI الشركة المالكة بالكامل في 2026، بعدما كانت تابعة لـIHI."
-   },
-   "sources": [
-    {
-     "url": "https://www.meisei.co.jp/english/products/products_category/space/satellite-components",
-     "provenance_types": [
-      "S3_325_CLAIMS_INHERITED"
-     ],
-     "id": "SRC-1cdd850b49ef",
-     "title": "www.meisei.co.jp — english/products/products_category/space/satellite-components"
-    },
-    {
-     "url": "https://aerospacebiz.jaxa.jp/japanese-space-industry/Japanese-Space-Components-and-Parts-Catalog-2025.pdf",
-     "provenance_types": [
-      "S3_325_CLAIMS_INHERITED",
-      "STEP2_C01_BATCH01_DEEP_RESEARCH"
-     ],
-     "id": "SRC-77587d276a4d",
-     "title": "aerospacebiz.jaxa.jp — japanese-space-industry/Japanese-Space-Components-and-Parts-Catalog-2025.pdf"
-    },
-    {
-     "url": "https://aerospacebiz.jaxa.jp/japanese-space-industry/detail/meisei-electric-co-ltd/",
-     "provenance_types": [
-      "STEP2_COMPLETION_99_OFFICIAL_WEB_RESEARCH"
-     ],
-     "id": "WEB-e3f3ad895ba7",
-     "title": "aerospacebiz.jaxa.jp — japanese-space-industry/detail/meisei-electric-co-ltd"
-    },
-    {
-     "id": "NEW24-6d7eacd6d767",
-     "url": "https://www.meisei.co.jp/english/products/space/satellite-components/p1381",
-     "title": "www.meisei.co.jp — p1381",
-     "provenance_types": [
-      "STEP2_24_INDEPENDENT_OFFICIAL_WEB_VERIFICATION_2026_11_13"
-     ]
-    },
-    {
-     "id": "NEW24-1cdd850b49ef",
-     "url": "https://www.meisei.co.jp/english/products/products_category/space/satellite-components",
-     "title": "www.meisei.co.jp — satellite-components",
-     "provenance_types": [
-      "STEP2_24_INDEPENDENT_OFFICIAL_WEB_VERIFICATION_2026_11_13"
-     ]
-    },
-    {
-     "id": "STAGE3-fbb3244e02a5",
-     "url": "https://www.meisei.co.jp/english/aboutus/outline",
-     "title": "Official primary evidence from stage-3 audit",
-     "provenance_types": [
-      "STAGE3_PRIMARY_SOURCE_IDENTITY_RECHECK"
-     ]
-    },
-    {
-     "id": "STAGE3-f1fdf358e6ad",
-     "url": "https://www.meisei.co.jp/english/aboutus/history/",
-     "title": "Official primary evidence from stage-3 audit",
-     "provenance_types": [
-      "STAGE3_PRIMARY_SOURCE_IDENTITY_RECHECK"
-     ]
-    },
-    {
-     "id": "STAGE3-35e4262f83b5",
-     "url": "https://www.meisei.co.jp/english/wp-content/uploads/2025/10/%E3%80%88MSPA4-096_M2007%E3%80%89High-Speed-X-Band-Transmitter-MTX-540X.pdf",
-     "title": "Official primary evidence from stage-3 audit",
-     "provenance_types": [
-      "STAGE3_PRIMARY_SOURCE_IDENTITY_RECHECK"
-     ]
-    }
-   ],
-   "sections": [
-    {
-     "id": "overview",
-     "fa": "شناسنامه و تخصص",
-     "en": "Identity & specialization",
-     "ar": "التعريف والتخصص",
-     "items": [
-      {
-       "fa": "شرکت Meisei Electric در ۲۰ فوریه ۱۹۳۸ تأسیس شد و مقر/کارخانه اصلی آن در ایسِساکی استان گونماست. این مجموعه ابزار سنجش و مخابرات فضایی، تجهیزات علمی و اجزای کنترل وضعیت تولید می‌کند. مالک کنونی آن NOHMI BOSAI است، نه IHI.",
-       "en": "Meisei Electric was incorporated on 20 February 1938 and operates its headquarters and main plant in Isesaki, Gunma. It makes spaceborne sensors, communications and scientific instruments, and selected attitude-control components. Its current parent is NOHMI BOSAI, not IHI.",
-       "ar": "تأسست Meisei Electric في 20 فبراير 1938، ويقع مقرها ومصنعها الرئيسي في إيسيساكي بمحافظة غونما. تنتج أجهزة استشعار واتصالات وأدوات علمية فضائية ومكونات محددة للتحكم في الاتجاه. مالكتها الحالية NOHMI BOSAI وليست IHI.",
-       "kind": "editorially_localized_verified_source_section",
-       "source_ids": [
-        "SRC-77587d276a4d",
-        "NEW24-1cdd850b49ef",
-        "STAGE3-fbb3244e02a5",
-        "STAGE3-f1fdf358e6ad",
-        "STAGE3-35e4262f83b5"
-       ],
-       "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
-      }
-     ]
-    },
-    {
-     "id": "products",
-     "fa": "محصولات و فناوری",
-     "en": "Products & technology",
-     "ar": "المنتجات والتقنية",
-     "items": [
-      {
-       "fa": "سبد فضایی میسه‌ای شامل فرستنده باند X مدل MTX-540X، منابع ولتاژ بالای علمی تا حدود ±۵۰۰۰ ولت، مغناطیس‌گشتاوردهنده، طیف‌سنج‌های مرئی/فروسرخ/فرابنفش و آشکارساز ذرات و تابش است. در اسناد MTX-540X نرخ‌های ۵۲۲ و ۵۳۸ مگابیت‌برثانیه دیده می‌شود؛ تا تعیین نسخه دیتاشیت، نرخ نهایی این مدل در شناسنامه عمومی درج نمی‌شود. فرکانس ۸۰۲۵ تا ۸۴۰۰ مگاهرتز، توان حدود ۲۲ وات و جرم حدود ۱٫۳ کیلوگرم به مشخصات منتشرشده این خانواده نسبت داده می‌شوند، نه همه تجهیزات شرکت.",
-       "en": "The space portfolio includes the MTX-540X X-band transmitter, scientific high-voltage supplies up to approximately ±5,000 V, magnetic torquers, visible/infrared/ultraviolet spectrometers, and particle or radiation detectors. Documents give conflicting MTX-540X data rates of 522 and 538 Mb/s; no single rate is presented as final without identifying the datasheet revision. Published specifications for the transmitter family include 8,025–8,400 MHz, approximately 22 W consumption and about 1.3 kg mass; these values do not apply to all Meisei devices.",
-       "ar": "تشمل المنتجات الفضائية مرسل النطاق X من طراز MTX-540X ومزوّدات الجهد العالي للأدوات العلمية حتى نحو ±5000 فولت، وعزوم التحكم المغناطيسي، ومطيافات الضوء المرئي وتحت الأحمر وفوق البنفسجي، وكواشف الجسيمات والإشعاع. تورد الوثائق معدلَي 522 و538 ميغابت/ثانية للمرسل؛ لذلك لا نعتمد رقماً نهائياً قبل تحديد إصدار ورقة المواصفات. وتشمل المواصفات المنشورة لهذه العائلة 8025–8400 ميغاهرتز ونحو 22 واط وكتلة 1.3 كغ، ولا تُعمّم على جميع الأجهزة.",
-       "kind": "editorially_localized_verified_source_section",
-       "source_ids": [
-        "SRC-1cdd850b49ef",
-        "WEB-e3f3ad895ba7",
-        "NEW24-6d7eacd6d767",
-        "NEW24-1cdd850b49ef",
-        "STAGE3-fbb3244e02a5",
-        "STAGE3-f1fdf358e6ad",
-        "STAGE3-35e4262f83b5"
-       ],
-       "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
-      }
-     ]
-    },
-    {
-     "id": "heritage",
-     "fa": "سابقه پروازی",
-     "en": "Flight heritage",
-     "ar": "السجل الفضائي",
-     "items": [
-      {
-       "fa": "کاتالوگ فضایی ژاپن به پرتاب بیش از ۳۰۰۰ قطعه ساخت Meisei اشاره می‌کند؛ این رقم تجمیعی است. تاریخچه شرکت مشارکت در کاوشگر Hayabusa2، ماهواره علمی Arase، نمایش ارتباط بی‌سیم بین دو فضاپیما در ۲۰۲۰ و فرودگر ماه SLIM در ۲۰۲۴ را ثبت کرده است؛ برای هر مأموریت باید ابزار مربوط جدا مشخص شود.",
-       "en": "Japan’s space-industry catalogue cites more than 3,000 Meisei-made pieces of hardware launched into space, a company-wide aggregate rather than model-by-model qualification. Company history records contributions to Hayabusa2, the Arase science probe, a 2020 inter-spacecraft wireless demonstration and the 2024 SLIM lunar lander; specific instrument assignments require mission-level identification.",
-       "ar": "يشير الدليل الصناعي الفضائي الياباني إلى إطلاق أكثر من 3000 قطعة من إنتاج Meisei، وهو رقم تجميعي لا تأهيل لكل طراز. ويسجل تاريخ الشركة مساهمات في Hayabusa2 ومسبار Arase وتجربة اتصال لاسلكي بين مركبتين في 2020 وهابط القمر SLIM في 2024، مع ضرورة تحديد الجهاز الخاص بكل مهمة.",
-       "kind": "editorially_localized_verified_source_section",
-       "source_ids": [
-        "WEB-e3f3ad895ba7",
-        "STAGE3-fbb3244e02a5",
-        "STAGE3-f1fdf358e6ad",
-        "STAGE3-35e4262f83b5"
-       ],
-       "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
-      }
-     ]
-    },
-    {
-     "id": "network",
-     "fa": "مشتریان و زنجیره تأمین",
-     "en": "Customers & supply chain",
-     "ar": "العملاء وسلسلة التوريد",
-     "items": [
-      {
-       "fa": "Meisei در ۲۰۱۲ به گروه IHI پیوست، در ۲۰۲۱ مالکیت کامل آن به IHI رسید و بنا بر تاریخچه رسمی، در ۲۰۲۶ NOHMI BOSAI مالک صددرصدی شد. مشتریان و شبکه مأموریت‌های فضایی باید از این زنجیره تاریخی مالکیت جدا نگهداری شوند.",
-       "en": "Meisei joined the IHI group in 2012 and became wholly owned by IHI in 2021. Its official history states that NOHMI BOSAI became the wholly owning parent in 2026. Mission partnerships should not be confused with this changing ownership chain.",
-       "ar": "انضمت Meisei إلى مجموعة IHI في 2012 وأصبحت مملوكة لها بالكامل في 2021. وتذكر سجلاتها الرسمية أن NOHMI BOSAI أصبحت مالكتها بالكامل في 2026. ويجب فصل شركاء المهمات الفضائية عن تسلسل الملكية هذا.",
-       "kind": "editorially_localized_verified_source_section",
-       "source_ids": [
-        "STAGE3-fbb3244e02a5",
-        "STAGE3-f1fdf358e6ad",
-        "STAGE3-35e4262f83b5"
-       ],
-       "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
-      }
-     ]
-    },
-    {
-     "id": "timeline",
-     "fa": "تاریخچه و تحولات",
-     "en": "History & development",
-     "ar": "التاريخ والتطور",
-     "items": [
-      {
-       "fa": "۱۹۳۸: تأسیس حقوقی شرکت. ۲۰۱۲: ورود به گروه IHI. ۲۰۱۴: مشارکت در تجهیزات Hayabusa2. ۲۰۱۶: مشارکت در Arase. ۲۰۲۰: نمایش ارتباط WLAN بین فضاپیماها. ۲۰۲۴: مشارکت در فرود موفق SLIM. ۲۰۲۶: انتقال مالکیت کامل به NOHMI BOSAI.",
-       "en": "1938: incorporation. 2012: entry into the IHI group. 2014: Hayabusa2 equipment contribution. 2016: Arase instruments. 2020: inter-spacecraft WLAN demonstration. 2024: contribution to SLIM’s lunar landing. 2026: transfer of full ownership to NOHMI BOSAI.",
-       "ar": "1938: التأسيس القانوني. 2012: الانضمام إلى مجموعة IHI. 2014: المساهمة بمعدات Hayabusa2. 2016: أدوات Arase. 2020: تجربة WLAN بين مركبتين فضائيتين. 2024: المساهمة في هبوط SLIM القمري. 2026: انتقال الملكية الكاملة إلى NOHMI BOSAI.",
-       "kind": "editorially_localized_verified_source_section",
-       "source_ids": [
-        "STAGE3-fbb3244e02a5",
-        "STAGE3-f1fdf358e6ad",
-        "STAGE3-35e4262f83b5"
-       ],
-       "localization": "FACTUAL_SECTION_EQUIVALENCE_FA_EN_AR"
-      }
-     ]
-    }
-   ],
-   "key_facts": [],
-   "verified_on": "2026-11-13",
-   "hide_evidence_scope_in_ui": true,
-   "release_status": "EDITORIAL_RESEARCH_PREVIEW_NEEDS_FINAL_EXPERT_SIGNOFF",
-   "inventory_id": "DISC-0019",
-   "geo_source_url": "https://www.meisei.co.jp/english/aboutus/outline",
-   "geo_precision": "approximate_city_official_address"
-  },
-  "orbita_release_note": {
-   "release_date": "2026-11-13",
-   "inventory_id": "DISC-0019",
-   "status": "EDITORIAL_PREVIEW",
-   "batch": "KEYBAN_14_STEP5",
-   "expert_review_pending": true,
-   "language_parity": "FA_EN_AR_SECTION_DETAIL",
-   "geo_precision": "approximate_city_official_address",
    "logo_status": "typographic_name_only"
   }
  },
@@ -77275,5 +75945,1023 @@
   "entity_type": "ministry_office",
   "agency_tier": "C",
   "verified_on": "2026-12-24"
+ },
+ {
+  "id": "lockheed-martin-space",
+  "en": "Lockheed Martin Space",
+  "fa": "لاکهید مارتین اسپیس",
+  "ar": "لوكهيد مارتن سبيس",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "Littleton",
+  "city_fa": "لیتلتون",
+  "city_ar": "ليتلتون",
+  "lat": 39.5807,
+  "lon": -104.9552,
+  "site": "https://www.lockheedmartin.com/en-us/capabilities/space.html",
+  "en_d": "Lockheed Martin's space business area: GPS III navigation satellites, Orion, missile warning and science spacecraft; parent of Terran Orbital.",
+  "fa_d": "بخش فضایی لاکهید مارتین: ماهواره‌های ناوبری GPS III، اوریون، هشداردهی موشکی و فضاپیماهای علمی؛ شرکت مادر ترن اوربیتال.",
+  "ar_d": "قطاع الفضاء في لوكهيد مارتن: أقمار GPS III وأوريون والإنذار الصاروخي ومركبات علمية؛ الشركة الأم لـTerran Orbital.",
+  "cat": "satmaker"
+ },
+ {
+  "id": "telespazio",
+  "en": "Telespazio",
+  "fa": "تلسپازیو",
+  "ar": "تيليسبازيو",
+  "country": "Italy",
+  "country_fa": "ایتالیا",
+  "country_ar": "إيطاليا",
+  "city": "Rome",
+  "city_fa": "رم",
+  "city_ar": "روما",
+  "lat": 41.9028,
+  "lon": 12.4964,
+  "site": "https://www.telespazio.com",
+  "en_d": "Leonardo (67%) and Thales (33%) joint venture providing satellite, ground and data services; the services half of the Space Alliance.",
+  "fa_d": "مشارکت لئوناردو (۶۷٪) و تالس (۳۳٪) برای خدمات ماهواره‌ای، زمینی و داده؛ نیمهٔ خدماتی «اتحاد فضایی».",
+  "ar_d": "مشروع ليوناردو (67%) وتاليس (33%) لخدمات الأقمار والأرض والبيانات؛ شق الخدمات في «التحالف الفضائي».",
+  "cat": "satmaker"
+ },
+ {
+  "id": "northrop-grumman-space",
+  "en": "Northrop Grumman Space Systems",
+  "fa": "نورثروپ گرومن (سیستم‌های فضایی)",
+  "ar": "نورثروب غرومان (أنظمة الفضاء)",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "Dulles",
+  "city_fa": "دالس",
+  "city_ar": "دالاس",
+  "lat": 38.9696,
+  "lon": -77.4311,
+  "site": "https://www.northropgrumman.com/space",
+  "en_d": "Northrop Grumman's space sector, built around the former Orbital ATK (acquired 2018): satellites, solid propulsion, structures and cargo spacecraft.",
+  "fa_d": "بخش فضایی نورثروپ گرومن بر پایهٔ اوربیتال ATK پیشین (خرید ۲۰۱۸): ماهواره، پیشران جامد، سازه و فضاپیمای باری.",
+  "ar_d": "قطاع الفضاء في نورثروب غرومان على أساس أوربيتال ATK سابقاً (2018): أقمار ودفع صلب وهياكل ومركبات شحن.",
+  "cat": "satmaker"
+ },
+ {
+  "id": "bae-space-mission-systems",
+  "en": "BAE Systems Space & Mission Systems",
+  "fa": "بی‌ای‌ای سیستمز اسپیس‌اند‌میشن سیستمز",
+  "ar": "BAE Systems سبيس أند ميشن",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "Broomfield",
+  "city_fa": "برومفیلد",
+  "city_ar": "برومفيلد",
+  "lat": 39.9205,
+  "lon": -105.0866,
+  "site": "https://www.baesystems.com",
+  "en_d": "Former Ball Aerospace, bought by BAE Systems in February 2024: spacecraft, mission payloads, optical and antenna systems.",
+  "fa_d": "بال ایرواسپیس پیشین که فوریهٔ ۲۰۲۴ را BAE Systems خرید: فضاپیما، محموله، سامانه‌های نوری و آنتن.",
+  "ar_d": "بول إيروسبيس سابقاً، اشترتها BAE Systems فبراير 2024: مركبات وحمولات وأنظمة بصرية وهوائيات.",
+  "cat": "satmaker"
+ },
+ {
+  "id": "millennium-space",
+  "en": "Millennium Space Systems",
+  "fa": "میلنیوم اسپیس سیستمز",
+  "ar": "ميلينيوم سبيس سيستمز",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "El Segundo",
+  "city_fa": "ال سگوندو",
+  "city_ar": "إل سيغوندو",
+  "lat": 33.9192,
+  "lon": -118.4165,
+  "site": "https://www.millennium-space.com",
+  "en_d": "Boeing subsidiary since 2018 building national-security small and medium satellites from 50 kg to over 6,000 kg.",
+  "fa_d": "زیرمجموعهٔ بوئینگ از ۲۰۱۸؛ ماهواره‌های کوچک و متوسط امنیت ملی از ۵۰ تا بیش از ۶۰۰۰ کیلوگرم.",
+  "ar_d": "تابعة لبوينغ منذ 2018؛ أقمار صغيرة ومتوسطة للأمن الوطني من 50 إلى أكثر من 6,000 كغ.",
+  "cat": "satmaker"
+ },
+ {
+  "id": "beyond-gravity",
+  "en": "Beyond Gravity",
+  "fa": "بیاند گراویتی",
+  "ar": "بيوند غرافيتي",
+  "country": "Switzerland",
+  "country_fa": "سوئیس",
+  "country_ar": "سويسرا",
+  "city": "Zurich",
+  "city_fa": "زوریخ",
+  "city_ar": "زيورخ",
+  "lat": 47.3769,
+  "lon": 8.5417,
+  "site": "https://www.beyondgravity.com",
+  "en_d": "Former RUAG Space, owned by the Swiss Confederation: launcher fairings and structures, satellite electronics and mechanisms.",
+  "fa_d": "رواگ اسپیس پیشین، در مالکیت کنفدراسیون سوئیس: فیرینگ و سازهٔ پرتابگر، الکترونیک و مکانیزم ماهواره.",
+  "ar_d": "روغ سبيس سابقاً، مملوكة للاتحاد السويسري: أغطية وهياكل مطلقات وإلكترونيات وآليات أقمار.",
+  "cat": "satmaker"
+ },
+ {
+  "id": "l3harris-space",
+  "en": "L3Harris Space & Mission Systems",
+  "fa": "ال‌تری‌هریس (فضا و سامانه‌های مأموریت)",
+  "ar": "إل 3 هاريس للفضاء وأنظمة المهام",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "Palm Bay",
+  "city_fa": "پالم بی",
+  "city_ar": "بالم باي",
+  "lat": 27.9856,
+  "lon": -80.659,
+  "site": "https://www.l3harris.com",
+  "en_d": "L3Harris builds missile-warning and tracking satellites for the Space Development Agency in Fort Wayne and Palm Bay.",
+  "fa_d": "ال‌تری‌هریس ماهواره‌های هشدار و ردیابی موشکی برای SDA را در فورت وین و پالم بی می‌سازد.",
+  "ar_d": "تبني L3Harris أقمار الإنذار والتتبع الصاروخي لـSDA في فورت واين وبالم باي.",
+  "cat": "satmaker"
+ },
+ {
+  "id": "frontgrade",
+  "en": "Frontgrade Technologies",
+  "fa": "فرانت‌گرید تکنولوژیز",
+  "ar": "فرونت غريد تكنولوجيز",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "Colorado Springs",
+  "city_fa": "کلرادو اسپرینگز",
+  "city_ar": "كولورادو سبرينغز",
+  "lat": 38.8606,
+  "lon": -104.8186,
+  "site": "https://www.frontgrade.com",
+  "en_d": "Radiation-hardened, high-reliability electronics for space and defence; formerly CAES Space Systems, backed by Veritas Capital.",
+  "fa_d": "الکترونیک رادیاسیون‌سخت و پرقابلیت‌اطمینان برای فضا و دفاع؛ CAES Space Systems پیشین، وابسته به Veritas Capital.",
+  "ar_d": "إلكترونيات مقاومة للإشعاع للفضاء والدفاع؛ CAES Space Systems سابقاً بدعم Veritas Capital.",
+  "cat": "satmaker"
+ },
+ {
+  "id": "rocket-lab-space-systems",
+  "en": "Rocket Lab Space Systems",
+  "fa": "راکت لب (سامانه‌های فضایی)",
+  "ar": "روكت لاب (الأنظمة الفضائية)",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "Long Beach",
+  "city_fa": "لانگ‌بیچ",
+  "city_ar": "لونغ بيتش",
+  "lat": 33.7701,
+  "lon": -118.1937,
+  "site": "https://www.rocketlabcorp.com",
+  "en_d": "Rocket Lab's spacecraft and satellite-component business: space systems were 67% of 2025 revenue.",
+  "fa_d": "بخش فضاپیما و قطعات ماهوارهٔ راکت لب؛ ۶۷٪ درآمد ۲۰۲۵.",
+  "ar_d": "قطاع المركبات ومكونات الأقمار في روكت لاب: 67% من إيرادات 2025.",
+  "cat": "satmaker"
+ },
+ {
+  "id": "thales-group",
+  "cat": "satmaker",
+  "en": "Thales Group",
+  "fa": "گروه تالس",
+  "ar": "مجموعة تاليس",
+  "country": "France",
+  "country_fa": "فرانسه",
+  "country_ar": "فرنسا",
+  "city": "Paris region",
+  "city_fa": "منطقهٔ پاریس",
+  "city_ar": "منطقة باريس",
+  "lat": 48.892,
+  "lon": 2.237,
+  "site": "https://www.thalesgroup.com",
+  "en_d": "French technology group; parent of Thales Alenia Space (67%) with 2025 sales of €22.1bn.",
+  "fa_d": "گروه فناوری فرانسوی؛ شرکت مادر تالس آلنیا اسپیس (۶۷٪) با فروش ۲۲٫۱ میلیارد یورو در ۲۰۲۵.",
+  "ar_d": "مجموعة تكنولوجيا فرنسية؛ الأم لـThales Alenia Space (67%) ومبيعات 2025 بقيمة 22.1 مليار يورو."
+ },
+ {
+  "id": "safran-group",
+  "cat": "satmaker",
+  "en": "Safran",
+  "fa": "گروه سافران",
+  "ar": "سافران",
+  "country": "France",
+  "country_fa": "فرانسه",
+  "country_ar": "فرنسا",
+  "city": "Paris",
+  "city_fa": "پاریس",
+  "city_ar": "باريس",
+  "lat": 48.8366,
+  "lon": 2.2681,
+  "site": "https://www.safran-group.com",
+  "en_d": "Aviation, defence and space group with €31.3bn 2025 revenue and 110,000+ staff.",
+  "fa_d": "گروه هوانوردی، دفاع و فضا با درآمد ۳۱٫۳ میلیارد یورو در ۲۰۲۵ و بیش از ۱۱۰٬۰۰۰ کارمند.",
+  "ar_d": "مجموعة طيران ودفاع وفضاء بإيرادات 31.3 مليار يورو في 2025 وأكثر من 110,000 موظف."
+ },
+ {
+  "id": "leonardo-spa",
+  "cat": "satmaker",
+  "en": "Leonardo",
+  "fa": "لئوناردو",
+  "ar": "ليوناردو",
+  "country": "Italy",
+  "country_fa": "ایتالیا",
+  "country_ar": "إيطاليا",
+  "city": "Rome",
+  "city_fa": "رم",
+  "city_ar": "روما",
+  "lat": 41.9186,
+  "lon": 12.4636,
+  "site": "https://www.leonardo.com",
+  "en_d": "Italian defence and aerospace group; owns 67% of Telespazio and 33% of Thales Alenia Space.",
+  "fa_d": "گروه دفاعی و هوافضایی ایتالیا؛ ۶۷٪ تلسپازیو و ۳۳٪ تالس آلنیا اسپیس.",
+  "ar_d": "مجموعة دفاع وفضاء إيطالية؛ تملك 67% من تيليسبازيو و33% من تاليس أليينيا."
+ },
+ {
+  "id": "sener-aeroespacial",
+  "cat": "satmaker",
+  "en": "SENER Aeroespacial",
+  "fa": "سنر آئروسپاسیال",
+  "ar": "سينر إيروسباسيال",
+  "country": "Spain",
+  "country_fa": "اسپانیا",
+  "country_ar": "إسبانيا",
+  "city": "Getxo",
+  "city_fa": "گچو",
+  "city_ar": "غيتشو",
+  "lat": 43.3567,
+  "lon": -3.01,
+  "site": "https://www.group.sener",
+  "en_d": "Space, defence and science arm of the SENER group: precision mechanisms, GNC and optical payloads.",
+  "fa_d": "بخش فضا، دفاع و علم گروه SENER: سازوکار دقیق، GNC و بار نوری.",
+  "ar_d": "ذراع الفضاء والدفاع والعلوم في SENER: آليات دقيقة وGNC وحمولات بصرية."
+ },
+ {
+  "id": "airbus-se",
+  "cat": "satmaker",
+  "en": "Airbus SE",
+  "fa": "ایرباس SE",
+  "ar": "إيرباص SE",
+  "country": "Netherlands",
+  "country_fa": "هلند",
+  "country_ar": "هولندا",
+  "city": "Leiden",
+  "city_fa": "لایدن",
+  "city_ar": "لايدن",
+  "lat": 52.1601,
+  "lon": 4.497,
+  "site": "https://www.airbus.com",
+  "en_d": "",
+  "fa_d": "",
+  "ar_d": ""
+ },
+ {
+  "id": "nec-corp",
+  "cat": "satmaker",
+  "en": "NEC Corporation",
+  "fa": "ان‌ای‌سی (NEC Corporation)",
+  "ar": "إن إي سي (NEC Corporation)",
+  "country": "Japan",
+  "country_fa": "ژاپن",
+  "country_ar": "اليابان",
+  "city": "Tokyo",
+  "city_fa": "توکیو",
+  "city_ar": "طوكيو",
+  "lat": 35.6455,
+  "lon": 139.7476,
+  "site": "https://www.nec.com",
+  "en_d": "",
+  "fa_d": "",
+  "ar_d": ""
+ },
+ {
+  "id": "heico",
+  "cat": "satmaker",
+  "en": "HEICO Corporation",
+  "fa": "هایکو",
+  "ar": "هايكو",
+  "country": "United States",
+  "country_fa": "آمریکا",
+  "country_ar": "الولايات المتحدة",
+  "city": "Hollywood, Florida",
+  "city_fa": "هالیوود، فلوریدا",
+  "city_ar": "هوليوود، فلوريدا",
+  "lat": 26.0112,
+  "lon": -80.1495,
+  "site": "https://www.heico.com",
+  "en_d": "",
+  "fa_d": "",
+  "ar_d": ""
+ },
+ {
+  "id": "honeywell-aerospace",
+  "cat": "satmaker",
+  "en": "Honeywell Aerospace",
+  "fa": "هانی‌ول ایرواسپیس",
+  "ar": "هانيويل إيروسبيس",
+  "country": "United States",
+  "country_fa": "آمریکا",
+  "country_ar": "الولايات المتحدة",
+  "city": "Phoenix, Arizona",
+  "city_fa": "فینیکس، آریزونا",
+  "city_ar": "فينيكس، أريزونا",
+  "lat": 33.4484,
+  "lon": -112.074,
+  "site": "https://www.honeywell.com",
+  "en_d": "",
+  "fa_d": "",
+  "ar_d": ""
+ },
+ {
+  "id": "rtx",
+  "cat": "satmaker",
+  "en": "RTX Corporation",
+  "fa": "آر‌تی‌ایکس",
+  "ar": "آر تي إكس",
+  "country": "United States",
+  "country_fa": "آمریکا",
+  "country_ar": "الولايات المتحدة",
+  "city": "Arlington, Virginia",
+  "city_fa": "آرلینگتن، ویرجینیا",
+  "city_ar": "أرلينغتون، فيرجينيا",
+  "lat": 38.8816,
+  "lon": -77.091,
+  "site": "https://www.rtx.com",
+  "en_d": "",
+  "fa_d": "",
+  "ar_d": ""
+ },
+ {
+  "id": "general-dynamics",
+  "cat": "satmaker",
+  "en": "General Dynamics",
+  "fa": "جنرال داینامیکس",
+  "ar": "جنرال دايناميكس",
+  "country": "United States",
+  "country_fa": "آمریکا",
+  "country_ar": "الولايات المتحدة",
+  "city": "Reston, Virginia",
+  "city_fa": "رستون، ویرجینیا",
+  "city_ar": "ريستون، فيرجينيا",
+  "lat": 38.9586,
+  "lon": -77.357,
+  "site": "https://www.gd.com",
+  "en_d": "",
+  "fa_d": "",
+  "ar_d": ""
+ },
+ {
+  "id": "viasat",
+  "cat": "satmaker",
+  "en": "Viasat, Inc.",
+  "fa": "وایست",
+  "ar": "فياسات",
+  "country": "United States",
+  "country_fa": "آمریکا",
+  "country_ar": "الولايات المتحدة",
+  "city": "Carlsbad, California",
+  "city_fa": "کارلزبد، کالیفرنیا",
+  "city_ar": "كارلسباد، كاليفورنيا",
+  "lat": 33.1581,
+  "lon": -117.3506,
+  "site": "https://www.viasat.com",
+  "en_d": "",
+  "fa_d": "",
+  "ar_d": ""
+ },
+ {
+  "id": "mitsubishi-heavy-industries",
+  "cat": "satmaker",
+  "en": "Mitsubishi Heavy Industries",
+  "fa": "میتسوبیشی هوی اینداستریز",
+  "ar": "ميتسوبيشي للصناعات الثقيلة",
+  "country": "Japan",
+  "country_fa": "ژاپن",
+  "country_ar": "اليابان",
+  "city": "Tokyo",
+  "city_fa": "توکیو",
+  "city_ar": "طوكيو",
+  "lat": 35.6805,
+  "lon": 139.7553,
+  "site": "https://www.mhi.com",
+  "en_d": "",
+  "fa_d": "",
+  "ar_d": ""
+ },
+ {
+  "id": "ihi-corporation",
+  "cat": "satmaker",
+  "en": "IHI Corporation",
+  "fa": "آی‌اچ‌آی",
+  "ar": "آي إتش آي",
+  "country": "Japan",
+  "country_fa": "ژاپن",
+  "country_ar": "اليابان",
+  "city": "Tokyo",
+  "city_fa": "توکیو",
+  "city_ar": "طوكيو",
+  "lat": 35.6495,
+  "lon": 139.7919,
+  "site": "https://www.ihi.co.jp",
+  "en_d": "",
+  "fa_d": "",
+  "ar_d": ""
+ },
+ {
+  "id": "unibap",
+  "cat": "components",
+  "en": "Unibap Space Solutions",
+  "fa": "یونی‌بپ",
+  "ar": "يونيباب",
+  "country": "Sweden",
+  "country_fa": "سوئد",
+  "country_ar": "السويد",
+  "city": "Uppsala",
+  "city_fa": "اوپسالا",
+  "city_ar": "أوبسالا",
+  "lat": 59.8586,
+  "lon": 17.6389,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://unibap.com/en/",
+  "en_d": "Unibap is a Swedish company building onboard edge-computing hardware (iX5, iX10, iX20) and software for satellites.",
+  "fa_d": "یونی‌بپ شرکت سوئدی سازندهٔ رایانه‌ها و نرم‌افزار رایانش لبه برای ماهواره (iX5، iX10، iX20) است.",
+  "ar_d": "يونيباب شركة سويدية تبني حواسيب وبرمجيات حوسبة طرفية للأقمار."
+ },
+ {
+  "id": "anywaves",
+  "cat": "components",
+  "en": "ANYWAVES",
+  "fa": "انی‌ویوز",
+  "ar": "أنيويفز",
+  "country": "France",
+  "country_fa": "فرانسه",
+  "country_ar": "فرنسا",
+  "city": "Toulouse",
+  "city_fa": "تولوز",
+  "city_ar": "تولوز",
+  "lat": 43.6047,
+  "lon": 1.4442,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://anywaves.com",
+  "en_d": "ANYWAVES, a CNES spin-off in Toulouse, builds satellite antennas and RF subsystems.",
+  "fa_d": "انی‌ویوز، انشعاب CNES در تولوز، آنتن و زیرسامانهٔ RF ماهواره می‌سازد.",
+  "ar_d": "أنيويفز منبثقة من CNES في تولوز وتبني هوائيات وأنظمة RF للأقمار."
+ },
+ {
+  "id": "eaglepicher",
+  "cat": "components",
+  "en": "EaglePicher Technologies",
+  "fa": "ایگل‌پیچر",
+  "ar": "إيغل بيتشر",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "Joplin",
+  "city_fa": "جاپلین",
+  "city_ar": "جوبلين",
+  "lat": 37.0842,
+  "lon": -94.5133,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.eaglepicher.com",
+  "en_d": "EaglePicher makes batteries and energetic devices for space, defence and aviation, with space heritage back to Explorer 1.",
+  "fa_d": "ایگل‌پیچر باتری و ادوات انرژیک برای فضا، دفاع و هوانوردی می‌سازد و سابقهٔ فضایی‌اش به Explorer 1 می‌رسد.",
+  "ar_d": "إيغل بيتشر تصنع بطاريات وأجهزة طاقية للفضاء والدفاع والطيران وإرثها الفضائي يعود إلى Explorer 1."
+ },
+ {
+  "id": "gs-yuasa-technology",
+  "cat": "components",
+  "en": "GS Yuasa Technology",
+  "fa": "جی‌اس یواسا تکنولوژی",
+  "ar": "جي إس يواسا تكنولوجي",
+  "country": "Japan",
+  "country_fa": "ژاپن",
+  "country_ar": "اليابان",
+  "city": "Fukuchiyama, Kyoto",
+  "city_fa": "فوکوچیاما، کیوتو",
+  "city_ar": "فوكوتشياما، كيوتو",
+  "lat": 35.2955,
+  "lon": 135.1228,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.gs-yuasa.com/gyt/jp/",
+  "en_d": "GS Yuasa Technology builds large-format lithium-ion cells for satellites and spacecraft in Kyoto.",
+  "fa_d": "جی‌اس یواسا تکنولوژی سلول لیتیوم-یون بزرگ برای ماهواره و فضاپیما می‌سازد (کیوتو).",
+  "ar_d": "تصنع جي إس يواسا تكنولوجي خلايا ليثيوم-أيون كبيرة للأقمار والمركبات (كيوتو)."
+ },
+ {
+  "id": "astrofein",
+  "cat": "components",
+  "en": "ASTROFEIN",
+  "fa": "آسترو‌فاین",
+  "ar": "أسترو فاين",
+  "country": "Germany",
+  "country_fa": "آلمان",
+  "country_ar": "ألمانيا",
+  "city": "Berlin",
+  "city_fa": "برلین",
+  "city_ar": "برلين",
+  "lat": 52.4337,
+  "lon": 13.543,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.astrofein.com/en/",
+  "en_d": "ASTROFEIN in Berlin builds smart reaction wheels, picosatellite launchers and ADCS test beds.",
+  "fa_d": "آسترو‌فاین در برلین چرخ واکنشی هوشمند، پرتاب‌گر پیکوماهواره و بستر آزمون ADCS می‌سازد.",
+  "ar_d": "تصنع أسترو فاين في برلين عجلات رد فعل ذكية وقاذفات أقمار بيكو ومنصات اختبار ADCS."
+ },
+ {
+  "id": "vorago",
+  "cat": "components",
+  "en": "VORAGO Technologies",
+  "fa": "وراگو",
+  "ar": "فوراغو",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "Austin, Texas",
+  "city_fa": "آستین، تگزاس",
+  "city_ar": "أوستن، تكساس",
+  "lat": 30.2672,
+  "lon": -97.7431,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://voragotech.com",
+  "en_d": "VORAGO builds radiation- and temperature-hardened microcontrollers and memory with HARDSIL technology.",
+  "fa_d": "وراگو ریزکنترلر و حافظهٔ مقاوم به پرتو و دما با فناوری HARDSIL می‌سازد.",
+  "ar_d": "تصنع فوراغو متحكمات وذاكرة مقاومة للإشعاع والحرارة بتقنية HARDSIL."
+ },
+ {
+  "id": "terma",
+  "cat": "components",
+  "en": "Terma A/S",
+  "fa": "ترما",
+  "ar": "تيرما",
+  "country": "Denmark",
+  "country_fa": "دانمارک",
+  "country_ar": "الدنمارك",
+  "city": "Lystrup (Aarhus)",
+  "city_fa": "لوستروپ (آرهوس)",
+  "city_ar": "ليسترب (آرهوس)",
+  "lat": 56.2333,
+  "lon": 10.2333,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.terma.com",
+  "en_d": "Terma makes star trackers, power electronics and onboard electronics for satellites.",
+  "fa_d": "ترما ردیاب ستاره، الکترونیک توان و الکترونیک پرواز ماهواره می‌سازد.",
+  "ar_d": "تصنع تيرما متتبعات نجوم وإلكترونيات طاقة وإلكترونيات للأقمار."
+ },
+ {
+  "id": "space-micro",
+  "cat": "components",
+  "en": "Space Micro Inc.",
+  "fa": "اسپیس مایکرو",
+  "ar": "سبيس مايكرو",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "San Diego, California",
+  "city_fa": "سن‌دیگو، کالیفرنیا",
+  "city_ar": "سان دييغو، كاليفورنيا",
+  "lat": 32.9892,
+  "lon": -117.0836,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.spacemicro.com",
+  "en_d": "Space Micro builds computers, radios, cameras and laser terminals for satellites.",
+  "fa_d": "اسپیس مایکرو رایانه، رادیو، دوربین و پایانهٔ لیزری ماهواره می‌سازد.",
+  "ar_d": "تصنع سبيس مايكرو حواسيب وراديوهات وكاميرات ومحطات ليزر للأقمار."
+ },
+ {
+  "id": "tethers-unlimited",
+  "cat": "components",
+  "en": "Tethers Unlimited, Inc.",
+  "fa": "تترز آنلیمیتد",
+  "ar": "تيذرز أنليميتد",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "Bothell, Washington",
+  "city_fa": "بوثل، واشنگتن",
+  "city_ar": "بوثيل، واشنطن",
+  "lat": 47.7623,
+  "lon": -122.2054,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.tethers.com",
+  "en_d": "Tethers Unlimited makes SWIFT software-defined radios, the HYDROS thruster and deorbit modules.",
+  "fa_d": "تترز آنلیمیتد SDR سری SWIFT، پیشران HYDROS و ماژول فرود از مدار می‌سازد.",
+  "ar_d": "تصنع تيذرز راديوهات SWIFT ومحرك HYDROS ووحدات إنزال مداري."
+ },
+ {
+  "id": "cesi-space",
+  "cat": "components",
+  "en": "CESI Space",
+  "fa": "سزی اسپیس",
+  "ar": "سيزي سبيس",
+  "country": "Italy",
+  "country_fa": "ایتالیا",
+  "country_ar": "إيطاليا",
+  "city": "Milan",
+  "city_fa": "میلان",
+  "city_ar": "ميلانو",
+  "lat": 45.4553,
+  "lon": 9.231,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://cesi.it/space-solar-cells/",
+  "en_d": "CESI Space makes GaAs multi-junction solar cells for satellites in Milan.",
+  "fa_d": "سزی اسپیس سلول خورشیدی چندپیوندی GaAs برای ماهواره در میلان می‌سازد.",
+  "ar_d": "تصنع سيزي سبيس خلايا شمسية متعددة الوصلات GaAs للأقمار في ميلانو."
+ },
+ {
+  "id": "isispace",
+  "cat": "components",
+  "en": "ISISPACE",
+  "fa": "ایسیس‌اسپیس",
+  "ar": "إيسيسبيس",
+  "country": "Netherlands",
+  "country_fa": "هلند",
+  "country_ar": "هولندا",
+  "city": "Delft",
+  "city_fa": "دلفت",
+  "city_ar": "دلفت",
+  "lat": 52.003,
+  "lon": 4.383,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.isispace.nl/",
+  "en_d": "ISISPACE supplies CubeSat buses, subsystems, the QuadPack deployer and launch services from Delft.",
+  "fa_d": "ایسیس‌اسپیس باس کیوبست، زیرسامانه، پرتاب‌گر QuadPack و خدمات پرتاب از دلفت عرضه می‌کند.",
+  "ar_d": "تقدم إيسيسبيس منصات كيوبسات وأنظمة فرعية وقاذف QuadPack وخدمات إطلاق من دلفت."
+ },
+ {
+  "id": "sodern",
+  "cat": "components",
+  "en": "Sodern",
+  "fa": "سودرن",
+  "ar": "سودرن",
+  "country": "France",
+  "country_fa": "فرانسه",
+  "country_ar": "فرنسا",
+  "city": "Limeil-Brévannes",
+  "city_fa": "لیمی-برونه",
+  "city_ar": "ليميل-بريفان",
+  "lat": 48.7455,
+  "lon": 2.512,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://sodern.com",
+  "en_d": "Sodern, a subsidiary of ArianeGroup, builds star trackers, space cameras and neutron tubes.",
+  "fa_d": "سودرن، زیرمجموعهٔ ArianeGroup، ردیاب ستاره، دوربین فضایی و لولهٔ نوترونی می‌سازد.",
+  "ar_d": "سودرن، تابعة لـArianeGroup، تصنع متتبعات نجوم وكاميرات فضائية وأنابيب نيوترونية."
+ },
+ {
+  "id": "spectrolab",
+  "cat": "components",
+  "en": "Spectrolab",
+  "fa": "اسپکترولب",
+  "ar": "سبكترولاب",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "Sylmar, California",
+  "city_fa": "سیلمار، کالیفرنیا",
+  "city_ar": "سيلمار، كاليفورنيا",
+  "lat": 34.3156,
+  "lon": -118.44,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.spectrolab.com",
+  "en_d": "Spectrolab, a Boeing subsidiary, makes multi-junction solar cells for spacecraft.",
+  "fa_d": "اسپکترولب، زیرمجموعهٔ بوئینگ، سلول خورشیدی چندپیوندی فضایی می‌سازد.",
+  "ar_d": "سبكترولاب، تابعة لبوينغ، تصنع خلايا شمسية متعددة الوصلات للمركبات."
+ },
+ {
+  "id": "saft",
+  "cat": "components",
+  "en": "Saft",
+  "fa": "ساف‌ت",
+  "ar": "ساف‌ت",
+  "country": "France",
+  "country_fa": "فرانسه",
+  "country_ar": "فرنسا",
+  "city": "Levallois-Perret",
+  "city_fa": "لووالوا-پره",
+  "city_ar": "ليفالوا-بيريه",
+  "lat": 48.894,
+  "lon": 2.287,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.saftbatteries.com",
+  "en_d": "Saft, a TotalEnergies subsidiary, makes batteries for satellites, launchers, defence and industry.",
+  "fa_d": "ساف‌ت، زیرمجموعهٔ TotalEnergies، باتری ماهواره، پرتابگر، دفاع و صنعت می‌سازد.",
+  "ar_d": "ساف‌ت، تابعة لـTotalEnergies، تصنع بطاريات للأقمار والدفاع والصناعة."
+ },
+ {
+  "id": "honeybee-robotics",
+  "cat": "components",
+  "en": "Honeybee Robotics",
+  "fa": "هانی‌بی رباتیکس",
+  "ar": "هانيبي روبوتكس",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "Brooklyn",
+  "city_fa": "بروکلین",
+  "city_ar": "بروكلين",
+  "lat": 40.6782,
+  "lon": -73.9442,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.honeybeerobotics.com",
+  "en_d": "Space components and subsystems supplier.",
+  "fa_d": "تأمین‌کنندهٔ قطعات و زیرسامانه‌های فضایی.",
+  "ar_d": "مورّد مكونات وأنظمة فرعية فضائية."
+ },
+ {
+  "id": "kp-labs",
+  "cat": "components",
+  "en": "KP Labs",
+  "fa": "کی‌پی لبز",
+  "ar": "كي بي لابز",
+  "country": "Poland",
+  "country_fa": "لهستان",
+  "country_ar": "بولندا",
+  "city": "Gliwice",
+  "city_fa": "گلیویتسه",
+  "city_ar": "غليفيتسه",
+  "lat": 50.2945,
+  "lon": 18.6714,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://kplabs.space",
+  "en_d": "Space components and subsystems supplier.",
+  "fa_d": "تأمین‌کنندهٔ قطعات و زیرسامانه‌های فضایی.",
+  "ar_d": "مورّد مكونات وأنظمة فرعية فضائية."
+ },
+ {
+  "id": "aitech",
+  "cat": "components",
+  "en": "Aitech",
+  "fa": "آی‌تک",
+  "ar": "آي تك",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "Chatsworth",
+  "city_fa": "چتسورث",
+  "city_ar": "تشاتسوورث",
+  "lat": 34.2572,
+  "lon": -118.6015,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.aitechsystems.com",
+  "en_d": "Space components and subsystems supplier.",
+  "fa_d": "تأمین‌کنندهٔ قطعات و زیرسامانه‌های فضایی.",
+  "ar_d": "مورّد مكونات وأنظمة فرعية فضائية."
+ },
+ {
+  "id": "zero-error-systems",
+  "cat": "components",
+  "en": "Zero-Error Systems",
+  "fa": "زیرو-ارور سیستمز",
+  "ar": "زيرو-إيرور سيستمز",
+  "country": "Singapore",
+  "country_fa": "سنگاپور",
+  "country_ar": "سنغافورة",
+  "city": "Singapore",
+  "city_fa": "سنگاپور",
+  "city_ar": "سنغافورة",
+  "lat": 1.3521,
+  "lon": 103.8198,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.zeroerror.sg",
+  "en_d": "Space components and subsystems supplier.",
+  "fa_d": "تأمین‌کنندهٔ قطعات و زیرسامانه‌های فضایی.",
+  "ar_d": "مورّد مكونات وأنظمة فرعية فضائية."
+ },
+ {
+  "id": "haigh-farr",
+  "cat": "components",
+  "en": "Haigh-Farr",
+  "fa": "های-فار",
+  "ar": "هاي-فار",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "Bedford, NH",
+  "city_fa": "بدفورد",
+  "city_ar": "بدفورد",
+  "lat": 42.9465,
+  "lon": -71.5159,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.haigh-farr.com",
+  "en_d": "Space components and subsystems supplier.",
+  "fa_d": "تأمین‌کنندهٔ قطعات و زیرسامانه‌های فضایی.",
+  "ar_d": "مورّد مكونات وأنظمة فرعية فضائية."
+ },
+ {
+  "id": "berlin-space-technologies",
+  "cat": "components",
+  "en": "Berlin Space Technologies",
+  "fa": "برلین اسپیس تکنولوجیز",
+  "ar": "برلين سبيس تكنولوجيز",
+  "country": "Germany",
+  "country_fa": "آلمان",
+  "country_ar": "ألمانيا",
+  "city": "Berlin",
+  "city_fa": "برلین",
+  "city_ar": "برلين",
+  "lat": 52.4372,
+  "lon": 13.5384,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.berlin-space-tech.com",
+  "en_d": "Space components and subsystems supplier.",
+  "fa_d": "تأمین‌کنندهٔ قطعات و زیرسامانه‌های فضایی.",
+  "ar_d": "مورّد مكونات وأنظمة فرعية فضائية."
+ },
+ {
+  "id": "alen-space",
+  "cat": "components",
+  "en": "Alén Space",
+  "fa": "آلن اسپیس",
+  "ar": "ألين سبيس",
+  "country": "Spain",
+  "country_fa": "اسپانیا",
+  "country_ar": "إسبانيا",
+  "city": "Nigrán",
+  "city_fa": "نیگران",
+  "city_ar": "نيغران",
+  "lat": 42.1167,
+  "lon": -8.7833,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://alen.space",
+  "en_d": "Space components and subsystems supplier.",
+  "fa_d": "تأمین‌کنندهٔ قطعات و زیرسامانه‌های فضایی.",
+  "ar_d": "مورّد مكونات وأنظمة فرعية فضائية."
+ },
+ {
+  "id": "teledyne-e2v",
+  "cat": "components",
+  "en": "Teledyne e2v",
+  "fa": "تلدین ای‌تووی",
+  "ar": "تيليداين e2v",
+  "country": "United Kingdom",
+  "country_fa": "بریتانیا",
+  "country_ar": "المملكة المتحدة",
+  "city": "Chelmsford",
+  "city_fa": "چلمزفورد",
+  "city_ar": "تشيلمسفورد",
+  "lat": 51.7356,
+  "lon": 0.4685,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.teledyneimaging.com",
+  "en_d": "Space components and subsystems supplier.",
+  "fa_d": "تأمین‌کنندهٔ قطعات و زیرسامانه‌های فضایی.",
+  "ar_d": "مورّد مكونات وأنظمة فرعية فضائية."
+ },
+ {
+  "id": "xiphos",
+  "cat": "components",
+  "en": "Xiphos Systems",
+  "fa": "زیفوس",
+  "ar": "زيفوس",
+  "country": "Canada",
+  "country_fa": "کانادا",
+  "country_ar": "كندا",
+  "city": "Montreal",
+  "city_fa": "مونترال",
+  "city_ar": "مونتريال",
+  "lat": 45.5017,
+  "lon": -73.5673,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.xiphos.com",
+  "en_d": "Space components and subsystems supplier.",
+  "fa_d": "تأمین‌کنندهٔ قطعات و زیرسامانه‌های فضایی.",
+  "ar_d": "مورّد مكونات وأنظمة فرعية فضائية."
+ },
+ {
+  "id": "skyloom",
+  "cat": "components",
+  "en": "Skyloom Global",
+  "fa": "اسکای‌لوم",
+  "ar": "سكاي لوم",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "Broomfield",
+  "city_fa": "برومفیلد",
+  "city_ar": "بروملفيلد",
+  "lat": 39.9205,
+  "lon": -105.0867,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.skyloom.co",
+  "en_d": "Space components and subsystems supplier.",
+  "fa_d": "تأمین‌کنندهٔ قطعات و زیرسامانه‌های فضایی.",
+  "ar_d": "مورّد مكونات وأنظمة فرعية فضائية."
+ },
+ {
+  "id": "pumpkin",
+  "cat": "components",
+  "en": "Pumpkin, Inc.",
+  "fa": "پامپکین",
+  "ar": "بامبكن",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "San Francisco",
+  "city_fa": "سانفرانسیسکو",
+  "city_ar": "سان فرانسيسكو",
+  "lat": 37.7749,
+  "lon": -122.4194,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.pumpkinspace.com",
+  "en_d": "Space components and subsystems supplier.",
+  "fa_d": "تأمین‌کنندهٔ قطعات و زیرسامانه‌های فضایی.",
+  "ar_d": "مورّد مكونات وأنظمة فرعية فضائية."
+ },
+ {
+  "id": "vectronic-aerospace",
+  "cat": "components",
+  "en": "VECTRONIC Aerospace",
+  "fa": "وکترونیک ایرواسپیس",
+  "ar": "فيكترونيك إيروسبيس",
+  "country": "Germany",
+  "country_fa": "آلمان",
+  "country_ar": "ألمانيا",
+  "city": "Berlin",
+  "city_fa": "برلین",
+  "city_ar": "برلين",
+  "lat": 52.4372,
+  "lon": 13.5384,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://vectronic-aerospace.com",
+  "en_d": "Space components and subsystems supplier.",
+  "fa_d": "تأمین‌کنندهٔ قطعات و زیرسامانه‌های فضایی.",
+  "ar_d": "مورّد مكونات وأنظمة فرعية فضائية."
+ },
+ {
+  "id": "skyfox-labs",
+  "cat": "components",
+  "en": "SkyFox Labs",
+  "fa": "اسکای‌فاکس لبز",
+  "ar": "سكاي فوكس لابز",
+  "country": "Czech Republic",
+  "country_fa": "جمهوری چک",
+  "country_ar": "التشيك",
+  "city": "Prague",
+  "city_fa": "پراگ",
+  "city_ar": "براغ",
+  "lat": 50.1064,
+  "lon": 14.5167,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.skyfoxlabs.com",
+  "en_d": "Space components and subsystems supplier.",
+  "fa_d": "تأمین‌کنندهٔ قطعات و زیرسامانه‌های فضایی.",
+  "ar_d": "مورّد مكونات وأنظمة فرعية فضائية."
+ },
+ {
+  "id": "innoflight",
+  "cat": "components",
+  "en": "Innoflight",
+  "fa": "اینوفلایت",
+  "ar": "إينوفلايت",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "San Diego",
+  "city_fa": "سن‌دیگو",
+  "city_ar": "سان دييغو",
+  "lat": 32.7157,
+  "lon": -117.1611,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://innoflight.com",
+  "en_d": "Space components and subsystems supplier.",
+  "fa_d": "تأمین‌کنندهٔ قطعات و زیرسامانه‌های فضایی.",
+  "ar_d": "مورّد مكونات وأنظمة فرعية فضائية."
+ },
+ {
+  "id": "gauss-srl",
+  "cat": "components",
+  "en": "G.A.U.S.S. Srl",
+  "fa": "گاوس",
+  "ar": "غاوس",
+  "country": "Italy",
+  "country_fa": "ایتالیا",
+  "country_ar": "إيطاليا",
+  "city": "Rome",
+  "city_fa": "رم",
+  "city_ar": "روما",
+  "lat": 41.9028,
+  "lon": 12.4964,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.gaussteam.com",
+  "en_d": "Space components and subsystems supplier.",
+  "fa_d": "تأمین‌کنندهٔ قطعات و زیرسامانه‌های فضایی.",
+  "ar_d": "مورّد مكونات وأنظمة فرعية فضائية."
+ },
+ {
+  "id": "cesiumastro",
+  "cat": "components",
+  "en": "CesiumAstro",
+  "fa": "سزیوم‌آسترو",
+  "ar": "سيزيوم أسترو",
+  "country": "United States",
+  "country_fa": "ایالات متحده",
+  "country_ar": "الولايات المتحدة",
+  "city": "Austin",
+  "city_fa": "آستین",
+  "city_ar": "أوستن",
+  "lat": 30.2672,
+  "lon": -97.7431,
+  "coordinate_precision": "approximate_city_center",
+  "site": "https://www.cesiumastro.com",
+  "en_d": "Space components and subsystems supplier.",
+  "fa_d": "تأمین‌کنندهٔ قطعات و زیرسامانه‌های فضایی.",
+  "ar_d": "مورّد مكونات وأنظمة فرعية فضائية."
  }
 ]
