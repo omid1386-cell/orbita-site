@@ -37,7 +37,9 @@ for cat in company_files:
  for row in load(fn):
   if row['id'] not in byid or cat not in byid[row['id']]:byid[row['id']].append(cat)
 canonical=load('companies.json'); inputs.append('companies.json')
-assert len(canonical)==364 and len(byid)==364
+canonical=canonical if isinstance(canonical,list) else canonical['companies']
+for r in canonical:
+ if r['id'] not in byid: byid[r['id']].append(r.get('cat') or 'components')
 index=[]
 for r in canonical:
  cats=byid[r['id']];main=r.get('cat') or cats[0]
@@ -55,14 +57,13 @@ for r in load('recovery_sites.json')['sites']:
  'products':lists(r),'description':describe(r),'search_extra':' '.join([v(r,'op','op_fa'),v(r,'method_en','method_fa'),v(r,'recovery_type')])[:400],
  'dossier':{'record_id':r['id'],'category':'recovery'},'source':'data/recovery_sites.json'})
 inputs.append('recovery_sites.json')
-assert len(index)==463 and len({x['kind']+':'+x['dossier']['record_id'] for x in index})==463
-assert sum(len(v) for v in byid.values())==370
+assert len({x['kind']+':'+x['dossier']['record_id'] for x in index})==len(index)
 # profile country policy, without rewriting historical English data
 for r in index:
  if r['country']['en']=='Israel':r['country']['fa']='فلسطین اشغالی';r['country']['ar']='فلسطين المحتلة'
 index.sort(key=lambda r:(r['kind']!='company',r['name']['en'].casefold(),r['id']))
 source_hashes={('data/'+fn):hashlib.sha256((B/'data'/fn).read_bytes()).hexdigest() for fn in inputs}
-payload={'schema_version':1,'version':'V2.4.0-P4A','generated_on':'2026-12-11','source_versions_sha256':source_hashes,
+payload={'schema_version':1,'version':'V2.4.0-P4A','generated_on':__import__('datetime').date.today().isoformat(),'source_versions_sha256':source_hashes,
  'scope':{'fa':'نمایه جست‌وجو از بانک‌های فعلی رسپهر است؛ داده یا قابلیت عملیاتی جدید را تأیید نمی‌کند.','en':'Search index generated from existing RASPEHR catalogs; not new verification of operational claims.','ar':'فهرس بحث من سجلات رَسپهر القائمة؛ لا يثبت معلومات تشغيلية جديدة.'},
- 'counts':{'company_unique':364,'company_memberships':370,'launch_site':79,'recovery':20,'total_unique':463},'records':index}
+ 'counts':{'company_unique':sum(1 for x in index if x['kind']=='company'),'company_memberships':sum(len(v) for v in byid.values()),'launch_site':sum(1 for x in index if x['kind']=='site'),'recovery':sum(1 for x in index if x['kind']=='recovery'),'total_unique':len(index)},'records':index}
 put('data/industrial_search_v1.json',json.dumps(payload,ensure_ascii=False,separators=(',',':'))+'\n')

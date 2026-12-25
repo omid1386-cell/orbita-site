@@ -154,9 +154,53 @@
     push(row[0],row[1],{values:labeled(values.map(v=>readable(v,lang).slice(0,105)))},row[2]);
    });
   }
+  /* v67: profile-backed analysis (age, scale, track record, group links, value chain, capabilities, evidence depth) */
+  var PF=(options.pfacts&&options.pfacts.by_id)||null;
+  if(PF&&same&&kind==='company'){
+   var Lx=function(fa,en,ar){return lang==='fa'?fa:lang==='ar'?ar:en;};
+   var N=function(n){return lang==='fa'?String(n).replace(/\d/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[d];}):String(n);};
+   var nm=function(r){return loc(r.name,lang);};
+   var F=records.map(function(r){var key=(r.dossier&&r.dossier.record_id)||r.id;return PF[key]||PF[r.id]||null;});
+   var add=function(id,title,txt,key,subset){findings.push({id:id,title:title,text:txt,evidence:(subset||records).map(function(r){return {id:r.id,name:nm(r),field:key,source:'data/comparison_profile_facts_v1.json'};})});};
+   // group relationship between the compared actors (most decisive fact, so first)
+   records.forEach(function(r,i){var f=F[i];if(!f||!f.parent)return;records.forEach(function(q,j){var k=(q.dossier&&q.dossier.record_id)||q.id;if(i!==j&&f.parent===k)add('pfGroup',Lx('رابطهٔ مالکیتی','Ownership link','علاقة الملكية'),Lx(nm(r)+' زیرمجموعهٔ '+nm(q)+' است؛ پس این دو رقیب مستقل نیستند و نتیجه‌ها باید در سطح گروه خوانده شوند.',nm(r)+' is a subsidiary of '+nm(q)+'; they are not independent competitors, so read the results at group level.',nm(r)+' تابعة لـ'+nm(q)+'؛ فليستا متنافستين مستقلتين.'),Lx('گروه','Group','المجموعة'),[r,q]);});});
+   // age
+   var yrs=records.map(function(r,i){var y=F[i]&&F[i].founded;if(!y){var v=field(r,'founded',fs,ext);y=year(v);}return y||null;});
+   if(yrs.filter(Boolean).length>=2){var idx=yrs.map(function(y,i){return [y,i];}).filter(function(x){return x[0];}).sort(function(a,b){return a[0]-b[0];});var o=idx[0],y=idx[idx.length-1];
+    if(y[0]>o[0])add('pfAge',Lx('سابقه','Track length','الأقدمية'),Lx(nm(records[o[1]])+' با تأسیس در '+N(o[0])+' باسابقه‌ترین است و '+nm(records[y[1]])+' ('+N(y[0])+') جوان‌ترین؛ فاصله '+N(y[0]-o[0])+' سال.',nm(records[o[1]])+' (founded '+o[0]+') is the oldest and '+nm(records[y[1]])+' ('+y[0]+') the youngest — a '+(y[0]-o[0])+'-year gap.',nm(records[o[1]])+' (تأسست '+o[0]+') الأقدم و'+nm(records[y[1]])+' ('+y[0]+') الأحدث؛ بفارق '+(y[0]-o[0])+' سنة.'),Lx('سال تأسیس','Founded','التأسيس'));}
+   // scale
+   var em=records.map(function(r,i){return F[i]&&F[i].emp?{i:i,v:F[i].emp,a:F[i].emp_approx,y:F[i].emp_asof}:null;}).filter(Boolean).sort(function(a,b){return b.v-a.v;});
+   if(em.length>=2){var big=em[0],sm=em[em.length-1],ratio=big.v/sm.v;
+    var lst=em.map(function(e){return nm(records[e.i])+': '+(e.a?'≈':'')+N(e.v.toLocaleString('en-US'))+(e.y?' ('+N(e.y)+')':'');}).join(' | ');
+    add('pfScale',Lx('اندازهٔ سازمان','Organisation size','حجم المؤسسة'),Lx('نیروی انسانی '+nm(records[big.i])+' '+(ratio>=1.5?'حدود '+N(ratio>=10?Math.round(ratio):ratio.toFixed(1))+' برابر ':'هم‌اندازهٔ تقریبی ')+nm(records[sm.i])+' است. '+lst,nm(records[big.i])+(ratio>=1.5?' has about '+(ratio>=10?Math.round(ratio):ratio.toFixed(1))+'× the workforce of ':' is roughly the same size as ')+nm(records[sm.i])+'. '+lst,'قوة عمل '+nm(records[big.i])+(ratio>=1.5?' نحو '+(ratio>=10?Math.round(ratio):ratio.toFixed(1))+' أضعاف ':' تقارب ')+nm(records[sm.i])+'. '+lst)+(em.some(function(e){return e.a;})?Lx(' (برخی اعداد تقریبی‌اند)',' (some figures approximate)',' (بعض الأرقام تقريبية)'):'')+(em.length<records.length?Lx('؛ برای بقیه عدد کارکنان ثبت نشده.','; no headcount recorded for the rest.','؛ لا يوجد رقم للبقية.'):''),Lx('کارکنان','Employees','الموظفون'),em.map(function(e){return records[e.i];}));}
+   // launch track record
+   var ln=records.map(function(r,i){return F[i]&&F[i].launches!=null?{i:i,v:F[i].launches,p:F[i].stats_status==='partial',d:F[i].stats_asof,r:F[i].reuse,o:F[i].veh_op}:null;}).filter(Boolean).sort(function(a,b){return b.v-a.v;});
+   if(ln.length>=2){var a0=ln[0],a1=ln[ln.length-1];
+    add('pfLaunch',Lx('کارنامهٔ پرتاب','Launch record','سجل الإطلاق'),ln.map(function(e){return nm(records[e.i])+': '+N(e.v)+Lx(' پرتاب',' launches',' إطلاق')+(e.d?' ('+Lx('تا ','to ','حتى ')+N(e.d)+')':'');}).join(' | ')+'. '+(a1.v>0?(function(q){var qs=q>=10?String(Math.round(q)):q.toFixed(1).replace(/\.0$/,'');return Lx(nm(records[a0.i])+' حدود '+N(qs)+' برابر '+nm(records[a1.i])+' پرتاب انجام داده است.',nm(records[a0.i])+' has flown about '+qs+'× as many launches as '+nm(records[a1.i])+'.',nm(records[a0.i])+' نفّذت نحو '+qs+' أضعاف إطلاقات '+nm(records[a1.i])+'.');})(a0.v/a1.v):Lx(nm(records[a1.i])+' هنوز پرتاب ثبت‌شده ندارد.',nm(records[a1.i])+' has no recorded launch yet.',nm(records[a1.i])+' ليس لديها إطلاق مسجل بعد.'))+(ln.some(function(e){return e.p;})?Lx(' آمار بخشی از منابع، تقریبی است.',' Some totals are partial/approximate.',' بعض الإجماليات تقريبية.'):''),Lx('آمار پرتاب','Launch stats','إحصاءات الإطلاق'),ln.map(function(e){return records[e.i];}));
+    var ru=ln.filter(function(e){return e.r;}),nr=ln.filter(function(e){return !e.r;});
+    if(ru.length&&nr.length)add('pfReuse',Lx('بازمصرف‌پذیری','Reusability','إعادة الاستخدام'),Lx('پرتابگر بازمصرف‌پذیر عملیاتی/ثبت‌شده: '+ru.map(function(e){return nm(records[e.i]);}).join('، ')+'؛ بدون آن: '+nr.map(function(e){return nm(records[e.i]);}).join('، ')+'. این مزیت مستقیم در هزینه و آهنگ پرتاب است.','Reusable launcher on record: '+ru.map(function(e){return nm(records[e.i]);}).join(', ')+'; none: '+nr.map(function(e){return nm(records[e.i]);}).join(', ')+'. This bears directly on cost and cadence.','مُطلق قابل لإعادة الاستخدام: '+ru.map(function(e){return nm(records[e.i]);}).join('، ')+'؛ بدون: '+nr.map(function(e){return nm(records[e.i]);}).join('، ')+'.'),Lx('ناوگان','Fleet','الأسطول'));}
+   // value chain: competitors or complementary?
+   var ch=records.map(function(r,i){return F[i]&&F[i].chain&&F[i].chain.length?F[i].chain:null;});
+   if(ch.filter(Boolean).length>=2&&ch.every(Boolean)){
+    var CN={design:['طراحی','design','التصميم'],component:['قطعه','components','المكونات'],subsystem:['زیرسامانه','subsystems','الأنظمة الفرعية'],integration:['یکپارچه‌سازی ماهواره','satellite integration','التكامل'],launch:['پرتاب','launch','الإطلاق'],ground:['زمینی','ground','الأرضي'],ops:['عملیات','operations','التشغيل']},ci=lang==='fa'?0:lang==='en'?1:2,cn=function(x){return (CN[x]||[x,x,x])[ci];};
+    var common=ch.reduce(function(a,b){return a.filter(function(x){return b.indexOf(x)>-1;});},ch[0].slice());
+    var only=records.map(function(r,i){var u=ch[i].filter(function(x){return common.indexOf(x)<0;});return u.length?nm(r)+': '+u.map(cn).join('، '):'';}).filter(Boolean);
+    var inGroup=findings.some(function(x){return x.id==='pfGroup';});var verdict=inGroup?Lx('چون در یک گروه‌اند، این هم‌پوشانی بیشتر تقسیم کار درون گروه است تا رقابت.','As they belong to one group, this overlap reflects division of work rather than competition.','لأنهما في مجموعة واحدة، فالتداخل تقسيم عمل لا منافسة.'):common.length>=2?Lx('هم‌پوشانی زیاد؛ رقیب مستقیم در این حلقه‌ها.','High overlap: direct competitors in these links.','تداخل كبير: منافسون مباشرون.'):common.length===1?Lx('هم‌پوشانی محدود؛ رقابت جزئی.','Limited overlap: partial competition.','تداخل محدود.'):Lx('بدون هم‌پوشانی؛ بیشتر مکمل یکدیگر در زنجیرهٔ تأمین‌اند.','No overlap: mostly complementary in the supply chain.','بلا تداخل: متكاملون في سلسلة التوريد.');
+    add('pfChain',Lx('جایگاه در زنجیرهٔ ارزش','Value-chain position','الموقع في سلسلة القيمة'),(common.length?Lx('حلقه‌های مشترک: ','Shared links: ','الحلقات المشتركة: ')+common.map(cn).join(Lx('، ',', ','، '))+'. ':'')+(only.length?Lx('اختصاصی — ','Exclusive — ','حصري — ')+only.join(' | ')+'. ':'')+verdict,Lx('زنجیرهٔ ارزش','Value chain','سلسلة القيمة'));}
+   // agency capabilities
+   var cp=records.map(function(r,i){return F[i]&&F[i].src==='agency'?(F[i].cap||[]):null;});
+   if(cp.filter(Boolean).length>=2&&cp.every(Boolean)){var CL={independent_launch:Lx('پرتاب مستقل','independent launch','إطلاق مستقل'),satellite_operation:Lx('بهره‌برداری ماهواره','satellite operation','تشغيل الأقمار'),crewed:Lx('پرواز سرنشین‌دار','crewed flight','رحلات مأهولة')};
+    var diff=Object.keys(CL).filter(function(k){var h=cp.map(function(c){return c.indexOf(k)>-1;});return h.some(Boolean)&&!h.every(Boolean);});
+    if(diff.length)add('pfCap',Lx('توانمندی‌های کلیدی','Key capabilities','القدرات الرئيسية'),diff.map(function(k){return CL[k]+': '+records.filter(function(r,i){return cp[i].indexOf(k)>-1;}).map(nm).join('، ');}).join(' | ')+Lx('. این‌ها شکاف اصلی توانمندی بین این سازمان‌هاست.','. These are the main capability gaps between them.','. هذه أهم الفجوات.'),Lx('توانمندی','Capability','القدرة'));}
+   // evidence depth
+   var sv=records.map(function(r,i){return F[i]&&F[i].nsrc?nm(r)+': '+N(F[i].nsrc)+Lx(' منبع',' sources',' مصادر')+(F[i].verified?' · '+Lx('بازبینی ','checked ','مراجعة ')+N(F[i].verified):''):'';}).filter(Boolean);
+   if(sv.length>=2)add('pfEvidence',Lx('عمق شواهد','Evidence depth','عمق الأدلة'),sv.join(' | ')+Lx('. مقایسه برای موردی که منبع کمتری دارد با احتیاط خوانده شود.','. Read conclusions for the less-sourced item with caution.','. تُقرأ النتائج للعنصر الأقل مصادر بحذر.'),Lx('منابع','Sources','المصادر'));
+   // put profile-backed findings first (they are more specific), keep generic ones after
+   var pf=findings.filter(function(x){return /^pf/.test(x.id);}),hasAge=pf.some(function(x){return x.id==='pfAge';}),gen=findings.filter(function(x){return !/^pf/.test(x.id)&&!(hasAge&&x.id==='first');});findings.length=0;Array.prototype.push.apply(findings,pf.concat(gen));
+  }
   var watched=same?(kind==='company'?['categories','products','founded']:kind==='site'?['status','vehicles','target_orbits','first']:['recovery_type','method','recorded_event_count']):['country'];
   var unavailable=watched.filter(function(key){return records.some(function(r){var v=key==='categories'?r.categories:key==='products'?r.products:key==='country'?r.country:field(r,key,fs,ext);return !meaningful(v);});});
-  return {eligible:true,insights:findings.slice(0,5),insufficient:findings.length===0,
+  return {eligible:true,insights:findings.slice(0,9),insufficient:findings.length===0,
    message:t.noEvidence,scope:t[same?'sameScope':'mixedScope'],
    limitations:[t.caveat].concat(unavailable.length?[fmt(t.missing,{values:unavailable.map(k=>t.fields[k]||k).join('، ')})]:[]),
    sources:sources};

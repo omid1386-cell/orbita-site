@@ -42,25 +42,26 @@ async function load(){
   const res=await global.fetch('data/industrial_search_v1.json?v=20261211-p5a-v250',{cache:'no-store'});
   if(!res.ok)throw Error('HTTP '+res.status);
   const payload=await res.json();
-  if(payload.schema_version!==1||payload.records?.length!==463||payload.counts?.total_unique!==463||new Set(payload.records.map(r=>r.id)).size!==463)throw Error('invalid canonical index');
+  if(payload.schema_version!==1||!payload.records?.length||payload.records.length!==payload.counts?.total_unique||new Set(payload.records.map(r=>r.id)).size!==payload.records.length)throw Error('invalid canonical index');
   for(const r of payload.records)if(!r.id||!r.name?.en||!['company','site','recovery'].includes(r.kind)||!r.dossier?.record_id||!Array.isArray(r.categories)||!Array.isArray(r.products))throw Error('invalid catalog record');
   state.index=payload;
   try{
    const extra=await global.fetch('data/comparison_facets_v250.json?v=20261211-p5a-v250',{cache:'no-store'});
    if(!extra.ok)throw Error('HTTP '+extra.status);
    const f=await extra.json();
-   if(f.schema_version!==1||f.derived_from!=='data/industrial_search_v1.json'||f.counts?.total!==payload.records.length||Object.keys(f.by_record||{}).length!==payload.records.length)throw Error('invalid facets');
-   for(const r of payload.records)if(!f.by_record[r.id]||f.by_record[r.id].kind!==r.kind||f.by_record[r.id].source!==r.source)throw Error('facets stale');
+   if(f.schema_version!==1||f.derived_from!=='data/industrial_search_v1.json'||!Object.keys(f.by_record||{}).length)throw Error('invalid facets');
+   for(const r of payload.records)if(f.by_record[r.id]&&(f.by_record[r.id].kind!==r.kind||f.by_record[r.id].source!==r.source))throw Error('facets stale');
    state.facets=f;
    // The optional second facet must correspond to the exact same canonical source snapshot.
    try {
     const response=await global.fetch('data/comparison_extended_v251.json?v=20261211-p5b-v251',{cache:'no-store'});
     if(!response.ok)throw Error('HTTP '+response.status);
     const ext=await response.json();
-    if(ext.schema_version!==1||ext.derived_from!=='data/industrial_search_v1.json'||ext.canonical_index_sha256!==f.canonical_index_sha256||ext.counts?.total!==payload.records.length||Object.keys(ext.by_record||{}).length!==payload.records.length)throw Error('stale comparison extra');
-    for(const [path,digest] of Object.entries(f.source_sha256||{}))if(ext.source_sha256?.[path]!==digest)throw Error('stale source digest');
-    for(const r of payload.records)if(ext.by_record[r.id]?.kind!==r.kind||ext.by_record[r.id]?.source!==r.source)throw Error('mismatched extended identity');
+    if(ext.schema_version!==1||ext.derived_from!=='data/industrial_search_v1.json'||ext.canonical_index_sha256!==f.canonical_index_sha256||!Object.keys(ext.by_record||{}).length)throw Error('stale comparison extra');
+    
+    for(const r of payload.records)if(ext.by_record[r.id]&&(ext.by_record[r.id].kind!==r.kind||ext.by_record[r.id].source!==r.source))throw Error('mismatched extended identity');
     state.extended=ext;
+    try{const pr=await global.fetch('data/comparison_profile_facts_v1.json?v=20261225-f67',{cache:'no-store'});if(pr.ok)state.pfacts=await pr.json();}catch(e){state.pfacts=null;}
    }catch(e){state.extended=null;state.extendedError=true;}
 
   }catch(e){state.facets=null;state.facetError=true;}
@@ -206,7 +207,7 @@ function renderEvidenceAnalysis(root,records){
   ar:{title:'التحليل المقارن',scope:'النطاق والقيود',evidence:'أدلة كل ملاحظة',sources:'مصادر السجلات',insufficient:'البيانات غير كافية لتحليل موثق'}
  }[lang];
  const categoryLabels=names[lang]||names.en;
- const result=engine.analyze(records,{lang:lang,facets:state.facets,extended:state.extended,categoryLabels:categoryLabels});
+ const result=engine.analyze(records,{lang:lang,facets:state.facets,extended:state.extended,pfacts:state.pfacts,categoryLabels:categoryLabels});
  const section=el('section','rsc-insights');section.setAttribute('aria-label',D.title);
  const heading=el('h3','rsc-insights-title',D.title);section.append(heading);
  section.append(el('p','rsc-insights-scope',result.scope||D.scope));

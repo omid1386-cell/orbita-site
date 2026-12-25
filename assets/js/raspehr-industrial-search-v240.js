@@ -183,7 +183,7 @@ function renderDetail(){const box=$('rsis-detail');box.replaceChildren();const r
 async function load(){if(state.data)return state.data;if(state.promise)return state.promise;
  state.promise=global.fetch('data/industrial_search_v1.json?v=20261211-p4a-v240',{cache:'no-store'}).then(async resp=>{
   if(!resp.ok)throw new Error('HTTP '+resp.status);const body=await resp.json();
-  if(body.schema_version!==1||!Array.isArray(body.records)||body.records.length!==463||body.counts?.total_unique!==463)throw new Error('index schema/count mismatch');
+  if(body.schema_version!==1||!Array.isArray(body.records)||body.records.length!==body.counts?.total_unique||!body.records.length)throw new Error('index schema/count mismatch');
   const ids=new Set();for(const r of body.records){if(!r.id||ids.has(r.id)||!r.name?.en||!r.dossier?.record_id||!Array.isArray(r.products)||!r.country?.en||!r.city||!r.description||!Array.isArray(r.categories)||!sectorKeys.includes(r.category)||!r.categories?.includes(r.category)||!['company','site','recovery'].includes(r.kind))throw new Error('invalid search entry');ids.add(r.id);}
   state.data=body;state.byId=new Map(body.records.map(r=>[r.id,r]));return body;
  }).finally(()=>{state.promise=null;});return state.promise;

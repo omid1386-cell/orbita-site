@@ -2,19 +2,19 @@
   "schema_version": 1,
   "version": "V2.4.1-P4B",
   "review_notice": {
-    "fa": "روابط فقط از شبکه مستند موجود کی‌بان استخراج شده‌اند. منبع بیرونی به معنی تأیید مستقل تمام ادعاها نیست؛ داده کاتالوگی نیز قرارداد یا همکاری جدید را اثبات نمی‌کند.",
-    "en": "Edges come solely from KEYBAN’s existing relation graph. An external URL is not independent verification of every claim; catalogue entries are not evidence of new business contracts.",
-    "ar": "العلاقات مشتقة فقط من شبكة کی‌بان الحالية. المصدر الخارجي لا يثبت كل التفاصيل، وسجل الكتالوج لا يثبت عقودًا جديدة."
+    "fa": "روابط فقط از شبکه مستند موجود رسپهر استخراج شده‌اند. منبع بیرونی به معنی تأیید مستقل تمام ادعاها نیست؛ داده کاتالوگی نیز قرارداد یا همکاری جدید را اثبات نمی‌کند.",
+    "en": "Edges come solely from RASPEHR’s existing relation graph. An external URL is not independent verification of every claim; catalogue entries are not evidence of new business contracts.",
+    "ar": "العلاقات مشتقة فقط من شبكة رَسپهر الحالية. المصدر الخارجي لا يثبت كل التفاصيل، وسجل الكتالوج لا يثبت عقودًا جديدة."
   },
   "source_file": "data/verified_relations.json",
-  "source_sha256": "c340dc7c6a67b737518c43ab4e70bb13d2d7ddfa8eef13af9c6ef70600d975a2",
-  "search_index_sha256": "d574a83ab08a7a34f0a82786f26ef10a7098ab51e278badba4ffabc02df2a937",
+  "source_sha256": "bf7fa5df200be418126d70eea9c534f8e6bb6603146683bd4baa0f66a5010c18",
+  "search_index_sha256": "5c07d63e0cc8f19264d9fe8e33ed8d0415468ccde91b309231f029cd503bca8e",
   "counts": {
     "source_graph_edges": 226,
-    "linked_external_edges": 65,
+    "linked_external_edges": 64,
     "linked_catalogue_edges": 159,
-    "record_links": 270,
-    "unique_entities_with_relations": 76
+    "record_links": 268,
+    "unique_entities_with_relations": 75
   },
   "by_record": {
     "blue-canyon": [
@@ -5705,50 +5705,6 @@
         "scope": "catalogue_operator_field_not_independent_external_verification",
         "source_ref": "data/mission_bank_v1.json#mission:starlink",
         "source_mission_id": "mission:starlink"
-      }
-    ],
-    "sstl": [
-      {
-        "id": "rel-014",
-        "kind": "external_source",
-        "relation_type": "mission_collaborator",
-        "direction": "incoming",
-        "other_id": "surrey-space-centre",
-        "other_name": {
-          "fa": "مرکز فضایی دانشگاه ساری",
-          "en": "Surrey Space Centre",
-          "ar": "مركز سَري للفضاء"
-        },
-        "claim": {
-          "fa": "مرکز فضایی ساری و SSTL در توسعه مأموریت STRaND-1 همکاری مستند دارند؛ این رابطه به معنی مالکیت امروزی نیست.",
-          "en": "Surrey Space Centre and SSTL collaborated on STRaND-1; this does not assert current ownership.",
-          "ar": "تعاون مركز ساري الفضائي وSSTL في مهمة STRaND-1؛ ولا يدل ذلك على ملكية حالية."
-        },
-        "source_authority": "academic_official",
-        "scope": "historical_project",
-        "source_url": "https://www.surrey.ac.uk/surrey-space-centre/missions/strand-1",
-        "checked_on": "2026-11-12"
-      },
-      {
-        "id": "rel-016",
-        "kind": "external_source",
-        "relation_type": "mission_collaborator",
-        "direction": "outgoing",
-        "other_id": "mission:strand-1",
-        "other_name": {
-          "fa": "ماهواره STRaND-1",
-          "en": "STRaND-1 satellite mission",
-          "ar": "مهمة القمر الصناعي STRaND-1"
-        },
-        "claim": {
-          "fa": "SSTL به‌عنوان همکار توسعه مأموریت STRaND-1 در منابع دانشگاه ساری ذکر شده است.",
-          "en": "The University of Surrey identifies SSTL as a STRaND-1 development partner.",
-          "ar": "تذكر جامعة ساري شركة SSTL شريكاً في تطوير STRaND-1."
-        },
-        "source_authority": "academic_official",
-        "scope": "historical_project",
-        "source_url": "https://www.surrey.ac.uk/surrey-space-centre/missions/strand-1",
-        "checked_on": "2026-11-12"
       }
     ],
     "stanford-space-rendezvous-lab": [

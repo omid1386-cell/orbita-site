@@ -248,13 +248,20 @@
     if (e.prec === 'month') return tr('در ماه اعلام‌شده', 'within the stated month', 'خلال الشهر المعلن');
     return tr('زمان نامشخص', 'time not set', 'الوقت غير محدد');
   }
+  function fmtZ(ms, o, loc) { try { return new Intl.DateTimeFormat(loc || locale(), o).format(new Date(ms)); } catch (e) { return fmt(ms, o); } }
+  function tehran(ms, o) { o = Object.assign({ timeZone: 'Asia/Tehran' }, o); return lang() === 'fa' ? fmtZ(ms, o, 'fa-IR-u-ca-persian') : fmtZ(ms, o); }
   function timeLine(e) {
-    if (e.prec === 'after' || e.prec === 'tbd') return e.launch && e.launch.net ? tr('پرتاب مرتبط: ', 'Linked launch: ', 'الإطلاق المرتبط: ') + fmt(e.launch.net, { dateStyle: 'medium' }) : '';
-    if (e.prec === 'month') return fmt(e.net, { year: 'numeric', month: 'long' });
-    if (e.prec === 'day') return fmt(e.net, { dateStyle: 'medium', timeZone: 'UTC' });
-    var local = fmt(e.net, { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+    if (e.prec === 'after' || e.prec === 'tbd') return e.launch && e.launch.net ? tr('پرتاب مرتبط: ', 'Linked launch: ', 'الإطلاق المرتبط: ') + tehran(e.launch.net, { dateStyle: 'medium' }) : '';
+    if (e.prec === 'month') return tehran(e.net, { year: 'numeric', month: 'long' });
+    if (e.prec === 'day') return tehran(e.net, { day: 'numeric', month: 'long', year: 'numeric' });
+    var teh = tehran(e.net, { weekday: 'short', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
     var utc = fmt(e.net, { hour: '2-digit', minute: '2-digit', timeZone: 'UTC', hourCycle: 'h23' });
-    return local + ' · ' + tr(utc + ' به وقت جهانی', utc + ' UTC', utc + ' بتوقيت UTC');
+    return tr(teh + ' به وقت تهران · ' + utc + ' به وقت جهانی', teh + ' Tehran · ' + utc + ' UTC', teh + ' بتوقيت طهران · ' + utc + ' UTC');
+  }
+  function gcalUrl(e) {
+    var st = exactish(e) || e.prec === 'hour' ? icsDate(e.net) : icsDay(e.net), en = exactish(e) || e.prec === 'hour' ? icsDate(e.net + (e.kind === 'launch' ? HOUR : 20 * MIN)) : icsDay(e.net + DAY);
+    var t = (e.kind === 'launch' ? tr('پرتاب: ', 'Launch: ', 'إطلاق: ') : tr('فرود: ', 'Landing: ', 'هبوط: ')) + evTitle(e);
+    return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(t) + '&dates=' + st + '/' + en + '&details=' + encodeURIComponent([evVehicle(e), e.prov, 'KEYBAN'].filter(Boolean).join(' · ')) + '&location=' + encodeURIComponent(evPlace(e) || '');
   }
 
   /* ---------- filters ---------- */
@@ -435,7 +442,7 @@
       (e.kind === 'landing' && e.launch ? '<p class="kbx-link-l">' + esc(tr('پرتاب مرتبط: ', 'Linked launch: ', 'الإطلاق المرتبط: ')) + '<bdi>' + esc(evTitle(e.launch)) + '</bdi></p>' : '') +
       '<div class="kbx-acts">' +
       btn('star', ICON.star, w ? tr('حذف از پیگیری', 'Unwatch', 'إلغاء المتابعة') : tr('پیگیری', 'Watch', 'متابعة'), w ? ' on' : '') +
-      (e.prec !== 'tbd' && e.prec !== 'after' ? btn('ics', ICON.cal, tr('تقویم', 'Calendar', 'التقويم')) : '') +
+      (e.prec !== 'tbd' && e.prec !== 'after' ? btn('ics', ICON.cal, tr('تقویم (ics)', 'Calendar (ics)', 'التقويم (ics)')) + btn('gcal', ICON.cal, tr('گوگل‌کلندر', 'Google Calendar', 'تقويم Google')) : '') +
       (e.pad ? btn('go', ICON.map, tr('روی نقشه', 'On map', 'على الخريطة')) : '') +
       (hasArc ? btn('arc', ICON.arc, tr('مسیر', 'Arc', 'المسار')) : '') +
       (weatherable ? btn('wx', ICON.wx, tr('هوای پایگاه', 'Site weather', 'طقس الموقع')) : '') +
@@ -472,6 +479,7 @@
     if (!e) return;
     if (act === 'star') { var i = S.watch.indexOf(e.id); if (i > -1) S.watch.splice(i, 1); else S.watch.push(e.id); lss('kbx_watch', S.watch); renderDrawer(); toast(i > -1 ? tr('از فهرست پیگیری حذف شد', 'Removed from watchlist', 'أزيل من المتابعة') : tr('به فهرست پیگیری افزوده شد', 'Added to watchlist', 'أضيف إلى المتابعة')); return; }
     if (act === 'ics') return downloadIcs([e], 'keyban-' + (e.kind) + '.ics');
+    if (act === 'gcal') { W.open(gcalUrl(e), '_blank', 'noopener'); return; }
     if (act === 'go') return goTo(e);
     if (act === 'arc') return focusArc(e);
     if (act === 'wx') return toggleWeather(e);

@@ -19,7 +19,7 @@ def localized(item,key):
 
 paths=['data/industrial_search_v1.json','data/companies.json','data/sites.json','data/recovery_sites.json']
 index=read(paths[0]);companies={r['id']:r for r in read(paths[1])};sites={r['id']:r for r in read(paths[2])};recovery={r['id']:r for r in read(paths[3])['sites']}
-assert len(index['records'])==463
+assert len(index['records'])==index['counts']['total_unique']
 out={}
 for r in index['records']:
     kind=r['kind'];rid=r['dossier']['record_id'];source=(companies if kind=='company' else sites if kind=='site' else recovery).get(rid)

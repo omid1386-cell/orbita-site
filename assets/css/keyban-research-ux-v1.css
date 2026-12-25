@@ -1,0 +1,35 @@
+/* KEYBAN research tools UX v1: graph redesign + consistent dialog chrome */
+#rsrel-graph-svg{cursor:grab;touch-action:none;background:radial-gradient(ellipse at center,rgba(0,125,145,.10),transparent 70%)}
+#rsrel-graph-svg:active{cursor:grabbing}
+.rsrel-ring{fill:none;stroke:color-mix(in srgb,currentColor 18%,transparent);stroke-dasharray:3 6}
+.rsrel-sector{fill:none;stroke-width:3;stroke-linecap:round;opacity:.85}
+.rsrel-sector-label{font:700 13px Vazirmatn,Tahoma,sans-serif;paint-order:stroke;stroke:var(--bg,#0b1520);stroke-width:4px}
+.rsrel-svg-edge2{fill:none;stroke-width:2;opacity:.65;transition:opacity .2s}
+.rsrel-svg-edge2.catalogue{stroke-dasharray:6 5}
+.rsrel-center2 rect{fill:#007d91;stroke:#ebb40f;stroke-width:2}
+.rsrel-c-name{fill:#fff;font:800 16px Vazirmatn,Tahoma,sans-serif}
+.rsrel-c-meta{fill:#dff3f6;font:500 11px Vazirmatn,Tahoma,sans-serif}
+.rsrel-svg-node2{cursor:pointer;outline:none}
+.rsrel-svg-node2 rect:first-child{fill:var(--panel,#13202d);stroke-width:1.6;transition:transform .15s}
+html[data-theme="light"] .rsrel-svg-node2 rect:first-child{fill:#fff}
+html[data-theme="light"] .rsrel-sector-label{stroke:#f6fafb}
+html[data-theme="light"] .rsrel-c-meta{fill:#e9f6f8}
+.rsrel-n-name{fill:var(--text,#e8f1f5);font:600 12px Vazirmatn,Tahoma,sans-serif;pointer-events:none}
+html[data-theme="light"] .rsrel-n-name{fill:#14232e}
+.rsrel-svg-node2:hover rect:first-child,.rsrel-svg-node2:focus-visible rect:first-child{stroke-width:3}
+.rsrel-deg{fill:#ebb40f}.rsrel-deg-t{fill:#1b1b1b;font:800 9.5px Vazirmatn,Tahoma,sans-serif;pointer-events:none}
+.rsrel-export-btn{min-width:44px;font-weight:700;letter-spacing:.02em}
+/* consistent, always-visible close buttons and sticky headers for the 4 research dialogs */
+#rsis-dialog,#rsif-dialog,#raspehrRelationsDialog,#rsc-dialog{scroll-padding-top:72px}
+#rsis-dialog header,#rsif-dialog header,#raspehrRelationsDialog header,#rsc-dialog header{position:sticky;top:0;z-index:5;background:inherit;backdrop-filter:blur(6px)}
+.kb-rx-intro{margin:6px 0 10px;padding:10px 12px;border-radius:12px;border:1px solid color-mix(in srgb,#007d91 45%,transparent);background:color-mix(in srgb,#007d91 12%,transparent);font-size:13px;line-height:1.9}
+.kb-rx-intro b{color:#ebb40f}
+.kb-rx-intro ol{margin:4px 0 0;padding-inline-start:20px}
+@media (max-width:700px){
+  #rsis-dialog,#rsif-dialog,#raspehrRelationsDialog,#rsc-dialog{width:100vw!important;max-width:100vw!important;height:100dvh!important;max-height:100dvh!important;margin:0!important;border-radius:0!important}
+  .kb-rx-intro{font-size:12.5px}
+  .rsrel-graph-tools{flex-wrap:wrap;gap:6px}
+}
+#rsc-close,#rsis-close,#rsif-close,#rsrel-close{flex:0 0 auto;min-width:56px;width:auto!important;padding-inline:12px!important;white-space:nowrap;overflow:visible!important}
+.kb-rx-intro{margin-inline:14px}
+.kb-rx-intro summary{cursor:pointer;font-weight:600}

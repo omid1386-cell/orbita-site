@@ -17,7 +17,7 @@ def url(x):
 def multi(row,root):
     return {lg:txt(row.get(f'{root}_{suffix}')) for lg,suffix in [('fa','fa'),('en','en'),('ar','ar')] if txt(row.get(f'{root}_{suffix}'))}
 index=load('data/industrial_search_v1.json')
-assert len(index['records'])==463
+assert len(index['records'])==index['counts']['total_unique']
 companies={r['id']:r for r in load('data/companies.json')}
 sites={r['id']:r for r in load('data/sites.json')}
 recovery={r['id']:r for r in load('data/recovery_sites.json')['sites']}
@@ -60,7 +60,7 @@ for rec in index['records']:
             if -90<=a<=90 and -180<=b<=180: fields['coordinate_point']=[a,b]
         except (ValueError,TypeError): pass
     rows[rec['id']]={'kind':kind,'source':rec['source'],'fields':fields,'links':links}
-assert len(rows)==463
+assert len(rows)==len(index['records'])
 out={'schema_version':1,'version':'V2.5.0-P5A','derived_from':'data/industrial_search_v1.json','canonical_index_sha256':sha('data/industrial_search_v1.json'), 'source_sha256':{s:sha(s) for s in ('data/companies.json','data/sites.json','data/recovery_sites.json')},'disclaimer':{'fa':'مقادیر از شناسنامه‌های داخلی رسپهر استخراج شده‌اند؛ هیچ مشخصه‌ای در این مرحله مستقلاً تأیید نشده است. نبود مقدار به معنی صفر نیست.','en':'Values are derived from existing RASPEHR dossiers, not independently reverified. Missing is not zero.','ar':'القيم مأخوذة من سجلات رَسپهر الحالية ولم تُراجع بصورة مستقلة. الغياب لا يعني الصفر.'},'counts':{'total':len(rows),'company':sum(v['kind']=='company' for v in rows.values()),'site':sum(v['kind']=='site' for v in rows.values()),'recovery':sum(v['kind']=='recovery' for v in rows.values())},'by_record':rows}
 p=ROOT/'data/comparison_facets_v250.json';p.write_text(json.dumps(out,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
 print(p, p.stat().st_size, out['counts'])

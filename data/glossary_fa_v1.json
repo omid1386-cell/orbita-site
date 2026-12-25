@@ -1,0 +1,478 @@
+{
+"schema": "keyban-glossary-v1",
+"updated": "2026-12-25",
+"terms": [
+{
+"fa": "مدار پایین زمین",
+"en": "Low Earth Orbit (LEO)",
+"ar": "المدار الأرضي المنخفض",
+"d_fa": "مداری با ارتفاع تقریباً تا ۲۰۰۰ کیلومتر؛ محل ایستگاه فضایی بین‌المللی و بیشتر ماهواره‌های تصویربرداری و مخابراتی منظومه‌ای.",
+"d_en": "Orbits up to roughly 2,000 km altitude; home of the ISS and most imaging and constellation satellites.",
+"g": "مدار"
+},
+{
+"fa": "مدار متوسط زمین",
+"en": "Medium Earth Orbit (MEO)",
+"ar": "المدار الأرضي المتوسط",
+"d_fa": "ناحیهٔ بین مدار پایین و زمین‌آهنگ (حدود ۲۰۰۰ تا ۳۵۷۸۶ کیلومتر)؛ محل سامانه‌های ناوبری مانند GPS و گالیله.",
+"d_en": "Region between LEO and GEO (about 2,000–35,786 km); used by navigation systems such as GPS and Galileo.",
+"g": "مدار"
+},
+{
+"fa": "مدار زمین‌آهنگ",
+"en": "Geostationary Orbit (GEO)",
+"ar": "المدار الثابت بالنسبة للأرض",
+"d_fa": "مدار دایره‌ای استوایی در ارتفاع حدود ۳۵۷۸۶ کیلومتر که ماهواره در آن نسبت به زمین ثابت دیده می‌شود؛ ویژهٔ مخابرات و هواشناسی.",
+"d_en": "Circular equatorial orbit at about 35,786 km where a satellite appears fixed over one point; used for communications and weather.",
+"g": "مدار"
+},
+{
+"fa": "مدار انتقالی زمین‌آهنگ",
+"en": "Geostationary Transfer Orbit (GTO)",
+"ar": "مدار النقل إلى المدار الثابت",
+"d_fa": "مدار بیضوی میانی که پرتابگر ماهواره را در آن رها می‌کند تا ماهواره با موتور خود به مدار زمین‌آهنگ برسد.",
+"d_en": "An elliptical intermediate orbit into which a launcher releases a satellite, which then raises itself to GEO.",
+"g": "مدار"
+},
+{
+"fa": "مدار خورشیدآهنگ",
+"en": "Sun-Synchronous Orbit (SSO)",
+"ar": "المدار المتزامن مع الشمس",
+"d_fa": "مدار قطبی پایینی که ماهواره هر روز در ساعت محلی یکسان از روی هر منطقه عبور می‌کند؛ مناسب سنجش از دور.",
+"d_en": "A near-polar LEO in which the satellite passes over each area at the same local solar time; ideal for Earth observation.",
+"g": "مدار"
+},
+{
+"fa": "مدار قطبی",
+"en": "Polar Orbit",
+"ar": "المدار القطبي",
+"d_fa": "مداری با میل حدود ۹۰ درجه که از روی هر دو قطب می‌گذرد و به‌تدریج کل سطح زمین را پوشش می‌دهد.",
+"d_en": "An orbit inclined about 90° that passes over both poles, eventually covering the whole Earth.",
+"g": "مدار"
+},
+{
+"fa": "میل مداری",
+"en": "Orbital Inclination",
+"ar": "الميل المداري",
+"d_fa": "زاویهٔ صفحهٔ مدار نسبت به استوای زمین.",
+"d_en": "The angle between the orbital plane and Earth's equator.",
+"g": "مدار"
+},
+{
+"fa": "اوج و حضیض",
+"en": "Apogee / Perigee",
+"ar": "الأوج والحضيض",
+"d_fa": "دورترین و نزدیک‌ترین نقطهٔ مدار به زمین.",
+"d_en": "The farthest and closest points of an orbit from Earth.",
+"g": "مدار"
+},
+{
+"fa": "مدار سیس‌قمری",
+"en": "Cislunar Space",
+"ar": "الفضاء القمري القريب",
+"d_fa": "فضای بین زمین و ماه، شامل مدارهای اطراف ماه.",
+"d_en": "The region between Earth and the Moon, including lunar orbits.",
+"g": "مدار"
+},
+{
+"fa": "نقطهٔ لاگرانژ",
+"en": "Lagrange Point",
+"ar": "نقطة لاغرانج",
+"d_fa": "پنج نقطه در سامانهٔ دوجرمی (مثل خورشید–زمین) که جسم کوچک در آن‌ها نسبت به دو جرم تقریباً ثابت می‌ماند؛ تلسکوپ جیمز وب در L2 است.",
+"d_en": "Five points in a two-body system where a small object can keep a fixed position relative to both; JWST sits at Sun–Earth L2.",
+"g": "مدار"
+},
+{
+"fa": "پرتابگر",
+"en": "Launch Vehicle",
+"ar": "مركبة الإطلاق",
+"d_fa": "موشکی که محموله را از سطح زمین به مدار یا فراتر می‌برد.",
+"d_en": "A rocket that carries a payload from the ground to orbit or beyond.",
+"g": "پرتاب"
+},
+{
+"fa": "محموله",
+"en": "Payload",
+"ar": "الحمولة",
+"d_fa": "باری که پرتابگر حمل می‌کند؛ معمولاً ماهواره، فضاپیما یا خدمه.",
+"d_en": "What a launcher carries — usually satellites, spacecraft or crew.",
+"g": "پرتاب"
+},
+{
+"fa": "ظرفیت محموله به مدار پایین",
+"en": "Payload to LEO",
+"ar": "الحمولة إلى المدار المنخفض",
+"d_fa": "بیشینهٔ جرمی که پرتابگر می‌تواند به مدار پایین برساند؛ معیار رایج مقایسهٔ پرتابگرها.",
+"d_en": "Maximum mass a launcher can place in LEO; a common way to compare rockets.",
+"g": "پرتاب"
+},
+{
+"fa": "مرحله",
+"en": "Stage",
+"ar": "المرحلة",
+"d_fa": "بخش مستقل موشک با موتور و سوخت خود که پس از اتمام سوخت جدا می‌شود.",
+"d_en": "A self-contained rocket section with its own engines and propellant, discarded when spent.",
+"g": "پرتاب"
+},
+{
+"fa": "پرتابگر بازگشت‌پذیر",
+"en": "Reusable Launch Vehicle",
+"ar": "مركبة إطلاق قابلة لإعادة الاستخدام",
+"d_fa": "پرتابگری که مرحله‌ها یا بخش‌هایی از آن پس از پرتاب بازیابی و دوباره استفاده می‌شوند.",
+"d_en": "A launcher whose stages or parts are recovered and flown again.",
+"g": "پرتاب"
+},
+{
+"fa": "فرود روی شناور",
+"en": "Droneship Landing (ASDS)",
+"ar": "الهبوط على سفينة ذاتية",
+"d_fa": "فرود عمودی مرحلهٔ اول موشک روی سکوی شناور خودران در دریا.",
+"d_en": "Vertical landing of a booster on an autonomous floating platform at sea.",
+"g": "پرتاب"
+},
+{
+"fa": "زمان بی‌زودتر از",
+"en": "No Earlier Than (NET)",
+"ar": "ليس قبل",
+"d_fa": "نزدیک‌ترین زمان ممکن اعلام‌شده برای پرتاب؛ ممکن است عقب بیفتد.",
+"d_en": "The earliest announced launch time; it may slip later.",
+"g": "پرتاب"
+},
+{
+"fa": "پنجرهٔ پرتاب",
+"en": "Launch Window",
+"ar": "نافذة الإطلاق",
+"d_fa": "بازهٔ زمانی که در آن پرتاب برای رسیدن به مدار یا مقصد مورد نظر ممکن است.",
+"d_en": "The time span in which a launch can reach its intended orbit or target.",
+"g": "پرتاب"
+},
+{
+"fa": "پرتاب اشتراکی",
+"en": "Rideshare",
+"ar": "الإطلاق المشترك",
+"d_fa": "پرتابی که چند ماهوارهٔ مشتریان مختلف را با هم به مدار می‌برد.",
+"d_en": "A launch that carries satellites from several customers together.",
+"g": "پرتاب"
+},
+{
+"fa": "پایگاه پرتاب",
+"en": "Spaceport / Launch Site",
+"ar": "موقع الإطلاق",
+"d_fa": "مجموعهٔ تأسیسات زمینی برای آماده‌سازی و پرتاب موشک‌ها.",
+"d_en": "Ground facilities for preparing and launching rockets.",
+"g": "پرتاب"
+},
+{
+"fa": "سکوی پرتاب",
+"en": "Launch Pad",
+"ar": "منصة الإطلاق",
+"d_fa": "محل مشخصی در پایگاه که موشک از آن برمی‌خیزد.",
+"d_en": "The specific structure from which a rocket lifts off.",
+"g": "پرتاب"
+},
+{
+"fa": "زیرمداری",
+"en": "Suborbital",
+"ar": "شبه مداري",
+"d_fa": "پروازی که به فضا می‌رسد اما سرعت کافی برای ماندن در مدار ندارد و برمی‌گردد.",
+"d_en": "A flight that reaches space but lacks the speed to stay in orbit.",
+"g": "پرتاب"
+},
+{
+"fa": "ضربه ویژه",
+"en": "Specific Impulse (Isp)",
+"ar": "الدفع النوعي",
+"d_fa": "معیار کارایی موتور موشک؛ هرچه بیشتر باشد، با سوخت کمتر نیروی بیشتری به دست می‌آید.",
+"d_en": "A measure of rocket-engine efficiency; higher means more thrust per unit of propellant.",
+"g": "پیشرانش"
+},
+{
+"fa": "پیشرانش الکتریکی",
+"en": "Electric Propulsion",
+"ar": "الدفع الكهربائي",
+"d_fa": "پیشرانش با شتاب‌دادن یون یا پلاسما با انرژی الکتریکی؛ رانش کم ولی بسیار کارآمد.",
+"d_en": "Propulsion that accelerates ions or plasma using electricity; low thrust but very efficient.",
+"g": "پیشرانش"
+},
+{
+"fa": "رانشگر هال",
+"en": "Hall-Effect Thruster",
+"ar": "دافع تأثير هول",
+"d_fa": "نوعی پیشرانش الکتریکی که با میدان مغناطیسی پلاسما را شتاب می‌دهد؛ رایج در ماهواره‌های منظومه‌ای.",
+"d_en": "An electric thruster that accelerates plasma with a magnetic field; common on constellation satellites.",
+"g": "پیشرانش"
+},
+{
+"fa": "سوخت تک‌پایه",
+"en": "Monopropellant",
+"ar": "الوقود الأحادي",
+"d_fa": "سوختی که بدون اکسنده و با یک کاتالیزور تجزیه می‌شود، مانند هیدرازین.",
+"d_en": "A propellant that decomposes over a catalyst without an oxidiser, such as hydrazine.",
+"g": "پیشرانش"
+},
+{
+"fa": "سوخت سبز",
+"en": "Green Propellant",
+"ar": "الوقود الأخضر",
+"d_fa": "سوخت‌های کم‌خطرتر از هیدرازین برای ماهواره‌ها.",
+"d_en": "Less toxic alternatives to hydrazine for spacecraft.",
+"g": "پیشرانش"
+},
+{
+"fa": "سکوی ماهواره",
+"en": "Satellite Bus",
+"ar": "المنصة الساتلية",
+"d_fa": "بدنهٔ پایهٔ ماهواره با زیرسامانه‌های توان، کنترل وضعیت، مخابرات و پیشرانش که محموله روی آن نصب می‌شود.",
+"d_en": "The base spacecraft providing power, attitude control, communications and propulsion for the payload.",
+"g": "ماهواره"
+},
+{
+"fa": "مکعب‌ماهواره",
+"en": "CubeSat",
+"ar": "القمر المكعب",
+"d_fa": "ماهوارهٔ کوچک استاندارد بر پایهٔ واحدهای ۱۰ سانتی‌متری (1U)؛ مثلاً 3U یا 6U.",
+"d_en": "A standard small satellite built from 10 cm units (1U), e.g. 3U or 6U.",
+"g": "ماهواره"
+},
+{
+"fa": "ریزماهواره",
+"en": "Smallsat / Microsatellite",
+"ar": "القمر الصغير",
+"d_fa": "ماهواره‌های سبک (معمولاً زیر ۵۰۰ کیلوگرم) که ارزان‌تر و سریع‌تر ساخته می‌شوند.",
+"d_en": "Light satellites (typically under 500 kg) that are cheaper and faster to build.",
+"g": "ماهواره"
+},
+{
+"fa": "منظومهٔ ماهواره‌ای",
+"en": "Satellite Constellation",
+"ar": "كوكبة الأقمار",
+"d_fa": "گروهی از ماهواره‌ها که هماهنگ با هم پوشش پیوسته فراهم می‌کنند، مانند استارلینک.",
+"d_en": "A coordinated group of satellites giving continuous coverage, such as Starlink.",
+"g": "ماهواره"
+},
+{
+"fa": "زیرسامانه",
+"en": "Subsystem",
+"ar": "النظام الفرعي",
+"d_fa": "بخش عملکردی ماهواره مانند توان، حرارت، کنترل وضعیت یا مخابرات.",
+"d_en": "A functional part of a spacecraft such as power, thermal, attitude control or communications.",
+"g": "ماهواره"
+},
+{
+"fa": "تعیین و کنترل وضعیت",
+"en": "ADCS",
+"ar": "نظام تحديد ووضع التحكم",
+"d_fa": "زیرسامانه‌ای که جهت‌گیری ماهواره را می‌سنجد و تنظیم می‌کند.",
+"d_en": "The subsystem that measures and controls a spacecraft's orientation.",
+"g": "ماهواره"
+},
+{
+"fa": "ستاره‌یاب",
+"en": "Star Tracker",
+"ar": "متتبع النجوم",
+"d_fa": "حسگری که با شناسایی ستاره‌ها جهت‌گیری دقیق ماهواره را تعیین می‌کند.",
+"d_en": "A sensor that identifies stars to determine precise spacecraft attitude.",
+"g": "ماهواره"
+},
+{
+"fa": "چرخ واکنشی",
+"en": "Reaction Wheel",
+"ar": "عجلة التفاعل",
+"d_fa": "چرخ دوّاری که با تغییر سرعت، ماهواره را بدون سوخت می‌چرخاند.",
+"d_en": "A spinning wheel whose speed changes rotate a spacecraft without propellant.",
+"g": "ماهواره"
+},
+{
+"fa": "رایانهٔ پرواز",
+"en": "On-Board Computer (OBC)",
+"ar": "الحاسوب الموجود على متن",
+"d_fa": "رایانهٔ اصلی ماهواره که فرمان‌ها و داده‌ها را مدیریت می‌کند.",
+"d_en": "The spacecraft's main computer, managing commands and data.",
+"g": "ماهواره"
+},
+{
+"fa": "مقاوم در برابر تابش",
+"en": "Radiation-Hardened",
+"ar": "مقاوم للإشعاع",
+"d_fa": "قطعات الکترونیکی که برای کار در محیط پرتابش فضا طراحی شده‌اند.",
+"d_en": "Electronics designed to keep working in space radiation.",
+"g": "ماهواره"
+},
+{
+"fa": "پنل خورشیدی",
+"en": "Solar Array",
+"ar": "الألواح الشمسية",
+"d_fa": "مجموعه سلول‌های خورشیدی تأمین‌کنندهٔ برق ماهواره.",
+"d_en": "Solar cells that supply a spacecraft's power.",
+"g": "ماهواره"
+},
+{
+"fa": "ارتباط نوری / لیزری",
+"en": "Optical (Laser) Communication",
+"ar": "الاتصال البصري",
+"d_fa": "انتقال داده با پرتو لیزر بین ماهواره‌ها یا با زمین؛ پهنای باند زیاد.",
+"d_en": "Data links using laser beams between satellites or to ground; very high bandwidth.",
+"g": "مخابرات"
+},
+{
+"fa": "باند فرکانسی",
+"en": "Frequency Band (S, X, Ku, Ka)",
+"ar": "النطاق الترددي",
+"d_fa": "بازه‌های رادیویی مورد استفاده در مخابرات فضایی؛ باندهای بالاتر داده‌رسانی بیشتری دارند.",
+"d_en": "Radio ranges used in space communications; higher bands carry more data.",
+"g": "مخابرات"
+},
+{
+"fa": "ایستگاه زمینی",
+"en": "Ground Station",
+"ar": "المحطة الأرضية",
+"d_fa": "تأسیسات آنتن روی زمین برای ارتباط با ماهواره‌ها و دریافت داده.",
+"d_en": "Antenna facilities on Earth for talking to satellites and receiving data.",
+"g": "زمینی"
+},
+{
+"fa": "مرکز کنترل مأموریت",
+"en": "Mission Control Center",
+"ar": "مركز التحكم بالمهمة",
+"d_fa": "مرکزی که عملیات ماهواره یا فضاپیما را هدایت و پایش می‌کند.",
+"d_en": "A centre that directs and monitors spacecraft operations.",
+"g": "زمینی"
+},
+{
+"fa": "تله‌متری",
+"en": "Telemetry",
+"ar": "القياس عن بعد",
+"d_fa": "داده‌های وضعیت که فضاپیما به زمین می‌فرستد.",
+"d_en": "Status data a spacecraft sends to the ground.",
+"g": "زمینی"
+},
+{
+"fa": "ایستگاه زمینی به‌عنوان خدمت",
+"en": "Ground Station as a Service (GSaaS)",
+"ar": "المحطة الأرضية كخدمة",
+"d_fa": "اجارهٔ زمان آنتن ایستگاه‌های زمینی به‌جای ساخت ایستگاه اختصاصی.",
+"d_en": "Renting antenna time on shared ground stations instead of building your own.",
+"g": "زمینی"
+},
+{
+"fa": "سنجش از دور",
+"en": "Remote Sensing / Earth Observation",
+"ar": "الاستشعار عن بعد",
+"d_fa": "گردآوری اطلاعات دربارهٔ زمین با حسگرهای ماهواره‌ای.",
+"d_en": "Gathering information about Earth with satellite sensors.",
+"g": "کاربرد"
+},
+{
+"fa": "رادار روزنه‌مصنوعی",
+"en": "Synthetic Aperture Radar (SAR)",
+"ar": "رادار الفتحة الاصطناعية",
+"d_fa": "رادار تصویربرداری که در شب و از پشت ابر هم تصویر می‌گیرد.",
+"d_en": "An imaging radar that works at night and through clouds.",
+"g": "کاربرد"
+},
+{
+"fa": "فراطیفی",
+"en": "Hyperspectral Imaging",
+"ar": "التصوير فائق الطيفية",
+"d_fa": "تصویربرداری در صدها باند طیفی باریک برای شناسایی مواد.",
+"d_en": "Imaging in hundreds of narrow spectral bands to identify materials.",
+"g": "کاربرد"
+},
+{
+"fa": "قدرت تفکیک مکانی",
+"en": "Ground Sample Distance (GSD)",
+"ar": "دقة التمييز الأرضية",
+"d_fa": "اندازهٔ کوچک‌ترین جزئی که هر پیکسل تصویر ماهواره‌ای روی زمین نشان می‌دهد.",
+"d_en": "The ground size represented by one pixel of a satellite image.",
+"g": "کاربرد"
+},
+{
+"fa": "ناوبری ماهواره‌ای",
+"en": "GNSS",
+"ar": "أنظمة الملاحة العالمية",
+"d_fa": "سامانه‌های تعیین موقعیت ماهواره‌ای مانند GPS، گلوناس، گالیله و بیدو.",
+"d_en": "Satellite positioning systems such as GPS, GLONASS, Galileo and BeiDou.",
+"g": "کاربرد"
+},
+{
+"fa": "آگاهی وضعیتی فضا",
+"en": "Space Situational Awareness (SSA)",
+"ar": "الوعي بالوضع الفضائي",
+"d_fa": "پایش اجرام و زباله‌های فضایی برای جلوگیری از برخورد.",
+"d_en": "Tracking objects and debris in space to avoid collisions.",
+"g": "کاربرد"
+},
+{
+"fa": "زبالهٔ فضایی",
+"en": "Space Debris",
+"ar": "الحطام الفضائي",
+"d_fa": "اجرام ساخت بشر بی‌استفاده در مدار، مانند ماهواره‌های از کار افتاده و قطعات موشک.",
+"d_en": "Defunct human-made objects in orbit, such as dead satellites and rocket parts.",
+"g": "کاربرد"
+},
+{
+"fa": "خدمات درمدار",
+"en": "In-Space Servicing (ISAM)",
+"ar": "الخدمات في المدار",
+"d_fa": "سوخت‌رسانی، تعمیر، جابه‌جایی یا مونتاژ ماهواره‌ها در فضا.",
+"d_en": "Refuelling, repairing, moving or assembling satellites in orbit.",
+"g": "کاربرد"
+},
+{
+"fa": "یدک‌کش فضایی",
+"en": "Orbital Transfer Vehicle (Space Tug)",
+"ar": "مركبة النقل المداري",
+"d_fa": "فضاپیمایی که ماهواره‌ها را پس از پرتاب به مدار نهایی‌شان می‌برد.",
+"d_en": "A spacecraft that delivers satellites from drop-off to their final orbits.",
+"g": "کاربرد"
+},
+{
+"fa": "بازگشت به جو",
+"en": "Re-entry",
+"ar": "العودة إلى الغلاف الجوي",
+"d_fa": "ورود دوباره فضاپیما یا مرحلهٔ موشک به جو زمین.",
+"d_en": "A spacecraft or stage coming back into Earth's atmosphere.",
+"g": "پرتاب"
+},
+{
+"fa": "زنجیرهٔ ارزش فضایی",
+"en": "Space Value Chain",
+"ar": "سلسلة القيمة الفضائية",
+"d_fa": "مراحل صنعت فضا از طراحی و ساخت قطعه تا پرتاب، عملیات زمینی و خدمات کاربردی.",
+"d_en": "Industry stages from design and components to launch, ground operations and services.",
+"g": "صنعت"
+},
+{
+"fa": "فضای نو",
+"en": "NewSpace",
+"ar": "الفضاء الجديد",
+"d_fa": "موج شرکت‌های خصوصی و استارتاپی فضایی با مدل‌های تجاری کم‌هزینه و سریع.",
+"d_en": "The wave of private and start-up space firms with faster, low-cost business models.",
+"g": "صنعت"
+},
+{
+"fa": "پیمانکار اصلی",
+"en": "Prime Contractor",
+"ar": "المقاول الرئيسي",
+"d_fa": "شرکتی که مسئولیت کل سامانه (مثلاً ماهواره) را بر عهده دارد و از تأمین‌کنندگان قطعه می‌خرد.",
+"d_en": "The company responsible for a whole system, buying parts from suppliers.",
+"g": "صنعت"
+},
+{
+"fa": "سطح آمادگی فناوری",
+"en": "Technology Readiness Level (TRL)",
+"ar": "مستوى جاهزية التقنية",
+"d_fa": "مقیاس ۱ تا ۹ برای سنجش بلوغ یک فناوری؛ ۹ یعنی اثبات‌شده در مأموریت واقعی.",
+"d_en": "A 1–9 scale of technology maturity; 9 means flight-proven.",
+"g": "صنعت"
+},
+{
+"fa": "سابقهٔ پروازی",
+"en": "Flight Heritage",
+"ar": "الخبرة الطيرانية",
+"d_fa": "سابقهٔ کارکرد موفق یک قطعه یا سامانه در فضا.",
+"d_en": "A component's or system's record of successful operation in space.",
+"g": "صنعت"
+}
+]
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "keyban-newsletter-editorial-v1",
+  "note_fa": "یادداشت‌های سردبیری خبرنامهٔ هفتگی. هر هفته موارد تازه را با تاریخ میلادی (YYYY-MM-DD) به ابتدای فهرست اضافه کنید؛ خبرنامه موارد ۷ روز اخیر را خودکار نشان می‌دهد.",
+  "items": [
+    {"date": "2026-12-25", "fa": "ابزارهای پژوهشی کی‌بان بازسازی شد: گراف روابط تازه با خروجی تصویر و CSV، نمای جدولی همهٔ بازیگران و واژه‌نامهٔ اصطلاحات فضایی.", "en": "KEYBAN research tools rebuilt: a new relationship graph with image and CSV export, a table view of all actors, and a space glossary.", "ar": "إعادة بناء أدوات البحث في كيبان: مخطط علاقات جديد مع تصدير الصور وCSV، وعرض جدولي لجميع الجهات، ومسرد للمصطلحات الفضائية."},
+    {"date": "2026-12-25", "fa": "شناسنامهٔ ۱۲۵ سازندهٔ ماهواره و قطعات فضایی، با روابط شرکت مادر و زیرمجموعه، تکمیل شد.", "en": "Profiles of 125 satellite and space-component makers, with parent/subsidiary links, are complete.", "ar": "اكتمل إعداد ملفات 125 شركة مصنّعة للأقمار والمكوّنات الفضائية مع علاقات الشركة الأم والفروع."},
+    {"date": "2026-12-24", "fa": "شناسنامهٔ ۶۸ شرکت پرتاب از نو و با منبع نوشته شد.", "en": "68 launch-company profiles were rewritten from scratch with sources.", "ar": "أعيدت كتابة ملفات 68 شركة إطلاق من الصفر مع المصادر."}
+  ]
+}
