@@ -100,7 +100,7 @@
   {
    "site": "vandenberg",
    "ll2_id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "net": "2026-12-26T19:18:00Z",
+   "net": "2026-12-26T20:00:00Z",
    "rocket_fa": "فالکون ۹ بلاک ۵",
    "rocket_en": "Falcon 9 Block 5",
    "payload_fa": "استارلینک گروه 15-21",
@@ -122,8 +122,8 @@
    "precision_en": "Confirmed date & time",
    "date_label_fa": "2026-12-26",
    "date_label_en": "2026-12-26",
-   "time_fa": "ساعت 19:18 به وقت جهانی",
-   "time_en": "19:18 UTC"
+   "time_fa": "ساعت 20:00 به وقت جهانی",
+   "time_en": "20:00 UTC"
   },
   {
    "site": "mahia",
