@@ -1,11 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-25T01:43:46Z",
-  "last_successful_fetch_utc": "2026-12-25T01:43:46Z",
+  "generated_at_utc": "2026-12-26T10:33:18Z",
+  "last_successful_fetch_utc": "2026-12-26T10:33:18Z",
   "sources_active": 1,
   "sources_succeeded": 1,
   "source_errors": [],
   "articles": [
+    {
+      "id": "news:5efd44ea6077fa8ef077",
+      "title": "ماهواره‌ها چگونه در مدار سوخت‌گیری می‌کنند؟",
+      "url": "https://espash.ir/news/202546/%d9%85%d8%a7%d9%87%d9%88%d8%a7%d8%b1%d9%87%d9%87%d8%a7-%da%86%da%af%d9%88%d9%86%d9%87-%d8%af%d8%b1-%d9%85%d8%af%d8%a7%d8%b1-%d8%b3%d9%88%d8%ae%d8%aa%da%af%db%8c%d8%b1%db%8c-%d9%85%db%8c%da%a9%d9%86%d9%86%d8%af%d8%9f",
+      "published_utc": "2026-12-26T09:07:04Z",
+      "summary": "پایان یافتن ذخیره سوخت لزوما به معنای پایان عمر یک ماهواره نیست. فناوری سوخت‌گیری مداری این امکان را فراهم می‌کند که یک فضاپیمای خدمات‌رسان به ماهواره‌ای که در مدار زمین...",
+      "source_id": "espash",
+      "source_name": "اسپاش"
+    },
+    {
+      "id": "news:57a7cfa962f954bfe906",
+      "title": "اختلال جی‌پی‌اس ۷۷ درصد پروازها بر فراز بالتیک را مختل کرد",
+      "url": "https://espash.ir/news/202541/%d8%a7%d8%ae%d8%aa%d9%84%d8%a7%d9%84-%d8%ac%db%8c%d9%be%db%8c%d8%a7%d8%b3",
+      "published_utc": "2026-12-26T07:24:40Z",
+      "summary": "اختلال گسترده در سامانه ناوبری ماهواره‌ای GPS طی روزهای ۱۸ تا ۲۳ دسامبر ۲۰۲۶، بخش بزرگی از پروازهای عبوری از کشورهای حوزه بالتیک را تحت تاثیر قرار داد؛ به‌طوری‌که ۷۷...",
+      "source_id": "espash",
+      "source_name": "اسپاش"
+    },
     {
       "id": "news:c7dd409a23f59ae88e8d",
       "title": "ترکیه نخستین موشک بالستیک با پیشرانش هیبریدی را رونمایی کرد",
