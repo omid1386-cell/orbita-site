@@ -5783,10 +5783,14 @@
       c.style.display = "none"; 
     });
 
-    if (el) el.classList.add("active");
+    if (el) { el.classList.add("active"); try { el.scrollIntoView({ block: "nearest", inline: "center" }); } catch (e) {} }
 
     var target = null;
-    if (tabId === "cPropulsion") {
+    if (tabId === "prSupply") {
+      target = $("#compTabPrSupply");
+    } else if (tabId === "prCompare") {
+      target = $("#compTabPrCompare");
+    } else if (tabId === "cPropulsion") {
       target = $("#compTabCPropulsion");
     } else if (tabId === "cLaunch") {
       target = $("#compTabCLaunch");
@@ -9024,6 +9028,8 @@
     h += '<button class="site-tab-btn active" onclick="switchCompTab(\'overview\', this)">' + label("شناسنامه و معماری", "Overview & Architecture", "نظرة عامة والهندسة المعمارية") + '</button>';
     h += '<button class="site-tab-btn" onclick="switchCompTab(\'engines\', this)">' + label("موتورها و موشک مقصد", "Engines & Mission Link", "المحركات وربط المهام") + '</button>';
     h += '<button class="site-tab-btn" onclick="switchCompTab(\'testing\', this)">' + label("تست‌های گرم و نقشه راه", "Test History & Roadmap", "سجل الاختبارات وخارطة الطريق") + '</button>';
+    h += '<button class="site-tab-btn" onclick="switchCompTab(\'prSupply\', this)">' + label("وضعیت و زنجیرهٔ تأمین", "Status & Supply Chain", "الحالة وسلسلة التوريد") + '</button>';
+    h += '<button class="site-tab-btn" onclick="switchCompTab(\'prCompare\', this)">' + label("مقایسهٔ فنی", "Technical Comparison", "المقارنة الفنية") + '</button>';
     h += '</div>';
 
     // TAB 1: OVERVIEW & ARCHITECTURE & FLAGSHIP (HIGH-CONTRAST BILINGUAL GLASSMOPHIC UI)
@@ -9186,10 +9192,12 @@
         }
         h += '</div>';
 
+        if (window.KEYBAN_PR) h += KEYBAN_PR.engineExtra(o, eng, LANG);
         h += '</div>';
         h += '</details>';
       });
       h += '</div>';
+      if (window.KEYBAN_PR) h += KEYBAN_PR.glossary(LANG);
     } else if (prodList.length) {
       h += '<div style="font-size:10.5px; color:var(--muted); margin-bottom:6px;">📦 ' + label("سبد محصولات و سامانه‌های پیشرانش:", "Products Portfolio:", "المنتجات وأنظمة الدفع:") + '</div>';
       h += '<div style="display:flex; flex-direction:column; gap:4px;">';
@@ -9253,7 +9261,14 @@
       h += '</div></div>';
     }
 
+    if (window.KEYBAN_PR) h += KEYBAN_PR.timeline(o, LANG);
     h += '</div>'; // end TAB 3
+
+    // v72: additive tabs (status & supply chain, technical comparison)
+    if (window.KEYBAN_PR) {
+      h += '<div id="compTabPrSupply" class="site-tab-content" style="display:none;">' + KEYBAN_PR.panel("supply", o, LANG) + '</div>';
+      h += '<div id="compTabPrCompare" class="site-tab-content" style="display:none;">' + KEYBAN_PR.panel("compare", o, LANG) + '</div>';
+    }
 
     return h;
   }

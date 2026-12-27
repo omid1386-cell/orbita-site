@@ -1,0 +1,117 @@
+{
+ "uec-kuznetsov|RD-107A / RD-108A": {
+  "kn": 1019.93,
+  "basis": "vac",
+  "src": "https://en.wikipedia.org/wiki/RD-107"
+ },
+ "uec-kuznetsov|NK-33A": {
+  "kn": 1638,
+  "basis": "vac",
+  "src": "https://russianspaceweb.com/nk33.html"
+ },
+ "proton-pm|RD-276": {
+  "kn": 1832,
+  "basis": "vac",
+  "src": "https://en.wikipedia.org/wiki/RD-276"
+ },
+ "kbhm-isayev|S5.98 / 14D30 Briz propulsion system": {
+  "kn": 19.62,
+  "basis": "vac",
+  "src": "https://en.wikipedia.org/wiki/S5.98M"
+ },
+ "aio-propulsion|Simorgh Stage-1 4-Engine LRE Cluster": {
+  "kn": 1590,
+  "basis": "rated",
+  "src": "https://en.wikipedia.org/wiki/Simorgh_(rocket)"
+ },
+ "impulse|Deneb": {
+  "kn": 67,
+  "basis": "rated",
+  "src": "https://en.wikipedia.org/wiki/Impulse_Space"
+ },
+ "spaceforest|Perun Hybrid Motor": {
+  "kn": 30,
+  "basis": "rated",
+  "src": "https://europeanspaceflight.com/spaceforest-successfully-test-fires-upgraded-hybrid-rocket-engine/"
+ },
+ "otespace|PEPEk-1": {
+  "kn": 1,
+  "basis": "rated",
+  "src": "https://www.otespace.cz/"
+ },
+ "otespace|PEPEk-30": {
+  "kn": 30,
+  "basis": "rated",
+  "src": "https://czechspaceportal.cz/en/otespace"
+ },
+ "europropulsion|P120C": {
+  "kn": 4500,
+  "basis": "sl",
+  "src": "https://esa.int/Enabling_Support/Space_Transportation/ESA-developed_P120C_solid_rocket_motor_enters_production"
+ },
+ "t4i|REGULUS": {
+  "kn": 6e-07,
+  "basis": "rated",
+  "src": "https://link.springer.com/article/10.1007/s12567-021-00374-4"
+ },
+ "pangea-propulsion|KRONOS": {
+  "kn": 2000,
+  "basis": "rated",
+  "src": "https://europeanspaceflight.com/?p=3685"
+ },
+ "ienai-space|ATHENA NANO": {
+  "kn": 3e-07,
+  "basis": "rated",
+  "src": "https://ienai.space/athena/"
+ },
+ "ienai-space|ATHENA PICO": {
+  "kn": 3e-07,
+  "basis": "rated",
+  "src": "https://ienai.space/athena/"
+ },
+ "safran-spacecraft-propulsion|PPS®5000": {
+  "kn": 0.0003,
+  "basis": "rated",
+  "src": "https://www.safran-group.com/sites/default/files/2022-11/Safran%20Spacecraft%20Propulsion%20-%20Brochure%20-%20Portfolio.pdf"
+ },
+ "vacco|Green MiPS": {
+  "kn": 0.0001,
+  "basis": "rated",
+  "src": "https://www.satcatalog.com/component/green-mips/"
+ },
+ "dlr-lampoldshausen|P4 / P4.1 Stand": {
+  "kn": 180,
+  "basis": "vac",
+  "src": "https://www.dlr.de/en/ra/research-transfer/research-and-test-infrastructure/test-benches-for-space-propulsion/high-altitude-simulation-test-bench-p4/test-position-p4.1"
+ },
+ "ihi|Epsilon Solid Stage Set": {
+  "kn": 2158,
+  "basis": "rated",
+  "src": "https://en.wikipedia.org/wiki/Epsilon_S"
+ },
+ "paleblue|Water Resistojet": {
+  "kn": 0.012,
+  "basis": "rated",
+  "src": "https://pale-blue.co.jp/product/pbr-30/"
+ },
+ "paleblue|PBI Water Ion Thruster": {
+  "kn": 0.00035,
+  "basis": "rated",
+  "src": "https://pale-blue.co.jp/product/pbi/"
+ },
+ "magdrive|Rogue": {
+  "kn": 1e-05,
+  "basis": "rated",
+  "src": "https://magdrive.space/"
+ },
+ "reaction-dynamics|Aurora first-stage hybrid engine": {
+  "kn": 34,
+  "basis": "sl",
+  "src": "https://en.wikipedia.org/wiki/Reaction_Dynamics_(company)"
+ },
+ "frontier-aerospace|500-lbf hypergolic engine": {
+  "kn": 2.224,
+  "basis": "rated",
+  "src": "https://prnewswire.com/news-releases/frontier-aerospace-to-advance-its-500-lbf-engine-design-302093450.html"
+ }
+}

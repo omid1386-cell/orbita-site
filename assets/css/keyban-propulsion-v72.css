@@ -1,0 +1,55 @@
+/* Keyban v72 — لایهٔ تکمیلی شناسنامهٔ پیشران */
+.pr72{display:flex;flex-direction:column;gap:10px;margin-top:8px;font-size:11px;color:var(--text);line-height:1.65}
+.pr72-eng{margin-top:8px}
+.pr72-card{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.pr72-card>b{display:block;font-size:11.5px;color:var(--gold-ink);margin-bottom:6px}
+.pr72-pending{color:var(--muted)}
+.pr72-insight{border-color:rgba(245,158,11,.4);background:rgba(245,158,11,.07)}
+.pr72-insight p{margin:2px 0 0;line-height:1.8}
+.pr72-head{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pr72-badge{background:color-mix(in srgb,var(--c) 18%,transparent);border:1px solid var(--c);color:var(--c);border-radius:12px;padding:2px 10px;font-weight:700;font-size:10.5px}
+.pr72-tier{border-radius:10px;padding:1px 8px;font-size:9.5px;font-weight:700;border:1px solid var(--line);cursor:help}
+.pr72-tA{color:#4fd69c;border-color:rgba(79,214,156,.5)}.pr72-tB{color:#c9a24a;border-color:rgba(201,162,74,.5)}.pr72-tC{color:#ff9f6b;border-color:rgba(255,159,107,.5)}
+.pr72-asof{color:var(--muted);font-size:9.5px}
+.pr72-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px}
+.pr72-cell{background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:6px;padding:6px 8px}
+.pr72-cell small{display:block;color:var(--muted);font-size:9.5px}
+.pr72-rows{display:flex;flex-direction:column;gap:6px}
+.pr72-row{display:flex;gap:8px;align-items:flex-start}
+.pr72-dt{color:var(--amber);font-weight:700;white-space:nowrap;font-size:10.5px}
+.pr72-row .pr72-dt{min-width:84px}
+.pr72-kind{width:8px;height:8px;border-radius:50%;margin-top:6px;flex:0 0 auto;background:var(--muted)}
+.pr72-k-launch{background:#19b5b0}.pr72-k-gov{background:#7a8cff}.pr72-k-private{background:#c9a24a}
+.pr72-lnk{color:var(--accent-tx);text-decoration:underline dotted}
+.pr72-src{color:var(--accent-tx);text-decoration:none;font-size:10px;padding:0 3px}
+.pr72-foot{color:var(--muted);font-size:9.5px;margin-top:6px;line-height:1.6}
+.pr72-note{color:var(--muted);font-size:10px;margin-bottom:4px;line-height:1.7}
+.pr72-svg{width:100%;height:auto;display:block;direction:ltr}
+.pr72-lane{stroke:rgba(255,255,255,.07);stroke-width:1}
+.pr72-gl{stroke:rgba(255,255,255,.12);stroke-width:1;stroke-dasharray:2 3}
+.pr72-ax{fill:var(--muted);font-size:17px}
+.pr72-dot{opacity:.62;cursor:pointer;outline:none}
+.pr72-dot:hover,.pr72-dot:focus{opacity:1;stroke:#fff;stroke-width:1.5}
+.pr72-me{opacity:1;stroke:#fff;stroke-width:1.6}
+.pr72-cap{min-height:18px;margin-top:4px;color:var(--text);font-weight:700;font-size:10.5px}
+.pr72-lanes{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:4px;font-size:10px;color:var(--muted)}
+.pr72-lanes i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-inline-end:4px}
+.pr72-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.pr72-tbl{border-collapse:collapse;width:100%;font-size:10.5px}
+.pr72-tbl th,.pr72-tbl td{border-bottom:1px solid var(--line);padding:5px 7px;text-align:start;vertical-align:top}
+.pr72-tbl th{color:var(--muted);font-weight:600;white-space:nowrap}
+.pr72-sel{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:7px 8px;font:inherit;margin-bottom:6px}
+.pr72-tl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+.pr72-tl li{display:flex;gap:8px;border-inline-start:3px solid var(--c);padding:3px 8px;background:rgba(0,0,0,.22);border-radius:4px}
+.pr72-tl li .pr72-dt{min-width:96px;color:var(--c)}
+.pr72-gl-box{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin-top:8px}
+.pr72-gl-box summary{cursor:pointer;font-weight:700;color:var(--gold-ink);font-size:11.5px}
+.pr72-gi{margin-top:8px}.pr72-gi p{margin:2px 0 0;color:var(--text)}
+.pr72-en{color:var(--muted);font-weight:400;font-size:10px}
+@media (max-width:640px){
+  .pr72-row .pr72-dt,.pr72-tl li .pr72-dt{min-width:0}
+  .pr72-tl li{flex-direction:column;gap:1px}
+  .pr72-grid{grid-template-columns:1fr 1fr}
+}
+
+.pr72-chips{display:flex;flex-wrap:wrap;gap:6px}.pr72-chip{border:1px solid var(--line);border-radius:12px;padding:2px 10px;background:rgba(0,0,0,.25);font-size:10.5px}
