@@ -40,3 +40,8 @@
  .sp70-chip:nth-child(n+4){display:none}.sp70-chip.sp70-more{display:inline-block}
 }
 .sp70-co{color:var(--muted);font-size:10.5px}.sp70-co a{color:var(--sp-a);text-decoration:none}
+
+/* v71 — recovery profiles */
+.sp70-chip-wrap{white-space:normal;border-radius:12px;max-width:100%;overflow-wrap:anywhere}
+.sp70-head{min-width:0}.sp70-chips{max-width:100%}
+.sp70-facts1{grid-template-columns:1fr}

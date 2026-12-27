@@ -9262,7 +9262,7 @@
   function validRecoverySite(s) {
     return s && s.cat === "recovery" && typeof s.id === "string" && s.fa && s.en &&
       Number.isFinite(s.lat) && Number.isFinite(s.lon) && Math.abs(s.lat) < 85 && Math.abs(s.lon) <= 180 &&
-      Array.isArray(s.events) && s.events.length > 0 && s.events.every(function (e) {
+      Array.isArray(s.events) && (s.events.length > 0 || s.standby === true) && s.events.every(function (e) {
         return e.id && /^\d{4}-\d{2}-\d{2}$/.test(e.date || "") && /^https:\/\//.test(e.source_url || "") &&
           ["success", "failure", "unknown"].indexOf(e.landing_outcome) >= 0 &&
           ["confirmed", "partial", "failed", "unknown", "not_planned"].indexOf(e.recovery_outcome) >= 0;
@@ -13020,7 +13020,8 @@
     if (__de) __de.setAttribute("data-ent", (cat === "site" || kind === "site" || cat === "recovery" || kind === "recovery") ? "site" : "org");
 
     if (cat === "recovery" || kind === "recovery") {
-      $("#detailBody").innerHTML = applyCountrySpecificDisplay(renderRecoveryDetail(p.o), p.o);
+      var __legacyRec = function () { $("#detailBody").innerHTML = applyCountrySpecificDisplay(renderRecoveryDetail(p.o), p.o); };
+      if (window.KEYBAN_RC && p.o && p.o.id) window.KEYBAN_RC.render($("#detailBody"), p.o, LANG, __legacyRec); else __legacyRec();
       $("#detail").classList.add("open");
       $("#detail").scrollTop = 0;
       return;
@@ -14002,10 +14003,11 @@
       });
     },
     recoveries: function () {
-      return loadLayer("recoveries", "data/recovery_sites.json", function (j) {
-        DATA.recoveries = j && Array.isArray(j.sites) ? j.sites.filter(validRecoverySite) : [];
+      return fetch("data/recovery_extra_v71.json?_t=20261226-v71").then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }).then(function (extra) { return loadLayer("recoveries", "data/recovery_sites.json", function (j) {
+        var base = j && Array.isArray(j.sites) ? j.sites : [], have = {}; base.forEach(function (x) { have[x.id] = 1; });
+        DATA.recoveries = base.concat((extra || []).filter(function (x) { return x && !have[x.id]; })).filter(validRecoverySite);
         if (UPL.data) renderNextLandingAnnouncement();
-      });
+      }); });
     },
     companies: function () {
       return Promise.all(COMPANY_CATEGORY_KEYS.map(loadCompanyCategory));
