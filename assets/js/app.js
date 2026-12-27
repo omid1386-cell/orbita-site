@@ -13092,8 +13092,9 @@
       return;
     }
     if (cat === "site" || kind === "site") {
-      $("#detailBody").innerHTML = applyCountrySpecificDisplay(renderSiteDetail(p), p.o || p) + ((p.o || p).id ? '<div data-lpsite="' + esc((p.o || p).id) + '"></div>' : ""); if ((p.o || p).id) lpSiteMount((p.o || p).id, LANG, 0);
-      $("#detail").classList.add("open");
+      var __legacySite = function () { $("#detailBody").innerHTML = applyCountrySpecificDisplay(renderSiteDetail(p), p.o || p) + ((p.o || p).id ? '<div data-lpsite="' + esc((p.o || p).id) + '"></div>' : ""); if ((p.o || p).id) lpSiteMount((p.o || p).id, LANG, 0); $("#detail").classList.add("open"); };
+      // v70: new launch-site profile (data/spaceports_v2); falls back to the legacy profile when no v2 record exists
+      if (window.KEYBAN_SP && (p.o || p).id) { window.KEYBAN_SP.render($("#detailBody"), p.o || p, LANG, __legacySite); $("#detail").classList.add("open"); } else __legacySite();
       return;
     }
     if (cat === "agency" || (p.o && p.o.cat === "agency")) {
@@ -13982,7 +13983,23 @@
   };
   var BOOT_LOADERS = {
     sites: function () {
-      return loadLayer("sites", "data/sites.json?v=" + (window.ORBITA_V || "1") + "-v259-stats", function (j) { DATA.sites = j; });
+      // v70: extra launch sites + pad-level coordinates live in separate files the data bot never rewrites
+      var jj = function (u) { return fetch(u).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); };
+      var extraP = Promise.all([jj("data/sites_extra_v70.json?_t=20261225-v70"), jj("data/spaceports_v2/coords.json?_t=20261225-v70")]);
+      return extraP.then(function (ex) {
+        var extra = ex[0] || [], CO = ex[1] || {};
+        return loadLayer("sites", "data/sites.json?v=" + (window.ORBITA_V || "1") + "-v259-stats", function (j) {
+          var ids = {}; (j || []).forEach(function (x) { ids[x.id] = 1; });
+          DATA.sites = (j || []).concat(extra.filter(function (x) { return x && x.id && !ids[x.id]; }));
+          DATA.sites.forEach(function (x) {
+            var c = CO[x.id]; if (!c || c.lat == null || x.coordinates_precision === "operator_published_pad_coordinates") return;
+            var dl = (c.lat - x.lat) * 111, dn = (c.lon - x.lon) * 111 * Math.cos(x.lat * Math.PI / 180);
+            if (Math.sqrt(dl * dl + dn * dn) > 80) return;   // sanity: never move a pin more than 80 km
+            x.lat_before_v70 = x.lat; x.lon_before_v70 = x.lon;
+            x.lat = c.lat; x.lon = c.lon; x.coordinates_precision = "pad_" + c.prec; x.coordinate_role = "primary_pad"; x.coordinate_pad_name = c.primary; x.coordinate_source = c.src;
+          });
+        });
+      });
     },
     recoveries: function () {
       return loadLayer("recoveries", "data/recovery_sites.json", function (j) {
