@@ -1,0 +1,547 @@
+{
+ "asof": "2026-12",
+ "countries": [
+  {
+   "mil_sats": {
+    "n": 605,
+    "asof": "2026",
+    "basis": "estimate",
+    "src": "https://keeptrack.space/live-count/how-many-military-satellites-are-in-orbit",
+    "note": {
+     "fa": "پایگاه داده UCS (مه ۲۰۲۳) ۲۴۶ ماهواره نظامی ثبت کرده است؛ تفاوت از روش شمارش است. عدد حداقلی بر پایه شمارش ماهواره‌های دارای مالک دفاعی در کاتالوگ عمومی؛ ماهواره‌های محرمانه شامل نمی‌شوند.",
+     "en": "The UCS database (May 2023) lists 246 military satellites; the difference comes from counting method. Minimum count of payloads with a defense owner in the public catalog; classified satellites are not included.",
+     "ar": "تسجّل قاعدة بيانات UCS (مايو 2023) 246 قمرًا عسكريًا؛ ويعود الفرق إلى طريقة العدّ. حد أدنى لعدد الحمولات ذات المالك الدفاعي في الفهرس العام؛ ولا تشمل الأقمار السرية."
+    }
+   },
+   "asat": {
+    "destructive_test": "1985",
+    "kinetic_ground_based": "tested",
+    "coorbital": "tested",
+    "directed_energy": "unknown",
+    "jamming_cyber": "documented",
+    "src": "https://en.wikipedia.org/wiki/Anti-satellite_weapon ; https://swfound.org/news/all-news/2025/05/insight-counterspace-is-a-growth-industry-details-from-swf-s-2025-counterspace-report"
+   },
+   "independent_launch": true,
+   "space_force_year": 2019,
+   "strategy_doc": {
+    "name": "Defense Space Strategy",
+    "year": 2020
+   },
+   "headline": {
+    "fa": "بزرگ‌ترین ناوگان نظامی مداری با تکیه بر آگاهی موقعیتی فضایی و مانورهای نزدیک‌شدن در مدار.",
+    "en": "Largest military fleet in orbit, with emphasis on space domain awareness and on-orbit proximity operations.",
+    "ar": "أكبر أسطول عسكري في المدار، مع تركيز على الوعي بالمجال الفضائي وعمليات الاقتراب في المدار."
+   },
+   "iso": "US",
+   "name": {
+    "en": "United States",
+    "fa": "ایالات متحده",
+    "ar": "الولايات المتحدة"
+   },
+   "atlas": {
+    "orgs": 2,
+    "bases": 7,
+    "contractors": 5,
+    "systems": 4
+   }
+  },
+  {
+   "mil_sats": {
+    "n": 210,
+    "asof": "2026",
+    "basis": "estimate",
+    "src": "https://keeptrack.space/live-count/how-many-military-satellites-are-in-orbit",
+    "note": {
+     "fa": "عدد حداقلی بر پایه شمارش ماهواره‌های دارای مالک دفاعی در کاتالوگ عمومی؛ ماهواره‌های محرمانه شامل نمی‌شوند. نیروی فضایی آمریکا بیش از ۵۱۰ ماهواره دارای توان ISR را برآورد می‌کند.",
+     "en": "Minimum count of payloads with a defense owner in the public catalog; classified satellites are not included. The US Space Force assesses 510+ ISR-capable satellites.",
+     "ar": "حد أدنى لعدد الحمولات ذات المالك الدفاعي في الفهرس العام؛ ولا تشمل الأقمار السرية. وتقدّر قوة الفضاء الأمريكية وجود أكثر من 510 أقمار قادرة على الاستطلاع."
+    }
+   },
+   "asat": {
+    "destructive_test": "2007",
+    "kinetic_ground_based": "tested",
+    "coorbital": "tested",
+    "directed_energy": "tested",
+    "jamming_cyber": "documented",
+    "src": "https://www.spaceforce.mil/About-Us/Fact-Sheets/Fact-Sheet-Display/Article/4297159/space-threat-fact-sheet/"
+   },
+   "independent_launch": true,
+   "space_force_year": 2024,
+   "strategy_doc": {
+    "name": "China's Space Program: A 2021 Perspective (white paper)",
+    "year": 2022
+   },
+   "headline": {
+    "fa": "رشد سریع ناوگان سنجش و شناسایی و توسعه همزمان توانمندی‌های ضدفضایی چندلایه.",
+    "en": "Rapid growth in surveillance and reconnaissance satellites alongside a layered counterspace program.",
+    "ar": "نمو سريع في أقمار الرصد والاستطلاع إلى جانب برنامج متعدد الطبقات للقدرات المضادة للفضاء."
+   },
+   "iso": "CN",
+   "name": {
+    "en": "China",
+    "fa": "چین",
+    "ar": "الصين"
+   },
+   "atlas": {
+    "orgs": 1,
+    "bases": 5,
+    "contractors": 3,
+    "systems": 2
+   }
+  },
+  {
+   "mil_sats": {
+    "n": 139,
+    "asof": "2026",
+    "basis": "estimate",
+    "src": "https://keeptrack.space/live-count/how-many-military-satellites-are-in-orbit",
+    "note": {
+     "fa": "عدد حداقلی بر پایه شمارش ماهواره‌های دارای مالک دفاعی در کاتالوگ عمومی؛ ماهواره‌های محرمانه شامل نمی‌شوند.",
+     "en": "Minimum count of payloads with a defense owner in the public catalog; classified satellites are not included.",
+     "ar": "حد أدنى لعدد الحمولات ذات المالك الدفاعي في الفهرس العام؛ ولا تشمل الأقمار السرية."
+    }
+   },
+   "asat": {
+    "destructive_test": "2021",
+    "kinetic_ground_based": "tested",
+    "coorbital": "tested",
+    "directed_energy": "tested",
+    "jamming_cyber": "documented",
+    "src": "https://www.spaceforce.mil/About-Us/Fact-Sheets/Fact-Sheet-Display/Article/4297159/space-threat-fact-sheet/"
+   },
+   "independent_launch": true,
+   "space_force_year": 2015,
+   "strategy_doc": null,
+   "headline": {
+    "fa": "ناوگان کوچک‌تر اما برنامه ضدفضایی متنوع شامل آزمایش مستقیم، مانور مداری و پارازیت.",
+    "en": "A smaller fleet paired with a varied counterspace program: direct-ascent testing, orbital maneuvers and jamming.",
+    "ar": "أسطول أصغر مع برنامج متنوع للقدرات المضادة للفضاء يشمل الاختبار المباشر والمناورات المدارية والتشويش."
+   },
+   "iso": "RU",
+   "name": {
+    "en": "Russia",
+    "fa": "روسیه",
+    "ar": "روسيا"
+   },
+   "atlas": {
+    "orgs": 1,
+    "bases": 2,
+    "contractors": 3,
+    "systems": 3
+   }
+  },
+  {
+   "mil_sats": {
+    "n": null,
+    "asof": "2026",
+    "basis": "unknown",
+    "src": "https://keeptrack.space/live-count/how-many-military-satellites-are-in-orbit"
+   },
+   "asat": {
+    "destructive_test": "2019",
+    "kinetic_ground_based": "tested",
+    "coorbital": "developing",
+    "directed_energy": "unknown",
+    "jamming_cyber": "unknown",
+    "src": "https://en.wikipedia.org/wiki/Anti-satellite_weapon ; https://swfound.org/news/all-news/2025/05/insight-counterspace-is-a-growth-industry-details-from-swf-s-2025-counterspace-report"
+   },
+   "independent_launch": true,
+   "space_force_year": 2019,
+   "strategy_doc": null,
+   "headline": {
+    "fa": "با آزمایش ماموریت شکتی در ۲۰۱۹ توان رهگیری مستقیم را نشان داد و اکنون فناوری‌های مداری دوکاربردی را پیش می‌برد.",
+    "en": "Demonstrated direct-ascent capability with Mission Shakti in 2019 and is now advancing dual-use orbital technologies.",
+    "ar": "أظهرت قدرة الاعتراض المباشر عبر مهمة شاكتي عام 2019 وتطوّر الآن تقنيات مدارية مزدوجة الاستخدام."
+   },
+   "iso": "IN",
+   "name": {
+    "en": "India",
+    "fa": "هند",
+    "ar": "الهند"
+   },
+   "atlas": {
+    "orgs": 1,
+    "bases": 0,
+    "contractors": 3,
+    "systems": 2
+   }
+  },
+  {
+   "mil_sats": {
+    "n": null,
+    "asof": "2026",
+    "basis": "unknown",
+    "src": "https://keeptrack.space/live-count/how-many-military-satellites-are-in-orbit"
+   },
+   "asat": {
+    "destructive_test": null,
+    "kinetic_ground_based": "unknown",
+    "coorbital": "unknown",
+    "directed_energy": "unknown",
+    "jamming_cyber": "unknown",
+    "src": "https://swfound.org/news/all-news/2025/05/insight-counterspace-is-a-growth-industry-details-from-swf-s-2025-counterspace-report"
+   },
+   "independent_launch": true,
+   "space_force_year": 2020,
+   "strategy_doc": {
+    "name": "Space Security Initiative",
+    "year": 2023
+   },
+   "headline": {
+    "fa": "رویکرد دفاعی با تمرکز بر آگاهی موقعیتی فضایی و همکاری با آمریکا.",
+    "en": "Defensive posture centered on space domain awareness and cooperation with the United States.",
+    "ar": "نهج دفاعي يركّز على الوعي بالمجال الفضائي والتعاون مع الولايات المتحدة."
+   },
+   "iso": "JP",
+   "name": {
+    "en": "Japan",
+    "fa": "ژاپن",
+    "ar": "اليابان"
+   },
+   "atlas": {
+    "orgs": 1,
+    "bases": 1,
+    "contractors": 0,
+    "systems": 1
+   }
+  },
+  {
+   "mil_sats": {
+    "n": 12,
+    "asof": "2026",
+    "basis": "estimate",
+    "src": "https://keeptrack.space/live-count/how-many-military-satellites-are-in-orbit",
+    "note": {
+     "fa": "عدد حداقلی بر پایه شمارش ماهواره‌های دارای مالک دفاعی در کاتالوگ عمومی؛ ماهواره‌های محرمانه شامل نمی‌شوند.",
+     "en": "Minimum count of payloads with a defense owner in the public catalog; classified satellites are not included.",
+     "ar": "حد أدنى لعدد الحمولات ذات المالك الدفاعي في الفهرس العام؛ ولا تشمل الأقمار السرية."
+    }
+   },
+   "asat": {
+    "destructive_test": null,
+    "kinetic_ground_based": "unknown",
+    "coorbital": "developing",
+    "directed_energy": "unknown",
+    "jamming_cyber": "unknown",
+    "src": "https://swfound.org/news/all-news/2025/05/insight-counterspace-is-a-growth-industry-details-from-swf-s-2025-counterspace-report"
+   },
+   "independent_launch": true,
+   "space_force_year": 2019,
+   "strategy_doc": {
+    "name": "Stratégie spatiale de défense",
+    "year": 2019
+   },
+   "headline": {
+    "fa": "از ۲۰۱۹ فرماندهی فضایی مستقل دارد و روی ماهواره‌های بازرس و مانور مداری برای دفاع فعال کار می‌کند.",
+    "en": "Has had a dedicated Space Command since 2019 and is developing inspection satellites and on-orbit maneuvering for active defense.",
+    "ar": "لديها قيادة فضائية مستقلة منذ 2019 وتطوّر أقمار تفتيش ومناورات مدارية للدفاع النشط."
+   },
+   "iso": "FR",
+   "name": {
+    "en": "France",
+    "fa": "فرانسه",
+    "ar": "فرنسا"
+   },
+   "atlas": {
+    "orgs": 1,
+    "bases": 1,
+    "contractors": 0,
+    "systems": 3
+   }
+  },
+  {
+   "mil_sats": {
+    "n": null,
+    "asof": "2026",
+    "basis": "unknown",
+    "src": "https://keeptrack.space/live-count/how-many-military-satellites-are-in-orbit"
+   },
+   "asat": {
+    "destructive_test": null,
+    "kinetic_ground_based": "unknown",
+    "coorbital": "unknown",
+    "directed_energy": "unknown",
+    "jamming_cyber": "unknown",
+    "src": "https://swfound.org/news/all-news/2025/05/insight-counterspace-is-a-growth-industry-details-from-swf-s-2025-counterspace-report"
+   },
+   "independent_launch": false,
+   "space_force_year": 2021,
+   "strategy_doc": {
+    "name": "Defence Space Strategy",
+    "year": 2022
+   },
+   "headline": {
+    "fa": "فرماندهی فضایی دارد اما برای پرتاب به شرکا وابسته است و بر مانورهای مشترک و رزمایش فضایی تمرکز دارد.",
+    "en": "Operates a Space Command but relies on partners for launch, with a focus on allied exercises and space wargaming.",
+    "ar": "لديها قيادة فضائية لكنها تعتمد على شركاء في الإطلاق، مع تركيز على التمارين المشتركة والمحاكاة الفضائية."
+   },
+   "iso": "GB",
+   "name": {
+    "en": "United Kingdom",
+    "fa": "بریتانیا",
+    "ar": "المملكة المتحدة"
+   },
+   "atlas": {
+    "orgs": 1,
+    "bases": 2,
+    "contractors": 1,
+    "systems": 2
+   }
+  },
+  {
+   "mil_sats": {
+    "n": null,
+    "asof": "2026",
+    "basis": "unknown",
+    "src": "https://keeptrack.space/live-count/how-many-military-satellites-are-in-orbit"
+   },
+   "asat": {
+    "destructive_test": null,
+    "kinetic_ground_based": "unknown",
+    "coorbital": "unknown",
+    "directed_energy": "unknown",
+    "jamming_cyber": "unknown",
+    "src": "https://swfound.org/news/all-news/2025/05/insight-counterspace-is-a-growth-industry-details-from-swf-s-2025-counterspace-report"
+   },
+   "independent_launch": false,
+   "space_force_year": 2021,
+   "strategy_doc": {
+    "name": "Weltraumsicherheitsstrategie",
+    "year": 2023
+   },
+   "headline": {
+    "fa": "از ۲۰۲۱ فرماندهی فضایی دارد و سرمایه‌گذاری دفاعی در فضا را افزایش می‌دهد.",
+    "en": "Has had a Space Command since 2021 and is increasing defense investment in space.",
+    "ar": "لديها قيادة فضائية منذ 2021 وتزيد استثماراتها الدفاعية في الفضاء."
+   },
+   "iso": "DE",
+   "name": {
+    "en": "Germany",
+    "fa": "آلمان",
+    "ar": "ألمانيا"
+   },
+   "atlas": {
+    "orgs": 1,
+    "bases": 1,
+    "contractors": 3,
+    "systems": 0
+   }
+  },
+  {
+   "mil_sats": {
+    "n": null,
+    "asof": "2026",
+    "basis": "unknown",
+    "src": "https://keeptrack.space/live-count/how-many-military-satellites-are-in-orbit"
+   },
+   "asat": {
+    "destructive_test": null,
+    "kinetic_ground_based": "unknown",
+    "coorbital": "unknown",
+    "directed_energy": "unknown",
+    "jamming_cyber": "documented",
+    "src": "https://swfound.org/news/all-news/2025/05/insight-counterspace-is-a-growth-industry-details-from-swf-s-2025-counterspace-report ; https://en.wikipedia.org/wiki/Anti-satellite_weapon"
+   },
+   "independent_launch": true,
+   "space_force_year": 2026,
+   "strategy_doc": null,
+   "headline": {
+    "fa": "ماهواره‌های شناسایی کوچک و پیشرفته و سامانه موشکی ارو ۳ که برخی کارشناسان آن را دارای توان ضدماهواره‌ای بالقوه می‌دانند.",
+    "en": "Small, advanced reconnaissance satellites and the Arrow 3 interceptor, which some experts believe could have anti-satellite potential.",
+    "ar": "أقمار استطلاع صغيرة متقدمة ومنظومة أرو 3 التي يرى بعض الخبراء أن لها قدرة محتملة مضادة للأقمار."
+   },
+   "iso": "IL",
+   "name": {
+    "en": "Israel",
+    "fa": "اسرائیل",
+    "ar": "إسرائيل"
+   },
+   "atlas": {
+    "orgs": 1,
+    "bases": 1,
+    "contractors": 2,
+    "systems": 1
+   }
+  },
+  {
+   "mil_sats": {
+    "n": null,
+    "asof": "2026",
+    "basis": "unknown",
+    "src": "https://keeptrack.space/live-count/how-many-military-satellites-are-in-orbit"
+   },
+   "asat": {
+    "destructive_test": null,
+    "kinetic_ground_based": "unknown",
+    "coorbital": "unknown",
+    "directed_energy": "unknown",
+    "jamming_cyber": "unknown",
+    "src": "https://swfound.org/news/all-news/2025/05/insight-counterspace-is-a-growth-industry-details-from-swf-s-2025-counterspace-report"
+   },
+   "independent_launch": true,
+   "space_force_year": 2020,
+   "strategy_doc": null,
+   "headline": {
+    "fa": "پرتاب مستقل ماهواره دارد و ماهواره‌های سپاه با موشک‌های خودی به مدار می‌روند؛ منبع معتبر درباره توان ضدفضایی منتشر نشده است.",
+    "en": "Launches satellites independently, including IRGC payloads; no reliable open source describes a counterspace capability.",
+    "ar": "تطلق أقمارًا بشكل مستقل، منها حمولات الحرس الثوري؛ ولا يوجد مصدر مفتوح موثوق يصف قدرة مضادة للفضاء."
+   },
+   "iso": "IR",
+   "name": {
+    "en": "Iran",
+    "fa": "ایران",
+    "ar": "إيران"
+   },
+   "atlas": {
+    "orgs": 1,
+    "bases": 1,
+    "contractors": 2,
+    "systems": 3
+   }
+  },
+  {
+   "mil_sats": {
+    "n": null,
+    "asof": "2026",
+    "basis": "unknown",
+    "src": "https://keeptrack.space/live-count/how-many-military-satellites-are-in-orbit"
+   },
+   "asat": {
+    "destructive_test": null,
+    "kinetic_ground_based": "unknown",
+    "coorbital": "unknown",
+    "directed_energy": "unknown",
+    "jamming_cyber": "unknown",
+    "src": "https://swfound.org/news/all-news/2025/05/insight-counterspace-is-a-growth-industry-details-from-swf-s-2025-counterspace-report"
+   },
+   "independent_launch": false,
+   "space_force_year": 2020,
+   "strategy_doc": null,
+   "headline": {
+    "fa": "ماهواره‌های دوکاربردی مانند کوسمو‌اسکای‌مد و سیکرال و فرماندهی عملیات فضایی از ۲۰۲۰.",
+    "en": "Relies on dual-use satellites such as COSMO-SkyMed and SICRAL, with a Space Operations Command since 2020.",
+    "ar": "تعتمد على أقمار مزدوجة الاستخدام مثل كوسمو سكاي ميد وسيكرال، مع قيادة عمليات فضائية منذ 2020."
+   },
+   "iso": "IT",
+   "name": {
+    "en": "Italy",
+    "fa": "ایتالیا",
+    "ar": "إيطاليا"
+   },
+   "atlas": {
+    "orgs": 1,
+    "bases": 0,
+    "contractors": 0,
+    "systems": 2
+   }
+  },
+  {
+   "mil_sats": {
+    "n": null,
+    "asof": "2026",
+    "basis": "unknown",
+    "src": "https://keeptrack.space/live-count/how-many-military-satellites-are-in-orbit"
+   },
+   "asat": {
+    "destructive_test": null,
+    "kinetic_ground_based": "unknown",
+    "coorbital": "unknown",
+    "directed_energy": "unknown",
+    "jamming_cyber": "unknown",
+    "src": "https://swfound.org/news/all-news/2025/05/insight-counterspace-is-a-growth-industry-details-from-swf-s-2025-counterspace-report"
+   },
+   "independent_launch": true,
+   "space_force_year": 2022,
+   "strategy_doc": null,
+   "headline": {
+    "fa": "با پرتاب نوری در ۲۰۲۲ به پرتاب مستقل رسید و یگان عملیات فضایی را راه‌اندازی کرده است.",
+    "en": "Gained independent launch with Nuri in 2022 and has set up a Space Operations Squadron.",
+    "ar": "حصلت على الإطلاق المستقل عبر نوري عام 2022 وأنشأت سربًا للعمليات الفضائية."
+   },
+   "iso": "KR",
+   "name": {
+    "en": "South Korea",
+    "fa": "کرهٔ جنوبی",
+    "ar": "كوريا الجنوبية"
+   },
+   "atlas": {
+    "orgs": 1,
+    "bases": 0,
+    "contractors": 0,
+    "systems": 0
+   }
+  },
+  {
+   "mil_sats": {
+    "n": null,
+    "asof": "2026",
+    "basis": "unknown",
+    "src": "https://keeptrack.space/live-count/how-many-military-satellites-are-in-orbit"
+   },
+   "asat": {
+    "destructive_test": null,
+    "kinetic_ground_based": "unknown",
+    "coorbital": "unknown",
+    "directed_energy": "unknown",
+    "jamming_cyber": "unknown",
+    "src": "https://swfound.org/news/all-news/2025/05/insight-counterspace-is-a-growth-industry-details-from-swf-s-2025-counterspace-report"
+   },
+   "independent_launch": false,
+   "space_force_year": 2022,
+   "strategy_doc": null,
+   "headline": {
+    "fa": "از ۲۰۲۲ فرماندهی فضایی دفاعی دارد و بیشتر بر شراکت با متحدان و پایش فضا تکیه می‌کند.",
+    "en": "Established Defence Space Command in 2022 and leans on allied partnerships and space surveillance.",
+    "ar": "أنشأت قيادة الفضاء الدفاعية عام 2022 وتعتمد على الشراكات مع الحلفاء ومراقبة الفضاء."
+   },
+   "iso": "AU",
+   "name": {
+    "en": "Australia",
+    "fa": "استرالیا",
+    "ar": "أستراليا"
+   },
+   "atlas": {
+    "orgs": 1,
+    "bases": 0,
+    "contractors": 0,
+    "systems": 1
+   }
+  },
+  {
+   "mil_sats": {
+    "n": null,
+    "asof": "2026",
+    "basis": "unknown",
+    "src": "https://keeptrack.space/live-count/how-many-military-satellites-are-in-orbit"
+   },
+   "asat": {
+    "destructive_test": null,
+    "kinetic_ground_based": "unknown",
+    "coorbital": "unknown",
+    "directed_energy": "unknown",
+    "jamming_cyber": "unknown",
+    "src": "https://swfound.org/news/all-news/2025/05/insight-counterspace-is-a-growth-industry-details-from-swf-s-2025-counterspace-report"
+   },
+   "independent_launch": false,
+   "space_force_year": 2025,
+   "strategy_doc": null,
+   "headline": {
+    "fa": "در حال توسعه ظرفیت ماهواره‌ای ملی بدون پرتابگر مداری مستقل؛ داده منبع‌دار درباره توان نظامی فضایی در دست نیست.",
+    "en": "Building national satellite capacity without an independent orbital launcher; no sourced data on counterspace capability.",
+    "ar": "تبني قدرة أقمار وطنية دون صاروخ إطلاق مداري مستقل؛ ولا توجد بيانات موثقة عن قدراتها المضادة للفضاء."
+   },
+   "iso": "TR",
+   "name": {
+    "en": "Türkiye",
+    "fa": "ترکیه",
+    "ar": "تركيا"
+   },
+   "atlas": {
+    "orgs": 1,
+    "bases": 0,
+    "contractors": 0,
+    "systems": 2
+   }
+  }
+ ]
+}

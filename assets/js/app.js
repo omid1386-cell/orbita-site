@@ -52,23 +52,23 @@
       n_s: "جنوب", n_sw: "جنوب غربی", n_w: "غرب", n_nw: "شمال غربی",
       guide_button: "راهنما", guide_title: "راهنمای استفاده از کی‌بان", guide_kicker: "راهنمای سریع",
       guide_intro: "هر بخش را با آیکون آشنایش پیدا کن؛ یا در عنوان‌ها، توضیح‌ها و واژه‌های هم‌معنی جست‌وجو کن.",
-      guide_catalog_title: "راهنمای کامل ۱۴ دسته نقشه",
-      guide_catalog_body: "کی‌بان دارای ۱۴ دسته قابل انتخاب است؛ این عدد تعداد نوع‌های اطلاعاتی است، نه تعداد شرکت‌ها. هر دسته را باز کن تا بدانی چه موجودیت‌هایی در آن ثبت می‌شوند، چه اطلاعاتی در شناسنامه می‌بینی و کدام پنج زبانه برای هشت حوزه تخصصی جدید وجود دارد. برخی نهادها در چند حوزه نقش دارند، اما این نقش‌ها لزوماً شرکت‌های مستقل یا رکوردهای تکراری نیستند.",
+      guide_catalog_title: "راهنمای کامل ۱۵ دسته نقشه",
+      guide_catalog_body: "کی‌بان دارای ۱۵ دسته قابل انتخاب است؛ این عدد تعداد نوع‌های اطلاعاتی است، نه تعداد شرکت‌ها. هر دسته را باز کن تا بدانی چه موجودیت‌هایی در آن ثبت می‌شوند، چه اطلاعاتی در شناسنامه می‌بینی و کدام پنج زبانه برای هشت حوزه تخصصی جدید وجود دارد. برخی نهادها در چند حوزه نقش دارند، اما این نقش‌ها لزوماً شرکت‌های مستقل یا رکوردهای تکراری نیستند.",
       guide_catalog_look_for: "در شناسنامه چه ببینم؟",
       guide_catalog_tabs: "پنج زبانه تخصصی این حوزه:",
-      guide_catalog_shortcut: "شناخت ۱۴ دسته نقشه",
+      guide_catalog_shortcut: "شناخت ۱۵ دسته نقشه",
       guide_catalog_shortcut_body: "کاربرد هر دسته و زبانه‌های شناسنامه",
 
       guide_close: "بستن راهنما", guide_quick_title: "شروع در چند گام",
-      guide_quick_body: "کی‌بان نقشه‌ای با ۱۴ دسته تخصصی دارد. از پنل «مدیریت لایه‌ها» دسته‌های موردنظر را روشن کن، با جست‌وجوی نقشه یک شرکت، سازمان، ایستگاه یا تأسیسات را پیدا کن و شناسنامه آن را باز کن. «راهنمای کامل ۱۴ دسته نقشه» تفاوت هر حوزه و زبانه‌های هشت حوزه جدید را توضیح می‌دهد. اطلاعات پرتاب‌های پیش‌رو در شناسنامه پایگاه‌ها و نوار «پرتاب بعدی» در صورت دسترسی به داده نمایش داده می‌شود.",
+      guide_quick_body: "کی‌بان نقشه‌ای با ۱۵ دسته تخصصی دارد. از پنل «مدیریت لایه‌ها» دسته‌های موردنظر را روشن کن، با جست‌وجوی نقشه یک شرکت، سازمان، ایستگاه یا تأسیسات را پیدا کن و شناسنامه آن را باز کن. «راهنمای کامل ۱۵ دسته نقشه» تفاوت هر حوزه و زبانه‌های هشت حوزه جدید را توضیح می‌دهد. اطلاعات پرتاب‌های پیش‌رو در شناسنامه پایگاه‌ها و نوار «پرتاب بعدی» در صورت دسترسی به داده نمایش داده می‌شود.",
       guide_map_title: "نقشه، دسته‌ها و نشانگرها",
-      guide_map_body: "نقشه جای تقریبی رکوردهایی را نشان می‌دهد که دستهٔ مربوط به آن‌ها روشن است. این نسخه ۱۴ دسته قابل انتخاب دارد: شش دسته پیشین و هشت حوزه جدید در بخش شرکت‌ها، دانشگاه‌ها و زیرساخت‌های فضایی. حوزه‌های جدید فعلاً با پرونده‌های نمونه آغاز شده‌اند و ادعای پوشش کامل جهانی ندارند. خاموش‌کردن یک دسته، نمایش آن را از نقشه و فهرست نتایج پنهان می‌کند؛ رکورد را حذف نمی‌کند.\n\nعدد کنار هر دسته شمار رکوردهای فهرست آن دسته است، نه تعداد مواردی که در محدودهٔ دید یا نتیجهٔ جست‌وجوی فعلی مانده‌اند و نه سرشماری کل جهان. هنگام بارگذاری، علامت انتظار دیده می‌شود؛ علامت خطا یعنی دادهٔ آن دسته بارگذاری نشده است.\n\nنشانگر منفرد یک رکورد را باز می‌کند؛ خوشه فقط چند رکورد نزدیک را برای خوانایی نقشه کنار هم نشان می‌دهد. برای دیدن محتویات خوشه آن را باز کنید. انتخاب کشور شناسنامهٔ همان کشور را می‌آورد؛ کلیک روی فضای خالی انتخاب کشور را پاک می‌کند.\n\nدکمهٔ پوسته ظاهر نقشه را عوض می‌کند؛ در UI فعلی دکمهٔ جداگانه‌ای برای جابه‌جایی دستی بین نقشهٔ آنلاین و آفلاین دیده نمی‌شود. اگر نقشهٔ برخط در دسترس نباشد، برنامه می‌تواند به نقشهٔ محلی برگردد.",
+      guide_map_body: "نقشه جای تقریبی رکوردهایی را نشان می‌دهد که دستهٔ مربوط به آن‌ها روشن است. این نسخه ۱۵ دسته قابل انتخاب دارد: شش دسته پیشین، هشت حوزه جدید در بخش شرکت‌ها، دانشگاه‌ها و زیرساخت‌های فضایی، و لایهٔ سازمان‌های نظامی فضایی. حوزه‌های جدید فعلاً با پرونده‌های نمونه آغاز شده‌اند و ادعای پوشش کامل جهانی ندارند. خاموش‌کردن یک دسته، نمایش آن را از نقشه و فهرست نتایج پنهان می‌کند؛ رکورد را حذف نمی‌کند.\n\nعدد کنار هر دسته شمار رکوردهای فهرست آن دسته است، نه تعداد مواردی که در محدودهٔ دید یا نتیجهٔ جست‌وجوی فعلی مانده‌اند و نه سرشماری کل جهان. هنگام بارگذاری، علامت انتظار دیده می‌شود؛ علامت خطا یعنی دادهٔ آن دسته بارگذاری نشده است.\n\nنشانگر منفرد یک رکورد را باز می‌کند؛ خوشه فقط چند رکورد نزدیک را برای خوانایی نقشه کنار هم نشان می‌دهد. برای دیدن محتویات خوشه آن را باز کنید. انتخاب کشور شناسنامهٔ همان کشور را می‌آورد؛ کلیک روی فضای خالی انتخاب کشور را پاک می‌کند.\n\nدکمهٔ پوسته ظاهر نقشه را عوض می‌کند؛ در UI فعلی دکمهٔ جداگانه‌ای برای جابه‌جایی دستی بین نقشهٔ آنلاین و آفلاین دیده نمی‌شود. اگر نقشهٔ برخط در دسترس نباشد، برنامه می‌تواند به نقشهٔ محلی برگردد.",
       guide_search_title: "جست‌وجوی نقشه و فهرست نتایج",
       guide_search_body: "جست‌وجوی نقشه برای پیدا کردن شرکت، پایگاه یا کشور است و نتیجه‌ها با دسته‌های روشن‌شده هماهنگ‌اند. میانبر Ctrl/⌘ + K جست‌وجوی نقشه را باز می‌کند. اگر موردی را نمی‌بینی، دسته‌های فعال و عبارت جست‌وجو را بررسی کن. پیدا نشدن نتیجه به‌تنهایی ثابت نمی‌کند که آن مورد در جهان وجود ندارد؛ ممکن است در دادهٔ فعلی ثبت نشده یا با فیلترها پنهان باشد.\n\nانتخاب مورد از نقشه یا فهرست، پروندهٔ آن را باز می‌کند. زوم و جابه‌جایی فقط محدودهٔ دید را تغییر می‌دهند؛ شمار کنار دسته، شمار نتیجه‌های قابل‌دیدن نیست.",
       guide_country_title: "شناسنامهٔ کشور",
-      guide_country_body: "شناسنامهٔ کشور اکنون هر ۱۴ دستهٔ نقشه را پوشش می‌دهد: ۱۲ حوزهٔ شرکت‌ها و سازمان‌ها، به‌علاوهٔ پایگاه‌های پرتاب و محل‌های فرود/بازیابی. برای هر دسته یک زبانه و شمار رکوردهای منتسب به کشور نمایش داده می‌شود. عدد کل، موجودیت‌های یکتا را می‌شمارد؛ بنابراین یک شرکت چندنقشی ممکن است در چند دسته دیده شود اما در مجموع فقط یک‌بار حساب می‌شود.\n\nاین اعداد خلاصهٔ داده‌های فعلی کی‌بان هستند، نه سرشماری کامل صنعت فضایی کشور و نه تعداد قطعی تأسیسات فعال؛ وضعیت‌های در حال ساخت، غیرفعال یا راکد نیز ممکن است در داده‌ها وجود داشته باشند. صفر یا خالی یعنی در مجموعهٔ فعلی رکوردی به این کشور نسبت داده نشده است و نبودن آن مورد در دنیای واقعی را ثابت نمی‌کند.",
+      guide_country_body: "شناسنامهٔ کشور اکنون هر ۱۵ دستهٔ نقشه را پوشش می‌دهد: ۱۳ حوزهٔ شرکت‌ها، سازمان‌ها و نظامی فضایی، به‌علاوهٔ پایگاه‌های پرتاب و محل‌های فرود/بازیابی. برای هر دسته یک زبانه و شمار رکوردهای منتسب به کشور نمایش داده می‌شود. عدد کل، موجودیت‌های یکتا را می‌شمارد؛ بنابراین یک شرکت چندنقشی ممکن است در چند دسته دیده شود اما در مجموع فقط یک‌بار حساب می‌شود.\n\nاین اعداد خلاصهٔ داده‌های فعلی کی‌بان هستند، نه سرشماری کامل صنعت فضایی کشور و نه تعداد قطعی تأسیسات فعال؛ وضعیت‌های در حال ساخت، غیرفعال یا راکد نیز ممکن است در داده‌ها وجود داشته باشند. صفر یا خالی یعنی در مجموعهٔ فعلی رکوردی به این کشور نسبت داده نشده است و نبودن آن مورد در دنیای واقعی را ثابت نمی‌کند.",
       guide_companies_title: "پروندهٔ شرکت‌ها و سازمان‌ها",
-      guide_companies_body: "پرونده‌ها بسته به نقش موجودیت متفاوت‌اند: شرکت‌های پرتاب، ناوگان و کارنامه پرتاب؛ شرکت‌های پیشرانش، موتورها و آزمون‌ها؛ سازمان‌های فضایی، برنامه‌ها و سیر تاریخی؛ و سازندگان ماهواره، محصولات و مشتریان را نمایش می‌دهند.\n\nهشت حوزه جدید برای قطعات، ابزارها و محموله‌ها، خدمات زمینی، خدمات مداری، دانشگاه‌ها، تأسیسات آزمون، ایستگاه‌های زمینی و مراکز کنترل مأموریت، پنج زبانه تخصصی متناسب با همان حوزه دارند. برای عنوان دقیق همه زبانه‌ها و تفاوت حوزه‌ها، بخش «راهنمای کامل ۱۴ دسته نقشه» را باز کنید.\n\nموجودیت‌های چندنقشی لزوماً رکوردهای جدا نیستند. فیلد خالی به معنای ثبت‌نشدن داده در شناسنامه فعلی است؛ وب‌سایت رسمی یا اعتبار تصویر نیز به‌تنهایی منبع همه مشخصات نیست.",
+      guide_companies_body: "پرونده‌ها بسته به نقش موجودیت متفاوت‌اند: شرکت‌های پرتاب، ناوگان و کارنامه پرتاب؛ شرکت‌های پیشرانش، موتورها و آزمون‌ها؛ سازمان‌های فضایی، برنامه‌ها و سیر تاریخی؛ و سازندگان ماهواره، محصولات و مشتریان را نمایش می‌دهند.\n\nهشت حوزه جدید برای قطعات، ابزارها و محموله‌ها، خدمات زمینی، خدمات مداری، دانشگاه‌ها، تأسیسات آزمون، ایستگاه‌های زمینی و مراکز کنترل مأموریت، پنج زبانه تخصصی متناسب با همان حوزه دارند. برای عنوان دقیق همه زبانه‌ها و تفاوت حوزه‌ها، بخش «راهنمای کامل ۱۵ دسته نقشه» را باز کنید.\n\nموجودیت‌های چندنقشی لزوماً رکوردهای جدا نیستند. فیلد خالی به معنای ثبت‌نشدن داده در شناسنامه فعلی است؛ وب‌سایت رسمی یا اعتبار تصویر نیز به‌تنهایی منبع همه مشخصات نیست.",
       guide_site_title: "پروندهٔ پایگاه پرتاب",
       guide_site_body: "در زبانهٔ «شناسنامه و آمار»، کشور، بهره‌بردار، وضعیت پایگاه، نخستین پرتاب، سکوها، راکت‌ها، مختصات و شاخص‌های جغرافیایی نمایش داده می‌شوند. ارتفاع، فاصله از استوا و ازیموت ویژگی‌های مکانی/جهت پرتاب‌اند؛ «مدار هدف» به مدارهای موردنظر یا معرفی‌شده برای پایگاه اشاره دارد و تضمین نمی‌کند هر مأموریت به همان مدار برسد.\n\nآمار کل پرتاب، موفقیت/شکست و نمودار سالانه خلاصهٔ دادهٔ ثبت‌شدهٔ پایگاه‌اند. شمار آمار تجمیعی ممکن است با تعداد ردیف‌هایی که در تاریخچهٔ همین صفحه دیده می‌شود یکسان نباشد. در زبانهٔ «تاریخچه»، هر ردیف یک پرتاب ثبت‌شده است؛ بازکردن ردیف جزئیات فنی و تحلیل همان رویداد را نشان می‌دهد. وضعیت «موفق/ناموفق» نتیجهٔ پرتاب است، نه وضعیت کنونی پایگاه.\n\nزبانهٔ «پرتاب‌های پیشِ رو» از فهرست محلی The Space Devs استفاده می‌کند و برخی تاریخ‌ها/وضعیت‌ها را با Launch Library 2 همگام می‌کند. تاریخ‌ها ممکن است جابه‌جا شوند؛ تاریخ دادهٔ محلی و وضعیت همگام‌سازی را در همان پنل بخوانید. اگر پنل بگوید داده برای این پایگاه پوشش ندارد، آن را با «در حال حاضر پرتابی اعلام نشده» یکی نگیرید.\n\nزبانهٔ «تحلیل جغرافیا و زیرساخت» توضیح مکانی و چک‌لیست ثبت‌شدهٔ زیرساخت را می‌دهد؛ چک‌لیست به‌تنهایی پایش زنده یا تضمین آمادگی عملیاتی امروز نیست.",
       guide_recovery_title: "پروندهٔ فرود و بازیابی",
@@ -185,23 +185,23 @@
       n_n: "N", n_ne: "NE", n_e: "E", n_se: "SE", n_s: "S", n_sw: "SW", n_w: "W", n_nw: "NW",
       guide_button: "Guide", guide_title: "Using KEYBAN", guide_kicker: "Quick guide",
       guide_intro: "Find a part of the app by its familiar icon, or search titles, explanations, and related terms.",
-      guide_catalog_title: "Guide to all 14 map categories",
-      guide_catalog_body: "KEYBAN has 14 selectable categories; this is a count of information types, not of companies. Expand a category to learn what it includes, how to read its profiles, and the five specialist tabs used in each of the eight new areas. An organization may have multiple roles without being a duplicate company or record.",
+      guide_catalog_title: "Guide to all 15 map categories",
+      guide_catalog_body: "KEYBAN has 15 selectable categories; this is a count of information types, not of companies. Expand a category to learn what it includes, how to read its profiles, and the five specialist tabs used in each of the eight new areas. An organization may have multiple roles without being a duplicate company or record.",
       guide_catalog_look_for: "What should I look for in a profile?",
       guide_catalog_tabs: "Five specialist tabs in this category:",
-      guide_catalog_shortcut: "Explore all 14 categories",
+      guide_catalog_shortcut: "Explore all 15 categories",
       guide_catalog_shortcut_body: "What each layer means and where to look",
 
       guide_close: "Close guide", guide_quick_title: "Get started in a few steps",
-      guide_quick_body: "KEYBAN maps 14 specialist categories. Open Map layers, enable the groups you need, search for a company, agency, station or facility, and open its profile. “Guide to all 14 map categories” explains each layer and the tabs in the eight new specialist areas. Upcoming launches can appear in launch-site profiles and the Next Launch banner when data is available.",
+      guide_quick_body: "KEYBAN maps 15 specialist categories. Open Map layers, enable the groups you need, search for a company, agency, station or facility, and open its profile. “Guide to all 15 map categories” explains each layer and the tabs in the eight new specialist areas. Upcoming launches can appear in launch-site profiles and the Next Launch banner when data is available.",
       guide_map_title: "Map, categories and markers",
-      guide_map_body: "The map shows approximate record locations for enabled categories. This release offers 14 selectable categories: the six original groups plus eight new industry, university and infrastructure areas. New categories currently contain verified pilot profiles rather than exhaustive worldwide coverage. Turning a category off hides its records from the map and results list; it does not delete them.\n\nThe number beside each category is the number of records in that category's list—not the number currently in view or matching the search, and not a worldwide census. An ellipsis appears while the data is loading; an exclamation mark means that category's data did not load.\n\nA single marker opens one record; a cluster groups nearby records to keep the map readable. Open a cluster to see its contents. Selecting a country opens its profile; clicking empty map space clears the country selection.\n\nThe map-style button changes the map's appearance. The current UI does not show a separate manual online/offline map switch. If the online basemap is unavailable, the app may fall back to the local map.",
+      guide_map_body: "The map shows approximate record locations for enabled categories. This release offers 15 selectable categories: the six original groups, eight new industry, university and infrastructure areas, and the military-space layer. New categories currently contain verified pilot profiles rather than exhaustive worldwide coverage. Turning a category off hides its records from the map and results list; it does not delete them.\n\nThe number beside each category is the number of records in that category's list—not the number currently in view or matching the search, and not a worldwide census. An ellipsis appears while the data is loading; an exclamation mark means that category's data did not load.\n\nA single marker opens one record; a cluster groups nearby records to keep the map readable. Open a cluster to see its contents. Selecting a country opens its profile; clicking empty map space clears the country selection.\n\nThe map-style button changes the map's appearance. The current UI does not show a separate manual online/offline map switch. If the online basemap is unavailable, the app may fall back to the local map.",
       guide_search_title: "Map search and results list",
       guide_search_body: "Map search finds a company, launch site, or country, and follows the categories that are switched on. Press Ctrl/⌘ + K to open map search. If something is missing, check the active categories and search text. A missing result alone does not prove that the real-world item does not exist; it may not be recorded in the current data or may be hidden by filters.\n\nSelecting an item on the map or in the list opens its profile. Zooming and panning change only the view; the number beside a category is not the number of visible results.",
       guide_country_title: "Country profile",
-      guide_country_body: "The country profile now covers all 14 map categories: 12 company and organization fields, plus launch sites and landing/recovery locations. Each category has its own tab and country-assigned record count. The headline total counts unique entities, so a multi-role company may appear in several category tabs but is counted once in the total.\n\nThese figures summarize current KEYBAN records; they are not a complete census of a country's space sector or a definitive count of operating facilities. Records marked under construction, inactive, or dormant may also be included. Zero or blank means no record is currently assigned to that country in this dataset; it does not prove real-world absence.",
+      guide_country_body: "The country profile now covers all 15 map categories: 13 company, organization and military-space fields, plus launch sites and landing/recovery locations. Each category has its own tab and country-assigned record count. The headline total counts unique entities, so a multi-role company may appear in several category tabs but is counted once in the total.\n\nThese figures summarize current KEYBAN records; they are not a complete census of a country's space sector or a definitive count of operating facilities. Records marked under construction, inactive, or dormant may also be included. Zero or blank means no record is currently assigned to that country in this dataset; it does not prove real-world absence.",
       guide_companies_title: "Company and organization profiles",
-      guide_companies_body: "Profiles vary by role: launch providers cover fleets and flight record, propulsion firms cover engines and tests, agencies cover programmes and history, and satellite makers cover products and customers.\n\nThe eight new categories—components, payloads, ground services, in-space services, universities, test facilities, ground stations and mission control—have five specialized tabs for each field. Open “Guide to all 14 map categories” for every category’s purpose and exact tab titles.\n\nMultiple roles do not necessarily mean duplicate records. An empty field means data is not recorded in the current profile; a home page or photo credit is not a citation for every claim.",
+      guide_companies_body: "Profiles vary by role: launch providers cover fleets and flight record, propulsion firms cover engines and tests, agencies cover programmes and history, and satellite makers cover products and customers.\n\nThe eight new categories—components, payloads, ground services, in-space services, universities, test facilities, ground stations and mission control—have five specialized tabs for each field. Open “Guide to all 15 map categories” for every category’s purpose and exact tab titles.\n\nMultiple roles do not necessarily mean duplicate records. An empty field means data is not recorded in the current profile; a home page or photo credit is not a citation for every claim.",
       guide_site_title: "Launch-site profile",
       guide_site_body: "The Overview & Stats tab shows the country, operator, site status, first launch, pads, rockets, coordinates, and geographic indicators. Altitude, distance from the equator, and launch azimuth describe location or launch direction. Target orbit refers to an orbit listed or intended for the site; it does not guarantee that every mission reaches that orbit.\n\nTotal launches, success/failure figures, and the annual chart summarize recorded data. An aggregate total may differ from the number of rows shown in the history on the same page. In History, each row is a recorded launch; opening it shows technical details and analysis for that event. Success/Failed is the launch outcome, not the site's current status.\n\nThe Upcoming tab uses a local list from The Space Devs and synchronizes some dates and statuses with Launch Library 2. Dates may move; check the local-data update date and synchronization status in that panel. If the panel says the site is not covered by the data, do not interpret that as “no launches have been announced.”\n\nThe Analysis & Infrastructure tab provides geographic context and a recorded infrastructure checklist. The checklist is not live monitoring and does not guarantee the site's operational readiness today.",
       guide_recovery_title: "Landing and recovery profile",
@@ -320,23 +320,23 @@
       n_s: "جنوب", n_sw: "جنوب غربي", n_w: "غرب", n_nw: "شمال غربي",
       guide_button: "الدليل", guide_title: "دليل استخدام KEYBAN", guide_kicker: "دليل سريع",
       guide_intro: "اعثر على القسم من أيقونته المألوفة، أو ابحث في العناوين والشروح والكلمات ذات الصلة.",
-      guide_catalog_title: "دليل فئات الخريطة الأربع عشرة",
-      guide_catalog_body: "تضم KEYBAN أربع عشرة فئة قابلة للاختيار؛ وهذا عدد أنواع المعلومات وليس عدد الشركات. افتح أي فئة لمعرفة ما تشمله وكيفية قراءة ملفاتها والتبويبات الخمسة لكل مجال من المجالات التخصصية الثمانية الجديدة. وقد تؤدي المؤسسة أكثر من دور دون أن تكون سجلاً مكرراً.",
+      guide_catalog_title: "دليل فئات الخريطة الخمس عشرة",
+      guide_catalog_body: "تضم KEYBAN خمس عشرة فئة قابلة للاختيار؛ وهذا عدد أنواع المعلومات وليس عدد الشركات. افتح أي فئة لمعرفة ما تشمله وكيفية قراءة ملفاتها والتبويبات الخمسة لكل مجال من المجالات التخصصية الثمانية الجديدة. وقد تؤدي المؤسسة أكثر من دور دون أن تكون سجلاً مكرراً.",
       guide_catalog_look_for: "ما الذي أبحث عنه في الملف؟",
       guide_catalog_tabs: "التبويبات التخصصية الخمسة:",
-      guide_catalog_shortcut: "تعرّف إلى الفئات الأربع عشرة",
+      guide_catalog_shortcut: "تعرّف إلى الفئات الخمس عشرة",
       guide_catalog_shortcut_body: "وظيفة كل فئة وكيفية قراءة ملفاتها",
 
       guide_close: "إغلاق الدليل", guide_quick_title: "ابدأ في خطوات قليلة",
-      guide_quick_body: "تعرض KEYBAN أربع عشرة فئة متخصصة على الخريطة. افتح إدارة الطبقات وحدّد الفئات المطلوبة، ثم ابحث عن شركة أو وكالة أو محطة أو منشأة وافتح ملفها. يوضح «دليل فئات الخريطة الأربع عشرة» وظيفة كل فئة وتبويبات المجالات الثمانية الجديدة. وقد تظهر عمليات الإطلاق المقبلة في ملفات مواقع الإطلاق وشريط الإطلاق القادم عند توافر البيانات.",
+      guide_quick_body: "تعرض KEYBAN خمس عشرة فئة متخصصة على الخريطة. افتح إدارة الطبقات وحدّد الفئات المطلوبة، ثم ابحث عن شركة أو وكالة أو محطة أو منشأة وافتح ملفها. يوضح «دليل فئات الخريطة الخمس عشرة» وظيفة كل فئة وتبويبات المجالات الثمانية الجديدة. وقد تظهر عمليات الإطلاق المقبلة في ملفات مواقع الإطلاق وشريط الإطلاق القادم عند توافر البيانات.",
       guide_map_title: "الخريطة والفئات والعلامات",
-      guide_map_body: "تعرض الخريطة المواقع التقريبية للسجلات ضمن الفئات المفعّلة. يتضمن هذا الإصدار 14 فئة قابلة للاختيار: الفئات الست الأصلية وثمانية مجالات جديدة للصناعة والجامعات والبنية التحتية الفضائية. تحتوي الفئات الجديدة حالياً على ملفات تجريبية موثقة، وليست حصراً عالمياً شاملاً. يؤدي إيقاف فئة إلى إخفاء سجلاتها عن الخريطة وقائمة النتائج؛ ولا يحذفها.\n\nالعدد بجوار كل فئة هو عدد السجلات في قائمتها، وليس عدد العناصر الظاهرة حالياً أو المطابقة للبحث، ولا إحصاءً عالمياً. تظهر علامة الحذف أثناء تحميل البيانات؛ وتعني علامة التعجب أن بيانات تلك الفئة لم تُحمّل.\n\nتفتح العلامة المنفردة سجلاً واحداً؛ وتجمع المجموعة سجلات متقاربة لتسهيل قراءة الخريطة. افتح المجموعة لعرض محتوياتها. يؤدي اختيار دولة إلى فتح ملفها؛ والنقر على مساحة فارغة من الخريطة يلغي اختيار الدولة.\n\nيغيّر زر نمط الخريطة مظهرها. لا تعرض الواجهة الحالية مفتاحاً منفصلاً للتبديل اليدوي بين الخريطة المتصلة وغير المتصلة. وإذا تعذّر تحميل خريطة الإنترنت، فقد يعود التطبيق إلى الخريطة المحلية.",
+      guide_map_body: "تعرض الخريطة المواقع التقريبية للسجلات ضمن الفئات المفعّلة. يتضمن هذا الإصدار 15 فئة قابلة للاختيار: الفئات الست الأصلية وثمانية مجالات جديدة للصناعة والجامعات والبنية التحتية الفضائية. تحتوي الفئات الجديدة حالياً على ملفات تجريبية موثقة، وليست حصراً عالمياً شاملاً. يؤدي إيقاف فئة إلى إخفاء سجلاتها عن الخريطة وقائمة النتائج؛ ولا يحذفها.\n\nالعدد بجوار كل فئة هو عدد السجلات في قائمتها، وليس عدد العناصر الظاهرة حالياً أو المطابقة للبحث، ولا إحصاءً عالمياً. تظهر علامة الحذف أثناء تحميل البيانات؛ وتعني علامة التعجب أن بيانات تلك الفئة لم تُحمّل.\n\nتفتح العلامة المنفردة سجلاً واحداً؛ وتجمع المجموعة سجلات متقاربة لتسهيل قراءة الخريطة. افتح المجموعة لعرض محتوياتها. يؤدي اختيار دولة إلى فتح ملفها؛ والنقر على مساحة فارغة من الخريطة يلغي اختيار الدولة.\n\nيغيّر زر نمط الخريطة مظهرها. لا تعرض الواجهة الحالية مفتاحاً منفصلاً للتبديل اليدوي بين الخريطة المتصلة وغير المتصلة. وإذا تعذّر تحميل خريطة الإنترنت، فقد يعود التطبيق إلى الخريطة المحلية.",
       guide_search_title: "بحث الخريطة وقائمة النتائج",
       guide_search_body: "يبحث بحث الخريطة عن شركة أو موقع إطلاق أو دولة، ويتبع الفئات المفعّلة. اضغط Ctrl/⌘ + K لفتح بحث الخريطة. إذا غاب عنصر، فتحقق من الفئات النشطة وعبارة البحث. عدم ظهور نتيجة لا يثبت وحده أن العنصر غير موجود في الواقع؛ فقد لا يكون مسجلاً في البيانات الحالية أو قد تخفيه المرشحات.\n\nيؤدي اختيار عنصر على الخريطة أو في القائمة إلى فتح ملفه. يغيّر التكبير والتحريك نطاق العرض فقط؛ والعدد بجوار الفئة ليس عدد النتائج الظاهرة.",
       guide_country_title: "ملف الدولة",
-      guide_country_body: "يغطي ملف الدولة الآن فئات الخريطة الأربع عشرة كلها: 12 مجالاً للشركات والجهات، إضافة إلى مواقع الإطلاق ومواقع الهبوط والاستعادة. لكل فئة تبويب مستقل وعدد السجلات المنسوبة إلى الدولة. ويحسب الإجمالي الكيانات الفريدة؛ لذلك قد تظهر الشركة متعددة الأدوار في عدة تبويبات، لكنها تُحسب مرة واحدة في الإجمالي.\n\nتلخص هذه الأرقام سجلات KEYBAN الحالية، ولا تمثل تعداداً كاملاً لقطاع الفضاء في الدولة ولا حصراً نهائياً للمنشآت العاملة. وقد تشمل سجلات قيد الإنشاء أو غير نشطة أو خاملة. ويعني الصفر أو الحقل الفارغ عدم وجود سجل منسوب حالياً إلى الدولة في مجموعة البيانات، ولا يثبت غيابه في الواقع.",
+      guide_country_body: "يغطي ملف الدولة الآن فئات الخريطة الخمس عشرة كلها: 13 مجالاً للشركات والجهات، إضافة إلى مواقع الإطلاق ومواقع الهبوط والاستعادة. لكل فئة تبويب مستقل وعدد السجلات المنسوبة إلى الدولة. ويحسب الإجمالي الكيانات الفريدة؛ لذلك قد تظهر الشركة متعددة الأدوار في عدة تبويبات، لكنها تُحسب مرة واحدة في الإجمالي.\n\nتلخص هذه الأرقام سجلات KEYBAN الحالية، ولا تمثل تعداداً كاملاً لقطاع الفضاء في الدولة ولا حصراً نهائياً للمنشآت العاملة. وقد تشمل سجلات قيد الإنشاء أو غير نشطة أو خاملة. ويعني الصفر أو الحقل الفارغ عدم وجود سجل منسوب حالياً إلى الدولة في مجموعة البيانات، ولا يثبت غيابه في الواقع.",
       guide_companies_title: "ملفات الشركات والمؤسسات",
-      guide_companies_body: "تختلف الملفات بحسب الدور: تعرض شركات الإطلاق الأسطول والسجل، وشركات الدفع المحركات والاختبارات، والوكالات البرامج والتاريخ، ومصنّعو الأقمار المنتجات والعملاء.\n\nتضم الفئات الثماني الجديدة المكوّنات والحمولات والخدمات الأرضية والخدمات المدارية والجامعات ومنشآت الاختبار والمحطات الأرضية ومراكز التحكم؛ ولكل مجال خمسة تبويبات متخصصة. راجع «دليل فئات الخريطة الأربع عشرة» لمعرفة وظيفة كل فئة وعناوين تبويباتها.\n\nتعدّد الأدوار لا يعني بالضرورة تكرار السجلات. والحقل الفارغ لا يعني عدم وجود المعلومة في الواقع؛ كما أن رابط الموقع أو مصدر الصورة لا يوثق كل ادعاء.",
+      guide_companies_body: "تختلف الملفات بحسب الدور: تعرض شركات الإطلاق الأسطول والسجل، وشركات الدفع المحركات والاختبارات، والوكالات البرامج والتاريخ، ومصنّعو الأقمار المنتجات والعملاء.\n\nتضم الفئات الثماني الجديدة المكوّنات والحمولات والخدمات الأرضية والخدمات المدارية والجامعات ومنشآت الاختبار والمحطات الأرضية ومراكز التحكم؛ ولكل مجال خمسة تبويبات متخصصة. راجع «دليل فئات الخريطة الخمس عشرة» لمعرفة وظيفة كل فئة وعناوين تبويباتها.\n\nتعدّد الأدوار لا يعني بالضرورة تكرار السجلات. والحقل الفارغ لا يعني عدم وجود المعلومة في الواقع؛ كما أن رابط الموقع أو مصدر الصورة لا يوثق كل ادعاء.",
       guide_site_title: "ملف موقع الإطلاق",
       guide_site_body: "يعرض تبويب نظرة عامة وإحصاءات الدولة والمشغّل وحالة الموقع وأول إطلاق ومنصات الإطلاق والصواريخ والإحداثيات والمؤشرات الجغرافية. يصف الارتفاع والمسافة عن خط الاستواء وسمت الإطلاق الموقع أو اتجاه الإطلاق. ويشير المدار المستهدف إلى مدار مدرج أو مقصود للموقع؛ ولا يضمن وصول كل مهمة إليه.\n\nيلخص إجمالي الإطلاقات وأعداد النجاح والإخفاق والرسم السنوي البيانات المسجلة. وقد يختلف الإجمالي المجمّع عن عدد الصفوف الظاهرة في سجل التاريخ في الصفحة نفسها. في تبويب سجل الإطلاقات يمثل كل صف إطلاقاً مسجلاً؛ ويعرض فتحه التفاصيل الفنية وتحليل ذلك الحدث. وتشير Success/Failed إلى نتيجة الإطلاق، لا إلى الحالة الحالية للموقع.\n\nيستخدم تبويب الإطلاقات القادمة قائمة محلية من The Space Devs، وتتم مزامنة بعض التواريخ والحالات مع Launch Library 2. وقد تتغير المواعيد؛ راجع تاريخ تحديث البيانات المحلية وحالة المزامنة في اللوحة نفسها. وإذا أفادت اللوحة بأن الموقع غير مشمول بالبيانات، فلا تفسر ذلك على أنه «لم يُعلن عن أي إطلاق».\n\nيعرض تبويب التحليل والبنية التحتية سياقاً جغرافياً وقائمة تحقق مسجلة للبنية التحتية. وهذه القائمة ليست رصداً مباشراً ولا تضمن الجاهزية التشغيلية للموقع اليوم.",
       guide_recovery_title: "ملف الهبوط والاستعادة",
@@ -434,7 +434,7 @@
   /* ================= map marker badges =================
      One family for all 14 layers: a small round badge (deep category colour, gold ring), a solid white
      pictogram and a gold detail. Artwork is a 32x40 teardrop anchored at its point. */
-  var C = { launch: "#007d91", propulsion: "#b4461b", satmaker: "#1556b0", components: "#34495f", payloads: "#6a2fa0", ground_services: "#006e5a", inspace_services: "#0b6c94", agency: "#8a5a00", university_space: "#2b3688", site: "#b3243b", recovery: "#2e6b2a", test_facility: "#8a3a1c", ground_station: "#9c2560", mission_control: "#12633f", siteOff: "#566173", siteWip: "#0b6c94", sitePlanned: "#8a5a00" };
+  var C = { launch: "#007d91", propulsion: "#b4461b", satmaker: "#1556b0", components: "#34495f", payloads: "#6a2fa0", ground_services: "#006e5a", inspace_services: "#0b6c94", agency: "#8a5a00", university_space: "#2b3688", site: "#b3243b", recovery: "#2e6b2a", test_facility: "#8a3a1c", ground_station: "#9c2560", mission_control: "#12633f", military: "#4a5a2a", siteOff: "#566173", siteWip: "#0b6c94", sitePlanned: "#8a5a00" };
   var BADGE_GOLD = "#ffc93c";
   // Teardrop: round head (glyph area) with a short point that sits exactly on the coordinates.
   var BADGE_DROP = "M16 39C13.6 35.6 1.6 26.4 1.6 15.5A14.4 14.4 0 1 1 30.4 15.5C30.4 26.4 18.4 35.6 16 39Z";
@@ -462,6 +462,8 @@
       '<path d="M1.500-7C1.500-11.500 3-14 4.500-15.500C6-14 7.500-11.500 7.500-7Z"/>'],
     recovery: ['<path d="M-3.200-15H3.200V5H-3.200ZM-7-12H-3.200V-8.500H-7ZM3.200-12H7V-8.500H3.200ZM-3.200-1L-11.500 9.500H-8.500L-3.200 4.500ZM3.200-1L11.500 9.500H8.500L3.200 4.500ZM-2 5.500H2L2.500 7.500H-2.500Z"/><path class="k" d="M-3.200-6H3.200V-4.500H-3.200Z"/><path d="M-1.300 8.500H1.300L0 11.500Z"/><ellipse class="s" cx="0" cy="12" rx="13.500" ry="3.200"/>',
       '<path d="M-2 8H2L0 12.500Z"/>'],
+    military: ['<path d="M0-14.500L11.500-10V-.500C11.500 7.500 6.500 12 0 15C-6.500 12-11.500 7.500-11.500-.500V-10Z"/><path class="k" d="M0-9L1.800-2.500L8.500 0L1.800 2.500L0 9L-1.800 2.500L-8.500 0L-1.800-2.500Z"/>',
+      '<circle cx="0" cy="0" r="2.300"/>'],
     test_facility: ['<path d="M-15 12H16V14.500H-15ZM-14-10H-6V12H-14ZM-6-5H-2V4H-6ZM-2-3H0V2H-2ZM0-3C2-3.500 4.500-5.500 6.500-6.500V5.500C4.500 4.500 2 2.500 0 2Z"/><path class="k" d="M-12-8L-8-4V-8ZM-12 1L-8-3V5ZM-12 10L-8 6V10Z"/><path d="M8-4.500C11-6 12.500-1.500 16.500-.500C12.500 .500 11 5 8 3.500L10-.500Z"/>',
       '<path d="M8-4.500C11-6 12.500-1.500 16.500-.500C12.500 .500 11 5 8 3.500L10-.500Z"/>'],
     ground_station: ['<path d="M-13.500-9C-14 5-3 14 10 8.500Z"/><path class="s" d="M-2.500 0L5-7.500M-12-7L5-7.500L8 8"/><circle cx="5.500" cy="-8" r="2.200"/><path d="M-5 8L1 10L4 14.500H-11L-8.500 12.500H-7Z"/><path class="s" d="M9.500-8A4.500 4.500 0 0 0 5.500-12.500M13.500-8A8.500 8.500 0 0 0 5.500-16"/>',
@@ -519,7 +521,7 @@
   var DEFAULT_MAP_FILTERS = {
     launch: true, propulsion: false, agency: true, satmaker: true, site: false, recovery: false,
     components: false, payloads: false, ground_services: false, inspace_services: false,
-    test_facility: false, ground_station: false, mission_control: false, university_space: false
+    test_facility: false, ground_station: false, mission_control: false, university_space: false, military: false
   };
   var LEGACY_FILTER_KEYS = ["launch", "propulsion", "agency", "satmaker", "site", "recovery"];
   function readMapFilters() {
@@ -616,7 +618,7 @@
     window.KEYBAN_MAP_FILTERS = filters;
     try { window.dispatchEvent(new CustomEvent("keyban:filters")); } catch (e) {}
   }
-  var COMPANY_CATEGORY_KEYS = ["launch", "propulsion", "agency", "satmaker", "components", "payloads", "ground_services", "inspace_services", "university_space", "test_facility", "ground_station", "mission_control"];
+  var COMPANY_CATEGORY_KEYS = ["launch", "propulsion", "agency", "satmaker", "components", "payloads", "ground_services", "inspace_services", "university_space", "test_facility", "ground_station", "mission_control", "military"];
   var COMPANY_CATEGORY_FILES = {
     launch: "data/companies_launch.json",
     propulsion: "data/companies_propulsion.json",
@@ -629,16 +631,17 @@
     university_space: "data/companies_university_space.json",
     test_facility: "data/companies_test_facility.json",
     ground_station: "data/companies_ground_station.json",
-    mission_control: "data/companies_mission_control.json"
+    mission_control: "data/companies_mission_control.json",
+    military: "data/companies_military.json"
   };
   // Category-slice rows; propulsion includes three explicit secondary memberships and one linked alias.
   // Counts represent reviewed records in ORBITA, not a worldwide census.
   var COMPANY_CATEGORY_COUNTS = { launch: 68, propulsion: 68, agency: 105, satmaker: 37,
     components: 17, payloads: 2, ground_services: 12, inspace_services: 4,
-    university_space: 5, test_facility: 4, ground_station: 39, mission_control: 15 };
+    university_space: 5, test_facility: 4, ground_station: 39, mission_control: 15, military: 66 };
   var COMPANY_CATEGORY_STATE = { launch: "idle", propulsion: "idle", agency: "idle", satmaker: "idle",
     components: "idle", payloads: "idle", ground_services: "idle", inspace_services: "idle",
-    university_space: "idle", test_facility: "idle", ground_station: "idle", mission_control: "idle" };
+    university_space: "idle", test_facility: "idle", ground_station: "idle", mission_control: "idle", military: "idle" };
   var COMPANY_CATEGORY_PROMISES = Object.create(null);
   // Fast-start map summaries: full dossiers are fetched only when a visitor opens
   // a company/country profile. Keep original JSON files and category slices intact.
@@ -667,10 +670,16 @@
     { k: "recovery", family: "infrastructure", legacy: true },
     { k: "test_facility", family: "infrastructure", short: { fa: "تأسیسات آزمون فضایی", en: "Space test facilities", ar: "منشآت الاختبار الفضائي" }, full: { fa: "مراکز و تأسیسات آزمون فضایی", en: "Space testing and qualification facilities", ar: "مراكز ومنشآت الاختبار والتأهيل الفضائي" } },
     { k: "ground_station", family: "infrastructure", short: { fa: "ایستگاه‌های زمینی", en: "Ground stations", ar: "المحطات الأرضية" }, full: { fa: "ایستگاه‌های زمینی ارتباط و ردیابی ماهواره", en: "Satellite communication and tracking ground stations", ar: "المحطات الأرضية لاتصالات الأقمار الصناعية وتتبعها" } },
-    { k: "mission_control", family: "infrastructure", short: { fa: "کنترل مأموریت", en: "Mission control", ar: "التحكم بالمهمات" }, full: { fa: "مراکز کنترل مأموریت و بهره‌برداری ماهواره", en: "Mission control and satellite operations centers", ar: "مراكز التحكم بالمهمات وتشغيل الأقمار الصناعية" } }
+    { k: "mission_control", family: "infrastructure", short: { fa: "کنترل مأموریت", en: "Mission control", ar: "التحكم بالمهمات" }, full: { fa: "مراکز کنترل مأموریت و بهره‌برداری ماهواره", en: "Mission control and satellite operations centers", ar: "مراكز التحكم بالمهمات وتشغيل الأقمار الصناعية" } },
+    { k: "military", family: "military", short: { fa: "سازمان‌های نظامی فضایی", en: "Military space", ar: "الفضاء العسكري" }, full: { fa: "نیروها، فرماندهی‌ها و یگان‌های نظامی فعال در فضا", en: "Space forces, commands and military space units", ar: "القوات والقيادات والوحدات العسكرية الفضائية" } }
   ];
   // User-facing category descriptions and five-tab names verified against current map and profile schemas.
   var GUIDE_CATEGORY_HELP = {
+  "military": {
+    "fa": { "about": "نیروها، فرماندهی‌ها و یگان‌های نظامی فعال در فضا، همراه با سامانه‌های شاخص و پایگاه‌ها.", "read": "ساختار، مأموریت‌ها، سامانه‌ها و خط زمانی را ببینید؛ هر عدد برچسب «علنی» یا «برآورد» دارد و برآوردها رسمی نیستند.", "tabs": ["نمای کلی", "ساختار و مأموریت", "سامانه‌ها", "پایگاه و تجارت", "خط زمانی"] },
+    "en": { "about": "Space forces, commands and military units active in space, with flagship systems and bases.", "read": "Read structure, missions, systems and the timeline; every figure is tagged official or estimate, and estimates are not official.", "tabs": ["Overview", "Structure & missions", "Systems", "Bases & industry", "Timeline"] },
+    "ar": { "about": "القوات والقيادات والوحدات العسكرية العاملة في الفضاء مع أنظمتها الرئيسية وقواعدها.", "read": "راجع الهيكل والمهام والأنظمة والجدول الزمني؛ كل رقم موسوم رسمي أو تقدير، والتقديرات ليست رسمية.", "tabs": ["نظرة عامة", "الهيكل والمهام", "الأنظمة", "القواعد والصناعة", "الجدول الزمني"] }
+  },
   "launch": {
     "fa": {
       "about": "شرکت‌های ارائه‌دهنده خدمات پرتاب و توسعه‌دهنده پرتابگر؛ این دسته خودِ پایگاه پرتاب نیست.",
@@ -1036,13 +1045,13 @@
     }
   }
 };
-  var LAYER_GROUPS = ["companies", "organizations", "research", "infrastructure"];
+  var LAYER_GROUPS = ["companies", "organizations", "research", "infrastructure", "military"];
   var LAYER_CATEGORIES_BY_KEY = Object.create(null);
   LAYER_CATEGORIES.forEach(function (entry) { LAYER_CATEGORIES_BY_KEY[entry.k] = entry; });
   var LAYER_COPY = {
-    fa: { title: "مدیریت لایه‌ها", active: "لایه فعال از ۱۴ لایه", search: "جست‌وجوی لایه", all: "همه", none: "هیچ‌کدام", reset: "پیش‌فرض", close: "بستن پنل", expand: "گسترش پنل", shrink: "کوچک‌کردن پنل", pending: "در انتظار داده", note: "هر هشت حوزه جدید دارای نمونه‌های مستند هستند؛ تعداد رکوردها به‌معنای پوشش جهانی نیست.", no_match: "لایه‌ای با این نام پیدا نشد", companies: "شرکت‌ها", organizations: "سازمان‌ها", research: "دانشگاه و پژوهش", infrastructure: "زیرساخت‌های زمینی", recorded: "رکورد ثبت‌شده" },
-    en: { title: "Map layers", active: "active of 14 layers", search: "Search layers", all: "All", none: "None", reset: "Defaults", close: "Close layers", expand: "Expand panel", shrink: "Reduce panel", pending: "Awaiting data", note: "All eight new categories have sourced pilots; record counts are not a worldwide census.", no_match: "No matching layer", companies: "Companies", organizations: "Organizations", research: "Universities & research", infrastructure: "Ground infrastructure", recorded: "registered records" },
-    ar: { title: "طبقات الخريطة", active: "طبقة نشطة من أصل ١٤", search: "البحث عن طبقة", all: "الكل", none: "لا شيء", reset: "الإعدادات الافتراضية", close: "إغلاق اللوحة", expand: "توسيع اللوحة", shrink: "تصغير اللوحة", pending: "بانتظار البيانات", note: "تضمّ الفئات الجديدة الثماني ملفات نموذجية موثّقة، ولا تمثل الأعداد حصراً عالمياً.", no_match: "لا توجد طبقة مطابقة", companies: "الشركات", organizations: "المنظمات", research: "الجامعات والبحث", infrastructure: "البنية التحتية الأرضية", recorded: "سجلات مسجلة" }
+    fa: { title: "مدیریت لایه‌ها", active: "لایه فعال از ۱۵ لایه", search: "جست‌وجوی لایه", all: "همه", none: "هیچ‌کدام", reset: "پیش‌فرض", close: "بستن پنل", expand: "گسترش پنل", shrink: "کوچک‌کردن پنل", pending: "در انتظار داده", note: "هر هشت حوزه جدید دارای نمونه‌های مستند هستند؛ تعداد رکوردها به‌معنای پوشش جهانی نیست.", no_match: "لایه‌ای با این نام پیدا نشد", companies: "شرکت‌ها", organizations: "سازمان‌ها", research: "دانشگاه و پژوهش", infrastructure: "زیرساخت‌های زمینی", military: "نظامی فضایی", recorded: "رکورد ثبت‌شده" },
+    en: { title: "Map layers", active: "active of 15 layers", search: "Search layers", all: "All", none: "None", reset: "Defaults", close: "Close layers", expand: "Expand panel", shrink: "Reduce panel", pending: "Awaiting data", note: "All eight new categories have sourced pilots; record counts are not a worldwide census.", no_match: "No matching layer", companies: "Companies", organizations: "Organizations", research: "Universities & research", infrastructure: "Ground infrastructure", military: "Military space", recorded: "registered records" },
+    ar: { title: "طبقات الخريطة", active: "طبقة نشطة من أصل ١٥", search: "البحث عن طبقة", all: "الكل", none: "لا شيء", reset: "الإعدادات الافتراضية", close: "إغلاق اللوحة", expand: "توسيع اللوحة", shrink: "تصغير اللوحة", pending: "بانتظار البيانات", note: "تضمّ الفئات الجديدة الثماني ملفات نموذجية موثّقة، ولا تمثل الأعداد حصراً عالمياً.", no_match: "لا توجد طبقة مطابقة", companies: "الشركات", organizations: "المنظمات", research: "الجامعات والبحث", infrastructure: "البنية التحتية الأرضية", military: "الفضاء العسكري", recorded: "سجلات مسجلة" }
   };
   function layerCopy(key) { return (LAYER_COPY[LANG] || LAYER_COPY.en)[key] || key; }
   function layerName(key, full) {
@@ -3995,7 +4004,7 @@
     components: "orbita-pin-components", payloads: "orbita-pin-payloads", ground_services: "orbita-pin-ground-services",
     inspace_services: "orbita-pin-inspace-services", university_space: "orbita-pin-university-space",
     test_facility: "orbita-pin-test-facility", ground_station: "orbita-pin-ground-station",
-    mission_control: "orbita-pin-mission-control"
+    mission_control: "orbita-pin-mission-control", military: "orbita-pin-military"
   };
 
   // Editorial ORBITA map monograms for the eleven sourced pilot identities.
@@ -5786,7 +5795,9 @@
     if (el) { el.classList.add("active"); try { el.scrollIntoView({ block: "nearest", inline: "center" }); } catch (e) {} }
 
     var target = null;
-    if (tabId === "prSupply") {
+    if (/^mil[0-4]$/.test(tabId)) {
+      target = $("#compTabMil" + tabId.slice(3));
+    } else if (tabId === "prSupply") {
       target = $("#compTabPrSupply");
     } else if (tabId === "prCompare") {
       target = $("#compTabPrCompare");
@@ -7393,6 +7404,7 @@
   }
   function renderCompanyDetailCore(p) {
     var o = p.o || p, h = "";
+    if ((p.cat === "military" || o.cat === "military") && window.KEYBAN_MIL && window.KEYBAN_MIL.render) return window.KEYBAN_MIL.render(o, LANG);
     if (LANG === "ar" && (p.cat === "agency" || p.kind === "agency" || o.cat === "agency")) return renderAgencyCompanyArabic(p);
     if (LANG === "ar" && (p.cat === "propulsion" || p.kind === "propulsion" || o.cat === "propulsion")) return renderPropulsionDetail(p);
     if (LANG === "ar" && (p.cat === "launch" || p.kind === "launch" || o.cat === "launch")) return renderLaunchCompanyArabic(p);
@@ -8106,7 +8118,8 @@
       { key: "recovery", kind: "recovery", icon: "🛬", color: "#2dd4bf" },
       { key: "test_facility", kind: "company", icon: "🧪", color: "#f97316" },
       { key: "ground_station", kind: "company", icon: "📡", color: "#14b8a6" },
-      { key: "mission_control", kind: "company", icon: "🎛️", color: "#64748b" }
+      { key: "mission_control", kind: "company", icon: "🎛️", color: "#64748b" },
+      { key: "military", kind: "company", icon: "🛡️", color: "#84a03a" }
     ];
     var companyCategoryKeys = categoryDefs.filter(function (d) { return d.kind === "company"; }).map(function (d) { return d.key; });
     var categoryItems = Object.create(null);
@@ -13079,6 +13092,11 @@
 
 
     // All new domain profiles share one evidenced, localized renderer; legacy dossiers stay unchanged.
+    if ((cat === "military" || (p.o && p.o.cat === "military")) && window.KEYBAN_MIL) {
+      $("#detailBody").innerHTML = applyCountrySpecificDisplay(window.KEYBAN_MIL.render(p.o || p, LANG), p.o || p);
+      $("#detail").classList.add("open"); $("#detail").scrollTop = 0;
+      return;
+    }
     if (p.o && p.o.orbita_verified_profile &&
         LAYER_CATEGORIES_BY_KEY[cat] && !LAYER_CATEGORIES_BY_KEY[cat].legacy &&
         p.o.orbita_verified_profile.profile_type === cat) {
