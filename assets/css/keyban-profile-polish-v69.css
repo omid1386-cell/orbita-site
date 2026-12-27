@@ -1,0 +1,35 @@
+/* KEYBAN v69: profile polish — timeline, sources, links, loading skeleton, unified dialog close buttons */
+#detailBody{--kb-teal:#2fd4c8;--kb-gold:#f2b83a;--kb-card:rgba(255,255,255,.045);--kb-line:rgba(120,200,215,.22)}
+html[data-theme="light"] #detailBody{--kb-teal:#00717f;--kb-gold:#a46a00;--kb-card:rgba(0,60,80,.045);--kb-line:rgba(0,90,110,.25)}
+/* links: no default browser blue */
+#detailBody a:not(.btn):not([class*="chip"]){color:var(--kb-teal);text-decoration:none;border-bottom:1px dotted color-mix(in srgb,var(--kb-teal) 55%,transparent)}
+#detailBody a:not(.btn):hover{color:var(--kb-gold);border-bottom-color:var(--kb-gold)}
+#detailBody .cell a{font-weight:600;word-break:break-all}
+/* ---------- timeline ---------- */
+.agp-tl{position:relative;font:400 14px/2 Vazirmatn,Tahoma,"Segoe UI",sans-serif;color:var(--text,#e8f1f5);margin:0 0 10px;padding:8px 14px 10px 14px;padding-inline-start:22px;border-radius:12px;background:var(--kb-card);border:1px solid var(--kb-line);border-inline-start:3px solid var(--kb-teal)}
+.agp-tl b{font-family:Vazirmatn,Tahoma,sans-serif!important}
+.agp-tl>b:first-child{display:inline-block;margin-inline-end:8px;padding:0 10px;border-radius:999px;background:color-mix(in srgb,var(--kb-gold) 18%,transparent);color:var(--kb-gold);font-weight:800;font-size:13.5px;line-height:1.9;letter-spacing:0;font-variant-numeric:tabular-nums}
+.agp-tl>b:nth-of-type(2){color:var(--text,#fff);font-weight:700;font-size:14.5px}
+.agp-tl .lp-first{color:var(--kb-gold);font-size:15px}
+.agp-tl .lp-cite{font-size:10px;vertical-align:super}
+.agp-tl .lp-cite a{display:inline-block;min-width:18px;text-align:center;margin-inline:1px;padding:0 4px;border:0;border-radius:9px;background:color-mix(in srgb,var(--kb-teal) 20%,transparent);color:var(--kb-teal);font-weight:700}
+@media (max-width:700px){.agp-tl{font-size:14px;padding-inline-end:12px}}
+/* ---------- sources ---------- */
+ol.agp-src{list-style:none;margin:0;padding:0;counter-reset:kbs;display:grid;gap:8px}
+ol.agp-src>li{counter-increment:kbs;position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;padding:10px 12px;padding-inline-start:46px;border-radius:12px;background:var(--kb-card);border:1px solid var(--kb-line);font:400 13px/1.7 Vazirmatn,Tahoma,sans-serif;transition:border-color .15s,transform .15s}
+ol.agp-src>li:hover{border-color:var(--kb-teal);transform:translateY(-1px)}
+ol.agp-src>li::before{content:counter(kbs);position:absolute;inset-inline-start:10px;top:10px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--kb-teal) 22%,transparent);color:var(--kb-teal);font:800 12px Vazirmatn,sans-serif}
+ol.agp-src>li>a{flex:1 1 100%;font-weight:700;font-size:13.5px;border-bottom:0!important;word-break:normal;overflow-wrap:anywhere}
+ol.agp-src>li>a::before{content:"↗";margin-inline-end:6px;color:var(--kb-gold);font-weight:800}
+ol.agp-src>li>em{font-style:normal;font-size:11.5px;font-weight:700;padding:1px 10px;border-radius:999px;background:color-mix(in srgb,var(--kb-gold) 16%,transparent);color:var(--kb-gold)}
+ol.agp-src>li>small{font-size:11.5px;color:var(--muted,#8fa3b0)}
+ol.agp-src>li>.kb69-host{font:500 11.5px ui-monospace,Menlo,Consolas,monospace;direction:ltr;color:var(--muted,#8fa3b0);padding:1px 8px;border-radius:999px;border:1px solid var(--kb-line)}
+/* ---------- loading skeleton ---------- */
+.kb69-skel{display:grid;gap:12px;padding:18px}
+.kb69-skel i{display:block;height:22px;border-radius:8px;background:linear-gradient(90deg,rgba(120,160,180,.10),rgba(120,200,215,.25),rgba(120,160,180,.10));background-size:200% 100%;animation:kb69s 1.1s linear infinite}
+.kb69-skel i:first-child{height:44px;width:70%}.kb69-skel i:nth-child(3){height:90px}
+@keyframes kb69s{to{background-position:-200% 0}}
+/* ---------- unified close (×) for the four research dialogs ---------- */
+#rsc-close,#rsis-close,#rsif-close,#rsrel-close{width:44px!important;height:44px!important;min-width:44px!important;padding:0!important;border-radius:50%!important;display:grid!important;place-items:center;font:400 28px/1 Arial,sans-serif!important;color:var(--text,#fff);background:color-mix(in srgb,#ff6b6b 16%,var(--panel,#13202d));border:1px solid color-mix(in srgb,#ff6b6b 45%,transparent);cursor:pointer;flex:0 0 44px}
+#rsc-close:hover,#rsis-close:hover,#rsif-close:hover,#rsrel-close:hover{background:#d64545;color:#fff}
+#rsc-close:focus-visible,#rsis-close:focus-visible,#rsif-close:focus-visible,#rsrel-close:focus-visible{outline:3px solid var(--kb-gold,#f2b83a);outline-offset:2px}

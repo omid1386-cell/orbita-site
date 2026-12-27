@@ -69,7 +69,7 @@ async function load(){
  return state.loading;
 }
 function language(){
- for(const [id,key] of Object.entries({'rsc-title':'title','rsc-intro':'intro','rsc-search-label':'search','rsc-kind-label':'type','rsc-selected-title':'selected','rsc-results-title':'results','rsc-compare':'compare','rsc-clear':'clear','rsc-close':'close','rsc-retry':'retry','rsc-disclaimer':'note'}))byId(id).textContent=t(key);
+ for(const [id,key] of Object.entries({'rsc-title':'title','rsc-intro':'intro','rsc-search-label':'search','rsc-kind-label':'type','rsc-selected-title':'selected','rsc-results-title':'results','rsc-compare':'compare','rsc-clear':'clear','rsc-retry':'retry','rsc-disclaimer':'note'}))byId(id).textContent=t(key);
  byId('rsc-search').placeholder=t('searchPH');byId('rsc-close').setAttribute('aria-label',t('close'));
  const select=byId('rsc-kind');select.replaceChildren();for(const k of ['all','company','site','recovery']){const o=el('option','',t(k));o.value=k;select.append(o);}select.value=state.kind;
  updatePicker();

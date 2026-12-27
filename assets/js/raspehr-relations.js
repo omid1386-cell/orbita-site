@@ -261,7 +261,8 @@
       card.appendChild(actions);list.appendChild(card);
     });
   }
-  function selectNode(id,restore=false){if(!state.nodeById.has(id))return;if(!restore&&state.selected&&state.selected!==id)state.history.push(state.selected);state.selected=id;renderNodeList();renderSelected();renderGraph();renderEdges();}
+  function ping(){try{doc.dispatchEvent(new Event('kbrel:update'));}catch(e){}}
+  function selectNode(id,restore=false){if(!state.nodeById.has(id))return;if(!restore&&state.selected&&state.selected!==id)state.history.push(state.selected);state.selected=id;renderNodeList();renderSelected();renderGraph();renderEdges();ping();}
   function renderFilteredState(){renderNodeList();renderSelected();renderGraph();renderEdges();}
   function applyNavLabel(){
     const label=trigger.querySelector('.rsrel-entry-label');
@@ -274,7 +275,7 @@
     if(!state.graph)return;
     setText('rsrel-title',t('title'));setText('rsrel-subtitle',t('subtitle'));setText('rsrel-search-placeholder',t('search'));
     const search=el('rsrel-search');if(search)search.placeholder=t('search');
-    setText('rsrel-footer-note',t('coverage'));renderSummary();renderKindOptions();renderRelationOptions();renderNodeList();renderSelected();renderGraph();renderEdges();
+    setText('rsrel-footer-note',t('coverage'));renderSummary();renderKindOptions();renderRelationOptions();renderNodeList();renderSelected();renderGraph();renderEdges();ping();
   }
   async function open(id){
     state.lastFocus=doc.activeElement;
@@ -299,6 +300,7 @@
     const svg=el('rsrel-graph-svg');let drag=null;svg.addEventListener('pointerdown',e=>{if(e.target.closest('.rsrel-svg-node2'))return;drag={x:e.clientX,y:e.clientY,px:state.panX||0,py:state.panY||0};svg.setPointerCapture(e.pointerId);});
     svg.addEventListener('pointermove',e=>{if(!drag)return;const k=960/svg.getBoundingClientRect().width;state.panX=drag.px+(e.clientX-drag.x)*k;state.panY=drag.py+(e.clientY-drag.y)*k;const v=svg.querySelector('.rsrel-svg-viewport');if(v)v.setAttribute('transform','translate('+(((1-state.zoom)*480)+state.panX)+' '+(((1-state.zoom)*260)+state.panY)+') scale('+state.zoom+')');});
     ['pointerup','pointercancel'].forEach(t2=>svg.addEventListener(t2,()=>{drag=null;}));})();
+  global.KEYBAN_REL={state,selectNode,nodeName,nodeKind,categoryName,relationName,scopeName,currentEdges,nodeDegree,openDossier,openMission,lang,t,norm,clean,open,close};
   applyNavLabel();
   trigger.addEventListener('click',()=>open(''));
   el('rsrel-close').addEventListener('click',close);

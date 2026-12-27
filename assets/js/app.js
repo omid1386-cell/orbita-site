@@ -7840,6 +7840,17 @@
   }
 
   /* ================= COUNTRY PROFILE SYSTEM ================= */
+  // v69: loading placeholder + load-with-timeout so a profile is painted exactly once, already complete.
+  function keybanLoadingProfile(body, panel) {
+    panel.classList.add("open");
+    body.innerHTML = '<div class="kb69-skel" role="status" aria-busy="true"><i></i><i></i><i></i><i></i></div>';
+  }
+  function keybanRaceLoad(category) {
+    var t = new Promise(function (res) { setTimeout(res, 2500); });
+    var l = Promise.resolve().then(function () { return loadCompanyCategory(category); }).catch(function () { return false; });
+    return Promise.race([l, t]);
+  }
+  setTimeout(function () { ["launch", "propulsion", "agency"].forEach(function (c) { try { loadCompanyCategory(c, true); } catch (e) {} }); }, 1500);
   window.openDetailById = function(id, kind) {
     if (!id || typeof DATA === "undefined") return;
     var row = kind === 'site' ? (DATA.sites || []).find(function(x) { return x.id === id; }) :
@@ -13067,18 +13078,17 @@
       return;
     }
     if (cat === "propulsion" || (p.o && p.o.cat === "propulsion")) {
-      var propulsionBody = $("#detailBody"), propulsionPanel = $("#detail"), propulsionTab = "";
-      propulsionBody.innerHTML = applyCountrySpecificDisplay(renderPropulsionDetail(p), p.o || p);
-      propulsionPanel.classList.add("open");
+      var propulsionBody = $("#detailBody"), propulsionPanel = $("#detail");
+      var renderPropulsionOnce = function () {
+        if (detailToken !== openDetail._renderToken) return;
+        propulsionBody.innerHTML = applyCountrySpecificDisplay(renderPropulsionDetail(p), p.o || p);
+        propulsionPanel.classList.add("open"); propulsionPanel.scrollTop = 0;
+      };
       if (COMPANY_CATEGORY_STATE.launch !== "ready") {
-        propulsionTab = activeDetailTabId(propulsionBody);
-        loadCompanyCategory("launch").then(function (ok) {
-          if (!ok || detailToken !== openDetail._renderToken || !propulsionPanel.classList.contains("open")) return;
-          var selectedTab = activeDetailTabId(propulsionBody) || propulsionTab;
-          propulsionBody.innerHTML = applyCountrySpecificDisplay(renderPropulsionDetail(p), p.o || p);
-          restoreDetailTab(propulsionBody, selectedTab);
-        });
-      }
+        // v69: wait for the linked category BEFORE the first paint, so the profile appears once (no old->new swap).
+        keybanLoadingProfile(propulsionBody, propulsionPanel);
+        keybanRaceLoad("launch").then(renderPropulsionOnce);
+      } else renderPropulsionOnce();
       return;
     }
     if (cat === "site" || kind === "site") {
@@ -13092,18 +13102,16 @@
       return;
     }
     if (cat === "agency" || cat === "launch" || kind === "company" || kind === "launch") {
-      var launchBody = $("#detailBody"), launchPanel = $("#detail"), launchTab = "";
-      launchBody.innerHTML = applyCountrySpecificDisplay(renderCompanyDetail(p), p.o || p);
-      launchPanel.classList.add("open");
+      var launchBody = $("#detailBody"), launchPanel = $("#detail");
+      var renderLaunchOnce = function () {
+        if (detailToken !== openDetail._renderToken) return;
+        launchBody.innerHTML = applyCountrySpecificDisplay(renderCompanyDetail(p), p.o || p);
+        launchPanel.classList.add("open"); launchPanel.scrollTop = 0;
+      };
       if ((cat === "launch" || (p.o && p.o.cat === "launch")) && COMPANY_CATEGORY_STATE.propulsion !== "ready") {
-        launchTab = activeDetailTabId(launchBody);
-        loadCompanyCategory("propulsion").then(function (ok) {
-          if (!ok || detailToken !== openDetail._renderToken || !launchPanel.classList.contains("open")) return;
-          var selectedTab = activeDetailTabId(launchBody) || launchTab;
-          launchBody.innerHTML = applyCountrySpecificDisplay(renderCompanyDetail(p), p.o || p);
-          restoreDetailTab(launchBody, selectedTab);
-        });
-      }
+        keybanLoadingProfile(launchBody, launchPanel);
+        keybanRaceLoad("propulsion").then(renderLaunchOnce);
+      } else renderLaunchOnce();
       return;
     }
     if (p.cat === "propulsion") {

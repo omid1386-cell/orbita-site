@@ -95,7 +95,7 @@
     s = head(T3("خط زمانی", "Timeline", "الخط الزمني"), "timeline");
     var tlh = (pr.timeline || []).slice().sort(function (a, b) { return (a.year * 100 + (a.month || 0)) - (b.year * 100 + (b.month || 0)); }).map(function (e) {
       var d = fd(e.year) + (e.month ? "/" + fd(e.month) : "");
-      return '<div class="agp-tl"><b><bdi>' + esc(d) + "</bdi></b> " + (e.first ? '<span class="lp-first">★</span> ' : "") + "<b>" + esc(pick(e.title)) + "</b> — " + tx(pick(e.desc)) + cite(e.src) + "</div>";
+      return '<div class="agp-tl"><b><bdi>' + esc(d) + "</bdi></b> " + (e.first ? '<span class="lp-first">★</span> ' : "") + "<b>" + esc(pick(e.title)) + "</b>" + (function () { var dd = String(pick(e.desc) || "").trim(); return dd && dd !== "—" && dd !== "-" ? " — " + tx(dd) : ""; })() + cite(e.src) + "</div>";
     }).join("");
     s += tlh || '<p class="lp-na">' + esc(unk) + "</p>";
     P.push([T3("تاریخچه", "History", "التاريخ"), s]);

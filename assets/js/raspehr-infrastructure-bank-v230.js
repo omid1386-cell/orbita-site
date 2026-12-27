@@ -48,7 +48,7 @@
     }).finally(()=>state.promise=null);return state.promise;
   }
   function resetTranslations(){
-    const pairs={'rsif-title':'title','rsif-subtitle':'subtitle','rsif-type-label':'type','rsif-country-label':'country','rsif-rel-label':'relationLabel','rsif-audit-label':'auditLabel','rsif-list-label':'list','rsif-detail-label':'detail','rsif-coverage-note':'caution','rsif-more':'more','rsif-close':'close'};
+    const pairs={'rsif-title':'title','rsif-subtitle':'subtitle','rsif-type-label':'type','rsif-country-label':'country','rsif-rel-label':'relationLabel','rsif-audit-label':'auditLabel','rsif-list-label':'list','rsif-detail-label':'detail','rsif-coverage-note':'caution','rsif-more':'more'};
     Object.entries(pairs).forEach(([id,key])=>{const n=$(id);if(n)n.textContent=t(key);});
     $('rsif-search').placeholder=t('search');$('rsif-search').setAttribute('aria-label',t('search'));
     const currentType=state.type;clear($('rsif-type'));
