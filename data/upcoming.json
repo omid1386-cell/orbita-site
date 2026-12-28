@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27",
- "window_end": "2027-03-27",
+ "updated": "2026-12-28",
+ "window_end": "2027-03-28",
  "sites_covered": [
   "ccsfs",
   "vandenberg",
@@ -69,34 +69,6 @@
  ],
  "note_fa": "داده‌ها از فهرست رسمی The Space Devs گردآوری و به دست انسان دوزبانه شده‌اند. هم‌زمانی زندهٔ تاریخ‌ها در خود برنامه انجام می‌شود.",
  "launches": [
-  {
-   "site": "mahia",
-   "ll2_id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "net": "2026-12-27T12:15:00Z",
-   "date_label_fa": "2026-12-27",
-   "date_label_en": "2026-12-27",
-   "precision": "day",
-   "precision_fa": "روز و ساعت مشخص",
-   "precision_en": "Confirmed date & time",
-   "time_fa": "ساعت 12:15 به وقت جهانی",
-   "time_en": "12:15 UTC",
-   "rocket_fa": "الکترون",
-   "rocket_en": "Electron",
-   "payload_fa": "بلک‌اسکای نسل ۳ شمارهٔ 7",
-   "payload_en": "BlackSky Gen-3 7",
-   "mtype_fa": "سنجش از دور و علوم زمین",
-   "mtype_en": "Earth Science",
-   "orbit_fa": "مدار پایین زمین (LEO)",
-   "orbit_en": "Low Earth Orbit",
-   "customer_fa": "بلک‌اسکای",
-   "customer_en": "BlackSky",
-   "desc_fa": "الکترون ماهوارهٔ نسل سوم شمارهٔ 7 بلک‌اسکای را به مدار می‌برد. تصویربرداری تجاری با وضوح حدود ۳۵ سانتی‌متر هدف این نسل است.",
-   "desc_en": "BlackSky Gen-3 satellite 7 launches on Electron, targeting ~35 cm commercial imaging.",
-   "calendar_url": "https://rocketlabcorp.com/",
-   "stream_url": "https://www.youtube.com/@RocketLabUSA",
-   "status": "Go",
-   "status_fa": "تأیید شده"
-  },
   {
    "site": "kourou",
    "ll2_id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
