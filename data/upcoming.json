@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28",
- "window_end": "2027-03-28",
+ "updated": "2026-12-29",
+ "window_end": "2027-03-29",
  "sites_covered": [
   "ccsfs",
   "vandenberg",
@@ -69,34 +69,6 @@
  ],
  "note_fa": "داده‌ها از فهرست رسمی The Space Devs گردآوری و به دست انسان دوزبانه شده‌اند. هم‌زمانی زندهٔ تاریخ‌ها در خود برنامه انجام می‌شود.",
  "launches": [
-  {
-   "site": "kourou",
-   "ll2_id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-   "net": "2026-12-28T09:44:25Z",
-   "date_label_fa": "2026-12-28",
-   "date_label_en": "2026-12-28",
-   "precision": "day",
-   "precision_fa": "روز و ساعت مشخص",
-   "precision_en": "Confirmed date & time",
-   "time_fa": "ساعت 09:44 به وقت جهانی",
-   "time_en": "09:44 UTC",
-   "rocket_fa": "وگا-سی",
-   "rocket_en": "Vega-C",
-   "payload_fa": "ایریده، دستهٔ ۱",
-   "payload_en": "IRIDE 1",
-   "mtype_fa": "سنجش از دور و علوم زمین",
-   "mtype_en": "Earth Science",
-   "orbit_fa": "مدار خورشیدآهنگ (SSO)",
-   "orbit_en": "Sun-Synchronous Orbit",
-   "customer_fa": "دولت ایتالیا / ایسا",
-   "customer_en": "Italian Government / ESA",
-   "desc_fa": "دستهٔ نخست منظومهٔ ایتالیایی ایریده برای پایش زمین. ترکیب سنجنده‌های راداری و اپتیکی با پشتیبانی ایسا و دولت ایتالیا.",
-   "desc_en": "First batch of Italy’s IRIDE Earth-observation constellation, mixing radar and optical sensors.",
-   "calendar_url": "https://www.avio.com/vega",
-   "stream_url": "",
-   "status": "Go",
-   "status_fa": "تأیید شده"
-  },
   {
    "site": "vandenberg",
    "ll2_id": "0825dab9-0f0f-4855-818e-3e88038d5799",
