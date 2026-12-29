@@ -72,7 +72,7 @@
   {
    "site": "vandenberg",
    "ll2_id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-   "net": "2026-12-30T01:20:00Z",
+   "net": "2026-12-30T01:28:11Z",
    "rocket_fa": "فالکون ۹ بلاک ۵",
    "rocket_en": "Falcon 9 Block 5",
    "payload_fa": "USSF-494",
@@ -94,8 +94,8 @@
    "precision_en": "Confirmed date & time",
    "date_label_fa": "2026-12-30",
    "date_label_en": "2026-12-30",
-   "time_fa": "ساعت 01:20 به وقت جهانی",
-   "time_en": "01:20 UTC"
+   "time_fa": "ساعت 01:28 به وقت جهانی",
+   "time_en": "01:28 UTC"
   },
   {
    "site": "jiuquan",
