@@ -3,17 +3,17 @@
   "source": "Launch Library 2 (The Space Devs), v2.3.0",
   "scope": "all_upcoming_launches_reported_by_source",
   "coverage_status": "complete_from_source_at_fetch_time",
-  "updated_utc": "2026-12-28T14:35:25Z",
-  "window_start_utc": "2026-12-28T14:35:25Z",
-  "window_end_utc_exclusive": "2027-04-27T14:35:25Z",
+  "updated_utc": "2026-12-29T03:47:05Z",
+  "window_start_utc": "2026-12-29T03:47:05Z",
+  "window_end_utc_exclusive": "2027-04-28T03:47:05Z",
   "horizon_days": 120,
-  "count": 42,
+  "count": 41,
   "pages_fetched": 1,
   "country_quality": {
-    "operator_covered": 41,
-    "operator_with_id": 42,
-    "site_covered": 42,
-    "site_with_pad_id": 42
+    "operator_covered": 40,
+    "operator_with_id": 41,
+    "site_covered": 41,
+    "site_with_pad_id": 41
   },
   "launches": [
     {
@@ -497,7 +497,7 @@
       "location_id": 12,
       "location_name": "Cape Canaveral SFS, FL, USA",
       "launch_country_code": "USA",
-      "last_updated": "2026-08-13T20:57:20Z"
+      "last_updated": "2026-12-28T21:02:15Z"
     },
     {
       "ll2_id": "0c69c87a-a253-4cdd-b83f-f434ff0f666b",
@@ -603,27 +603,6 @@
       "location_name": "Cape Canaveral SFS, FL, USA",
       "launch_country_code": "USA",
       "last_updated": "2026-01-20T20:07:01Z"
-    },
-    {
-      "ll2_id": "526b4a0f-f0c9-4a20-9066-e9fc8c79307b",
-      "event_kind": "launch",
-      "net": "2027-03-31T00:00:00Z",
-      "net_precision": "Month",
-      "status": "TBD",
-      "status_name": "To Be Determined",
-      "launch_name": "Ariane 62 Block 2 | PLATO",
-      "rocket_name": "Ariane 62 Block 2",
-      "mission_name": "PLATO",
-      "mission_type": "Astrophysics",
-      "operator_id": 115,
-      "operator_name": "Arianespace",
-      "operator_country_code": "FRA",
-      "pad_id": 67,
-      "pad_name": "Ariane Launch Area 4",
-      "location_id": 13,
-      "location_name": "Guiana Space Centre, French Guiana",
-      "launch_country_code": "GUF",
-      "last_updated": "2026-07-05T00:16:08Z"
     },
     {
       "ll2_id": "90232cff-15ff-4755-8a56-4ed544767665",
