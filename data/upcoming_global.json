@@ -3,9 +3,9 @@
   "source": "Launch Library 2 (The Space Devs), v2.3.0",
   "scope": "all_upcoming_launches_reported_by_source",
   "coverage_status": "complete_from_source_at_fetch_time",
-  "updated_utc": "2026-12-31T13:17:18Z",
-  "window_start_utc": "2026-12-31T13:17:18Z",
-  "window_end_utc_exclusive": "2027-04-30T13:17:18Z",
+  "updated_utc": "2026-12-31T20:37:09Z",
+  "window_start_utc": "2026-12-31T20:37:09Z",
+  "window_end_utc_exclusive": "2027-04-30T20:37:09Z",
   "horizon_days": 120,
   "count": 47,
   "pages_fetched": 1,
@@ -19,10 +19,10 @@
     {
       "ll2_id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
       "event_kind": "launch",
-      "net": "2027-01-07T23:49:00Z",
+      "net": "2027-01-07T23:59:00Z",
       "net_precision": "Minute",
-      "status": "TBC",
-      "status_name": "To Be Confirmed",
+      "status": "Go",
+      "status_name": "Go for Launch",
       "launch_name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
       "rocket_name": "Falcon 9 Block 5",
       "mission_name": "Amazon Leo (LF-05)",
@@ -35,7 +35,7 @@
       "location_id": 12,
       "location_name": "Cape Canaveral SFS, FL, USA",
       "launch_country_code": "USA",
-      "last_updated": "2026-12-30T15:24:03Z"
+      "last_updated": "2026-12-31T18:03:25Z"
     },
     {
       "ll2_id": "0825dab9-0f0f-4855-818e-3e88038d5799",
