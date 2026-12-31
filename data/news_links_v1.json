@@ -1,11 +1,38 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-31T01:55:21Z",
-  "last_successful_fetch_utc": "2026-12-31T01:55:21Z",
+  "generated_at_utc": "2026-12-31T11:29:52Z",
+  "last_successful_fetch_utc": "2026-12-31T11:29:52Z",
   "sources_active": 1,
   "sources_succeeded": 1,
   "source_errors": [],
   "articles": [
+    {
+      "id": "news:c6659f9ec523b58c82e9",
+      "title": "آمریکا راهبرد مقابله نظامی با تهدیدهای فضایی را اعلام کرد",
+      "url": "https://espash.ir/news/202986/%d8%b1%d8%a7%d9%87%d8%a8%d8%b1%d8%af-%d9%85%d9%82%d8%a7%d8%a8%d9%84%d9%87-%d9%86%d8%b8%d8%a7%d9%85%db%8c-%d8%a8%d8%a7-%d8%aa%d9%87%d8%af%db%8c%d8%af%d9%87%d8%a7%db%8c-%d9%81%d8%b6%d8%a7%db%8c%db%8c",
+      "published_utc": "2026-12-31T11:12:07Z",
+      "summary": "کاخ سفید در راهبرد جدید امنیت فضایی آمریکا اعلام کرد که واشینگتن آماده است تهدیدهای علیه ماهواره‌ها و سامانه‌های فضایی خود و متحدانش را با عملیات تهاجمی و حتی استفاده...",
+      "source_id": "espash",
+      "source_name": "اسپاش"
+    },
+    {
+      "id": "news:e71521fb2ae140e7a999",
+      "title": "طرح بلندپروازانه ایلان ماسک برای رساندن استارلینک به ماه",
+      "url": "https://espash.ir/news/202968/%d8%b1%d8%b3%d8%a7%d9%86%d8%af%d9%86-%d8%a7%d8%b3%d8%aa%d8%a7%d8%b1%d9%84%db%8c%d9%86%da%a9-%d8%a8%d9%87-%d9%85%d8%a7%d9%87",
+      "published_utc": "2026-12-31T10:35:48Z",
+      "summary": "شرکت آمریکایی اسپیس‌ایکس در ۷ دی ۱۴۰۵، با ارائه درخواستی به کمیسیون ارتباطات فدرال آمریکا، از طرح ایجاد منظومه‌ای متشکل از ۶۰۵ ماهواره برای تامین ارتباطات پرسرعت در سطح ماه...",
+      "source_id": "espash",
+      "source_name": "اسپاش"
+    },
+    {
+      "id": "news:f807971119405881521c",
+      "title": "کسری بودجه، یکی از عوامل عقب ماندگی صنعت فضایی",
+      "url": "https://espash.ir/news/202955/%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%b9%d9%82%d8%a8-%d9%85%d8%a7%d9%86%d8%af%da%af%db%8c-%d8%b5%d9%86%d8%b9%d8%aa-%d9%81%d8%b6%d8%a7%db%8c%db%8c",
+      "published_utc": "2026-12-31T08:30:31Z",
+      "summary": "عضو شورای عالی فضایی و رئیس اسبق پژوهشگاه فضایی ایران، عدم تحقق بودجه پیش‌بینی‌شده برای برنامه فضایی کشور را یکی از مهم‌ترین عوامل عقب‌ماندگی صنعت فضایی از اهداف تعیین‌شده در...",
+      "source_id": "espash",
+      "source_name": "اسپاش"
+    },
     {
       "id": "news:dcfce1ada4ba07a7704f",
       "title": "آمریکا قابلیت‌های فضایی نظامی خود را در آلمان آزمایش کرد",
@@ -631,6 +658,12 @@
       "entity_key": "mission:mission:nahid2",
       "status": "suggested",
       "match_text": "ناهید ۲"
+    },
+    {
+      "article_id": "news:e71521fb2ae140e7a999",
+      "entity_key": "mission:mission:starlink",
+      "status": "suggested",
+      "match_text": "استارلینک"
     }
   ]
 }
