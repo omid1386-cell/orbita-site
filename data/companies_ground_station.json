@@ -323,7 +323,8 @@
     "linked_entities": [
       "esa",
       "esa-esoc"
-    ]
+    ],
+    "founded": 2005
   },
   {
     "id": "orbita-ksat-svalbard",
@@ -770,7 +771,8 @@
         "Check mission-by-mission flight heritage and distinguish proposals from achieved missions",
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
-    }
+    },
+    "founded": 1997
   },
   {
     "id": "orbita-ksat-trollsat",
@@ -1263,7 +1265,8 @@
         "Check mission-by-mission flight heritage and distinguish proposals from achieved missions",
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
-    }
+    },
+    "founded": 2007
   },
   {
     "id": "orbita-ssc-kiruna",
@@ -1683,7 +1686,8 @@
         "Check mission-by-mission flight heritage and distinguish proposals from achieved missions",
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
-    }
+    },
+    "founded": 1966
   },
   {
     "id": "orbita-ssc-santiago",
@@ -4051,7 +4055,8 @@
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
     },
-    "coordinate_reference": "published_ESTRACK_antenna_location_not_facility_boundary"
+    "coordinate_reference": "published_ESTRACK_antenna_location_not_facility_boundary",
+    "founded": 2003
   },
   {
     "id": "orbita-esa-malargue",
@@ -4515,7 +4520,8 @@
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
     },
-    "coordinate_reference": "published_ESTRACK_antenna_location_not_facility_boundary"
+    "coordinate_reference": "published_ESTRACK_antenna_location_not_facility_boundary",
+    "founded": 2012
   },
   {
     "id": "orbita-esa-kiruna",
@@ -5407,7 +5413,8 @@
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
     },
-    "coordinate_reference": "published_ESTRACK_antenna_location_not_facility_boundary"
+    "coordinate_reference": "published_ESTRACK_antenna_location_not_facility_boundary",
+    "founded": 2008
   },
   {
     "id": "orbita-nasa-goldstone",
@@ -5884,7 +5891,8 @@
         "Check mission-by-mission flight heritage and distinguish proposals from achieved missions",
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
-    }
+    },
+    "founded": 1958
   },
   {
     "id": "orbita-nasa-madrid",
@@ -6352,7 +6360,8 @@
         "Check mission-by-mission flight heritage and distinguish proposals from achieved missions",
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
-    }
+    },
+    "founded": 1964
   },
   {
     "id": "orbita-nasa-canberra",
@@ -6843,7 +6852,8 @@
         "Check mission-by-mission flight heritage and distinguish proposals from achieved missions",
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
-    }
+    },
+    "founded": 1965
   },
   {
     "id": "raspehr-0131-noaa-fairbanks-command-and-data-acq",
@@ -7177,7 +7187,8 @@
       "language_parity": "FA_EN_AR_SECTION_DETAIL",
       "geo_precision": "official_published_13m_antenna_1A_not_station_centre",
       "logo_status": "typographic_name_only"
-    }
+    },
+    "founded": 1962
   },
   {
     "id": "raspehr-gs-esa-kourou",
@@ -7451,7 +7462,8 @@
       "esa"
     ],
     "logo": "assets/img/logos/esa.png",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "founded": 1992
   },
   {
     "id": "raspehr-gs-esa-redu",
@@ -7725,7 +7737,8 @@
       "esa"
     ],
     "logo": "assets/img/logos/esa.png",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "founded": 1967
   },
   {
     "id": "raspehr-gs-jaxa-katsuura",
@@ -8001,7 +8014,8 @@
       "jaxa"
     ],
     "logo": "assets/img/logos/jaxa.png",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "founded": 1968
   },
   {
     "id": "raspehr-gs-jaxa-usuda",
@@ -8277,7 +8291,8 @@
       "jaxa"
     ],
     "logo": "assets/img/logos/jaxa.png",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "founded": 1984
   },
   {
     "id": "raspehr-gs-jaxa-misasa",
@@ -8553,7 +8568,8 @@
       "jaxa"
     ],
     "logo": "assets/img/logos/jaxa.png",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "founded": 2015
   },
   {
     "id": "raspehr-gs-jaxa-okinawa",
@@ -8857,7 +8873,8 @@
       "jaxa"
     ],
     "logo": "assets/img/logos/jaxa.png",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "founded": 1968
   },
   {
     "id": "raspehr-gs-inpe-cuiaba",
@@ -9150,7 +9167,8 @@
       "ar": "الإحداثيات الرسمية منشورة بدقة دقيقة قوسية؛ وتمثل النقطة مرجع الموقع."
     },
     "logo": "assets/img/orbita-logo/raspehr-gs-inpe-cuiaba-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "founded": 1991
   },
   {
     "id": "raspehr-gs-inpe-alcantara",
@@ -9450,7 +9468,8 @@
     },
     "related_site_id": "alcantara",
     "logo": "assets/img/orbita-logo/raspehr-gs-inpe-alcantara-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "founded": 1991
   },
   {
     "id": "raspehr-gs-sansa-hartebeesthoek",
@@ -9764,7 +9783,8 @@
       "sansa"
     ],
     "logo": "assets/img/logos/sansa.png",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "founded": 1960
   },
   {
     "id": "raspehr-gs-ssc-clewiston",
@@ -11250,7 +11270,8 @@
       "kari"
     ],
     "logo": "assets/img/logos/kari.png",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "founded": 2022
   },
   {
     "id": "raspehr-gs-nasa-asf-fairbanks",
@@ -11879,7 +11900,8 @@
       "ar": "ينشر الدليل الفني لناسا إحداثيات هوائي AS4؛ وهو منفصل عن الموقع الرئيسي لـASF."
     },
     "logo": "assets/img/orbita-logo/raspehr-gs-nasa-asf-richardson-as4-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "founded": 2022
   },
   {
     "id": "raspehr-gs-nasa-kennedy-uplink",
@@ -13748,7 +13770,8 @@
       "ar": "الإحداثيات مركز هندسي تقريبي لمجموعة الهوائيات التي نشرتها NOAA، ولا تمثل هوائياً منفرداً."
     },
     "logo": "assets/img/orbita-logo/raspehr-gs-noaa-wcdas-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "founded": 1965
   },
   {
     "id": "raspehr-gs-noaa-utqiagvik",

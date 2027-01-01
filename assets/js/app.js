@@ -638,7 +638,7 @@
   // Counts represent reviewed records in ORBITA, not a worldwide census.
   var COMPANY_CATEGORY_COUNTS = { launch: 68, propulsion: 68, agency: 105, satmaker: 37,
     components: 17, payloads: 2, ground_services: 12, inspace_services: 4,
-    university_space: 5, test_facility: 4, ground_station: 39, mission_control: 15, military: 66 };
+    university_space: 5, test_facility: 4, ground_station: 39, mission_control: 15, military: 57 };
   var COMPANY_CATEGORY_STATE = { launch: "idle", propulsion: "idle", agency: "idle", satmaker: "idle",
     components: "idle", payloads: "idle", ground_services: "idle", inspace_services: "idle",
     university_space: "idle", test_facility: "idle", ground_station: "idle", mission_control: "idle", military: "idle" };
@@ -5581,7 +5581,7 @@
     var now = Date.now();
     var rank = { day: 0, month: 1, quarter: 2, tbd: 3 };
     return (UPC.data.launches || [])
-      .filter(function (l) { return l.site === siteId; })
+      .filter(function (l) { return canonSite(l.site) === canonSite(siteId); })
       .map(function (l) { return { l: l, eff: upcEffective(l) }; })
       .filter(function (p) { return (new Date(p.eff.net)).getTime() > now - 2 * 3600 * 1000; })
       .sort(function (a, b) {
@@ -7869,6 +7869,7 @@
   setTimeout(function () { ["launch", "propulsion", "agency"].forEach(function (c) { try { loadCompanyCategory(c, true); } catch (e) {} }); }, 1500);
   window.openDetailById = function(id, kind) {
     if (!id || typeof DATA === "undefined") return;
+    if (kind === 'site' && window.keybanCanonSite) id = window.keybanCanonSite(id);
     var row = kind === 'site' ? (DATA.sites || []).find(function(x) { return x.id === id; }) :
       (kind === 'recovery' ? (DATA.recoveries || []).find(function(x) { return x.id === id; }) :
       (DATA.companies || []).find(function(x) { return x.id === id; }));
@@ -7885,6 +7886,7 @@
     var requestToken = openDetail._renderToken;
     ensureMapCategoryLoaded(kind).then(function(ok) {
       if (!ok || requestToken !== openDetail._renderToken) return;
+      if (kind === 'military' && window.KEYBAN_MIL_BASE_BY_ID[id]) { window.openDetailById(window.KEYBAN_MIL_BASE_BY_ID[id], 'site'); return; }
       var records = kind === 'site' ? DATA.sites : kind === 'recovery' ? DATA.recoveries : DATA.companies;
       var full = (records || []).find(function(x) { return x.id === id; });
       if (full) {
@@ -13794,6 +13796,18 @@
     COMPANY_MAP_SUMMARY_PROMISES[category] = request;
     return request;
   }
+  // v73: a military base that sits on a launch site is shown INSIDE that launch site's profile (tab + "military" label), not as a second pin.
+  window.KEYBAN_MIL_BASE_BY_SITE = window.KEYBAN_MIL_BASE_BY_SITE || {};
+  window.KEYBAN_MIL_BASE_BY_ID = window.KEYBAN_MIL_BASE_BY_ID || {};
+  function splitMilitaryBases(rows) {
+    return rows.filter(function (r) {
+      if (r && r.mil_kind === "base" && r.site_id) {
+        window.KEYBAN_MIL_BASE_BY_SITE[r.site_id] = r; window.KEYBAN_MIL_BASE_BY_ID[r.id] = r.site_id;
+        return false;
+      }
+      return true;
+    });
+  }
   function loadCompanyCategory(category, lowPriority) {
     if (!COMPANY_CATEGORY_FILES[category]) return Promise.resolve(false);
     // 'ready' might refer to the map summary; opening details must still fetch
@@ -13810,6 +13824,7 @@
       .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
       .then(function (rows) {
         if (!Array.isArray(rows)) throw new Error("Invalid company category data");
+        if (category === "military") rows = splitMilitaryBases(rows);
         mergeCompanyCategoryRows(rows, category);
         COMPANY_CATEGORY_FULL_READY[category] = true;
         COMPANY_CATEGORY_STATE[category] = "ready";
@@ -13848,8 +13863,20 @@
             data.companies.length < 300 || data.sites.length < 70 || data.recoveries.length < 15) {
           throw new Error('Invalid country fast-index');
         }
+        data.sites = data.sites.filter(function (x) { return !SITE_MERGED[x.id]; });
         countryProfileFastData = data;
-        return true;
+        // v73: the fast index predates the military layer -> add a slim projection so country dossiers list those organisations too
+        return fetch('data/companies_military.json').then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }).then(function (mil) {
+          var keep = ['id','en','fa','ar','country','country_fa','country_ar','country_iso','cat','mil_kind','lat','lon','city','city_fa','city_ar','en_d','fa_d','ar_d','org_type_en','org_type_fa','org_type_ar','logo','logo_data','logo_bg','tier'];
+          var have = {}; data.companies.forEach(function (c) { have[c.id] = 1; });
+          (mil || []).forEach(function (r) {
+            if (!r || !r.id || have[r.id]) return;
+            if (r.mil_kind === 'base' && r.site_id) { window.KEYBAN_MIL_BASE_BY_SITE[r.site_id] = r; window.KEYBAN_MIL_BASE_BY_ID[r.id] = r.site_id; return; }
+            var o = {}; keep.forEach(function (k) { if (r[k] != null) o[k] = r[k]; });
+            o.cat = 'military'; data.companies.push(o);
+          });
+          return true;
+        });
       })
       .catch(function(error) {
         console.warn('[RASPEHR country] fast-index unavailable; using original data:',error);
@@ -14015,6 +14042,33 @@
     clearFocus:clearCountryMapLens,
     hasFocus:function(){return !!countryMapLens;}
   };
+  // v73: merged launch-site records (child pad -> parent site). The data bot may re-create the child, so the merge is applied at load time.
+  var SITE_MERGED = { lc36: "ccsfs", ksc39a: "ccsfs", ksc39b: "ccsfs", pad0a: "wallops" };
+  window.KEYBAN_SITE_MERGED = SITE_MERGED;
+  function canonSite(id) { return SITE_MERGED[id] || id; }
+  window.keybanCanonSite = canonSite;
+  function mergeSiteRecords(list) {
+    Object.keys(SITE_MERGED).forEach(function (cid) {
+      var ci = -1, pi = -1;
+      list.forEach(function (x, i) { if (x.id === cid) ci = i; else if (x.id === SITE_MERGED[cid]) pi = i; });
+      if (ci < 0) return;
+      var c = list[ci], par = pi >= 0 ? list[pi] : null;
+      if (par) {
+        var pads = String(par.pads || "").split(/\s*,\s*/).filter(Boolean);
+        String(c.pads || "").split(/\s*,\s*/).filter(Boolean).forEach(function (n) { if (pads.indexOf(n) < 0) pads.push(n); });
+        par.pads = pads.join(", ");
+        var rk = (par.rockets || []).slice();
+        (c.rockets || []).forEach(function (r) { if (rk.indexOf(r) < 0) rk.push(r); });
+        par.rockets = rk;
+        if (Array.isArray(par.launches) && Array.isArray(c.launches)) {
+          var seen = {}; par.launches.forEach(function (l) { seen[(l.date || "") + "|" + (l.rocket || "")] = 1; });
+          c.launches.forEach(function (l) { var k = (l.date || "") + "|" + (l.rocket || ""); if (!seen[k]) { par.launches.push(l); seen[k] = 1; } });
+        }
+        par.merged_from = (par.merged_from || []).concat([cid]);
+      }
+      list.splice(ci, 1);
+    });
+  }
   var BOOT_LOADERS = {
     sites: function () {
       // v70: extra launch sites + pad-level coordinates live in separate files the data bot never rewrites
@@ -14025,6 +14079,8 @@
         return loadLayer("sites", "data/sites.json?v=" + (window.ORBITA_V || "1") + "-v259-stats", function (j) {
           var ids = {}; (j || []).forEach(function (x) { ids[x.id] = 1; });
           DATA.sites = (j || []).concat(extra.filter(function (x) { return x && x.id && !ids[x.id]; }));
+          // v73: pads that are part of a larger site are folded into it (one pin, one profile)
+          mergeSiteRecords(DATA.sites);
           DATA.sites.forEach(function (x) {
             var c = CO[x.id]; if (!c || c.lat == null || x.coordinates_precision === "operator_published_pad_coordinates") return;
             var dl = (c.lat - x.lat) * 111, dn = (c.lon - x.lon) * 111 * Math.cos(x.lat * Math.PI / 180);

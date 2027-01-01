@@ -678,7 +678,8 @@
         "Check mission-by-mission flight heritage and distinguish proposals from achieved missions",
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
-    }
+    },
+    "founded": 2013
   },
   {
     "id": "orbita-astroscale",
@@ -1114,7 +1115,8 @@
         "Check mission-by-mission flight heritage and distinguish proposals from achieved missions",
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
-    }
+    },
+    "founded": 2013
   },
   {
     "id": "raspehr-0091-momentus",
@@ -1142,8 +1144,6 @@
     "org_type_en": "In-space services",
     "org_type_ar": "خدمات فضائية مدارية",
     "parent_institution": "",
-    "logo": "",
-    "logo_kind": "no_verified_official_logo",
     "brand_text_identifier": "MOM",
     "orbita_verified_profile": {
       "schema_version": 3,
@@ -1372,6 +1372,13 @@
       "language_parity": "FA_EN_AR_SECTION_DETAIL",
       "geo_precision": "approximate_neighbourhood_official_filing_address",
       "logo_status": "typographic_name_only"
-    }
+    },
+    "founded": 2017,
+    "logo": "assets/img/logos/raspehr-0091-momentus.png",
+    "logo_kind": "ecosystem_map_thumbnail",
+    "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
+    "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_Momentus.png",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   }
 ]

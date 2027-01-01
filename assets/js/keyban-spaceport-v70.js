@@ -119,6 +119,7 @@
     var sentRank = (rank && S.n) ? T("از میان " + X.n(peers.length) + " پایگاهِ دارای پرتاب مداری، رتبهٔ " + X.n(rank) + " را دارد" + (ctry.length > 1 ? " و " + (E.orbital / ctot < 0.01 ? "کمتر از ۱" : X.n(Math.round(E.orbital / ctot * 100))) + "٪ از پرتاب‌های مداریِ پایگاه‌های این کشور در اطلس را به خود اختصاص داده است." : "."), "Ranked " + rank + " of " + peers.length + " launch sites with orbital launches" + (ctry.length > 1 ? ", with " + Math.round(E.orbital / ctot * 100) + "% of the orbital launches from this country's sites in the atlas." : "."), "المرتبة " + X.n(rank) + " من " + X.n(peers.length) + " موقعاً.") : "";
 
     var tabs = [["ov", T("نمای کلی", "Overview", "نظرة عامة")], ["ln", T("رد پای پرتاب‌ها", "Launches", "الإطلاقات") + " (" + X.n(rows.length) + ")"]];
+    tabs.push(["up", T("پرتاب‌های پیش‌رو", "Upcoming", "القادمة")]);
     if (hasSL) tabs.push(["sl", T("استارلینک", "Starlink", "ستارلينك")]);
     if (padKeys.length > 1 || (E.pads_merged || []).length) tabs.push(["pd", T("سکوها", "Pads", "المنصات")]);
     var infra = realInfra(o);
@@ -151,7 +152,7 @@
       h += '<div class="sp70-an"><b>' + esc(T("تحلیل این بخش", "Analysis", "تحليل")) + "</b>" + A.slice(1).map(function (a) { return "<p>" + esc(a) + "</p>"; }).join("") + (sentRank ? "<p>" + esc(sentRank) + "</p>" : "") + "</div>";
     } else if (A.length) h += '<div class="sp70-an"><b>' + esc(T("تحلیل این بخش", "Analysis", "تحليل")) + "</b>" + A.map(function (a) { return "<p>" + esc(a) + "</p>"; }).join("") + "</div>";
     var facts = [];
-    function F(a, b) { if (b) facts.push('<div class="sp70-f"><small>' + esc(a) + "</small><b>" + b + "</b></div>"); }
+    function F(a, b) { if (b) facts.push('<div class="sp70-d1"><small>' + esc(a) + "</small><b>" + b + "</b></div>"); }
     F(T("کشور", "Country", "الدولة"), esc(fa ? (o.country_fa || E.country) : E.country));
     F(T("بهره‌بردار", "Operator", "المشغل"), esc(o.op || ""));
     F(T("جهت پرتاب", "Launch azimuth", "اتجاه الإطلاق"), esc(o.azimuth || ""));
@@ -173,6 +174,7 @@
     /* ---- launches ---- */
     var yrs = Object.keys(rows.reduce(function (m, r) { m[r.d.slice(0, 4)] = 1; return m; }, {})).sort().reverse();
     function opts(vals, all) { return '<option value="">' + esc(all) + "</option>" + vals.map(function (v) { return '<option value="' + esc(v) + '">' + esc(X.d(v)) + "</option>"; }).join(""); }
+    h += '<section class="sp70-pane" data-p="up" data-site="' + esc(E.id) + '"><div class="sp70-card"><p class="sp70-note">' + esc(T("در حال دریافت…", "Loading…", "جارٍ التحميل…")) + "</p></div></section>";
     h += '<section class="sp70-pane" data-p="ln"><div class="sp70-card"><h3>' + esc(T("فهرست کامل پرتاب‌ها", "All launches", "كل الإطلاقات")) + '<small data-count></small></h3><div class="sp70-filters">' +
       '<select data-f="y">' + opts(yrs, T("سال", "Year", "السنة")) + '</select><select data-f="rf">' + opts(topBy(rows, "rf", 30).map(function (x) { return x[0]; }), T("موشک", "Rocket", "الصاروخ")) + '</select><select data-f="pad">' + opts(padKeys, T("سکو", "Pad", "المنصة")) + '</select>' +
       '<select data-f="s"><option value="">' + esc(T("نتیجه", "Result", "النتيجة")) + '</option><option value="s">' + esc(T("موفق", "Success", "ناجح")) + '</option><option value="f">' + esc(T("ناموفق", "Failed", "فاشل")) + '</option><option value="p">' + esc(T("جزئی", "Partial", "جزئي")) + "</option></select>" +
@@ -221,7 +223,7 @@
     return cnt >= 4 ? [] : a; /* identical lists across ≥4 sites = template copy → hidden */
   }
 
-  function wire(root, rows, lang) {
+  function wire(root, rows, lang, prof) {
     var X = make(lang), T = X.T;
     root.querySelectorAll(".sp70-tab").forEach(function (b) { b.addEventListener("click", function () {
       root.querySelectorAll(".sp70-tab").forEach(function (x) { x.classList.toggle("on", x === b); });
@@ -231,7 +233,7 @@
     var fold = root.querySelector("[data-fold]"); if (fold) fold.addEventListener("click", function () { var p = root.querySelector(".sp70-fold"); var o = p.classList.toggle("open"); fold.textContent = o ? T("کمتر", "Less", "أقل") : T("بیشتر", "More", "المزيد"); });
     function rowHTML(r) {
       var res = r.s === "s" ? ["g", T("موفق", "Success", "ناجح")] : (r.s === "f" ? ["r", T("ناموفق", "Failed", "فاشل")] : ["w", T("جزئی", "Partial", "جزئي")]);
-      return '<div class="sp70-row' + (r.g ? " grp" : "") + '"><div class="a"><b dir="auto">' + esc(r.n) + '</b><span class="sp70-res ' + res[0] + '">' + esc(res[1]) + '</span></div><div class="b">' + X.d(r.d) + (r.t ? " " + X.d(r.t) + " UTC" : "") + " · " + esc(r.r || "") + (r.o ? " · " + esc(r.o) : "") + (r.pad ? " · " + esc(r.pad) : "") + (r.g ? ' <span class="sp70-tag">' + esc(r.g) + "</span>" : "") + "</div></div>";
+      return '<div class="sp70-row' + (r.g ? " grp" : "") + '" data-i="' + r.__i + '" tabindex="0" role="button" aria-expanded="false"><div class="a"><b dir="auto">' + esc(r.n) + '</b><span class="sp70-res ' + res[0] + '">' + esc(res[1]) + '</span></div><div class="b">' + X.d(r.d) + (r.t ? " " + X.d(r.t) + " UTC" : "") + " · " + esc(r.r || "") + (r.o ? " · " + esc(r.o) : "") + (r.pad ? " · " + esc(r.pad) : "") + (r.g ? ' <span class="sp70-tag">' + esc(r.g) + "</span>" : "") + "</div></div>" + '<div class="sp70-dr" hidden></div>';
     }
     function list(sel, moreSel, getRows, countSel) {
       var box = root.querySelector(sel), more = root.querySelector(moreSel); if (!box) return;
@@ -241,6 +243,109 @@
       if (more) more.addEventListener("click", function () { paint(false); });
       refresh(); return refresh;
     }
+
+    /* ---------- v73: launch detail drawer + upcoming tab ---------- */
+    rows.forEach(function (r, i) { r.__i = i; });
+    var fa = lang === "fa", ar = lang === "ar";
+    function ord(n) { return fa ? X.n(n) + "‌امین" : (ar ? "رقم " + X.n(n) : n + (n % 100 > 10 && n % 100 < 14 ? "th" : ({ 1: "st", 2: "nd", 3: "rd" }[n % 10] || "th"))); }
+    function days(a, b) { return Math.round((Date.parse(b) - Date.parse(a)) / 864e5); }
+    function derived(r) {
+      var fam = r.rf || r.r, out = [], sorted = rows;                     /* rows are chronological */
+      var same = rows.filter(function (x) { return (x.rf || x.r) === fam; }), ni = same.indexOf(r) + 1;
+      var sok = same.filter(function (x) { return x.s === "s"; }).length, sf = same.filter(function (x) { return x.s === "f"; }).length;
+      if (ni === 1) out.push(T("نخستین پرتاب " + fam + " از این پایگاه بود.", "This was the first " + fam + " launch from this site.", "كان أول إطلاق لـ " + fam + " من هذا الموقع."));
+      else out.push(T("این " + ord(ni) + " پرتاب " + fam + " از این پایگاه است؛ تا امروز " + X.n(same.length) + " پرتاب با " + X.n(sok) + " موفق و " + X.n(sf) + " ناموفق ثبت شده.", "This is the " + ord(ni) + " " + fam + " launch from this site; " + same.length + " are recorded so far (" + sok + " successful, " + sf + " failed).", "هذا الإطلاق " + ord(ni) + " لـ " + fam + " من الموقع؛ سُجّل " + X.n(same.length) + " إطلاقاً (" + X.n(sok) + " ناجحاً، " + X.n(sf) + " فاشلاً)."));
+      if (r.pad) { var pp = rows.filter(function (x) { return x.pad === r.pad; }); out.push(T("سکوی " + r.pad + ": " + ord(pp.indexOf(r) + 1) + " پرتاب از مجموع " + X.n(pp.length) + " پرتاب این سکو.", "Pad " + r.pad + ": launch " + ord(pp.indexOf(r) + 1) + " of " + pp.length + " from this pad.", "المنصة " + r.pad + ": الإطلاق " + ord(pp.indexOf(r) + 1) + " من " + X.n(pp.length) + ".")); }
+      var yr = rows.filter(function (x) { return x.d.slice(0, 4) === r.d.slice(0, 4); });
+      out.push(T("در " + X.d(r.d.slice(0, 4)) + " این پایگاه " + X.n(yr.length) + " پرتاب ثبت کرده؛ این مورد " + ord(yr.indexOf(r) + 1) + " بود.", "In " + r.d.slice(0, 4) + " the site recorded " + yr.length + " launches; this was number " + (yr.indexOf(r) + 1) + ".", "في " + r.d.slice(0, 4) + " سجّل الموقع " + X.n(yr.length) + " إطلاقاً؛ وكان هذا رقم " + X.n(yr.indexOf(r) + 1) + "."));
+      var same_day = rows.filter(function (x) { return x.d === r.d && x !== r; }).length; if (same_day) out.push(T("در همان روز " + X.n(same_day) + " پرتاب دیگر هم از این پایگاه انجام شد.", same_day + " other launch(es) left this site on the same day.", "أُجري " + X.n(same_day) + " إطلاق آخر في اليوم نفسه."));
+      if (r.s === "f" || r.s === "p") {
+        var nxt = same.slice(ni).filter(function (x) { return x.s === "s"; })[0], prevOk = 0; for (var k = ni - 2; k >= 0 && same[k].s === "s"; k--) prevOk++;
+        out.push(T("نتیجهٔ ثبت‌شده: " + (r.s === "f" ? "شکست" : "شکست جزئی") + "؛ علت فنی در داده‌های ما ثبت نشده است." + (prevOk ? " پیش از آن " + X.n(prevOk) + " پرتاب پیاپی همین موشک موفق بود." : "") + (nxt ? " نخستین پرواز موفق بعدی " + X.n(days(r.d, nxt.d)) + " روز بعد (" + X.dt(nxt.d) + ") انجام شد." : " پرواز موفق بعدی از این پایگاه با این موشک ثبت نشده."), "Recorded outcome: " + (r.s === "f" ? "failure" : "partial failure") + "; the technical cause is not stored in our data." + (prevOk ? " It followed " + prevOk + " consecutive successes of the same vehicle." : "") + (nxt ? " The next successful flight came " + days(r.d, nxt.d) + " days later (" + nxt.d + ")." : " No later successful flight of this vehicle from this site is recorded."), "النتيجة المسجلة: " + (r.s === "f" ? "فشل" : "فشل جزئي") + "؛ السبب الفني غير مسجل في بياناتنا." + (nxt ? " أول رحلة ناجحة تالية بعد " + X.n(days(r.d, nxt.d)) + " يوماً." : "")));
+      }
+      return out;
+    }
+    function curatedFor(r) {
+      var L = (prof && Array.isArray(prof.launches)) ? prof.launches : []; var f = null;
+      L.forEach(function (l) { if (!f && l.date === r.d && (!l.rocket || !r.r || String(l.rocket).toLowerCase().indexOf(String(r.rf || r.r).toLowerCase().split(" ")[0]) > -1 || String(r.r).toLowerCase().indexOf(String(l.rocket).toLowerCase().split(" ")[0]) > -1)) f = l; });
+      return f;
+    }
+    var DUR = { "در حال مأموریت": ["Active in orbit", "قيد المهمة"], "چند دقیقه": ["A few minutes", "بضع دقائق"], "پرواز کوتاه مداری": ["Short orbital flight", "رحلة مدارية قصيرة"], "۳ روز": ["3 days", "3 أيام"] };
+    function cl(c, f) {
+      if (f === "mass") { var v = fa ? (c.mass_fa || c.mass) : (ar ? (c.mass_ar || c.mass_en || c.mass) : (c.mass_en || c.mass)); return /[\u0600-\u06ff]/.test(v || "") && !fa ? "" : v; }
+      if (f === "inc") { var i = fa ? (c.inclination_fa || c.inclination || c.inc) : (c.inclination_en || c.inclination || c.inc); i = String(i || ""); return fa ? i : i.replace(/[\u06f0-\u06f9]/g, function (d) { return d.charCodeAt(0) - 0x6f0; }).replace(/درجه/g, "°"); }
+      var d = c.duration; if (!d || d === "—") return ""; if (fa) return d; if (DUR[d]) return ar ? DUR[d][1] : DUR[d][0];
+      var t = String(d).replace(/[\u06f0-\u06f9]/g, function (x) { return x.charCodeAt(0) - 0x6f0; }); if (/[\u0600-\u06ff]/.test(t)) { t = t.replace(/دقیقه/, ar ? "دقيقة" : "min").replace(/ساعت/, ar ? "ساعة" : "h").replace(/تا مدار/, ar ? "إلى المدار" : "to orbit").replace(/روز/, ar ? "يوم" : "days"); } return /[\u0600-\u06ff]/.test(t) && !ar ? "" : t;
+    }
+    function detailHTML(r) {
+      var res = r.s === "s" ? T("موفق", "Success", "ناجح") : (r.s === "f" ? T("ناموفق", "Failed", "فاشل") : T("جزئی", "Partial", "جزئي"));
+      var kv = function (k, v) { return v ? '<div class="sp70-d1"><span class="sp70-k2">' + esc(k) + "</span><b dir=\"auto\">" + esc(v) + "</b></div>" : ""; };
+      var c = curatedFor(r), h = '<div class="sp70-dgrid">' + kv(T("تاریخ و زمان (UTC)", "Date & time (UTC)", "التاريخ والوقت (UTC)"), X.dt(r.d) + (r.t ? " · " + r.t : "")) + kv(T("موشک", "Vehicle", "المركبة"), r.r + (r.rf && r.rf !== r.r ? " (" + r.rf + ")" : "")) + kv(T("شرکت پرتاب", "Provider", "الجهة"), r.p) + kv(T("نوع مأموریت", "Mission type", "نوع المهمة"), r.mt) + kv(T("مدار", "Orbit", "المدار"), r.o) + kv(T("سکو", "Pad", "المنصة"), r.pad) + kv(T("نتیجه", "Outcome", "النتيجة"), res) + kv(T("گروه", "Group", "المجموعة"), r.g) + "</div>";
+      if (c) {
+        h += '<div class="sp70-dgrid">' + kv(T("جرم محموله", "Payload mass", "كتلة الحمولة"), cl(c, "mass")) + kv(T("شیب مداری", "Inclination", "الميل"), cl(c, "inc")) + kv(T("مدت مأموریت", "Duration", "المدة"), cl(c, "duration")) + "</div>";
+        var an = fa ? (c.analysis_fa || c.analysis) : (ar ? c.analysis_ar : (c.analysis_en || c.analysis)); if (an) h += '<div class="sp70-an"><b>' + esc(T("تحلیل این پرتاب", "Launch analysis", "تحليل الإطلاق")) + "</b><p>" + String(an).replace(/<(?!\/?b>)[^>]*>/g, "") + "</p></div>";
+      }
+      h += '<div class="sp70-an"><b>' + esc(T("تحلیل برپایهٔ داده‌های ثبت‌شده", "Analysis from recorded data", "تحليل من البيانات المسجلة")) + "</b>" + derived(r).map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + "</div>";
+      h += '<div class="sp70-ll" data-ll="' + esc(r.ll || "") + '"><p class="sp70-note">' + esc(T("در حال دریافت توضیح مأموریت…", "Fetching mission description…", "جارٍ جلب وصف المهمة…")) + "</p></div>";
+      return h;
+    }
+    function slimLL(j) {
+      var m = j.mission || {}, rk = (j.rocket && j.rocket.configuration) || {}, pd = j.pad || {}, mf = rk.manufacturer || {};
+      var nm = function (a) { return (a || []).map(function (x) { return x && (x.name || x.abbrev); }).filter(Boolean); };
+      return { name: j.name, status: j.status && j.status.name, failreason: j.failreason, net: j.net, image: j.image && (j.image.image_url || j.image.thumbnail_url || (typeof j.image === "string" ? j.image : "")),
+        lsp: j.launch_service_provider && j.launch_service_provider.name,
+        mission: { name: m.name, type: m.type, description: m.description, orbit: m.orbit && m.orbit.name, agencies: nm(m.agencies), info: (m.info_urls || []).map(function (u) { return { t: u.title || u.url, u: u.url }; }).slice(0, 6) },
+        rocket: { name: rk.full_name || rk.name, mfr: mf.name, maiden: rk.maiden_flight, total: rk.total_launch_count, ok: rk.successful_launches, fail: rk.failed_launches, leo: rk.leo_capacity, gto: rk.gto_capacity, thrust: rk.to_thrust, len: rk.length, dia: rk.diameter, reuse: rk.reusable, wiki: rk.wiki_url, info: rk.info_url },
+        pad: { name: pd.name, loc: pd.location && pd.location.name, total: pd.total_launch_count, lat: pd.latitude, lon: pd.longitude, map: pd.map_url, wiki: pd.wiki_url },
+        counts: { orb: j.orbital_launch_attempt_count, orbY: j.orbital_launch_attempt_count_year, padN: j.pad_launch_attempt_count, agN: j.agency_launch_attempt_count },
+        program: nm(j.program), info: (j.info_urls || []).map(function (u) { return { t: u.title || u.url, u: u.url }; }).slice(0, 8),
+        vid: (j.vid_urls || []).map(function (u) { return { t: u.title || u.url, u: u.url }; }).slice(0, 4), patches: (j.mission_patches || []).map(function (x) { return x.image_url; }).filter(Boolean).slice(0, 2) };
+    }
+    function llInfo(id) {
+      var key = "kb_ll2s_" + id, c = null; try { c = JSON.parse(localStorage.getItem(key) || "null"); } catch (e) {}
+      if (c && Date.now() - c.t < 30 * 864e5) return Promise.resolve(c.j);
+      var ac = window.AbortController ? new AbortController() : null, tm = setTimeout(function () { ac && ac.abort(); }, 9000);
+      return fetch("https://ll.thespacedevs.com/2.3.0/launches/" + encodeURIComponent(id) + "/?mode=detailed", ac ? { signal: ac.signal } : {}).then(function (x) { clearTimeout(tm); if (!x.ok) throw 0; return x.json(); }).then(function (j) { var sl = slimLL(j); try { localStorage.setItem(key, JSON.stringify({ t: Date.now(), j: sl })); } catch (e) {} return sl; });
+    }
+    function fillLL(box) {
+      var id = box.getAttribute("data-ll"); if (!id) { box.remove(); return; }
+      llInfo(id).then(function (j) {
+        var m = j.mission || {}, rk = j.rocket || {}, pd = j.pad || {}, ct = j.counts || {}, h = "";
+        var kvv = function (k, v) { return (v !== undefined && v !== null && v !== "") ? '<div class="sp70-d1"><span class="sp70-k2">' + esc(k) + "</span><b dir=\"auto\">" + esc(String(v)) + "</b></div>" : ""; };
+        var num = function (v, u) { return (v || v === 0) ? X.n(v) + (u ? " " + u : "") : ""; };
+        var link = function (o) { return '<a class="sp70-lk" href="' + esc(o.u) + '" target="_blank" rel="noopener noreferrer">' + esc(o.t) + "</a>"; };
+        if (j.image) h += '<img class="sp70-dimg" loading="lazy" referrerpolicy="no-referrer" src="' + esc(j.image) + '" alt="" onerror="this.remove()">';
+        h += '<div class="sp70-dgrid">' + kvv(T("مأموریت", "Mission", "المهمة"), m.name) + kvv(T("نوع", "Type", "النوع"), m.type) + kvv(T("مدار", "Orbit", "المدار"), m.orbit) + kvv(T("وضعیت", "Status", "الحالة"), j.status) + kvv(T("ارائه‌دهندهٔ پرتاب", "Launch provider", "مزوّد الإطلاق"), j.lsp) + kvv(T("برنامه", "Program", "البرنامج"), (j.program || []).join("، ")) + kvv(T("نهادهای مأموریت", "Mission agencies", "جهات المهمة"), (m.agencies || []).join("، ")) + "</div>";
+        if (j.failreason) h += '<div class="sp70-an"><b>' + esc(T("علت شکست (گزارش‌شده)", "Failure reason (reported)", "سبب الفشل (مُبلَّغ)")) + "</b><p>" + esc(j.failreason) + "</p></div>";
+        if (m.description) h += '<div class="sp70-an"><b>' + esc(T("دربارهٔ مأموریت (متن انگلیسی منبع)", "About the mission", "عن المهمة (النص الإنجليزي للمصدر)")) + '</b><p dir="ltr">' + esc(m.description) + "</p></div>";
+        if (rk.name) h += '<div class="sp70-an"><b>' + esc(T("موشک: ", "Vehicle: ", "المركبة: ") + rk.name) + '</b><div class="sp70-dgrid">' + kvv(T("سازنده", "Manufacturer", "المصنّع"), rk.mfr) + kvv(T("نخستین پرواز", "Maiden flight", "الرحلة الأولى"), rk.maiden && X.dt(rk.maiden)) + kvv(T("پرتاب‌ها (موفق/ناموفق)", "Launches (ok/failed)", "الإطلاقات (ناجح/فاشل)"), rk.total != null ? X.n(rk.total) + " (" + X.n(rk.ok || 0) + " / " + X.n(rk.fail || 0) + ")" : "") + kvv(T("ظرفیت LEO", "LEO capacity", "سعة LEO"), num(rk.leo, "kg")) + kvv(T("ظرفیت GTO", "GTO capacity", "سعة GTO"), num(rk.gto, "kg")) + kvv(T("تراست برخاست", "Liftoff thrust", "قوة الدفع"), num(rk.thrust, "kN")) + kvv(T("طول", "Length", "الطول"), num(rk.len, "m")) + kvv(T("قطر", "Diameter", "القطر"), num(rk.dia, "m")) + kvv(T("بازاستفاده", "Reusable", "قابلة لإعادة الاستخدام"), rk.reuse === true ? T("بله", "Yes", "نعم") : (rk.reuse === false ? T("خیر", "No", "لا") : "")) + "</div></div>";
+        if (pd.name) h += '<div class="sp70-an"><b>' + esc(T("سکو: ", "Pad: ", "المنصة: ") + pd.name) + '</b><div class="sp70-dgrid">' + kvv(T("محل", "Location", "الموقع"), pd.loc) + kvv(T("پرتاب‌های این سکو", "Pad launches", "إطلاقات المنصة"), num(pd.total)) + kvv(T("مختصات", "Coordinates", "الإحداثيات"), (pd.lat != null && pd.lon != null) ? Number(pd.lat).toFixed(5) + ", " + Number(pd.lon).toFixed(5) : "") + "</div></div>";
+        if (ct.orb) h += '<div class="sp70-an"><b>' + esc(T("جایگاه در تاریخ پرتاب‌های مداری", "Place in orbital launch history", "الموقع في تاريخ الإطلاقات المدارية")) + "</b><p>" + esc(T("این پرتاب، پرتاب مداری شمارهٔ " + X.n(ct.orb) + " در تاریخ بوده" + (ct.orbY ? "؛ و " + X.n(ct.orbY) + "امین پرتاب مداری همان سال" : "") + (ct.agN ? "؛ و " + X.n(ct.agN) + "امین پرتاب شرکت/سازمان پرتاب‌کننده." : "."), "This was orbital launch attempt #" + ct.orb + " worldwide" + (ct.orbY ? ", #" + ct.orbY + " of its year" : "") + (ct.agN ? ", and #" + ct.agN + " for its launch provider." : "."), "كان هذا الإطلاق المداري رقم " + ct.orb + " عالميًا" + (ct.orbY ? "، ورقم " + ct.orbY + " في عامه" : "") + (ct.agN ? "، ورقم " + ct.agN + " لمزوّد الإطلاق." : "."))) + "</p></div>";
+        var L = [].concat(j.vid || [], m.info || [], j.info || []); if (rk.wiki) L.push({ t: T("ویکی‌پدیای موشک", "Vehicle on Wikipedia", "المركبة في ويكيبيديا"), u: rk.wiki }); if (pd.map) L.push({ t: T("نقشهٔ سکو", "Pad map", "خريطة المنصة"), u: pd.map });
+        var seen = {}; L = L.filter(function (o) { if (!o || !o.u || seen[o.u]) return false; seen[o.u] = 1; return /^https?:/.test(o.u); });
+        if (L.length) h += '<div class="sp70-an"><b>' + esc(T("پیوندهای دقیق این پرتاب", "Exact links for this launch", "روابط دقيقة لهذا الإطلاق")) + '</b><div class="sp70-lks">' + L.map(link).join("") + "</div></div>";
+        h += '<p class="sp70-note">' + esc(T("منبع: Launch Library 2", "Source: Launch Library 2", "المصدر: Launch Library 2")) + "</p>";
+        box.innerHTML = h;
+      }).catch(function () { box.innerHTML = '<p class="sp70-note">' + esc(T("توضیح تکمیلی مأموریت اکنون در دسترس نیست؛ تحلیل بالا از داده‌های ثبت‌شده است.", "Extra mission text is unavailable right now; the analysis above comes from recorded data.", "نص المهمة الإضافي غير متاح الآن؛ التحليل أعلاه من البيانات المسجلة.")) + "</p>"; });
+    }
+    function toggleRow(row) {
+      var dr = row.nextElementSibling; if (!dr || !dr.classList.contains("sp70-dr")) return;
+      var open = dr.hasAttribute("hidden");
+      if (open && !dr.__f) { dr.innerHTML = detailHTML(rows[+row.getAttribute("data-i")]); dr.__f = 1; var ll = dr.querySelector(".sp70-ll"); if (ll) fillLL(ll); }
+      if (open) dr.removeAttribute("hidden"); else dr.setAttribute("hidden", "");
+      row.setAttribute("aria-expanded", String(open)); row.classList.toggle("open", open);
+    }
+    root.addEventListener("click", function (e) { var row = e.target.closest && e.target.closest(".sp70-row[data-i]"); if (row && !e.target.closest("a")) toggleRow(row); });
+    root.addEventListener("keydown", function (e) { if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches(".sp70-row[data-i]")) { e.preventDefault(); toggleRow(e.target); } });
+    var upPane = root.querySelector('[data-p="up"]'), upBtn = root.querySelector('.sp70-tab[data-t="up"]');
+    function fillUp() {
+      var K = window.KEYBAN_EVENTS; if (!upPane || !K || !K.ready || !K.ready()) return false;
+      var id = upPane.getAttribute("data-site"); upPane.innerHTML = K.siteHTML(id);
+      if (upBtn) upBtn.textContent = T("پرتاب‌های پیش‌رو", "Upcoming", "القادمة") + " (" + X.n(K.forSite(id).length) + ")";
+      return true;
+    }
+    if (!fillUp()) { var tries = 0, iv = setInterval(function () { if (fillUp() || ++tries > 20 || !root.isConnected) clearInterval(iv); }, 700); }
+    window.addEventListener("keyban:events", function h() { if (!root.isConnected) return window.removeEventListener("keyban:events", h); fillUp(); });
     var F = {}; root.querySelectorAll("[data-f]").forEach(function (e) { F[e.getAttribute("data-f")] = e; });
     var rf = list("[data-list]", "[data-more]", function () {
       return rows.filter(function (r) { return (!F.y || !F.y.value || r.d.slice(0, 4) === F.y.value) && (!F.rf || !F.rf.value || (r.rf || r.r) === F.rf.value) && (!F.pad || !F.pad.value || r.pad === F.pad.value) && (!F.s || !F.s.value || r.s === F.s.value) && (!F.g || !F.g.value || r.g === F.g.value) && (!F.orb || !F.orb.checked || r.orb); });
@@ -268,7 +373,7 @@
         if (body.__sp70 !== token) return;
         CUR_CO = CO[o.id] || null; CUR_LANG = lang;
         body.innerHTML = buildHTML(mergeProf(o), E, rows, IDX, lang);
-        wire(body.querySelector(".sp70"), rows, lang);
+        wire(body.querySelector(".sp70"), rows, lang, mergeProf(o));
         try { var d = document.getElementById("detail"); if (d) d.classList.add("open"); } catch (e) {}
         try { document.dispatchEvent(new CustomEvent("kbsp70:rendered", { detail: { id: o.id } })); } catch (e) {}
       });

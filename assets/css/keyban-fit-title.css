@@ -1,0 +1,7 @@
+/* V73: one-line profile names (see keyban-fit-title.js) */
+#detailBody .d-title,#detailBody .d-title-company{white-space:nowrap!important;overflow:hidden!important;text-overflow:clip!important;display:block!important;min-width:0!important;max-width:100%!important;width:100%!important;line-height:1.5!important}
+#detailBody .d-head>div:first-child,#detailBody .d-head>div:first-child>div:not(.mil-ic){min-width:0}
+#detailBody .d-head>div:first-child>div:not(.mil-ic):not(:first-child),#detailBody .d-head>div:first-child>div:last-child{flex:1 1 0;min-width:0}
+#detailBody .d-title.keyban-title-expanded{white-space:nowrap!important;overflow:hidden!important}
+#detailBody .d-head{flex-wrap:wrap!important}
+#detailBody .d-head>div:has(.d-title){flex:1 1 100%!important;min-width:0!important}

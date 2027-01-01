@@ -97,7 +97,7 @@
   /* ---------- site matching ---------- */
   function sites() { return (W.DATA && Array.isArray(W.DATA.sites)) ? W.DATA.sites : []; }
   function recoveries() { return (W.DATA && Array.isArray(W.DATA.recoveries)) ? W.DATA.recoveries : []; }
-  function siteById(id) { var a = sites(); for (var i = 0; i < a.length; i++) if (a[i].id === id) return a[i]; return null; }
+  function siteById(id) { if (W.keybanCanonSite) id = W.keybanCanonSite(id); var a = sites(); for (var i = 0; i < a.length; i++) if (a[i].id === id) return a[i]; return null; }
   function recById(id) { var a = recoveries(); for (var i = 0; i < a.length; i++) if (a[i].id === id) return a[i]; return null; }
   function nm(o) { if (!o) return ''; var l = lang(); return l === 'fa' ? (o.fa || o.en) : l === 'ar' ? (o.ar || o.en || o.fa) : (o.en || o.fa); }
   function siteFromLocation(loc, lat, lon) {
@@ -124,7 +124,14 @@
     var seen = {};
     function push(e) { if (seen[e.id]) return; seen[e.id] = 1; ev.push(e); if (e.ll2) byLaunch[e.ll2] = e; }
 
-    function fromParts(id, g, l, lv) {
+    /* v73: a stream link is only a "live stream" when it is a specific video/live URL (from Launch Library 2 live data); channel/home pages are labelled as such */
+  function isVideoUrl(u) { return /youtube\.com\/(watch|live\/)|youtu\.be\/|\/live\b|twitch\.tv\/|vimeo\.com\/\d|nasa\.gov\/(live|nasa-live)|plus\.nasa\.gov\/scheduled-video/i.test(u || ''); }
+  function streamOf(l, lv) {
+    var v = lv && (lv.vid_urls || []).filter(function (x) { return x && isVideoUrl(x.url); })[0];
+    return v ? v.url : ((l && l.stream_url) || '');
+  }
+  function streamKindOf(l, lv) { var u = streamOf(l, lv); return !u ? '' : (isVideoUrl(u) ? 'video' : 'channel'); }
+  function fromParts(id, g, l, lv) {
       var site = null, net = 0, prec = 'tbd', st = 'tbd', pad = null;
       if (g) { net = Date.parse(g.net); prec = precFromLL2(g.net_precision); st = statusOf(g.status, g.status_name); }
       if (l && !g) { net = Date.parse(l.net); prec = precFromLocal(l); st = statusOf(l.status); }
@@ -146,7 +153,7 @@
         prov: (g && g.operator_name) || (lv && lv.launch_service_provider && lv.launch_service_provider.name) || (l && l.customer_en) || '',
         country: cc, site: site, pad: pad || (site ? { lat: site.lat, lon: site.lon, name: (g && g.pad_name) || '' } : null),
         padName: (g && g.pad_name) || (lv && lv.pad && lv.pad.name) || '', locName: (g && g.location_name) || '',
-        stream: (l && l.stream_url) || '', source: (l && l.calendar_url) || '',
+        stream: streamOf(l, lv), streamKind: streamKindOf(l, lv), source: (l && l.calendar_url) || '',
         mtype: (g && g.mission_type) || (l && l.mtype_en) || '', mtypeFa: l && l.mtype_fa, orbitFa: l && l.orbit_fa, orbitEn: l && l.orbit_en
       };
     }
@@ -184,7 +191,7 @@
         id: 'R:' + (o.launchId || 'x') + ':' + (o.recId || o.abbrev || i), kind: 'landing', net: net, prec: prec, est: est,
         status: statusOf(o.status), launch: L, rec: rec, recName: rec ? nm(rec) : (o.recName || o.abbrev || ''),
         name: o.nameEn || (L && L.name) || '', nameFa: o.nameFa, vehFa: o.vehFa, vehEn: o.vehEn || '', prov: o.prov || (L && L.prov) || '',
-        country: cc, pad: rec ? { lat: rec.lat, lon: rec.lon, name: nm(rec) } : null, stream: o.stream || (L && L.stream) || '', source: o.source || '', type: o.type
+        country: cc, pad: rec ? { lat: rec.lat, lon: rec.lon, name: nm(rec) } : null, stream: o.stream || (L && L.stream) || '', streamKind: (L && L.streamKind) || (o.stream ? (isVideoUrl(o.stream) ? 'video' : 'channel') : ''), source: o.source || '', type: o.type
       };
       if (!e.net && !L) e.prec = 'tbd';
       ev.push(e);
@@ -356,6 +363,7 @@
 
   /* ---------- drawer ---------- */
   function openDrawer(tab) {
+    try { if (W.KBX_RESNAP) W.KBX_RESNAP(); } catch (e) {}
     if (tab) S.ui.tab = tab; saveUi();
     S.open = true; drawer.hidden = false; back.hidden = false;
     D.body.classList.add('kbx-open');
@@ -446,7 +454,7 @@
       (e.pad ? btn('go', ICON.map, tr('روی نقشه', 'On map', 'على الخريطة')) : '') +
       (hasArc ? btn('arc', ICON.arc, tr('مسیر', 'Arc', 'المسار')) : '') +
       (weatherable ? btn('wx', ICON.wx, tr('هوای پایگاه', 'Site weather', 'طقس الموقع')) : '') +
-      (/^https?:\/\//.test(e.stream) ? '<a class="kbx-act" href="' + esc(e.stream) + '" target="_blank" rel="noopener noreferrer">' + ICON.play + '<span>' + esc(tr('پخش', 'Watch', 'بث')) + '</span></a>' : '') +
+      (/^https?:\/\//.test(e.stream) ? '<a class="kbx-act" href="' + esc(e.stream) + '" target="_blank" rel="noopener noreferrer">' + ICON.play + '<span>' + esc(e.streamKind === 'channel' ? tr('کانال رسمی', 'Official channel', 'القناة الرسمية') : tr('پخش', 'Watch', 'بث')) + '</span></a>' : '') +
       '</div><div class="kbx-wx" data-wx-for="' + esc(e.id) + '">' + (S.wx[wxKey(e)] && S.wx[wxKey(e)].shown ? wxHtml(e) : '') + '</div></article>';
   }
   function btn(act, ic, label, cls) { return '<button type="button" class="kbx-act' + (cls || '') + '" data-act="' + act + '" aria-label="' + esc(label) + '">' + ic + '<span>' + esc(label) + '</span></button>'; }
@@ -975,7 +983,7 @@
     var c = ls('kbx_ll2', null);
     if (c && Date.now() - c.t < 20 * MIN && Array.isArray(c.r)) { S.live = c.r; S.liveOk = true; return Promise.resolve(); }
     return fetchJSON(LL2).then(function (j) {
-      var r = (j.results || []).map(function (l) { return { id: l.id, name: l.name, net: l.net, net_precision: l.net_precision, status: l.status, pad: l.pad ? { latitude: l.pad.latitude, longitude: l.pad.longitude, name: l.pad.name, location: l.pad.location ? { name: l.pad.location.name, country_code: l.pad.location.country_code } : null } : null, launch_service_provider: l.launch_service_provider ? { name: l.launch_service_provider.name } : null, rocket: l.rocket ? { configuration: { name: l.rocket.configuration && l.rocket.configuration.name } } : null }; });
+      var r = (j.results || []).map(function (l) { return { id: l.id, name: l.name, net: l.net, net_precision: l.net_precision, status: l.status, pad: l.pad ? { latitude: l.pad.latitude, longitude: l.pad.longitude, name: l.pad.name, location: l.pad.location ? { name: l.pad.location.name, country_code: l.pad.location.country_code } : null } : null, launch_service_provider: l.launch_service_provider ? { name: l.launch_service_provider.name } : null, rocket: l.rocket ? { configuration: { name: l.rocket.configuration && l.rocket.configuration.name } } : null, vid_urls: (l.vid_urls || []).slice(0, 4).map(function (v) { return { url: v.url, title: v.title }; }) }; });
       S.live = r; S.liveOk = true; lss('kbx_ll2', { t: Date.now(), r: r });
     }).catch(function () { S.liveOk = false; });
   }
@@ -994,19 +1002,38 @@
       W.addEventListener('keyban:filters', updatePulses);
     })();
   }
-  function refreshAll() { build(); paintPill(); updatePulses(); drawArcs(); if (S.open) renderDrawer(); }
+
+  function siteHTML(id) {
+    var L = forSite(id), now = Date.now();
+    var src = tr('منبع: همان دادهٔ «مرکز رویدادهای فضایی» (فایل‌های محلی بازبینی‌شده + Launch Library 2).', 'Source: the same data as the Space Events Centre (reviewed local files + Launch Library 2).', 'المصدر: نفس بيانات «مركز الأحداث الفضائية» (ملفات محلية مراجعة + Launch Library 2).');
+    if (!L.length) return '<div class="sp70-card"><p class="sp70-note">' + esc(tr('در حال حاضر پرتاب برنامه‌ریزی‌شده‌ای برای این پایگاه در دادهٔ اعلام‌شده نیست.', 'No scheduled launch is currently published for this site.', 'لا يوجد إطلاق مجدول حالياً لهذا الموقع.')) + '</p><p class="sp70-note">' + esc(src) + '</p></div>';
+    var h = '<div class="sp70-card"><h3>' + esc(tr('پرتاب‌های پیش‌رو', 'Upcoming launches', 'الإطلاقات القادمة')) + '<small>' + num(L.length) + '</small></h3>';
+    L.forEach(function (e) {
+      var pl = lang() === 'fa' ? (e.payloadFa || e.payloadEn) : e.payloadEn, veh = evVehicle(e), orb = lang() === 'fa' ? (e.orbitFa || e.orbitEn) : e.orbitEn, mt = lang() === 'fa' ? (e.mtypeFa || e.mtype) : e.mtype;
+      h += '<div class="sp70-row"><div class="a"><b dir="auto">' + esc(evTitle(e)) + '</b><span class="sp70-res ' + (e.status === 'go' ? 'g' : (e.status === 'fail' ? 'r' : 'w')) + '">' + esc(statusLabel(e.status)) + '</span></div>' +
+        '<div class="b">' + esc(timeLine(e)) + ' · ' + esc(cdText(e, now)) + '</div>' +
+        '<div class="b">' + [veh, e.prov && provLabel(e.prov), e.padName, mt, orb].filter(Boolean).map(esc).join(' · ') + '</div>' +
+        '<div class="b">' + esc(precLabel(e)) + (e.stream ? ' · <a href="' + esc(e.stream) + '" target="_blank" rel="noopener noreferrer">' + esc(e.streamKind === 'channel' ? tr('کانال رسمی (پخش این پرتاب هنوز اعلام نشده)', 'Official channel (this launch’s stream not announced yet)', 'القناة الرسمية (لم يُعلن بث هذا الإطلاق بعد)') : tr('پخش زنده', 'Live stream', 'بث مباشر')) + '</a>' : '') + (e.source ? ' · <a href="' + esc(e.source) + '" target="_blank" rel="noopener noreferrer">' + esc(tr('منبع', 'Source', 'المصدر')) + '</a>' : '') + '</div></div>';
+    });
+    return h + '<p class="sp70-note">' + esc(src) + '</p></div>';
+  }
+  function refreshAll() { build(); paintPill(); updatePulses(); drawArcs(); if (S.open) renderDrawer(); try { W.dispatchEvent(new CustomEvent('keyban:events')); } catch (e) {} }
+  /* v73: upcoming launches of one launch site, from the same merged source as the events centre (local + global + live) */
+  function forSite(id) { var c = W.keybanCanonSite ? W.keybanCanonSite(id) : id; return S.events.filter(function (e) { return e.kind === 'launch' && e.site && (W.keybanCanonSite ? W.keybanCanonSite(e.site.id) : e.site.id) === c; }); }
 
   function boot() {
     mount();
     var q = '?v=' + V;
-    Promise.all([
+    var loadSnaps = function () { return Promise.all([
       fetchJSON('data/country_codes.json' + q).catch(function () { return null; }),
       fetchJSON('data/upcoming.json' + q).catch(function () { return null; }),
       fetchJSON('data/upcoming_global.json' + q).catch(function () { return null; }),
       fetchJSON('data/upcoming_landings.json' + q).catch(function () { return null; }),
       fetchJSON('data/upcoming_global_landings.json' + q).catch(function () { return null; }),
       fetchJSON('data/launch_schedule_history_v1.json' + q).catch(function () { return null; })
-    ]).then(function (r) {
+    ]); };
+    W.KBX_SNAP_T = Date.now();
+    loadSnaps().then(function (r) {
       if (r[0]) {
         (r[0].countries || []).forEach(function (c) { CC.byCode[c.code] = c; [c.en, c.fa, c.ar].forEach(function (n) { if (n) CC.byName[String(n).toLowerCase()] = c.code; }); });
         CC.alias = r[0].aliases || {};
@@ -1019,9 +1046,21 @@
       loadLive().then(function () { whenData(refreshAll); });
     });
     setInterval(tick, 1000);
-    D.addEventListener('visibilitychange', function () { if (!D.hidden) { tick(); drawArcs(); } });
+    /* v73: a long-open desktop tab never re-read the snapshots (phones reload often) -> re-fetch when stale (>10 min) */
+    var resnap = function () {
+      if (Date.now() - (W.KBX_SNAP_T || 0) < 10 * MIN) return;
+      W.KBX_SNAP_T = Date.now();
+      loadSnaps().then(function (r) {
+        if (r[1]) S.local = r[1]; if (r[2]) S.global = r[2]; if (r[3]) S.landLocal = r[3]; if (r[4]) S.landGlobal = r[4]; if (r[5]) S.history = r[5];
+        try { S.live = null; localStorage.removeItem('kbx_ll2'); } catch (e) {}
+        refreshAll(); loadLive().then(refreshAll);
+      });
+    };
+    W.KBX_RESNAP = resnap;
+    setInterval(resnap, 5 * MIN);
+    D.addEventListener('visibilitychange', function () { if (!D.hidden) { tick(); drawArcs(); resnap(); } });
     new MutationObserver(function () { paintPill(); if (S.open) renderDrawer(); }).observe(D.documentElement, { attributes: true, attributeFilter: ['lang'] });
-    W.KEYBAN_EVENTS = { open: openDrawer, close: closeDrawer, refresh: refreshAll, state: S, _wxAt: wxAt, _verdict: wxVerdict };
+    W.KEYBAN_EVENTS = { forSite: forSite, siteHTML: siteHTML, ready: function () { return !!(S.local || S.global); }, open: openDrawer, close: closeDrawer, refresh: refreshAll, state: S, _wxAt: wxAt, _verdict: wxVerdict };
   }
   if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', boot); else boot();
 })();

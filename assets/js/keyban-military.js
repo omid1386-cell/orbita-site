@@ -236,5 +236,50 @@
     var a = ev.target && ev.target.closest ? ev.target.closest(".mil-lk[data-open]") : null;
     if (a) { ev.preventDefault(); if (window.openDetailById) window.openDetailById(a.getAttribute("data-open"), a.getAttribute("data-cat") || "launch"); }
   });
+
+  /* v73: military base co-located with a launch site -> extra tab + label inside the launch-site profile */
+  var MILDATA = null;
+  function milData() {
+    if (MILDATA) return Promise.resolve(MILDATA);
+    return fetch("data/companies_military.json").then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }).then(function (d) { MILDATA = d || []; return MILDATA; });
+  }
+  function sitePane(o, lang) {
+    var X = mk(lang), tmp = document.createElement("div");
+    tmp.innerHTML = renderBase(o, lang);
+    tmp.querySelectorAll(".pr72-card").forEach(function (c) { var b = c.querySelector(":scope > b"); if (b && b.textContent.indexOf("🚀") === 0) c.remove(); });
+    var bodies = []; tmp.querySelectorAll(".site-tab-content .pr72").forEach(function (n) { bodies.push(n.innerHTML); });
+    var ttl = [X.T("نقش و سامانه‌ها", "Role & systems", "الدور والأنظمة"), X.T("یگان‌ها و ارتباطات", "Units & links", "الوحدات والروابط"), X.T("گاه‌شمار", "Timeline", "الخط الزمني")];
+    var h = '<div class="pr72"><div class="pr72-head" style="margin:0 0 8px"><span class="pr72-badge" style="--c:#84a03a">🛡️ ' + X.T("بخش نظامی این پایگاه", "Military side of this site", "الجانب العسكري للموقع") + "</span>" +
+      (o.abbr ? '<span class="pr72-chip">' + esc(o.abbr) + "</span>" : "") + "</div>" + (bodies[0] || "");
+    for (var i = 1; i < bodies.length; i++) h += '<details class="pr72-gl-box mil-sys"' + (i === 1 ? " open" : "") + "><summary><b>" + esc(ttl[i - 1]) + '</b></summary><div class="pr72-gi">' + bodies[i] + "</div></details>";
+    return h + "</div>";
+  }
+  function attachToSite(root, siteId, lang) {
+    if (!root || root.__milDone === siteId) return;
+    var cached = window.KEYBAN_MIL_BASE_BY_SITE && window.KEYBAN_MIL_BASE_BY_SITE[siteId];
+    var get = cached ? Promise.resolve(cached) : milData().then(function (rows) { var f = null; rows.forEach(function (r) { if (r.mil_kind === "base" && r.site_id === siteId) f = r; }); return f; });
+    get.then(function (b) {
+      if (!b || root.__milDone === siteId || !root.isConnected) return;
+      root.__milDone = siteId;
+      var X = mk(lang), tabs = root.querySelector(".sp70-tabs"); if (!tabs) return;
+      var pane = document.createElement("section"); pane.className = "sp70-pane"; pane.setAttribute("data-p", "mil"); pane.innerHTML = sitePane(b, lang);
+      var last = root.querySelectorAll(".sp70-pane"); last[last.length - 1].parentNode.appendChild(pane);
+      var btn = document.createElement("button"); btn.type = "button"; btn.setAttribute("role", "tab"); btn.className = "sp70-tab sp70-tab-mil"; btn.setAttribute("data-t", "mil"); btn.textContent = "🛡️ " + X.T("نظامی", "Military", "عسكري");
+      var src = tabs.querySelector('[data-t="sr"]'); tabs.insertBefore(btn, src || null);
+      var go = function () {
+        root.querySelectorAll(".sp70-tab").forEach(function (x) { x.classList.toggle("on", x === btn); });
+        root.querySelectorAll(".sp70-pane").forEach(function (p) { p.classList.toggle("on", p === pane); });
+        try { btn.scrollIntoView({ block: "nearest", inline: "center" }); } catch (e) {}
+      };
+      btn.addEventListener("click", go);
+      var chips = root.querySelector(".sp70-chips");
+      if (chips) { var c = document.createElement("button"); c.type = "button"; c.className = "sp70-chip sp70-chip-mil"; c.textContent = "🛡️ " + X.T("نظامی", "Military", "عسكري"); c.addEventListener("click", function () { go(); try { tabs.scrollIntoView({ block: "start" }); } catch (e) {} }); chips.insertBefore(c, chips.firstChild.nextSibling); }
+    });
+  }
+  document.addEventListener("kbsp70:rendered", function (ev) {
+    var id = ev.detail && ev.detail.id, root = document.querySelector("#detailBody .sp70[data-sp70]"); if (!id || !root) return;
+    var lang = "fa"; try { lang = localStorage.getItem("orbita_lang") || "fa"; } catch (e) {} if (["fa", "en", "ar"].indexOf(lang) < 0) lang = "fa";
+    attachToSite(root, id, lang);
+  });
   window.KEYBAN_MIL = { render: render, openCompare: openCompare };
 })();

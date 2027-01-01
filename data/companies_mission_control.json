@@ -302,7 +302,8 @@
     "linked_entities": [
       "esa",
       "esa-cebreros-dsa2"
-    ]
+    ],
+    "founded": 1967
   },
   {
     "id": "orbita-dlr-gsoc",
@@ -736,7 +737,8 @@
         "Check mission-by-mission flight heritage and distinguish proposals from achieved missions",
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
-    }
+    },
+    "founded": 1968
   },
   {
     "id": "orbita-dlr-columbus-control",
@@ -1173,7 +1175,8 @@
         "Check mission-by-mission flight heritage and distinguish proposals from achieved missions",
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
-    }
+    },
+    "founded": 2004
   },
   {
     "id": "raspehr-0157-isro-istrac-mission-operations",
@@ -1382,7 +1385,8 @@
       "language_parity": "FA_EN_AR_SECTION_DETAIL",
       "geo_precision": "approximate_neighbourhood_official_address",
       "logo_status": "official_parent_org"
-    }
+    },
+    "founded": 1976
   },
   {
     "id": "raspehr-mc-nasa-mission-control-center-mcc-h",
@@ -1595,7 +1599,8 @@
       "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
     },
     "logo": "assets/img/logos/nasa-logo.svg",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "founded": 1965
   },
   {
     "id": "raspehr-mc-roscosmos-mission-control-center-tsup",
@@ -1996,7 +2001,8 @@
       "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
     },
     "logo": "assets/img/logos/jaxa.png",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "founded": 1972
   },
   {
     "id": "raspehr-mc-beijing-aerospace-flight-control-center-bacc",
@@ -2394,7 +2400,8 @@
       "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
     },
     "logo": "assets/img/orbita-logo/raspehr-mc-inpe-satellite-control-center-ccs-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "founded": 1989
   },
   {
     "id": "raspehr-mc-mbrsc-mission-control-and-satellite-operations",
@@ -2803,7 +2810,8 @@
       "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
     },
     "logo": "assets/img/logos/nasa-logo.svg",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "founded": 1964
   },
   {
     "id": "raspehr-mc-noaa-satellite-operations-control-center-socc",
@@ -3214,7 +3222,8 @@
       "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
     },
     "logo": "assets/img/logos/isro-parent-logo.png",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "founded": 1982
   },
   {
     "id": "raspehr-mc-galileo-control-centre-gcc-i-fucino",
@@ -3398,7 +3407,8 @@
       "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
     },
     "logo": "assets/img/logos/esa.png",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "founded": 2010
   },
   {
     "id": "raspehr-mc-isro-mcf-bhopal",
@@ -3593,6 +3603,7 @@
       "ar": "استُعيدت الإحداثيات من رمز الموقع المختصر المدرج لـMCF Bhopal؛ وهي نقطة مرجعية للمكان وليست مسح GPS رسمياً للمبنى."
     },
     "logo": "assets/img/logos/isro-parent-logo.png",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "founded": 2005
   }
 ]

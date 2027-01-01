@@ -1516,7 +1516,14 @@
     "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
     "ceo_ar": "ديف ليمب",
     "founder_ar": "جيف بيزوس",
-    "city_ar": "كينت، واشنطن"
+    "city_ar": "كينت، واشنطن",
+    "logo": "assets/img/logos/blueorigin.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Blue_Origin_new_logo.svg",
+    "logo_license": "Public domain",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   },
   {
     "id": "rocketlab",
@@ -2517,7 +2524,13 @@
     ],
     "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
     "ceo_ar": "جيسون كيم",
-    "city_ar": "سيدار بارك، تكساس"
+    "city_ar": "سيدار بارك، تكساس",
+    "logo": "assets/img/logos/firefly.png",
+    "logo_kind": "ecosystem_map_thumbnail",
+    "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
+    "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_Firefly_Aerospace.png",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   },
   {
     "id": "relativity",
@@ -2763,7 +2776,13 @@
     ],
     "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
     "ceo_ar": "إريك شميدت",
-    "city_ar": "لونغ بيتش، كاليفورنيا"
+    "city_ar": "لونغ بيتش، كاليفورنيا",
+    "logo": "assets/img/logos/relativity.png",
+    "logo_kind": "ecosystem_map_thumbnail",
+    "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
+    "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_Relativity_White_RGB.png",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   },
   {
     "id": "stoke",
@@ -3687,7 +3706,13 @@
       "مورّدو أنظمة الدفع ومكوّنات الطيران والفضاء"
     ],
     "org_type_ar": "مطوّر المركبات والأنظمة الفضائية",
-    "city_ar": "لويسفيل، كولورادو"
+    "city_ar": "لويسفيل، كولورادو",
+    "logo": "assets/img/logos/sierraspace.png",
+    "logo_kind": "ecosystem_map_thumbnail",
+    "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
+    "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_Sierra-Space_logo-no-tagline.jpg",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   },
   {
     "id": "abl",
@@ -4672,7 +4697,14 @@
       "مورّدو أنظمة الدفع ومكوّنات الطيران والفضاء"
     ],
     "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
-    "city_ar": "أرلينغتون، فرجينيا"
+    "city_ar": "أرلينغتون، فرجينيا",
+    "logo": "assets/img/logos/boeing.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Boeing_full_logo.svg",
+    "logo_license": "Public domain",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   },
   {
     "id": "lockheed",
@@ -5443,7 +5475,14 @@
     ],
     "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
     "ceo_ar": "دافيد كافايول",
-    "city_ar": "إيفري، فرنسا"
+    "city_ar": "إيفري، فرنسا",
+    "logo": "assets/img/logos/arianespace.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Arianespace_wo_wordmark.svg",
+    "logo_license": "Public domain",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   },
   {
     "id": "arianegroup",
@@ -6113,7 +6152,14 @@
     "partners_ar": [
       "مورّدو أنظمة الدفع ومكوّنات الطيران والفضاء"
     ],
-    "org_type_ar": "شركة خاصة / مشغّل تجاري رائد"
+    "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
+    "logo": "assets/img/logos/avio.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Avio_logo.svg",
+    "logo_license": "Public domain",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   },
   {
     "id": "isar",
@@ -6653,7 +6699,13 @@
     "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
     "ceo_ar": "ألكسندر دام",
     "founder_ar": "شتيفان بريشنك ويورن شبورمان",
-    "city_ar": "أوغسبورغ، ألمانيا"
+    "city_ar": "أوغسبورغ، ألمانيا",
+    "logo": "assets/img/logos/rfa.png",
+    "logo_kind": "ecosystem_map_thumbnail",
+    "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
+    "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_RFA-logo.png",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   },
   {
     "id": "hyimpulse",
@@ -6858,7 +6910,13 @@
     "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
     "ceo_ar": "كريستيان شميرر",
     "founder_ar": "كريستيان شميرر (أحد المؤسسين المشاركين)",
-    "city_ar": "نوينشتات، ألمانيا"
+    "city_ar": "نوينشتات، ألمانيا",
+    "logo": "assets/img/logos/hyimpulse.png",
+    "logo_kind": "ecosystem_map_thumbnail",
+    "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
+    "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_HyImpulse-logo.png",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   },
   {
     "id": "orbex",
@@ -7408,7 +7466,13 @@
     ],
     "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
     "ceo_ar": "فولوديمير ليفكين",
-    "founder_ar": "فولوديمير ليفكين"
+    "founder_ar": "فولوديمير ليفكين",
+    "logo": "assets/img/logos/skyrora.png",
+    "logo_kind": "ecosystem_map_thumbnail",
+    "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
+    "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_Skyrora_logo_black.png",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   },
   {
     "id": "pldspace",
@@ -8104,7 +8168,13 @@
     "partners_ar": [
       "مورّدو أنظمة الدفع ومكوّنات الطيران والفضاء"
     ],
-    "org_type_ar": "شركة خاصة / مشغّل تجاري رائد"
+    "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
+    "logo": "assets/img/logos/maiaspace.png",
+    "logo_kind": "ecosystem_map_thumbnail",
+    "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
+    "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_MaiaSpace-logo.png",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   },
   {
     "id": "progress-rocket",
@@ -12142,7 +12212,13 @@
     "country_ar": "الصين",
     "status_ar": "نشطة وتشغيلية",
     "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
-    "city_ar": "نانتونغ، الصين"
+    "city_ar": "نانتونغ، الصين",
+    "logo": "assets/img/logos/deepblue.png",
+    "logo_kind": "ecosystem_map_thumbnail",
+    "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
+    "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_Deep-Blue-Aerospace.png",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   },
   {
     "id": "casspace",
@@ -12472,7 +12548,13 @@
     "country_ar": "الصين",
     "status_ar": "نشطة وتشغيلية",
     "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
-    "city_ar": "غوانغجو، الصين"
+    "city_ar": "غوانغجو، الصين",
+    "logo": "assets/img/logos/casspace.png",
+    "logo_kind": "ecosystem_map_thumbnail",
+    "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
+    "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_CAS-Space-logo.jpg",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   },
   {
     "id": "skyroot",
@@ -13550,7 +13632,13 @@
     "country_ar": "اليابان",
     "status_ar": "نشطة وتشغيلية",
     "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
-    "city_ar": "تايكي، هوكايدو"
+    "city_ar": "تايكي، هوكايدو",
+    "logo": "assets/img/logos/interstellar-jp.png",
+    "logo_kind": "ecosystem_map_thumbnail",
+    "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
+    "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_Interstellar-Space-Technologies-logo.jpg",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   },
   {
     "id": "spaceone",
@@ -14481,7 +14569,13 @@
     "country_ar": "إسرائيل",
     "status_ar": "نشطة وتشغيلية",
     "org_type_ar": "شركة خاصة / مشغّل تجاري رائد",
-    "city_ar": "اللد"
+    "city_ar": "اللد",
+    "logo": "assets/img/logos/iai.png",
+    "logo_kind": "ecosystem_map_thumbnail",
+    "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
+    "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_IAI.png",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   },
   {
     "id": "aio-iran",
@@ -14741,7 +14835,14 @@
       "جامعة شريف للتكنولوجيا"
     ],
     "org_type_ar": "جهة حكومية / مؤسسة صناعية مملوكة للدولة",
-    "founder_ar": "وزارة الدفاع وإسناد القوات المسلحة الإيرانية"
+    "founder_ar": "وزارة الدفاع وإسناد القوات المسلحة الإيرانية",
+    "logo": "assets/img/logos/aio-iran.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Havafaza.svg",
+    "logo_license": "CC BY-SA 3.0",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   },
   {
     "id": "irgc-space",
@@ -15419,7 +15520,8 @@
     "identity_verified_on": null,
     "timeline_scope_fa": "رویدادها از تاریخچه واقعی توسعه و پرواز گردآوری شده‌اند. آزمون زیرمداری، قرارداد، عملیات شرکت مادر و پرتاب مداری یکسان نیستند. هر رویدادِ بدون سند اولیه با برچسب بررسی نمایش داده می‌شود.",
     "timeline_scope_en": "Historical milestones distinguish orbital flight, suborbital test, corporate agreements and parent-company heritage. Unsourced events are marked for review.",
-    "timeline_scope_ar": "تميّز الوقائع بين الإطلاق المداري والتجارب دون المدار والتاريخ المؤسسي؛ وتُوسم البيانات غير المؤكدة."
+    "timeline_scope_ar": "تميّز الوقائع بين الإطلاق المداري والتجارب دون المدار والتاريخ المؤسسي؛ وتُوسم البيانات غير المؤكدة.",
+    "founded": 1944
   },
   {
     "id": "pivdenne",
@@ -15649,7 +15751,8 @@
     "identity_verified_on": null,
     "timeline_scope_fa": "رویدادها از تاریخچه واقعی توسعه و پرواز گردآوری شده‌اند. آزمون زیرمداری، قرارداد، عملیات شرکت مادر و پرتاب مداری یکسان نیستند. هر رویدادِ بدون سند اولیه با برچسب بررسی نمایش داده می‌شود.",
     "timeline_scope_en": "Historical milestones distinguish orbital flight, suborbital test, corporate agreements and parent-company heritage. Unsourced events are marked for review.",
-    "timeline_scope_ar": "تميّز الوقائع بين الإطلاق المداري والتجارب دون المدار والتاريخ المؤسسي؛ وتُوسم البيانات غير المؤكدة."
+    "timeline_scope_ar": "تميّز الوقائع بين الإطلاق المداري والتجارب دون المدار والتاريخ المؤسسي؛ وتُوسم البيانات غير المؤكدة.",
+    "founded": 1954
   },
   {
     "id": "hanwha",
@@ -17343,7 +17446,7 @@
     "city_ar": null,
     "lat": null,
     "lon": null,
-    "founded": null,
+    "founded": 2025,
     "site": "https://stellarkinetics.om/",
     "products": [
       "Kea-1 guided two-stage suborbital vehicle",
@@ -17621,7 +17724,8 @@
     "identity_verified_on": null,
     "timeline_scope_fa": "رویدادها از تاریخچه واقعی توسعه و پرواز گردآوری شده‌اند. آزمون زیرمداری، قرارداد، عملیات شرکت مادر و پرتاب مداری یکسان نیستند. هر رویدادِ بدون سند اولیه با برچسب بررسی نمایش داده می‌شود.",
     "timeline_scope_en": "Historical milestones distinguish orbital flight, suborbital test, corporate agreements and parent-company heritage. Unsourced events are marked for review.",
-    "timeline_scope_ar": "تميّز الوقائع بين الإطلاق المداري والتجارب دون المدار والتاريخ المؤسسي؛ وتُوسم البيانات غير المؤكدة."
+    "timeline_scope_ar": "تميّز الوقائع بين الإطلاق المداري والتجارب دون المدار والتاريخ المؤسسي؛ وتُوسم البيانات غير المؤكدة.",
+    "founded": 1985
   },
   {
     "id": "exolaunch",
@@ -17735,7 +17839,14 @@
     "identity_verified_on": null,
     "timeline_scope_fa": "رویدادها از تاریخچه واقعی توسعه و پرواز گردآوری شده‌اند. آزمون زیرمداری، قرارداد، عملیات شرکت مادر و پرتاب مداری یکسان نیستند. هر رویدادِ بدون سند اولیه با برچسب بررسی نمایش داده می‌شود.",
     "timeline_scope_en": "Historical milestones distinguish orbital flight, suborbital test, corporate agreements and parent-company heritage. Unsourced events are marked for review.",
-    "timeline_scope_ar": "تميّز الوقائع بين الإطلاق المداري والتجارب دون المدار والتاريخ المؤسسي؛ وتُوسم البيانات غير المؤكدة."
+    "timeline_scope_ar": "تميّز الوقائع بين الإطلاق المداري والتجارب دون المدار والتاريخ المؤسسي؛ وتُوسم البيانات غير المؤكدة.",
+    "founded": 2011,
+    "logo": "assets/img/logos/exolaunch.png",
+    "logo_kind": "ecosystem_map_thumbnail",
+    "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
+    "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_EXOLAUNCH.png",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light"
   },
   {
     "id": "sirius-space-services",
@@ -17922,7 +18033,8 @@
     "identity_verified_on": null,
     "timeline_scope_fa": "رویدادها از تاریخچه واقعی توسعه و پرواز گردآوری شده‌اند. آزمون زیرمداری، قرارداد، عملیات شرکت مادر و پرتاب مداری یکسان نیستند. هر رویدادِ بدون سند اولیه با برچسب بررسی نمایش داده می‌شود.",
     "timeline_scope_en": "Historical milestones distinguish orbital flight, suborbital test, corporate agreements and parent-company heritage. Unsourced events are marked for review.",
-    "timeline_scope_ar": "تميّز الوقائع بين الإطلاق المداري والتجارب دون المدار والتاريخ المؤسسي؛ وتُوسم البيانات غير المؤكدة."
+    "timeline_scope_ar": "تميّز الوقائع بين الإطلاق المداري والتجارب دون المدار والتاريخ المؤسسي؛ وتُوسم البيانات غير المؤكدة.",
+    "founded": 2020
   },
   {
     "id": "hyprspace",
@@ -18756,6 +18868,7 @@
     "identity_verified_on": null,
     "timeline_scope_fa": "رویدادها از تاریخچه واقعی توسعه و پرواز گردآوری شده‌اند. آزمون زیرمداری، قرارداد، عملیات شرکت مادر و پرتاب مداری یکسان نیستند. هر رویدادِ بدون سند اولیه با برچسب بررسی نمایش داده می‌شود.",
     "timeline_scope_en": "Historical milestones distinguish orbital flight, suborbital test, corporate agreements and parent-company heritage. Unsourced events are marked for review.",
-    "timeline_scope_ar": "تميّز الوقائع بين الإطلاق المداري والتجارب دون المدار والتاريخ المؤسسي؛ وتُوسم البيانات غير المؤكدة."
+    "timeline_scope_ar": "تميّز الوقائع بين الإطلاق المداري والتجارب دون المدار والتاريخ المؤسسي؛ وتُوسم البيانات غير المؤكدة.",
+    "founded": 2019
   }
 ]

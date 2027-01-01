@@ -321,7 +321,8 @@
           ]
         }
       ]
-    }
+    },
+    "founded": 2002
   },
   {
     "id": "raspehr-0057-leaf-space",
@@ -632,7 +633,8 @@
       "language_parity": "FA_EN_AR_SECTION_DETAIL",
       "geo_precision": "approximate_city_official_address",
       "logo_status": "typographic_name_only"
-    }
+    },
+    "founded": 2014
   },
   {
     "id": "raspehr-0062-infostellar",
@@ -901,7 +903,8 @@
       "language_parity": "FA_EN_AR_SECTION_DETAIL",
       "geo_precision": "approximate_city_only_current_office_unconfirmed",
       "logo_status": "typographic_name_only"
-    }
+    },
+    "founded": 2016
   },
   {
     "id": "raspehr-gs-atlas-space-operations",
@@ -1178,7 +1181,8 @@
     "en_d": "ATLAS Space Operations is a US provider of ground-network software and managed satellite communications. Its Freedom platform gives customers unified access to a federated network of ATLAS-operated and third-party antennas. The provider record must not imply ownership of every station reachable through the network.\n\nMichigan’s economic development agency reports that the company received small-business development advice in 2017. Its First Customer programme also supported market research with the University of Michigan business school. This illustrates entrepreneurship support rather than verification of technical capabilities.\nAdditional source: https://www.michiganbusiness.org/reports-data/success-stories/atlas-space-operations/",
     "ar_d": "تُعد ATLAS Space Operations مزوداً أمريكياً لبرمجيات إدارة الشبكات الأرضية وخدمات اتصالات الأقمار. وتتيح منصة Freedom وصولاً موحداً إلى شبكة اتحادية تضم هوائيات تشغلها الشركة وشركاء من أطراف ثالثة. ولا ينبغي أن يوحي سجل المزود بملكية جميع المحطات المتاحة عبر الشبكة.\n\nتفيد هيئة التنمية الاقتصادية في ميشيغان بأن الشركة حصلت عام 2017 على استشارات لتطوير الأعمال الصغيرة. كما دعم برنامج First Customer أبحاث السوق بمشاركة كلية إدارة الأعمال بجامعة ميشيغان. ويبين ذلك دعم ريادة الأعمال لا إثبات القدرات التقنية.\nمصدر إضافي: https://www.michiganbusiness.org/reports-data/success-stories/atlas-space-operations/",
     "logo": "assets/img/orbita-logo/raspehr-gs-atlas-space-operations-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "founded": 2015
   },
   {
     "id": "raspehr-gs-rbc-signals",
@@ -1443,7 +1447,8 @@
     "en_d": "RBC Signals provides Ground Station as a Service and aggregates ground-network capacity worldwide. It combines company-owned stations with partner-operator infrastructure to provide pass scheduling, TT&C and payload downlink. Its network-location list must not be interpreted as a list of wholly owned assets.\n\nRBC Signals’ corporate biography identifies founder Christopher Richins’s education in electrical engineering at Brigham Young University, astronautics at the University of Southern California and business administration at the University of Virginia. This interdisciplinary background contextualises the company’s entrepreneurship; it does not establish operational capability or equipment ownership.\nAdditional source: https://rbcsignals.com/about/",
     "ar_d": "تقدم RBC Signals خدمة المحطات الأرضية كخدمة وتجمع سعة الشبكات الأرضية عالمياً. وتمزج بين محطاتها والبنية التحتية لمشغلين شركاء لتوفير جدولة المرور والقياس والتحكم وتنزيل بيانات الحمولات. ولا ينبغي تفسير قائمة مواقع الشبكة على أنها قائمة أصول مملوكة بالكامل.\n\nتشير السيرة الرسمية لشركة RBC Signals إلى أن مؤسسها كريستوفر ريتشينز درس الهندسة الكهربائية في جامعة بريغهام يونغ، والملاحة الفضائية في جامعة جنوب كاليفورنيا، وإدارة الأعمال في جامعة فيرجينيا. توضح هذه الخلفية متعددة التخصصات سياق ريادة الأعمال لدى الشركة، ولا تثبت قدرتها التشغيلية أو ملكية المعدات.\nمصدر إضافي: https://rbcsignals.com/about/",
     "logo": "assets/img/orbita-logo/raspehr-gs-rbc-signals-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "founded": 2015
   },
   {
     "id": "raspehr-gs-aws-ground-station",
@@ -1718,7 +1723,8 @@
     "en_d": "AWS Ground Station is Amazon’s managed service for communicating with satellites and moving data into AWS cloud infrastructure. Customers can reserve antenna time, send commands and route telemetry or payload data to cloud processing and storage. Public AWS location labels are regional and must not be plotted as exact antenna coordinates.",
     "ar_d": "AWS Ground Station خدمة مُدارة من أمازون للاتصال بالأقمار ونقل البيانات إلى البنية السحابية لـAWS. ويمكن للعملاء حجز وقت الهوائي وإرسال الأوامر ونقل القياس عن بعد أو بيانات الحمولة إلى المعالجة والتخزين السحابي. وتسميات المواقع العامة إقليمية ولا ينبغي تحويلها إلى إحداثيات دقيقة للهوائيات.",
     "logo": "assets/img/orbita-logo/raspehr-gs-aws-ground-station-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "founded": 2018
   },
   {
     "id": "raspehr-gs-viasat-real-time-earth",
@@ -2253,7 +2259,8 @@
       "orbita-ssc-south-point"
     ],
     "logo": "assets/img/orbita-logo/raspehr-gs-ssc-space-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "founded": 1972
   },
   {
     "id": "raspehr-gs-spaceit",
@@ -2542,7 +2549,8 @@
     "en_d": "Spaceit is an Estonian space-technology company offering mission-control software, Mission Control as a Service and a marketplace connecting ground-station operators with satellite missions. Its role is primarily software and operational orchestration, not ownership of all stations connected to its marketplace.",
     "ar_d": "Spaceit شركة تكنولوجيا فضائية إستونية تقدم برمجيات التحكم بالمهمات وخدمة التحكم بالمهمة كخدمة وسوقاً يربط مشغلي المحطات الأرضية بمهمات الأقمار. ويتمثل دورها أساساً في البرمجيات والتنسيق التشغيلي، وليس ملكية جميع المحطات المتصلة بسوقها.",
     "logo": "assets/img/orbita-logo/raspehr-gs-spaceit-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "founded": 2015
   },
   {
     "id": "raspehr-gs-telespazio",
@@ -2826,7 +2834,8 @@
       "esa"
     ],
     "logo": "assets/img/logos/esa.png",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "founded": 1961
   },
   {
     "id": "raspehr-gs-goonhilly-earth-station",
@@ -3128,7 +3137,8 @@
       "orbita-intuitive-machines"
     ],
     "logo": "assets/img/orbita-logo/raspehr-gs-goonhilly-earth-station-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "founded": 2009
   },
   {
     "id": "raspehr-gs-spaceopal",
@@ -3412,6 +3422,7 @@
       "raspehr-gs-telespazio"
     ],
     "logo": "assets/img/logos/esa.png",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "founded": 2009
   }
 ]

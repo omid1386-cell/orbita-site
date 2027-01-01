@@ -692,7 +692,8 @@
       "language_parity": "FA_EN_AR_SECTION_DETAIL",
       "geo_precision": "approximate_city_official_address",
       "logo_status": "typographic_name_only"
-    }
+    },
+    "founded": 2013
   },
   {
     "id": "raspehr-0046-scanway",
@@ -967,6 +968,7 @@
       "language_parity": "FA_EN_AR_SECTION_DETAIL",
       "geo_precision": "approximate_neighbourhood_official_address",
       "logo_status": "typographic_name_only"
-    }
+    },
+    "founded": 2016
   }
 ]

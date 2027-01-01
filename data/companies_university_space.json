@@ -14,7 +14,7 @@
     "lat": 51.2362,
     "lon": -0.5704,
     "coordinate_precision": "city_center_approximation",
-    "founded": null,
+    "founded": 1979,
     "parent_institution": "University of Surrey",
     "site": "https://www.surrey.ac.uk/surrey-space-centre",
     "en_d": "Space-engineering research centre at the University of Surrey; research and missions in small-satellite technologies.",
@@ -1002,7 +1002,8 @@
         "Check mission-by-mission flight heritage and distinguish proposals from achieved missions",
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
-    }
+    },
+    "founded": 1996
   },
   {
     "id": "orbita-delfi-space-lab",
@@ -1397,7 +1398,8 @@
         "Check mission-by-mission flight heritage and distinguish proposals from achieved missions",
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
-    }
+    },
+    "founded": 2004
   },
   {
     "id": "raspehr-0179-space-technology-research-laborator",
@@ -1619,6 +1621,7 @@
       "language_parity": "FA_EN_AR_SECTION_DETAIL",
       "geo_precision": "approximate_university_campus_official_address",
       "logo_status": "typographic_name_only"
-    }
+    },
+    "founded": 2018
   }
 ]
