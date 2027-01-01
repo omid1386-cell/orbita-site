@@ -324,7 +324,10 @@
       "esa",
       "esa-esoc"
     ],
-    "founded": 2005
+    "founded": 2005,
+    "identity_source_url": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Cebreros_-_DSA_2",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q2889659"
   },
   {
     "id": "orbita-ksat-svalbard",
@@ -772,7 +775,9 @@
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
     },
-    "founded": 1997
+    "founded": 1997,
+    "identity_source_url": "https://www.ksat.no/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "orbita-ksat-trollsat",
@@ -1266,7 +1271,10 @@
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
     },
-    "founded": 2007
+    "founded": 2007,
+    "identity_source_url": "https://www.ksat.no/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q4570270"
   },
   {
     "id": "orbita-ssc-kiruna",
@@ -1687,7 +1695,9 @@
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
     },
-    "founded": 1966
+    "founded": 1966,
+    "identity_source_url": "https://sscspace.com/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "orbita-ssc-santiago",
@@ -2151,7 +2161,9 @@
         "Check mission-by-mission flight heritage and distinguish proposals from achieved missions",
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
-    }
+    },
+    "identity_source_url": "https://sscspace.com/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "orbita-ssc-dongara",
@@ -2608,7 +2620,9 @@
         "Check mission-by-mission flight heritage and distinguish proposals from achieved missions",
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
-    }
+    },
+    "identity_source_url": "https://sscspace.com/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "orbita-ssc-south-point",
@@ -3080,7 +3094,10 @@
         "Check mission-by-mission flight heritage and distinguish proposals from achieved missions",
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
-    }
+    },
+    "identity_source_url": "https://sscspace.com/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q3270281"
   },
   {
     "id": "orbita-nasa-wallops-ground",
@@ -3509,7 +3526,9 @@
         "Check mission-by-mission flight heritage and distinguish proposals from achieved missions",
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
-    }
+    },
+    "identity_source_url": "https://www.nasa.gov/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "orbita-esa-new-norcia",
@@ -4056,7 +4075,9 @@
       ]
     },
     "coordinate_reference": "published_ESTRACK_antenna_location_not_facility_boundary",
-    "founded": 2003
+    "founded": 2003,
+    "identity_source_url": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/New_Norcia_-_DSA_1",
+    "identity_source_type": "official_website"
   },
   {
     "id": "orbita-esa-malargue",
@@ -4521,7 +4542,9 @@
       ]
     },
     "coordinate_reference": "published_ESTRACK_antenna_location_not_facility_boundary",
-    "founded": 2012
+    "founded": 2012,
+    "identity_source_url": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Malarguee_-_DSA_3",
+    "identity_source_type": "official_website"
   },
   {
     "id": "orbita-esa-kiruna",
@@ -4986,7 +5009,9 @@
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
     },
-    "coordinate_reference": "published_ESTRACK_antenna_location_not_facility_boundary"
+    "coordinate_reference": "published_ESTRACK_antenna_location_not_facility_boundary",
+    "identity_source_url": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Kiruna_station",
+    "identity_source_type": "official_website"
   },
   {
     "id": "orbita-esa-santa-maria",
@@ -5414,7 +5439,9 @@
       ]
     },
     "coordinate_reference": "published_ESTRACK_antenna_location_not_facility_boundary",
-    "founded": 2008
+    "founded": 2008,
+    "identity_source_url": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Santa_Maria_station",
+    "identity_source_type": "official_website"
   },
   {
     "id": "orbita-nasa-goldstone",
@@ -5892,7 +5919,9 @@
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
     },
-    "founded": 1958
+    "founded": 1958,
+    "identity_source_url": "https://www.nasa.gov/communicating-with-missions/dsn/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "orbita-nasa-madrid",
@@ -6361,7 +6390,9 @@
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
     },
-    "founded": 1964
+    "founded": 1964,
+    "identity_source_url": "https://www.nasa.gov/communicating-with-missions/dsn/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "orbita-nasa-canberra",
@@ -6853,7 +6884,9 @@
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
     },
-    "founded": 1965
+    "founded": 1965,
+    "identity_source_url": "https://www.nasa.gov/communicating-with-missions/dsn/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-0131-noaa-fairbanks-command-and-data-acq",
@@ -7188,7 +7221,9 @@
       "geo_precision": "official_published_13m_antenna_1A_not_station_centre",
       "logo_status": "typographic_name_only"
     },
-    "founded": 1962
+    "founded": 1962,
+    "identity_source_url": "https://www.nesdis.noaa.gov/about/our-offices/office-of-satellite-and-product-operations-ospo/fairbanks-command-and-data-acquisition-station-fcdas",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-esa-kourou",
@@ -7463,7 +7498,9 @@
     ],
     "logo": "assets/img/logos/esa.png",
     "logo_kind": "official_parent_organization_logo",
-    "founded": 1992
+    "founded": 1992,
+    "identity_source_url": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Kourou_station",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-esa-redu",
@@ -7738,7 +7775,9 @@
     ],
     "logo": "assets/img/logos/esa.png",
     "logo_kind": "official_parent_organization_logo",
-    "founded": 1967
+    "founded": 1967,
+    "identity_source_url": "https://esoc.esa.int/explore-our-ground-stations",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-jaxa-katsuura",
@@ -8015,7 +8054,9 @@
     ],
     "logo": "assets/img/logos/jaxa.png",
     "logo_kind": "official_parent_organization_logo",
-    "founded": 1968
+    "founded": 1968,
+    "identity_source_url": "https://track.sfo.jaxa.jp/en/facilities/katsuura.html",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-jaxa-usuda",
@@ -8292,7 +8333,9 @@
     ],
     "logo": "assets/img/logos/jaxa.png",
     "logo_kind": "official_parent_organization_logo",
-    "founded": 1984
+    "founded": 1984,
+    "identity_source_url": "https://track.sfo.jaxa.jp/en/facilities/usuda.html",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-jaxa-misasa",
@@ -8569,7 +8612,9 @@
     ],
     "logo": "assets/img/logos/jaxa.png",
     "logo_kind": "official_parent_organization_logo",
-    "founded": 2015
+    "founded": 2015,
+    "identity_source_url": "https://track.sfo.jaxa.jp/en/facilities/usuda.html",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-jaxa-okinawa",
@@ -8874,7 +8919,9 @@
     ],
     "logo": "assets/img/logos/jaxa.png",
     "logo_kind": "official_parent_organization_logo",
-    "founded": 1968
+    "founded": 1968,
+    "identity_source_url": "https://track.sfo.jaxa.jp/en/facilities/okinawa.html",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-inpe-cuiaba",
@@ -9168,7 +9215,9 @@
     },
     "logo": "assets/img/orbita-logo/raspehr-gs-inpe-cuiaba-mark.svg",
     "logo_kind": "orbita_editorial_nonofficial",
-    "founded": 1991
+    "founded": 1991,
+    "identity_source_url": "https://www.inpe.br/crc/estacoes/cuiaba/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-inpe-alcantara",
@@ -9469,7 +9518,9 @@
     "related_site_id": "alcantara",
     "logo": "assets/img/orbita-logo/raspehr-gs-inpe-alcantara-mark.svg",
     "logo_kind": "orbita_editorial_nonofficial",
-    "founded": 1991
+    "founded": 1991,
+    "identity_source_url": "https://www.inpe.br/crc/estacoes/alcantara/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-sansa-hartebeesthoek",
@@ -9784,7 +9835,9 @@
     ],
     "logo": "assets/img/logos/sansa.png",
     "logo_kind": "official_parent_organization_logo",
-    "founded": 1960
+    "founded": 1960,
+    "identity_source_url": "https://www.sansa.org.za/products-and-services/space-operations/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-ssc-clewiston",
@@ -10073,7 +10126,9 @@
       "raspehr-gs-ssc-space"
     ],
     "logo": "assets/img/orbita-logo/raspehr-gs-ssc-clewiston-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "identity_source_url": "https://sscspace.com/services/satellite-ground-stations/our-stations/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-ssc-irbene",
@@ -10368,7 +10423,9 @@
       "note_fa": "SSC عرض ۵۷٫۵۶ شمالی و طول ۲۱٫۸۶ شرقی را با دقت گرد‌شده منتشر کرده است؛ مرجع موقعیت کل سایت است، نه مختصات دقیق آنتن.",
       "note_en": "Operator-published rounded site reference (57.56 N, 21.86 E), not an exact antenna geodetic coordinate.",
       "note_ar": "إحداثيات تقريبية للموقع نشرها المشغّل (57.56 شمالاً، 21.86 شرقاً)، وليست إحداثيات جيوديسية دقيقة للهوائي."
-    }
+    },
+    "identity_source_url": "https://sscspace.com/services/satellite-ground-stations/our-stations/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-ssc-north-pole",
@@ -10678,7 +10735,9 @@
       "raspehr-gs-ssc-space"
     ],
     "logo": "assets/img/orbita-logo/raspehr-gs-ssc-north-pole-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "identity_source_url": "https://sscspace.com/services/satellite-ground-stations/our-stations/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-ssc-siracha",
@@ -10967,7 +11026,9 @@
       "raspehr-gs-ssc-space"
     ],
     "logo": "assets/img/orbita-logo/raspehr-gs-ssc-siracha-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "identity_source_url": "https://sscspace.com/services/satellite-ground-stations/our-stations/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-kari-yeoju",
@@ -11271,7 +11332,9 @@
     ],
     "logo": "assets/img/logos/kari.png",
     "logo_kind": "official_parent_organization_logo",
-    "founded": 2022
+    "founded": 2022,
+    "identity_source_url": "https://www.kari.re.kr/eng/contents/189",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-nasa-asf-fairbanks",
@@ -11593,7 +11656,9 @@
       "ar": "هذه نقطة تمثيلية لمجموعة الهوائيات الثلاث؛ ويورد دليل ناسا إحداثيات منفصلة لكل هوائي."
     },
     "logo": "assets/img/orbita-logo/raspehr-gs-nasa-asf-fairbanks-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "identity_source_url": "https://asf.alaska.edu/museum-groundstation/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-nasa-asf-richardson-as4",
@@ -11901,7 +11966,9 @@
     },
     "logo": "assets/img/orbita-logo/raspehr-gs-nasa-asf-richardson-as4-mark.svg",
     "logo_kind": "orbita_editorial_nonofficial",
-    "founded": 2022
+    "founded": 2022,
+    "identity_source_url": "https://asf.alaska.edu/museum-groundstation/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-nasa-kennedy-uplink",
@@ -12211,7 +12278,9 @@
     ],
     "related_site_id": "ksc39a",
     "logo": "assets/img/logos/nasa-logo.svg",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "identity_source_url": "https://www.nasa.gov/technology/space-comms/near-space-network-complexes/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-nasa-ponce-de-leon",
@@ -12520,7 +12589,9 @@
       "nasa"
     ],
     "logo": "assets/img/logos/nasa-logo.svg",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "identity_source_url": "https://www.nasa.gov/technology/space-comms/near-space-network-complexes/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-nasa-white-sands-complex",
@@ -12863,7 +12934,9 @@
       "nasa"
     ],
     "logo": "assets/img/logos/nasa-logo.svg",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "identity_source_url": "https://www.nasa.gov/centers-and-facilities/white-sands/enabling-vital-data-transfers/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-nasa-mcmurdo",
@@ -13166,7 +13239,9 @@
       "nasa"
     ],
     "logo": "assets/img/logos/nasa-logo.svg",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "identity_source_url": "https://www.nasa.gov/technology/space-comms/near-space-network-complexes/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-ksat-singapore",
@@ -13462,7 +13537,9 @@
       "ksat-ground-services"
     ],
     "logo": "assets/img/orbita-logo/raspehr-gs-ksat-singapore-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "identity_source_url": "https://www.nasa.gov/technology/space-comms/near-space-network-complexes/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-noaa-wcdas",
@@ -13771,7 +13848,9 @@
     },
     "logo": "assets/img/orbita-logo/raspehr-gs-noaa-wcdas-mark.svg",
     "logo_kind": "orbita_editorial_nonofficial",
-    "founded": 1965
+    "founded": 1965,
+    "identity_source_url": "https://www.nesdis.noaa.gov/about/our-offices/office-of-satellite-and-product-operations-ospo/wallops-command-and-data-acquisition-station",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-noaa-utqiagvik",
@@ -14071,6 +14150,8 @@
       "ar": "الإحداثيات هي المركز التقريبي لمجموعة هوائيي NOAA."
     },
     "logo": "assets/img/orbita-logo/raspehr-gs-noaa-utqiagvik-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "identity_source_url": "https://www.nesdis.noaa.gov/about/our-offices/office-of-satellite-and-product-operations-ospo/fairbanks-command-and-data-acquisition-station-fcdas",
+    "identity_source_type": "official_website"
   }
 ]

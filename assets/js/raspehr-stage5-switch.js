@@ -50,9 +50,15 @@
  function note(message){status.textContent=message||'';status.hidden=!message;}
  // v24: 2D <-> 3D is a short "portal": the globe opens as a circle growing from the 3D button
  // and closes back into it, instead of an instant swap. Reduced-motion users get the instant swap.
- let portalTimer=0;
+ let portalTimer=0,lastXf=null;
+ const xfOK=()=>!!(global.KeybanXfade&&global.KeybanXfade.enabled());
+ function xfCtx(on){return {isReady:()=>ready,onDone:()=>{if(on){root.body.classList.toggle('raspehr-stage5-active',active);}else{stage6Visible(false);}global.dispatchEvent(new Event('keyban:mode-changed'));}};}
  function portal(on){
   global.clearTimeout(portalTimer);
+  if(xfOK()){overlay.classList.remove('kb-portal-in','kb-portal-out');
+   if(on){global.KeybanXfade.enter(xfCtx(true));}
+   else{const pose=lastXf;lastXf=null;global.KeybanXfade.exit(pose,xfCtx(false));}
+   return;}
   overlay.classList.remove('kb-portal-in','kb-portal-out');
   const reduced=global.matchMedia&&global.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(reduced){overlay.hidden=!on;return;}
@@ -64,7 +70,7 @@
   else if(!overlay.hidden){overlay.classList.add('kb-portal-out');
    portalTimer=global.setTimeout(()=>{overlay.classList.remove('kb-portal-out');if(!active)overlay.hidden=true;},460);}
  }
- function toggleVisual(on){active=on;portal(on);root.body.classList.toggle('raspehr-stage5-active',on);
+ function toggleVisual(on){active=on;portal(on);if(!xfOK()||!on)root.body.classList.toggle('raspehr-stage5-active',on);global.dispatchEvent(new Event('keyban:mode-changed'));
   // The parent button only enters 3D. The globe toolbar owns the sole return
   // control, so there are never two competing return buttons.
   button.setAttribute('aria-pressed',String(on));
@@ -83,7 +89,7 @@
  function finishBack(state,message){
   global.clearTimeout(pendingTimer);
   if(state){Promise.resolve(global.RaspehrStage5MapAdapter.applyState(state)).catch(function(err){console.warn('[Stage5] 2D state restore',err);});}
-  toggleVisual(false);stage6Visible(false);note(message||'');
+  toggleVisual(false);if(!xfOK())stage6Visible(false);note(message||'');
   // When the restored 2D view has a dossier open, focus its close button
   // instead of moving keyboard focus behind the dossier.
   syncDossierVisibility();
@@ -108,10 +114,10 @@
   if(d.type==='ready'){
    ready=true;
    stage6Visible(active);
-   if(active){send('apply',global.RaspehrStage5MapAdapter.getState(),revision);note('');}
-  }else if(d.type==='snapshot' && active && d.requestId===revision){finishBack(d.state);}
-  else if(d.type==='switchTo2d' && active){revision++;finishBack(d.state);}
+   if(active){send('apply',global.RaspehrStage5MapAdapter.getState(),revision);note('');if(global.KeybanXfade)global.KeybanXfade.onReady();}
+  }else if(d.type==='snapshot' && active && d.requestId===revision){lastXf=d.xf||null;finishBack(d.state);}
+  else if(d.type==='switchTo2d' && active){revision++;lastXf=d.xf||null;finishBack(d.state);}
   else if(d.type==='failure'){note('نمای سه‌بعدی با خطا مواجه شد: '+String(d.message||'').slice(0,180));}
  });
- global.RaspehrStage5Switch={activate,deactivate,isActive:()=>active};
+ global.RaspehrStage5Switch={activate,deactivate,isActive:()=>active,warm:warmGlobe};
 })(window);

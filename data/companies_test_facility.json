@@ -311,7 +311,9 @@
     "linked_entities": [
       "esa"
     ],
-    "founded": 1975
+    "founded": 1975,
+    "identity_source_url": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Test_centre",
+    "identity_source_type": "official_website"
   },
   {
     "id": "orbita-inpe-lit",
@@ -666,7 +668,9 @@
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
     },
-    "founded": 1987
+    "founded": 1987,
+    "identity_source_url": "https://www.gov.br/inpe/pt-br/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-0106-isro-isite-satellite-integration-an",
@@ -874,7 +878,9 @@
       "geo_precision": "approximate_neighbourhood_official_facility_address",
       "logo_status": "official_parent_org"
     },
-    "founded": 2006
+    "founded": 2006,
+    "identity_source_url": "https://www.isro.gov.in/URSC.html",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-0113-nasa-in-space-propulsion-facility",
@@ -1083,6 +1089,9 @@
       "geo_precision": "approximate_campus_not_b2_chamber",
       "logo_status": "official_parent_org"
     },
-    "founded": 1941
+    "founded": 1941,
+    "identity_source_url": "https://www.nasa.gov/centers-and-facilities/glenn/in-space-propulsion-facility/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q7572664"
   }
 ]

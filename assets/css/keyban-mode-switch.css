@@ -1,0 +1,18 @@
+/* Keyban v74 — persistent 2D | 3D switch + seamless-transition support */
+:root{--kbs-glass:rgba(16,38,58,.94);--kbs-bd:#1D4054;--kbs-tx:#E8EDF2;--kbs-mut:#8AA4B8;--kbs-on:#36A9D6;--kbs-ont:#04121f;--kbs-sh:0 10px 28px rgba(0,8,20,.5)}
+html[data-theme="light"]{--kbs-glass:rgba(255,255,255,.86);--kbs-bd:rgba(0,125,145,.22);--kbs-tx:#0c2b33;--kbs-mut:#4d6b73;--kbs-on:#007d91;--kbs-ont:#fff;--kbs-sh:0 8px 26px rgba(0,40,50,.22)}
+.kb-mode-switch{position:absolute;z-index:60;top:12px;left:12px;display:flex;gap:2px;padding:3px;border-radius:999px;background:var(--kbs-glass);border:1px solid var(--kbs-bd);box-shadow:var(--kbs-sh);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);direction:rtl}
+.kb-mode-switch button{display:flex;align-items:center;gap:6px;min-width:44px;height:38px;padding:0 13px;border:0;border-radius:999px;background:transparent;color:var(--kbs-mut);font:600 13px/1 Dana,Vazirmatn,system-ui,sans-serif;cursor:pointer;transition:background .25s ease,color .25s ease;-webkit-tap-highlight-color:transparent}
+.kb-mode-switch button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.kb-mode-switch button[aria-pressed="true"]{background:var(--kbs-on);color:var(--kbs-ont)}
+.kb-mode-switch button:focus-visible{outline:3px solid var(--kbs-on);outline-offset:2px}
+@media(max-width:700px){.kb-mode-switch{top:10px;left:10px}.kb-mode-switch button{height:36px;min-width:40px;padding:0 10px;font-size:12px;justify-content:center}.kb-mode-switch button span{display:none}}
+/* old single 3D button is replaced by the switch */
+#raspehrStage5Dock{display:none!important}
+/* keep the switch alive while the globe is active, but not over dossiers / dialogs */
+body.raspehr-stage5-active #view-map > #kbModeSwitch,body.kb-xf-running #view-map > #kbModeSwitch{visibility:visible!important;pointer-events:auto!important}
+body.raspehr-stage5-detail-open #kbModeSwitch,#view-map:has(> #detail.open) > #kbModeSwitch,body:has(dialog[open]) #kbModeSwitch{display:none!important}
+/* while crossfading, the 2D map stays visible beneath the globe */
+body.kb-xf-running #view-map #map{visibility:visible!important}
+body.kb-xf-running #view-map > :not(#map):not(#raspehr3dOverlay):not(#kbModeSwitch){opacity:0;transition:opacity .2s ease}
+#raspehr3dOverlay.kb-xf{will-change:opacity}

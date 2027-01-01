@@ -1,0 +1,39 @@
+# Daily refresh of data/sats.json (orbital elements for the 3D "satellites" mode).
+# CelesTrak updates its elements several times a day; one pull per day is plenty and polite.
+name: refresh-satellites
+on:
+  schedule:
+    - cron: '41 3 * * *'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: orbita-satellites-refresh
+  cancel-in-progress: false
+jobs:
+  refresh-sats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          persist-credentials: true
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Fetch, build and validate (keeps the old file on any failure)
+        run: python tools/refresh_sats.py --apply
+      - name: Commit only if changed
+        run: |
+          git config user.name 'orbita-refresh-bot'
+          git config user.email 'orbita-refresh-bot@users.noreply.github.com'
+          git add data/sats.json
+          if git diff --cached --quiet; then
+            echo 'No changes.'
+          else
+            git commit -m "Auto-refresh satellite elements $(date -u +%Y-%m-%dT%H:%M)Z"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || { git rebase --abort; exit 1; }
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi

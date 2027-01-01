@@ -2,8 +2,8 @@
 """Build ORBITA satellite dataset: merges Celestrak TLEs + SATCAT metadata into compact JSON."""
 import csv, json, os, glob
 
-SRC = "/tmp/tle"
-OUT = "/home/user/spaceapp/data"
+SRC = os.environ.get("SATS_SRC", "/tmp/tle")
+OUT = os.environ.get("SATS_OUT", "/home/user/spaceapp/data")
 
 GROUP_FA = {
     "stations": ("ایستگاه‌های فضایی", "Space stations"),
@@ -84,14 +84,24 @@ def orbit_class(apo, per, inc, period):
     return "leo"
 
 # ---------- read group membership ----------
+# Group files can be <g>.csv (CelesTrak FORMAT=csv, has NORAD_CAT_ID; works for 9-digit ids)
+# or the legacy <g>.tle (5-digit ids only).
 groups = {}
+for path in sorted(glob.glob(os.path.join(SRC, "*.csv"))):
+    g = os.path.basename(path)[:-4]
+    if g in ("satcat",):
+        continue
+    for row in csv.DictReader(open(path, encoding="utf-8", errors="ignore")):
+        try:
+            groups.setdefault(int(row["NORAD_CAT_ID"]), g)
+        except Exception:
+            continue
 for path in glob.glob(os.path.join(SRC, "*.tle")):
     g = os.path.basename(path)[:-4]
     if g == "active":
         continue
     lines = [l.rstrip() for l in open(path, encoding="utf-8", errors="ignore") if l.strip()]
     for i in range(0, len(lines) - 2, 3):
-        n = lines[i + 1].split()[1].strip("U").split("U")[0]
         try:
             nid = int(lines[i + 1][2:7])
         except Exception:
@@ -113,42 +123,80 @@ def num(v):
     except Exception:
         return None
 
-# ---------- active TLEs ----------
-lines = [l.rstrip() for l in open(os.path.join(SRC, "active.tle"), encoding="utf-8", errors="ignore") if l.strip()]
-sats, owners, gnames = [], {}, {}
-for i in range(0, len(lines) - 2, 3):
-    name, l1, l2 = lines[i].strip(), lines[i + 1], lines[i + 2]
-    if not l1.startswith("1 ") or not l2.startswith("2 "):
-        continue
+# ---------- active objects ----------
+# CelesTrak: 5-digit catalogue numbers ran out on 2026-07-11, newer objects have no TLE.
+# data = OMM json (authoritative list). When a TLE exists for the id it is kept (t1/t2, used by the
+# legacy 2D orbit page too); otherwise t1/t2 are empty and the compact OMM elements go in "omm".
+tle = {}
+tpath = os.path.join(SRC, "active.tle")
+if os.path.exists(tpath):
+    tl = [l.rstrip() for l in open(tpath, encoding="utf-8", errors="ignore") if l.strip()]
+    for i in range(0, len(tl) - 2, 3):
+        a, b = tl[i + 1], tl[i + 2]
+        if a.startswith("1 ") and b.startswith("2 "):
+            try:
+                tle[int(a[2:7])] = (tl[i].strip(), a, b)
+            except Exception:
+                pass
+
+OMM_KEYS = ["EPOCH", "MEAN_MOTION", "ECCENTRICITY", "INCLINATION", "RA_OF_ASC_NODE", "ARG_OF_PERICENTER",
+            "MEAN_ANOMALY", "BSTAR", "MEAN_MOTION_DOT", "MEAN_MOTION_DDOT"]
+
+def omm_pack(o):
     try:
-        nid = int(l1[2:7])
+        return [str(o["EPOCH"])] + [float(o[k]) for k in OMM_KEYS[1:]]
     except Exception:
-        continue
+        return None
+
+items = []   # (nid, name, l1, l2, omm)
+jpath = os.path.join(SRC, "active.json")
+if os.path.exists(jpath):
+    for o in json.load(open(jpath, encoding="utf-8")):
+        try:
+            nid = int(o["NORAD_CAT_ID"])
+        except Exception:
+            continue
+        if nid in tle:
+            n, a, b = tle[nid]
+            items.append((nid, n, a, b, None))
+        else:
+            pk = omm_pack(o)
+            if pk:
+                items.append((nid, str(o.get("OBJECT_NAME", "")).strip(), "", "", pk))
+else:
+    for nid, (n, a, b) in tle.items():
+        items.append((nid, n, a, b, None))
+
+sats, owners, gnames = [], {}, {}
+for nid, name, l1, l2, omm in items:
     m = meta.get(nid, {})
     apo, per = num(m.get("APOGEE")), num(m.get("PERIGEE"))
     inc, period = num(m.get("INCLINATION")), num(m.get("PERIOD"))
     if inc is None:
         try:
-            inc = float(l2[8:16])
+            inc = float(l2[8:16]) if l2 else (omm[3] if omm else 0.0)
         except Exception:
             inc = 0.0
     own = (m.get("OWNER") or "UNK").strip()
     grp = groups.get(nid, "other")
     owners[own] = OWNER_FA.get(own, (own, own))
     gnames[grp] = GROUP_FA.get(grp, (grp, grp))
-    sats.append([
+    row = [
         nid, name, l1, l2, grp, own,
         (m.get("LAUNCH_DATE") or ""), (m.get("LAUNCH_SITE") or ""),
         round(period, 1) if period else None,
         round(inc, 2) if inc is not None else None,
         int(apo) if apo else None, int(per) if per else None,
         (m.get("RCS") or ""), orbit_class(apo, per, inc, period),
-    ])
+    ]
+    if omm:
+        row.append(omm)
+    sats.append(row)
 
 sats.sort(key=lambda s: (s[13] != "geo", s[0]))
 out = {
-    "epoch": "",
-    "fields": ["id", "name", "t1", "t2", "grp", "own", "launch", "site", "period", "inc", "apo", "per", "rcs", "cls"],
+    "epoch": os.environ.get("SATS_EPOCH", ""),
+    "fields": ["id", "name", "t1", "t2", "grp", "own", "launch", "site", "period", "inc", "apo", "per", "rcs", "cls", "omm"],
     "owners": owners, "groups": gnames, "sats": sats,
 }
 json.dump(out, open(os.path.join(OUT, "sats.json"), "w", encoding="utf-8"),

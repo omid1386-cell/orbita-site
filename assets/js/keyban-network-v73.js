@@ -102,7 +102,7 @@
     var steps = h("div", "kb73-steps"); ["s1", "s2", "s3"].forEach(function (k, i) { var s = h("div", "kb73-st"); s.appendChild(h("b", "", nf(i + 1))); s.appendChild(D.createTextNode(T(k))); steps.appendChild(s); }); r.appendChild(steps);
     hero.appendChild(r); root.appendChild(hero);
     var stt = DATA.stats, stats = h("div", "kb73-stats");
-    [[nf(DATA.nodes.filter(function (n) { return n.c !== "owner"; }).length), T("cos")], [nf(stt.tier1), T("vrel")], [nf(stt.tier3), T("crel")]].forEach(function (x, i) { var s = h("div", "kb73-stat" + (i === 1 ? " v" : i === 2 ? " c" : "")); s.appendChild(h("strong", "", x[0])); s.appendChild(h("span", "", x[1])); stats.appendChild(s); });
+    [[nf(DATA.nodes.filter(function (n) { return n.c !== "owner"; }).length), T("cos")], [nf(stt.tier1 + (stt.tier2 || 0)), T("vrel")], [nf(stt.tier3), T("crel")]].forEach(function (x, i) { var s = h("div", "kb73-stat" + (i === 1 ? " v" : i === 2 ? " c" : "")); s.appendChild(h("strong", "", x[0])); s.appendChild(h("span", "", x[1])); stats.appendChild(s); });
     root.appendChild(stats);
     var bar = h("div", "kb73-bar"); var inp = h("input"); inp.type = "search"; inp.placeholder = T("search"); inp.value = st.q; inp.setAttribute("aria-label", T("search")); bar.appendChild(inp); root.appendChild(bar);
     var chips = h("div", "kb73-chips"); function chip(k, label, color, n) { var b = h("button", "kb73-chip" + (st.cat === k ? " on" : "")); b.type = "button"; if (color) { var d = h("i", "kb73-dot"); d.style.background = color; b.appendChild(d); } b.appendChild(D.createTextNode(label)); if (n != null) b.appendChild(h("small", "", nf(n))); b.addEventListener("click", function () { st.cat = k; st.page = 1; renderGrid(); chips.querySelectorAll(".kb73-chip").forEach(function (x) { x.classList.remove("on"); }); b.classList.add("on"); }); chips.appendChild(b); }
@@ -150,7 +150,7 @@
     tx.appendChild(h("div", "kb73-sub", catName(catOf(n)) + (n.co ? " · " + (lang() === 0 ? n.co : n.coe || n.co) : ""))); hd.appendChild(tx);
     if (n.c !== "owner") { var p = h("button", "kb73-btn pri", "📖 " + T("profile")); p.type = "button"; p.addEventListener("click", function () { openProfile(n); }); hd.appendChild(p); }
     root.appendChild(hd);
-    var nv = all.filter(function (e) { return e.r === 1; }).length, nc = all.length - nv;
+    var nv = all.filter(function (e) { return e.r <= 2; }).length, nc = all.length - nv;
     var bs = h("div", "kb73-badges"); var v = badge(1); v.textContent = nf(nv) + " " + T("verified"); var c = badge(3); c.textContent = nf(nc) + " " + T("cand"); bs.appendChild(v); bs.appendChild(c);
     var partners = {}; all.forEach(function (e) { partners[e.a === n.id ? e.b : e.a] = 1; }); bs.appendChild(h("span", "kb73-sub", nf(Object.keys(partners).length) + " " + T("partners"))); root.appendChild(bs);
     if (!all.length) { root.appendChild(h("div", "kb73-load", T("none"))); renderMissions(n); return; }
@@ -181,7 +181,7 @@
     [0, 1].forEach(function (ri) {
       var m = per[ri]; for (var i = 0; i < m && idx < show.length; i++, idx++) {
         var e = show[idx], o = other(e, n.id), a = 2 * Math.PI * (i + (ri ? 0.5 : 0)) / m - Math.PI / 2, r = rings[ri], x = cx + r[0] * Math.cos(a), y = cy + r[1] * Math.sin(a), c = COL[catOf(o)];
-        var ln = svg("line", { x1: cx, y1: cy, x2: x, y2: y, class: "kb73-edge " + (e.r === 1 ? "v" : "c") }); lines.appendChild(ln);
+        var ln = svg("line", { x1: cx, y1: cy, x2: x, y2: y, class: "kb73-edge " + (e.r <= 2 ? "v" : "c") }); lines.appendChild(ln);
         var pw = ri ? 56 : 66, ph2 = ri ? 34 : 40, bgc = o.lg ? (o.lb ? "#fff" : "#0b1220") : "#fff";
         var g = svg("g", { class: "kb73-node" + (st.sel === e ? " sel" : ""), tabindex: "0", role: "button", "aria-label": nm(o) });
         g.appendChild(svg("rect", { x: x - pw / 2, y: y - ph2 / 2, width: pw, height: ph2, rx: 9, fill: bgc, stroke: "rgba(140,160,200,.45)", "stroke-width": 1, class: "kb73-plate" }));
@@ -208,7 +208,7 @@
       groups[k].forEach(function (e) { var o = e.a === n.id ? e.b : e.a; if (seen[k + o]) return; seen[k + o] = 1; rows.push(e); });
       g.appendChild(h("h4", "", TYPES[k][lang()] + " · " + nf(rows.length)));
       rows.slice(0, st.all ? 999 : 8).forEach(function (e) {
-        var o = other(e, n.id), r = h("button", "kb73-row" + (st.sel === e ? " on" : "")); r.type = "button"; r.appendChild(logoEl(o, 26)); r.appendChild(h("span", "kb73-rn", nm(o))); r.appendChild(badge(e.r === 1 ? 1 : 3));
+        var o = other(e, n.id), r = h("button", "kb73-row" + (st.sel === e ? " on" : "")); r.type = "button"; r.appendChild(logoEl(o, 26)); r.appendChild(h("span", "kb73-rn", nm(o))); r.appendChild(badge(e.r <= 2 ? 1 : 3));
         r.addEventListener("click", function () { st.sel = e; reRenderFocusBodyKeep(); list.querySelectorAll(".kb73-row").forEach(function (x) { x.classList.remove("on"); }); r.classList.add("on"); var cd = D.getElementById("kb73-card"); if (cd && phone() && cd.scrollIntoView) cd.scrollIntoView({ block: "nearest", behavior: "smooth" }); }); g.appendChild(r);
       });
       if (rows.length > 8 && !st.all) { var mb = h("button", "kb73-link", T("showAll") + " (" + nf(rows.length) + ")"); mb.type = "button"; mb.addEventListener("click", function () { st.all = true; reRenderFocusBody(); }); g.appendChild(mb); }
@@ -218,14 +218,14 @@
   }
   function renderCard() {
     var cd = D.getElementById("kb73-card"); if (!cd) return; clear(cd); var e = st.sel; if (!e) return; var n = byId[st.focus], o = other(e, n.id);
-    var hd = h("div", "kb73-chd"); hd.appendChild(h("b", "", nm(n) + (e.t === "owner" ? (e.a === n.id ? " → " : " ← ") : " ↔ ") + nm(o))); hd.appendChild(badge(e.r === 1 ? 1 : 3)); cd.appendChild(hd);
+    var hd = h("div", "kb73-chd"); hd.appendChild(h("b", "", nm(n) + (e.t === "owner" ? (e.a === n.id ? " → " : " ← ") : " ↔ ") + nm(o))); hd.appendChild(badge(e.r <= 2 ? 1 : 3)); cd.appendChild(hd);
     function row(k, v) { var r = h("div", "kb73-crow"); r.appendChild(h("span", "", T(k))); var x = h("span"); if (typeof v === "string") x.textContent = v; else x.appendChild(v); r.appendChild(x); cd.appendChild(r); }
     row("type", TYPES[e.t][lang()]);
     if (e.pct) row("pct", nf(e.pct) + (lang() === 1 ? "%" : "٪"));
-    row("status", e.r === 1 ? T("okV") : T("waitV"));
-    if (e.r === 1) { var tx = lang() === 2 ? e.ar : lang() === 1 ? e.en : e.fa; if (tx) cd.appendChild(h("p", "kb73-ctx", tx)); if (e.ck) row("checked", e.ck); }
+    row("status", e.r <= 2 ? T("okV") : T("waitV"));
+    if (e.r <= 2) { var tx = lang() === 2 ? e.ar : lang() === 1 ? e.en : e.fa; if (tx) cd.appendChild(h("p", "kb73-ctx", tx)); if (e.ck) row("checked", e.ck); }
     else { cd.appendChild(h("p", "kb73-ctx note", T("note3"))); if (e.note) { var q = h("p", "kb73-ctx en"); q.setAttribute("dir", "ltr"); q.appendChild(h("small", "", T("orig") + ": ")); q.appendChild(D.createTextNode(e.note)); cd.appendChild(q); } }
-    if (e.u) { var a = h("a", "kb73-link", T("srcOpen") + " ↗"); a.href = e.u; a.target = "_blank"; a.rel = "noopener noreferrer"; row("source", a); } else row("source", e.r === 1 ? "—" : "Astro Stack · CC BY 4.0");
+    if (e.u) { var a = h("a", "kb73-link", T("srcOpen") + " ↗"); a.href = e.u; a.target = "_blank"; a.rel = "noopener noreferrer"; row("source", a); } else row("source", e.r <= 2 ? "—" : "Astro Stack · CC BY 4.0");
     var ex = h("button", "kb73-btn pri", "🔎 " + T("explore")); ex.type = "button"; ex.addEventListener("click", function () { focus(o.id); }); cd.appendChild(ex);
   }
   function renderMissions(n) {

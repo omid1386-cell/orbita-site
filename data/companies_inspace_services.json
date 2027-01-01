@@ -291,7 +291,10 @@
           ]
         }
       ]
-    }
+    },
+    "identity_source_url": "https://dorbit.space/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q116214401"
   },
   {
     "id": "orbita-intuitive-machines",
@@ -679,7 +682,10 @@
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
     },
-    "founded": 2013
+    "founded": 2013,
+    "identity_source_url": "https://www.intuitivemachines.com/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q60760151"
   },
   {
     "id": "orbita-astroscale",
@@ -1116,7 +1122,10 @@
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
     },
-    "founded": 2013
+    "founded": 2013,
+    "identity_source_url": "https://www.astroscale.com/en/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q60753705"
   },
   {
     "id": "raspehr-0091-momentus",
@@ -1379,6 +1388,9 @@
     "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
     "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_Momentus.png",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://www.momentus.space/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q85786082"
   }
 ]

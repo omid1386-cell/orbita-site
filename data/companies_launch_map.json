@@ -23,7 +23,17 @@
     ],
     "founded": 2002,
     "site": "https://www.spacex.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/spacex.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+    "logo_license": "Public domain",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://www.spacex.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q193701"
   },
   {
     "id": "ula",
@@ -46,7 +56,16 @@
     ],
     "founded": 2006,
     "site": "https://www.ulalaunch.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/ula.png",
+    "logo_kind": "official_site_logo",
+    "logo_source_type": "official_website",
+    "logo_source_url": "https://www.ulalaunch.com",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://www.ulalaunch.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q1236833"
   },
   {
     "id": "blueorigin",
@@ -77,7 +96,10 @@
     "logo_source_url": "https://commons.wikimedia.org/wiki/File:Blue_Origin_new_logo.svg",
     "logo_license": "Public domain",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://blueorigin.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q885836"
   },
   {
     "id": "rocketlab",
@@ -102,7 +124,9 @@
     ],
     "founded": 2006,
     "site": "https://rocketlabusa.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://rocketlabusa.com",
+    "identity_source_type": "official_website"
   },
   {
     "id": "firefly",
@@ -132,7 +156,10 @@
     "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
     "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_Firefly_Aerospace.png",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://fireflyspace.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q17492679"
   },
   {
     "id": "relativity",
@@ -161,7 +188,10 @@
     "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
     "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_Relativity_White_RGB.png",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://relativityspace.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q54263821"
   },
   {
     "id": "stoke",
@@ -184,7 +214,17 @@
     ],
     "founded": 2019,
     "site": "https://stokespace.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/stoke.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Stoke_Space_SVG_logo.svg",
+    "logo_license": "Public domain",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://stokespace.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q110236286"
   },
   {
     "id": "northrop",
@@ -209,7 +249,17 @@
     ],
     "founded": 1994,
     "site": "https://northropgrumman.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/northrop.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Northrop_Grumman_logo_blue-on-clear_2020.svg",
+    "logo_license": "Public domain",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://northropgrumman.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q86894155"
   },
   {
     "id": "sierraspace",
@@ -238,7 +288,10 @@
     "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
     "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_Sierra-Space_logo-no-tagline.jpg",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://sierraspace.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q109256454"
   },
   {
     "id": "abl",
@@ -260,7 +313,9 @@
     ],
     "founded": 2017,
     "site": "https://ablspacesystems.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://ablspacesystems.com",
+    "identity_source_type": "official_website"
   },
   {
     "id": "astra",
@@ -283,7 +338,10 @@
     ],
     "founded": 2016,
     "site": "https://astra.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://astra.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q18156798"
   },
   {
     "id": "virgingalactic",
@@ -305,7 +363,17 @@
     ],
     "founded": 2004,
     "site": "https://virgingalactic.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/virgingalactic.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Virgin_Galactic_logo.svg",
+    "logo_license": "Public domain",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://virgingalactic.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q373225"
   },
   {
     "id": "boeing",
@@ -336,7 +404,10 @@
     "logo_source_url": "https://commons.wikimedia.org/wiki/File:Boeing_full_logo.svg",
     "logo_license": "Public domain",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://boeing.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q795324"
   },
   {
     "id": "lockheed",
@@ -359,7 +430,17 @@
     ],
     "founded": 1995,
     "site": "https://lockheedmartin.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/lockheed.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_logo_%282011%E2%80%932022%29.svg",
+    "logo_license": "Public domain",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://lockheedmartin.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q2913694"
   },
   {
     "id": "arianespace",
@@ -389,7 +470,10 @@
     "logo_source_url": "https://commons.wikimedia.org/wiki/File:Arianespace_wo_wordmark.svg",
     "logo_license": "Public domain",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://arianespace.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q309867"
   },
   {
     "id": "arianegroup",
@@ -413,7 +497,10 @@
     ],
     "founded": 2015,
     "site": "https://ariane.group",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://ariane.group",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q19951610"
   },
   {
     "id": "avio",
@@ -443,7 +530,10 @@
     "logo_source_url": "https://commons.wikimedia.org/wiki/File:Avio_logo.svg",
     "logo_license": "Public domain",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://avio.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q791069"
   },
   {
     "id": "isar",
@@ -465,7 +555,17 @@
     ],
     "founded": 2018,
     "site": "https://isaraerospace.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/isar.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Isar_Aerospace_logo.svg",
+    "logo_license": "Public domain",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://isaraerospace.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q104779603"
   },
   {
     "id": "rfa",
@@ -493,7 +593,9 @@
     "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
     "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_RFA-logo.png",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://rfa.space",
+    "identity_source_type": "official_website"
   },
   {
     "id": "hyimpulse",
@@ -522,7 +624,10 @@
     "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
     "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_HyImpulse-logo.png",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://hyimpulse.de",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q110970914"
   },
   {
     "id": "orbex",
@@ -544,7 +649,10 @@
     ],
     "founded": 2015,
     "site": "https://orbex.space",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://orbex.space",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q60775638"
   },
   {
     "id": "skyrora",
@@ -573,7 +681,10 @@
     "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
     "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_Skyrora_logo_black.png",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://skyrora.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q56367812"
   },
   {
     "id": "pldspace",
@@ -596,7 +707,17 @@
     ],
     "founded": 2011,
     "site": "https://pldspace.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/pldspace.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:PLD_Logo_black.svg",
+    "logo_license": "Public domain",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://pldspace.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q21076153"
   },
   {
     "id": "latitude",
@@ -618,7 +739,17 @@
     ],
     "founded": 2019,
     "site": "https://latitude.eu",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/latitude.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Logo_Latitude.svg",
+    "logo_license": "CC BY-SA 4.0",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://latitude.eu",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q106599373"
   },
   {
     "id": "maiaspace",
@@ -645,7 +776,10 @@
     "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
     "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_MaiaSpace-logo.png",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://maia-space.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q110680517"
   },
   {
     "id": "progress-rocket",
@@ -667,7 +801,10 @@
     ],
     "founded": 1996,
     "site": "https://samspace.ru",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://samspace.ru",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q136426"
   },
   {
     "id": "khrunichev",
@@ -690,7 +827,9 @@
     ],
     "founded": 1916,
     "site": "https://khrunichev.ru",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://khrunichev.ru",
+    "identity_source_type": "official_website"
   },
   {
     "id": "energia",
@@ -714,7 +853,10 @@
     ],
     "founded": 1946,
     "site": "https://energia.ru",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://energia.ru",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q763402"
   },
   {
     "id": "calt",
@@ -738,7 +880,10 @@
     ],
     "founded": 1957,
     "site": "https://calt.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://calt.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q5099556"
   },
   {
     "id": "sast",
@@ -760,7 +905,10 @@
     ],
     "founded": 1961,
     "site": "https://spacechina.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://spacechina.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q2777589"
   },
   {
     "id": "expace",
@@ -782,7 +930,10 @@
     ],
     "founded": 2016,
     "site": "https://expace.com.cn",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://expace.com.cn",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q48771107"
   },
   {
     "id": "landspace",
@@ -804,7 +955,10 @@
     ],
     "founded": 2015,
     "site": "https://landspace.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://landspace.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q48772158"
   },
   {
     "id": "ispace-cn",
@@ -826,7 +980,10 @@
     ],
     "founded": 2016,
     "site": "https://i-space.com.cn",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://i-space.com.cn",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q56692271"
   },
   {
     "id": "galactic-energy",
@@ -848,7 +1005,15 @@
     ],
     "founded": 2018,
     "site": "https://galactic-energy.cn",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/galactic-energy.png",
+    "logo_kind": "official_site_logo",
+    "logo_source_type": "official_website",
+    "logo_source_url": "https://galactic-energy.cn",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "identity_source_url": "https://galactic-energy.cn",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q104635667"
   },
   {
     "id": "space-pioneer",
@@ -870,7 +1035,9 @@
     ],
     "founded": 2019,
     "site": "https://spacepioneer.cc",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://spacepioneer.cc",
+    "identity_source_type": "official_website"
   },
   {
     "id": "orienspace",
@@ -892,7 +1059,17 @@
     ],
     "founded": 2020,
     "site": "https://orienspace.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/orienspace.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Orienspace_Logo2.png",
+    "logo_license": "Public domain",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://orienspace.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q110921195"
   },
   {
     "id": "deepblue",
@@ -920,7 +1097,9 @@
     "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
     "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_Deep-Blue-Aerospace.png",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://deepblueaerospace.com",
+    "identity_source_type": "official_website"
   },
   {
     "id": "casspace",
@@ -948,7 +1127,9 @@
     "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
     "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_CAS-Space-logo.jpg",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://cas-space.com",
+    "identity_source_type": "official_website"
   },
   {
     "id": "skyroot",
@@ -970,7 +1151,17 @@
     ],
     "founded": 2018,
     "site": "https://skyroot.in",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/skyroot.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Skyroot_Logo.svg",
+    "logo_license": "Public domain",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://skyroot.in",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q98525422"
   },
   {
     "id": "agnikul",
@@ -992,7 +1183,16 @@
     ],
     "founded": 2017,
     "site": "https://agnikul.in",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/agnikul.png",
+    "logo_kind": "official_site_logo",
+    "logo_source_type": "official_website",
+    "logo_source_url": "https://agnikul.in",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://agnikul.in",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q104879236"
   },
   {
     "id": "mhi",
@@ -1015,7 +1215,17 @@
     ],
     "founded": 1884,
     "site": "https://mhi.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/mhi.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_heavyindustries_mhi_logo.svg",
+    "logo_license": "Public domain",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://mhi.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q648280"
   },
   {
     "id": "interstellar-jp",
@@ -1043,7 +1253,10 @@
     "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
     "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_Interstellar-Space-Technologies-logo.jpg",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://istellartech.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q11243767"
   },
   {
     "id": "spaceone",
@@ -1064,7 +1277,17 @@
     ],
     "founded": 2018,
     "site": "https://space-one.co.jp",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/spaceone.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:SPACE_ONE_logo.svg",
+    "logo_license": "Public domain",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://space-one.co.jp",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q119658212"
   },
   {
     "id": "innospace",
@@ -1086,7 +1309,10 @@
     ],
     "founded": 2017,
     "site": "https://innospc.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://innospc.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q118669956"
   },
   {
     "id": "gilmour",
@@ -1109,7 +1335,14 @@
     ],
     "founded": 2012,
     "site": "https://gspacetech.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/gilmour.png",
+    "logo_kind": "official_site_logo",
+    "logo_source_type": "official_website",
+    "logo_source_url": "https://gspacetech.com",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "identity_source_url": "https://gspacetech.com",
+    "identity_source_type": "official_website"
   },
   {
     "id": "iai",
@@ -1139,7 +1372,10 @@
     "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
     "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_IAI.png",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://iai.co.il",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q876017"
   },
   {
     "id": "aio-iran",
@@ -1169,7 +1405,10 @@
     "logo_source_url": "https://commons.wikimedia.org/wiki/File:Havafaza.svg",
     "logo_license": "CC BY-SA 3.0",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://mod.ir",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q1089480"
   },
   {
     "id": "irgc-space",
@@ -1192,7 +1431,9 @@
     ],
     "founded": 2009,
     "site": "https://sepahnews.ir",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://sepahnews.ir",
+    "identity_source_type": "official_website"
   },
   {
     "id": "roketsan",
@@ -1215,7 +1456,14 @@
     ],
     "founded": 1988,
     "site": "https://roketsan.com.tr",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/roketsan.png",
+    "logo_kind": "official_site_logo",
+    "logo_source_type": "official_website",
+    "logo_source_url": "https://roketsan.com.tr",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "identity_source_url": "https://roketsan.com.tr",
+    "identity_source_type": "official_website"
   },
   {
     "id": "pivdenmash",
@@ -1235,7 +1483,17 @@
       "Rocket and space hardware manufacturing"
     ],
     "site": "https://yuzhmash.com/",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/pivdenmash.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Pivdenmash_logo.png",
+    "logo_license": "CC BY-SA 4.0",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://yuzhmash.com/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q851367"
   },
   {
     "id": "pivdenne",
@@ -1256,7 +1514,16 @@
       "Cyclone-4M design programme"
     ],
     "site": "https://yuzhnoye.com/",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/pivdenne.png",
+    "logo_kind": "official_site_logo",
+    "logo_source_type": "official_website",
+    "logo_source_url": "https://yuzhnoye.com/",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://yuzhnoye.com/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q618898"
   },
   {
     "id": "hanwha",
@@ -1279,7 +1546,17 @@
     ],
     "founded": 1977,
     "site": "https://www.hanwhaaerospace.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/hanwha.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Hanwha_Aerospace_Logo.svg",
+    "logo_license": "Public domain",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://www.hanwhaaerospace.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q563107"
   },
   {
     "id": "perigee",
@@ -1301,7 +1578,14 @@
     ],
     "founded": 2018,
     "site": "https://perigee.space",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/perigee.png",
+    "logo_kind": "official_site_logo",
+    "logo_source_type": "official_website",
+    "logo_source_url": "https://perigee.space",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "identity_source_url": "https://perigee.space",
+    "identity_source_type": "official_website"
   },
   {
     "id": "space-epoch",
@@ -1346,7 +1630,15 @@
     ],
     "founded": 2022,
     "site": "https://www.nordspace.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/nordspace.png",
+    "logo_kind": "official_site_logo",
+    "logo_source_type": "official_website",
+    "logo_source_url": "https://www.nordspace.com",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "identity_source_url": "https://www.nordspace.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q136039192"
   },
   {
     "id": "etherealx",
@@ -1368,7 +1660,9 @@
     ],
     "founded": 2022,
     "site": "https://www.etherealx.space",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://www.etherealx.space",
+    "identity_source_type": "official_website"
   },
   {
     "id": "phantomspace",
@@ -1390,7 +1684,10 @@
     ],
     "founded": 2019,
     "site": "https://www.phantomspace.com",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://www.phantomspace.com",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q110722662"
   },
   {
     "id": "honda",
@@ -1412,7 +1709,17 @@
     ],
     "founded": 1948,
     "site": "https://global.honda",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/honda.png",
+    "logo_kind": "wikimedia_commons_logo",
+    "logo_source_type": "wikidata_p154_commons",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Honda_logo.svg",
+    "logo_license": "Public domain",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://global.honda",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q9584"
   },
   {
     "id": "nakuja-space",
@@ -1431,7 +1738,15 @@
     "products": [],
     "founded": 2026,
     "site": "https://www.nakujaspace.com/",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/nakuja-space.png",
+    "logo_kind": "official_site_logo",
+    "logo_source_type": "official_website",
+    "logo_source_url": "https://www.nakujaspace.com/",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://www.nakujaspace.com/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "mura-space",
@@ -1450,7 +1765,15 @@
     "products": [],
     "founded": null,
     "site": "https://www.muraspace.co/",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/mura-space.png",
+    "logo_kind": "official_site_logo",
+    "logo_source_type": "official_website",
+    "logo_source_url": "https://www.muraspace.co/",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://www.muraspace.co/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "stellar-kinetics",
@@ -1480,7 +1803,14 @@
     "coordinate_uncertainty_km": 2,
     "location_note_en": "Representative area reference; not a verified exact office, launch pad or construction site.",
     "location_fa": "دفتر در الموج مسقط معرفی شده؛ نقطه مرکز محله است نه مختصات دقیق دفتر.",
-    "location_ar": "علامة جغرافية تمثيلية تقريبية؛ ليست إحداثيات مؤكدة للمكتب أو منصة الإطلاق أو موقع البناء."
+    "location_ar": "علامة جغرافية تمثيلية تقريبية؛ ليست إحداثيات مؤكدة للمكتب أو منصة الإطلاق أو موقع البناء.",
+    "logo": "assets/img/logos/stellar-kinetics.png",
+    "logo_kind": "official_site_logo",
+    "logo_source_type": "official_website",
+    "logo_source_url": "https://stellarkinetics.om/",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "identity_source_url": "https://stellarkinetics.om/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "glavkosmos",
@@ -1501,7 +1831,9 @@
       "International space-project coordination"
     ],
     "site": "https://glavkosmos.com/en/",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://glavkosmos.com/en/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "exolaunch",
@@ -1530,7 +1862,10 @@
     "logo_source_type": "factoriesinspace_ecosystem_thumbnail",
     "logo_source_url": "https://www.factoriesinspace.com/img/thumb/thumbnail_EXOLAUNCH.png",
     "logo_domain_reviewed_on": "2026-12-31",
-    "logo_bg": "light"
+    "logo_bg": "light",
+    "identity_source_url": "https://exolaunch.com/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q96377535"
   },
   {
     "id": "sirius-space-services",
@@ -1550,7 +1885,15 @@
       "Sirius family of small-satellite launch vehicles (development)"
     ],
     "site": "https://www.sirius-space.com/",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/sirius-space-services.png",
+    "logo_kind": "official_site_logo",
+    "logo_source_type": "official_website",
+    "logo_source_url": "https://www.sirius-space.com/",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "logo_bg": "light",
+    "identity_source_url": "https://www.sirius-space.com/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "hyprspace",
@@ -1577,7 +1920,10 @@
     ],
     "founded": 2019,
     "site": "https://hypr-space.com/",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://hypr-space.com/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q107174688"
   },
   {
     "id": "t-minus-engineering",
@@ -1599,7 +1945,15 @@
     ],
     "founded": 2011,
     "site": "https://www.t-minus.nl/",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "logo": "assets/img/logos/t-minus-engineering.png",
+    "logo_kind": "official_site_logo",
+    "logo_source_type": "official_website",
+    "logo_source_url": "https://www.t-minus.nl/",
+    "logo_domain_reviewed_on": "2026-12-31",
+    "identity_source_url": "https://www.t-minus.nl/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q140277727"
   },
   {
     "id": "otespace",
@@ -1626,7 +1980,9 @@
     ],
     "founded": 2022,
     "site": "https://www.otespace.cz/",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://www.otespace.cz/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "borospace",
@@ -1651,6 +2007,8 @@
       "Hybrid rocket-engine test beds and testing systems"
     ],
     "site": "https://www.borospace.com/",
-    "__orbita_fast_summary": true
+    "__orbita_fast_summary": true,
+    "identity_source_url": "https://www.borospace.com/",
+    "identity_source_type": "official_website"
   }
 ]

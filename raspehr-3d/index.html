@@ -50,7 +50,7 @@
         <button id="mobileSheetHandle" class="mobile-sheet-handle" type="button" aria-label="باز و بسته کردن پنل کاوش؛ با کشیدن یا کلیدهای جهت" aria-controls="mobileSheetBody" aria-expanded="false"><span aria-hidden="true"></span></button>
         <div class="mobile-sheet-headline" id="mobileSheetHeadline">
           <div class="mobile-sheet-caption">
-            <strong id="mobileSheetTitle">کاوش مکان‌ها</strong>
+            <strong id="mobileSheetTitle">مکان‌های روی کره</strong>
             <small id="mobileSheetHint">برای کاوش پنل را بالا بکشید</small>
           </div>
           <div class="atlas-mobile-snap-actions">
@@ -248,9 +248,11 @@
         <button id="stage5BackToMap" class="atlas-globe-tool atlas-map-return" type="button" aria-label="بازگشت به نقشه دوبعدی" hidden><svg viewBox="0 0 24 24" focusable="false" aria-hidden="true"><path d="M3 6.5 9 3l6 3.5L21 3v14.5L15 21l-6-3.5L3 21z"/><path d="M9 3v14.5M15 6.5V21"/></svg><span>نقشه دوبعدی</span></button>
       </nav>
       <nav class="mobile-map-shortcuts" id="mobileMapShortcuts" aria-label="دسترسی سریع روی نقشه" hidden>
-        <button type="button" data-mobile-quick="search" aria-controls="mobileMainSheet"><svg viewBox="0 0 24 24" focusable="false" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>جست‌وجو</span></button>
-        <button type="button" data-mobile-quick="place" id="mobileMapPlace" aria-controls="mobileMainSheet" disabled><svg viewBox="0 0 24 24" focusable="false" aria-hidden="true"><path d="M20 10c0 5.2-8 11-8 11S4 15.2 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg><span>مکان</span></button>
-        <button type="button" data-mobile-quick="controls" aria-controls="mobileMainSheet"><svg viewBox="0 0 24 24" focusable="false" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2.2"/><circle cx="16" cy="12" r="2.2"/><circle cx="8" cy="18" r="2.2"/></svg><span>نمایش</span></button>
+        <button type="button" data-mobile-quick="filters" aria-controls="mobileMainSheet"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/></svg><span>کاوش</span></button>
+        <button type="button" data-mobile-quick="search" aria-controls="mobileMainSheet"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>جستجو</span></button>
+        <button type="button" data-mobile-quick="layers" aria-controls="mobileMainSheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 10 9 5 9-5M3 18l9 5 9-5"/></svg><span>لایه‌ها</span></button>
+        <button type="button" data-mobile-quick="controls" aria-controls="mobileMainSheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg><span>نمایش</span></button>
+        <button hidden type="button" data-mobile-quick="place" id="mobileMapPlace" aria-controls="mobileMainSheet" disabled><svg viewBox="0 0 24 24" focusable="false" aria-hidden="true"><path d="M20 10c0 5.2-8 11-8 11S4 15.2 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg><span>مکان</span></button>
       </nav>
       <div class="stage6-scene-meta" aria-hidden="true"><span>EARTH / GEO ATLAS</span><span class="stage6-live-dot">نمای تعاملی</span></div>
       <div id="globeMount"></div>
@@ -401,15 +403,16 @@
   <script src="assets/js/terrain-dem.js?v=20261125-p6"></script>
   <script defer src="../assets/js/keyban-fx-v1.js?v=20261223-fx1"></script>
   <script src="assets/js/stage6-performance.js?v=20261223-v12"></script>
-  <script src="assets/js/globe-engine.js?v=20261223-v12"></script>
+  <script src="assets/js/globe-engine.js?v=20261231-v74a"></script>
+  <script src="assets/js/hires-imagery.js?v=20261231-v74b"></script>
   <script src="assets/js/entity-data.js?v=20261220-slim1"></script>
-  <script src="assets/js/entity-markers.js?v=20261125-atlas-v6"></script>
+  <script src="assets/js/entity-markers.js?v=20261231-v74a"></script>
   <script src="assets/js/entity-explore.js?v=20261125-p6"></script>
-  <script src="assets/js/entity-stage3-ui.js?v=20261223-v12"></script>
+  <script src="assets/js/entity-stage3-ui.js?v=20261231-v74a"></script>
   <script src="assets/js/entity-stage4-dossier.js?v=20261224-v24"></script>
   <script src="assets/js/local-facility-view.js?v=20261125-imagery-fix1"></script>
   <script src="../assets/js/raspehr-stage5-state.js?v=20261125-p6"></script>
-  <script src="assets/js/stage5-integration.js?v=20261125-atlas-v7"></script>
+  <script src="assets/js/stage5-integration.js?x=74&v=20261125-atlas-v7"></script>
   <script src="assets/js/site-views.js?v=20261125-atlas-panel-v3"></script>
   <script src="assets/js/place-journey-v4.js?v=20261211-v140"></script>
   <script src="assets/js/external-map-links-v1.js?v=20261126-v16-final-release"></script>
@@ -417,6 +420,13 @@
     <script src="assets/js/raspehr-satellite-handoff-step6-child.js?v=step7-20261214"></script>
   <script src="assets/js/prototype.js?v=20261223-v12"></script>
   <script src="assets/js/mobile-bottom-sheet.js?v=20261224-v24"></script>
+  <script src="assets/js/keyban-next-launch.js?v=20270101-v74a"></script>
+  <script src="assets/js/keyban-shell.js?v=20270101-v74b"></script>
+  <script src="assets/js/keyban-place-card.js?v=20270101-v74c"></script>
+  <script src="assets/js/keyban-sats.js?v=20270101-v74d"></script>
+  <script src="assets/js/keyban-launches.js?v=20270101-v74e"></script>
+<script src="assets/js/keyban-links.js?v=20270101-v74f"></script>
+<script src="assets/js/keyban-deeplink.js?v=20270101-v74g"></script>
   <script src="assets/js/atlas-ux-step4-v20.js?v=20261127-v20"></script>
   <script src="assets/js/mission-bank-entry-c-v180.js?v=20261211-c-v180"></script>
   <script defer src="assets/js/raspehr-dossier-expand-step1.js?v=step7-20261214"></script>

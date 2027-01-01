@@ -322,7 +322,10 @@
         }
       ]
     },
-    "founded": 2002
+    "founded": 2002,
+    "identity_source_url": "https://www.ksat.no/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q4570270"
   },
   {
     "id": "raspehr-0057-leaf-space",
@@ -634,7 +637,9 @@
       "geo_precision": "approximate_city_official_address",
       "logo_status": "typographic_name_only"
     },
-    "founded": 2014
+    "founded": 2014,
+    "identity_source_url": "https://leaf.space/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-0062-infostellar",
@@ -904,7 +909,9 @@
       "geo_precision": "approximate_city_only_current_office_unconfirmed",
       "logo_status": "typographic_name_only"
     },
-    "founded": 2016
+    "founded": 2016,
+    "identity_source_url": "https://www.infostellar.net/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-atlas-space-operations",
@@ -1182,7 +1189,9 @@
     "ar_d": "تُعد ATLAS Space Operations مزوداً أمريكياً لبرمجيات إدارة الشبكات الأرضية وخدمات اتصالات الأقمار. وتتيح منصة Freedom وصولاً موحداً إلى شبكة اتحادية تضم هوائيات تشغلها الشركة وشركاء من أطراف ثالثة. ولا ينبغي أن يوحي سجل المزود بملكية جميع المحطات المتاحة عبر الشبكة.\n\nتفيد هيئة التنمية الاقتصادية في ميشيغان بأن الشركة حصلت عام 2017 على استشارات لتطوير الأعمال الصغيرة. كما دعم برنامج First Customer أبحاث السوق بمشاركة كلية إدارة الأعمال بجامعة ميشيغان. ويبين ذلك دعم ريادة الأعمال لا إثبات القدرات التقنية.\nمصدر إضافي: https://www.michiganbusiness.org/reports-data/success-stories/atlas-space-operations/",
     "logo": "assets/img/orbita-logo/raspehr-gs-atlas-space-operations-mark.svg",
     "logo_kind": "orbita_editorial_nonofficial",
-    "founded": 2015
+    "founded": 2015,
+    "identity_source_url": "https://atlasspace.com/company/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-rbc-signals",
@@ -1448,7 +1457,10 @@
     "ar_d": "تقدم RBC Signals خدمة المحطات الأرضية كخدمة وتجمع سعة الشبكات الأرضية عالمياً. وتمزج بين محطاتها والبنية التحتية لمشغلين شركاء لتوفير جدولة المرور والقياس والتحكم وتنزيل بيانات الحمولات. ولا ينبغي تفسير قائمة مواقع الشبكة على أنها قائمة أصول مملوكة بالكامل.\n\nتشير السيرة الرسمية لشركة RBC Signals إلى أن مؤسسها كريستوفر ريتشينز درس الهندسة الكهربائية في جامعة بريغهام يونغ، والملاحة الفضائية في جامعة جنوب كاليفورنيا، وإدارة الأعمال في جامعة فيرجينيا. توضح هذه الخلفية متعددة التخصصات سياق ريادة الأعمال لدى الشركة، ولا تثبت قدرتها التشغيلية أو ملكية المعدات.\nمصدر إضافي: https://rbcsignals.com/about/",
     "logo": "assets/img/orbita-logo/raspehr-gs-rbc-signals-mark.svg",
     "logo_kind": "orbita_editorial_nonofficial",
-    "founded": 2015
+    "founded": 2015,
+    "identity_source_url": "https://rbcsignals.com/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q130364184"
   },
   {
     "id": "raspehr-gs-aws-ground-station",
@@ -1724,7 +1736,10 @@
     "ar_d": "AWS Ground Station خدمة مُدارة من أمازون للاتصال بالأقمار ونقل البيانات إلى البنية السحابية لـAWS. ويمكن للعملاء حجز وقت الهوائي وإرسال الأوامر ونقل القياس عن بعد أو بيانات الحمولة إلى المعالجة والتخزين السحابي. وتسميات المواقع العامة إقليمية ولا ينبغي تحويلها إلى إحداثيات دقيقة للهوائيات.",
     "logo": "assets/img/orbita-logo/raspehr-gs-aws-ground-station-mark.svg",
     "logo_kind": "orbita_editorial_nonofficial",
-    "founded": 2018
+    "founded": 2018,
+    "identity_source_url": "https://aws.amazon.com/ground-station/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q110644154"
   },
   {
     "id": "raspehr-gs-viasat-real-time-earth",
@@ -1981,7 +1996,9 @@
     "en_d": "Viasat Real-Time Earth is Viasat’s managed ground-network service for LEO, MEO and GEO satellite communications. Its official page lists ten antenna locations with sizes, coordinates and frequency bands. A site being listed by Viasat does not by itself prove exclusive ownership; several locations require host-operator reconciliation.\n\nViasat expanded its Space for Good education programme internationally in 2025, engaging schools and industry professionals to introduce students to science and technology careers. This is a parent-company initiative, not an activity specific to Real-Time Earth.\nAdditional source: https://www.viasat.com/about/sustainability-impact/corporate-giving/stem/",
     "ar_d": "Viasat Real-Time Earth خدمة الشبكة الأرضية المُدارة من Viasat للاتصال بأقمار LEO وMEO وGEO. وتعرض الصفحة الرسمية عشرة مواقع للهوائيات مع أحجامها وإحداثياتها ونطاقاتها الترددية. ولا يثبت إدراج موقع بواسطة Viasat ملكيته الحصرية؛ إذ تتطلب عدة مواقع مطابقة مع المشغل المضيف.\n\nوسعت فياسات برنامجها التعليمي Space for Good دولياً عام 2025، وتواصلت مع المدارس والمتخصصين لتعريف الطلاب بالمهن العلمية والتقنية. وتخص المبادرة الشركة الأم وليست نشاطاً خاصاً بخدمة Real-Time Earth.\nمصدر إضافي: https://www.viasat.com/about/sustainability-impact/corporate-giving/stem/",
     "logo": "assets/img/orbita-logo/raspehr-gs-viasat-real-time-earth-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "identity_source_url": "https://www.viasat.com/government/space/real-time-earth/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-ssc-space",
@@ -2260,7 +2277,9 @@
     ],
     "logo": "assets/img/orbita-logo/raspehr-gs-ssc-space-mark.svg",
     "logo_kind": "orbita_editorial_nonofficial",
-    "founded": 1972
+    "founded": 1972,
+    "identity_source_url": "https://sscspace.com/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-spaceit",
@@ -2550,7 +2569,9 @@
     "ar_d": "Spaceit شركة تكنولوجيا فضائية إستونية تقدم برمجيات التحكم بالمهمات وخدمة التحكم بالمهمة كخدمة وسوقاً يربط مشغلي المحطات الأرضية بمهمات الأقمار. ويتمثل دورها أساساً في البرمجيات والتنسيق التشغيلي، وليس ملكية جميع المحطات المتصلة بسوقها.",
     "logo": "assets/img/orbita-logo/raspehr-gs-spaceit-mark.svg",
     "logo_kind": "orbita_editorial_nonofficial",
-    "founded": 2015
+    "founded": 2015,
+    "identity_source_url": "https://spaceit.eu/company/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-gs-telespazio",
@@ -2835,7 +2856,10 @@
     ],
     "logo": "assets/img/logos/esa.png",
     "logo_kind": "official_parent_organization_logo",
-    "founded": 1961
+    "founded": 1961,
+    "identity_source_url": "https://www.telespazio.com/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q662824"
   },
   {
     "id": "raspehr-gs-goonhilly-earth-station",
@@ -3138,7 +3162,10 @@
     ],
     "logo": "assets/img/orbita-logo/raspehr-gs-goonhilly-earth-station-mark.svg",
     "logo_kind": "orbita_editorial_nonofficial",
-    "founded": 2009
+    "founded": 2009,
+    "identity_source_url": "https://www.goonhilly.org/our-company",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q95470822"
   },
   {
     "id": "raspehr-gs-spaceopal",
@@ -3423,6 +3450,8 @@
     ],
     "logo": "assets/img/logos/esa.png",
     "logo_kind": "official_parent_organization_logo",
-    "founded": 2009
+    "founded": 2009,
+    "identity_source_url": "https://spaceopal.com/about/",
+    "identity_source_type": "official_website"
   }
 ]

@@ -316,7 +316,9 @@
           ]
         }
       ]
-    }
+    },
+    "identity_source_url": "https://www.surrey.ac.uk/surrey-space-centre",
+    "identity_source_type": "official_website"
   },
   {
     "id": "stanford-space-rendezvous-lab",
@@ -601,7 +603,9 @@
           ]
         }
       ]
-    }
+    },
+    "identity_source_url": "https://slab.stanford.edu/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "orbita-ntu-satellite-research",
@@ -1003,7 +1007,9 @@
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
     },
-    "founded": 1996
+    "founded": 1996,
+    "identity_source_url": "https://www.ntu.edu.sg/sarc/home",
+    "identity_source_type": "official_website"
   },
   {
     "id": "orbita-delfi-space-lab",
@@ -1399,7 +1405,9 @@
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
     },
-    "founded": 2004
+    "founded": 2004,
+    "identity_source_url": "https://www.tudelft.nl/en/ae/organisation/departments/space-engineering/facilities/delfi-space-laboratory",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-0179-space-technology-research-laborator",
@@ -1622,6 +1630,8 @@
       "geo_precision": "approximate_university_campus_official_address",
       "logo_status": "typographic_name_only"
     },
-    "founded": 2018
+    "founded": 2018,
+    "identity_source_url": "https://spacelab.ufsc.br/",
+    "identity_source_type": "official_website"
   }
 ]

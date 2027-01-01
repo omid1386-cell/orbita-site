@@ -445,7 +445,9 @@
     "logo_bg": "light",
     "logo_resolution_note_en": "Official website favicon/brand icon; source resolution varies (requested up to 256 px). It is not guaranteed to be a full-resolution wordmark.",
     "logo_resolution_note_fa": "نشان یا فاوآیکون وب‌سایت رسمی؛ وضوح واقعی به فایل منتشرشده در وب‌سایت وابسته است و لزوماً نسخه کامل و وضوح‌بالای لوگوتایپ نیست.",
-    "logo_domain_reviewed_on": "2026-11-14"
+    "logo_domain_reviewed_on": "2026-11-14",
+    "identity_source_url": "https://dragonflyaerospace.com/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-0043-satlantis",
@@ -693,7 +695,10 @@
       "geo_precision": "approximate_city_official_address",
       "logo_status": "typographic_name_only"
     },
-    "founded": 2013
+    "founded": 2013,
+    "identity_source_url": "https://www.satlantis.com/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q131882553"
   },
   {
     "id": "raspehr-0046-scanway",
@@ -969,6 +974,9 @@
       "geo_precision": "approximate_neighbourhood_official_address",
       "logo_status": "typographic_name_only"
     },
-    "founded": 2016
+    "founded": 2016,
+    "identity_source_url": "https://scanway.pl/en/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q130013800"
   }
 ]

@@ -155,20 +155,38 @@
    positionClusters(){
      if(this.overlay.hidden || !this.view)return;
      const project=this.projector(21);
+     // v74: bubbles must not show through (blurred, translucent) toolbar/zoom buttons; hide any
+     // bubble whose centre falls under floating chrome. Rects are cached for 350 ms.
+     const nowT=performance.now();
+     if(!this._chromeAt||nowT-this._chromeAt>350){
+       this._chromeAt=nowT;
+       const host=this.engine.renderer.domElement.getBoundingClientRect();
+       this._chrome=['.atlas-zoom-tools','#mobileMapShortcuts','#atlasPanelOpen','#stage5BackToMap','.atlas-globe-toolbar > button']
+         .flatMap(q=>[...document.querySelectorAll(q)]).filter(n=>!n.hidden&&n.getClientRects().length)
+         .map(n=>{const r=n.getBoundingClientRect();return {l:r.left-host.left-16,t:r.top-host.top-16,r:r.right-host.left+16,b:r.bottom-host.top+16};})
+         .filter(r=>r.r>r.l&&r.b>r.t);
+     }
+     const chrome=this._chrome||[];
      for(const button of this.overlay.children){
        const cluster=button.clusterRecord;
        if(!cluster)continue;
        const at=project(cluster.anchor||cluster);
-       const visible=!!at;
+       const visible=!!at && !chrome.some(r=>at.x>r.l&&at.x<r.r&&at.y>r.t&&at.y<r.b);
        // Never allow an old screen-space bubble to linger over space after a
        // spin, zoom or crossing the limb of the globe.
        if(button.hidden===visible)button.hidden=!visible;
        if(visible){
          // Pixel quantization avoids forcing style/layout recalculation for
          // sub-pixel camera jitter or stationary frames.
-         const x=Math.round(at.x),y=Math.round(at.y);
-         if(button._raspehrX!==x){button.style.left=x+'px';button._raspehrX=x;}
-         if(button._raspehrY!==y){button.style.top=y+'px';button._raspehrY=y;}
+         // v74: compositor-driven sub-pixel placement (1/8 px). Integer left/top snapped
+         // the bubbles to whole pixels, so during slow auto-rotation they stepped while
+         // the GPU-drawn globe moved smoothly. The CSS keeps translate(-50%,-50%).
+         const x=Math.round(at.x*8)/8,y=Math.round(at.y*8)/8;
+         if(button._raspehrX!==x||button._raspehrY!==y){
+           if(button._raspehrX===undefined){button.style.left='0px';button.style.top='0px';}
+           button.style.transform='translate3d('+x+'px,'+y+'px,0) translate(-50%,-50%)';
+           button._raspehrX=x;button._raspehrY=y;
+         }
        }
      }
    }

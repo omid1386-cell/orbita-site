@@ -11,7 +11,7 @@
  const dossier=$('dossierOverlay'),dossierBar=$('mobileDossierBar');
  const media=global.matchMedia('(max-width: 700px)');
  const states=['collapsed','half','full'];
- const tabNames={filters:'کاوش مکان‌ها',search:'جستجوی مکان‌ها',layers:'لایه‌های نقشه',place:'مکان انتخاب‌شده',controls:'تنظیمات نمایش'};
+ const tabNames={filters:'مکان‌های روی کره',search:'جستجوی مکان‌ها',layers:'لایه‌های نقشه',place:'مکان انتخاب‌شده',controls:'تنظیمات نمایش'};
  const sectionNames={filters:'explore',search:'search',layers:'layers',controls:'settings'};
  const state={enabled:false,snap:'collapsed',tab:'filters',section:'explore',dossierSnap:'full',dragging:false,desktopCollapsed:false};
  const cardParent=card.parentNode,cardNext=card.nextSibling;
@@ -21,7 +21,7 @@
  const headline=$('mobileSheetHeadline');
  let focusRestoreSnap=null;
  const isTextEntry=element=>element&&element.matches&&element.matches('textarea,input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="range"]):not([type="file"])');
- const snapDescription={collapsed:'برای بازکردن پنل، روی دستگیره بزنید یا بالا بکشید',half:'برای دیدن جزئیات بیشتر، پنل را بالا بکشید',full:'برای دیدن بیشتر کره، پنل را پایین بکشید'};
+ const snapDescription={collapsed:'برای دیدن فهرست و فیلترها، بالا بکشید',half:'برای دیدن جزئیات بیشتر، پنل را بالا بکشید',full:'برای دیدن بیشتر کره، پنل را پایین بکشید'};
  // A single scroll container serves multiple panels; remember independent positions.
  const scrollMemory={explore:0,layers:0,settings:0,place:0};
  scrollMemory.search=0; // V24: independently preserve Search scrolling
@@ -65,6 +65,7 @@
    state.tab=next;panel.dataset.mobileTab=next;
    $('mobileSheetTitle').textContent=tabNames[next];
    syncButtons('button[data-mobile-tab]',next,'data-mobile-tab');
+   syncButtons('[data-mobile-quick]',next,'data-mobile-quick');
    if(sectionNames[next])setSection(sectionNames[next]);
    if(opts&&opts.snap)setSnap(opts.snap);
    if(changed)restore(viewKey());
@@ -114,7 +115,7 @@
    selectionWasOpen=true;
    scrollMemory.place=0;
    if(state.enabled){
-     setTab('place',{snap:state.snap==='collapsed'?'half':state.snap});
+     setTab('place',{snap:state.snap==='collapsed'&&!global.KeybanPlaceCard?'half':state.snap});
      body.scrollTop=0;
    }
  }

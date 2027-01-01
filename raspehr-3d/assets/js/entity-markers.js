@@ -5,7 +5,7 @@
   'use strict';
   const T=global.THREE;
   const R=1.72;
-  const MARKER_RADIUS=R*1.010;
+  const MARKER_RADIUS=R*1.0015; // v74: was 1.010 (~64 km above ground); now ~10 km so pins sit on the pad, not beside it
   const EARTH_RADIUS=R;
   const HORIZON_MARGIN=0.003; // never show a marker on the far hemisphere or at the unstable limb
   const DEG=Math.PI/180;
@@ -45,7 +45,10 @@
       this.engine.globeGroup.add(this.group);
       this.meshes=[];
       this.meshPool=new Map(); // Reuse GPU buffers/materials during frequent reclustering.
-      this.geometry=new T.SphereGeometry(0.0085,10,8);
+      // v74: pins are camera-facing discs with a constant PIXEL size (shader below). The old
+      // 10x8 sphere had a fixed ~31 km world radius: huge and egg-shaped when zoomed in.
+      this.geometry=new T.CircleGeometry(1,32);
+      this.markerUniforms={uPx:{value:4.6},uHeight:{value:800},uTan:{value:Math.tan(21*Math.PI/180)}};
       // Cluster labels are screen-space UI only. Rendering a second 3D sphere for each
       // cluster doubled the visible symbols and made the old interface cluttered.
       this.clusterGeometry=null;
@@ -104,10 +107,21 @@
         let entry=this.meshPool.get(category);
         if(!entry || items.length>entry.capacity){
           const capacity=Math.max(4,entry?entry.capacity*2:0,items.length);
-          const material=new T.MeshBasicMaterial({color:defs[category].color,depthTest:true,depthWrite:true});
+          const material=new T.ShaderMaterial({
+            uniforms:Object.assign({uColor:{value:new T.Color(defs[category].color)}},this.markerUniforms),
+            vertexShader:'uniform float uPx;uniform float uHeight;uniform float uTan;varying vec2 vP;'
+              +'void main(){vP=position.xy;vec4 mv=modelViewMatrix*instanceMatrix*vec4(0.,0.,0.,1.);'
+              +'float unit=2.*uTan*(-mv.z)/uHeight;mv.xy+=position.xy*(uPx*unit);'
+              +'gl_Position=projectionMatrix*mv;gl_Position.z-=0.0006*gl_Position.w;}',
+            fragmentShader:'uniform vec3 uColor;varying vec2 vP;'
+              +'void main(){float r=length(vP);if(r>1.)discard;'
+              +'float rim=smoothstep(0.62,0.74,r);gl_FragColor=vec4(mix(uColor,vec3(1.),rim*0.9),1.);}',
+            depthTest:true,depthWrite:true,transparent:false
+          });
           const mesh=new T.InstancedMesh(this.geometry,material,capacity);
           mesh.name='raspehr-marker:'+category;
           mesh.frustumCulled=false;
+          mesh.raycast=function(){}; // v74: pins are screen-space discs; picking uses projected anchors (see pick())
           mesh.instanceMatrix.setUsage(T.DynamicDrawUsage);
           if(entry){this.group.remove(entry.mesh);entry.mesh.material.dispose();}
           entry={mesh,capacity};
@@ -246,7 +260,15 @@
       this.selectionHalo.visible=false;
       if(this.selectedLabel)this.selectedLabel.hidden=true;
     }
+    updateMarkerUniforms(){
+      const el=this.engine.renderer.domElement,h=el.clientHeight||800;
+      const u=this.markerUniforms;
+      u.uHeight.value=h;
+      u.uTan.value=Math.tan(((this.engine.camera.fov||42)*Math.PI/180)/2);
+      u.uPx.value=h<600?4.2:4.6;
+    }
     updateVisualSelection(time){
+      this.updateMarkerUniforms();
       if(!this.enabled || !this.selected){
         if(this.selectedLabel)this.selectedLabel.hidden=true;
         return;
@@ -272,8 +294,13 @@
       }
       this.selectedLabel.hidden=false;
       // CSS controls the pointer-free, non-interactive floating label.
-      this.selectedLabel.style.left=Math.round(at.x)+'px';
-      this.selectedLabel.style.top=Math.round(at.y-16)+'px';
+      // v74: sub-pixel placement via transform (see cluster bubbles); left/top were integer-snapped.
+      const lx=Math.round(at.x*8)/8,ly=Math.round((at.y-16)*8)/8;
+      if(this.selectedLabel._kx!==lx||this.selectedLabel._ky!==ly){
+        this.selectedLabel.style.left='0px';this.selectedLabel.style.top='0px';
+        this.selectedLabel.style.transform='translate3d('+lx+'px,'+ly+'px,0) translate(-50%,-100%)';
+        this.selectedLabel._kx=lx;this.selectedLabel._ky=ly;
+      }
     }
     select(row,moveCamera){
       if(!row || !finite(row.lat,90) || !finite(row.lon,180))return false;

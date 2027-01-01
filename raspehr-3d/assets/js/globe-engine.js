@@ -21,7 +21,7 @@
   const DEG = Math.PI / 180;
   const TAU = Math.PI * 2;
   const RADIUS = 1.72;
-  const MIN_DISTANCE = 2.02;
+  const MIN_DISTANCE = 1.86;
   const MAX_DISTANCE = 10.8;
   const HOME_DISTANCE = 5.55;
   const QUALITY = Object.freeze({
@@ -1118,23 +1118,35 @@
     }
 
     getMobileSheetCameraOffset(height) {
+      // V74: the globe follows the bottom sheet. Returns the vertical view offset (px) that centres the
+      // globe in the free band between the top chrome and the sheet, and stores the fit for the zoom.
+      this._sheetFit = null;
       if (!global.matchMedia || !global.matchMedia('(max-width: 700px)').matches) return 0;
       if (!document.body.classList.contains('mobile-sheet-ready')) return 0;
-      const panel = document.getElementById('mobileMainSheet');
-      if (!panel || panel.dataset.mobileSnap === 'full') return 0;
+      let panel = document.getElementById('mobileMainSheet');
+      const placeCard = (document.querySelector('#kbSatCard:not([hidden]),#kbStationCard:not([hidden]),#kbLaunchCard:not([hidden])')||document.getElementById('kbPlaceCard'));
+      if (placeCard && !placeCard.hidden) panel = placeCard;
+      else if (!panel || panel.dataset.mobileSnap === 'full') return 0;
+      if (!panel) return 0;
       const hostRect = this.host.getBoundingClientRect();
       const panelRect = panel.getBoundingClientRect();
-      // Only compensate for a bottom-attached sheet that actually overlaps
-      // the globe canvas. A side panel or unrelated floating card is ignored.
-      if (Math.abs(hostRect.bottom - panelRect.bottom) > 4) return 0;
-      const overlapTop = Math.max(hostRect.top, panelRect.top);
-      const overlapBottom = Math.min(hostRect.bottom, panelRect.bottom);
-      const covered = Math.max(0, overlapBottom - overlapTop);
-      if (covered < 1) return 0;
-      // A vertical camera view offset moves the globe upward by half the
-      // covered area, placing its projected center at the center of the
-      // remaining map viewport. Cap it for unusually tall sheets.
-      return clamp(covered * 0.5, 0, height * 0.28);
+      // Only a bottom-attached sheet or floating bottom card counts (a 40px margin is allowed).
+      if (Math.abs(hostRect.bottom - panelRect.bottom) > 40) return 0;
+      const covered = Math.max(0, hostRect.bottom - Math.max(hostRect.top, panelRect.top));
+      const chips = document.getElementById('kbsChips');
+      const topInset = chips ? Math.max(0, chips.getBoundingClientRect().bottom - hostRect.top + 8) : 0;
+      this._sheetFit = {covered, topInset, h: height};
+      return clamp((covered - topInset) * 0.5, -height * 0.12, height * 0.28);
+    }
+
+    sheetZoomTarget() {
+      const f = this._sheetFit;
+      if (!f) return 1;
+      const hv = f.h - f.covered - f.topInset;
+      const t = Math.tan(this.camera.fov * Math.PI / 360);
+      const d = HOME_DISTANCE;
+      const rpx = (f.h / 2) / t * RADIUS / Math.sqrt(Math.max(0.01, d * d - RADIUS * RADIUS));
+      return clamp(hv * 0.9 / (2 * rpx), 0.45, 1);
     }
 
     resize() {
@@ -1156,7 +1168,12 @@
         else this.camera.updateProjectionMatrix();
         this.viewportLayout = {width:w,height:h,offsetY};
       }
-      this.renderer.setSize(w, h, false);
+      // V74: setSize() re-assigns canvas.width/height, which reallocates the drawing buffer even when
+      // the size is unchanged. The sheet animation fired this every frame and caused the tap lag.
+      if (!this._lastSize || this._lastSize[0] !== w || this._lastSize[1] !== h || this._lastSize[2] !== this.renderer.getPixelRatio()) {
+        this._lastSize = [w, h, this.renderer.getPixelRatio()];
+        this.renderer.setSize(w, h, false);
+      }
     }
 
     updateImageryLevel(now) {
@@ -1191,7 +1208,18 @@
       this.raf = requestAnimationFrame(this.boundAnimate);
       // Limit actual GPU draws on constrained devices without altering globe state.
       // RAF still schedules normally, but motion time advances only when a frame is rendered.
-      if (this.lastRenderAt && now - this.lastRenderAt < this.frameInterval - 1.5) return;
+      // v74 frame pacing: the old gate (now - last < interval - 1.5 ms) skipped every other tick on
+      // 90/144 Hz screens (45/48 fps, uneven 11/22 ms steps) -> visible judder in slow auto-rotation.
+      // Estimate the display refresh from RAF deltas and render every N-th tick, N = floor(interval/refresh + .15).
+      if (this._rafPrev) {
+        const d = now - this._rafPrev;
+        if (d > 3 && d < 40) this._refreshMs = this._refreshMs ? this._refreshMs * 0.9 + d * 0.1 : d;
+      }
+      this._rafPrev = now;
+      const refresh = this._refreshMs || 16.7;
+      const every = Math.max(1, Math.floor(this.frameInterval / refresh + 0.15));
+      this._tickN = ((this._tickN || 0) + 1);
+      if (every > 1 && this._tickN % every !== 0) return;
       this.lastRenderAt = now;
       const dt = clamp((now - this.lastTime) / 1000, 0, 0.06);
       this.lastTime = now;
@@ -1207,7 +1235,13 @@
         this.target.distance = sample.distance;
         if (sample.done) this.cameraFlight = null;
       } else {
-        if (this.options.rotation && !this.controls.size) this.target.ry += dt * 0.024;
+        if (this.options.rotation && !this.controls.size) {
+          // v74: advance the current angle and its target by the SAME dt-proportional step, so idle
+          // auto-rotation has constant angular velocity instead of chasing the target through easing.
+          const step = dt * 0.024;
+          this.target.ry += step;
+          this.globeGroup.rotation.y += step;
+        }
         if (!this.controls.size && !this.options.rotation) {
           this.target.ry += this.dragVelocity.x * dt;
           this.target.rx = clamp(this.target.rx + this.dragVelocity.y * dt, -1.535, 1.535);
@@ -1220,6 +1254,14 @@
         this.globeGroup.rotation.x += (this.target.rx - this.globeGroup.rotation.x) * rotEasing;
         this.globeGroup.rotation.y = lerpAngle(this.globeGroup.rotation.y, this.target.ry, rotEasing);
         this.camera.position.z += (this.target.distance - this.camera.position.z) * easing;
+      }
+      {
+        const tz = this.sheetZoomTarget(), cz = this._sheetZoom || 1;
+        if (Math.abs(tz - cz) > 0.0005) {
+          this._sheetZoom = Math.abs(tz - cz) < 0.002 ? tz : cz + (tz - cz) * (1 - Math.exp(-dt * 12));
+          this.camera.zoom = this._sheetZoom;
+          this.camera.updateProjectionMatrix();
+        }
       }
       if (this.options.clouds && !this.visualMotionReduced) this.clouds.rotation.y += dt * 0.00145;
       this.updateVisualLayers(dt, false);

@@ -303,7 +303,9 @@
       "esa",
       "esa-cebreros-dsa2"
     ],
-    "founded": 1967
+    "founded": 1967,
+    "identity_source_url": "https://www.esa.int/establishment/about-us/meet-us/sites-and-establishments/esa-esoc/esa-esoc",
+    "identity_source_type": "official_website"
   },
   {
     "id": "orbita-dlr-gsoc",
@@ -738,7 +740,10 @@
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
     },
-    "founded": 1968
+    "founded": 1968,
+    "identity_source_url": "https://www.dlr.de/en/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q157332"
   },
   {
     "id": "orbita-dlr-columbus-control",
@@ -1176,7 +1181,9 @@
         "Prepare verified FA/EN/AR and map metadata only after science review"
       ]
     },
-    "founded": 2004
+    "founded": 2004,
+    "identity_source_url": "https://www.dlr.de/en/research-and-transfer/projects-and-missions/iss/the-columbus-control-center",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-0157-isro-istrac-mission-operations",
@@ -1386,7 +1393,9 @@
       "geo_precision": "approximate_neighbourhood_official_address",
       "logo_status": "official_parent_org"
     },
-    "founded": 1976
+    "founded": 1976,
+    "identity_source_url": "https://www.isro.gov.in/ISTRAC.html",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-mc-nasa-mission-control-center-mcc-h",
@@ -1600,7 +1609,9 @@
     },
     "logo": "assets/img/logos/nasa-logo.svg",
     "logo_kind": "official_parent_organization_logo",
-    "founded": 1965
+    "founded": 1965,
+    "identity_source_url": "https://www.nasa.gov/international-space-station/ground-facilities/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-mc-roscosmos-mission-control-center-tsup",
@@ -1782,7 +1793,9 @@
       "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
     },
     "logo": "assets/img/logos/roscosmos.png",
-    "logo_kind": "official_parent_organization_logo"
+    "logo_kind": "official_parent_organization_logo",
+    "identity_source_url": "https://www.nasa.gov/international-space-station/ground-facilities/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-mc-jaxa-tsukuba-space-center-mission-control",
@@ -2002,7 +2015,10 @@
     },
     "logo": "assets/img/logos/jaxa.png",
     "logo_kind": "official_parent_organization_logo",
-    "founded": 1972
+    "founded": 1972,
+    "identity_source_url": "https://www.jaxa.jp/about/centers/tksc/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q1586339"
   },
   {
     "id": "raspehr-mc-beijing-aerospace-flight-control-center-bacc",
@@ -2182,7 +2198,10 @@
       "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
     },
     "logo": "assets/img/orbita-logo/raspehr-mc-beijing-aerospace-flight-control-center-bacc-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "identity_source_url": "https://en.cmse.gov.cn/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q5099768"
   },
   {
     "id": "raspehr-mc-inpe-satellite-control-center-ccs",
@@ -2401,7 +2420,9 @@
     },
     "logo": "assets/img/orbita-logo/raspehr-mc-inpe-satellite-control-center-ccs-mark.svg",
     "logo_kind": "orbita_editorial_nonofficial",
-    "founded": 1989
+    "founded": 1989,
+    "identity_source_url": "https://www.inpe.br/crc/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-mc-mbrsc-mission-control-and-satellite-operations",
@@ -2598,7 +2619,10 @@
       "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
     },
     "logo": "assets/img/orbita-logo/raspehr-mc-mbrsc-mission-control-and-satellite-operations-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "identity_source_url": "https://www.mbrsc.ae/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q5372572"
   },
   {
     "id": "raspehr-mc-jpl-space-flight-operations-facility-sfof",
@@ -2811,7 +2835,9 @@
     },
     "logo": "assets/img/logos/nasa-logo.svg",
     "logo_kind": "official_parent_organization_logo",
-    "founded": 1964
+    "founded": 1964,
+    "identity_source_url": "https://www.jpl.nasa.gov/jpl-and-the-community/directions-and-maps/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-mc-noaa-satellite-operations-control-center-socc",
@@ -3028,7 +3054,10 @@
       "ar": "ينبغي تفسير العلامة وفق مستوى الدقة المسجل في coordinate_precision؛ فالنقاط على مستوى الحرم لا تمثل مبنى غرفة التحكم."
     },
     "logo": "assets/img/orbita-logo/raspehr-mc-noaa-satellite-operations-control-center-socc-mark.svg",
-    "logo_kind": "orbita_editorial_nonofficial"
+    "logo_kind": "orbita_editorial_nonofficial",
+    "identity_source_url": "https://www.ospo.noaa.gov/",
+    "identity_source_type": "official_website",
+    "identity_source_alt_url": "https://www.wikidata.org/wiki/Q136352048"
   },
   {
     "id": "raspehr-mc-isro-master-control-facility-mcf-hassan",
@@ -3223,7 +3252,9 @@
     },
     "logo": "assets/img/logos/isro-parent-logo.png",
     "logo_kind": "official_parent_organization_logo",
-    "founded": 1982
+    "founded": 1982,
+    "identity_source_url": "https://www.mcf.gov.in/website/about",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-mc-galileo-control-centre-gcc-i-fucino",
@@ -3408,7 +3439,9 @@
     },
     "logo": "assets/img/logos/esa.png",
     "logo_kind": "official_parent_organization_logo",
-    "founded": 2010
+    "founded": 2010,
+    "identity_source_url": "https://spaceopal.com/about/",
+    "identity_source_type": "official_website"
   },
   {
     "id": "raspehr-mc-isro-mcf-bhopal",
@@ -3604,6 +3637,8 @@
     },
     "logo": "assets/img/logos/isro-parent-logo.png",
     "logo_kind": "official_parent_organization_logo",
-    "founded": 2005
+    "founded": 2005,
+    "identity_source_url": "https://www.isro.gov.in/MCF.html",
+    "identity_source_type": "official_website"
   }
 ]

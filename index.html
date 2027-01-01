@@ -57,6 +57,7 @@
       'assets/css/media-gallery.css?v=20261223-v11',
       'assets/css/raspehr-profile-host.css?v=20261123-stage4',
       'assets/css/raspehr-stage5-switch.css?v=20261224-v24',
+      'assets/css/keyban-mode-switch.css?v=20270101-v74a',
       'assets/css/raspehr-country-dashboard.css?v=20261212-stageD-v258',
       'assets/css/raspehr-country-report-v258.css?v=20261212-stageD-v258',
       'assets/css/raspehr-data-provenance-v257.css?v=20261212-reconciled-C',
@@ -166,7 +167,8 @@
       'assets/js/raspehr-dossier-analysis-v267.js?v=20261213-k3-v267',
       'assets/js/raspehr-country-dashboard.js?v=20261212-stageD-v258',
       'assets/js/raspehr-country-report-v258.js?v=20261212-stageD-v258',
-      'assets/js/raspehr-stage5-switch.js?v=20261224-v66',
+      'assets/js/raspehr-stage5-switch.js?v=20270101-v74a',
+      'assets/js/keyban-mode-xfade.js?v=20270101-v74g',
       'assets/js/media-bank.js?v=20261212-v255-media',
       'assets/js/media-gallery.js?v=20261212-stageF-v260',
       'assets/js/raspehr-profile-bridge.js?v=20261210-stage2-v1',
@@ -1276,6 +1278,7 @@ html[data-theme="navy"] .topbar .kbm{--kbm-line:#4fc1d1;--kbm-bg:#0c2233}
       workingDoc=child;
       var current=cycle;
       if(!link){link=child.createElement('link');link.id='keyban3dUnifiedCSS';link.rel='stylesheet';link.href=cssURL;child.head.appendChild(link);}
+      if(!child.getElementById('keyban3dV74CSS')){var l74=child.createElement('link');l74.id='keyban3dV74CSS';l74.rel='stylesheet';l74.href=new URL('assets/css/keyban-3d-v74.css?v=20270101-v74a',document.baseURI).href;child.head.appendChild(l74);}
       else if(link.href!==cssURL){link.href=cssURL;}
       var cssReady=link.sheet?Promise.resolve():new Promise(function(resolve,reject){
         link.addEventListener('load',resolve,{once:true});link.addEventListener('error',reject,{once:true});

@@ -416,6 +416,7 @@
     SATS = [];
     raw.sats.forEach(function (s) {
       var rec = null;
+      if (!s[idx.t1]) return; /* v74: OMM-only objects (no TLE) are handled by the 3D globe, not this legacy page */
       try { rec = satellite.twoline2satrec(s[idx.t1], s[idx.t2]); } catch (e) { rec = null; }
       if (!rec || rec.error) return;
       SATS.push({
